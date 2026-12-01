@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowRight, CalendarDays, GraduationCap, NotebookText, Repeat2 } from "lucide-react";
 import { PageHeader, PageShell } from "@/components/page-header";
 import { requireLearner } from "@/lib/server/auth";
 import { getCurrentStages } from "@/lib/server/stages";
@@ -17,6 +19,19 @@ export default async function MePage() {
   return (
     <PageShell>
       <PageHeader eyebrow={email} title={profile.display_name || "Me"} subtitle="Your plan, targets and data." />
+      <nav aria-label="Records" className="mt-6 grid grid-cols-2 gap-2 md:hidden">
+        {[
+          { href: "/journal", label: "Journal", icon: NotebookText },
+          { href: "/mistakes", label: "Mistake Bank", icon: Repeat2 },
+          { href: "/weekly", label: "Weekly review", icon: CalendarDays },
+          { href: "/ielts", label: "IELTS mocks", icon: GraduationCap },
+        ].map(({ href, label, icon: Icon }) => (
+          <Link key={href} href={href} className="tap flex items-center gap-2 rounded-2xl border bg-card px-3 py-3 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+            <Icon className="size-4 text-muted-foreground" aria-hidden /> <span className="flex-1">{label}</span>
+            <ArrowRight className="size-4 text-muted-foreground" aria-hidden />
+          </Link>
+        ))}
+      </nav>
       <SettingsForm
         profile={{
           display_name: profile.display_name,

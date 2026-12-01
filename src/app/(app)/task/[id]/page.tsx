@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Lightbulb } from "lucide-react";
-import { getAccentUnit, getGrammarUnit, getScenario, getSpeaking, getWriting } from "@/content";
+import { getAccentUnit, getGrammarUnit, getScenario, getSpeaking, getWriting, SOURCES } from "@/content";
+import { AccentDrill } from "@/components/task/accent-drill";
+import { InputTask } from "@/components/task/input-task";
 import { GrammarUnitView } from "@/components/task/grammar-unit";
 import { MistakeReview } from "@/components/task/mistake-review";
 import { VocabSession } from "@/components/task/vocab-session";
@@ -270,6 +272,39 @@ export default async function TaskPage({ params }: PageProps<"/task/[id]">) {
     if (!unit) notFound();
     intro = <p className="text-muted-foreground">This week&apos;s unit, chosen from your most frequent mistakes. Read the rule, then answer 10 questions.</p>;
     body = <GrammarUnitView unit={unit} taskId={task.id} />;
+  } else if (task.task_type === "listening" || task.task_type === "reading") {
+    const kind = task.task_type;
+    const { data: logs } = await supabase.from("input_logs").select("*").eq("task_id", task.id).order("created_at", { ascending: false }).limit(1);
+    const l = logs?.[0];
+    intro = (
+      <p className="text-muted-foreground">
+        {kind === "listening" ? "Listen at native speed, without subtitles first." : "Read a long article for native readers."} Then log it and note three expressions.
+      </p>
+    );
+    body = (
+      <InputTask
+        taskId={task.id}
+        kind={kind}
+        estMinutes={task.est_minutes}
+        defaultProvider={provider}
+        baseVars={common}
+        sources={SOURCES.filter((s) => s.skill === "both" || s.skill === kind).map((s) => ({
+          id: s.id,
+          name: s.name,
+          why: s.why,
+          url: s.url,
+          accent: s.accent,
+          level: s.level,
+          kind: s.kind,
+        }))}
+        logged={l ? { title: l.title, url: l.url, minutes: l.minutes, summary: l.summary, noticed: l.noticed } : null}
+      />
+    );
+  } else if (task.task_type === "accent_drill") {
+    const unit = task.content_id ? getAccentUnit(task.content_id) : null;
+    if (!unit) notFound();
+    intro = <p className="text-muted-foreground">Sound of the week. Clear speech matters for IELTS; the American accent is your extra goal.</p>;
+    body = <AccentDrill unit={unit} taskId={task.status === "done" ? null : task.id} estMinutes={task.est_minutes} />;
   } else {
     body = <OtherTask task={task} />;
   }

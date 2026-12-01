@@ -184,7 +184,9 @@ describe("SM-2 scheduler", () => {
 
 describe("IELTS bands", () => {
   it("rounds the overall band the IELTS way", () => {
-    expect(overallBand([6.5, 6.5, 5, 7])).toBe(6.5); // 6.25 → 6.5
+    // Worked examples A, B and C from ielts.org "IELTS scoring in detail" (checked 2026-12-01).
+    expect(overallBand([6.5, 6.5, 5, 7])).toBe(6.5); // A: 6.25 → 6.5
+    expect(overallBand([6.5, 6.5, 5.5, 6])).toBe(6); // C: 6.125 → 6.0
     expect(overallBand([6.5, 6.5, 6, 7])).toBe(6.5); // 6.5
     expect(overallBand([4, 3.5, 4, 4])).toBe(4); // 3.875 → 4
     expect(overallBand([6.5, 7, 7, 7.5])).toBe(7); // 7.0

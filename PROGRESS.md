@@ -34,3 +34,10 @@ Plan, assumptions and questions sent. Building with the brief's defaults.
 - Grammar units: lesson card, 10 auto-marked items (choice, gap, correction), score out of 10, saved to grammar_attempts.
 - A real Claude reply to the writing prompt is kept as a parser fixture and parses fully.
 - E2E: a full vocabulary session; mistakes from a check reach the Mistake Bank and next day's review.
+
+## Phase 5: Input and extras ✅
+- Listening and reading: recommended native sources (open in a new tab, stopwatch starts), or your own; stopwatch or manual minutes; "3 expressions I noticed" added to the deck in one tap; optional 3-sentence summary with optional AI check.
+- Accent drill (when the track is on): how to make the sound, 12 words with browser speech and YouGlish links (pattern verified), minimal pairs, 5 shadowing sentences, record and compare, self-rating 1–5.
+- Library: client phrases by situation (tone labels), 48 scenarios, 24 grammar units (practice outside the plan), 16 accent units, 30 sources, all 12 prompt templates with Copy.
+- IELTS mock log: raw scores to bands with module-specific Reading tables (labeled approximate), Writing/Speaking prefilled from AI-checked bands, overall with the IELTS rounding rule (verified on ielts.org: 6.25→6.5, 3.875→4.0, 6.125→6.0).
+- E2E: listening log, noticed expressions reach the deck, all Library tabs, a saved mock.

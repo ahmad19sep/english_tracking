@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import {
   BookMarked,
   CalendarDays,
+  GraduationCap,
   Library,
   LineChart,
   NotebookText,
@@ -26,6 +27,7 @@ const MORE = [
   { href: "/journal", label: "Journal", icon: NotebookText },
   { href: "/mistakes", label: "Mistake Bank", icon: Repeat2 },
   { href: "/weekly", label: "Weekly review", icon: CalendarDays },
+  { href: "/ielts", label: "IELTS mock log", icon: GraduationCap },
 ];
 
 function isActive(pathname: string, href: string) {
