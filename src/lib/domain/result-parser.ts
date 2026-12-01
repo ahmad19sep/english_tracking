@@ -13,6 +13,8 @@ export type ParsedUpgrade = { from: string; to: string };
 export type ParsedResult = {
   overall: number;
   criteria: Record<string, number>;
+  /** IELTS band per criterion (Task 1 / Task 2 checks only). */
+  bands: Record<string, number>;
   ielts_band: number | null;
   cefr: string | null;
   mistakes: ParsedMistake[];
@@ -77,6 +79,7 @@ const RawResult = z.object({
   v: z.unknown().optional(),
   overall: num,
   criteria: z.record(z.string(), z.unknown()).optional().catch(undefined),
+  bands: z.record(z.string(), z.unknown()).optional().catch(undefined),
   ielts_band: num.optional().catch(undefined),
   cefr: str.optional().catch(undefined),
   mistakes: z.array(z.unknown()).optional().catch(undefined),
@@ -189,6 +192,12 @@ export function parseResult(text: string): ParseOutcome {
       if (n != null) criteria[k.trim().toLowerCase()] = n;
     }
 
+    const bands: Record<string, number> = {};
+    for (const [k, v] of Object.entries(r.bands ?? {})) {
+      const n = Number(typeof v === "string" ? v.replace(",", ".") : v);
+      if (Number.isFinite(n) && n > 0) bands[k.trim().toLowerCase()] = Math.min(9, Math.max(0, Math.round(n * 2) / 2));
+    }
+
     const mistakes: ParsedMistake[] = [];
     for (const m of r.mistakes ?? []) {
       if (!m || typeof m !== "object") continue;
@@ -214,6 +223,7 @@ export function parseResult(text: string): ParseOutcome {
       result: {
         overall,
         criteria,
+        bands,
         ielts_band: band === 0 && overall > 0 ? null : band,
         cefr: cleanText(r.cefr).toUpperCase() || null,
         mistakes,

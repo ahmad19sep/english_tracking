@@ -52,7 +52,7 @@ describe("parseResult: messy real-world replies", () => {
 
   it("6. optional fields missing", () => {
     const r = ok(`===ASCEND RESULT===\n{"overall":5}\n===END RESULT===`);
-    expect(r).toMatchObject({ overall: 5, criteria: {}, ielts_band: null, cefr: null, mistakes: [], upgrades: [], focus_next: null });
+    expect(r).toMatchObject({ overall: 5, criteria: {}, bands: {}, ielts_band: null, cefr: null, mistakes: [], upgrades: [], focus_next: null });
   });
 
   it("7. scores out of range are clamped and rounded to 0.5", () => {
@@ -118,6 +118,16 @@ describe("parseResult: messy real-world replies", () => {
     );
     expect(r.mistakes[0]).toMatchObject({ category: "tense", wrong: "I am working here since 2019" });
     expect(r.upgrades[0]).toEqual({ from: "very important", to: "crucial" });
+  });
+});
+
+describe("parseResult: IELTS bands", () => {
+  it("17. per-criterion bands from Task 1/2 checks", () => {
+    const r = ok(`===ASCEND RESULT===
+{"overall":7,"criteria":{"task":7,"coherence":7,"vocabulary":7,"grammar":7},"bands":{"task":7,"coherence":"6.5","vocabulary":7.3,"grammar":0},"ielts_band":7}
+===END RESULT===`);
+    expect(r.bands).toEqual({ task: 7, coherence: 6.5, vocabulary: 7.5 });
+    expect(r.ielts_band).toBe(7);
   });
 });
 

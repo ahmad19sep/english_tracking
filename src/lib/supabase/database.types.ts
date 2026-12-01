@@ -25,14 +25,14 @@ export type Database = {
           Tables: {
             "checks": {
                   Row: {
-                    "cefr": string | null,"created_at": string,"criteria": NonNullable<Json>,"focus_next": string | null,"id": string,"ielts_band": number | null,"is_first": boolean,"is_sample": boolean,"local_date": string,"notes": string | null,"overall": number,"provider": string,"raw_reply": string | null,"stage": number | null,"submission_id": string,"task_id": string,"track": string,"user_id": string
+                    "cefr": string | null,"created_at": string,"criteria": NonNullable<Json>,"focus_next": string | null,"id": string,"ielts_band": number | null,"ielts_bands": NonNullable<Json>,"is_first": boolean,"is_sample": boolean,"local_date": string,"notes": string | null,"overall": number,"provider": string,"raw_reply": string | null,"stage": number | null,"submission_id": string,"task_id": string,"track": string,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "cefr"?: string | null,"created_at"?: string,"criteria"?: NonNullable<Json>,"focus_next"?: string | null,"id"?: string,"ielts_band"?: number | null,"is_first"?: boolean,"is_sample"?: boolean,"local_date": string,"notes"?: string | null,"overall": number,"provider"?: string,"raw_reply"?: string | null,"stage"?: number | null,"submission_id": string,"task_id": string,"track": string,"user_id"?: string
+                    "cefr"?: string | null,"created_at"?: string,"criteria"?: NonNullable<Json>,"focus_next"?: string | null,"id"?: string,"ielts_band"?: number | null,"ielts_bands"?: NonNullable<Json>,"is_first"?: boolean,"is_sample"?: boolean,"local_date": string,"notes"?: string | null,"overall": number,"provider"?: string,"raw_reply"?: string | null,"stage"?: number | null,"submission_id": string,"task_id": string,"track": string,"user_id"?: string
                   }
                   Update: {
-                    "cefr"?: string | null,"created_at"?: string,"criteria"?: NonNullable<Json>,"focus_next"?: string | null,"id"?: string,"ielts_band"?: number | null,"is_first"?: boolean,"is_sample"?: boolean,"local_date"?: string,"notes"?: string | null,"overall"?: number,"provider"?: string,"raw_reply"?: string | null,"stage"?: number | null,"submission_id"?: string,"task_id"?: string,"track"?: string,"user_id"?: string
+                    "cefr"?: string | null,"created_at"?: string,"criteria"?: NonNullable<Json>,"focus_next"?: string | null,"id"?: string,"ielts_band"?: number | null,"ielts_bands"?: NonNullable<Json>,"is_first"?: boolean,"is_sample"?: boolean,"local_date"?: string,"notes"?: string | null,"overall"?: number,"provider"?: string,"raw_reply"?: string | null,"stage"?: number | null,"submission_id"?: string,"task_id"?: string,"track"?: string,"user_id"?: string
                   }
                   Relationships: [
                     {
@@ -366,6 +366,11 @@ isOneToOne: false
                            },
 "record_check":
 { Args: { "p_cefr": string,"p_criteria": Json,"p_focus_next": string,"p_ielts_band": number,"p_minutes_spent"?: number,"p_mistakes": Json,"p_notes": string,"p_overall": number,"p_provider": string,"p_raw_reply": string,"p_submission_id": string }; Returns: {
+              "check_id": string,"is_first": boolean
+            }[]
+                           },
+"record_check_v2":
+{ Args: { "p_cefr": string,"p_criteria": Json,"p_focus_next": string,"p_ielts_band": number,"p_ielts_bands": Json,"p_minutes_spent"?: number,"p_mistakes": Json,"p_notes": string,"p_overall": number,"p_provider": string,"p_raw_reply": string,"p_submission_id": string }; Returns: {
               "check_id": string,"is_first": boolean
             }[]
                            }

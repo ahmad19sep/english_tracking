@@ -18,3 +18,11 @@ Plan, assumptions and questions sent. Building with the brief's defaults.
 ## Tests
 - 85 unit and content tests (scale, dates and time zones, streak, SM-2, RESULT parser with 16 messy replies, IELTS rounding, stage rule, plan generator, 12 weeks without repeats on real content).
 - Playwright smoke: sign up → onboarding → day 1 baseline → On the go hides focus tasks.
+
+## Phase 3: Output loop ✅
+- 12 checking-prompt templates in `content/prompts/` on one skeleton (strict examiner, fixed 0–10 scale, RESULT block). Task 1/2 templates ask for official IELTS criteria bands; Task 1 includes the chart data as a table so the AI can check numbers.
+- Check loop: Copy and open ChatGPT / Claude / Copy only, prompt preview, `?q=` prefill only under 1,500 encoded characters, clipboard fallback box with Select all.
+- Paste path (RESULT parser → editable confirm screen) and by-hand path (0–10 stepper, optional sub-scores, notes).
+- On save: one atomic RPC stores the check, marks the task done, merges mistakes into the Mistake Bank; upgrades become one-tap deck cards; score shown beside the rolling average; deck phrases found in the text are marked "used in the wild".
+- Writing screen (prompt, word range, timer, try-to-use phrases, ruled editor, live word count, autosave, Recharts chart for Academic Task 1), rewrite screen (first version and feedback), speaking screen (cue card, prep timer and notes, MediaRecorder record/playback/download, live transcript via SpeechRecognition where it exists, dictation or paste, WPM, 4 pronunciation self-checks, voice-mode prompt), client role-play, real-message check.
+- E2E: by-hand writing save in under a minute; paste path on speaking fills the Mistake Bank and adds an upgrade to the deck.
