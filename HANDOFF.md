@@ -35,43 +35,30 @@ All 7 build phases of the original brief are done, committed and deployed (see `
 - Cross-device magic links: the default PKCE link only works in the browser that asked for it. The README explains how to switch the email template to `token_hash` (the callback route already supports both).
 - Performance: unused JS in a shared chunk, render-blocking CSS (Lighthouse performance is fine but not perfect).
 
-## 3. NEW PRIORITY from the learner: all learning material inside the app
+## 3. The in-app learning library (done) and the UI upgrade (in progress)
 
-> "I want a real app where phrases, words, sentences, articles, all the things I need for learning English, are present in the app."
+The learner asked for "a real app where phrases, words, sentences, articles, all the things I need" live inside the app, then for much more vocabulary, then for a far more attractive UI. Status:
 
-### What is already inside the app (typed JSON under `content/packs/core/`)
-| Content | Count | Where it shows today |
+| Area | Where | Content |
 |---|---|---|
-| Vocabulary (phrase, simple meaning, American IPA, 3–5 collocations, 2 examples, cloze sentence, register, common mistake, tags, stage) | 900 | Daily vocabulary, Deck, and the complete searchable `/words` browser |
-| Client phrases (15 situations, tone, example) | 200 | Library → Client phrases, the `/words` browser, and one a day on Today |
-| Client scenarios | 48 | Library → Scenarios; Tuesday role-play |
-| Writing prompts (5 types × 4 stages, charts for Task 1) | 320 | Daily writing task |
-| Speaking prompts (Part 1/2/3, retell, mock × 4 stages) | 240 | Daily speaking task |
-| Grammar units (rule, 3 examples, typical error, 10 auto-marked items) | 24 | Library → Grammar; weekly unit |
-| Accent units (how-to, 12 words, 6 minimal pairs, 5 shadowing sentences) | 16 | Library → Accent guide; accent drill |
-| Tips | 60 | Weekly review focus |
-| Recommended sources (external links) | 30 | Listening/Reading tasks: **these open outside the app** |
+| Words & phrases | `/words`, `/words/[id]` | 2,620 vocabulary items (core words with families, collocations, phrasal verbs, idioms, IELTS topic words) + 200 client phrases |
+| Reading | `/read`, and the daily reading task | 96 original articles (24 per stage) |
+| Listening | `/listen`, and the daily listening task | 64 dialogues and talks, spoken by the device's en-US voices (clearly labeled as synthetic) |
+| Sentence bank | `/sentences` | 312 patterns in 24 functions, with unscramble, gap and transform drills |
+| Model answers | Library → Model answers | 20 C2 answers with notes |
+| Also inside | Library | 24 grammar units, 16 accent units, 48 client scenarios, 320 writing and 240 speaking prompts, 30 outside sources, 60 tips |
 
-### Learning-library roadmap
-The Dictionary is complete. Build the remaining items in order. Each content-heavy feature needs a Zod schema in `src/content/schemas.ts`, JSON packs under `content/packs/core/`, an entry in `src/content/packs.ts`, a validator mapping in `scripts/check-content.ts`, and content tests in `src/content/content.test.ts`.
+- Schemas: `ReadingArticle`, `ListeningItem`, `SentencePattern`, `ModelAnswer` and the extended `VocabItem` (`kind`, `cefr`, `family`, `synonyms`, `opposites`) in `src/content/schemas.ts`. Register packs in `src/content/packs.ts`.
+- Components: `src/components/library/` (reader, listening-player, quiz, sentence-drills, glossary-term, library-list). Pure helpers: `src/lib/domain/library.ts`, `src/lib/domain/word-catalog.ts`.
+- Plan: in-app reading on Mon/Wed/Fri and in-app listening on Tue/Thu/Sat (`IN_APP_READING_DAYS`, `IN_APP_LISTENING_DAYS`, `pickUnread` in `src/lib/domain/plan.ts`); real sources on other days. Library practice outside the plan is saved as a done bonus task so its minutes count.
+- Content workflow that worked well: one writer agent per file with a strict brief and the validator, then one independent reviewer agent per file (facts, English, answers, glossary links).
+- **Cloud database:** migrations `20261201000200_explicit_grants.sql` and `20261202000000_input_quiz.sql` must be run in the Supabase SQL Editor. The git-ignored `ascend-update.sql` bundles both and is safe to run twice. Until then, sign-in fails ("Could not load your profile") and saving a reading or listening session fails.
+- **UI v2:** read `DESIGN.md` before touching any screen. Today is the reference implementation. `tests/e2e/screens.spec.ts` takes screenshots of every screen (`SCREENS_DIR`, `SCREENS_ONLY`, `SCREENS_SCHEMES`, `SCREENS_SIZES`), and `A11Y_MATCH` limits the axe scan to matching URLs.
+- If the dev server serves stale CSS after editing `globals.css`, restart `npm run dev`.
 
-1. ✅ **Words & Phrases browser ("Dictionary")** at `/words`. Completed 2026-12-01: searchable and paginated access to all 900 vocabulary items and 200 client phrases; category, stage, topic, and register filters; full detail pages; `en-US` browser speech; YouGlish; and idempotent **Learn now** creation of `vocab_cards` + `vocab_state`. It is linked from Library, Deck, and the desktop sidebar and covered by unit, E2E, and accessibility tests.
-2. **In-app Reading library** (replaces the external link as the default reading task).
-   - Schema `ReadingArticle`: `{ id, stage, topic, title, dek, body: string[] (paragraphs), wordCount, glossary: [{ phrase, meaning, vocabId? }], questions: [{ q, options[4], answer, explanation }] (5), discussion: string[3], usefulPhrases: string[5] }`.
-   - Content: **at least 60 original articles** (15 per stage; stage 1 ≈ 500 words → stage 4 ≈ 1,200), adult topics (technology, work, client life, society, science, health, culture), American English, written for native-level readers (the brief requires native-level input). Glossary phrases should reuse vocabulary ids where possible.
-   - Reader screen: comfortable serif reading view, tap a glossary phrase to see its meaning and "Learn now", a reading timer, 5 auto-marked comprehension questions (score out of 5), "3 expressions I noticed" (already exists in `InputTask`), an optional summary AI check (the `summary_check` template exists). Saving writes `input_logs` (+ `source_id = article id`) and marks the reading task done.
-   - Plan generator (`src/lib/domain/plan.ts`): the reading task gets `content_id` = next unused article for the learner's stage (`pickNext`, the same no-repeat rule as prompts). Keep the external sources as an optional "Read something else" choice.
-3. **In-app Listening** (honest limitation: there is no recorded human audio and no paid TTS. Use the browser's `speechSynthesis` with `en-US` voices).
-   - Schema `ListeningItem`: dialogues (client calls, meetings, everyday) and monologues (short talks), `{ id, stage, kind: 'dialogue'|'talk', title, lines: [{ speaker, text }], glossary, questions (5), dictation: string[3] }`.
-   - At least 40 items. Player: speed 0.8×/1×/1.2×, transcript hidden until revealed, line-by-line replay, a dictation exercise (type what you hear, auto-marked with `normalizeAnswer` from `src/lib/domain/answers.ts`), comprehension questions.
-   - Keep the real podcasts (external) as the recommended native audio, and say clearly in the UI that in-app voices are synthetic.
-4. **Sentence bank / Useful language.**
-   - Schema `SentencePattern`: `{ id, function: 'opinion'|'agree'|'disagree'|'contrast'|'cause'|'result'|'example'|'hedging'|'emphasis'|'describe-data'|'process'|'compare'|'concede'|'conclude'|'email-open'|'email-request'|'email-close'|'call-phrases'..., pattern, examples: string[3], register, stage, note }`.
-   - At least 300 patterns. A screen grouped by function, plus 3 drill types (auto-marked, no AI): **unscramble** (drag or tap the words into order), **gap fill**, and **transform** (rewrite to a more formal or more precise form, with listed accepted answers).
-5. **Model answers.** For each writing type × stage (5 × 4 = 20), one original C2 model answer with short margin notes on why it works (structure, linking, collocations). Show it after a check, and in the Library.
-6. Then add the new tracks' screens to the Library tabs and the bottom navigation where it makes sense (Words could replace or join Deck).
+Ideas not built yet: recorded human audio for listening (needs real recordings), example audio per word, more articles per stage, a model answer for every prompt, and RLS hardening of parent-row references (see section 2).
 
-**Content quality rules** (from the brief; also in `content/README.md`): original only (never copied from real IELTS papers or books), American spelling and usage (`scripts/check-content.ts` flags British spelling and curly quotes), natural and correct, adult topics, simple English in instructions, no placeholders. Validate every file before committing.
+**Content quality rules** (also in `content/README.md`): original only (never copied from real IELTS papers, books or dictionaries), American spelling and usage (`scripts/check-content.ts` flags British spelling and curly quotes), natural and correct, adult topics, simple English in instructions, no invented statistics presented as facts, no placeholders. Validate every file before committing.
 
 ## 4. How to work in this repo
 

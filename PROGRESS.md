@@ -61,7 +61,16 @@ Plan, assumptions and questions sent. Building with the brief's defaults.
 - README with local setup, env vars, database, deploy, tests, content packs, renaming.
 - Deployed to Vercel with a Supabase cloud project. The authenticated live smoke test still needs the cloud grants and Auth URL settings described in `HANDOFF.md`.
 
-## Phase 8: In-app learning library ⏳
-- Words & Phrases browser: all 900 vocabulary items and 200 client phrases are searchable at `/words`, with category, stage, topic, and register filters; complete detail pages; American browser pronunciation; YouGlish links; and idempotent **Learn now** insertion into the SRS deck.
-- Added direct entry points from Library, Deck, and the desktop sidebar, plus unit, end-to-end, and light/dark accessibility coverage.
-- Next: the in-app Reading library (original articles, glossary, comprehension, timer, and task integration).
+## Phase 8: In-app learning library ✅
+- **Words & Phrases** (`/words`): 2,620 vocabulary items (1,020 core words with word families, synonyms and opposites; collocations; phrasal verbs; idioms; 300 IELTS topic words) plus 200 client phrases. Word of the day, lists with learned counts, CEFR levels, search and filters, full entry pages, American speech, YouGlish, **Learn now**.
+- **Reading** (`/read`): 96 original articles (24 per stage). Reader with timer, tap-to-learn glossary, 5-question quiz, discussion prompts, noticed expressions, optional summary check.
+- **Listening** (`/listen`): 64 dialogues and talks (16 per stage) spoken by the device's en-US voices; speed control, hidden transcript, line replay, quiz, dictation.
+- **Sentence bank** (`/sentences`): 312 patterns in 24 functions, each with unscramble, gap and transform drills.
+- **Model answers**: 20 C2 answers (5 writing types × 4 stages) with notes; linked from writing tasks after the first check.
+- Plan: in-app reading Mon/Wed/Fri and listening Tue/Thu/Sat, never repeated; Library practice is logged as a bonus task so its minutes count.
+- Every content file was written by one agent and reviewed by another (facts, English, answers, glossary links).
+
+## Phase 9: UI v2 ⏳
+- Foundation: elevation and ambient light tokens, hero ink panel, tinted cards, icon tiles, floating tab bar, grouped sidebar, page transitions, loading skeleton, `DESIGN.md`.
+- Today redesigned (hero with day, ring, week strip, streak; "Up next" task cards).
+- In progress: landing, auth and onboarding; task screens and the check loop; library, words and deck; reading, listening and sentences; progress and records; settings.
