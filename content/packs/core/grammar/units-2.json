@@ -1,0 +1,1513 @@
+[
+  {
+    "id": "gu-confused-words",
+    "order": 13,
+    "title": "Commonly confused words",
+    "categories": [
+      "word_choice",
+      "spelling"
+    ],
+    "rule": "'Than' is for comparisons; 'then' is about time or order. 'Affect' is usually a verb and 'effect' is usually a noun: 'X affects Y' but 'X has an effect on Y'. 'Lose' is a verb (lose a client), while 'loose' means not tight. 'Its' shows possession and 'it's' means 'it is' or 'it has'; in the same way, 'whose' shows possession and 'who's' means 'who is' or 'who has'. Also check 'principle/principal', 'complement/compliment' and 'economic/economical', because a spell checker will not catch these mistakes.",
+    "examples": [
+      "The new process is faster than the old one, and it's cheaper too.",
+      "Rising interest rates affect small businesses more than large ones.",
+      "If we lose this client, the effect on our revenue will be serious."
+    ],
+    "typicalError": {
+      "wrong": "The new policy will effect thousands of workers.",
+      "right": "The new policy will affect thousands of workers.",
+      "why": "'Affect' is the verb; 'effect' is usually a noun."
+    },
+    "items": [
+      {
+        "id": "gu-confused-words-01",
+        "kind": "mc",
+        "prompt": "Our costs this year are higher ____ last year.",
+        "options": [
+          "than",
+          "then",
+          "that"
+        ],
+        "answer": "than",
+        "explanation": "Use 'than' for comparisons."
+      },
+      {
+        "id": "gu-confused-words-02",
+        "kind": "mc",
+        "prompt": "The company changed ____ logo after the merger.",
+        "options": [
+          "its",
+          "it's",
+          "its'"
+        ],
+        "answer": "its",
+        "explanation": "'Its' shows possession; 'it's' means 'it is' or 'it has'."
+      },
+      {
+        "id": "gu-confused-words-03",
+        "kind": "mc",
+        "prompt": "Long working hours can have a negative ____ on health.",
+        "options": [
+          "effect",
+          "affect",
+          "affection"
+        ],
+        "answer": "effect",
+        "explanation": "After 'a negative', you need the noun 'effect'."
+      },
+      {
+        "id": "gu-confused-words-04",
+        "kind": "mc",
+        "prompt": "The main ____ behind our pricing is fairness.",
+        "options": [
+          "principle",
+          "principal",
+          "principals"
+        ],
+        "answer": "principle",
+        "explanation": "A 'principle' is a basic idea or rule; a 'principal' is a person or a sum of money."
+      },
+      {
+        "id": "gu-confused-words-05",
+        "kind": "gap",
+        "prompt": "We cannot afford to ____ another major client this year. (lose / loose)",
+        "answer": "lose",
+        "explanation": "'Lose' is the verb; 'loose' is an adjective meaning not tight."
+      },
+      {
+        "id": "gu-confused-words-06",
+        "kind": "gap",
+        "prompt": "____ responsible for updating the client database? (who's / whose)",
+        "answer": "Who's",
+        "accept": [
+          "Who is"
+        ],
+        "explanation": "'Who's' is short for 'who is'; 'whose' shows possession."
+      },
+      {
+        "id": "gu-confused-words-07",
+        "kind": "gap",
+        "prompt": "The new tool is a useful ____ to our existing software. (complement / compliment)",
+        "answer": "complement",
+        "explanation": "A 'complement' completes or improves something; a 'compliment' is praise."
+      },
+      {
+        "id": "gu-confused-words-08",
+        "kind": "correct",
+        "prompt": "We review the data first and than send the summary to the client.",
+        "answer": "We review the data first and then send the summary to the client.",
+        "explanation": "Use 'then' for order in time; 'than' is only for comparisons."
+      },
+      {
+        "id": "gu-confused-words-09",
+        "kind": "correct",
+        "prompt": "It's too early to tell whether the new policy has had any affect.",
+        "answer": "It's too early to tell whether the new policy has had any effect.",
+        "explanation": "After 'any', you need the noun 'effect'."
+      },
+      {
+        "id": "gu-confused-words-10",
+        "kind": "correct",
+        "prompt": "Buying in bulk is more economic for small restaurants.",
+        "answer": "Buying in bulk is more economical for small restaurants.",
+        "explanation": "'Economical' means saving money; 'economic' means related to the economy."
+      }
+    ]
+  },
+  {
+    "id": "gu-word-formation",
+    "order": 14,
+    "title": "Word formation: using the right form of a word",
+    "categories": [
+      "word_form"
+    ],
+    "rule": "Many errors come from choosing the right word but the wrong form, such as a noun where you need an adjective. Check the job of the word in the sentence: before a noun use an adjective, to describe a verb or adjective use an adverb, and after an article use a noun. Learn word families together: 'success, succeed, successful, successfully'. Learn the correct negative prefix for each word: 'unreliable', 'inefficient', 'irrelevant', 'dissatisfied'.",
+    "examples": [
+      "The new system is more reliable and much easier to maintain.",
+      "Many employees felt dissatisfied with the lack of career development.",
+      "The project was successfully completed despite a tight budget."
+    ],
+    "typicalError": {
+      "wrong": "Our team works very efficient under pressure.",
+      "right": "Our team works very efficiently under pressure.",
+      "why": "An adverb (efficiently), not an adjective, describes how someone does something."
+    },
+    "items": [
+      {
+        "id": "gu-word-formation-01",
+        "kind": "mc",
+        "prompt": "The meeting was very ____, so we finished early.",
+        "options": [
+          "productive",
+          "production",
+          "productively",
+          "produce"
+        ],
+        "answer": "productive",
+        "explanation": "After 'was very', you need an adjective."
+      },
+      {
+        "id": "gu-word-formation-02",
+        "kind": "mc",
+        "prompt": "Her ____ to detail impressed the client.",
+        "options": [
+          "attention",
+          "attentive",
+          "attend",
+          "attentively"
+        ],
+        "answer": "attention",
+        "explanation": "After 'her', you need a noun: 'attention to detail'."
+      },
+      {
+        "id": "gu-word-formation-03",
+        "kind": "mc",
+        "prompt": "Some of the data in the report was ____ to our question.",
+        "options": [
+          "irrelevant",
+          "unrelevant",
+          "inrelevant",
+          "disrelevant"
+        ],
+        "answer": "irrelevant",
+        "explanation": "Words starting with 'r' often take the prefix 'ir-': 'irrelevant'."
+      },
+      {
+        "id": "gu-word-formation-04",
+        "kind": "mc",
+        "prompt": "Prices rose ____ after the new tax was introduced.",
+        "options": [
+          "considerably",
+          "considerable",
+          "consideration",
+          "considerate"
+        ],
+        "answer": "considerably",
+        "explanation": "An adverb describes the verb 'rose'."
+      },
+      {
+        "id": "gu-word-formation-05",
+        "kind": "gap",
+        "prompt": "The new rules are designed to make the process more ____ (transparency).",
+        "answer": "transparent",
+        "explanation": "After 'make the process more', you need an adjective."
+      },
+      {
+        "id": "gu-word-formation-06",
+        "kind": "gap",
+        "prompt": "Many workers are ____ (satisfy) with their pay, so staff turnover is high.",
+        "answer": "dissatisfied",
+        "accept": [
+          "unsatisfied"
+        ],
+        "explanation": "The meaning is negative (turnover is high), so you need 'dissatisfied'."
+      },
+      {
+        "id": "gu-word-formation-07",
+        "kind": "gap",
+        "prompt": "The project was ____ (success) completed ahead of schedule.",
+        "answer": "successfully",
+        "explanation": "An adverb describes the verb 'completed'."
+      },
+      {
+        "id": "gu-word-formation-08",
+        "kind": "correct",
+        "prompt": "The difference between the two groups was statistic significant.",
+        "answer": "The difference between the two groups was statistically significant.",
+        "explanation": "An adverb ('statistically') describes the adjective 'significant'."
+      },
+      {
+        "id": "gu-word-formation-09",
+        "kind": "correct",
+        "prompt": "The government should take responsible for protecting the environment.",
+        "answer": "The government should take responsibility for protecting the environment.",
+        "explanation": "'Take' needs a noun here: 'take responsibility for'."
+      },
+      {
+        "id": "gu-word-formation-10",
+        "kind": "correct",
+        "prompt": "Many young people lack the confident to speak in public.",
+        "answer": "Many young people lack the confidence to speak in public.",
+        "explanation": "After 'lack the', you need the noun 'confidence'."
+      }
+    ]
+  },
+  {
+    "id": "gu-collocations",
+    "order": 15,
+    "title": "Collocations: words that go together",
+    "categories": [
+      "collocation"
+    ],
+    "rule": "A collocation is a group of words that native speakers naturally use together. A sentence can be grammatically correct but still sound wrong because of a bad collocation: we 'make a decision', not 'do a decision'. Learn verbs with their nouns, like 'raise a concern', 'meet a deadline' and 'conduct research'. Learn adjectives with their nouns, like 'heavy traffic', 'low prices' and 'strong evidence'. When you look up a new word, note the words that usually go with it.",
+    "examples": [
+      "We need to make a decision by the end of the week.",
+      "The researchers conducted a survey of 1,200 adults.",
+      "There is strong evidence that regular exercise improves memory."
+    ],
+    "typicalError": {
+      "wrong": "We did a big mistake in the budget.",
+      "right": "We made a big mistake in the budget.",
+      "why": "We 'make' mistakes; we do not 'do' them."
+    },
+    "items": [
+      {
+        "id": "gu-collocations-01",
+        "kind": "mc",
+        "prompt": "We worked late to ____ the deadline.",
+        "options": [
+          "meet",
+          "do",
+          "catch",
+          "arrive"
+        ],
+        "answer": "meet",
+        "explanation": "The natural collocation is 'meet a deadline'."
+      },
+      {
+        "id": "gu-collocations-02",
+        "kind": "mc",
+        "prompt": "Several employees ____ concerns about the new policy.",
+        "options": [
+          "raised",
+          "rose",
+          "made up",
+          "lifted"
+        ],
+        "answer": "raised",
+        "explanation": "We 'raise' a concern; 'rose' has no object."
+      },
+      {
+        "id": "gu-collocations-03",
+        "kind": "mc",
+        "prompt": "The city has ____ traffic during rush hour.",
+        "options": [
+          "heavy",
+          "strong",
+          "big",
+          "thick"
+        ],
+        "answer": "heavy",
+        "explanation": "The natural collocation is 'heavy traffic'."
+      },
+      {
+        "id": "gu-collocations-04",
+        "kind": "mc",
+        "prompt": "The study provides ____ evidence that sleep affects learning.",
+        "options": [
+          "strong",
+          "heavy",
+          "high",
+          "deep"
+        ],
+        "answer": "strong",
+        "explanation": "The natural collocation is 'strong evidence'."
+      },
+      {
+        "id": "gu-collocations-05",
+        "kind": "gap",
+        "prompt": "We need to ____ a decision before the end of the week.",
+        "answer": "make",
+        "accept": [
+          "reach"
+        ],
+        "explanation": "In American English, we 'make' or 'reach' a decision."
+      },
+      {
+        "id": "gu-collocations-06",
+        "kind": "gap",
+        "prompt": "The new law will come into ____ next January.",
+        "answer": "effect",
+        "accept": [
+          "force"
+        ],
+        "explanation": "A law 'comes into effect' or 'comes into force'."
+      },
+      {
+        "id": "gu-collocations-07",
+        "kind": "gap",
+        "prompt": "Please ____ attention to the safety instructions.",
+        "answer": "pay",
+        "explanation": "The fixed collocation is 'pay attention to'."
+      },
+      {
+        "id": "gu-collocations-08",
+        "kind": "correct",
+        "prompt": "Our competitors have an advantage over us because their prices are cheaper.",
+        "answer": "Our competitors have an advantage over us because their prices are lower.",
+        "accept": [
+          "Our competitors have an advantage over us because their products are cheaper."
+        ],
+        "explanation": "Prices are 'high' or 'low'; products are 'cheap' or 'expensive'."
+      },
+      {
+        "id": "gu-collocations-09",
+        "kind": "correct",
+        "prompt": "The government should take measurements to reduce air pollution.",
+        "answer": "The government should take measures to reduce air pollution.",
+        "explanation": "The collocation is 'take measures' (actions); 'measurements' are sizes or amounts."
+      },
+      {
+        "id": "gu-collocations-10",
+        "kind": "correct",
+        "prompt": "Online learning has gained a lot of popularity in the latest years.",
+        "answer": "Online learning has gained a lot of popularity in recent years.",
+        "explanation": "The natural phrase is 'in recent years', not 'in the latest years'."
+      }
+    ]
+  },
+  {
+    "id": "gu-parallel-structure",
+    "order": 16,
+    "title": "Parallel structure in lists and pairs",
+    "categories": [
+      "sentence_structure"
+    ],
+    "rule": "Items joined by 'and', 'or' or 'but', or listed in a series, should have the same grammatical form. If the first item is an -ing form, the others should be -ing forms too; if it is a noun, use nouns. Paired structures like 'not only ... but also', 'both ... and', 'either ... or' and 'neither ... nor' must be followed by the same type of word or phrase. In comparisons, compare like with like: 'Salaries in the public sector are lower than those in the private sector.'",
+    "examples": [
+      "The job involves writing reports, meeting clients and managing a small team.",
+      "The new policy is both affordable and easy to implement.",
+      "Salaries in the public sector are lower than those in the private sector."
+    ],
+    "typicalError": {
+      "wrong": "Our goals are to reduce costs, improving quality and faster delivery.",
+      "right": "Our goals are to reduce costs, improve quality and speed up delivery.",
+      "why": "All items in a list should have the same form, here 'to' + verb."
+    },
+    "items": [
+      {
+        "id": "gu-parallel-structure-01",
+        "kind": "mc",
+        "prompt": "She enjoys designing websites, writing code and ____ new tools.",
+        "options": [
+          "testing",
+          "to test",
+          "test",
+          "tests"
+        ],
+        "answer": "testing",
+        "explanation": "The other items are -ing forms, so the last one must be too."
+      },
+      {
+        "id": "gu-parallel-structure-02",
+        "kind": "mc",
+        "prompt": "The course is not only practical but also ____.",
+        "options": [
+          "affordable",
+          "it is affordable",
+          "affordably",
+          "affords"
+        ],
+        "answer": "affordable",
+        "explanation": "'Not only' is followed by an adjective, so 'but also' needs an adjective too."
+      },
+      {
+        "id": "gu-parallel-structure-03",
+        "kind": "mc",
+        "prompt": "You can either call the office or ____ an email.",
+        "options": [
+          "send",
+          "sending",
+          "you send",
+          "to send"
+        ],
+        "answer": "send",
+        "explanation": "'Either call' is followed by a base verb, so 'or' needs a base verb too."
+      },
+      {
+        "id": "gu-parallel-structure-04",
+        "kind": "mc",
+        "prompt": "The population of Tokyo is larger than ____ of New York.",
+        "options": [
+          "that",
+          "this",
+          "those",
+          "it"
+        ],
+        "answer": "that",
+        "explanation": "Compare population with population; 'that' replaces the singular noun 'population'."
+      },
+      {
+        "id": "gu-parallel-structure-05",
+        "kind": "gap",
+        "prompt": "The new manager is friendly, patient and ____ (organize).",
+        "answer": "organized",
+        "accept": [
+          "well organized",
+          "well-organized"
+        ],
+        "explanation": "The list is made of adjectives, so use the adjective 'organized'."
+      },
+      {
+        "id": "gu-parallel-structure-06",
+        "kind": "gap",
+        "prompt": "Neither the client ____ the supplier was happy with the delay.",
+        "answer": "nor",
+        "explanation": "'Neither' always pairs with 'nor'."
+      },
+      {
+        "id": "gu-parallel-structure-07",
+        "kind": "gap",
+        "prompt": "The report explains why the project failed and ____ (how / we / can) avoid similar problems.",
+        "answer": "how we can",
+        "explanation": "'Why the project failed' is a clause, so the second item must be a clause with the same order."
+      },
+      {
+        "id": "gu-parallel-structure-08",
+        "kind": "correct",
+        "prompt": "The program helps students improve their writing, build confidence and preparing for exams.",
+        "answer": "The program helps students improve their writing, build confidence and prepare for exams.",
+        "accept": [
+          "The program helps students improve their writing, build confidence, and prepare for exams."
+        ],
+        "explanation": "The other items are base verbs, so use 'prepare', not 'preparing'."
+      },
+      {
+        "id": "gu-parallel-structure-09",
+        "kind": "correct",
+        "prompt": "The candidate was praised for her creativity, her leadership and being reliable.",
+        "answer": "The candidate was praised for her creativity, her leadership and her reliability.",
+        "accept": [
+          "The candidate was praised for her creativity, her leadership, and her reliability.",
+          "The candidate was praised for her creativity, leadership and reliability.",
+          "The candidate was praised for her creativity, leadership, and reliability."
+        ],
+        "explanation": "The first two items are nouns, so the third must be a noun too: 'her reliability'."
+      },
+      {
+        "id": "gu-parallel-structure-10",
+        "kind": "correct",
+        "prompt": "The salaries of nurses are lower than doctors in most countries.",
+        "answer": "The salaries of nurses are lower than those of doctors in most countries.",
+        "accept": [
+          "The salaries of nurses are lower than the salaries of doctors in most countries.",
+          "Nurses' salaries are lower than doctors' in most countries."
+        ],
+        "explanation": "Compare salaries with salaries, not salaries with doctors."
+      }
+    ]
+  },
+  {
+    "id": "gu-agreement",
+    "order": 17,
+    "title": "Subject-verb agreement in long sentences",
+    "categories": [
+      "agreement"
+    ],
+    "rule": "The verb agrees with the main noun of the subject, not with the noun closest to it: 'The quality of the products is high.' Phrases like 'along with', 'as well as' and 'together with' do not make a singular subject plural. 'Each', 'every', 'either', 'neither' and 'one of the ...' take a singular verb. In American English, collective nouns like 'team', 'staff' and 'government' usually take a singular verb. With 'there is/are', the verb agrees with the noun that comes after it.",
+    "examples": [
+      "The number of students who study abroad has risen sharply.",
+      "One of the main reasons for the delay was a shortage of parts.",
+      "The CEO, together with two senior managers, is visiting the client next week."
+    ],
+    "typicalError": {
+      "wrong": "The impact of these new technologies are hard to predict.",
+      "right": "The impact of these new technologies is hard to predict.",
+      "why": "The main noun is 'impact', which is singular."
+    },
+    "items": [
+      {
+        "id": "gu-agreement-01",
+        "kind": "mc",
+        "prompt": "The list of requirements ____ longer than we expected.",
+        "options": [
+          "was",
+          "were",
+          "have been",
+          "are"
+        ],
+        "answer": "was",
+        "explanation": "The main noun is 'list', which is singular."
+      },
+      {
+        "id": "gu-agreement-02",
+        "kind": "mc",
+        "prompt": "Each of the proposals ____ strengths and weaknesses.",
+        "options": [
+          "has",
+          "have",
+          "are having",
+          "having"
+        ],
+        "answer": "has",
+        "explanation": "'Each of' takes a singular verb."
+      },
+      {
+        "id": "gu-agreement-03",
+        "kind": "mc",
+        "prompt": "A number of clients ____ asked for a discount.",
+        "options": [
+          "have",
+          "has",
+          "is",
+          "was"
+        ],
+        "answer": "have",
+        "explanation": "'A number of' means 'several', so it takes a plural verb."
+      },
+      {
+        "id": "gu-agreement-04",
+        "kind": "mc",
+        "prompt": "The manager, as well as her assistants, ____ attending the conference.",
+        "options": [
+          "is",
+          "are",
+          "were",
+          "have"
+        ],
+        "answer": "is",
+        "explanation": "'As well as her assistants' is extra information; the subject is 'the manager'."
+      },
+      {
+        "id": "gu-agreement-05",
+        "kind": "gap",
+        "prompt": "There ____ (be) several problems with the current system.",
+        "answer": "are",
+        "accept": [
+          "were",
+          "have been"
+        ],
+        "explanation": "After 'there', the verb agrees with 'several problems', which is plural."
+      },
+      {
+        "id": "gu-agreement-06",
+        "kind": "gap",
+        "prompt": "The team now ____ (have) a short meeting every Monday morning.",
+        "answer": "has",
+        "explanation": "In American English, 'team' usually takes a singular verb."
+      },
+      {
+        "id": "gu-agreement-07",
+        "kind": "gap",
+        "prompt": "Neither the manager nor the employees ____ (be) aware of the change.",
+        "answer": "were",
+        "accept": [
+          "are",
+          "have been"
+        ],
+        "explanation": "With 'neither ... nor', the verb agrees with the nearer noun, 'employees'."
+      },
+      {
+        "id": "gu-agreement-08",
+        "kind": "correct",
+        "prompt": "The results of the survey shows that most customers are satisfied.",
+        "answer": "The results of the survey show that most customers are satisfied.",
+        "explanation": "The main noun is 'results', which is plural."
+      },
+      {
+        "id": "gu-agreement-09",
+        "kind": "correct",
+        "prompt": "One of the biggest challenges for small businesses are finding skilled workers.",
+        "answer": "One of the biggest challenges for small businesses is finding skilled workers.",
+        "explanation": "The subject is 'one', which is singular."
+      },
+      {
+        "id": "gu-agreement-10",
+        "kind": "correct",
+        "prompt": "The rise in housing prices, combined with low wage growth, have made it hard for young people to buy homes.",
+        "answer": "The rise in housing prices, combined with low wage growth, has made it hard for young people to buy homes.",
+        "explanation": "The subject is 'the rise'; 'combined with ...' does not make it plural."
+      }
+    ]
+  },
+  {
+    "id": "gu-reported-speech",
+    "order": 18,
+    "title": "Reported speech",
+    "categories": [
+      "tense"
+    ],
+    "rule": "When the reporting verb is in the past, like 'said' or 'told', the tense usually moves one step back: 'is' becomes 'was' and 'will' becomes 'would'. You can keep the original tense if the fact is still true now. 'Tell' needs a person as its object ('She told me'), but 'say' does not ('She said that'). Reported questions use normal statement word order and no question mark. Reporting verbs have fixed patterns: 'suggest doing', 'deny doing', 'refuse to do', 'agree to do'.",
+    "examples": [
+      "The client said that the budget would be approved by Friday.",
+      "She told us she had already sent the invoice.",
+      "The manager suggested postponing the launch until the summer."
+    ],
+    "typicalError": {
+      "wrong": "He said me that the report was ready.",
+      "right": "He told me that the report was ready.",
+      "why": "'Say' does not take a person as its object; use 'tell' + person."
+    },
+    "items": [
+      {
+        "id": "gu-reported-speech-01",
+        "kind": "mc",
+        "prompt": "She ____ us that the meeting had been canceled.",
+        "options": [
+          "told",
+          "said",
+          "spoke",
+          "talked"
+        ],
+        "answer": "told",
+        "explanation": "'Tell' is followed by a person ('us'); 'say' is not."
+      },
+      {
+        "id": "gu-reported-speech-02",
+        "kind": "mc",
+        "prompt": "He asked me where ____.",
+        "options": [
+          "the files were",
+          "were the files",
+          "are the files",
+          "the files are they"
+        ],
+        "answer": "the files were",
+        "explanation": "Reported questions use statement word order: subject before verb."
+      },
+      {
+        "id": "gu-reported-speech-03",
+        "kind": "mc",
+        "prompt": "The consultant recommended ____ the contract before signing it.",
+        "options": [
+          "reviewing",
+          "to review",
+          "us review",
+          "review"
+        ],
+        "answer": "reviewing",
+        "explanation": "'Recommend' is followed by the -ing form (or 'that' + clause)."
+      },
+      {
+        "id": "gu-reported-speech-04",
+        "kind": "mc",
+        "prompt": "The supplier denied ____ the wrong parts.",
+        "options": [
+          "sending",
+          "to send",
+          "that sent",
+          "send"
+        ],
+        "answer": "sending",
+        "explanation": "'Deny' is followed by the -ing form."
+      },
+      {
+        "id": "gu-reported-speech-05",
+        "kind": "gap",
+        "prompt": "\"I will call you tomorrow.\" She said she ____ call me the next day.",
+        "answer": "would",
+        "accept": [
+          "'d"
+        ],
+        "explanation": "In reported speech after 'said', 'will' usually becomes 'would'."
+      },
+      {
+        "id": "gu-reported-speech-06",
+        "kind": "gap",
+        "prompt": "\"We are reviewing the proposal.\" In March, they told us they ____ (review) the proposal.",
+        "answer": "were reviewing",
+        "explanation": "The present continuous moves back to the past continuous."
+      },
+      {
+        "id": "gu-reported-speech-07",
+        "kind": "gap",
+        "prompt": "\"Have you finished the report?\" My manager asked me ____ (if / I / finish) the report.",
+        "answer": "if I had finished",
+        "accept": [
+          "whether I had finished",
+          "if I'd finished",
+          "whether I'd finished"
+        ],
+        "explanation": "A reported yes/no question uses 'if' or 'whether', and the present perfect moves back to the past perfect."
+      },
+      {
+        "id": "gu-reported-speech-08",
+        "kind": "correct",
+        "prompt": "The client asked when would the project be finished.",
+        "answer": "The client asked when the project would be finished.",
+        "explanation": "Reported questions use statement word order: subject before verb."
+      },
+      {
+        "id": "gu-reported-speech-09",
+        "kind": "correct",
+        "prompt": "She suggested us to meet on Thursday instead.",
+        "answer": "She suggested that we meet on Thursday instead.",
+        "accept": [
+          "She suggested we meet on Thursday instead.",
+          "She suggested that we should meet on Thursday instead.",
+          "She suggested meeting on Thursday instead."
+        ],
+        "explanation": "'Suggest' is not followed by object + 'to'; use 'that' + clause or the -ing form."
+      },
+      {
+        "id": "gu-reported-speech-10",
+        "kind": "correct",
+        "prompt": "The CEO refused answering questions about the merger.",
+        "answer": "The CEO refused to answer questions about the merger.",
+        "explanation": "'Refuse' is followed by 'to' + verb."
+      }
+    ]
+  },
+  {
+    "id": "gu-register",
+    "order": 19,
+    "title": "Formal and informal register",
+    "categories": [
+      "register"
+    ],
+    "rule": "Match your language to the reader and the situation. In essays and formal emails, avoid contractions, slang and vague words like 'stuff', 'things', 'kind of' and 'lots of'. In formal writing, prefer precise one-word verbs to phrasal verbs: 'investigate' instead of 'look into', 'increase' instead of 'go up'. In client emails, be polite but not stiff: 'Could you please send ...?' is better than 'Send ...' or a very long, over-polite request.",
+    "examples": [
+      "The number of applicants has increased considerably over the past decade.",
+      "Could you please confirm the delivery date by Thursday?",
+      "Further research is needed to determine the long-term effects."
+    ],
+    "typicalError": {
+      "wrong": "Lots of kids these days are glued to their phones.",
+      "right": "Many young people today spend excessive time on their phones.",
+      "why": "An essay needs neutral, precise words, not informal phrases like 'lots of kids' and 'glued to'."
+    },
+    "items": [
+      {
+        "id": "gu-register-01",
+        "kind": "mc",
+        "prompt": "(Formal essay) The government should ____ the causes of the problem.",
+        "options": [
+          "investigate",
+          "look into",
+          "check out",
+          "dig into"
+        ],
+        "answer": "investigate",
+        "explanation": "'Investigate' is the precise, formal choice; the others are phrasal verbs and less formal."
+      },
+      {
+        "id": "gu-register-02",
+        "kind": "mc",
+        "prompt": "(Formal essay) Unemployment ____ sharply during the recession.",
+        "options": [
+          "rose",
+          "went up",
+          "shot up",
+          "got bigger"
+        ],
+        "answer": "rose",
+        "explanation": "'Rose' is neutral and formal; the others are informal."
+      },
+      {
+        "id": "gu-register-03",
+        "kind": "mc",
+        "prompt": "(Email to a new client) ____ the signed contract by Friday?",
+        "options": [
+          "Could you please send",
+          "Send me",
+          "Can u send",
+          "You will send"
+        ],
+        "answer": "Could you please send",
+        "explanation": "A polite question with 'Could you please' is the right tone for a client."
+      },
+      {
+        "id": "gu-register-04",
+        "kind": "mc",
+        "prompt": "(Formal essay) ____ factors contribute to rising obesity rates.",
+        "options": [
+          "Several",
+          "A bunch of",
+          "Loads of",
+          "Lots of"
+        ],
+        "answer": "Several",
+        "explanation": "'Several' is neutral and suitable for formal writing; the others are informal."
+      },
+      {
+        "id": "gu-register-05",
+        "kind": "gap",
+        "prompt": "(Formal) The company has ____ the launch until next year. (formal word for 'put off')",
+        "answer": "postponed",
+        "accept": [
+          "delayed",
+          "deferred"
+        ],
+        "explanation": "'Postpone' is the formal one-word verb for 'put off'."
+      },
+      {
+        "id": "gu-register-06",
+        "kind": "gap",
+        "prompt": "(Formal) The new policy is likely to ____ energy consumption. (formal word for 'cut down on')",
+        "answer": "reduce",
+        "accept": [
+          "decrease",
+          "lower"
+        ],
+        "explanation": "'Reduce' is the formal one-word verb for 'cut down on'."
+      },
+      {
+        "id": "gu-register-07",
+        "kind": "gap",
+        "prompt": "(Formal) The researchers ____ that the drug had serious side effects. (formal word for 'found out')",
+        "answer": "discovered",
+        "accept": [
+          "found",
+          "determined",
+          "established"
+        ],
+        "explanation": "'Discovered' is more formal than the phrasal verb 'found out'."
+      },
+      {
+        "id": "gu-register-08",
+        "kind": "correct",
+        "prompt": "The findings of the study are kind of surprising, given the large sample size.",
+        "answer": "The findings of the study are somewhat surprising, given the large sample size.",
+        "accept": [
+          "The findings of the study are rather surprising, given the large sample size.",
+          "The findings of the study are quite surprising, given the large sample size.",
+          "The findings of the study are surprising, given the large sample size."
+        ],
+        "explanation": "'Kind of' is informal; use 'somewhat' or 'rather' in academic writing."
+      },
+      {
+        "id": "gu-register-09",
+        "kind": "correct",
+        "prompt": "In conclusion, there are lots of reasons why governments should invest in public transportation.",
+        "answer": "In conclusion, there are many reasons why governments should invest in public transportation.",
+        "accept": [
+          "In conclusion, there are numerous reasons why governments should invest in public transportation.",
+          "In conclusion, there are several reasons why governments should invest in public transportation."
+        ],
+        "explanation": "'Lots of' is informal; use 'many' or 'numerous' in an essay."
+      },
+      {
+        "id": "gu-register-10",
+        "kind": "correct",
+        "prompt": "Dear Mr. Lee, I wanna confirm our meeting on Thursday at 10 a.m.",
+        "answer": "Dear Mr. Lee, I would like to confirm our meeting on Thursday at 10 a.m.",
+        "accept": [
+          "Dear Mr. Lee, I'd like to confirm our meeting on Thursday at 10 a.m.",
+          "Dear Mr. Lee, I want to confirm our meeting on Thursday at 10 a.m.",
+          "Dear Mr. Lee, I am writing to confirm our meeting on Thursday at 10 a.m."
+        ],
+        "explanation": "'Wanna' is slang; in a client email use 'I would like to'."
+      }
+    ]
+  },
+  {
+    "id": "gu-ellipsis-substitution",
+    "order": 20,
+    "title": "Ellipsis and substitution: avoiding repetition",
+    "categories": [
+      "linking"
+    ],
+    "rule": "Good writers avoid repeating the same words. Use 'one/ones' to replace a countable noun ('the old model and the new one'), and 'that/those' before a phrase ('our prices and those of our competitors'). Make sure 'that' and 'those' match the noun they replace: singular 'that', plural 'those'. Use 'do so' to replace a verb phrase, and use 'so' and 'not' after verbs like 'think', 'hope' and 'expect': 'I hope so', 'I hope not'. You can also stop after an auxiliary: 'She said she would finish it, and she did.'",
+    "examples": [
+      "Our current office is too small, so we are looking for a larger one.",
+      "The client asked us to reduce the price, and we agreed to do so.",
+      "Will the project be finished on time? I expect so, but I can't promise."
+    ],
+    "typicalError": {
+      "wrong": "Do you think the client will accept? I think yes.",
+      "right": "Do you think the client will accept? I think so.",
+      "why": "After 'think', use 'so' to replace the whole clause, not 'yes'."
+    },
+    "items": [
+      {
+        "id": "gu-ellipsis-substitution-01",
+        "kind": "mc",
+        "prompt": "This laptop is too slow. I need a faster ____.",
+        "options": [
+          "one",
+          "ones",
+          "it",
+          "that"
+        ],
+        "answer": "one",
+        "explanation": "'One' replaces a singular countable noun ('laptop')."
+      },
+      {
+        "id": "gu-ellipsis-substitution-02",
+        "kind": "mc",
+        "prompt": "Our prices are lower than ____ of our main competitor.",
+        "options": [
+          "those",
+          "that",
+          "ones",
+          "them"
+        ],
+        "answer": "those",
+        "explanation": "'Those' replaces the plural noun 'prices' before 'of'."
+      },
+      {
+        "id": "gu-ellipsis-substitution-03",
+        "kind": "mc",
+        "prompt": "\"Will the client renew the contract?\" \"I hope ____.\"",
+        "options": [
+          "so",
+          "it",
+          "that",
+          "yes"
+        ],
+        "answer": "so",
+        "explanation": "After 'hope', use 'so' to replace a positive clause."
+      },
+      {
+        "id": "gu-ellipsis-substitution-04",
+        "kind": "mc",
+        "prompt": "\"Is the deadline going to change?\" \"I don't think ____.\"",
+        "options": [
+          "so",
+          "it",
+          "not",
+          "that"
+        ],
+        "answer": "so",
+        "explanation": "The negative form is 'I don't think so'."
+      },
+      {
+        "id": "gu-ellipsis-substitution-05",
+        "kind": "gap",
+        "prompt": "The manager asked us to update the files, but we have not had time to do ____ yet.",
+        "answer": "so",
+        "accept": [
+          "it",
+          "that"
+        ],
+        "explanation": "'Do so' replaces the verb phrase 'update the files'."
+      },
+      {
+        "id": "gu-ellipsis-substitution-06",
+        "kind": "gap",
+        "prompt": "She said she would send the report by Friday, and she ____.",
+        "answer": "did",
+        "explanation": "Stop after the auxiliary 'did' instead of repeating 'sent the report by Friday'."
+      },
+      {
+        "id": "gu-ellipsis-substitution-07",
+        "kind": "gap",
+        "prompt": "\"Is the office open on Saturday?\" \"I'm afraid ____.\"",
+        "answer": "not",
+        "explanation": "'I'm afraid not' replaces a negative clause: 'it is not open'."
+      },
+      {
+        "id": "gu-ellipsis-substitution-08",
+        "kind": "correct",
+        "prompt": "The figures for 2024 are higher than that for 2023.",
+        "answer": "The figures for 2024 are higher than those for 2023.",
+        "explanation": "'Figures' is plural, so it is replaced by 'those', not 'that'."
+      },
+      {
+        "id": "gu-ellipsis-substitution-09",
+        "kind": "correct",
+        "prompt": "Our competitors have lowered their prices, and we will do too.",
+        "answer": "Our competitors have lowered their prices, and we will do so too.",
+        "accept": [
+          "Our competitors have lowered their prices, and we will too.",
+          "Our competitors have lowered their prices, and we will do the same."
+        ],
+        "explanation": "In American English, replace a verb phrase with 'do so' or stop after the auxiliary 'will'."
+      },
+      {
+        "id": "gu-ellipsis-substitution-10",
+        "kind": "correct",
+        "prompt": "The client might cancel the order, but I hope it not.",
+        "answer": "The client might cancel the order, but I hope not.",
+        "accept": [
+          "The client might cancel the order, but I hope it won't.",
+          "The client might cancel the order, but I hope they won't."
+        ],
+        "explanation": "Use 'I hope not' to replace a negative clause."
+      }
+    ]
+  },
+  {
+    "id": "gu-indirect-questions",
+    "order": 21,
+    "title": "Indirect and embedded questions",
+    "categories": [
+      "word_order"
+    ],
+    "rule": "In an indirect question, use statement word order: the subject comes before the verb. Do not use 'do', 'does' or 'did' in the embedded part: 'Could you tell me when the meeting starts?', not 'when does the meeting start'. Use 'if' or 'whether' for yes/no questions, and use 'whether', not 'if', directly before 'or not'. The question mark depends on the main sentence: 'Do you know where he is?' but 'I wonder where he is.' Indirect questions sound more polite, so they are very useful with clients.",
+    "examples": [
+      "Could you tell me when the invoice was sent?",
+      "I'd like to know whether the price includes delivery.",
+      "We are not sure how long the project will take."
+    ],
+    "typicalError": {
+      "wrong": "Could you tell me where is the conference room?",
+      "right": "Could you tell me where the conference room is?",
+      "why": "In an indirect question, the subject comes before the verb."
+    },
+    "items": [
+      {
+        "id": "gu-indirect-questions-01",
+        "kind": "mc",
+        "prompt": "Do you know what time ____?",
+        "options": [
+          "the meeting starts",
+          "does the meeting start",
+          "starts the meeting",
+          "the meeting does start"
+        ],
+        "answer": "the meeting starts",
+        "explanation": "Indirect questions use statement word order and no 'do/does'."
+      },
+      {
+        "id": "gu-indirect-questions-02",
+        "kind": "mc",
+        "prompt": "Could you let me know ____ the price includes installation?",
+        "options": [
+          "whether",
+          "that",
+          "what",
+          "does"
+        ],
+        "answer": "whether",
+        "explanation": "An indirect yes/no question uses 'whether' or 'if'."
+      },
+      {
+        "id": "gu-indirect-questions-03",
+        "kind": "mc",
+        "prompt": "I'm not sure how much ____.",
+        "options": [
+          "the project will cost",
+          "will the project cost",
+          "the project costs will",
+          "does the project cost"
+        ],
+        "answer": "the project will cost",
+        "explanation": "After 'how much', use statement word order: subject + verb."
+      },
+      {
+        "id": "gu-indirect-questions-04",
+        "kind": "mc",
+        "prompt": "Can you explain why ____?",
+        "options": [
+          "the payment was late",
+          "was the payment late",
+          "the payment was it late",
+          "did the payment late"
+        ],
+        "answer": "the payment was late",
+        "explanation": "In an indirect question, the subject comes before the verb."
+      },
+      {
+        "id": "gu-indirect-questions-05",
+        "kind": "gap",
+        "prompt": "Could you tell me where ____ (the client / live)?",
+        "answer": "the client lives",
+        "accept": [
+          "the client lived"
+        ],
+        "explanation": "Use statement word order and no 'does': subject + verb with -s."
+      },
+      {
+        "id": "gu-indirect-questions-06",
+        "kind": "gap",
+        "prompt": "I wonder ____ (whether / the supplier / can) deliver by Friday.",
+        "answer": "whether the supplier can",
+        "accept": [
+          "whether the supplier could",
+          "if the supplier can",
+          "if the supplier could"
+        ],
+        "explanation": "After 'whether', use statement word order: subject before the modal."
+      },
+      {
+        "id": "gu-indirect-questions-07",
+        "kind": "gap",
+        "prompt": "Do you happen to know how long ____ (the flight / take)?",
+        "answer": "the flight takes",
+        "accept": [
+          "the flight will take",
+          "the flight took"
+        ],
+        "explanation": "Use statement word order and no 'does': 'the flight takes'."
+      },
+      {
+        "id": "gu-indirect-questions-08",
+        "kind": "correct",
+        "prompt": "Can you tell me what does this clause mean?",
+        "answer": "Can you tell me what this clause means?",
+        "explanation": "Indirect questions do not use 'does'; use subject + verb with -s."
+      },
+      {
+        "id": "gu-indirect-questions-09",
+        "kind": "correct",
+        "prompt": "I would like to know when will the goods be delivered.",
+        "answer": "I would like to know when the goods will be delivered.",
+        "accept": [
+          "I'd like to know when the goods will be delivered."
+        ],
+        "explanation": "In an indirect question, the subject comes before 'will'."
+      },
+      {
+        "id": "gu-indirect-questions-10",
+        "kind": "correct",
+        "prompt": "We need to find out if or not the client has approved the budget.",
+        "answer": "We need to find out whether or not the client has approved the budget.",
+        "accept": [
+          "We need to find out whether the client has approved the budget or not.",
+          "We need to find out whether the client has approved the budget.",
+          "We need to find out if the client has approved the budget.",
+          "We need to find out if the client has approved the budget or not."
+        ],
+        "explanation": "Directly before 'or not', use 'whether', never 'if'."
+      }
+    ]
+  },
+  {
+    "id": "gu-gerund-infinitive",
+    "order": 22,
+    "title": "Gerund or infinitive after verbs",
+    "categories": [
+      "word_form"
+    ],
+    "rule": "Some verbs are followed by the -ing form, such as 'avoid', 'consider', 'suggest', 'deny', 'finish' and 'mind'. Others are followed by 'to' + verb, such as 'agree', 'decide', 'refuse', 'manage', 'plan' and 'fail'. A few verbs change meaning: 'stop to check' means stop in order to check, but 'stop checking' means no longer check. 'Remember to send' is about a future duty, but 'remember sending' is a memory. When 'to' is a preposition, as in 'look forward to', 'be used to', 'be committed to' and 'contribute to', use the -ing form after it.",
+    "examples": [
+      "We are considering opening a second office in Dubai.",
+      "The client agreed to extend the deadline by a week.",
+      "I am not used to working with such tight budgets."
+    ],
+    "typicalError": {
+      "wrong": "We are looking forward to meet you next week.",
+      "right": "We are looking forward to meeting you next week.",
+      "why": "'To' in 'look forward to' is a preposition, so it is followed by the -ing form."
+    },
+    "items": [
+      {
+        "id": "gu-gerund-infinitive-01",
+        "kind": "mc",
+        "prompt": "We managed ____ the project on time despite the problems.",
+        "options": [
+          "to finish",
+          "finishing",
+          "finish",
+          "to finishing"
+        ],
+        "answer": "to finish",
+        "explanation": "'Manage' is followed by 'to' + verb."
+      },
+      {
+        "id": "gu-gerund-infinitive-02",
+        "kind": "mc",
+        "prompt": "Would you mind ____ the document again?",
+        "options": [
+          "checking",
+          "to check",
+          "check",
+          "checked"
+        ],
+        "answer": "checking",
+        "explanation": "'Mind' is followed by the -ing form."
+      },
+      {
+        "id": "gu-gerund-infinitive-03",
+        "kind": "mc",
+        "prompt": "The company is committed to ____ its carbon emissions.",
+        "options": [
+          "reducing",
+          "reduce",
+          "reduced",
+          "have reduced"
+        ],
+        "answer": "reducing",
+        "explanation": "'To' in 'committed to' is a preposition, so use the -ing form."
+      },
+      {
+        "id": "gu-gerund-infinitive-04",
+        "kind": "mc",
+        "prompt": "I clearly remember ____ the file, but now I can't find it.",
+        "options": [
+          "saving",
+          "to save",
+          "save",
+          "to saving"
+        ],
+        "answer": "saving",
+        "explanation": "'Remember' + -ing is a memory of something you did in the past."
+      },
+      {
+        "id": "gu-gerund-infinitive-05",
+        "kind": "gap",
+        "prompt": "The client refused ____ (pay) for the extra work.",
+        "answer": "to pay",
+        "explanation": "'Refuse' is followed by 'to' + verb."
+      },
+      {
+        "id": "gu-gerund-infinitive-06",
+        "kind": "gap",
+        "prompt": "Have you considered ____ (hire) a freelancer for this task?",
+        "answer": "hiring",
+        "explanation": "'Consider' is followed by the -ing form."
+      },
+      {
+        "id": "gu-gerund-infinitive-07",
+        "kind": "gap",
+        "prompt": "On the way to the client's office, we stopped ____ (buy) some coffee.",
+        "answer": "to buy",
+        "explanation": "'Stop to do' means stop in order to do something."
+      },
+      {
+        "id": "gu-gerund-infinitive-08",
+        "kind": "correct",
+        "prompt": "The manager suggested to hire two more developers.",
+        "answer": "The manager suggested hiring two more developers.",
+        "accept": [
+          "The manager suggested that we hire two more developers.",
+          "The manager suggested that they hire two more developers."
+        ],
+        "explanation": "'Suggest' is followed by the -ing form or a 'that' clause, never 'to' + verb."
+      },
+      {
+        "id": "gu-gerund-infinitive-09",
+        "kind": "correct",
+        "prompt": "Many employees are not used to work from home.",
+        "answer": "Many employees are not used to working from home.",
+        "explanation": "'Be used to' means 'be familiar with', and its 'to' is followed by the -ing form."
+      },
+      {
+        "id": "gu-gerund-infinitive-10",
+        "kind": "correct",
+        "prompt": "The new system will contribute to improve customer satisfaction.",
+        "answer": "The new system will contribute to improving customer satisfaction.",
+        "explanation": "'To' in 'contribute to' is a preposition, so use the -ing form."
+      }
+    ]
+  },
+  {
+    "id": "gu-quantifiers",
+    "order": 23,
+    "title": "Quantifiers: much, many, few, less and more",
+    "categories": [
+      "agreement",
+      "word_choice"
+    ],
+    "rule": "Use 'many', 'few', 'fewer' and 'a number of' with plural countable nouns, and 'much', 'little', 'less' and 'an amount of' with uncountable nouns. 'A few' and 'a little' mean 'some', but 'few' and 'little' without 'a' mean 'not enough'. 'Each' and 'every' take a singular noun and verb. 'Most of', 'some of' and 'all of' need 'the' or a possessive before the noun: 'most of the staff', but 'most people'. Words like 'information', 'equipment', 'feedback', 'research' and 'advice' are uncountable, so they have no plural form.",
+    "examples": [
+      "Fewer students are choosing to study engineering than ten years ago.",
+      "We received a lot of useful feedback from the pilot users.",
+      "Most of the participants found the training helpful."
+    ],
+    "typicalError": {
+      "wrong": "There are less opportunities for young graduates in rural areas.",
+      "right": "There are fewer opportunities for young graduates in rural areas.",
+      "why": "'Opportunities' is a plural countable noun, so use 'fewer', not 'less'."
+    },
+    "items": [
+      {
+        "id": "gu-quantifiers-01",
+        "kind": "mc",
+        "prompt": "We have received ____ complaints this month than last month.",
+        "options": [
+          "fewer",
+          "less",
+          "little",
+          "much"
+        ],
+        "answer": "fewer",
+        "explanation": "'Complaints' is plural and countable, so use 'fewer'."
+      },
+      {
+        "id": "gu-quantifiers-02",
+        "kind": "mc",
+        "prompt": "The new printer uses ____ energy than the old one.",
+        "options": [
+          "less",
+          "fewer",
+          "few",
+          "many"
+        ],
+        "answer": "less",
+        "explanation": "'Energy' is uncountable, so use 'less'."
+      },
+      {
+        "id": "gu-quantifiers-03",
+        "kind": "mc",
+        "prompt": "Unfortunately, ____ people attended the webinar, so we may cancel the series.",
+        "options": [
+          "few",
+          "a few",
+          "little",
+          "a little"
+        ],
+        "answer": "few",
+        "explanation": "'Few' (without 'a') means 'not enough', which matches 'unfortunately'."
+      },
+      {
+        "id": "gu-quantifiers-04",
+        "kind": "mc",
+        "prompt": "____ employee must complete the security training by June.",
+        "options": [
+          "Every",
+          "All",
+          "Most",
+          "Many"
+        ],
+        "answer": "Every",
+        "explanation": "'Employee' is singular, so use 'every'; the others need a plural noun."
+      },
+      {
+        "id": "gu-quantifiers-05",
+        "kind": "gap",
+        "prompt": "There is very ____ time left before the deadline, so we must hurry. (little / few)",
+        "answer": "little",
+        "explanation": "'Time' is uncountable, and 'little' means 'not enough'."
+      },
+      {
+        "id": "gu-quantifiers-06",
+        "kind": "gap",
+        "prompt": "____ the students in the class passed the exam. (most / most of)",
+        "answer": "Most of",
+        "explanation": "Before 'the' + noun, use 'most of'."
+      },
+      {
+        "id": "gu-quantifiers-07",
+        "kind": "gap",
+        "prompt": "A large ____ of money was spent on advertising. (number / amount)",
+        "answer": "amount",
+        "explanation": "'Money' is uncountable, so use 'amount', not 'number'."
+      },
+      {
+        "id": "gu-quantifiers-08",
+        "kind": "correct",
+        "prompt": "We bought new equipments for the laboratory.",
+        "answer": "We bought new equipment for the laboratory.",
+        "accept": [
+          "We bought new pieces of equipment for the laboratory."
+        ],
+        "explanation": "'Equipment' is uncountable, so it has no plural form."
+      },
+      {
+        "id": "gu-quantifiers-09",
+        "kind": "correct",
+        "prompt": "Each of the departments have its own budget.",
+        "answer": "Each of the departments has its own budget.",
+        "explanation": "'Each of' takes a singular verb."
+      },
+      {
+        "id": "gu-quantifiers-10",
+        "kind": "correct",
+        "prompt": "A large number of research has been done on this topic.",
+        "answer": "A large amount of research has been done on this topic.",
+        "accept": [
+          "A great deal of research has been done on this topic.",
+          "A lot of research has been done on this topic.",
+          "Much research has been done on this topic."
+        ],
+        "explanation": "'Research' is uncountable, so use 'amount', not 'number'."
+      }
+    ]
+  },
+  {
+    "id": "gu-sentence-variety",
+    "order": 24,
+    "title": "Sentence variety and complete sentences",
+    "categories": [
+      "sentence_structure",
+      "other"
+    ],
+    "rule": "Band 8 writing mixes short, simple sentences with longer, complex ones. Vary how your sentences begin: with a subordinate clause, a participle phrase or a prepositional phrase, not always with the subject. Every sentence still needs a subject and a main verb; a clause that starts with 'because', 'which' or 'although' cannot stand alone. If a sentence begins with a participle phrase, the subject of the main clause must be the one doing that action. Avoid long chains of clauses joined by 'and' again and again.",
+    "examples": [
+      "Although the plan was ambitious, it was carefully costed.",
+      "Faced with rising costs, many small firms have moved online.",
+      "The result was clear. Customers wanted speed, not extra features."
+    ],
+    "typicalError": {
+      "wrong": "Many people move to cities. Because there are more jobs.",
+      "right": "Many people move to cities because there are more jobs.",
+      "why": "A 'because' clause is not a complete sentence, so it must be attached to a main clause."
+    },
+    "items": [
+      {
+        "id": "gu-sentence-variety-01",
+        "kind": "mc",
+        "prompt": "____ by the poor results, the board replaced the CEO.",
+        "options": [
+          "Disappointed",
+          "Disappointing",
+          "Disappoint",
+          "To disappoint"
+        ],
+        "answer": "Disappointed",
+        "explanation": "The board felt disappointment, so use the past participle 'disappointed'."
+      },
+      {
+        "id": "gu-sentence-variety-02",
+        "kind": "mc",
+        "prompt": "Choose the complete sentence: ____",
+        "options": [
+          "The company, which was founded in 1990, has grown rapidly.",
+          "The company which was founded in 1990 and has grown rapidly.",
+          "Which was founded in 1990, the company has grown rapidly."
+        ],
+        "answer": "The company, which was founded in 1990, has grown rapidly.",
+        "explanation": "Only the first option has a main verb ('has grown') for the subject 'the company'."
+      },
+      {
+        "id": "gu-sentence-variety-03",
+        "kind": "mc",
+        "prompt": "____ the high cost of living, many graduates are leaving the city.",
+        "options": [
+          "Given",
+          "Because",
+          "Although",
+          "Since"
+        ],
+        "answer": "Given",
+        "explanation": "'Given' can come before a noun phrase; 'because', 'although' and 'since' need a clause here."
+      },
+      {
+        "id": "gu-sentence-variety-04",
+        "kind": "mc",
+        "prompt": "Which sentence shows the best control and variety? ____",
+        "options": [
+          "Although sales grew, profits fell because costs rose faster.",
+          "Sales grew and profits fell and costs rose and it was bad.",
+          "Sales grew, profits fell, costs rose, it was bad."
+        ],
+        "answer": "Although sales grew, profits fell because costs rose faster.",
+        "explanation": "It links the ideas clearly with subordinate clauses instead of a chain of 'and' or commas."
+      },
+      {
+        "id": "gu-sentence-variety-05",
+        "kind": "gap",
+        "prompt": "____ its small size, the startup has won several major clients. (Despite / Although)",
+        "answer": "Despite",
+        "explanation": "'Despite' comes before a noun phrase; 'although' needs a full clause."
+      },
+      {
+        "id": "gu-sentence-variety-06",
+        "kind": "gap",
+        "prompt": "____ worked abroad for ten years, she understands different business cultures. (Have / Having)",
+        "answer": "Having",
+        "explanation": "'Having' + past participle opens a sentence with an earlier action."
+      },
+      {
+        "id": "gu-sentence-variety-07",
+        "kind": "gap",
+        "prompt": "____ (compare) with last year, sales have improved by 15 percent.",
+        "answer": "Compared",
+        "explanation": "The fixed opening phrase is 'Compared with' (or 'Compared to')."
+      },
+      {
+        "id": "gu-sentence-variety-08",
+        "kind": "correct",
+        "prompt": "The project was late. Which made the client unhappy.",
+        "answer": "The project was late, which made the client unhappy.",
+        "accept": [
+          "The project was late. This made the client unhappy.",
+          "The project was late, and this made the client unhappy."
+        ],
+        "explanation": "A 'which' clause cannot stand alone; attach it to the main clause with a comma."
+      },
+      {
+        "id": "gu-sentence-variety-09",
+        "kind": "correct",
+        "prompt": "Although the plan was expensive. It saved money in the long term.",
+        "answer": "Although the plan was expensive, it saved money in the long term.",
+        "accept": [
+          "The plan was expensive, but it saved money in the long term."
+        ],
+        "explanation": "An 'although' clause is not a full sentence; join it to the main clause with a comma."
+      },
+      {
+        "id": "gu-sentence-variety-10",
+        "kind": "correct",
+        "prompt": "Having reviewed the contract carefully, several problems were found by our lawyer.",
+        "answer": "Having reviewed the contract carefully, our lawyer found several problems.",
+        "accept": [
+          "Having carefully reviewed the contract, our lawyer found several problems."
+        ],
+        "explanation": "The person who reviewed the contract (our lawyer) must be the subject of the main clause."
+      }
+    ]
+  }
+]

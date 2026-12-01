@@ -1,0 +1,2289 @@
+[
+  {
+    "id": "w3-op-01",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "technology",
+    "title": "Should machines make moral decisions?",
+    "prompt": "Self-driving cars, medical software and loan-approval systems now make choices that can change people's lives. Write an essay on this question: Is it acceptable to let machines make decisions with moral consequences? Take a clear position, but deal fairly with the strongest argument against it. Use a calm, academic tone and support your points with concrete examples.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "it is one thing to..., but quite another to...",
+      "the crux of the matter is whether...",
+      "this is not to suggest that..."
+    ]
+  },
+  {
+    "id": "w3-op-02",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "work",
+    "title": "Is work still central to who we are?",
+    "prompt": "When people meet for the first time, one of the first questions is often \"What do you do?\" Write an essay on whether a person's job should be a central part of their identity. Consider both the benefits and the risks of defining yourself through work. Write in a thoughtful, reflective tone suitable for a serious magazine.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "to a large extent, we are what we do",
+      "there is a fine line between commitment and over-identification",
+      "it would be naive to assume that..."
+    ]
+  },
+  {
+    "id": "w3-op-03",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "progress",
+    "title": "Is every innovation real progress?",
+    "prompt": "Many people assume that new technology automatically makes life better. Write an essay on this question: Does technological change always mean progress? Define what you mean by \"progress\" early in the essay, and use examples from at least two different areas of life, such as health, communication or work.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "progress, in the fullest sense of the word, implies...",
+      "the gains have come at a considerable cost",
+      "on closer inspection, however,..."
+    ]
+  },
+  {
+    "id": "w3-op-04",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "trust",
+    "title": "Can we still trust online ratings?",
+    "prompt": "Today, people choose restaurants, doctors, freelancers and even software agencies based on star ratings and online reviews. Write an essay on whether this rating culture has made society more trustworthy or simply created new ways to manipulate trust. Keep a neutral, analytical tone and avoid emotional language.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "a growing body of evidence suggests that...",
+      "this raises the question of who benefits from...",
+      "trust, once eroded, is difficult to rebuild"
+    ]
+  },
+  {
+    "id": "w3-op-05",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "identity",
+    "title": "Remote work and professional identity",
+    "prompt": "Millions of professionals now work for clients and employers they have never met in person. Write an essay on how remote work is changing the way people see themselves as professionals. Discuss at least one positive and one negative effect, and finish with a clear personal conclusion. Use a measured, semi-formal tone.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "the boundaries between home and work have become increasingly blurred",
+      "a sense of belonging is harder to sustain when...",
+      "on balance, I would argue that..."
+    ]
+  },
+  {
+    "id": "w3-op-06",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "ethics",
+    "title": "Privacy as the price of convenience",
+    "prompt": "Many free apps are paid for with personal data rather than money. Write an essay on whether giving up privacy in exchange for convenience is a fair trade. Consider who really decides the terms of this trade: the user or the company. Write for an educated general reader, in a clear and balanced tone.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "the trade-off is far from transparent",
+      "users are, in effect, the product",
+      "it is difficult to give meaningful consent to..."
+    ]
+  },
+  {
+    "id": "w3-op-07",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "society",
+    "title": "The hidden value of failure",
+    "prompt": "Schools, companies and social media often celebrate success and hide failure. Write an essay arguing whether failure should be more openly accepted and discussed in professional life. Use examples from business, education or science. Your tone should be persuasive but not preachy.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "far from being a sign of weakness,...",
+      "a culture that punishes every mistake inevitably...",
+      "the lessons drawn from failure tend to..."
+    ]
+  },
+  {
+    "id": "w3-op-08",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "culture",
+    "title": "Global English and local languages",
+    "prompt": "English is now the main language of international business, science and the internet. Write an essay on whether the spread of English as a global language is a gain or a loss for humanity. Discuss its effects on communication and on local cultures. Keep a balanced, academic tone.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "the dominance of English has undeniably facilitated...",
+      "this convenience comes at the expense of...",
+      "it would be an oversimplification to claim that..."
+    ]
+  },
+  {
+    "id": "w3-op-09",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "media",
+    "title": "Attention as the new currency",
+    "prompt": "Apps, news websites and advertisers all compete for the same limited resource: our attention. Write an essay on whether people can still control how they spend their attention, or whether this control has moved to technology companies. Use a serious, analytical tone and propose at least one practical response.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "attention has become a commodity in its own right",
+      "the design of these platforms is far from neutral",
+      "a more sustainable approach would be to..."
+    ]
+  },
+  {
+    "id": "w3-op-10",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "science",
+    "title": "Should all research be open?",
+    "prompt": "Much scientific research is funded by taxpayers but published in journals that charge high fees to read it. Write an essay on whether all publicly funded research should be freely available to everyone. Consider the views of scientists, publishers and the public. Use a formal, objective tone.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "there is a compelling case for...",
+      "critics, however, contend that...",
+      "the public has a legitimate interest in..."
+    ]
+  },
+  {
+    "id": "w3-op-11",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "education",
+    "title": "Credentials or demonstrable skills?",
+    "prompt": "Some employers now hire based on portfolios, tests and real projects rather than university degrees. Write an essay on whether formal qualifications are losing their value in the modern job market. Draw on examples from the digital-services industry if you can. Use a confident, professional tone.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "a degree is no longer a guarantee of...",
+      "what matters increasingly is the ability to...",
+      "that said, formal qualifications still serve as..."
+    ]
+  },
+  {
+    "id": "w3-op-12",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "business",
+    "title": "Is ambition overrated?",
+    "prompt": "Write a reflective piece for a professional blog on this question: Is ambition always a good quality in a career? Discuss when ambition helps people and organizations, and when it can become harmful. Your tone should be personal and reflective, but still well-organized and precise.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "ambition, when left unchecked, can...",
+      "there is something to be said for...",
+      "in hindsight, I have come to believe that..."
+    ]
+  },
+  {
+    "id": "w3-op-13",
+    "stage": 3,
+    "type": "opinion",
+    "topic": "technology",
+    "title": "Who should pay for automation's losers?",
+    "prompt": "Automation and artificial intelligence are expected to replace many routine jobs. Write an essay on who should be mainly responsible for helping workers whose jobs disappear: governments, the companies that automate, or the workers themselves. Take a clear position and use a formal, persuasive tone.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "the burden should not fall solely on...",
+      "those who profit most from automation arguably...",
+      "a shared model of responsibility would..."
+    ]
+  },
+  {
+    "id": "w3-ce-01",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "scope creep",
+    "title": "Extra features after design sign-off",
+    "prompt": "You are building a company website for a client in Germany. The design was signed off two weeks ago and the price is fixed. Today the client sent a message asking for \"a few small extras\": a blog in three languages and an online booking system. Write an email to the client. Thank them for the ideas, explain clearly that these are outside the agreed scope, and offer two options: a separate quote now, or a second phase after launch. Tone: friendly, clear and firm.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "these additions fall outside the scope we agreed on",
+      "to keep the launch on track, I would suggest...",
+      "I would be happy to prepare a separate estimate for..."
+    ]
+  },
+  {
+    "id": "w3-ce-02",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "payment",
+    "title": "Second reminder for an overdue invoice",
+    "prompt": "A marketing agency in Australia hired you to design a set of landing pages. You delivered on time and they approved the work. Your invoice for USD 4,800 is now 30 days overdue, and they did not reply to your first friendly reminder. Write a second reminder. State the facts, ask for payment by a specific date, and explain what will happen if payment is not received (for example, pausing ongoing work). Tone: polite but noticeably firmer than a first reminder.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "according to our records, the invoice remains outstanding",
+      "I would appreciate it if payment could be settled by...",
+      "I regret that we will have to pause..."
+    ]
+  },
+  {
+    "id": "w3-ce-03",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "complaint",
+    "title": "Site outage during a big sale",
+    "prompt": "Your team updated a plugin on a client's online store, and the update caused the site to go down for six hours during their biggest sale of the year. The client, a clothing retailer in Canada, sent an angry email. Write a reply. Take responsibility without excuses, explain briefly what went wrong, describe what you have already fixed, and propose concrete steps to stop it from happening again. You may also offer some form of compensation. Tone: sincere, calm and professional.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "I want to apologize unreservedly for...",
+      "we have since put safeguards in place to ensure...",
+      "as a gesture of goodwill, we would like to offer..."
+    ]
+  },
+  {
+    "id": "w3-ce-04",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "saying no",
+    "title": "Declining to copy a competitor's design",
+    "prompt": "A new client, a fitness app startup, has sent you screenshots of a competitor's app and asked you to make their design \"almost exactly like this.\" Write an email declining to copy the design. Explain the legal and brand risks in simple terms, and suggest a better approach, such as a design inspired by the features they like. Tone: helpful and confident, not preachy.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "I completely understand the appeal of...",
+      "replicating it too closely could expose you to...",
+      "instead, I would propose that we..."
+    ]
+  },
+  {
+    "id": "w3-ce-05",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "delay",
+    "title": "App launch slips by two weeks",
+    "prompt": "You are building a mobile app for a food delivery business in the UAE. The launch is planned for the 15th, but the payment provider has not yet approved the app's account, and you cannot go live without it. You now expect a two-week delay. Write an email to the client delivering this bad news. Explain the cause, what you have done so far, the new expected date, and anything the client can do to help. Tone: transparent, calm and solution-focused.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "I am writing to give you an update on...",
+      "this is beyond our direct control, but...",
+      "in the meantime, we will use the time to..."
+    ]
+  },
+  {
+    "id": "w3-ce-06",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "price",
+    "title": "Retainer hours keep running over",
+    "prompt": "For three months, a client in the UK has used about 40% more hours than their monthly maintenance retainer covers. You have absorbed the extra cost so far. Write an email proposing a new arrangement: either a higher monthly fee or a clear limit on requests. Show data, keep the relationship positive, and make it easy for the client to say yes. Tone: appreciative, factual and firm.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "over the past three months, usage has consistently exceeded...",
+      "we have been glad to absorb this so far, but...",
+      "to make the arrangement sustainable for both sides,..."
+    ]
+  },
+  {
+    "id": "w3-ce-07",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "de-escalation",
+    "title": "Calming a client about SEO rankings",
+    "prompt": "A client who runs a dental clinic in the US sent you an email written partly in capital letters. Their website has dropped from the first to the third page of search results for one important keyword, and they say your SEO work is \"useless.\" Write a reply that calms the situation. Acknowledge their frustration, explain possible reasons (such as a search engine update), share what the data shows overall, and propose a short call and an action plan. Tone: calm, respectful and reassuring.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "I can fully understand why this is concerning",
+      "it is worth looking at the wider picture:",
+      "I would like to propose a short call to walk you through..."
+    ]
+  },
+  {
+    "id": "w3-ce-08",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "proposal",
+    "title": "Summarizing a CRM proposal for a COO",
+    "prompt": "You have prepared a 15-page proposal to connect a client's website, sales team and email marketing through a CRM system. The client's chief operating officer has very little time and asked for \"the short version.\" Write an email summarizing the proposal. Present three options (basic, standard and complete) with their main benefits, rough costs and timelines, and give your recommendation. Tone: concise, confident and businesslike.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "in short, the proposal sets out three options",
+      "the standard option offers the best balance between...",
+      "should you wish to proceed, the next step would be..."
+    ]
+  },
+  {
+    "id": "w3-ce-09",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "pushback",
+    "title": "A full rebrand in one week",
+    "prompt": "A client in Singapore wants a complete rebrand, including a new logo, color system, website redesign and social media templates, ready in one week for an investor event. You know this would take at least five weeks to do properly. Write an email pushing back on the deadline. Explain the risks of rushing, and suggest what could reasonably be ready for the event, followed by a plan for the rest. Tone: supportive, honest and firm.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "I want to be upfront with you about...",
+      "rushing this would risk...",
+      "what we could deliver in time for the event is..."
+    ]
+  },
+  {
+    "id": "w3-ce-10",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "boundaries",
+    "title": "Late-night messages to the team",
+    "prompt": "A client has started sending voice messages to your developers directly on WhatsApp, often late at night, asking for changes. This is causing confusion and stress in your team. Write an email to the client setting clear communication rules: one channel, one point of contact and response times. Present the change as something that will help the client get better results. Tone: warm but clear.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "to make sure nothing falls through the cracks,...",
+      "going forward, I would ask that all requests go through...",
+      "this will allow us to respond more quickly and accurately"
+    ]
+  },
+  {
+    "id": "w3-ce-11",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "refund",
+    "title": "Responding to a refund demand",
+    "prompt": "A small business owner asked you to design a logo. After three rounds of revisions, they say they \"don't feel it\" and want a full refund. Your contract allows three revision rounds and does not offer refunds after the first concept is delivered. Write an email declining the full refund but offering a fair alternative, such as one more concept round or a partial refund. Tone: respectful, understanding and firm.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "I am sorry to hear that the designs have not quite hit the mark",
+      "as outlined in our agreement,...",
+      "as a compromise, I would be glad to offer..."
+    ]
+  },
+  {
+    "id": "w3-ce-12",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "feedback",
+    "title": "Turning vague feedback into clear direction",
+    "prompt": "A client reviewed the homepage design for their travel agency and replied only: \"It's OK but it needs to pop more. Can you fix it?\" Write an email asking for more useful feedback without sounding defensive or annoyed. Ask specific questions, give two or three examples of what \"pop\" might mean, and suggest a short call if that is easier. Tone: positive, curious and professional.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "to make sure I interpret this correctly,...",
+      "would it be fair to say that you would like...",
+      "it would be really helpful if you could point to..."
+    ]
+  },
+  {
+    "id": "w3-ce-13",
+    "stage": 3,
+    "type": "client_email",
+    "topic": "handover",
+    "title": "Source code before final payment",
+    "prompt": "You have finished a web application for a client in the Netherlands. The client is asking for the full source code and admin access before paying the final 40% of the fee. Your contract says code and access are transferred after full payment. Write an email explaining this policy, why it exists, and how the handover will work once payment is made. Offer something to build trust, such as a live demo or read-only access. Tone: polite, confident and reassuring.",
+    "wordRange": [
+      180,
+      250
+    ],
+    "timeLimitMin": 25,
+    "usefulPhrases": [
+      "in line with the terms of our agreement,...",
+      "this is standard practice and protects both parties",
+      "in the meantime, I would be happy to arrange..."
+    ]
+  },
+  {
+    "id": "w3-t2-01",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "technology",
+    "title": "Algorithms in hiring decisions",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people argue that using computer algorithms to screen job applicants will make recruitment fairer, because software is not influenced by personal bias.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "proponents of this view argue that...",
+      "algorithms are only as impartial as the data on which they are trained",
+      "it does not necessarily follow that..."
+    ]
+  },
+  {
+    "id": "w3-t2-02",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "culture",
+    "title": "Returning museum artifacts",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people believe that museums should return historical artifacts to their countries of origin. Others think these objects should remain where they are, because large international museums allow millions of people to see them.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "there is a strong moral argument for...",
+      "those who hold the opposing view point out that...",
+      "having weighed both positions, I am inclined to believe that..."
+    ]
+  },
+  {
+    "id": "w3-t2-03",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "work",
+    "title": "Digital nomads and local communities",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nMore and more professionals now work remotely while living for months at a time in other countries.\n\nDo the advantages of this trend outweigh the disadvantages for the communities that host them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "an influx of foreign workers can...",
+      "the benefits are unevenly distributed",
+      "on balance, the drawbacks appear to outweigh..."
+    ]
+  },
+  {
+    "id": "w3-t2-04",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "society",
+    "title": "Loneliness in a connected age",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nMany young adults today say they feel lonely, even though they are more connected online than any previous generation.\n\nWhat are the causes of this problem, and what measures could be taken to address it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "paradoxically, constant connectivity may...",
+      "one of the root causes lies in...",
+      "a multi-pronged approach would involve..."
+    ]
+  },
+  {
+    "id": "w3-t2-05",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "economy",
+    "title": "Renting instead of owning",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many countries, people increasingly choose to rent or subscribe to things rather than own them, from homes and cars to clothes and software.\n\nWhy is this happening? Is it a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "this shift can largely be attributed to...",
+      "ownership has traditionally been associated with...",
+      "whether this trend is beneficial depends largely on..."
+    ]
+  },
+  {
+    "id": "w3-t2-06",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "science",
+    "title": "Funding only practical research",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nGovernments should fund only scientific research that has clear and immediate practical applications.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "many of the most transformative discoveries...",
+      "it is notoriously difficult to predict...",
+      "this argument overlooks the fact that..."
+    ]
+  },
+  {
+    "id": "w3-t2-07",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "media",
+    "title": "Should the news be more positive?",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people think that news organizations should report more positive stories in order to reduce public anxiety. Others believe that the main duty of the news is to report problems so that they can be solved.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "a relentless focus on negative events can...",
+      "the primary function of journalism is arguably to...",
+      "there need not be a choice between..."
+    ]
+  },
+  {
+    "id": "w3-t2-08",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "environment",
+    "title": "The cost of fast fashion",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nCheap clothing that is produced quickly and thrown away after a short time is causing serious environmental damage.\n\nWhat are the causes of this problem, and what can be done to solve it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "the problem is compounded by...",
+      "consumers are encouraged to treat clothing as disposable",
+      "stricter regulation could compel manufacturers to..."
+    ]
+  },
+  {
+    "id": "w3-t2-09",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "education",
+    "title": "Learning ability versus qualifications",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn the future, the ability to learn new skills quickly will be more valuable to workers than any specific qualification.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "in a rapidly evolving labor market,...",
+      "qualifications nevertheless remain a reliable signal of...",
+      "these two are by no means mutually exclusive"
+    ]
+  },
+  {
+    "id": "w3-t2-10",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "cities",
+    "title": "Charging drivers to enter cities",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome cities now charge drivers a fee to enter the city center during busy hours.\n\nDo the advantages of this policy outweigh its disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "the most immediate benefit is a reduction in...",
+      "critics argue that such charges disproportionately affect...",
+      "provided that the revenue is reinvested in..."
+    ]
+  },
+  {
+    "id": "w3-t2-11",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "media",
+    "title": "Trusting friends over experts",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nMany people now trust information shared by friends and family on social media more than advice from experts.\n\nWhy is this the case? What problems can this cause?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "people tend to place greater trust in...",
+      "this can lead to the rapid spread of...",
+      "the consequences are particularly serious when it comes to..."
+    ]
+  },
+  {
+    "id": "w3-t2-12",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "economy",
+    "title": "A guaranteed basic income",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people believe that governments should pay every adult a basic income, regardless of whether they work. Others think this would discourage people from working and be too expensive.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "advocates of a universal basic income maintain that...",
+      "a frequently cited concern is that...",
+      "the evidence from pilot schemes suggests that..."
+    ]
+  },
+  {
+    "id": "w3-t2-13",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "education",
+    "title": "Compulsory history education",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nHistory should be a compulsory subject for all students until the end of secondary school.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "an understanding of the past is essential for...",
+      "it could be argued that curriculum time would be better spent on...",
+      "the value of the subject depends largely on how it is taught"
+    ]
+  },
+  {
+    "id": "w3-t2-14",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "society",
+    "title": "Aging populations",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many developed countries, the proportion of older people in the population is growing steadily.\n\nWhat problems does this cause, and what solutions can you suggest?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "this demographic shift places considerable strain on...",
+      "a shrinking workforce will have to support...",
+      "one viable solution would be to..."
+    ]
+  },
+  {
+    "id": "w3-t2-15",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "health",
+    "title": "Home genetic testing kits",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nGenetic testing kits that people can buy and use at home are becoming cheaper and more popular.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "such tests can empower individuals to...",
+      "there are legitimate concerns about how this data might be...",
+      "without proper medical guidance, results may be..."
+    ]
+  },
+  {
+    "id": "w3-t2-16",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "tourism",
+    "title": "Tourism and local cultures",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nInternational tourism has grown rapidly in recent decades.\n\nWhat effects does this have on local cultures? How can any negative effects be reduced?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "tourism can breathe new life into...",
+      "traditions risk being reduced to...",
+      "a more sustainable model of tourism would..."
+    ]
+  },
+  {
+    "id": "w3-t2-17",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "environment",
+    "title": "Obligations to climate refugees",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nWealthy countries, which have produced the most carbon emissions, have a moral obligation to accept people forced to leave their homes because of climate change.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "those who have contributed most to the problem...",
+      "the principle of shared responsibility suggests that...",
+      "in practical terms, however, this raises the question of..."
+    ]
+  },
+  {
+    "id": "w3-t2-18",
+    "stage": 3,
+    "type": "ielts_task2",
+    "topic": "education",
+    "title": "Children and AI tools",
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people believe children should learn to use artificial intelligence tools from an early age. Others think children should first master basic skills such as writing and arithmetic without any help from technology.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "wordRange": [
+      250,
+      300
+    ],
+    "timeLimitMin": 40,
+    "usefulPhrases": [
+      "early exposure could give children a head start in...",
+      "there is a risk that over-reliance on such tools would...",
+      "a sensible middle ground would be to..."
+    ]
+  },
+  {
+    "id": "w3-t1a-01",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "work",
+    "title": "Remote, hybrid and on-site work",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows the percentage of employees who worked fully remotely, in a hybrid arrangement or fully on-site in six industries in 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "by far the highest proportion of...",
+      "the reverse pattern can be seen in...",
+      "fully on-site work remained the norm in..."
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Work arrangements by industry, 2025",
+      "unit": "%",
+      "xLabel": "Industry",
+      "yLabel": "% of employees",
+      "categories": [
+        "Technology",
+        "Finance",
+        "Healthcare",
+        "Education",
+        "Retail",
+        "Manufacturing"
+      ],
+      "series": [
+        {
+          "name": "Fully remote",
+          "values": [
+            38,
+            18,
+            6,
+            9,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "Hybrid",
+          "values": [
+            47,
+            52,
+            19,
+            41,
+            11,
+            14
+          ]
+        },
+        {
+          "name": "On-site",
+          "values": [
+            15,
+            30,
+            75,
+            50,
+            85,
+            83
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-02",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "media",
+    "title": "Print, digital and audio book sales",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows sales of print books, e-books and audiobooks in one country between 2014 and 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "sales of audiobooks rose more than tenfold",
+      "e-books peaked in 2020 before declining",
+      "audiobooks overtook e-books for the first time in..."
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Book sales by format, 2014-2024",
+      "unit": "millions of units",
+      "xLabel": "Year",
+      "yLabel": "Units sold (millions)",
+      "categories": [
+        "2014",
+        "2016",
+        "2018",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Print books",
+          "values": [
+            182,
+            171,
+            160,
+            168,
+            149,
+            141
+          ]
+        },
+        {
+          "name": "E-books",
+          "values": [
+            48,
+            61,
+            66,
+            79,
+            72,
+            64
+          ]
+        },
+        {
+          "name": "Audiobooks",
+          "values": [
+            6,
+            11,
+            19,
+            34,
+            52,
+            71
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-03",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "education",
+    "title": "Where a university's income comes from",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe pie chart below shows the sources of income of a public university in 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "the largest single source of income was...",
+      "together, these two sources accounted for over two-thirds of...",
+      "donations made up a relatively small share, at just..."
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "Sources of income of a public university, 2024",
+      "unit": "%",
+      "categories": [
+        "Tuition fees",
+        "Government grants",
+        "Research contracts",
+        "Donations",
+        "Accommodation and services",
+        "Other"
+      ],
+      "series": [
+        {
+          "name": "Share",
+          "values": [
+            41,
+            30,
+            14,
+            6,
+            5,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-04",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "environment",
+    "title": "How five countries treat household waste",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows the proportion of household waste that was recycled or composted, incinerated or sent to landfill in five countries in 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "there was a marked divergence between...",
+      "landfill was overwhelmingly the main method in...",
+      "incineration was by far the dominant method in..."
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Treatment of household waste in five countries, 2024",
+      "unit": "%",
+      "xLabel": "Country",
+      "yLabel": "% of household waste",
+      "categories": [
+        "Germany",
+        "Japan",
+        "Australia",
+        "Brazil",
+        "Canada"
+      ],
+      "series": [
+        {
+          "name": "Recycled or composted",
+          "values": [
+            66,
+            20,
+            50,
+            4,
+            27
+          ]
+        },
+        {
+          "name": "Incinerated",
+          "values": [
+            31,
+            77,
+            4,
+            1,
+            4
+          ]
+        },
+        {
+          "name": "Landfill",
+          "values": [
+            3,
+            3,
+            46,
+            95,
+            69
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-05",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "energy",
+    "title": "A changing electricity mix",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows the percentage of electricity generated from five sources in one country between 2000 and 2020, with projections for 2025 and 2030.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "coal is projected to fall to just...",
+      "wind is expected to overtake gas by...",
+      "nuclear power remained relatively stable throughout"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Electricity generation by source, 2000-2030 (2025 and 2030 projected)",
+      "unit": "%",
+      "xLabel": "Year",
+      "yLabel": "% of total generation",
+      "categories": [
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025",
+        "2030"
+      ],
+      "series": [
+        {
+          "name": "Coal",
+          "values": [
+            55,
+            51,
+            45,
+            36,
+            25,
+            16,
+            8
+          ]
+        },
+        {
+          "name": "Gas",
+          "values": [
+            23,
+            26,
+            29,
+            31,
+            31,
+            28,
+            24
+          ]
+        },
+        {
+          "name": "Nuclear",
+          "values": [
+            20,
+            19,
+            18,
+            17,
+            16,
+            15,
+            14
+          ]
+        },
+        {
+          "name": "Wind",
+          "values": [
+            2,
+            3,
+            6,
+            11,
+            17,
+            24,
+            30
+          ]
+        },
+        {
+          "name": "Solar",
+          "values": [
+            0,
+            1,
+            2,
+            5,
+            11,
+            17,
+            24
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-06",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "lifestyle",
+    "title": "Leisure time across age groups",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows the average number of hours per week that people in five age groups spent on four leisure activities in 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "time spent on social media declined steadily with age",
+      "the oldest group devoted considerably more time to...",
+      "exercise varied relatively little across the age groups"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Weekly hours spent on leisure activities by age group, 2025",
+      "unit": "hours",
+      "xLabel": "Age group",
+      "yLabel": "Hours per week",
+      "categories": [
+        "16-24",
+        "25-34",
+        "35-49",
+        "50-64",
+        "65+"
+      ],
+      "series": [
+        {
+          "name": "Streaming video",
+          "values": [
+            11.5,
+            10.2,
+            8.4,
+            7.9,
+            9.6
+          ]
+        },
+        {
+          "name": "Social media",
+          "values": [
+            14.2,
+            9.8,
+            6.1,
+            3.9,
+            1.8
+          ]
+        },
+        {
+          "name": "Reading",
+          "values": [
+            2.1,
+            2.6,
+            3,
+            4.4,
+            7.2
+          ]
+        },
+        {
+          "name": "Exercise",
+          "values": [
+            4.8,
+            4.1,
+            3.2,
+            3.5,
+            3.9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-07",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "finance",
+    "title": "Cash, cards and mobile payments",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows the percentage of adults in one country who used cash, cards or mobile payments as their main payment method between 2012 and 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "cash use fell sharply, from... to...",
+      "card use peaked in 2020 and declined thereafter",
+      "by 2024, mobile payments had almost caught up with..."
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Main payment method used by adults, 2012-2024",
+      "unit": "%",
+      "xLabel": "Year",
+      "yLabel": "% of adults",
+      "categories": [
+        "2012",
+        "2014",
+        "2016",
+        "2018",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Cash",
+          "values": [
+            58,
+            52,
+            45,
+            36,
+            22,
+            17,
+            13
+          ]
+        },
+        {
+          "name": "Card",
+          "values": [
+            38,
+            43,
+            47,
+            51,
+            55,
+            50,
+            44
+          ]
+        },
+        {
+          "name": "Mobile payments",
+          "values": [
+            4,
+            5,
+            8,
+            13,
+            23,
+            33,
+            43
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-08",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "food",
+    "title": "Why households waste food",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe pie chart below shows the main reasons for household food waste in one country in 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "just over a third of all waste was caused by...",
+      "this was followed by...",
+      "the remaining causes each accounted for less than..."
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "Reasons for household food waste, 2024",
+      "unit": "%",
+      "categories": [
+        "Food spoiled before use",
+        "Too much cooked or served",
+        "Past the date on the label",
+        "Leftovers on plates",
+        "Poor storage",
+        "Other"
+      ],
+      "series": [
+        {
+          "name": "Share",
+          "values": [
+            34,
+            23,
+            19,
+            13,
+            7,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-09",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "science",
+    "title": "Research spending in six countries",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows spending on research and development as a percentage of GDP in six countries in 2005, 2015 and 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "spending rose in every country except...",
+      "the most dramatic increase was seen in...",
+      "Brazil's spending remained broadly flat at around..."
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Research and development spending as % of GDP, 2005-2025",
+      "unit": "% of GDP",
+      "xLabel": "Country",
+      "yLabel": "% of GDP",
+      "categories": [
+        "South Korea",
+        "Israel",
+        "United States",
+        "Germany",
+        "China",
+        "Brazil"
+      ],
+      "series": [
+        {
+          "name": "2005",
+          "values": [
+            2.6,
+            4,
+            2.5,
+            2.4,
+            1.3,
+            1
+          ]
+        },
+        {
+          "name": "2015",
+          "values": [
+            4,
+            4.3,
+            2.8,
+            2.9,
+            2.1,
+            1.3
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            4.9,
+            5.6,
+            3.5,
+            3.1,
+            2.7,
+            1.2
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-10",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "housing",
+    "title": "Age of first-time home buyers",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows the average age of first-time home buyers in three countries between 1990 and 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "the average age rose in all three countries",
+      "South Korea saw the steepest rise, overtaking...",
+      "Germany's figure changed only marginally over the period"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Average age of first-time home buyers, 1990-2025",
+      "unit": "years",
+      "xLabel": "Year",
+      "yLabel": "Average age (years)",
+      "categories": [
+        "1990",
+        "1995",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "United States",
+          "values": [
+            29,
+            30,
+            30,
+            31,
+            30,
+            32,
+            33,
+            36
+          ]
+        },
+        {
+          "name": "Germany",
+          "values": [
+            33,
+            33,
+            34,
+            34,
+            34,
+            35,
+            35,
+            35
+          ]
+        },
+        {
+          "name": "South Korea",
+          "values": [
+            27,
+            28,
+            29,
+            31,
+            33,
+            35,
+            37,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-11",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "education",
+    "title": "International students by field of study",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows the number of international students enrolled in different fields of study at universities in one country in 2015 and 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "enrollment in computer science more than doubled",
+      "business, once the most popular field, saw a slight decline",
+      "arts and humanities experienced the sharpest fall"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "International students by field of study, 2015 and 2025",
+      "unit": "thousands",
+      "xLabel": "Field of study",
+      "yLabel": "Students (thousands)",
+      "categories": [
+        "Business",
+        "Engineering",
+        "Computer science",
+        "Medicine and health",
+        "Arts and humanities",
+        "Social sciences"
+      ],
+      "series": [
+        {
+          "name": "2015",
+          "values": [
+            96,
+            74,
+            38,
+            29,
+            33,
+            41
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            88,
+            81,
+            97,
+            44,
+            21,
+            39
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-12",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "work",
+    "title": "How freelancers find their projects",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe pie chart below shows how freelancers in one country found their most recent project in 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "online marketplaces were the single most common source",
+      "referrals from past clients came a close second",
+      "cold outreach was the least successful method, at..."
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "How freelancers found their most recent project, 2025",
+      "unit": "%",
+      "categories": [
+        "Online marketplaces",
+        "Referrals from past clients",
+        "Former employers",
+        "Social media",
+        "Networking events",
+        "Cold outreach"
+      ],
+      "series": [
+        {
+          "name": "Share",
+          "values": [
+            34,
+            27,
+            13,
+            12,
+            8,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-13",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "tourism",
+    "title": "Visitors to three types of attraction",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows the number of visitors to museums, theme parks and national parks in one country between 2017 and 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "visitor numbers collapsed in 2020 before recovering",
+      "national parks were far less affected than...",
+      "by 2024, museums had returned to roughly pre-2020 levels"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Visitors to museums, theme parks and national parks, 2017-2024",
+      "unit": "millions",
+      "xLabel": "Year",
+      "yLabel": "Visitors (millions)",
+      "categories": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Museums",
+          "values": [
+            42,
+            44,
+            45,
+            12,
+            19,
+            33,
+            40,
+            43
+          ]
+        },
+        {
+          "name": "Theme parks",
+          "values": [
+            36,
+            38,
+            40,
+            9,
+            22,
+            35,
+            39,
+            41
+          ]
+        },
+        {
+          "name": "National parks",
+          "values": [
+            28,
+            29,
+            31,
+            25,
+            37,
+            39,
+            38,
+            36
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-14",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "energy",
+    "title": "Energy use by sector in three cities",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows energy consumption in four sectors in three cities in 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "transport was the largest consumer in...",
+      "Toronto consumed considerably more energy than... in every sector",
+      "industry played a far greater role in Melbourne than in..."
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Energy consumption by sector in three cities, 2024",
+      "unit": "petajoules",
+      "xLabel": "Sector",
+      "yLabel": "Energy use (petajoules)",
+      "categories": [
+        "Residential",
+        "Commercial",
+        "Industry",
+        "Transport"
+      ],
+      "series": [
+        {
+          "name": "Lyon",
+          "values": [
+            38,
+            29,
+            22,
+            41
+          ]
+        },
+        {
+          "name": "Toronto",
+          "values": [
+            92,
+            78,
+            64,
+            110
+          ]
+        },
+        {
+          "name": "Melbourne",
+          "values": [
+            70,
+            55,
+            81,
+            95
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-15",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "technology",
+    "title": "Children's screen time by age",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows the average daily screen time outside school of children in three age groups between 2010 and 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "screen time rose steadily across all three groups",
+      "the 13-15 group briefly overtook the oldest group in 2022",
+      "there was a slight dip among younger children after..."
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Average daily screen time outside school by age group, 2010-2025",
+      "unit": "hours",
+      "xLabel": "Year",
+      "yLabel": "Hours per day",
+      "categories": [
+        "2010",
+        "2013",
+        "2016",
+        "2019",
+        "2022",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Ages 8-12",
+          "values": [
+            2.1,
+            2.6,
+            3.2,
+            3.9,
+            5.1,
+            4.8
+          ]
+        },
+        {
+          "name": "Ages 13-15",
+          "values": [
+            3.4,
+            4,
+            4.9,
+            5.8,
+            7.2,
+            7
+          ]
+        },
+        {
+          "name": "Ages 16-18",
+          "values": [
+            4.2,
+            4.6,
+            5.3,
+            6.1,
+            7,
+            7.4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-16",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "environment",
+    "title": "A city's greenhouse gas emissions",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe pie chart below shows the sources of greenhouse gas emissions in a large city in 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "buildings were responsible for the largest share, at...",
+      "road transport accounted for just over a quarter of...",
+      "aviation and waste together made up..."
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "Sources of greenhouse gas emissions in a large city, 2024",
+      "unit": "%",
+      "categories": [
+        "Buildings",
+        "Road transport",
+        "Industry",
+        "Waste",
+        "Aviation",
+        "Other"
+      ],
+      "series": [
+        {
+          "name": "Share",
+          "values": [
+            41,
+            27,
+            14,
+            8,
+            6,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-17",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "education",
+    "title": "Student living costs in four cities",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows the average monthly living costs of international students in four cities in 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "rent was by far the largest expense in every city",
+      "Boston was the most expensive city overall, while...",
+      "costs in Kuala Lumpur were a fraction of those in..."
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Average monthly living costs for international students, 2025",
+      "unit": "USD",
+      "xLabel": "Type of expense",
+      "yLabel": "USD per month",
+      "categories": [
+        "Rent",
+        "Food",
+        "Transport",
+        "Study materials",
+        "Leisure"
+      ],
+      "series": [
+        {
+          "name": "Boston",
+          "values": [
+            1650,
+            420,
+            90,
+            60,
+            180
+          ]
+        },
+        {
+          "name": "Berlin",
+          "values": [
+            780,
+            300,
+            60,
+            40,
+            150
+          ]
+        },
+        {
+          "name": "Sydney",
+          "values": [
+            1250,
+            450,
+            110,
+            55,
+            200
+          ]
+        },
+        {
+          "name": "Kuala Lumpur",
+          "values": [
+            380,
+            220,
+            30,
+            35,
+            90
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1a-18",
+    "stage": 3,
+    "type": "ielts_task1_academic",
+    "topic": "environment",
+    "title": "Freshwater use by sector",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows the amount of fresh water withdrawn for four purposes in one region between 1980 and 2020.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "agriculture consistently accounted for the vast majority of...",
+      "domestic use nearly tripled over the period",
+      "industrial use peaked in 2000 and then fell back"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Freshwater withdrawal by sector, 1980-2020",
+      "unit": "billion cubic meters",
+      "xLabel": "Year",
+      "yLabel": "Billion cubic meters",
+      "categories": [
+        "1980",
+        "1990",
+        "2000",
+        "2010",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Agriculture",
+          "values": [
+            210,
+            232,
+            248,
+            241,
+            226
+          ]
+        },
+        {
+          "name": "Industry",
+          "values": [
+            64,
+            82,
+            95,
+            88,
+            79
+          ]
+        },
+        {
+          "name": "Power generation",
+          "values": [
+            28,
+            33,
+            38,
+            47,
+            56
+          ]
+        },
+        {
+          "name": "Domestic",
+          "values": [
+            22,
+            30,
+            41,
+            52,
+            61
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w3-t1g-01",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "services",
+    "title": "Repeated internet outages",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYour home internet connection has stopped working several times in the past month. You work from home, and this has caused serious problems with your job. Write a letter to the internet service provider.\n\nIn your letter:\n- describe the problem and how often it has happened\n- explain how it has affected your work\n- say what you would like the company to do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I am writing to express my dissatisfaction with...",
+      "this has had a significant impact on...",
+      "I would therefore request that..."
+    ]
+  },
+  {
+    "id": "w3-t1g-02",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "work",
+    "title": "Asking for a flexible schedule",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou would like to take an evening course that will help you in your job, but the classes start before your normal finishing time. Write a letter to your manager.\n\nIn your letter:\n- describe the course you want to take\n- explain how it will benefit your work\n- suggest how you could change your working hours\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Ms. Carter,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I would like to request your approval for...",
+      "I am confident that this would enable me to...",
+      "I would be happy to make up the time by..."
+    ]
+  },
+  {
+    "id": "w3-t1g-03",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "friends",
+    "title": "Advice about moving to your city",
+    "prompt": "You should spend about 20 minutes on this task.\n\nA friend has been offered a job in the city where you live and is not sure whether to accept it. Write a letter to your friend.\n\nIn your letter:\n- say what you think of the job offer\n- describe what life is like in your city\n- offer some practical help if they decide to move\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I was thrilled to hear about...",
+      "the only real downside is...",
+      "if you do decide to take the plunge,..."
+    ]
+  },
+  {
+    "id": "w3-t1g-04",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "community",
+    "title": "Saving the local library",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYour local council plans to close the library in your area to save money. Write a letter to the council.\n\nIn your letter:\n- explain how you and others use the library\n- describe the effects that closing it would have\n- suggest other ways the council could save money\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I am writing in response to the proposal to...",
+      "the closure would have a disproportionate effect on...",
+      "a more cost-effective alternative might be to..."
+    ]
+  },
+  {
+    "id": "w3-t1g-05",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "travel",
+    "title": "Lost laptop and a billing error",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou recently stayed at a hotel while attending a conference. After you left, you realized that you had left your laptop in the room. You also noticed an error on your bill. Write a letter to the hotel manager.\n\nIn your letter:\n- give details of your stay and describe the laptop\n- explain the problem with your bill\n- say what you would like the hotel to do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I stayed at your hotel from... to...",
+      "upon reviewing my bill, I noticed a discrepancy",
+      "I would be grateful if you could arrange for..."
+    ]
+  },
+  {
+    "id": "w3-t1g-06",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "neighbors",
+    "title": "Noise from renovation work",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYour neighbor is renovating their apartment, and the work is very noisy, often starting early in the morning. You work from home. Write a letter to your neighbor.\n\nIn your letter:\n- explain how the noise is affecting you\n- show that you understand their situation\n- suggest a solution that would work for both of you\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mr. Hughes,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I hope you don't mind me getting in touch about...",
+      "I completely understand that the work needs to be done, but...",
+      "would it be possible to..."
+    ]
+  },
+  {
+    "id": "w3-t1g-07",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "friends",
+    "title": "Inviting a friend to visit",
+    "prompt": "You should spend about 20 minutes on this task.\n\nAn old friend who lives in another country has a two-week holiday next month. You would like them to come and visit you. Write a letter to your friend.\n\nIn your letter:\n- invite them to stay with you\n- suggest some things you could do together\n- give some practical information about the trip\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Alex,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "it would be wonderful if you could...",
+      "I've got a few ideas for things we could do",
+      "just let me know your dates and I'll..."
+    ]
+  },
+  {
+    "id": "w3-t1g-08",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "education",
+    "title": "Refund for a cancelled course",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou paid for a professional training course, but the company cancelled it two days before it started. They have offered you a place on a later course, but the new dates are not convenient for you. Write a letter to the training company.\n\nIn your letter:\n- give details of the course you booked\n- explain why the new dates are not suitable\n- say what you want the company to do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I was disappointed to be informed that...",
+      "unfortunately, the alternative dates clash with...",
+      "I would therefore like to request a full refund"
+    ]
+  },
+  {
+    "id": "w3-t1g-09",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "work",
+    "title": "Asking for a reference",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou are applying for a new job and need a reference from a former manager you worked with three years ago. Write a letter to your former manager.\n\nIn your letter:\n- remind them who you are and when you worked together\n- describe the job you are applying for\n- explain what you would like them to mention in the reference\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mr. Okafor,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I hope this letter finds you well",
+      "I am currently applying for a position as...",
+      "it would be particularly helpful if you could mention..."
+    ]
+  },
+  {
+    "id": "w3-t1g-10",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "media",
+    "title": "Responding to a newspaper article",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou recently read an article in a local newspaper which claimed that people who work from home are less productive than office workers. You disagree. Write a letter to the editor of the newspaper.\n\nIn your letter:\n- say which article you are writing about\n- explain why you disagree with it\n- suggest what the newspaper should do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Editor,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I am writing with regard to the article published on...",
+      "in my experience, the opposite is true",
+      "I would urge the newspaper to..."
+    ]
+  },
+  {
+    "id": "w3-t1g-11",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "friends",
+    "title": "Thanking a friend for help",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou were ill for several weeks recently, and a friend helped you a great deal during this time. Write a letter to your friend.\n\nIn your letter:\n- thank them for their help\n- explain how their help made a difference\n- suggest a way you would like to thank them\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Maria,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I don't know how I would have managed without...",
+      "it made all the difference when you...",
+      "I'd love to take you out for..."
+    ]
+  },
+  {
+    "id": "w3-t1g-12",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "travel",
+    "title": "Luggage with work equipment",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou recently flew to another city for a business meeting, but your suitcase, which contained important work equipment, did not arrive. Write a letter to the airline.\n\nIn your letter:\n- give details of your flight and your suitcase\n- explain how the problem affected your trip\n- say what you expect the airline to do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I am writing to report the loss of...",
+      "as a result, I was unable to...",
+      "I expect to be fully reimbursed for..."
+    ]
+  },
+  {
+    "id": "w3-t1g-13",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "housing",
+    "title": "Broken heating in winter",
+    "prompt": "You should spend about 20 minutes on this task.\n\nThe heating system in the apartment you rent has not been working properly for three weeks. You have already told your landlord once by phone, but nothing has happened. Write a letter to your landlord.\n\nIn your letter:\n- describe the problem with the heating\n- explain how it is affecting you\n- say what action you want the landlord to take\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mrs. Lewis,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "further to our phone conversation on...",
+      "the situation has become increasingly difficult",
+      "in light of this, I feel a reduction in rent would be fair"
+    ]
+  },
+  {
+    "id": "w3-t1g-14",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "volunteering",
+    "title": "Volunteering at a sports event",
+    "prompt": "You should spend about 20 minutes on this task.\n\nAn international sports event will take place in your city next year, and the organizers are looking for volunteers. Write a letter to the organizers.\n\nIn your letter:\n- explain why you would like to volunteer\n- describe the skills and experience you have\n- say what kind of role you would be interested in\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I would like to offer my services as...",
+      "I have extensive experience in...",
+      "I would be particularly well suited to..."
+    ]
+  },
+  {
+    "id": "w3-t1g-15",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "work",
+    "title": "Improving a networking group",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou are a member of a local professional networking group. You feel that the monthly meetings could be more useful. Write a letter to the organizer of the group.\n\nIn your letter:\n- say what you like about the group\n- explain what you think could be improved\n- suggest how you could help\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mr. Novak,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I have been a member of the group since...",
+      "one area where I feel there is room for improvement is...",
+      "I would be more than happy to..."
+    ]
+  },
+  {
+    "id": "w3-t1g-16",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "education",
+    "title": "Recommending an online course",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou recently completed an online course that you enjoyed very much. A friend has asked about it because they are thinking of doing a course too. Write a letter to your friend.\n\nIn your letter:\n- describe the course you took\n- explain what you found most useful\n- give your friend some advice about online learning\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Tom,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I can't recommend it highly enough",
+      "what really stood out for me was...",
+      "my one piece of advice would be to..."
+    ]
+  },
+  {
+    "id": "w3-t1g-17",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "services",
+    "title": "Disputing a car rental charge",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou recently rented a car. After you returned it, the rental company charged your credit card for damage that you are sure you did not cause. Write a letter to the car rental company.\n\nIn your letter:\n- give details of the rental\n- explain why you believe the charge is wrong\n- say what you want the company to do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I am writing to dispute a charge of...",
+      "I have photographs which clearly show that...",
+      "I request that the charge be refunded in full"
+    ]
+  },
+  {
+    "id": "w3-t1g-18",
+    "stage": 3,
+    "type": "ielts_task1_gt",
+    "topic": "education",
+    "title": "Asking for a deadline extension",
+    "prompt": "You should spend about 20 minutes on this task.\n\nYou are taking a part-time course, and an important assignment is due next week. Because of an unexpected situation, you will not be able to finish it on time. Write a letter to your course instructor.\n\nIn your letter:\n- explain the situation\n- say how much of the assignment you have completed\n- suggest a new deadline\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Dr. Lindqvist,",
+    "wordRange": [
+      150,
+      200
+    ],
+    "timeLimitMin": 20,
+    "usefulPhrases": [
+      "I am writing to ask whether it would be possible to...",
+      "due to circumstances beyond my control,...",
+      "I would be able to submit the assignment by..."
+    ]
+  }
+]

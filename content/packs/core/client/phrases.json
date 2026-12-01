@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "cp-001",
+    "situation": "opening-a-call",
+    "phrase": "Thanks for making the time today.",
+    "tone": "warm",
+    "example": "Hi Laura, thanks for making the time today. I know it's a busy week for your team."
+  },
+  {
+    "id": "cp-002",
+    "situation": "opening-a-call",
+    "phrase": "Can you hear me okay?",
+    "tone": "neutral",
+    "example": "Before we start, can you hear me okay? My connection was a bit patchy earlier."
+  },
+  {
+    "id": "cp-003",
+    "situation": "opening-a-call",
+    "phrase": "Let me quickly introduce who's on our side.",
+    "tone": "neutral",
+    "example": "Let me quickly introduce who's on our side: Sara leads design, and Omar will handle the backend."
+  },
+  {
+    "id": "cp-004",
+    "situation": "opening-a-call",
+    "phrase": "Here's what I'd like to cover today: …",
+    "tone": "neutral",
+    "example": "Here's what I'd like to cover today: the launch checklist, the open bugs, and next week's priorities."
+  },
+  {
+    "id": "cp-005",
+    "situation": "opening-a-call",
+    "phrase": "Does that work for you, or is there anything you'd like to add?",
+    "tone": "warm",
+    "example": "That's the plan for the next 30 minutes. Does that work for you, or is there anything you'd like to add?"
+  },
+  {
+    "id": "cp-006",
+    "situation": "opening-a-call",
+    "phrase": "We have a hard stop at …, so let's make the most of it.",
+    "tone": "firm",
+    "example": "We have a hard stop at 3:30, so let's make the most of it and start with the budget question."
+  },
+  {
+    "id": "cp-007",
+    "situation": "opening-a-call",
+    "phrase": "Just to set expectations, the goal of this call is to …",
+    "tone": "firm",
+    "example": "Just to set expectations, the goal of this call is to agree on the scope, not to finalize the design."
+  },
+  {
+    "id": "cp-008",
+    "situation": "opening-a-call",
+    "phrase": "Should we wait a couple of minutes for … to join?",
+    "tone": "neutral",
+    "example": "Should we wait a couple of minutes for Mark to join, or would you prefer to get started?"
+  },
+  {
+    "id": "cp-009",
+    "situation": "opening-a-call",
+    "phrase": "Great to finally put a face to the name.",
+    "tone": "warm",
+    "example": "Great to finally put a face to the name after all those emails."
+  },
+  {
+    "id": "cp-010",
+    "situation": "opening-a-call",
+    "phrase": "Sorry to keep you waiting; my last meeting ran over.",
+    "tone": "neutral",
+    "example": "Sorry to keep you waiting; my last meeting ran over. Thanks for your patience."
+  },
+  {
+    "id": "cp-011",
+    "situation": "opening-a-call",
+    "phrase": "To pick up where we left off last week, …",
+    "tone": "neutral",
+    "example": "To pick up where we left off last week, you were going to check the logo files with your marketing team."
+  },
+  {
+    "id": "cp-012",
+    "situation": "opening-a-call",
+    "phrase": "Before we dive in, is there anything urgent on your end?",
+    "tone": "warm",
+    "example": "Before we dive in, is there anything urgent on your end that we should handle first?"
+  },
+  {
+    "id": "cp-013",
+    "situation": "opening-a-call",
+    "phrase": "I'll keep this brief and focus on the decisions we need from you.",
+    "tone": "firm",
+    "example": "I know your time is tight, so I'll keep this brief and focus on the decisions we need from you."
+  },
+  {
+    "id": "cp-014",
+    "situation": "opening-a-call",
+    "phrase": "Is it okay if I record this call for our notes?",
+    "tone": "neutral",
+    "example": "Is it okay if I record this call for our notes? We'll only use it internally."
+  },
+  {
+    "id": "cp-015",
+    "situation": "small-talk",
+    "phrase": "How's your week going so far?",
+    "tone": "warm",
+    "example": "Hi Daniel, how's your week going so far? Busy one?"
+  },
+  {
+    "id": "cp-016",
+    "situation": "small-talk",
+    "phrase": "Did you get a break over the holidays?",
+    "tone": "warm",
+    "example": "Did you get a break over the holidays, or were you working through them?"
+  },
+  {
+    "id": "cp-017",
+    "situation": "small-talk",
+    "phrase": "I saw the news about …, congratulations!",
+    "tone": "warm",
+    "example": "I saw the news about your Series A round on LinkedIn, congratulations!"
+  },
+  {
+    "id": "cp-018",
+    "situation": "small-talk",
+    "phrase": "What's the weather like over there?",
+    "tone": "neutral",
+    "example": "What's the weather like over there? We're finally getting some sun here."
+  },
+  {
+    "id": "cp-019",
+    "situation": "small-talk",
+    "phrase": "It must be pretty late for you, right?",
+    "tone": "warm",
+    "example": "It must be pretty late for you, right? I really appreciate you staying on for this."
+  },
+  {
+    "id": "cp-020",
+    "situation": "small-talk",
+    "phrase": "Any plans for the weekend?",
+    "tone": "neutral",
+    "example": "Any plans for the weekend, or are you taking it easy?"
+  },
+  {
+    "id": "cp-021",
+    "situation": "small-talk",
+    "phrase": "How did … go?",
+    "tone": "neutral",
+    "example": "How did the trade show in Berlin go? I remember you were worried about the booth."
+  },
+  {
+    "id": "cp-022",
+    "situation": "small-talk",
+    "phrase": "That sounds amazing. I'd love to visit someday.",
+    "tone": "warm",
+    "example": "Lisbon in the spring? That sounds amazing. I'd love to visit someday."
+  },
+  {
+    "id": "cp-023",
+    "situation": "small-talk",
+    "phrase": "Things have been busy, but in a good way.",
+    "tone": "neutral",
+    "example": "Things have been busy, but in a good way. We just wrapped up two big launches."
+  },
+  {
+    "id": "cp-024",
+    "situation": "small-talk",
+    "phrase": "Anyway, I don't want to take up too much of your time, so let's get into it.",
+    "tone": "firm",
+    "example": "Glad the trip went well. Anyway, I don't want to take up too much of your time, so let's get into it."
+  },
+  {
+    "id": "cp-025",
+    "situation": "small-talk",
+    "phrase": "I hope the team is settling in after …",
+    "tone": "warm",
+    "example": "I hope the team is settling in after the move to the new office."
+  },
+  {
+    "id": "cp-026",
+    "situation": "small-talk",
+    "phrase": "Is it a public holiday there this week?",
+    "tone": "neutral",
+    "example": "Is it a public holiday there this week? I got a few auto-replies from your team."
+  },
+  {
+    "id": "cp-027",
+    "situation": "small-talk",
+    "phrase": "Good to hear. Shall we get started?",
+    "tone": "firm",
+    "example": "Good to hear. Shall we get started? I know we only have half an hour."
+  },
+  {
+    "id": "cp-028",
+    "situation": "understanding-requirements",
+    "phrase": "Could you walk me through how your team uses … today?",
+    "tone": "neutral",
+    "example": "Could you walk me through how your team uses the current booking system today?"
+  },
+  {
+    "id": "cp-029",
+    "situation": "understanding-requirements",
+    "phrase": "What problem are you trying to solve with this?",
+    "tone": "neutral",
+    "example": "Before we talk about features, what problem are you trying to solve with this?"
+  },
+  {
+    "id": "cp-030",
+    "situation": "understanding-requirements",
+    "phrase": "Who are the main users, and what do they need to get done?",
+    "tone": "neutral",
+    "example": "Who are the main users of the dashboard, and what do they need to get done each day?"
+  },
+  {
+    "id": "cp-031",
+    "situation": "understanding-requirements",
+    "phrase": "What would success look like six months after launch?",
+    "tone": "warm",
+    "example": "What would success look like six months after launch? More sign-ups, fewer support tickets, something else?"
+  },
+  {
+    "id": "cp-032",
+    "situation": "understanding-requirements",
+    "phrase": "Which of these are must-haves, and which are nice-to-haves?",
+    "tone": "firm",
+    "example": "That's a long list. Which of these are must-haves for launch, and which are nice-to-haves?"
+  },
+  {
+    "id": "cp-033",
+    "situation": "understanding-requirements",
+    "phrase": "Is there anything you've tried before that didn't work?",
+    "tone": "neutral",
+    "example": "Is there anything you've tried before that didn't work? It helps us avoid the same traps."
+  },
+  {
+    "id": "cp-034",
+    "situation": "understanding-requirements",
+    "phrase": "Are there any sites or apps you really like that we can use as a reference?",
+    "tone": "warm",
+    "example": "Are there any sites or apps you really like that we can use as a reference for the look and feel?"
+  },
+  {
+    "id": "cp-035",
+    "situation": "understanding-requirements",
+    "phrase": "Let me play that back to make sure I've got it right.",
+    "tone": "neutral",
+    "example": "Let me play that back to make sure I've got it right: you need a members area, online payments, and a simple admin panel."
+  },
+  {
+    "id": "cp-036",
+    "situation": "understanding-requirements",
+    "phrase": "Are there any technical constraints we should know about?",
+    "tone": "neutral",
+    "example": "Are there any technical constraints we should know about, like existing hosting or systems we have to connect to?"
+  },
+  {
+    "id": "cp-037",
+    "situation": "understanding-requirements",
+    "phrase": "Who has the final say on this?",
+    "tone": "firm",
+    "example": "Who has the final say on the design, so we know whose sign-off we need?"
+  },
+  {
+    "id": "cp-038",
+    "situation": "understanding-requirements",
+    "phrase": "What's driving the deadline?",
+    "tone": "neutral",
+    "example": "What's driving the March deadline? Is it tied to a campaign or an event?"
+  },
+  {
+    "id": "cp-039",
+    "situation": "understanding-requirements",
+    "phrase": "That's really helpful context.",
+    "tone": "warm",
+    "example": "That's really helpful context. It explains why the checkout flow matters so much to you."
+  },
+  {
+    "id": "cp-040",
+    "situation": "understanding-requirements",
+    "phrase": "I'll put this into a short requirements summary for you to review.",
+    "tone": "firm",
+    "example": "I'll put this into a short requirements summary for you to review, and we won't start building until you've approved it."
+  },
+  {
+    "id": "cp-041",
+    "situation": "clarifying-questions",
+    "phrase": "Just so I'm clear, do you mean … or …?",
+    "tone": "neutral",
+    "example": "Just so I'm clear, do you mean a full redesign or just a refresh of the homepage?"
+  },
+  {
+    "id": "cp-042",
+    "situation": "clarifying-questions",
+    "phrase": "When you say …, what exactly do you have in mind?",
+    "tone": "neutral",
+    "example": "When you say 'more modern,' what exactly do you have in mind? Colors, layout, or both?"
+  },
+  {
+    "id": "cp-043",
+    "situation": "clarifying-questions",
+    "phrase": "Could you give me an example?",
+    "tone": "warm",
+    "example": "That makes sense in general. Could you give me an example of a report your team would need?"
+  },
+  {
+    "id": "cp-044",
+    "situation": "clarifying-questions",
+    "phrase": "Sorry, I didn't quite catch that. Could you say that again?",
+    "tone": "neutral",
+    "example": "Sorry, I didn't quite catch that. Could you say that again? The line dropped for a second."
+  },
+  {
+    "id": "cp-045",
+    "situation": "clarifying-questions",
+    "phrase": "Correct me if I'm wrong, but …",
+    "tone": "neutral",
+    "example": "Correct me if I'm wrong, but I think the app only needs to work on iOS for the first release."
+  },
+  {
+    "id": "cp-046",
+    "situation": "clarifying-questions",
+    "phrase": "So if I understand correctly, …",
+    "tone": "neutral",
+    "example": "So if I understand correctly, the client portal should be ready before the new pricing goes live."
+  },
+  {
+    "id": "cp-047",
+    "situation": "clarifying-questions",
+    "phrase": "Can I ask a quick follow-up on that?",
+    "tone": "warm",
+    "example": "Can I ask a quick follow-up on that? How many people will need admin access?"
+  },
+  {
+    "id": "cp-048",
+    "situation": "clarifying-questions",
+    "phrase": "Is that a hard requirement or more of a preference?",
+    "tone": "firm",
+    "example": "Is that a hard requirement or more of a preference? It affects the estimate quite a bit."
+  },
+  {
+    "id": "cp-049",
+    "situation": "clarifying-questions",
+    "phrase": "How would you like us to handle …?",
+    "tone": "neutral",
+    "example": "How would you like us to handle the old blog posts? Should we move all of them or just the last two years?"
+  },
+  {
+    "id": "cp-050",
+    "situation": "clarifying-questions",
+    "phrase": "Just to double-check, …",
+    "tone": "neutral",
+    "example": "Just to double-check, the deadline is the 15th in your time zone, right?"
+  },
+  {
+    "id": "cp-051",
+    "situation": "clarifying-questions",
+    "phrase": "What happens if …?",
+    "tone": "neutral",
+    "example": "What happens if a customer cancels after the trial ends? Should they keep access until the end of the month?"
+  },
+  {
+    "id": "cp-052",
+    "situation": "clarifying-questions",
+    "phrase": "I want to make sure we're on the same page about …",
+    "tone": "firm",
+    "example": "I want to make sure we're on the same page about revisions: two rounds are included, and extra rounds are billed hourly."
+  },
+  {
+    "id": "cp-053",
+    "situation": "clarifying-questions",
+    "phrase": "That's a good point. Can you tell me a bit more about why that matters?",
+    "tone": "warm",
+    "example": "That's a good point. Can you tell me a bit more about why offline mode matters for your field team?"
+  },
+  {
+    "id": "cp-054",
+    "situation": "clarifying-questions",
+    "phrase": "Would it help if I sent over a quick sketch so we can confirm?",
+    "tone": "warm",
+    "example": "Would it help if I sent over a quick sketch of the flow so we can confirm it before we build anything?"
+  },
+  {
+    "id": "cp-055",
+    "situation": "estimates-and-timelines",
+    "phrase": "Based on what we know so far, we're looking at roughly …",
+    "tone": "neutral",
+    "example": "Based on what we know so far, we're looking at roughly six to eight weeks for the first version."
+  },
+  {
+    "id": "cp-056",
+    "situation": "estimates-and-timelines",
+    "phrase": "I'd rather give you an accurate number than a fast one.",
+    "tone": "firm",
+    "example": "I'd rather give you an accurate number than a fast one, so let me check with the team and get back to you tomorrow."
+  },
+  {
+    "id": "cp-057",
+    "situation": "estimates-and-timelines",
+    "phrase": "That estimate assumes …",
+    "tone": "neutral",
+    "example": "That estimate assumes we get the final content from you by the end of next week."
+  },
+  {
+    "id": "cp-058",
+    "situation": "estimates-and-timelines",
+    "phrase": "The biggest unknown is …",
+    "tone": "neutral",
+    "example": "The biggest unknown is the integration with your ERP, so I've added a buffer for that."
+  },
+  {
+    "id": "cp-059",
+    "situation": "estimates-and-timelines",
+    "phrase": "We can hit that date if we …",
+    "tone": "neutral",
+    "example": "We can hit that date if we move the reporting module to phase two."
+  },
+  {
+    "id": "cp-060",
+    "situation": "estimates-and-timelines",
+    "phrase": "Here's a rough breakdown by phase.",
+    "tone": "neutral",
+    "example": "Here's a rough breakdown by phase: two weeks for design, four for development, and one for testing."
+  },
+  {
+    "id": "cp-061",
+    "situation": "estimates-and-timelines",
+    "phrase": "I'll send you a detailed estimate by …",
+    "tone": "warm",
+    "example": "Thanks for all the detail. I'll send you a detailed estimate by Thursday afternoon."
+  },
+  {
+    "id": "cp-062",
+    "situation": "estimates-and-timelines",
+    "phrase": "To be honest, that timeline is very tight.",
+    "tone": "firm",
+    "example": "To be honest, that timeline is very tight. We could do it, but quality would suffer, and I don't want that for you."
+  },
+  {
+    "id": "cp-063",
+    "situation": "estimates-and-timelines",
+    "phrase": "We usually build in a buffer for testing and feedback.",
+    "tone": "neutral",
+    "example": "We usually build in a buffer for testing and feedback, so the launch date has a few days of breathing room."
+  },
+  {
+    "id": "cp-064",
+    "situation": "estimates-and-timelines",
+    "phrase": "Once we've finished discovery, we can firm up the numbers.",
+    "tone": "neutral",
+    "example": "Once we've finished discovery, we can firm up the numbers and give you a fixed price."
+  },
+  {
+    "id": "cp-065",
+    "situation": "estimates-and-timelines",
+    "phrase": "What's more important to you: the date or the full feature set?",
+    "tone": "firm",
+    "example": "What's more important to you: the date or the full feature set? We can protect one, but probably not both."
+  },
+  {
+    "id": "cp-066",
+    "situation": "estimates-and-timelines",
+    "phrase": "I'm confident we can deliver this by …",
+    "tone": "warm",
+    "example": "I'm confident we can deliver this by the end of April, and I'll flag any risk as soon as I see it."
+  },
+  {
+    "id": "cp-067",
+    "situation": "estimates-and-timelines",
+    "phrase": "This is a ballpark figure, not a final quote.",
+    "tone": "firm",
+    "example": "This is a ballpark figure, not a final quote, but it should help you plan your budget."
+  },
+  {
+    "id": "cp-068",
+    "situation": "pushing-back-politely",
+    "phrase": "I see where you're coming from, but …",
+    "tone": "neutral",
+    "example": "I see where you're coming from, but skipping testing would put the launch at real risk."
+  },
+  {
+    "id": "cp-069",
+    "situation": "pushing-back-politely",
+    "phrase": "Can I suggest an alternative?",
+    "tone": "warm",
+    "example": "Can I suggest an alternative? We launch the core features on time and add the chat feature two weeks later."
+  },
+  {
+    "id": "cp-070",
+    "situation": "pushing-back-politely",
+    "phrase": "I'd recommend against that, and here's why.",
+    "tone": "firm",
+    "example": "I'd recommend against that, and here's why: a pop-up on the first page view usually hurts conversions."
+  },
+  {
+    "id": "cp-071",
+    "situation": "pushing-back-politely",
+    "phrase": "That's definitely possible, but it would mean …",
+    "tone": "neutral",
+    "example": "That's definitely possible, but it would mean moving the launch by about a week."
+  },
+  {
+    "id": "cp-072",
+    "situation": "pushing-back-politely",
+    "phrase": "I want to be upfront about the trade-off here.",
+    "tone": "firm",
+    "example": "I want to be upfront about the trade-off here: faster delivery means fewer features in version one."
+  },
+  {
+    "id": "cp-073",
+    "situation": "pushing-back-politely",
+    "phrase": "Would you be open to …?",
+    "tone": "warm",
+    "example": "Would you be open to testing both versions with real users before we decide?"
+  },
+  {
+    "id": "cp-074",
+    "situation": "pushing-back-politely",
+    "phrase": "In our experience, …",
+    "tone": "neutral",
+    "example": "In our experience, adding too many menu items makes it harder for visitors to find what they need."
+  },
+  {
+    "id": "cp-075",
+    "situation": "pushing-back-politely",
+    "phrase": "I hear you, and I think there might be a better way to get there.",
+    "tone": "warm",
+    "example": "I hear you, and I think there might be a better way to get there without rebuilding the whole page."
+  },
+  {
+    "id": "cp-076",
+    "situation": "pushing-back-politely",
+    "phrase": "I'm not sure that's the best option for you.",
+    "tone": "neutral",
+    "example": "I'm not sure that's the best option for you, since it would double your hosting costs."
+  },
+  {
+    "id": "cp-077",
+    "situation": "pushing-back-politely",
+    "phrase": "Let's take a step back and look at the goal.",
+    "tone": "neutral",
+    "example": "Let's take a step back and look at the goal. Is it more leads, or more time on the site?"
+  },
+  {
+    "id": "cp-078",
+    "situation": "pushing-back-politely",
+    "phrase": "I'd need to stand by our recommendation on this one.",
+    "tone": "firm",
+    "example": "I understand the pressure you're under, but I'd need to stand by our recommendation on this one."
+  },
+  {
+    "id": "cp-079",
+    "situation": "pushing-back-politely",
+    "phrase": "What if we tried … first and reviewed the results?",
+    "tone": "warm",
+    "example": "What if we tried the simpler version first and reviewed the results after a month?"
+  },
+  {
+    "id": "cp-080",
+    "situation": "pushing-back-politely",
+    "phrase": "I'm happy to do it your way, but I'd like to note the risk in writing.",
+    "tone": "firm",
+    "example": "I'm happy to do it your way, but I'd like to note the risk in writing so we're both clear on it."
+  },
+  {
+    "id": "cp-081",
+    "situation": "pushing-back-politely",
+    "phrase": "Help me understand what's behind this request.",
+    "tone": "neutral",
+    "example": "Help me understand what's behind this request. Has something changed on your side?"
+  },
+  {
+    "id": "cp-082",
+    "situation": "saying-no",
+    "phrase": "Unfortunately, that's not something we can take on.",
+    "tone": "firm",
+    "example": "Unfortunately, that's not something we can take on, as it's outside our area of expertise."
+  },
+  {
+    "id": "cp-083",
+    "situation": "saying-no",
+    "phrase": "I'm afraid we won't be able to …",
+    "tone": "neutral",
+    "example": "I'm afraid we won't be able to deliver it by Friday without cutting corners."
+  },
+  {
+    "id": "cp-084",
+    "situation": "saying-no",
+    "phrase": "That's not something we offer, but I can recommend someone who does.",
+    "tone": "warm",
+    "example": "That's not something we offer, but I can recommend a great agency that specializes in video production."
+  },
+  {
+    "id": "cp-085",
+    "situation": "saying-no",
+    "phrase": "I appreciate you thinking of us, but we'll have to pass on this one.",
+    "tone": "warm",
+    "example": "I appreciate you thinking of us for the project, but we'll have to pass on this one; our team is fully booked until June."
+  },
+  {
+    "id": "cp-086",
+    "situation": "saying-no",
+    "phrase": "We have a policy of not …",
+    "tone": "firm",
+    "example": "We have a policy of not starting development before the deposit is paid, and that applies to all our clients."
+  },
+  {
+    "id": "cp-087",
+    "situation": "saying-no",
+    "phrase": "I wish I could say yes, but …",
+    "tone": "warm",
+    "example": "I wish I could say yes, but adding a third developer this month just isn't possible."
+  },
+  {
+    "id": "cp-088",
+    "situation": "saying-no",
+    "phrase": "What I can do is …",
+    "tone": "warm",
+    "example": "We can't redesign the whole app this sprint. What I can do is fix the three screens your users complain about most."
+  },
+  {
+    "id": "cp-089",
+    "situation": "saying-no",
+    "phrase": "That wouldn't be the right call for the project.",
+    "tone": "firm",
+    "example": "Launching without a backup plan wouldn't be the right call for the project."
+  },
+  {
+    "id": "cp-090",
+    "situation": "saying-no",
+    "phrase": "I don't think we're the right fit for this.",
+    "tone": "neutral",
+    "example": "Honestly, I don't think we're the right fit for this. You need a team with deep blockchain experience."
+  },
+  {
+    "id": "cp-091",
+    "situation": "saying-no",
+    "phrase": "I have to be honest with you: we can't commit to that.",
+    "tone": "firm",
+    "example": "I have to be honest with you: we can't commit to that date with the current scope."
+  },
+  {
+    "id": "cp-092",
+    "situation": "saying-no",
+    "phrase": "Not at the moment, but let's revisit it after launch.",
+    "tone": "neutral",
+    "example": "Not at the moment, but let's revisit it after launch, when we have real usage data."
+  },
+  {
+    "id": "cp-093",
+    "situation": "saying-no",
+    "phrase": "That's not possible within the budget we agreed on.",
+    "tone": "firm",
+    "example": "That's not possible within the budget we agreed on, but we could look at it as a separate phase."
+  },
+  {
+    "id": "cp-094",
+    "situation": "saying-no",
+    "phrase": "I'd rather say no now than let you down later.",
+    "tone": "warm",
+    "example": "I'd rather say no now than let you down later. We simply don't have the capacity this month."
+  },
+  {
+    "id": "cp-095",
+    "situation": "scope-creep",
+    "phrase": "That's a great idea. Let's add it to the list for phase two.",
+    "tone": "warm",
+    "example": "A loyalty program? That's a great idea. Let's add it to the list for phase two."
+  },
+  {
+    "id": "cp-096",
+    "situation": "scope-creep",
+    "phrase": "That falls outside the original scope, so …",
+    "tone": "firm",
+    "example": "That falls outside the original scope, so I'll put together a short change request for you."
+  },
+  {
+    "id": "cp-097",
+    "situation": "scope-creep",
+    "phrase": "Happy to do that. I'll send over a quick quote for the extra work.",
+    "tone": "warm",
+    "example": "Happy to do that. I'll send over a quick quote for the extra work before we start."
+  },
+  {
+    "id": "cp-098",
+    "situation": "scope-creep",
+    "phrase": "Just to flag, this would add about … to the timeline.",
+    "tone": "neutral",
+    "example": "Just to flag, this would add about four days to the timeline."
+  },
+  {
+    "id": "cp-099",
+    "situation": "scope-creep",
+    "phrase": "Let's check this against the signed-off scope.",
+    "tone": "neutral",
+    "example": "Let's check this against the signed-off scope so we're both working from the same document."
+  },
+  {
+    "id": "cp-100",
+    "situation": "scope-creep",
+    "phrase": "If we add this, something else will need to move.",
+    "tone": "firm",
+    "example": "If we add this, something else will need to move. Which feature would you like to swap out?"
+  },
+  {
+    "id": "cp-101",
+    "situation": "scope-creep",
+    "phrase": "We've had quite a few small additions lately, so I'd like to …",
+    "tone": "neutral",
+    "example": "We've had quite a few small additions lately, so I'd like to review them together and agree on how to handle them."
+  },
+  {
+    "id": "cp-102",
+    "situation": "scope-creep",
+    "phrase": "I want to make sure we protect the launch date.",
+    "tone": "firm",
+    "example": "I want to make sure we protect the launch date, so let's park the new requests until after go-live."
+  },
+  {
+    "id": "cp-103",
+    "situation": "scope-creep",
+    "phrase": "Would you like this as part of a change request, or should we hold it for later?",
+    "tone": "neutral",
+    "example": "The client login idea is a good one. Would you like this as part of a change request, or should we hold it for later?"
+  },
+  {
+    "id": "cp-104",
+    "situation": "scope-creep",
+    "phrase": "We can absolutely build it; it's just a question of budget and timing.",
+    "tone": "warm",
+    "example": "A booking calendar? We can absolutely build it; it's just a question of budget and timing."
+  },
+  {
+    "id": "cp-105",
+    "situation": "scope-creep",
+    "phrase": "Each of these is small, but together they add up.",
+    "tone": "firm",
+    "example": "Each of these is small, but together they add up to roughly two extra weeks of work."
+  },
+  {
+    "id": "cp-106",
+    "situation": "scope-creep",
+    "phrase": "Let me log this so it doesn't get lost.",
+    "tone": "neutral",
+    "example": "Let me log this so it doesn't get lost, and I'll come back to you with an estimate on Monday."
+  },
+  {
+    "id": "cp-107",
+    "situation": "scope-creep",
+    "phrase": "I'm glad the project is growing, and I want to keep it under control for you.",
+    "tone": "warm",
+    "example": "I'm glad the project is growing, and I want to keep it under control for you, both on budget and on time."
+  },
+  {
+    "id": "cp-108",
+    "situation": "scope-creep",
+    "phrase": "The contract covers …, so anything beyond that is billed separately.",
+    "tone": "firm",
+    "example": "The contract covers two rounds of revisions, so anything beyond that is billed separately."
+  },
+  {
+    "id": "cp-109",
+    "situation": "progress-reports",
+    "phrase": "Here's a quick update on where things stand.",
+    "tone": "neutral",
+    "example": "Here's a quick update on where things stand: design is done, and development is about 60% complete."
+  },
+  {
+    "id": "cp-110",
+    "situation": "progress-reports",
+    "phrase": "We're on track for …",
+    "tone": "warm",
+    "example": "We're on track for the June 10 launch, and the team is in good shape."
+  },
+  {
+    "id": "cp-111",
+    "situation": "progress-reports",
+    "phrase": "This week we wrapped up …",
+    "tone": "neutral",
+    "example": "This week we wrapped up the checkout flow and started work on the order history page."
+  },
+  {
+    "id": "cp-112",
+    "situation": "progress-reports",
+    "phrase": "Next up, we'll be focusing on …",
+    "tone": "neutral",
+    "example": "Next up, we'll be focusing on performance and mobile testing."
+  },
+  {
+    "id": "cp-113",
+    "situation": "progress-reports",
+    "phrase": "One thing to keep an eye on is …",
+    "tone": "neutral",
+    "example": "One thing to keep an eye on is the payment gateway approval, which is still pending."
+  },
+  {
+    "id": "cp-114",
+    "situation": "progress-reports",
+    "phrase": "We need a decision from you on … by …",
+    "tone": "firm",
+    "example": "We need a decision from you on the color palette by Wednesday to stay on schedule."
+  },
+  {
+    "id": "cp-115",
+    "situation": "progress-reports",
+    "phrase": "Good news: …",
+    "tone": "warm",
+    "example": "Good news: the new search feature is live on staging, and it's much faster than we expected."
+  },
+  {
+    "id": "cp-116",
+    "situation": "progress-reports",
+    "phrase": "We're slightly behind on …, but we expect to catch up by …",
+    "tone": "neutral",
+    "example": "We're slightly behind on the admin panel, but we expect to catch up by the end of next week."
+  },
+  {
+    "id": "cp-117",
+    "situation": "progress-reports",
+    "phrase": "Overall, the project is in good shape.",
+    "tone": "warm",
+    "example": "Overall, the project is in good shape, with only a couple of minor issues left."
+  },
+  {
+    "id": "cp-118",
+    "situation": "progress-reports",
+    "phrase": "You can see the latest version on the staging link.",
+    "tone": "neutral",
+    "example": "You can see the latest version on the staging link. Feel free to click around and leave comments."
+  },
+  {
+    "id": "cp-119",
+    "situation": "progress-reports",
+    "phrase": "There are no blockers on our side right now.",
+    "tone": "neutral",
+    "example": "There are no blockers on our side right now, but we're still waiting on the API keys from your IT team."
+  },
+  {
+    "id": "cp-120",
+    "situation": "progress-reports",
+    "phrase": "To keep things moving, we'll need …",
+    "tone": "firm",
+    "example": "To keep things moving, we'll need the final product photos by Friday."
+  },
+  {
+    "id": "cp-121",
+    "situation": "progress-reports",
+    "phrase": "Let me know if you'd like a deeper dive into any of this.",
+    "tone": "warm",
+    "example": "That's the summary. Let me know if you'd like a deeper dive into any of this on our next call."
+  },
+  {
+    "id": "cp-122",
+    "situation": "bad-news-and-delays",
+    "phrase": "I wanted to give you a heads-up about …",
+    "tone": "neutral",
+    "example": "I wanted to give you a heads-up about a delay with the mobile app release."
+  },
+  {
+    "id": "cp-123",
+    "situation": "bad-news-and-delays",
+    "phrase": "Unfortunately, we've run into an issue with …",
+    "tone": "neutral",
+    "example": "Unfortunately, we've run into an issue with the payment provider's API, which has slowed us down."
+  },
+  {
+    "id": "cp-124",
+    "situation": "bad-news-and-delays",
+    "phrase": "I'd rather tell you now than surprise you later.",
+    "tone": "firm",
+    "example": "I'd rather tell you now than surprise you later: the launch will move by about a week."
+  },
+  {
+    "id": "cp-125",
+    "situation": "bad-news-and-delays",
+    "phrase": "Here's what happened, and here's what we're doing about it.",
+    "tone": "firm",
+    "example": "I'm sorry about the outage last night. Here's what happened, and here's what we're doing about it."
+  },
+  {
+    "id": "cp-126",
+    "situation": "bad-news-and-delays",
+    "phrase": "The new estimated date is …",
+    "tone": "neutral",
+    "example": "The new estimated date is May 22, and we've added a buffer so we don't have to move it again."
+  },
+  {
+    "id": "cp-127",
+    "situation": "bad-news-and-delays",
+    "phrase": "I'm sorry for the inconvenience this causes.",
+    "tone": "warm",
+    "example": "I'm sorry for the inconvenience this causes, especially with your campaign coming up."
+  },
+  {
+    "id": "cp-128",
+    "situation": "bad-news-and-delays",
+    "phrase": "To make up for the delay, we can …",
+    "tone": "warm",
+    "example": "To make up for the delay, we can launch the landing page first so your ads can still go live."
+  },
+  {
+    "id": "cp-129",
+    "situation": "bad-news-and-delays",
+    "phrase": "This one is on us.",
+    "tone": "firm",
+    "example": "This one is on us. We underestimated the data migration, and I take responsibility for that."
+  },
+  {
+    "id": "cp-130",
+    "situation": "bad-news-and-delays",
+    "phrase": "The impact on your launch is …",
+    "tone": "neutral",
+    "example": "The impact on your launch is limited: the core features will be ready on time, and only the reports will slip."
+  },
+  {
+    "id": "cp-131",
+    "situation": "bad-news-and-delays",
+    "phrase": "We've put a plan in place to make sure this doesn't happen again.",
+    "tone": "neutral",
+    "example": "We've put a plan in place to make sure this doesn't happen again, including daily checks on the server."
+  },
+  {
+    "id": "cp-132",
+    "situation": "bad-news-and-delays",
+    "phrase": "I know this isn't the news you were hoping for.",
+    "tone": "warm",
+    "example": "I know this isn't the news you were hoping for, and I appreciate your patience."
+  },
+  {
+    "id": "cp-133",
+    "situation": "bad-news-and-delays",
+    "phrase": "There are two options we can offer: …",
+    "tone": "neutral",
+    "example": "There are two options we can offer: launch on time with fewer features, or launch complete a week later."
+  },
+  {
+    "id": "cp-134",
+    "situation": "bad-news-and-delays",
+    "phrase": "I'll keep you posted daily until it's resolved.",
+    "tone": "warm",
+    "example": "I'll keep you posted daily until it's resolved, even if there's nothing new to report."
+  },
+  {
+    "id": "cp-135",
+    "situation": "bad-news-and-delays",
+    "phrase": "The delay is due to factors outside our control, but …",
+    "tone": "firm",
+    "example": "The delay is due to factors outside our control, but we're doing everything we can to minimize the impact."
+  },
+  {
+    "id": "cp-136",
+    "situation": "complaints",
+    "phrase": "I'm really sorry to hear that.",
+    "tone": "warm",
+    "example": "I'm really sorry to hear that the site was down during your sale."
+  },
+  {
+    "id": "cp-137",
+    "situation": "complaints",
+    "phrase": "Thank you for bringing this to my attention.",
+    "tone": "neutral",
+    "example": "Thank you for bringing this to my attention. I'm looking into it right now."
+  },
+  {
+    "id": "cp-138",
+    "situation": "complaints",
+    "phrase": "I completely understand your frustration.",
+    "tone": "warm",
+    "example": "I completely understand your frustration. Nobody wants broken forms on launch day."
+  },
+  {
+    "id": "cp-139",
+    "situation": "complaints",
+    "phrase": "Let me look into this and get back to you within …",
+    "tone": "neutral",
+    "example": "Let me look into this and get back to you within the hour."
+  },
+  {
+    "id": "cp-140",
+    "situation": "complaints",
+    "phrase": "You're right, that shouldn't have happened.",
+    "tone": "firm",
+    "example": "You're right, that shouldn't have happened, and we're fixing it today."
+  },
+  {
+    "id": "cp-141",
+    "situation": "complaints",
+    "phrase": "Can you tell me exactly what you saw?",
+    "tone": "neutral",
+    "example": "Can you tell me exactly what you saw, and on which device? A screenshot would really help."
+  },
+  {
+    "id": "cp-142",
+    "situation": "complaints",
+    "phrase": "Here's what we're going to do to fix it.",
+    "tone": "firm",
+    "example": "Here's what we're going to do to fix it: patch the bug tonight and test every form tomorrow morning."
+  },
+  {
+    "id": "cp-143",
+    "situation": "complaints",
+    "phrase": "I want to make this right.",
+    "tone": "warm",
+    "example": "I want to make this right, so I'll personally oversee the fix."
+  },
+  {
+    "id": "cp-144",
+    "situation": "complaints",
+    "phrase": "I understand why it looks that way, but let me explain what happened.",
+    "tone": "firm",
+    "example": "I understand why it looks that way, but let me explain what happened on our side."
+  },
+  {
+    "id": "cp-145",
+    "situation": "complaints",
+    "phrase": "I've escalated this to …",
+    "tone": "neutral",
+    "example": "I've escalated this to our lead developer, and she's already working on it."
+  },
+  {
+    "id": "cp-146",
+    "situation": "complaints",
+    "phrase": "Is there anything else that's been bothering you about the project?",
+    "tone": "warm",
+    "example": "Is there anything else that's been bothering you about the project? I'd rather hear it now."
+  },
+  {
+    "id": "cp-147",
+    "situation": "complaints",
+    "phrase": "To be fair to both sides, …",
+    "tone": "firm",
+    "example": "To be fair to both sides, this design was approved in writing on March 3, but I still want to find a solution with you."
+  },
+  {
+    "id": "cp-148",
+    "situation": "complaints",
+    "phrase": "I appreciate your patience while we sort this out.",
+    "tone": "neutral",
+    "example": "I appreciate your patience while we sort this out. You'll have an update from me by 5 p.m."
+  },
+  {
+    "id": "cp-149",
+    "situation": "negotiating-price",
+    "phrase": "Our pricing reflects …",
+    "tone": "firm",
+    "example": "Our pricing reflects the senior team you'll be working with and the support we include after launch."
+  },
+  {
+    "id": "cp-150",
+    "situation": "negotiating-price",
+    "phrase": "Can you help me understand what budget you're working with?",
+    "tone": "neutral",
+    "example": "Can you help me understand what budget you're working with, so I can suggest the right option?"
+  },
+  {
+    "id": "cp-151",
+    "situation": "negotiating-price",
+    "phrase": "If budget is the main concern, we could …",
+    "tone": "warm",
+    "example": "If budget is the main concern, we could start with a smaller first phase and grow from there."
+  },
+  {
+    "id": "cp-152",
+    "situation": "negotiating-price",
+    "phrase": "We can be flexible on …, but not on …",
+    "tone": "firm",
+    "example": "We can be flexible on payment terms, but not on the hourly rate."
+  },
+  {
+    "id": "cp-153",
+    "situation": "negotiating-price",
+    "phrase": "If we lower the price, we'd need to adjust the scope.",
+    "tone": "firm",
+    "example": "If we lower the price, we'd need to adjust the scope, for example by removing the custom animations."
+  },
+  {
+    "id": "cp-154",
+    "situation": "negotiating-price",
+    "phrase": "What would it take to move forward today?",
+    "tone": "neutral",
+    "example": "We're very close. What would it take to move forward today?"
+  },
+  {
+    "id": "cp-155",
+    "situation": "negotiating-price",
+    "phrase": "I understand that other agencies may quote less.",
+    "tone": "neutral",
+    "example": "I understand that other agencies may quote less, but it's worth comparing what's included."
+  },
+  {
+    "id": "cp-156",
+    "situation": "negotiating-price",
+    "phrase": "We'd be happy to offer … if you commit to …",
+    "tone": "warm",
+    "example": "We'd be happy to offer a 5% discount if you commit to a 12-month retainer."
+  },
+  {
+    "id": "cp-157",
+    "situation": "negotiating-price",
+    "phrase": "That's below what we can do and still deliver the quality you expect.",
+    "tone": "firm",
+    "example": "Thanks for the offer of $8,000, but that's below what we can do and still deliver the quality you expect."
+  },
+  {
+    "id": "cp-158",
+    "situation": "negotiating-price",
+    "phrase": "Let's find a number that works for both of us.",
+    "tone": "warm",
+    "example": "Let's find a number that works for both of us without cutting the things that matter."
+  },
+  {
+    "id": "cp-159",
+    "situation": "negotiating-price",
+    "phrase": "I'll need to check with my team before I can agree to that.",
+    "tone": "neutral",
+    "example": "That's a big change, so I'll need to check with my team before I can agree to that."
+  },
+  {
+    "id": "cp-160",
+    "situation": "negotiating-price",
+    "phrase": "Here's what you get for that investment: …",
+    "tone": "neutral",
+    "example": "Here's what you get for that investment: design, development, testing, and three months of support."
+  },
+  {
+    "id": "cp-161",
+    "situation": "negotiating-price",
+    "phrase": "Let's meet in the middle at …",
+    "tone": "warm",
+    "example": "You offered $18,000 and we quoted $22,000, so let's meet in the middle at $20,000 with the same scope."
+  },
+  {
+    "id": "cp-162",
+    "situation": "asking-for-payment",
+    "phrase": "Just a friendly reminder that invoice … is due on …",
+    "tone": "warm",
+    "example": "Just a friendly reminder that invoice #1042 is due on Friday."
+  },
+  {
+    "id": "cp-163",
+    "situation": "asking-for-payment",
+    "phrase": "I'm following up on invoice …, which is now … days overdue.",
+    "tone": "firm",
+    "example": "I'm following up on invoice #1042, which is now 14 days overdue."
+  },
+  {
+    "id": "cp-164",
+    "situation": "asking-for-payment",
+    "phrase": "Could you let me know when we can expect payment?",
+    "tone": "neutral",
+    "example": "Could you let me know when we can expect payment? It helps us plan our cash flow."
+  },
+  {
+    "id": "cp-165",
+    "situation": "asking-for-payment",
+    "phrase": "I've attached the invoice for the … milestone.",
+    "tone": "neutral",
+    "example": "I've attached the invoice for the design milestone, as agreed in the contract."
+  },
+  {
+    "id": "cp-166",
+    "situation": "asking-for-payment",
+    "phrase": "Is there anything holding up the payment on your side?",
+    "tone": "neutral",
+    "example": "Is there anything holding up the payment on your side, like a missing PO number?"
+  },
+  {
+    "id": "cp-167",
+    "situation": "asking-for-payment",
+    "phrase": "Per our agreement, payment is due within … days.",
+    "tone": "firm",
+    "example": "Per our agreement, payment is due within 15 days of each milestone."
+  },
+  {
+    "id": "cp-168",
+    "situation": "asking-for-payment",
+    "phrase": "We'll need the deposit before we can schedule the work.",
+    "tone": "firm",
+    "example": "We'll need the deposit before we can schedule the work, so we can reserve the team for you."
+  },
+  {
+    "id": "cp-169",
+    "situation": "asking-for-payment",
+    "phrase": "Happy to resend the invoice if it got lost.",
+    "tone": "warm",
+    "example": "Happy to resend the invoice if it got lost in your inbox."
+  },
+  {
+    "id": "cp-170",
+    "situation": "asking-for-payment",
+    "phrase": "Who's the best person in your finance team to contact about this?",
+    "tone": "neutral",
+    "example": "Who's the best person in your finance team to contact about this, so I don't keep bothering you?"
+  },
+  {
+    "id": "cp-171",
+    "situation": "asking-for-payment",
+    "phrase": "Unfortunately, we'll have to pause work until the outstanding balance is cleared.",
+    "tone": "firm",
+    "example": "We value working with you, but unfortunately, we'll have to pause work on Monday until the outstanding balance is cleared."
+  },
+  {
+    "id": "cp-172",
+    "situation": "asking-for-payment",
+    "phrase": "I know things get busy, so I just wanted to bring this back to the top of your inbox.",
+    "tone": "warm",
+    "example": "Hi Sam, I know things get busy, so I just wanted to bring this back to the top of your inbox. Invoice #2087 is still open."
+  },
+  {
+    "id": "cp-173",
+    "situation": "asking-for-payment",
+    "phrase": "Would it help to split the payment into installments?",
+    "tone": "warm",
+    "example": "Would it help to split the payment into two installments, one now and one at the end of the month?"
+  },
+  {
+    "id": "cp-174",
+    "situation": "asking-for-payment",
+    "phrase": "Could you confirm once the transfer has been made?",
+    "tone": "neutral",
+    "example": "Could you confirm once the transfer has been made, so I can let our accounts team know?"
+  },
+  {
+    "id": "cp-175",
+    "situation": "asking-for-feedback",
+    "phrase": "What are your first impressions?",
+    "tone": "warm",
+    "example": "We've just shared the homepage mockup. What are your first impressions?"
+  },
+  {
+    "id": "cp-176",
+    "situation": "asking-for-feedback",
+    "phrase": "Is this heading in the right direction?",
+    "tone": "neutral",
+    "example": "Before we design the other pages, is this heading in the right direction?"
+  },
+  {
+    "id": "cp-177",
+    "situation": "asking-for-feedback",
+    "phrase": "If you could change one thing, what would it be?",
+    "tone": "neutral",
+    "example": "If you could change one thing about the onboarding flow, what would it be?"
+  },
+  {
+    "id": "cp-178",
+    "situation": "asking-for-feedback",
+    "phrase": "Please be as honest as you can; it really helps us.",
+    "tone": "warm",
+    "example": "Please be as honest as you can; it really helps us get it right faster."
+  },
+  {
+    "id": "cp-179",
+    "situation": "asking-for-feedback",
+    "phrase": "Could you send all your comments by …?",
+    "tone": "firm",
+    "example": "Could you send all your comments by Tuesday, in one document, so we can keep to the schedule?"
+  },
+  {
+    "id": "cp-180",
+    "situation": "asking-for-feedback",
+    "phrase": "Is there anything that doesn't feel quite right yet?",
+    "tone": "warm",
+    "example": "Is there anything that doesn't feel quite right yet, even if you can't put your finger on why?"
+  },
+  {
+    "id": "cp-181",
+    "situation": "asking-for-feedback",
+    "phrase": "When you say you don't like it, is it the … or the …?",
+    "tone": "neutral",
+    "example": "When you say you don't like it, is it the colors or the layout?"
+  },
+  {
+    "id": "cp-182",
+    "situation": "asking-for-feedback",
+    "phrase": "Which option do you prefer, and why?",
+    "tone": "neutral",
+    "example": "We've prepared two versions of the pricing page. Which option do you prefer, and why?"
+  },
+  {
+    "id": "cp-183",
+    "situation": "asking-for-feedback",
+    "phrase": "How has … been working for your team?",
+    "tone": "warm",
+    "example": "It's been a month since launch. How has the new system been working for your team?"
+  },
+  {
+    "id": "cp-184",
+    "situation": "asking-for-feedback",
+    "phrase": "Would you be willing to write a short review?",
+    "tone": "warm",
+    "example": "We really enjoyed this project. Would you be willing to write a short review on Clutch?"
+  },
+  {
+    "id": "cp-185",
+    "situation": "asking-for-feedback",
+    "phrase": "What could we have done better?",
+    "tone": "neutral",
+    "example": "Looking back, what could we have done better on this project?"
+  },
+  {
+    "id": "cp-186",
+    "situation": "asking-for-feedback",
+    "phrase": "To keep things on schedule, we'll treat no response as approval after …",
+    "tone": "firm",
+    "example": "To keep things on schedule, we'll treat no response as approval after five business days."
+  },
+  {
+    "id": "cp-187",
+    "situation": "asking-for-feedback",
+    "phrase": "Could you consolidate feedback from your team before sending it over?",
+    "tone": "firm",
+    "example": "Could you consolidate feedback from your team before sending it over? Conflicting comments slow us down."
+  },
+  {
+    "id": "cp-188",
+    "situation": "closing-and-following-up",
+    "phrase": "Let me quickly recap what we agreed.",
+    "tone": "neutral",
+    "example": "Let me quickly recap what we agreed: we'll send the proposal on Monday, and you'll share the brand guide."
+  },
+  {
+    "id": "cp-189",
+    "situation": "closing-and-following-up",
+    "phrase": "I'll send a summary of the call with next steps.",
+    "tone": "neutral",
+    "example": "I'll send a summary of the call with next steps by the end of the day."
+  },
+  {
+    "id": "cp-190",
+    "situation": "closing-and-following-up",
+    "phrase": "Thanks again for your time today.",
+    "tone": "warm",
+    "example": "Thanks again for your time today. It was great to hear more about your plans."
+  },
+  {
+    "id": "cp-191",
+    "situation": "closing-and-following-up",
+    "phrase": "Just following up on …",
+    "tone": "neutral",
+    "example": "Just following up on the proposal I sent last Tuesday. Have you had a chance to look it over?"
+  },
+  {
+    "id": "cp-192",
+    "situation": "closing-and-following-up",
+    "phrase": "What's the best next step from here?",
+    "tone": "neutral",
+    "example": "What's the best next step from here: a call with your CTO or a written proposal?"
+  },
+  {
+    "id": "cp-193",
+    "situation": "closing-and-following-up",
+    "phrase": "Can we put a time in the calendar for …?",
+    "tone": "firm",
+    "example": "Can we put a time in the calendar for next week to go through the contract?"
+  },
+  {
+    "id": "cp-194",
+    "situation": "closing-and-following-up",
+    "phrase": "Let me know if anything comes up in the meantime.",
+    "tone": "warm",
+    "example": "Let me know if anything comes up in the meantime. I'm always happy to jump on a quick call."
+  },
+  {
+    "id": "cp-195",
+    "situation": "closing-and-following-up",
+    "phrase": "Who else should be involved in the decision?",
+    "tone": "neutral",
+    "example": "Who else should be involved in the decision, so we can include them in the next meeting?"
+  },
+  {
+    "id": "cp-196",
+    "situation": "closing-and-following-up",
+    "phrase": "Looking forward to working together.",
+    "tone": "warm",
+    "example": "Thanks for signing off on the proposal. Looking forward to working together!"
+  },
+  {
+    "id": "cp-197",
+    "situation": "closing-and-following-up",
+    "phrase": "When do you expect to make a decision?",
+    "tone": "firm",
+    "example": "When do you expect to make a decision? We'd like to reserve the team for you if the timing works."
+  },
+  {
+    "id": "cp-198",
+    "situation": "closing-and-following-up",
+    "phrase": "I don't want to fill up your inbox, so this will be my last follow-up for now.",
+    "tone": "firm",
+    "example": "I don't want to fill up your inbox, so this will be my last follow-up for now. The offer stays open until the end of the month."
+  },
+  {
+    "id": "cp-199",
+    "situation": "closing-and-following-up",
+    "phrase": "Is there anything else you need from us to move forward?",
+    "tone": "neutral",
+    "example": "Is there anything else you need from us to move forward, like a case study or references?"
+  },
+  {
+    "id": "cp-200",
+    "situation": "closing-and-following-up",
+    "phrase": "It was a pleasure working with you on this.",
+    "tone": "warm",
+    "example": "It was a pleasure working with you on this, and we'd love to help with the next phase."
+  }
+]

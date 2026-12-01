@@ -1,0 +1,1582 @@
+[
+  {
+    "id": "s4-p1-01",
+    "stage": 4,
+    "type": "part1",
+    "topic": "silence",
+    "title": "Silence",
+    "instructions": "Answer each question in 3-4 sentences. Aim for natural, idiomatic English and vary your sentence openings.",
+    "questions": [
+      "Are you comfortable with silence?",
+      "Do you prefer to work in complete silence?",
+      "How do you feel when there is a long silence in a conversation?",
+      "Are silences on calls more awkward than silences in person?",
+      "Do you think the world has become too noisy?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Far more than I used to be, actually.",
+      "I'd go so far as to say silence is underrated.",
+      "On calls, a pause can easily be misread as ..."
+    ]
+  },
+  {
+    "id": "s4-p1-02",
+    "stage": 4,
+    "type": "part1",
+    "topic": "advice",
+    "title": "Giving and taking advice",
+    "instructions": "Answer as you would in the real test: relaxed, precise and personal. Add a small twist or contrast to each answer.",
+    "questions": [
+      "Do people often come to you for advice?",
+      "Do you find it easy to take advice from others?",
+      "Who do you usually ask for advice?",
+      "Have you ever given advice that you later regretted?",
+      "Is online advice ever trustworthy?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Every so often, yes, mostly about ...",
+      "I'm better at giving it than taking it, if I'm honest.",
+      "It all hinges on who's giving it."
+    ]
+  },
+  {
+    "id": "s4-p1-03",
+    "stage": 4,
+    "type": "part1",
+    "topic": "waiting",
+    "title": "Waiting in line",
+    "instructions": "Give short but rich answers. Use at least one idiom or less common phrase, but only where it sounds natural.",
+    "questions": [
+      "How do you feel about waiting in line?",
+      "What do you usually do while you wait?",
+      "Are people in your country good at waiting their turn?",
+      "Would you pay extra to skip a line?",
+      "Has technology reduced the time we spend waiting?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "It's not my favorite pastime, let's put it that way.",
+      "I tend to use the time to ...",
+      "In principle, no, but in practice ..."
+    ]
+  },
+  {
+    "id": "s4-p1-04",
+    "stage": 4,
+    "type": "part1",
+    "topic": "names",
+    "title": "Names",
+    "instructions": "Answer each question in 3-4 sentences. Aim for natural, idiomatic English and vary your sentence openings.",
+    "questions": [
+      "Does your name have a special meaning?",
+      "Who chose your name?",
+      "Do people ever mispronounce your name?",
+      "Would you ever change your name?",
+      "How do you remember the names of new clients?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "As far as I know, it means ...",
+      "It happens all the time with international clients.",
+      "I've gotten into the habit of ..."
+    ]
+  },
+  {
+    "id": "s4-p1-05",
+    "stage": 4,
+    "type": "part1",
+    "topic": "numbers",
+    "title": "Numbers and math",
+    "instructions": "Answer as you would in the real test: relaxed, precise and personal. Add a small twist or contrast to each answer.",
+    "questions": [
+      "Were you good at math at school?",
+      "Do you use math in your daily work?",
+      "Are you good at remembering numbers?",
+      "Do you have a lucky number?",
+      "Do you think everyone needs to understand basic statistics?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I wasn't a natural, but I got by.",
+      "More than I ever expected to, especially when ...",
+      "Without some grasp of statistics, people are easily misled."
+    ]
+  },
+  {
+    "id": "s4-p1-06",
+    "stage": 4,
+    "type": "part1",
+    "topic": "humor",
+    "title": "Humor",
+    "instructions": "Give short but rich answers. Use at least one idiom or less common phrase, but only where it sounds natural.",
+    "questions": [
+      "What kind of things make you laugh?",
+      "Do you use humor at work?",
+      "Is it hard to understand jokes in another language?",
+      "Do you think humor differs a lot between cultures?",
+      "Have you ever told a joke that went badly?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I have a fairly dry sense of humor.",
+      "Humor rarely survives translation intact.",
+      "Let's just say it didn't land the way I'd hoped."
+    ]
+  },
+  {
+    "id": "s4-p1-07",
+    "stage": 4,
+    "type": "part1",
+    "topic": "politeness",
+    "title": "Politeness",
+    "instructions": "Answer each question in 3-4 sentences. Aim for natural, idiomatic English and vary your sentence openings.",
+    "questions": [
+      "What does it mean to be polite in your culture?",
+      "Are people more polite online or in person?",
+      "Is it possible to be too polite?",
+      "Have you ever been confused by politeness rules in another culture?",
+      "Do you think politeness matters more in emails than in conversation?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "It largely comes down to ...",
+      "Excessive politeness can come across as insincere.",
+      "In writing, tone is much easier to get wrong."
+    ]
+  },
+  {
+    "id": "s4-p1-08",
+    "stage": 4,
+    "type": "part1",
+    "topic": "boredom",
+    "title": "Boredom",
+    "instructions": "Answer as you would in the real test: relaxed, precise and personal. Add a small twist or contrast to each answer.",
+    "questions": [
+      "When was the last time you felt bored?",
+      "What do you do when you are bored?",
+      "Were you often bored as a child?",
+      "Do you think boredom can be useful?",
+      "Do phones make it impossible to be bored?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I genuinely can't remember the last time.",
+      "If anything, boredom can spark ...",
+      "We've almost engineered boredom out of our lives."
+    ]
+  },
+  {
+    "id": "s4-p1-09",
+    "stage": 4,
+    "type": "part1",
+    "topic": "the sky",
+    "title": "The sky and stars",
+    "instructions": "Give short but rich answers. Use at least one idiom or less common phrase, but only where it sounds natural.",
+    "questions": [
+      "Do you ever look up at the night sky?",
+      "Can you see the stars where you live?",
+      "Are you interested in space?",
+      "Do you prefer sunrises or sunsets?",
+      "Would you travel to space if you had the chance?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Not as often as I'd like.",
+      "Light pollution makes it almost impossible to ...",
+      "I'd jump at the chance, provided ..."
+    ]
+  },
+  {
+    "id": "s4-p1-10",
+    "stage": 4,
+    "type": "part1",
+    "topic": "promises",
+    "title": "Promises",
+    "instructions": "Answer each question in 3-4 sentences. Aim for natural, idiomatic English and vary your sentence openings.",
+    "questions": [
+      "Do you always keep your promises?",
+      "Is it ever acceptable to break a promise?",
+      "Have you ever made a promise you could not keep?",
+      "Do you think people take promises less seriously these days?",
+      "How do you avoid overpromising at work?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I try very hard to, yes.",
+      "Circumstances change, and sometimes ...",
+      "I've learned to underpromise and overdeliver."
+    ]
+  },
+  {
+    "id": "s4-p1-11",
+    "stage": 4,
+    "type": "part1",
+    "topic": "luck",
+    "title": "Luck",
+    "instructions": "Answer as you would in the real test: relaxed, precise and personal. Add a small twist or contrast to each answer.",
+    "questions": [
+      "Do you consider yourself a lucky person?",
+      "Do you believe in luck, or do people make their own luck?",
+      "Have you ever had a stroke of luck at work?",
+      "Do people in your country have any lucky objects or numbers?",
+      "Do you ever play games of chance?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "On balance, I'd say I've been fortunate.",
+      "Luck tends to favor those who ...",
+      "It was a case of being in the right place at the right time."
+    ]
+  },
+  {
+    "id": "s4-p1-12",
+    "stage": 4,
+    "type": "part1",
+    "topic": "history",
+    "title": "History",
+    "instructions": "Give short but rich answers. Use at least one idiom or less common phrase, but only where it sounds natural.",
+    "questions": [
+      "Did you enjoy history at school?",
+      "Which historical period interests you most?",
+      "Do you like visiting historical places?",
+      "Do you know much about your family history?",
+      "Is history still useful in a world that changes so fast?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Not at the time, but it's grown on me.",
+      "I've always been fascinated by ...",
+      "If anything, history is more relevant than ever."
+    ]
+  },
+  {
+    "id": "s4-p2-01",
+    "stage": 4,
+    "type": "part2",
+    "topic": "values",
+    "title": "A principle you live by",
+    "instructions": "Make notes for one minute, then speak for the full three minutes. Move beyond the story and reflect on what it says about you.",
+    "questions": [
+      "Do your principles ever conflict with what your clients want?"
+    ],
+    "cueCard": {
+      "topic": "Describe a principle or value that guides your decisions.",
+      "bullets": [
+        "what the principle is",
+        "where it comes from",
+        "a situation where you followed it"
+      ],
+      "closing": "and explain whether it has ever been difficult to stick to."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The principle I keep coming back to is ...",
+      "It was put to the test when ...",
+      "Sticking to it has occasionally cost me ..."
+    ]
+  },
+  {
+    "id": "s4-p2-02",
+    "stage": 4,
+    "type": "part2",
+    "topic": "decisions",
+    "title": "A decision with incomplete information",
+    "instructions": "Plan in one minute and speak for three. Use the bullets as a guide, not a script, and finish with a thoughtful conclusion.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a time you had to make an important decision without all the information you needed.",
+      "bullets": [
+        "what the decision was",
+        "what information was missing",
+        "how you made the decision"
+      ],
+      "closing": "and explain how things turned out and what you would do differently."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I had to go with my gut, essentially.",
+      "What I didn't know at the time was ...",
+      "With the benefit of hindsight, ..."
+    ]
+  },
+  {
+    "id": "s4-p2-03",
+    "stage": 4,
+    "type": "part2",
+    "topic": "technology",
+    "title": "An invention you think is overrated",
+    "instructions": "Make notes for one minute, then speak for the full three minutes. Move beyond the story and reflect on what it says about you.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe an invention or product that you think is overrated.",
+      "bullets": [
+        "what it is",
+        "why it is popular",
+        "what problems it has"
+      ],
+      "closing": "and explain why you think people value it more than they should."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I'm probably in the minority here, but ...",
+      "The hype largely rests on ...",
+      "That's not to say it's useless, but ..."
+    ]
+  },
+  {
+    "id": "s4-p2-04",
+    "stage": 4,
+    "type": "part2",
+    "topic": "responsibility",
+    "title": "Balancing two competing responsibilities",
+    "instructions": "Plan in one minute and speak for three. Use the bullets as a guide, not a script, and finish with a thoughtful conclusion.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a time you had to balance two responsibilities that pulled you in different directions.",
+      "bullets": [
+        "what the two responsibilities were",
+        "why they conflicted",
+        "what you chose to prioritize"
+      ],
+      "closing": "and explain how you feel about that choice now."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I was caught between ... and ...",
+      "Something had to give, and in the end ...",
+      "I'm at peace with the decision, although ..."
+    ]
+  },
+  {
+    "id": "s4-p2-05",
+    "stage": 4,
+    "type": "part2",
+    "topic": "communication",
+    "title": "A public figure who communicates well",
+    "instructions": "Make notes for one minute, then speak for the full three minutes. Move beyond the story and reflect on what it says about you.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a public figure whose way of communicating you admire.",
+      "bullets": [
+        "who the person is",
+        "how you know about them",
+        "what is special about how they speak or write"
+      ],
+      "closing": "and explain what you have learned from them."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "What sets them apart is ...",
+      "They have a knack for ...",
+      "I've consciously borrowed their habit of ..."
+    ]
+  },
+  {
+    "id": "s4-p2-06",
+    "stage": 4,
+    "type": "part2",
+    "topic": "persuasion",
+    "title": "A time someone changed your view",
+    "instructions": "Plan in one minute and speak for three. Use the bullets as a guide, not a script, and finish with a thoughtful conclusion.",
+    "questions": [
+      "Are you generally easy to persuade?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time someone persuaded you to change a strongly held opinion.",
+      "bullets": [
+        "what your original opinion was",
+        "who persuaded you",
+        "what arguments they used"
+      ],
+      "closing": "and explain why you found their argument convincing."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I was absolutely convinced that ...",
+      "What won me over wasn't the facts, but ...",
+      "Grudgingly, I had to admit that ..."
+    ]
+  },
+  {
+    "id": "s4-p2-07",
+    "stage": 4,
+    "type": "part2",
+    "topic": "client work",
+    "title": "Saying no to an important client",
+    "instructions": "Make notes for one minute, then speak for the full three minutes. Move beyond the story and reflect on what it says about you.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a time you had to say no to an important client or person.",
+      "bullets": [
+        "who it was",
+        "what they asked for",
+        "how you said no"
+      ],
+      "closing": "and explain how the relationship was affected."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Agreeing would have meant ...",
+      "I framed it in terms of their interests, not mine.",
+      "Paradoxically, the relationship grew stronger because ..."
+    ]
+  },
+  {
+    "id": "s4-p2-08",
+    "stage": 4,
+    "type": "part2",
+    "topic": "design",
+    "title": "A design that changed your thinking",
+    "instructions": "Plan in one minute and speak for three. Use the bullets as a guide, not a script, and finish with a thoughtful conclusion.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a piece of design, art or architecture that changed how you think about something.",
+      "bullets": [
+        "what it is",
+        "where you saw it",
+        "what it made you notice"
+      ],
+      "closing": "and explain how your thinking changed."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "At first glance, it seemed fairly unremarkable.",
+      "It made me realize how much ...",
+      "I've never looked at ... the same way since."
+    ]
+  },
+  {
+    "id": "s4-p2-09",
+    "stage": 4,
+    "type": "part2",
+    "topic": "feedback",
+    "title": "Criticism that helped you grow",
+    "instructions": "Make notes for one minute, then speak for the full three minutes. Move beyond the story and reflect on what it says about you.",
+    "questions": [
+      "How do you prefer to receive feedback?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you received criticism that turned out to be valuable.",
+      "bullets": [
+        "who gave you the criticism",
+        "what they said",
+        "how you reacted at first"
+      ],
+      "closing": "and explain how it helped you improve."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "My first instinct was to get defensive.",
+      "Once the sting wore off, I could see that ...",
+      "It's probably the most useful feedback I've ever had."
+    ]
+  },
+  {
+    "id": "s4-p2-10",
+    "stage": 4,
+    "type": "part2",
+    "topic": "traditions",
+    "title": "A tradition that should change",
+    "instructions": "Plan in one minute and speak for three. Use the bullets as a guide, not a script, and finish with a thoughtful conclusion.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a tradition or custom that you think should change.",
+      "bullets": [
+        "what the tradition is",
+        "where it is practiced",
+        "why people still follow it"
+      ],
+      "closing": "and explain how you think it should change and why."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I'm aware this may be a sensitive topic, but ...",
+      "It made sense in its original context, when ...",
+      "Rather than abolishing it, I'd like to see it ..."
+    ]
+  },
+  {
+    "id": "s4-p2-11",
+    "stage": 4,
+    "type": "part2",
+    "topic": "goals",
+    "title": "A long-term goal you are working toward",
+    "instructions": "Make notes for one minute, then speak for the full three minutes. Move beyond the story and reflect on what it says about you.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a long-term goal you are working toward.",
+      "bullets": [
+        "what the goal is",
+        "when you set it",
+        "how you measure your progress"
+      ],
+      "closing": "and explain what keeps you motivated when progress is slow."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The goal itself is fairly simple: ...",
+      "I keep track of it by ...",
+      "On the days when I'm tempted to give up, I remind myself ..."
+    ]
+  },
+  {
+    "id": "s4-p2-12",
+    "stage": 4,
+    "type": "part2",
+    "topic": "careers",
+    "title": "A conversation that shaped your career",
+    "instructions": "Plan in one minute and speak for three. Use the bullets as a guide, not a script, and finish with a thoughtful conclusion.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a conversation that had a big effect on your career.",
+      "bullets": [
+        "who you were talking to",
+        "when and where it took place",
+        "what was said"
+      ],
+      "closing": "and explain how your career might have been different without it."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "It seemed like a casual chat at the time.",
+      "One remark in particular stuck with me:",
+      "Had it not been for that conversation, I'd probably ..."
+    ]
+  },
+  {
+    "id": "s4-p3-01",
+    "stage": 4,
+    "type": "part3",
+    "topic": "negotiation",
+    "title": "Negotiating across cultures",
+    "instructions": "Discuss each question in depth. Build a nuanced argument, consider objections, and reach a balanced conclusion.",
+    "questions": [
+      "How do cultural differences affect the way people negotiate?",
+      "Is directness a strength or a weakness in international negotiation?",
+      "Should negotiators adapt to the other side's culture, or stay true to their own style?",
+      "Why do some negotiations fail even when both sides would benefit from a deal?",
+      "Can trust be built over email and video calls as well as in person?",
+      "Is a good deal one where both sides feel slightly unhappy?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "It's not so much a question of ... as of ...",
+      "That's a fair point, but it overlooks ...",
+      "There's a case to be made for ..."
+    ]
+  },
+  {
+    "id": "s4-p3-02",
+    "stage": 4,
+    "type": "part3",
+    "topic": "persuasion",
+    "title": "The ethics of persuasion",
+    "instructions": "Treat each question like a short debate. Take a clear position, admit its weak points, and explain why you still hold it.",
+    "questions": [
+      "Where is the line between persuasion and manipulation?",
+      "Is it ethical to use psychological techniques to sell products?",
+      "Should professionals ever tell clients what they want to hear rather than the truth?",
+      "Are emotional arguments less legitimate than logical ones?",
+      "Has the internet made people easier or harder to persuade?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "The crux of the matter is intent.",
+      "I'd go so far as to say ...",
+      "Granted, ..., yet ..."
+    ]
+  },
+  {
+    "id": "s4-p3-03",
+    "stage": 4,
+    "type": "part3",
+    "topic": "client expectations",
+    "title": "Managing client expectations",
+    "instructions": "Discuss each question in depth. Build a nuanced argument, consider objections, and reach a balanced conclusion.",
+    "questions": [
+      "Why do clients so often expect more than they are paying for?",
+      "How firm should a service provider be about the original scope of a project?",
+      "Is it ever right to accept a client's unreasonable deadline to win the work?",
+      "How should a professional push back when a client's idea is likely to fail?",
+      "Who carries more responsibility for a failed project: the client or the provider?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "In my line of work, ...",
+      "Far be it from me to blame clients, but ...",
+      "Saying yes too readily tends to backfire."
+    ]
+  },
+  {
+    "id": "s4-p3-04",
+    "stage": 4,
+    "type": "part3",
+    "topic": "power",
+    "title": "Power in business relationships",
+    "instructions": "Treat each question like a short debate. Take a clear position, admit its weak points, and explain why you still hold it.",
+    "questions": [
+      "What gives one side more power in a business relationship?",
+      "How can a small supplier negotiate with a much larger client?",
+      "Should large companies be allowed to pay their suppliers months late?",
+      "Is it wise to depend on one big client for most of your income?",
+      "Can a business relationship be equal when one side holds the money?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "Leverage isn't only about size.",
+      "The smaller party often underestimates ...",
+      "That cuts both ways."
+    ]
+  },
+  {
+    "id": "s4-p3-05",
+    "stage": 4,
+    "type": "part3",
+    "topic": "meritocracy",
+    "title": "Merit and fairness",
+    "instructions": "Discuss each question in depth. Build a nuanced argument, consider objections, and reach a balanced conclusion.",
+    "questions": [
+      "Do modern societies really reward talent and hard work?",
+      "Is it fair that some jobs pay hundreds of times more than others?",
+      "Should employers judge candidates on qualifications or on potential?",
+      "Can the idea of meritocracy make inequality seem justified?",
+      "What role does luck play in professional success?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "In theory, yes, but in practice ...",
+      "The uncomfortable truth is that ...",
+      "I'd be inclined to argue that ..."
+    ]
+  },
+  {
+    "id": "s4-p3-06",
+    "stage": 4,
+    "type": "part3",
+    "topic": "future of work",
+    "title": "Income and the future of work",
+    "instructions": "Treat each question like a short debate. Take a clear position, admit its weak points, and explain why you still hold it.",
+    "questions": [
+      "If machines do more of the work, how should people earn a living?",
+      "Would a guaranteed basic income make people less motivated to work?",
+      "Should work still be central to people's identity?",
+      "How should governments support people whose skills become outdated?",
+      "Will the gap between highly skilled and less skilled workers keep growing?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "It's tempting to assume that ..., but ...",
+      "If anything, ...",
+      "The evidence so far is mixed."
+    ]
+  },
+  {
+    "id": "s4-p3-07",
+    "stage": 4,
+    "type": "part3",
+    "topic": "climate",
+    "title": "Climate change and responsibility",
+    "instructions": "Discuss each question in depth. Build a nuanced argument, consider objections, and reach a balanced conclusion.",
+    "questions": [
+      "Should individuals feel guilty about their own carbon footprint?",
+      "Is it fair to ask developing countries to limit their growth to protect the climate?",
+      "Can businesses be trusted to reduce emissions without strict regulation?",
+      "Is optimism or fear a better way to motivate action on climate change?",
+      "Will technology solve the climate crisis, or do we need to change how we live?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "Framing it as individual guilt rather misses the point.",
+      "There's an inherent tension between ... and ...",
+      "Neither alone will be enough."
+    ]
+  },
+  {
+    "id": "s4-p3-08",
+    "stage": 4,
+    "type": "part3",
+    "topic": "regulation",
+    "title": "Regulating technology companies",
+    "instructions": "Treat each question like a short debate. Take a clear position, admit its weak points, and explain why you still hold it.",
+    "questions": [
+      "Have large technology companies become too powerful?",
+      "Should governments regulate social media in the same way as newspapers?",
+      "Can regulation keep up with the speed of technological change?",
+      "Who should decide what content is acceptable online?",
+      "Does strict regulation protect people or stop innovation?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "The sheer scale of these companies means ...",
+      "Regulators are perpetually playing catch-up.",
+      "It's a false choice between ... and ..."
+    ]
+  },
+  {
+    "id": "s4-p3-09",
+    "stage": 4,
+    "type": "part3",
+    "topic": "humanities",
+    "title": "The value of the humanities",
+    "instructions": "Discuss each question in depth. Build a nuanced argument, consider objections, and reach a balanced conclusion.",
+    "questions": [
+      "Are subjects like philosophy, history and literature still worth studying?",
+      "Should universities be judged by how much their graduates earn?",
+      "What can business learn from the arts?",
+      "Will critical thinking matter more or less as AI becomes more capable?",
+      "Is a narrow, specialized education a risk in a fast-changing world?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "Their value is harder to measure, not smaller.",
+      "Reducing education to earnings overlooks ...",
+      "Ironically, as machines get smarter, ..."
+    ]
+  },
+  {
+    "id": "s4-p3-10",
+    "stage": 4,
+    "type": "part3",
+    "topic": "memory",
+    "title": "History and public memory",
+    "instructions": "Treat each question like a short debate. Take a clear position, admit its weak points, and explain why you still hold it.",
+    "questions": [
+      "Should countries remove monuments to controversial historical figures?",
+      "Who decides which parts of history are taught in schools?",
+      "Can a nation learn from its past mistakes?",
+      "Should we judge historical figures by today's moral standards?",
+      "How is the internet changing the way we remember events?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "This is a genuinely difficult question.",
+      "Context is everything here.",
+      "There's a risk of erasing rather than learning from ..."
+    ]
+  },
+  {
+    "id": "s4-p3-11",
+    "stage": 4,
+    "type": "part3",
+    "topic": "expertise",
+    "title": "Trust in experts",
+    "instructions": "Discuss each question in depth. Build a nuanced argument, consider objections, and reach a balanced conclusion.",
+    "questions": [
+      "Why has trust in experts declined in many countries?",
+      "Should experts simplify their message to reach the public?",
+      "How should ordinary people decide which experts to believe?",
+      "Is it healthy for the public to question experts?",
+      "What happens to a society when people no longer agree on basic facts?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "Healthy skepticism is one thing; outright distrust is another.",
+      "Part of the blame lies with ...",
+      "The consequences are far-reaching."
+    ]
+  },
+  {
+    "id": "s4-p3-12",
+    "stage": 4,
+    "type": "part3",
+    "topic": "attention",
+    "title": "The attention economy",
+    "instructions": "Treat each question like a short debate. Take a clear position, admit its weak points, and explain why you still hold it.",
+    "questions": [
+      "Why do companies compete so fiercely for our attention?",
+      "Are people losing the ability to concentrate for long periods?",
+      "Should apps be designed to limit how long people use them?",
+      "Who should be responsible for protecting children's attention: parents, schools or companies?",
+      "Is a short attention span a problem or simply an adaptation to modern life?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 210,
+    "usefulPhrases": [
+      "Attention has effectively become a currency.",
+      "I'm not convinced it's as simple as ...",
+      "One could argue that ..."
+    ]
+  },
+  {
+    "id": "s4-rt-01",
+    "stage": 4,
+    "type": "retell",
+    "topic": "argument",
+    "title": "A persuasive but flawed argument",
+    "instructions": "Retell an argument you heard or read this week that sounded persuasive but had a weakness. Present it fairly, then explain the flaw.",
+    "questions": [
+      "What was the argument?",
+      "Why did it sound convincing?",
+      "Where exactly is the weakness?",
+      "How could the argument be made stronger?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "On the surface, the argument is compelling.",
+      "Where it falls apart is ...",
+      "To be fair to the author, ..."
+    ]
+  },
+  {
+    "id": "s4-rt-02",
+    "stage": 4,
+    "type": "retell",
+    "topic": "evidence",
+    "title": "An editorial with weak evidence",
+    "instructions": "Retell an editorial or opinion piece from this week and evaluate its evidence. Say which claims are well supported and which are not.",
+    "questions": [
+      "What is the writer's position?",
+      "What evidence do they give?",
+      "Which claims are not supported?",
+      "What evidence would change your mind?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The piece rests largely on ...",
+      "That's a fair point, but it overlooks ...",
+      "I'd want to see ... before accepting that."
+    ]
+  },
+  {
+    "id": "s4-rt-03",
+    "stage": 4,
+    "type": "retell",
+    "topic": "headlines",
+    "title": "A misleading headline",
+    "instructions": "Retell a story from this week where the headline did not match the article. Explain what the headline suggested and what the article actually said.",
+    "questions": [
+      "What did the headline say?",
+      "What did the article actually report?",
+      "Why might the editors have chosen that headline?",
+      "What harm can this cause?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The headline would have you believe ...",
+      "Buried in the fifth paragraph is ...",
+      "It's a classic case of ..."
+    ]
+  },
+  {
+    "id": "s4-rt-04",
+    "stage": 4,
+    "type": "retell",
+    "topic": "interviews",
+    "title": "An interview that avoided questions",
+    "instructions": "Retell an interview from this week where the person avoided answering directly. Explain the techniques they used and what they were hiding.",
+    "questions": [
+      "Who was interviewed, and about what?",
+      "Which question did they avoid?",
+      "How did they avoid it?",
+      "What do you think the real answer was?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Rather than answering, she pivoted to ...",
+      "It was a textbook non-answer.",
+      "Reading between the lines, ..."
+    ]
+  },
+  {
+    "id": "s4-rt-05",
+    "stage": 4,
+    "type": "retell",
+    "topic": "ethics",
+    "title": "A debate about AI ethics",
+    "instructions": "Retell a discussion from this week about the ethics of artificial intelligence. Present the strongest argument on each side, then give your verdict.",
+    "questions": [
+      "What ethical question was discussed?",
+      "What was the strongest argument for?",
+      "What was the strongest argument against?",
+      "Where do you stand, and why?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The case in favor rests on ...",
+      "Critics counter that ...",
+      "On balance, I come down on the side of ..."
+    ]
+  },
+  {
+    "id": "s4-rt-06",
+    "stage": 4,
+    "type": "retell",
+    "topic": "history",
+    "title": "A news story with historical roots",
+    "instructions": "Retell a current news story from this week and explain the history behind it. Show how the past helps us understand the present.",
+    "questions": [
+      "What is the current story?",
+      "What historical events led to it?",
+      "What do most reports leave out?",
+      "What does history suggest will happen next?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "To understand this, you have to go back to ...",
+      "What's often overlooked is ...",
+      "If history is anything to go by, ..."
+    ]
+  },
+  {
+    "id": "s4-rt-07",
+    "stage": 4,
+    "type": "retell",
+    "topic": "negotiation",
+    "title": "A strike, dispute or trade deal",
+    "instructions": "Retell a story from this week about a labor dispute, trade deal or political negotiation. Analyze each side's leverage and predict the outcome.",
+    "questions": [
+      "Who are the parties?",
+      "What does each side want?",
+      "What leverage does each side have?",
+      "How do you think it will end?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Each side is under pressure to ...",
+      "The union's main source of leverage is ...",
+      "My guess is that they'll settle on ..."
+    ]
+  },
+  {
+    "id": "s4-rt-08",
+    "stage": 4,
+    "type": "retell",
+    "topic": "strategy",
+    "title": "A company's strategy in the news",
+    "instructions": "Retell an article from this week about a company's business strategy. Evaluate whether the strategy is smart and what risks it carries.",
+    "questions": [
+      "Which company is it, and what is the strategy?",
+      "What problem is it trying to solve?",
+      "What are the main risks?",
+      "Would you advise them to go ahead?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The thinking behind the move is ...",
+      "The risk, of course, is that ...",
+      "If I were advising them, I'd ..."
+    ]
+  },
+  {
+    "id": "s4-rt-09",
+    "stage": 4,
+    "type": "retell",
+    "topic": "books",
+    "title": "A book review or extract",
+    "instructions": "Retell a book review, author interview or book extract you came across this week. Explain the book's central idea and whether it deserves attention.",
+    "questions": [
+      "What is the book, and who wrote it?",
+      "What is its central idea?",
+      "How has it been received?",
+      "Would you read it, and why?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The book's central claim is that ...",
+      "Reviewers have been divided over ...",
+      "It's on my list, mainly because ..."
+    ]
+  },
+  {
+    "id": "s4-rt-10",
+    "stage": 4,
+    "type": "retell",
+    "topic": "science",
+    "title": "A scientific controversy",
+    "instructions": "Retell a story from this week about a scientific finding that experts disagree on. Explain both positions in plain language.",
+    "questions": [
+      "What is the finding?",
+      "Why do some experts doubt it?",
+      "What would settle the question?",
+      "How should the public interpret it in the meantime?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The researchers claim that ...",
+      "Skeptics point out that ...",
+      "Until more data comes in, ..."
+    ]
+  },
+  {
+    "id": "s4-rt-11",
+    "stage": 4,
+    "type": "retell",
+    "topic": "speeches",
+    "title": "A speech and its techniques",
+    "instructions": "Retell a speech or presentation you watched this week. Focus on how the speaker persuaded the audience, not only on what they said.",
+    "questions": [
+      "Who gave the speech, and to whom?",
+      "What was the main message?",
+      "Which persuasive techniques did the speaker use?",
+      "Did it work on you?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "The speaker opened with a story about ...",
+      "Notice how she used ... to ...",
+      "Rhetorically, it was very effective, but ..."
+    ]
+  },
+  {
+    "id": "s4-rt-12",
+    "stage": 4,
+    "type": "retell",
+    "topic": "crisis communication",
+    "title": "A company handling a crisis",
+    "instructions": "Retell a story from this week about how a company or organization communicated during a crisis. Judge what they did well and badly.",
+    "questions": [
+      "What was the crisis?",
+      "What did the organization say, and when?",
+      "What did they do well or badly?",
+      "What would you have advised them to say?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Their initial statement was ...",
+      "They made the mistake of ...",
+      "A better approach would have been to ..."
+    ]
+  },
+  {
+    "id": "s4-mk-01",
+    "stage": 4,
+    "type": "mock",
+    "topic": "persuasion",
+    "title": "Mock test: advertising and persuasion",
+    "instructions": "This is a full mock interview under exam conditions. Do all three parts without pausing, and aim for Band 8-9 range and precision.",
+    "questions": [
+      "Do you pay attention to advertisements?",
+      "Is there an advert you remember from your childhood?",
+      "Have you ever bought something because of an ad?",
+      "Do you find online ads annoying?",
+      "Do you trust recommendations from influencers?"
+    ],
+    "cueCard": {
+      "topic": "Describe an advertisement that persuaded you or someone you know.",
+      "bullets": [
+        "what it was advertising",
+        "where you saw it",
+        "what made it persuasive"
+      ],
+      "closing": "and explain whether the product lived up to the advertising."
+    },
+    "followUp": [
+      "What makes an advertisement truly persuasive?",
+      "Is it ethical for advertisers to target people's insecurities?",
+      "How should a business persuade clients who are skeptical of marketing?",
+      "Should there be stricter limits on political advertising?",
+      "Will people become immune to advertising over time?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "I like to think I'm immune to it, but ...",
+      "The clever thing about it was ...",
+      "I'd go so far as to say that ..."
+    ]
+  },
+  {
+    "id": "s4-mk-02",
+    "stage": 4,
+    "type": "mock",
+    "topic": "negotiation",
+    "title": "Mock test: negotiation in everyday life",
+    "instructions": "Run this exactly like the real test. In Part 3, argue, persuade and concede points the way a skilled negotiator would.",
+    "questions": [
+      "Do you enjoy bargaining when you shop?",
+      "Is bargaining common in your country?",
+      "Have you ever negotiated your salary?",
+      "Who in your family is the best negotiator?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you negotiated a good deal.",
+      "bullets": [
+        "what you were negotiating",
+        "who you negotiated with",
+        "what tactics you used"
+      ],
+      "closing": "and explain why you think the deal was a good one."
+    },
+    "followUp": [
+      "Why are some people natural negotiators while others avoid it?",
+      "Should salaries be negotiated individually or set openly for everyone?",
+      "In a business negotiation, is it better to make the first offer?",
+      "How should you respond when the other side makes an unreasonable demand?",
+      "Is walking away from a deal a sign of strength or weakness?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "Only when I know I have room to maneuver.",
+      "My strategy was to ...",
+      "Being prepared to walk away gives you ..."
+    ]
+  },
+  {
+    "id": "s4-mk-03",
+    "stage": 4,
+    "type": "mock",
+    "topic": "trust",
+    "title": "Mock test: trust and reliability",
+    "instructions": "This is a full mock interview under exam conditions. Do all three parts without pausing, and aim for Band 8-9 range and precision.",
+    "questions": [
+      "Do you trust people easily?",
+      "Who do you trust most in your life?",
+      "Do you read the terms and conditions before you accept them?",
+      "Have you ever lent something valuable to someone?"
+    ],
+    "cueCard": {
+      "topic": "Describe a person you trust completely.",
+      "bullets": [
+        "who the person is",
+        "how long you have known them",
+        "what they have done to earn your trust"
+      ],
+      "closing": "and explain why trust is so important in this relationship."
+    },
+    "followUp": [
+      "How do businesses earn the trust of new clients?",
+      "Once trust is broken, can it ever be fully repaired?",
+      "Is it possible to persuade someone who does not trust you?",
+      "Do people trust companies more or less than they did in the past?",
+      "Should contracts replace trust in business relationships?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "I'd say I'm trusting, but not naive.",
+      "Over the years, they've consistently ...",
+      "A contract can't substitute for ..."
+    ]
+  },
+  {
+    "id": "s4-mk-04",
+    "stage": 4,
+    "type": "mock",
+    "topic": "decision-making",
+    "title": "Mock test: making decisions",
+    "instructions": "Run this exactly like the real test. In Part 3, argue, persuade and concede points the way a skilled negotiator would.",
+    "questions": [
+      "Do you make decisions quickly or slowly?",
+      "Do you ask others before you make big decisions?",
+      "What was the last difficult decision you made?",
+      "Do you ever regret your decisions?"
+    ],
+    "cueCard": {
+      "topic": "Describe a difficult choice you made between two good options.",
+      "bullets": [
+        "what the options were",
+        "what you considered",
+        "who helped you decide"
+      ],
+      "closing": "and explain why you made the choice you did."
+    },
+    "followUp": [
+      "Are people today overwhelmed by too many choices?",
+      "Should important decisions be based on data or on intuition?",
+      "How can you persuade a group to agree on a decision when opinions are divided?",
+      "Is it better for decisions in a company to be made by one person or by a team?",
+      "Why do people stick with bad decisions even when they know they are wrong?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "It depends on the stakes involved.",
+      "It was a genuine dilemma, because ...",
+      "Data can inform a decision, but it can't ..."
+    ]
+  },
+  {
+    "id": "s4-mk-05",
+    "stage": 4,
+    "type": "mock",
+    "topic": "public speaking",
+    "title": "Mock test: speaking in public",
+    "instructions": "This is a full mock interview under exam conditions. Do all three parts without pausing, and aim for Band 8-9 range and precision.",
+    "questions": [
+      "Do you enjoy speaking in front of groups?",
+      "Did you have to give presentations at school?",
+      "Do you get nervous before important calls?",
+      "Who is the best speaker you know personally?"
+    ],
+    "cueCard": {
+      "topic": "Describe a presentation or talk you gave that went well.",
+      "bullets": [
+        "what it was about",
+        "who the audience was",
+        "how you prepared"
+      ],
+      "closing": "and explain why you think it went well."
+    },
+    "followUp": [
+      "Why is public speaking so frightening for many people?",
+      "Is charisma something that can be learned?",
+      "Which matters more in a presentation: the content or the delivery?",
+      "How can a speaker win over an audience that is hostile to their ideas?",
+      "Will video calls change what makes a good speaker?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "I've grown to enjoy it, oddly enough.",
+      "The key, I think, was preparation.",
+      "With a hostile audience, you have to acknowledge ... before ..."
+    ]
+  },
+  {
+    "id": "s4-mk-06",
+    "stage": 4,
+    "type": "mock",
+    "topic": "conflict",
+    "title": "Mock test: conflict and resolution",
+    "instructions": "Run this exactly like the real test. In Part 3, argue, persuade and concede points the way a skilled negotiator would.",
+    "questions": [
+      "Do you avoid arguments or face them directly?",
+      "How do you usually calm down after a disagreement?",
+      "Did you argue a lot with your siblings or friends as a child?",
+      "Is it easy for you to apologize?"
+    ],
+    "cueCard": {
+      "topic": "Describe a disagreement you helped to resolve.",
+      "bullets": [
+        "who was involved",
+        "what the disagreement was about",
+        "what you did to help"
+      ],
+      "closing": "and explain why your approach worked."
+    },
+    "followUp": [
+      "Can conflict in a workplace ever be positive?",
+      "What is the role of a mediator in resolving disputes?",
+      "How can you persuade two sides to compromise when both feel they are right?",
+      "Should businesses settle disputes with clients privately or through the courts?",
+      "Are online disagreements harder to resolve than face-to-face ones?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "I'm more of a peacemaker by nature.",
+      "I got each of them to see ...",
+      "Granted, conflict is uncomfortable, yet it can ..."
+    ]
+  },
+  {
+    "id": "s4-mk-07",
+    "stage": 4,
+    "type": "mock",
+    "topic": "business ethics",
+    "title": "Mock test: ethics in business",
+    "instructions": "This is a full mock interview under exam conditions. Do all three parts without pausing, and aim for Band 8-9 range and precision.",
+    "questions": [
+      "Would you work for a company whose values you disagreed with?",
+      "Do you check how companies treat their workers before you buy from them?",
+      "Is honesty always the best policy at work?",
+      "Have you ever turned down work for ethical reasons?"
+    ],
+    "cueCard": {
+      "topic": "Describe a company you admire for the way it does business.",
+      "bullets": [
+        "what the company is",
+        "what it does",
+        "how you learned about its practices"
+      ],
+      "closing": "and explain why you admire it."
+    },
+    "followUp": [
+      "Is the main purpose of a business to make a profit?",
+      "Should companies take public positions on political issues?",
+      "How can an employee persuade a company to act more ethically?",
+      "Is it ever acceptable to exaggerate in a sales pitch?",
+      "Do customers really reward ethical companies?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "Not if I could help it.",
+      "What sets them apart is ...",
+      "There's a world of difference between optimism and exaggeration."
+    ]
+  },
+  {
+    "id": "s4-mk-08",
+    "stage": 4,
+    "type": "mock",
+    "topic": "influence",
+    "title": "Mock test: influence and social media",
+    "instructions": "Run this exactly like the real test. In Part 3, argue, persuade and concede points the way a skilled negotiator would.",
+    "questions": [
+      "Which social media platforms do you use?",
+      "Do you post much about yourself online?",
+      "Do you follow any influencers?",
+      "Has social media ever changed your opinion about something?"
+    ],
+    "cueCard": {
+      "topic": "Describe a person who has influenced the way you think.",
+      "bullets": [
+        "who the person is",
+        "how you came across them",
+        "what ideas they shared"
+      ],
+      "closing": "and explain how your thinking changed because of them."
+    },
+    "followUp": [
+      "Why do people trust influencers more than traditional advertising?",
+      "Does social media make people more open-minded or more stubborn?",
+      "How can someone persuade others online without starting an argument?",
+      "Should influencers be held responsible for the products they promote?",
+      "Is influence a skill that can be taught?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "Mainly for work, to be honest.",
+      "They made me question ...",
+      "People tend to dig in when they feel attacked."
+    ]
+  },
+  {
+    "id": "s4-mk-09",
+    "stage": 4,
+    "type": "mock",
+    "topic": "teamwork",
+    "title": "Mock test: compromise in teams",
+    "instructions": "This is a full mock interview under exam conditions. Do all three parts without pausing, and aim for Band 8-9 range and precision.",
+    "questions": [
+      "Do you prefer to lead or to follow in a group?",
+      "What was the best team you were ever part of?",
+      "Do you find it easy to accept other people's ideas?",
+      "How do you deal with people who don't pull their weight?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you had to compromise to make a project work.",
+      "bullets": [
+        "what the project was",
+        "what you wanted",
+        "what you gave up"
+      ],
+      "closing": "and explain whether the compromise was worth it."
+    },
+    "followUp": [
+      "Is compromise a sign of maturity or a sign of weakness?",
+      "When should a team member refuse to compromise?",
+      "How can a manager persuade a team to accept an unpopular decision?",
+      "Do the best ideas come from individuals or from groups?",
+      "How do cultural differences affect teamwork in international teams?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "It depends on how much I know about the subject.",
+      "Reluctantly, I agreed to ...",
+      "Compromise only works when both sides ..."
+    ]
+  },
+  {
+    "id": "s4-mk-10",
+    "stage": 4,
+    "type": "mock",
+    "topic": "pricing",
+    "title": "Mock test: price and value",
+    "instructions": "Run this exactly like the real test. In Part 3, argue, persuade and concede points the way a skilled negotiator would.",
+    "questions": [
+      "Do you compare prices before you buy something?",
+      "Are you willing to pay more for quality?",
+      "What is something you think is worth paying a lot for?",
+      "Have you ever paid too much for something?"
+    ],
+    "cueCard": {
+      "topic": "Describe something you paid a lot for that was worth the money.",
+      "bullets": [
+        "what it was",
+        "how much it cost",
+        "why you decided to buy it"
+      ],
+      "closing": "and explain why you think it was good value."
+    },
+    "followUp": [
+      "Why are people willing to pay much more for some brands?",
+      "How should a freelancer or small business decide what to charge?",
+      "How can a seller persuade a client that a higher price is justified?",
+      "Is it ever a good idea to work for free to win a client?",
+      "Do discounts damage the value of a product or service?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "Almost always, it's become a reflex.",
+      "It wasn't cheap, but it has paid for itself many times over.",
+      "The moment you compete on price alone, ..."
+    ]
+  },
+  {
+    "id": "s4-mk-11",
+    "stage": 4,
+    "type": "mock",
+    "topic": "cross-cultural communication",
+    "title": "Mock test: communicating across cultures",
+    "instructions": "This is a full mock interview under exam conditions. Do all three parts without pausing, and aim for Band 8-9 range and precision.",
+    "questions": [
+      "Have you worked with people from other countries?",
+      "What have you learned from colleagues abroad?",
+      "Have you ever experienced a cultural misunderstanding?",
+      "Do you adapt the way you speak for different audiences?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time a cultural difference caused a misunderstanding.",
+      "bullets": [
+        "who was involved",
+        "what happened",
+        "how the misunderstanding was discovered"
+      ],
+      "closing": "and explain what you learned from the experience."
+    },
+    "followUp": [
+      "Why do misunderstandings happen even when people speak the same language?",
+      "Should international businesses adopt one shared communication style?",
+      "Are some persuasion techniques universal, or do they depend on culture?",
+      "How can a negotiator tell whether a \"yes\" really means yes?",
+      "Will global communication make cultural differences disappear?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "Pretty much every day, in one way or another.",
+      "It turned out that, in their culture, ...",
+      "What sounds polite in one culture can come across as ..."
+    ]
+  },
+  {
+    "id": "s4-mk-12",
+    "stage": 4,
+    "type": "mock",
+    "topic": "leadership",
+    "title": "Mock test: leadership and vision",
+    "instructions": "Run this exactly like the real test. In Part 3, argue, persuade and concede points the way a skilled negotiator would.",
+    "questions": [
+      "Have you ever been in charge of a group?",
+      "Who was the best manager you ever had?",
+      "Would you like to run your own company?",
+      "Do you think you are a natural leader?"
+    ],
+    "cueCard": {
+      "topic": "Describe a leader who persuaded people to follow a difficult path.",
+      "bullets": [
+        "who the leader was",
+        "what they wanted people to do",
+        "how they persuaded them"
+      ],
+      "closing": "and explain why people were willing to follow."
+    },
+    "followUp": [
+      "Can a leader be effective without being persuasive?",
+      "Should leaders tell people hard truths or keep them motivated with optimism?",
+      "How should a leader handle a powerful person who opposes their plan?",
+      "Is a clear vision more important than good management?",
+      "Do people follow leaders because of what they say or what they do?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 840,
+    "usefulPhrases": [
+      "Only informally, but ...",
+      "What made people follow was ...",
+      "Ultimately, credibility comes down to ..."
+    ]
+  }
+]

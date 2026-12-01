@@ -1,0 +1,1574 @@
+[
+  {
+    "id": "s3-p1-01",
+    "stage": 3,
+    "type": "part1",
+    "topic": "punctuality",
+    "title": "Being on time",
+    "instructions": "Answer each question in 3-4 sentences. Use precise words instead of general ones like \"good\" or \"nice\".",
+    "questions": [
+      "Are you usually on time?",
+      "How do you feel when other people are late?",
+      "Is punctuality important in your culture?",
+      "Have you ever missed something important because you were late?",
+      "Is it acceptable to be late for an online meeting?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I'd describe myself as fairly punctual.",
+      "It depends on the context, to some extent.",
+      "I can't help feeling a bit annoyed when ..."
+    ]
+  },
+  {
+    "id": "s3-p1-02",
+    "stage": 3,
+    "type": "part1",
+    "topic": "maps",
+    "title": "Maps and directions",
+    "instructions": "Give natural, developed answers. Add a contrast or a small example to each one.",
+    "questions": [
+      "Are you good at finding your way in a new place?",
+      "Do you still use paper maps?",
+      "Have you ever gotten lost somewhere?",
+      "Do you prefer to ask people for directions or use your phone?",
+      "Do you think GPS has made people worse at navigating?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I have a pretty decent sense of direction.",
+      "I'll admit I rely on my phone far too much.",
+      "I'd be lying if I said I'd never ..."
+    ]
+  },
+  {
+    "id": "s3-p1-03",
+    "stage": 3,
+    "type": "part1",
+    "topic": "handwriting",
+    "title": "Handwriting",
+    "instructions": "Answer naturally and avoid repeating the words in the question. Paraphrase them instead.",
+    "questions": [
+      "Do you write by hand much these days?",
+      "Is your handwriting easy to read?",
+      "When was the last time you wrote a letter by hand?",
+      "Do you think children should still learn handwriting at school?",
+      "Do you prefer taking notes on paper or on a device?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "Hardly ever, apart from ...",
+      "It's a bit of a lost art, really.",
+      "Oddly enough, I remember things better when ..."
+    ]
+  },
+  {
+    "id": "s3-p1-04",
+    "stage": 3,
+    "type": "part1",
+    "topic": "patience",
+    "title": "Patience",
+    "instructions": "Answer each question in 3-4 sentences. Use precise words instead of general ones like \"good\" or \"nice\".",
+    "questions": [
+      "Would you describe yourself as a patient person?",
+      "What kinds of situations make you lose patience?",
+      "Has your job made you more or less patient?",
+      "Do you think people are less patient than they used to be?",
+      "How do you stay calm when you have to wait?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "More patient than I used to be, I think.",
+      "What really tests my patience is ...",
+      "Dealing with clients has taught me to ..."
+    ]
+  },
+  {
+    "id": "s3-p1-05",
+    "stage": 3,
+    "type": "part1",
+    "topic": "noise",
+    "title": "Noise and quiet",
+    "instructions": "Give natural, developed answers. Add a contrast or a small example to each one.",
+    "questions": [
+      "Is the place where you live noisy or quiet?",
+      "Can you work when there is a lot of noise around you?",
+      "What sounds do you find relaxing?",
+      "Have you ever complained about noise?",
+      "Do you think cities should have stricter rules about noise?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "It's relatively quiet, apart from ...",
+      "I find it almost impossible to concentrate when ...",
+      "There's something soothing about ..."
+    ]
+  },
+  {
+    "id": "s3-p1-06",
+    "stage": 3,
+    "type": "part1",
+    "topic": "borrowing",
+    "title": "Borrowing and lending",
+    "instructions": "Answer naturally and avoid repeating the words in the question. Paraphrase them instead.",
+    "questions": [
+      "Do you often borrow things from other people?",
+      "Do you like lending your things to others?",
+      "Have you ever lent something and not gotten it back?",
+      "Is it OK to borrow money from friends?",
+      "What would you never lend to anyone?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I try to avoid it if I can.",
+      "I learned the hard way that ...",
+      "Money is a different matter altogether."
+    ]
+  },
+  {
+    "id": "s3-p1-07",
+    "stage": 3,
+    "type": "part1",
+    "topic": "colors",
+    "title": "Colors",
+    "instructions": "Answer each question in 3-4 sentences. Use precise words instead of general ones like \"good\" or \"nice\".",
+    "questions": [
+      "What is your favorite color?",
+      "Do you wear bright colors or prefer darker ones?",
+      "Do colors affect your mood?",
+      "Do certain colors have special meanings in your culture?",
+      "If you could repaint a room in your home, what color would you choose?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I've always been drawn to ...",
+      "I tend to play it safe with ...",
+      "In my culture, ... is associated with ..."
+    ]
+  },
+  {
+    "id": "s3-p1-08",
+    "stage": 3,
+    "type": "part1",
+    "topic": "solitude",
+    "title": "Spending time alone",
+    "instructions": "Give natural, developed answers. Add a contrast or a small example to each one.",
+    "questions": [
+      "Do you enjoy spending time alone?",
+      "What do you usually do when you are alone?",
+      "Did you like being alone when you were a child?",
+      "Is it easy to find time for yourself these days?",
+      "Do you think people should spend more time alone?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I genuinely value my own company.",
+      "It's harder than it sounds, because ...",
+      "There's a difference between being alone and being lonely."
+    ]
+  },
+  {
+    "id": "s3-p1-09",
+    "stage": 3,
+    "type": "part1",
+    "topic": "museums",
+    "title": "Museums",
+    "instructions": "Answer naturally and avoid repeating the words in the question. Paraphrase them instead.",
+    "questions": [
+      "Do you like visiting museums?",
+      "What kind of museums do you find most interesting?",
+      "Did you go to museums on school trips?",
+      "Do you prefer guided tours or exploring on your own?",
+      "Would you visit a museum online?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "It depends on the museum, to be fair.",
+      "I find ... museums far more engaging than ...",
+      "It's not quite the same experience, but ..."
+    ]
+  },
+  {
+    "id": "s3-p1-10",
+    "stage": 3,
+    "type": "part1",
+    "topic": "plants",
+    "title": "Plants and gardening",
+    "instructions": "Answer each question in 3-4 sentences. Use precise words instead of general ones like \"good\" or \"nice\".",
+    "questions": [
+      "Do you have any plants at home?",
+      "Are you good at taking care of plants?",
+      "Did anyone in your family enjoy gardening?",
+      "Are there many green spaces near where you live?",
+      "Would you like to grow your own food one day?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I have a couple, but I'm not exactly a natural.",
+      "My grandmother used to ...",
+      "It's something I'd like to get into eventually."
+    ]
+  },
+  {
+    "id": "s3-p1-11",
+    "stage": 3,
+    "type": "part1",
+    "topic": "memory",
+    "title": "Remembering things",
+    "instructions": "Give natural, developed answers. Add a contrast or a small example to each one.",
+    "questions": [
+      "Are you good at remembering names?",
+      "How do you remember important dates?",
+      "Have you ever forgotten something important at work?",
+      "Do you write things down or keep them in your head?",
+      "Has technology made our memories weaker?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I'm terrible with names, but great with faces.",
+      "I rely heavily on reminders.",
+      "Up to a point, yes, because ..."
+    ]
+  },
+  {
+    "id": "s3-p1-12",
+    "stage": 3,
+    "type": "part1",
+    "topic": "dress codes",
+    "title": "Dress codes",
+    "instructions": "Answer naturally and avoid repeating the words in the question. Paraphrase them instead.",
+    "questions": [
+      "Do you have to follow a dress code at work?",
+      "Do you dress differently for video calls?",
+      "Did you have to wear a uniform at school?",
+      "Do clothes affect how people judge you?",
+      "Are dress codes becoming more relaxed?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "Officially no, but in practice ...",
+      "Only from the waist up, if I'm honest.",
+      "First impressions are largely down to ..."
+    ]
+  },
+  {
+    "id": "s3-p2-01",
+    "stage": 3,
+    "type": "part2",
+    "topic": "client work",
+    "title": "Delivering bad news",
+    "instructions": "Make notes for one minute, then speak for up to two and a half minutes. Cover every point and add your reflections at the end.",
+    "questions": [
+      "Is it better to give bad news in person or in writing?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you had to give someone bad news.",
+      "bullets": [
+        "who you had to tell",
+        "what the news was",
+        "how you prepared for the conversation"
+      ],
+      "closing": "and explain how the person reacted and what you learned."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I knew it wasn't going to be an easy conversation.",
+      "I decided to be upfront and ...",
+      "What I took away from it was ..."
+    ]
+  },
+  {
+    "id": "s3-p2-02",
+    "stage": 3,
+    "type": "part2",
+    "topic": "mistakes",
+    "title": "A mistake that taught you something",
+    "instructions": "Plan your story in one minute. Speak for the full time and use a range of past tenses.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a mistake you made that taught you something important.",
+      "bullets": [
+        "what the mistake was",
+        "when it happened",
+        "what the consequences were"
+      ],
+      "closing": "and explain what you learned from it."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "In hindsight, I should have ...",
+      "The consequences were more serious than I expected.",
+      "It taught me never to ..."
+    ]
+  },
+  {
+    "id": "s3-p2-03",
+    "stage": 3,
+    "type": "part2",
+    "topic": "rules",
+    "title": "A rule you disagreed with",
+    "instructions": "Make notes for one minute, then speak for up to two and a half minutes. Cover every point and add your reflections at the end.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a rule at work, school or in society that you disagreed with.",
+      "bullets": [
+        "what the rule was",
+        "who made it",
+        "why it existed"
+      ],
+      "closing": "and explain why you disagreed with it and what you did."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "On paper, the rule made sense, but ...",
+      "The reasoning behind it was ...",
+      "I raised my concerns with ..."
+    ]
+  },
+  {
+    "id": "s3-p2-04",
+    "stage": 3,
+    "type": "part2",
+    "topic": "people",
+    "title": "Someone whose opinions differ from yours",
+    "instructions": "Plan your story in one minute. Speak for the full time and use a range of past tenses.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a person whose opinions are very different from yours.",
+      "bullets": [
+        "who the person is",
+        "how you know them",
+        "what you disagree about"
+      ],
+      "closing": "and explain how you manage to get along."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "We see the world very differently, especially when it comes to ...",
+      "We've agreed to disagree on ...",
+      "Oddly enough, I respect them more because ..."
+    ]
+  },
+  {
+    "id": "s3-p2-05",
+    "stage": 3,
+    "type": "part2",
+    "topic": "persuasion",
+    "title": "A time you changed someone's mind",
+    "instructions": "Make notes for one minute, then speak for up to two and a half minutes. Cover every point and add your reflections at the end.",
+    "questions": [
+      "Do you find it easy to persuade people?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you persuaded someone to change their mind.",
+      "bullets": [
+        "who the person was",
+        "what they believed at first",
+        "what you said or did"
+      ],
+      "closing": "and explain why you think you were successful."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "At first, they were completely against the idea.",
+      "Rather than arguing, I ...",
+      "What tipped the balance was ..."
+    ]
+  },
+  {
+    "id": "s3-p2-06",
+    "stage": 3,
+    "type": "part2",
+    "topic": "problem solving",
+    "title": "A complicated task you simplified",
+    "instructions": "Plan your story in one minute. Speak for the full time and use a range of past tenses.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a complicated task that you found a simpler way to do.",
+      "bullets": [
+        "what the task was",
+        "why it was complicated",
+        "what you changed"
+      ],
+      "closing": "and explain what difference your change made."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The process used to involve ...",
+      "It struck me that we could ...",
+      "As a result, we saved ..."
+    ]
+  },
+  {
+    "id": "s3-p2-07",
+    "stage": 3,
+    "type": "part2",
+    "topic": "technology",
+    "title": "When technology let you down",
+    "instructions": "Make notes for one minute, then speak for up to two and a half minutes. Cover every point and add your reflections at the end.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a time technology failed you at a bad moment.",
+      "bullets": [
+        "what technology it was",
+        "what you were doing",
+        "what went wrong"
+      ],
+      "closing": "and explain how you handled the situation."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "Of all the times for it to happen, ...",
+      "I had to think on my feet.",
+      "Since then, I always make sure to ..."
+    ]
+  },
+  {
+    "id": "s3-p2-08",
+    "stage": 3,
+    "type": "part2",
+    "topic": "negotiation",
+    "title": "A negotiation you took part in",
+    "instructions": "Plan your story in one minute. Speak for the full time and use a range of past tenses.",
+    "questions": [
+      "What makes someone a good negotiator?"
+    ],
+    "cueCard": {
+      "topic": "Describe a negotiation you took part in.",
+      "bullets": [
+        "who you were negotiating with",
+        "what you wanted",
+        "what the other side wanted"
+      ],
+      "closing": "and explain how the negotiation ended and how you felt about the result."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "Our starting positions were quite far apart.",
+      "We eventually met in the middle on ...",
+      "In hindsight, I could have pushed harder on ..."
+    ]
+  },
+  {
+    "id": "s3-p2-09",
+    "stage": 3,
+    "type": "part2",
+    "topic": "writing",
+    "title": "An important email you wrote",
+    "instructions": "Make notes for one minute, then speak for up to two and a half minutes. Cover every point and add your reflections at the end.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe an important email or message you had to write.",
+      "bullets": [
+        "who it was for",
+        "what it was about",
+        "how long it took you to write"
+      ],
+      "closing": "and explain why it was so important to get it right."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "I must have rewritten it five or six times.",
+      "The tricky part was getting the tone right.",
+      "A lot was riding on it, because ..."
+    ]
+  },
+  {
+    "id": "s3-p2-10",
+    "stage": 3,
+    "type": "part2",
+    "topic": "change",
+    "title": "A place that has changed a lot",
+    "instructions": "Plan your story in one minute. Speak for the full time and use a range of past tenses.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a place you know that has changed a lot.",
+      "bullets": [
+        "where it is",
+        "what it used to be like",
+        "what it is like now"
+      ],
+      "closing": "and explain whether you think the changes are positive."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "It's barely recognizable now.",
+      "Back then, it was ...",
+      "The changes are a double-edged sword."
+    ]
+  },
+  {
+    "id": "s3-p2-11",
+    "stage": 3,
+    "type": "part2",
+    "topic": "patience",
+    "title": "Waiting for something important",
+    "instructions": "Make notes for one minute, then speak for up to two and a half minutes. Cover every point and add your reflections at the end.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a time you had to wait a long time for something important.",
+      "bullets": [
+        "what you were waiting for",
+        "how long you waited",
+        "what you did while you waited"
+      ],
+      "closing": "and explain how you felt when the wait was over."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The waiting was almost worse than the result.",
+      "To keep my mind off it, I ...",
+      "When I finally heard, I was ..."
+    ]
+  },
+  {
+    "id": "s3-p2-12",
+    "stage": 3,
+    "type": "part2",
+    "topic": "achievement",
+    "title": "An achievement nobody noticed",
+    "instructions": "Plan your story in one minute. Speak for the full time and use a range of past tenses.",
+    "questions": [
+      "Is recognition from others important to you?"
+    ],
+    "cueCard": {
+      "topic": "Describe an achievement that you are proud of but that few people know about.",
+      "bullets": [
+        "what you achieved",
+        "how long it took",
+        "what difficulties you faced"
+      ],
+      "closing": "and explain why it matters to you even though others did not notice."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "It's not something I talk about much, but ...",
+      "There were moments when I nearly gave up.",
+      "For me, it was never about recognition."
+    ]
+  },
+  {
+    "id": "s3-p3-01",
+    "stage": 3,
+    "type": "part3",
+    "topic": "difficult clients",
+    "title": "Dealing with difficult clients",
+    "instructions": "Answer each question in 5-7 sentences. Give a clear position, consider another side, and reach a conclusion.",
+    "questions": [
+      "What makes a client difficult to work with?",
+      "Should a business ever refuse to work with a client?",
+      "How can professionals stay calm when a client is rude or unfair?",
+      "Is it the client's fault or the supplier's fault when expectations are not met?",
+      "What should a business do when a long-standing client demands a discount it cannot afford?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "It's worth bearing in mind that ...",
+      "There's a fine line between being flexible and ...",
+      "From the client's point of view, ..."
+    ]
+  },
+  {
+    "id": "s3-p3-02",
+    "stage": 3,
+    "type": "part3",
+    "topic": "negotiation",
+    "title": "Negotiating price",
+    "instructions": "Discuss each question in depth. Use examples from business, society or your own work, and qualify your opinions.",
+    "questions": [
+      "Why do some people feel uncomfortable negotiating about money?",
+      "Is it better to state a price first or to wait for the other side?",
+      "Should small businesses lower their prices to win big clients?",
+      "How can a seller defend a higher price without sounding arrogant?",
+      "Do cultural differences affect how people negotiate?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "It largely comes down to confidence.",
+      "Admittedly, there are risks in ...",
+      "In some cultures, haggling is ..."
+    ]
+  },
+  {
+    "id": "s3-p3-03",
+    "stage": 3,
+    "type": "part3",
+    "topic": "persuasion",
+    "title": "Persuading people at work",
+    "instructions": "Answer each question in 5-7 sentences. Give a clear position, consider another side, and reach a conclusion.",
+    "questions": [
+      "What is the most effective way to persuade a manager to accept a new idea?",
+      "Are facts or stories more persuasive in a business meeting?",
+      "Is there a difference between persuading and manipulating?",
+      "Why do people resist change at work, even when it is good for them?",
+      "Should junior employees challenge the decisions of senior staff?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "In my experience, ...",
+      "To put it another way, ...",
+      "It's a matter of framing."
+    ]
+  },
+  {
+    "id": "s3-p3-04",
+    "stage": 3,
+    "type": "part3",
+    "topic": "client loyalty",
+    "title": "Client loyalty and trust",
+    "instructions": "Discuss each question in depth. Use examples from business, society or your own work, and qualify your opinions.",
+    "questions": [
+      "Why do clients stay with the same supplier for many years?",
+      "Is loyalty in business based on emotion or on money?",
+      "How can a company win back a client after a serious mistake?",
+      "Should long-term clients get better treatment than new ones?",
+      "Has the internet made clients less loyal?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "By and large, ...",
+      "Once trust is broken, it takes ...",
+      "On the flip side, ..."
+    ]
+  },
+  {
+    "id": "s3-p3-05",
+    "stage": 3,
+    "type": "part3",
+    "topic": "privacy",
+    "title": "Privacy and personal data",
+    "instructions": "Answer each question in 5-7 sentences. Give a clear position, consider another side, and reach a conclusion.",
+    "questions": [
+      "Why are people willing to give their personal data to apps for free?",
+      "Should companies be allowed to sell information about their users?",
+      "Is privacy becoming less important to younger generations?",
+      "Who should be responsible when personal data is stolen?",
+      "Is it possible to live a normal life today without being tracked?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Most people simply don't read the terms.",
+      "I'd argue that the responsibility lies with ...",
+      "Let's face it, ..."
+    ]
+  },
+  {
+    "id": "s3-p3-06",
+    "stage": 3,
+    "type": "part3",
+    "topic": "automation",
+    "title": "Automation and employment",
+    "instructions": "Discuss each question in depth. Use examples from business, society or your own work, and qualify your opinions.",
+    "questions": [
+      "Which kinds of jobs are most at risk from automation?",
+      "Should governments protect jobs that machines can do more cheaply?",
+      "How should workers prepare for a future with more automation?",
+      "Will automation increase or reduce inequality?",
+      "Are there any jobs that should never be done by machines?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Historically, new technology has ...",
+      "The real issue isn't ..., it's ...",
+      "I can't see machines replacing ... anytime soon."
+    ]
+  },
+  {
+    "id": "s3-p3-07",
+    "stage": 3,
+    "type": "part3",
+    "topic": "urban planning",
+    "title": "Designing better cities",
+    "instructions": "Answer each question in 5-7 sentences. Give a clear position, consider another side, and reach a conclusion.",
+    "questions": [
+      "What makes a city pleasant to live in?",
+      "Should city planners give priority to cars, bikes or pedestrians?",
+      "How can cities stay affordable as they grow?",
+      "Is it better to restore old buildings or replace them with modern ones?",
+      "Who should have a say in how a city is designed?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "A lot of it boils down to ...",
+      "There's a strong case for ...",
+      "Ideally, local residents should ..."
+    ]
+  },
+  {
+    "id": "s3-p3-08",
+    "stage": 3,
+    "type": "part3",
+    "topic": "leadership",
+    "title": "Leadership",
+    "instructions": "Discuss each question in depth. Use examples from business, society or your own work, and qualify your opinions.",
+    "questions": [
+      "What qualities does a good leader need today that were less important in the past?",
+      "Can someone be a good leader without being liked?",
+      "Should leaders admit when they do not know the answer?",
+      "How do leaders lose the trust of their teams?",
+      "Is leadership in a small company different from leadership in a large one?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Ten or twenty years ago, ...",
+      "Being respected and being liked are not the same thing.",
+      "Paradoxically, admitting mistakes can ..."
+    ]
+  },
+  {
+    "id": "s3-p3-09",
+    "stage": 3,
+    "type": "part3",
+    "topic": "globalization",
+    "title": "Globalization and local culture",
+    "instructions": "Answer each question in 5-7 sentences. Give a clear position, consider another side, and reach a conclusion.",
+    "questions": [
+      "Has globalization made cultures around the world too similar?",
+      "Why do global brands succeed in so many different countries?",
+      "Should governments protect local industries from foreign competition?",
+      "What do people gain from working with colleagues in other countries?",
+      "Can a country keep its identity while opening up to the world?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "Up to a point, yes, but ...",
+      "It's a double-edged sword.",
+      "What tends to happen is that ..."
+    ]
+  },
+  {
+    "id": "s3-p3-10",
+    "stage": 3,
+    "type": "part3",
+    "topic": "healthcare",
+    "title": "Healthcare and responsibility",
+    "instructions": "Discuss each question in depth. Use examples from business, society or your own work, and qualify your opinions.",
+    "questions": [
+      "Should healthcare be free for everyone?",
+      "How much responsibility do individuals have for their own health?",
+      "Should unhealthy products like sugary drinks be taxed more?",
+      "Will technology make healthcare cheaper or more expensive?",
+      "Why do some people avoid going to the doctor?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "In principle, I'd say yes, but ...",
+      "It's unrealistic to expect ...",
+      "Not to mention the cost of ..."
+    ]
+  },
+  {
+    "id": "s3-p3-11",
+    "stage": 3,
+    "type": "part3",
+    "topic": "creativity",
+    "title": "Creativity and innovation",
+    "instructions": "Answer each question in 5-7 sentences. Give a clear position, consider another side, and reach a conclusion.",
+    "questions": [
+      "Can creativity be taught, or are people born creative?",
+      "Do schools kill creativity?",
+      "Why do some companies innovate while others stay the same?",
+      "Is failure necessary for innovation?",
+      "Will AI make people more or less creative?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "I'd lean toward the view that ...",
+      "Companies that punish failure tend to ...",
+      "Whether it helps or hurts depends on ..."
+    ]
+  },
+  {
+    "id": "s3-p3-12",
+    "stage": 3,
+    "type": "part3",
+    "topic": "inequality",
+    "title": "Opportunity and social mobility",
+    "instructions": "Discuss each question in depth. Use examples from business, society or your own work, and qualify your opinions.",
+    "questions": [
+      "Do all children in your country have the same chances in life?",
+      "How important is family background for success?",
+      "Can education alone reduce inequality?",
+      "Should successful people have a duty to help others?",
+      "Is it easier to move up in society now than it was fifty years ago?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 180,
+    "usefulPhrases": [
+      "In theory, yes. In practice, ...",
+      "It goes beyond education.",
+      "I'm inclined to think that ..."
+    ]
+  },
+  {
+    "id": "s3-rt-01",
+    "stage": 3,
+    "type": "retell",
+    "topic": "media",
+    "title": "One story, two different reports",
+    "instructions": "Find one news story from this week that two sources reported differently. Retell the story, then compare how each source presented it.",
+    "questions": [
+      "What was the story?",
+      "How did the first source present it?",
+      "How was the second source different?",
+      "Which version seemed more balanced, and why?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The basic facts are that ...",
+      "Whereas one outlet focused on ..., the other ...",
+      "On balance, I found ... more convincing."
+    ]
+  },
+  {
+    "id": "s3-rt-02",
+    "stage": 3,
+    "type": "retell",
+    "topic": "policy",
+    "title": "A new rule or policy",
+    "instructions": "Retell a news story from this week about a new law, rule or policy. Explain what it changes and who benefits or loses.",
+    "questions": [
+      "What is the new policy?",
+      "Why was it introduced?",
+      "Who benefits and who loses?",
+      "Will it work?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The policy is designed to ...",
+      "Critics argue that ...",
+      "It remains to be seen whether ..."
+    ]
+  },
+  {
+    "id": "s3-rt-03",
+    "stage": 3,
+    "type": "retell",
+    "topic": "debate",
+    "title": "A debate you listened to",
+    "instructions": "Retell a debate or discussion between two or more people that you heard this week. Summarize each side fairly before you say who you agree with.",
+    "questions": [
+      "What was the debate about?",
+      "What was the strongest argument on each side?",
+      "Did anyone change their position?",
+      "Who do you agree with, and why?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "One side argued that ..., while the other ...",
+      "The strongest point, in my view, was ...",
+      "I found myself siding with ..."
+    ]
+  },
+  {
+    "id": "s3-rt-04",
+    "stage": 3,
+    "type": "retell",
+    "topic": "long reads",
+    "title": "A long article in short form",
+    "instructions": "Retell a long article you read this week in under two and a half minutes. Keep only the most important points.",
+    "questions": [
+      "What was the article about?",
+      "What were its three most important points?",
+      "What did you leave out, and why?",
+      "What is your reaction?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "In a nutshell, the article argues that ...",
+      "The key takeaway is ...",
+      "What I found less convincing was ..."
+    ]
+  },
+  {
+    "id": "s3-rt-05",
+    "stage": 3,
+    "type": "retell",
+    "topic": "cybersecurity",
+    "title": "A data breach or online attack",
+    "instructions": "Retell a story from this week about a data breach, hack or online scam. Explain what happened and what people or companies should learn from it.",
+    "questions": [
+      "What happened?",
+      "Who was affected?",
+      "How did it happen?",
+      "What could have prevented it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "According to reports, ...",
+      "The breach exposed ...",
+      "It's a reminder that ..."
+    ]
+  },
+  {
+    "id": "s3-rt-06",
+    "stage": 3,
+    "type": "retell",
+    "topic": "economy",
+    "title": "An economic report or trend",
+    "instructions": "Retell a news story from this week about prices, jobs or the economy. Explain the trend in simple terms and how it affects ordinary people.",
+    "questions": [
+      "What trend did the story describe?",
+      "What numbers were mentioned?",
+      "What is causing the trend?",
+      "How does it affect people like you?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The figures suggest that ...",
+      "This is largely down to ...",
+      "For the average person, this means ..."
+    ]
+  },
+  {
+    "id": "s3-rt-07",
+    "stage": 3,
+    "type": "retell",
+    "topic": "predictions",
+    "title": "An expert's prediction",
+    "instructions": "Retell a prediction an expert made in an article, interview or podcast this week. Explain their reasoning and say how likely you think it is.",
+    "questions": [
+      "Who made the prediction?",
+      "What did they predict?",
+      "What was their reasoning?",
+      "How likely do you think it is?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "Their reasoning was based on ...",
+      "It's a bold claim, considering ...",
+      "I'd say it's plausible, but ..."
+    ]
+  },
+  {
+    "id": "s3-rt-08",
+    "stage": 3,
+    "type": "retell",
+    "topic": "business deals",
+    "title": "A business deal in the news",
+    "instructions": "Retell a story from this week about a business deal, merger or partnership. Explain what each side wanted and who got the better deal.",
+    "questions": [
+      "Which companies were involved?",
+      "What did each side want?",
+      "What were the terms of the deal?",
+      "Who do you think got the better deal?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The deal is reportedly worth ...",
+      "From their side, the main motivation was ...",
+      "If you ask me, ... came out on top."
+    ]
+  },
+  {
+    "id": "s3-rt-09",
+    "stage": 3,
+    "type": "retell",
+    "topic": "advertising",
+    "title": "A controversial ad campaign",
+    "instructions": "Retell a story about an advertisement or campaign that caused controversy recently. Explain why people reacted strongly.",
+    "questions": [
+      "What was the campaign?",
+      "What message was it trying to send?",
+      "Why did people object?",
+      "Was the reaction fair?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The campaign was meant to ...",
+      "It backfired because ...",
+      "I think the reaction was partly justified."
+    ]
+  },
+  {
+    "id": "s3-rt-10",
+    "stage": 3,
+    "type": "retell",
+    "topic": "productivity",
+    "title": "Research about productivity",
+    "instructions": "Retell an article or video from this week about productivity or how people work. Explain the research and whether it matches your experience.",
+    "questions": [
+      "What did the research look at?",
+      "What were the main findings?",
+      "Were there any limitations?",
+      "Does it match your own experience?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The study looked at ...",
+      "One limitation is that ...",
+      "In my own work, I've found ..."
+    ]
+  },
+  {
+    "id": "s3-rt-11",
+    "stage": 3,
+    "type": "retell",
+    "topic": "explainers",
+    "title": "A complex idea explained simply",
+    "instructions": "Retell an article or video from this week that explained a complex idea. Explain the idea to someone who has never heard of it.",
+    "questions": [
+      "What was the idea?",
+      "What comparison or example made it clear?",
+      "Why does it matter?",
+      "What questions do you still have?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "The easiest way to think about it is ...",
+      "Imagine that ...",
+      "What I'm still not sure about is ..."
+    ]
+  },
+  {
+    "id": "s3-rt-12",
+    "stage": 3,
+    "type": "retell",
+    "topic": "reviews",
+    "title": "A review that criticized something popular",
+    "instructions": "Retell a review from this week that criticized a popular film, book, product or service. Explain the criticism and whether you agree.",
+    "questions": [
+      "What was being reviewed?",
+      "Why is it popular?",
+      "What did the reviewer criticize?",
+      "Do you agree with the review?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 150,
+    "usefulPhrases": [
+      "Despite its popularity, the reviewer felt ...",
+      "Their main criticism was ...",
+      "I'd go along with that, up to a point."
+    ]
+  },
+  {
+    "id": "s3-mk-01",
+    "stage": 3,
+    "type": "mock",
+    "topic": "rules",
+    "title": "Mock test: rules and laws",
+    "instructions": "This is a full practice test under exam conditions. Do Part 1, Part 2 and Part 3 in order without stopping the timer.",
+    "questions": [
+      "Did your school have a lot of rules?",
+      "Do you always follow rules?",
+      "Are there any rules at work that you find strange?",
+      "Do you have any rules for yourself?"
+    ],
+    "cueCard": {
+      "topic": "Describe a law or rule in your country that you think is effective.",
+      "bullets": [
+        "what the rule is",
+        "when it was introduced",
+        "who it affects"
+      ],
+      "closing": "and explain why you think it works well."
+    },
+    "followUp": [
+      "Why do some people break rules even when they know the risks?",
+      "Are strict punishments the best way to make people follow laws?",
+      "Should governments make laws about what people eat or drink?",
+      "How should laws change as technology develops?",
+      "Can a rule be morally wrong but still be legal?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "They were fairly strict, especially about ...",
+      "Since it was introduced, ...",
+      "Harsh punishments don't necessarily ..."
+    ]
+  },
+  {
+    "id": "s3-mk-02",
+    "stage": 3,
+    "type": "mock",
+    "topic": "time management",
+    "title": "Mock test: time and productivity",
+    "instructions": "Treat this as the real test. In Part 3, go beyond your own experience and talk about people and society in general.",
+    "questions": [
+      "Do you plan your day in advance?",
+      "When do you feel most productive?",
+      "Do you ever feel you have too little time?",
+      "Do you use any apps to manage your time?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time when you had a lot to do in a short time.",
+      "bullets": [
+        "what you had to do",
+        "why there was so little time",
+        "how you organized yourself"
+      ],
+      "closing": "and explain how you felt when it was all done."
+    },
+    "followUp": [
+      "Why do people today feel busier than previous generations?",
+      "Is multitasking an effective way to work?",
+      "Should companies measure employees by hours worked or by results?",
+      "Would a four-day working week be good for the economy?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "I try to, but things rarely go to plan.",
+      "I had to prioritize ruthlessly.",
+      "It's not the hours that matter, it's ..."
+    ]
+  },
+  {
+    "id": "s3-mk-03",
+    "stage": 3,
+    "type": "mock",
+    "topic": "risk",
+    "title": "Mock test: risk and adventure",
+    "instructions": "This is a full practice test under exam conditions. Do Part 1, Part 2 and Part 3 in order without stopping the timer.",
+    "questions": [
+      "Would you describe yourself as a cautious person?",
+      "Have you ever tried an extreme sport?",
+      "Do you like trying new things?",
+      "Did you take more risks when you were younger?"
+    ],
+    "cueCard": {
+      "topic": "Describe a risk you took that turned out well.",
+      "bullets": [
+        "what the risk was",
+        "why you decided to take it",
+        "what could have gone wrong"
+      ],
+      "closing": "and explain why it turned out well."
+    },
+    "followUp": [
+      "Why are some people more willing to take risks than others?",
+      "Do people need to take risks to be successful in business?",
+      "Are parents today too protective of their children?",
+      "Should governments stop people from doing dangerous activities?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "I'm cautious by nature, but ...",
+      "It was a calculated risk.",
+      "There's a fine line between being careful and ..."
+    ]
+  },
+  {
+    "id": "s3-mk-04",
+    "stage": 3,
+    "type": "mock",
+    "topic": "communication",
+    "title": "Mock test: difficult conversations",
+    "instructions": "Treat this as the real test. In Part 3, go beyond your own experience and talk about people and society in general.",
+    "questions": [
+      "Do you find it easy to say what you think?",
+      "Who do you talk to when you have a problem?",
+      "Do you prefer to discuss problems face to face or in writing?",
+      "Are you a good listener?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you had to disagree with someone more senior than you.",
+      "bullets": [
+        "who the person was",
+        "what you disagreed about",
+        "how you expressed your view"
+      ],
+      "closing": "and explain what happened as a result."
+    },
+    "followUp": [
+      "Why do people avoid difficult conversations?",
+      "Is it ever better to stay silent than to disagree?",
+      "How should a manager deal with an employee who keeps complaining?",
+      "Are some cultures more direct than others when they disagree?",
+      "How can people disagree without damaging a relationship?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "It depends on who I'm talking to.",
+      "I chose my words very carefully.",
+      "Avoiding the conversation usually makes it worse."
+    ]
+  },
+  {
+    "id": "s3-mk-05",
+    "stage": 3,
+    "type": "mock",
+    "topic": "technology",
+    "title": "Mock test: dependence on technology",
+    "instructions": "This is a full practice test under exam conditions. Do Part 1, Part 2 and Part 3 in order without stopping the timer.",
+    "questions": [
+      "How many hours a day do you spend looking at screens?",
+      "Have you ever tried a digital detox?",
+      "Which device would you find hardest to give up?",
+      "Do you turn off notifications?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you were without the internet for a long period.",
+      "bullets": [
+        "when and where it was",
+        "why you had no internet",
+        "what you did instead"
+      ],
+      "closing": "and explain how you felt about the experience."
+    },
+    "followUp": [
+      "Are people too dependent on technology?",
+      "What skills are people losing because of technology?",
+      "Should schools teach children how to use technology responsibly?",
+      "Do tech companies design apps to be addictive on purpose?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "Far more than I'd like to admit.",
+      "At first, I felt completely lost, but ...",
+      "It's no accident that apps are ..."
+    ]
+  },
+  {
+    "id": "s3-mk-06",
+    "stage": 3,
+    "type": "mock",
+    "topic": "competition",
+    "title": "Mock test: competition and success",
+    "instructions": "Treat this as the real test. In Part 3, go beyond your own experience and talk about people and society in general.",
+    "questions": [
+      "Are you a competitive person?",
+      "Did you take part in competitions as a child?",
+      "Do you like playing games with friends?",
+      "Is there anything you would like to be the best at?"
+    ],
+    "cueCard": {
+      "topic": "Describe a competition you took part in or watched.",
+      "bullets": [
+        "what the competition was",
+        "who took part",
+        "what the result was"
+      ],
+      "closing": "and explain how you felt about the result."
+    },
+    "followUp": [
+      "Is competition between students good or bad for learning?",
+      "Does competition between companies always benefit customers?",
+      "Should children be given prizes just for taking part?",
+      "Is it possible to be successful without being competitive?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "Only about certain things, like ...",
+      "In the end, ... won, which ...",
+      "Healthy competition can push people to ..."
+    ]
+  },
+  {
+    "id": "s3-mk-07",
+    "stage": 3,
+    "type": "mock",
+    "topic": "consumerism",
+    "title": "Mock test: buying and owning things",
+    "instructions": "This is a full practice test under exam conditions. Do Part 1, Part 2 and Part 3 in order without stopping the timer.",
+    "questions": [
+      "Do you like to own a lot of things?",
+      "Do you ever buy secondhand items?",
+      "How often do you throw things away?",
+      "Do you prefer to repair things or replace them?"
+    ],
+    "cueCard": {
+      "topic": "Describe something you own that you would never sell.",
+      "bullets": [
+        "what it is",
+        "how you got it",
+        "how long you have had it"
+      ],
+      "closing": "and explain why it is so important to you."
+    },
+    "followUp": [
+      "Why do people buy more than they need?",
+      "Is the trend toward owning fewer things a passing fashion?",
+      "Should companies be required to make products that last longer?",
+      "How does social media affect what people want to buy?",
+      "Can economic growth continue without more consumption?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "I'm trying to cut down on ...",
+      "It's not worth much, but ...",
+      "This raises a bigger question about ..."
+    ]
+  },
+  {
+    "id": "s3-mk-08",
+    "stage": 3,
+    "type": "mock",
+    "topic": "science",
+    "title": "Mock test: science and curiosity",
+    "instructions": "Treat this as the real test. In Part 3, go beyond your own experience and talk about people and society in general.",
+    "questions": [
+      "Were you interested in science at school?",
+      "Do you read or watch anything about science?",
+      "Which scientific discovery do you find most impressive?",
+      "Would you like to work as a scientist?"
+    ],
+    "cueCard": {
+      "topic": "Describe something you were curious about and found out more about.",
+      "bullets": [
+        "what it was",
+        "why you were curious",
+        "how you found out more"
+      ],
+      "closing": "and explain what you learned."
+    },
+    "followUp": [
+      "Why do some people distrust scientists?",
+      "Should governments spend more money on space exploration or on problems on Earth?",
+      "How can scientists explain their work better to the public?",
+      "Should there be limits on what scientists are allowed to research?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "I was always more drawn to ...",
+      "It started with a simple question:",
+      "Part of the problem is how science is communicated."
+    ]
+  },
+  {
+    "id": "s3-mk-09",
+    "stage": 3,
+    "type": "mock",
+    "topic": "change",
+    "title": "Mock test: change and adapting",
+    "instructions": "This is a full practice test under exam conditions. Do Part 1, Part 2 and Part 3 in order without stopping the timer.",
+    "questions": [
+      "Do you like change?",
+      "What has changed most in your life in the last five years?",
+      "Do you find it easy to get used to new places?",
+      "Is there something in your life you hope will never change?"
+    ],
+    "cueCard": {
+      "topic": "Describe a big change in your life that you had to adapt to.",
+      "bullets": [
+        "what the change was",
+        "when it happened",
+        "what was difficult about it"
+      ],
+      "closing": "and explain how you adapted."
+    },
+    "followUp": [
+      "Why do many people find change at work stressful?",
+      "How can managers help staff accept change?",
+      "Is it better to change things quickly or gradually?",
+      "Are older people really less able to adapt than younger people?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "I've learned to embrace it, mostly.",
+      "It took me a while to adjust.",
+      "Change is easier to accept when people understand ..."
+    ]
+  },
+  {
+    "id": "s3-mk-10",
+    "stage": 3,
+    "type": "mock",
+    "topic": "tourism",
+    "title": "Mock test: tourism and its impact",
+    "instructions": "Treat this as the real test. In Part 3, go beyond your own experience and talk about people and society in general.",
+    "questions": [
+      "Is your hometown popular with tourists?",
+      "Do you prefer famous places or lesser-known ones?",
+      "Do you like to plan every detail of a trip?",
+      "What do you usually bring back from a trip?"
+    ],
+    "cueCard": {
+      "topic": "Describe a place that has become too popular with tourists.",
+      "bullets": [
+        "where it is",
+        "how you know about it",
+        "what problems tourism causes there"
+      ],
+      "closing": "and explain what you think should be done about it."
+    },
+    "followUp": [
+      "Should popular cities limit the number of tourists?",
+      "Does tourism destroy the culture it claims to celebrate?",
+      "Who benefits most from tourism: local people or big companies?",
+      "How has social media changed the places people choose to visit?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "Not really, it's a bit off the beaten track.",
+      "The locals have started to ...",
+      "There's a tension between ... and ..."
+    ]
+  },
+  {
+    "id": "s3-mk-11",
+    "stage": 3,
+    "type": "mock",
+    "topic": "client relationships",
+    "title": "Mock test: clients and expectations",
+    "instructions": "This is a full practice test under exam conditions. Do Part 1, Part 2 and Part 3 in order without stopping the timer.",
+    "questions": [
+      "Do you deal with clients or customers in your work?",
+      "How do you usually communicate with them?",
+      "What do you enjoy about working with people from other countries?",
+      "Have you ever had a client become a friend?"
+    ],
+    "cueCard": {
+      "topic": "Describe a client or customer who was difficult to please.",
+      "bullets": [
+        "who they were",
+        "what they wanted",
+        "what made them difficult"
+      ],
+      "closing": "and explain how you managed the relationship."
+    },
+    "followUp": [
+      "Why do clients and service providers often have different expectations?",
+      "Is it better to promise less and deliver more?",
+      "How should a professional respond when a client asks for extra work for free?",
+      "When should a business end a relationship with a client?",
+      "How has remote communication changed client relationships?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "Yes, almost every day, mostly through ...",
+      "Nothing I did seemed to be enough.",
+      "Setting clear expectations from the start ..."
+    ]
+  },
+  {
+    "id": "s3-mk-12",
+    "stage": 3,
+    "type": "mock",
+    "topic": "wellbeing",
+    "title": "Mock test: stress and wellbeing",
+    "instructions": "Treat this as the real test. In Part 3, go beyond your own experience and talk about people and society in general.",
+    "questions": [
+      "What do you do when you feel stressed?",
+      "Do you find it easy to switch off after work?",
+      "How important is sleep to you?",
+      "Do you have a hobby that helps you relax?"
+    ],
+    "cueCard": {
+      "topic": "Describe a time you felt under a lot of pressure.",
+      "bullets": [
+        "what the situation was",
+        "why you felt pressure",
+        "how you coped"
+      ],
+      "closing": "and explain what you would do differently now."
+    },
+    "followUp": [
+      "Is stress always harmful, or can it be useful?",
+      "Should employers be responsible for their staff's mental health?",
+      "Why do people find it hard to talk about stress at work?",
+      "Has modern technology increased stress levels?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 720,
+    "usefulPhrases": [
+      "I usually go for a long walk.",
+      "Looking back, I'd have asked for help sooner.",
+      "A certain amount of pressure can actually ..."
+    ]
+  }
+]

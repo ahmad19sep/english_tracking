@@ -1,0 +1,2097 @@
+[
+  {
+    "id": "w1-op-01",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "work",
+    "title": "My working morning",
+    "prompt": "Describe a typical morning on one of your working days. What do you do from the moment you wake up until you start work? Explain which part of your routine helps you most, and say one thing you would like to change.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "The first thing I do is…",
+      "This helps me to…",
+      "If I could change one thing, I would…"
+    ]
+  },
+  {
+    "id": "w1-op-02",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "cities",
+    "title": "The place I call home",
+    "prompt": "Write about the city or town where you live. Describe what it is like, what you enjoy most about living there, and one thing you would improve if you were in charge.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "What I like most about… is…",
+      "It is well known for…",
+      "One thing I would improve is…"
+    ]
+  },
+  {
+    "id": "w1-op-03",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "education",
+    "title": "Why I am learning English",
+    "prompt": "Why are you learning English? Explain how English is useful in your life and work now, describe how you usually study, and say which method has helped you the most so far.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "The main reason I… is that…",
+      "I usually practice by…",
+      "So far, the most useful method has been…"
+    ]
+  },
+  {
+    "id": "w1-op-04",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "technology",
+    "title": "My phone and me",
+    "prompt": "How much do you use your smartphone on a normal day? Describe the main things you use it for. Do you think you use it too much, too little or about the right amount? Explain why.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I probably spend about… a day on…",
+      "Most of that time goes to…",
+      "To be honest, I think I…"
+    ]
+  },
+  {
+    "id": "w1-op-05",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "lifestyle",
+    "title": "A good weekend",
+    "prompt": "How do you usually spend your free time on weekends? Describe two or three things you often do, and explain why these activities are important to you after a busy week.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "On weekends I tend to…",
+      "It gives me a chance to…",
+      "After a long week, I really need…"
+    ]
+  },
+  {
+    "id": "w1-op-06",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "work",
+    "title": "Home office or real office?",
+    "prompt": "Do you prefer working from home or working in an office? Explain your choice with at least two clear reasons, and describe one disadvantage of the option you prefer.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I much prefer… because…",
+      "Another advantage is that…",
+      "The only real downside is…"
+    ]
+  },
+  {
+    "id": "w1-op-07",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "education",
+    "title": "A skill I learned recently",
+    "prompt": "Describe a skill you have learned in the last few years. It can be connected to work or to your free time. How did you learn it, what was difficult at the beginning, and how has it helped you?",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "A few years ago, I decided to learn…",
+      "At first, I found it hard to…",
+      "Now I can… much more easily."
+    ]
+  },
+  {
+    "id": "w1-op-08",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "health",
+    "title": "Cooking at home or eating out",
+    "prompt": "Do you usually cook at home, or do you prefer to eat out or order food? Describe your eating habits during a normal week and explain why you have these habits.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "During the week, I usually…",
+      "The main reason is that…",
+      "On the other hand, I sometimes…"
+    ]
+  },
+  {
+    "id": "w1-op-09",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "technology",
+    "title": "A tool I use every day",
+    "prompt": "Describe one app or software tool that you use for work almost every day. What does it do, how did you start using it, and why do you find it useful? Would you recommend it to a colleague?",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I use… almost every day to…",
+      "What I find most useful is…",
+      "I would definitely recommend it to anyone who…"
+    ]
+  },
+  {
+    "id": "w1-op-10",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "travel",
+    "title": "A trip I still remember",
+    "prompt": "Describe a trip that you remember well. Where did you go, who were you with, and what did you do there? Explain why this trip stayed in your memory.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "A few years ago, I went to…",
+      "One thing I will never forget is…",
+      "It was memorable because…"
+    ]
+  },
+  {
+    "id": "w1-op-11",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "health",
+    "title": "How I stay active",
+    "prompt": "How do you stay physically active? Describe the kind of exercise you do, how often you do it, and how it makes you feel. If you do not exercise much, explain why and what you would like to try.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I try to… at least… times a week.",
+      "It makes me feel…",
+      "I have been meaning to try…"
+    ]
+  },
+  {
+    "id": "w1-op-12",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "business",
+    "title": "Online or in the store?",
+    "prompt": "Do you buy most things online or in physical stores? Give examples of what you buy in each way and explain why. Has the way you shop changed in the last five years?",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "When it comes to…, I usually…",
+      "It is more convenient because…",
+      "Compared to five years ago, I now…"
+    ]
+  },
+  {
+    "id": "w1-op-13",
+    "stage": 1,
+    "type": "opinion",
+    "topic": "work",
+    "title": "Someone who helped my career",
+    "prompt": "Describe a person who helped you in your studies or your career, for example a teacher, a manager or a colleague. What did this person do for you, and what is the most important thing you learned from them?",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "One person who really helped me was…",
+      "They always encouraged me to…",
+      "The most important lesson I learned was…"
+    ]
+  },
+  {
+    "id": "w1-ce-01",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "First reply to a new lead",
+    "prompt": "Situation: Laura, the owner of a small bakery in Toronto, filled in the contact form on your website. She wants a simple website where customers can see the menu and order cakes for pickup.\n\nWrite a reply email to Laura. In your email:\n- thank her for contacting you\n- briefly introduce yourself and similar work you have done\n- suggest a short video call this week to talk about her needs\n\nTone: friendly and professional.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Thank you for reaching out about…",
+      "I have helped several small businesses to…",
+      "Would you be available for a short call on…?"
+    ]
+  },
+  {
+    "id": "w1-ce-02",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Confirming project requirements",
+    "prompt": "Situation: Yesterday you had a call with Mark, the marketing manager of a fitness studio. He wants a landing page for a new summer membership offer. You took notes during the call.\n\nWrite an email to Mark. In your email:\n- thank him for the call\n- list the main requirements you agreed on\n- ask him to confirm that nothing is missing\n\nTone: clear and professional.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Thanks again for your time yesterday.",
+      "Just to confirm, the page will include…",
+      "Please let me know if I have missed anything."
+    ]
+  },
+  {
+    "id": "w1-ce-03",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Asking clarifying questions",
+    "prompt": "Situation: A new client, Priya, sent you a short message: \"We need a logo and some social media designs for our new coffee brand. Can you start next week?\" You need more information before you can start.\n\nWrite a reply to Priya. In your email:\n- say that you are happy to help\n- ask three clear questions about the work\n- explain why this information is important\n\nTone: polite and helpful.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I'd be happy to help with…",
+      "Before I get started, could you tell me…?",
+      "This will help me to…"
+    ]
+  },
+  {
+    "id": "w1-ce-04",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Sending a simple estimate",
+    "prompt": "Situation: Daniel runs an online store selling outdoor equipment. He asked how much it would cost to add a product review feature to his website and how long it would take.\n\nWrite an email to Daniel. In your email:\n- give your estimate of the cost and time\n- explain briefly what is included\n- say what you need from him to begin\n\nTone: professional and clear.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Based on what you described, I estimate…",
+      "This includes…",
+      "To get started, I will need…"
+    ]
+  },
+  {
+    "id": "w1-ce-05",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Weekly progress update",
+    "prompt": "Situation: You are building a mobile app for Sofia, who runs a dog-walking business. It is the end of the second week of a six-week project, and the work is on schedule.\n\nWrite an email to Sofia. In your email:\n- tell her what you completed this week\n- explain what you will work on next week\n- ask her for one thing you need (for example, photos or text)\n\nTone: positive and professional.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I wanted to give you a quick update on…",
+      "This week, I finished…",
+      "Next week, I plan to…"
+    ]
+  },
+  {
+    "id": "w1-ce-06",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Asking for feedback on a design",
+    "prompt": "Situation: You have just sent the first version of a homepage design to James, the director of a small law firm. You want useful comments from him, not just \"looks good\".\n\nWrite an email to James. In your email:\n- tell him the design is ready and how to view it\n- ask him two or three specific questions about it\n- tell him when you need his feedback\n\nTone: polite and professional.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "The first version of… is now ready for your review.",
+      "In particular, I'd love to hear your thoughts on…",
+      "If possible, could you send your feedback by…?"
+    ]
+  },
+  {
+    "id": "w1-ce-07",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Following up after no reply",
+    "prompt": "Situation: Ten days ago, you sent a proposal to Helen, who manages a language school. She wanted a new booking system for classes. She has not replied.\n\nWrite a follow-up email to Helen. In your email:\n- remind her about the proposal\n- offer to answer any questions or change anything\n- suggest a simple next step\n\nTone: friendly, not pushy.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I'm just following up on the proposal I sent on…",
+      "I'd be glad to adjust… if needed.",
+      "Would it help to have a quick call to…?"
+    ]
+  },
+  {
+    "id": "w1-ce-08",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "A friendly payment reminder",
+    "prompt": "Situation: You finished a set of social media graphics for Carlos, who owns a restaurant. You sent the invoice two weeks ago, and the payment was due three days ago. You have a good relationship with him.\n\nWrite an email to Carlos. In your email:\n- remind him about the invoice and the due date\n- attach or mention the invoice details\n- thank him and offer help if there is a problem\n\nTone: friendly but clear.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I hope all is well at…",
+      "This is a quick reminder that invoice #… was due on…",
+      "Please let me know if there are any issues with the payment."
+    ]
+  },
+  {
+    "id": "w1-ce-09",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Politely turning down a job",
+    "prompt": "Situation: A former client, Ben, asks you to build a large online store in only two weeks. You are fully booked this month, and you do not think the deadline is achievable.\n\nWrite an email to Ben. In your email:\n- thank him for thinking of you\n- explain politely why you cannot take the project\n- suggest an alternative, such as a later start date or another freelancer\n\nTone: warm and honest.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Thank you for thinking of me for…",
+      "Unfortunately, I won't be able to…",
+      "One option might be to…"
+    ]
+  },
+  {
+    "id": "w1-ce-10",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "A small delay",
+    "prompt": "Situation: You are designing a brochure for Amira, who runs a travel agency. You promised to send the final files on Friday, but you are still waiting for photos from her printer, so you need two more days.\n\nWrite an email to Amira. In your email:\n- tell her about the delay and the reason\n- give a new delivery date\n- reassure her that the quality will not be affected\n\nTone: honest and professional.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I wanted to let you know that…",
+      "The files will now be ready by…",
+      "This won't affect the quality of…"
+    ]
+  },
+  {
+    "id": "w1-ce-11",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Explaining your price",
+    "prompt": "Situation: Olivia, who owns a small hotel, received your quote for a new website. She writes: \"Your price is higher than I expected. Why does a website cost this much?\"\n\nWrite a reply to Olivia. In your email:\n- thank her for her honest question\n- explain what the price includes\n- offer a smaller, cheaper option if her budget is limited\n\nTone: calm and helpful.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "That's a fair question.",
+      "The price covers…",
+      "If you'd prefer a smaller budget, we could start with…"
+    ]
+  },
+  {
+    "id": "w1-ce-12",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Scheduling a kickoff call",
+    "prompt": "Situation: Tom, a project manager at a software company in Berlin, has just signed your contract to redesign their company blog. You need to arrange the first meeting, but you are in different time zones.\n\nWrite an email to Tom. In your email:\n- say you are excited to start\n- suggest two or three possible times, mentioning the time zone\n- explain what you will discuss in the call\n\nTone: friendly and organized.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I'm really looking forward to working on…",
+      "Would any of these times work for you?",
+      "In the call, I'd like to go over…"
+    ]
+  },
+  {
+    "id": "w1-ce-13",
+    "stage": 1,
+    "type": "client_email",
+    "topic": "client-work",
+    "title": "Closing a finished project",
+    "prompt": "Situation: You have just launched a new website for Grace, who runs an accounting firm. Everything works well, and she is happy with the result.\n\nWrite an email to Grace. In your email:\n- confirm that the project is complete and summarize what you delivered\n- explain what support you can offer in the future\n- politely ask if she would write a short review\n\nTone: warm and professional.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I'm pleased to confirm that…",
+      "If you need any help in the future, I can…",
+      "Would you be willing to write a short review of…?"
+    ]
+  },
+  {
+    "id": "w1-t2-01",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "education",
+    "title": "Internships before graduation",
+    "prompt": "Some people believe that every university student should complete an internship with a company before they are allowed to graduate.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I strongly believe that…",
+      "Work experience allows students to…",
+      "For this reason, I am convinced that…"
+    ]
+  },
+  {
+    "id": "w1-t2-02",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "technology",
+    "title": "Paying by phone instead of cash",
+    "prompt": "In many countries, people now pay for almost everything with their phones or cards, and fewer people carry cash.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "One clear advantage is that…",
+      "However, there are also some drawbacks, such as…",
+      "On balance, I believe the benefits…"
+    ]
+  },
+  {
+    "id": "w1-t2-03",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "work",
+    "title": "Big company or small company?",
+    "prompt": "Some people prefer to work for a large international company, while others would rather work for a small local business.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "On the one hand, large companies offer…",
+      "On the other hand, people who work for small firms…",
+      "In my view, the better choice depends on…"
+    ]
+  },
+  {
+    "id": "w1-t2-04",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "health",
+    "title": "Sitting all day at work",
+    "prompt": "In many countries, a large number of people spend most of their working day sitting at a desk.\n\nWhat problems does this cause, and what can be done to solve them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "The most serious problem is…",
+      "This can lead to…",
+      "One practical solution would be to…"
+    ]
+  },
+  {
+    "id": "w1-t2-05",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "cities",
+    "title": "Moving to the big city",
+    "prompt": "More and more people are leaving the countryside to live in large cities.\n\nWhy is this happening? Is this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "The main reason for this trend is…",
+      "As a result, …",
+      "Overall, I would argue that this is a… development."
+    ]
+  },
+  {
+    "id": "w1-t2-06",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "environment",
+    "title": "Who can protect the environment?",
+    "prompt": "Some people say that individuals can do very little to protect the environment and that only governments and large companies can make a real difference.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "It is true that governments can…",
+      "However, individual choices such as… also matter.",
+      "I partly agree with this statement because…"
+    ]
+  },
+  {
+    "id": "w1-t2-07",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "society",
+    "title": "Working longer or retiring early",
+    "prompt": "Some people think that older people should continue working for as long as they are able to. Others believe they should retire earlier to create more jobs for young people.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Those who support… argue that…",
+      "In contrast, others believe…",
+      "Personally, I think…"
+    ]
+  },
+  {
+    "id": "w1-t2-08",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "media",
+    "title": "News from social media",
+    "prompt": "Today, many people get most of their news from social media instead of from newspapers, radio or television.\n\nWhat are the advantages and disadvantages of this?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "A major benefit of… is that…",
+      "The main drawback is that…",
+      "It is therefore important that readers…"
+    ]
+  },
+  {
+    "id": "w1-t2-09",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "travel",
+    "title": "Living abroad versus visiting",
+    "prompt": "Some people believe that the only way to really understand another country is to live there for some time, not to visit it as a tourist.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Tourists usually only see…",
+      "By contrast, living somewhere means…",
+      "Nevertheless, a short visit can still…"
+    ]
+  },
+  {
+    "id": "w1-t2-10",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "business",
+    "title": "Supermarkets and local markets",
+    "prompt": "In many places, people now buy most of their food from large supermarkets rather than from small local shops and markets.\n\nWhy is this the case? What effects does this have on local communities?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "People are attracted to supermarkets because…",
+      "One effect on local communities is…",
+      "As a consequence, many small shops…"
+    ]
+  },
+  {
+    "id": "w1-t2-11",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "education",
+    "title": "Online classes or the classroom?",
+    "prompt": "Some people believe that online courses are just as effective as studying in a classroom with a teacher. Others think that face-to-face teaching is always better.\n\nDiscuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Supporters of online learning point out that…",
+      "However, face-to-face teaching allows…",
+      "In my opinion, the best approach is…"
+    ]
+  },
+  {
+    "id": "w1-t2-12",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "health",
+    "title": "Making healthy food cheaper",
+    "prompt": "Some people think that governments should make healthy food cheaper and unhealthy food more expensive, for example through taxes.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Price has a strong influence on…",
+      "A tax on… would encourage people to…",
+      "On the other hand, critics argue that…"
+    ]
+  },
+  {
+    "id": "w1-t2-13",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "work",
+    "title": "Young people and first jobs",
+    "prompt": "In many countries, young people find it difficult to get their first job after they finish school or university.\n\nWhat are the causes of this problem, and what solutions can you suggest?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "One of the main causes is…",
+      "Employers often prefer…",
+      "To address this problem, governments could…"
+    ]
+  },
+  {
+    "id": "w1-t2-14",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "society",
+    "title": "Adults living with parents",
+    "prompt": "In some countries, more and more adults continue to live with their parents until their late twenties or thirties.\n\nWhat are the advantages and disadvantages of this situation?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Living at home allows young adults to…",
+      "A possible disadvantage is that…",
+      "In conclusion, I believe that…"
+    ]
+  },
+  {
+    "id": "w1-t2-15",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "science",
+    "title": "Robots doing our jobs",
+    "prompt": "Some experts predict that in the future, robots and machines will do most of the jobs that people do today.\n\nIs this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Machines can already…",
+      "This could free people to…",
+      "However, the risk is that…"
+    ]
+  },
+  {
+    "id": "w1-t2-16",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "health",
+    "title": "Fewer people playing sports",
+    "prompt": "In many countries, fewer adults play sports or do regular exercise in their free time than in the past.\n\nWhy is this happening? What can be done to encourage people to be more active?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "A key reason is that people now…",
+      "Local governments could encourage…",
+      "Employers could also help by…"
+    ]
+  },
+  {
+    "id": "w1-t2-17",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "culture",
+    "title": "Free entry to museums",
+    "prompt": "Some people think that museums and art galleries should be free for everyone to visit, and that the government should pay for them.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Free entry would allow…",
+      "Critics argue that public money should…",
+      "On balance, I believe that…"
+    ]
+  },
+  {
+    "id": "w1-t2-18",
+    "stage": 1,
+    "type": "ielts_task2",
+    "topic": "media",
+    "title": "Advertising aimed at children",
+    "prompt": "Some people believe that all advertising aimed at children should be banned, especially on television and the internet.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Children are particularly easy to influence because…",
+      "A complete ban would…",
+      "A more balanced approach might be to…"
+    ]
+  },
+  {
+    "id": "w1-t1a-01",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "society",
+    "title": "Leisure time in 2010 and 2020",
+    "prompt": "The bar chart below shows the average number of hours per week that adults in one city spent on four leisure activities in 2010 and 2020.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "fell from … to …",
+      "almost tripled over the period",
+      "In contrast, the figure for … rose slightly."
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Average number of hours per week that adults in one city spent on four leisure activities in 2010 and 2020",
+      "unit": "hours",
+      "yLabel": "Hours per week",
+      "categories": [
+        "Watching TV",
+        "Using social media",
+        "Exercising",
+        "Reading"
+      ],
+      "series": [
+        {
+          "name": "2010",
+          "values": [
+            14,
+            4,
+            3,
+            5
+          ]
+        },
+        {
+          "name": "2020",
+          "values": [
+            9,
+            11,
+            4,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-02",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "technology",
+    "title": "High-speed internet at home",
+    "prompt": "The line graph below shows the percentage of households with high-speed internet access in three countries from 2000 to 2020.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "rose steadily from … to …",
+      "remained the highest throughout the period",
+      "the gap between … and … narrowed"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Percentage of households with high-speed internet access in three countries from 2000 to 2020",
+      "unit": "%",
+      "xLabel": "Year",
+      "categories": [
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Canada",
+          "values": [
+            12,
+            45,
+            70,
+            84,
+            93
+          ]
+        },
+        {
+          "name": "Spain",
+          "values": [
+            5,
+            28,
+            57,
+            75,
+            88
+          ]
+        },
+        {
+          "name": "Mexico",
+          "values": [
+            2,
+            9,
+            22,
+            41,
+            62
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-03",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "society",
+    "title": "Where household money goes",
+    "prompt": "The pie chart below shows how the average household in one country spent its monthly income in 2023.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "accounted for almost a third of…",
+      "the largest share went to…",
+      "only a small proportion (…) was spent on…"
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "How the average household in one country spent its monthly income in 2023",
+      "unit": "%",
+      "categories": [
+        "Housing",
+        "Food",
+        "Transport",
+        "Savings",
+        "Entertainment",
+        "Health",
+        "Other"
+      ],
+      "series": [
+        {
+          "name": "Share of income",
+          "values": [
+            32,
+            18,
+            14,
+            12,
+            10,
+            8,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-04",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "travel",
+    "title": "City attractions by season",
+    "prompt": "The bar chart below shows the number of visitors to four tourist attractions in one city in summer and winter 2023.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "was by far the most popular in summer",
+      "dropped sharply to just…",
+      "attracted a similar number of visitors in both seasons"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Number of visitors to four tourist attractions in one city in summer and winter 2023",
+      "unit": "thousands",
+      "yLabel": "Visitors (thousands)",
+      "categories": [
+        "Science museum",
+        "Old castle",
+        "City zoo",
+        "Botanical garden"
+      ],
+      "series": [
+        {
+          "name": "Summer",
+          "values": [
+            85,
+            140,
+            120,
+            95
+          ]
+        },
+        {
+          "name": "Winter",
+          "values": [
+            70,
+            40,
+            55,
+            15
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-05",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "business",
+    "title": "The price of a coffee",
+    "prompt": "The line graph below shows the average price of a cup of coffee in cafes in four cities between 2016 and 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "prices increased in all four cities",
+      "rose more quickly after 2020",
+      "stayed almost unchanged at around…"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Average price of a cup of coffee in cafes in four cities between 2016 and 2024",
+      "unit": "USD",
+      "xLabel": "Year",
+      "categories": [
+        "2016",
+        "2018",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "New York",
+          "values": [
+            3.2,
+            3.4,
+            3.6,
+            4.3,
+            4.9
+          ]
+        },
+        {
+          "name": "Sydney",
+          "values": [
+            2.9,
+            3,
+            3.1,
+            3.5,
+            3.8
+          ]
+        },
+        {
+          "name": "Tokyo",
+          "values": [
+            2.6,
+            2.6,
+            2.7,
+            2.8,
+            3
+          ]
+        },
+        {
+          "name": "Mexico City",
+          "values": [
+            1.5,
+            1.6,
+            1.8,
+            2.2,
+            2.5
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-06",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "work",
+    "title": "Working from home by industry",
+    "prompt": "The bar chart below shows the percentage of employees in five industries who worked from home at least one day a week in 2019 and 2023.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "more than doubled in every industry except…",
+      "the highest proportion was in…",
+      "remained relatively low, at under…"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Percentage of employees in five industries who worked from home at least one day a week in 2019 and 2023",
+      "unit": "%",
+      "categories": [
+        "IT",
+        "Finance",
+        "Education",
+        "Retail",
+        "Health care"
+      ],
+      "series": [
+        {
+          "name": "2019",
+          "values": [
+            28,
+            15,
+            6,
+            3,
+            4
+          ]
+        },
+        {
+          "name": "2023",
+          "values": [
+            74,
+            52,
+            18,
+            7,
+            11
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-07",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "education",
+    "title": "Why students chose their course",
+    "prompt": "The pie chart below shows the main reasons why students at one university chose their course, according to a survey in 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "the most common reason was…",
+      "just over a quarter of students said…",
+      "a very small minority (…) chose their course because…"
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "Main reasons why students at one university chose their course, according to a survey in 2024",
+      "unit": "%",
+      "categories": [
+        "Career prospects",
+        "Personal interest",
+        "Expected salary",
+        "Family advice",
+        "Other",
+        "Friends' choice"
+      ],
+      "series": [
+        {
+          "name": "Students",
+          "values": [
+            38,
+            27,
+            15,
+            12,
+            5,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-08",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "environment",
+    "title": "Recycling by material",
+    "prompt": "The line graph below shows the amount of household waste recycled in one country from 1995 to 2020, by material.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "paper was recycled in the largest quantities throughout",
+      "plastic recycling grew the fastest",
+      "leveled off at around…"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Amount of household waste recycled in one country from 1995 to 2020, by material",
+      "unit": "million tonnes",
+      "xLabel": "Year",
+      "categories": [
+        "1995",
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Paper",
+          "values": [
+            1.2,
+            1.8,
+            2.6,
+            3.1,
+            3.3,
+            3.4
+          ]
+        },
+        {
+          "name": "Glass",
+          "values": [
+            0.8,
+            0.9,
+            1.1,
+            1.2,
+            1.2,
+            1.3
+          ]
+        },
+        {
+          "name": "Plastic",
+          "values": [
+            0.1,
+            0.3,
+            0.6,
+            1,
+            1.4,
+            1.9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-09",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "health",
+    "title": "Sleep by age group",
+    "prompt": "The bar chart below shows the average number of hours of sleep per night reported by men and women in five age groups.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "the youngest group slept the most",
+      "reached a low of … among…",
+      "slightly more than … in most age groups"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Average number of hours of sleep per night reported by men and women in five age groups",
+      "unit": "hours",
+      "xLabel": "Age group",
+      "categories": [
+        "18-24",
+        "25-34",
+        "35-49",
+        "50-64",
+        "65+"
+      ],
+      "series": [
+        {
+          "name": "Men",
+          "values": [
+            7.4,
+            6.9,
+            6.6,
+            6.8,
+            7.1
+          ]
+        },
+        {
+          "name": "Women",
+          "values": [
+            7.6,
+            7,
+            6.5,
+            6.6,
+            6.9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-10",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "technology",
+    "title": "Electric and hybrid car sales",
+    "prompt": "The line graph below shows the number of electric and hybrid cars sold in one country each year from 2017 to 2024.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "overtook … in 2022",
+      "grew dramatically, from … to …",
+      "the rate of growth slowed after…"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Number of electric and hybrid cars sold in one country each year from 2017 to 2024",
+      "unit": "thousands",
+      "xLabel": "Year",
+      "categories": [
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Electric",
+          "values": [
+            12,
+            18,
+            27,
+            41,
+            66,
+            98,
+            140,
+            185
+          ]
+        },
+        {
+          "name": "Hybrid",
+          "values": [
+            30,
+            42,
+            55,
+            70,
+            88,
+            96,
+            102,
+            105
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-11",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "energy",
+    "title": "Sources of electricity",
+    "prompt": "The pie chart below shows the sources of electricity in one country in 2022.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "fossil fuels together made up well over half of…",
+      "the second largest source was…",
+      "renewable sources combined accounted for…"
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "Sources of electricity in one country in 2022",
+      "unit": "%",
+      "categories": [
+        "Natural gas",
+        "Coal",
+        "Nuclear",
+        "Wind",
+        "Hydro",
+        "Solar"
+      ],
+      "series": [
+        {
+          "name": "Share of electricity",
+          "values": [
+            31,
+            28,
+            15,
+            11,
+            9,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-12",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "culture",
+    "title": "What library users borrow",
+    "prompt": "The bar chart below shows the number of books borrowed from public libraries in one city in 2014 and 2024, by type.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "borrowing of printed books declined, except for…",
+      "rose sevenfold, from … to …",
+      "were the most popular type in 2024"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Number of books borrowed from public libraries in one city in 2014 and 2024, by type",
+      "unit": "thousands",
+      "yLabel": "Loans (thousands)",
+      "categories": [
+        "Fiction",
+        "Non-fiction",
+        "Children's books",
+        "E-books",
+        "Audiobooks"
+      ],
+      "series": [
+        {
+          "name": "2014",
+          "values": [
+            420,
+            260,
+            310,
+            30,
+            15
+          ]
+        },
+        {
+          "name": "2024",
+          "values": [
+            280,
+            190,
+            330,
+            210,
+            120
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-13",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "cities",
+    "title": "Rent in three US cities",
+    "prompt": "The line graph below shows the average monthly rent for a one-bedroom apartment in three US cities from 2010 to 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "started at the lowest level but…",
+      "overtook … in around 2019",
+      "fell slightly in the final period"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Average monthly rent for a one-bedroom apartment in three US cities from 2010 to 2025",
+      "unit": "USD",
+      "xLabel": "Year",
+      "categories": [
+        "2010",
+        "2013",
+        "2016",
+        "2019",
+        "2022",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Chicago",
+          "values": [
+            1100,
+            1200,
+            1300,
+            1350,
+            1500,
+            1600
+          ]
+        },
+        {
+          "name": "Denver",
+          "values": [
+            900,
+            1050,
+            1250,
+            1400,
+            1650,
+            1700
+          ]
+        },
+        {
+          "name": "Austin",
+          "values": [
+            850,
+            980,
+            1150,
+            1300,
+            1550,
+            1500
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-14",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "transport",
+    "title": "How people get to work",
+    "prompt": "The bar chart below shows the percentage of workers in one country who used different ways of getting to work in 2005 and 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "remained the most common way of…",
+      "tripled from … to …",
+      "there was little change in…"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Percentage of workers in one country who used different ways of getting to work in 2005 and 2025",
+      "unit": "%",
+      "categories": [
+        "Car",
+        "Bus",
+        "Train",
+        "Bicycle",
+        "Walking"
+      ],
+      "series": [
+        {
+          "name": "2005",
+          "values": [
+            58,
+            17,
+            9,
+            4,
+            12
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            44,
+            15,
+            14,
+            12,
+            15
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-15",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "education",
+    "title": "International students in three countries",
+    "prompt": "The line graph below shows the number of international students enrolled at universities in three countries between 2000 and 2020.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "the figures for all three countries rose overall",
+      "dipped slightly between … and …",
+      "increased more than sixfold"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Number of international students enrolled at universities in three countries between 2000 and 2020",
+      "unit": "thousands",
+      "xLabel": "Year",
+      "categories": [
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Australia",
+          "values": [
+            105,
+            210,
+            270,
+            290,
+            460
+          ]
+        },
+        {
+          "name": "Germany",
+          "values": [
+            110,
+            190,
+            180,
+            235,
+            320
+          ]
+        },
+        {
+          "name": "Canada",
+          "values": [
+            40,
+            75,
+            95,
+            170,
+            260
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-16",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "work",
+    "title": "A developer's working week",
+    "prompt": "The pie chart below shows how a team of software developers spent their time in a typical working week.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "just over a third of their time was spent on…",
+      "meetings took up a fifth of…",
+      "only … percent went on…"
+    ],
+    "chart": {
+      "kind": "pie",
+      "title": "How a team of software developers spent their time in a typical working week",
+      "unit": "%",
+      "categories": [
+        "Writing new code",
+        "Meetings",
+        "Fixing bugs",
+        "Testing",
+        "Documentation",
+        "Other"
+      ],
+      "series": [
+        {
+          "name": "Share of working time",
+          "values": [
+            35,
+            20,
+            18,
+            15,
+            7,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-17",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "environment",
+    "title": "Daily water use per person",
+    "prompt": "The bar chart below shows the average amount of water used per person per day in five countries in 2022.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "the highest consumption was in…",
+      "used roughly … times as much water as…",
+      "by far the lowest figure was…"
+    ],
+    "chart": {
+      "kind": "bar",
+      "title": "Average amount of water used per person per day in five countries in 2022",
+      "unit": "liters",
+      "yLabel": "Liters per person per day",
+      "categories": [
+        "Australia",
+        "United States",
+        "Italy",
+        "India",
+        "Kenya"
+      ],
+      "series": [
+        {
+          "name": "Water use",
+          "values": [
+            340,
+            380,
+            245,
+            140,
+            50
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1a-18",
+    "stage": 1,
+    "type": "ielts_task1_academic",
+    "topic": "health",
+    "title": "Smoking rates over 40 years",
+    "prompt": "The line graph below shows the percentage of adults in one country who smoked, by gender, from 1980 to 2020.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 120 words.",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "fell steadily throughout the period",
+      "the proportion of men who smoked was consistently higher",
+      "dropped by more than half"
+    ],
+    "chart": {
+      "kind": "line",
+      "title": "Percentage of adults in one country who smoked, by gender, from 1980 to 2020",
+      "unit": "%",
+      "xLabel": "Year",
+      "categories": [
+        "1980",
+        "1990",
+        "2000",
+        "2010",
+        "2020"
+      ],
+      "series": [
+        {
+          "name": "Men",
+          "values": [
+            48,
+            40,
+            31,
+            24,
+            17
+          ]
+        },
+        {
+          "name": "Women",
+          "values": [
+            35,
+            31,
+            25,
+            19,
+            13
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "w1-t1g-01",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "business",
+    "title": "A damaged online order",
+    "prompt": "You recently ordered a laptop bag from an online store. When the package arrived, the bag was damaged.\n\nWrite a letter to the customer service department of the store.\n\nIn your letter:\n- give details of your order\n- describe the damage\n- say what you would like the store to do\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I am writing to complain about…",
+      "On opening the package, I noticed that…",
+      "I would be grateful if you could…"
+    ]
+  },
+  {
+    "id": "w1-t1g-02",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "work",
+    "title": "Advice for a new freelancer",
+    "prompt": "A friend of yours wants to leave their office job and start working as a freelancer. They have asked for your advice.\n\nWrite a letter to your friend.\n\nIn your letter:\n- say how you feel about their plan\n- give some practical advice about finding clients\n- warn them about one possible difficulty\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sam,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "It was great to hear from you!",
+      "If I were you, I would…",
+      "One thing to keep in mind is…"
+    ]
+  },
+  {
+    "id": "w1-t1g-03",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "work",
+    "title": "Asking for a day off",
+    "prompt": "You need to take a day off work next month to attend an important family event.\n\nWrite a letter to your manager.\n\nIn your letter:\n- explain why you need the day off\n- say which day you would like to take\n- explain how your work will be covered while you are away\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mr. Lee,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I would like to request a day off on…",
+      "The reason is that…",
+      "Before I leave, I will make sure that…"
+    ]
+  },
+  {
+    "id": "w1-t1g-04",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "society",
+    "title": "Thanks for helping me move",
+    "prompt": "A friend helped you move to a new apartment last weekend.\n\nWrite a letter to your friend.\n\nIn your letter:\n- thank them for their help\n- describe your new apartment\n- invite them to visit\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Nina,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I just wanted to say a huge thank you for…",
+      "The new place is…",
+      "Why don't you come over for dinner on…?"
+    ]
+  },
+  {
+    "id": "w1-t1g-05",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "cities",
+    "title": "Poor street lighting",
+    "prompt": "The street lights in the area where you live have not been working properly for several weeks.\n\nWrite a letter to your local council.\n\nIn your letter:\n- describe the problem\n- explain how it is affecting local residents\n- suggest what the council should do\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I am writing to draw your attention to…",
+      "As a result, many residents feel…",
+      "I would urge the council to…"
+    ]
+  },
+  {
+    "id": "w1-t1g-06",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "society",
+    "title": "Heating problem in the apartment",
+    "prompt": "The heating in the apartment you rent has stopped working, and the weather is getting cold.\n\nWrite a letter to your landlord.\n\nIn your letter:\n- describe the problem with the heating\n- explain how this is affecting you\n- say when you would like it to be repaired\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Ms. Carter,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I am writing to let you know that…",
+      "This has made it very difficult to…",
+      "Could you please arrange for someone to…?"
+    ]
+  },
+  {
+    "id": "w1-t1g-07",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "work",
+    "title": "Celebrating a new job",
+    "prompt": "You have just started a new job, and you are planning a small dinner to celebrate.\n\nWrite a letter to a friend.\n\nIn your letter:\n- tell them about your new job\n- invite them to the dinner and give details\n- ask them to help you with something for the dinner\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Leo,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "Guess what? I have just…",
+      "I'm having a few friends over on…",
+      "Would you mind bringing…?"
+    ]
+  },
+  {
+    "id": "w1-t1g-08",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "education",
+    "title": "Asking about evening courses",
+    "prompt": "You would like to take an evening course at a local language school.\n\nWrite a letter to the school.\n\nIn your letter:\n- explain why you want to take a course\n- say what level you think you are\n- ask for information about dates, times and costs\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I am interested in joining…",
+      "I would describe my current level as…",
+      "Could you please send me information about…?"
+    ]
+  },
+  {
+    "id": "w1-t1g-09",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "society",
+    "title": "Noise from next door",
+    "prompt": "Your neighbor has been playing loud music late at night several times a week.\n\nWrite a letter to your neighbor.\n\nIn your letter:\n- describe the problem\n- explain how it affects you\n- suggest a solution\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mr. Patel,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I hope you don't mind me writing to you about…",
+      "Unfortunately, I have to get up early for…",
+      "Perhaps we could agree that…"
+    ]
+  },
+  {
+    "id": "w1-t1g-10",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "travel",
+    "title": "A friend's weekend visit",
+    "prompt": "A friend is coming to visit your city for a weekend for the first time.\n\nWrite a letter to your friend.\n\nIn your letter:\n- recommend some places to visit\n- suggest some food they should try\n- give advice about getting around the city\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Emma,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I'm so glad you're finally coming to…",
+      "You really have to try…",
+      "The easiest way to get around is…"
+    ]
+  },
+  {
+    "id": "w1-t1g-11",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "travel",
+    "title": "Something left at a hotel",
+    "prompt": "You recently stayed at a hotel for a business trip. After you got home, you realized you had left something important in your room.\n\nWrite a letter to the hotel manager.\n\nIn your letter:\n- give details of your stay\n- describe the item you left\n- say how you would like it to be returned\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I stayed at your hotel from… to…",
+      "The item is a…",
+      "I would be very grateful if you could send it to…"
+    ]
+  },
+  {
+    "id": "w1-t1g-12",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "health",
+    "title": "Ideas for the gym",
+    "prompt": "You are a member of a local gym. You think some things there could be improved.\n\nWrite a letter to the gym manager.\n\nIn your letter:\n- say how long you have been a member and what you like\n- describe the problems\n- suggest some improvements\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Ms. Rivera,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I have been a member of… for…",
+      "However, I have noticed that…",
+      "It would be a great improvement if…"
+    ]
+  },
+  {
+    "id": "w1-t1g-13",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "society",
+    "title": "Sorry I missed your dinner",
+    "prompt": "Last weekend, you missed a dinner party at a friend's home because of an unexpected problem.\n\nWrite a letter to your friend.\n\nIn your letter:\n- apologize for missing the dinner\n- explain what happened\n- suggest a way to make it up to them\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Chris,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I'm really sorry about…",
+      "What happened was…",
+      "Let me make it up to you by…"
+    ]
+  },
+  {
+    "id": "w1-t1g-14",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "culture",
+    "title": "Volunteering at a city festival",
+    "prompt": "Your city is holding a music festival next summer, and the organizers are looking for volunteers.\n\nWrite a letter to the organizers.\n\nIn your letter:\n- say why you would like to volunteer\n- describe any relevant skills or experience\n- explain when you are available\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I would like to offer my help as a volunteer at…",
+      "I have experience in…",
+      "I am available on…"
+    ]
+  },
+  {
+    "id": "w1-t1g-15",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "work",
+    "title": "A colleague is leaving",
+    "prompt": "A colleague you have worked with for several years is leaving the company to move to another country.\n\nWrite a letter to your colleague.\n\nIn your letter:\n- thank them for their help over the years\n- describe a happy memory of working together\n- wish them well and suggest how to stay in touch\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Hannah,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I can't believe you're leaving!",
+      "I'll always remember the time when…",
+      "Let's make sure we stay in touch by…"
+    ]
+  },
+  {
+    "id": "w1-t1g-16",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "business",
+    "title": "A problem with a restaurant booking",
+    "prompt": "You booked a table at a restaurant for a business dinner with clients, but when you arrived, there was a problem with your booking.\n\nWrite a letter to the restaurant manager.\n\nIn your letter:\n- give details of your booking\n- explain what went wrong\n- say what you expect the restaurant to do\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I made a reservation for… on…",
+      "When we arrived, we were told that…",
+      "I would appreciate it if you could…"
+    ]
+  },
+  {
+    "id": "w1-t1g-17",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "culture",
+    "title": "My new photography class",
+    "prompt": "You have recently started a photography class in your free time.\n\nWrite a letter to a friend.\n\nIn your letter:\n- explain why you decided to start the class\n- describe what you have learned so far\n- suggest that your friend joins you\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mia,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "You won't believe it, but I've started…",
+      "So far, I've learned how to…",
+      "Why don't you join me next…?"
+    ]
+  },
+  {
+    "id": "w1-t1g-18",
+    "stage": 1,
+    "type": "ielts_task1_gt",
+    "topic": "education",
+    "title": "Missing classes for a work trip",
+    "prompt": "You are taking an evening course, but you have to travel for work and will miss two weeks of classes.\n\nWrite a letter to your teacher.\n\nIn your letter:\n- explain why you will miss the classes\n- say which dates you will be away\n- ask how you can catch up with the work\n\nWrite at least 120 words. You do NOT need to write any addresses at the top of your letter.\n\nBegin your letter as follows:\n\nDear Mr. Brooks,",
+    "wordRange": [
+      120,
+      150
+    ],
+    "timeLimitMin": null,
+    "usefulPhrases": [
+      "I am writing to let you know that I will be unable to attend…",
+      "I will be away from… to…",
+      "Could you please let me know how I can catch up on…?"
+    ]
+  }
+]

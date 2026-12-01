@@ -1,0 +1,975 @@
+[
+  {
+    "id": "au-american-r",
+    "order": 1,
+    "title": "The American R",
+    "focus": "/r/ in every position, including after vowels (car, work, better)",
+    "howTo": [
+      "Pull the tip of your tongue back a little. It should not touch the roof of your mouth.",
+      "Another way: bunch the back of your tongue up high. Both tongue shapes give the same sound.",
+      "Round your lips a little at the start of words like 'red' and 'right'.",
+      "Say the R after vowels too. In American English, 'car', 'work' and 'better' all end with a clear R.",
+      "Never tap or roll the R with the tip of your tongue."
+    ],
+    "words": [
+      "red",
+      "right",
+      "around",
+      "car",
+      "work",
+      "first",
+      "better",
+      "report",
+      "contract",
+      "partner",
+      "early",
+      "career"
+    ],
+    "minimalPairs": [
+      [
+        "right",
+        "light"
+      ],
+      [
+        "read",
+        "lead"
+      ],
+      [
+        "pray",
+        "play"
+      ],
+      [
+        "correct",
+        "collect"
+      ],
+      [
+        "fry",
+        "fly"
+      ],
+      [
+        "arrive",
+        "alive"
+      ]
+    ],
+    "sentences": [
+      "Our partner wants the report by Thursday morning.",
+      "I'd rather work on the first draft early.",
+      "Let's review the contract before the call starts.",
+      "Her career started at a small marketing firm.",
+      "We're running a bit later than we planned."
+    ],
+    "commonError": "Rolling or tapping the R with the tongue tip, or dropping it after vowels so 'car' sounds like 'cah'."
+  },
+  {
+    "id": "au-flap-t",
+    "order": 2,
+    "title": "The flap T",
+    "focus": "T and D between vowels become a quick tap /ɾ/ (water, better, a lot of)",
+    "howTo": [
+      "Use the flap when T or D comes between two vowel sounds and the next syllable is not stressed.",
+      "Touch the ridge behind your top teeth with the tip of your tongue very quickly, just once.",
+      "Keep your voice on. The flap sounds like a fast, light D.",
+      "It also happens across words: 'get it' sounds like 'geddit' and 'a lot of' like 'a lodda'.",
+      "Do not flap before a stressed syllable: 'attack' and 'hotel' keep a clear T."
+    ],
+    "words": [
+      "water",
+      "better",
+      "city",
+      "meeting",
+      "later",
+      "matter",
+      "computer",
+      "data",
+      "party",
+      "writer",
+      "get it",
+      "what about"
+    ],
+    "minimalPairs": [
+      [
+        "atom",
+        "atomic"
+      ],
+      [
+        "metal",
+        "metallic"
+      ],
+      [
+        "Italy",
+        "Italian"
+      ],
+      [
+        "photograph",
+        "photographer"
+      ],
+      [
+        "total",
+        "totality"
+      ],
+      [
+        "city",
+        "citation"
+      ]
+    ],
+    "sentences": [
+      "Can we meet a little later on Thursday?",
+      "What about the data from the last meeting?",
+      "It's a better idea to get it done today.",
+      "The writer sent a lot of edits overnight.",
+      "Put it on the list, and we'll talk about it at eight."
+    ],
+    "commonError": "Saying a hard, careful T in 'water' or 'better', or flapping a T before a stressed syllable, as in 'hotel'."
+  },
+  {
+    "id": "au-held-t-glottal-stop",
+    "order": 3,
+    "title": "Held T and the glottal stop",
+    "focus": "T at the end of a word is often held, not released; T before N becomes a glottal stop /ʔ/ (button, certain)",
+    "howTo": [
+      "At the end of a word, put your tongue in the T position but do not let the air out with a puff: 'that', 'what', 'right'.",
+      "Before another consonant, hold the T and move straight on: 'that day', 'right now'.",
+      "For T before N, as in 'button' or 'important', stop the air in your throat, then say N through your nose.",
+      "Do not add a vowel after the T: say 'that', not 'that-uh'.",
+      "Keep a full, released T at the start of words and stressed syllables: 'time', 'today'."
+    ],
+    "words": [
+      "that",
+      "what",
+      "right",
+      "get",
+      "about",
+      "not",
+      "button",
+      "certain",
+      "important",
+      "written",
+      "mountain",
+      "forgotten"
+    ],
+    "minimalPairs": [
+      [
+        "bay",
+        "bait"
+      ],
+      [
+        "row",
+        "wrote"
+      ],
+      [
+        "see",
+        "seat"
+      ],
+      [
+        "car",
+        "cart"
+      ],
+      [
+        "ten",
+        "tent"
+      ],
+      [
+        "why",
+        "white"
+      ]
+    ],
+    "sentences": [
+      "That's not what I meant.",
+      "I'm not certain the button works yet.",
+      "It's important that we get it right.",
+      "Wait, I think I've forgotten the attachment.",
+      "Let's start at eight, not nine."
+    ],
+    "commonError": "Releasing every final T with a strong puff and an extra vowel, so 'that' sounds like 'that-uh'."
+  },
+  {
+    "id": "au-schwa-reduced-vowels",
+    "order": 4,
+    "title": "Schwa and reduced vowels",
+    "focus": "/ə/ in unstressed syllables and small words (about, problem, to, for)",
+    "howTo": [
+      "Find the stressed syllable first. Most other vowels in the word become a short, weak 'uh' sound /ə/.",
+      "Relax your jaw, lips and tongue. The schwa is quick and quiet.",
+      "Small words usually reduce: 'to' sounds like 'tuh', 'for' like 'fer', 'and' like 'n'.",
+      "Do not follow the spelling. The 'a' in 'about', the 'o' in 'today' and the 'e' in 'problem' are all schwa."
+    ],
+    "words": [
+      "about",
+      "today",
+      "problem",
+      "support",
+      "develop",
+      "company",
+      "official",
+      "information",
+      "family",
+      "agenda",
+      "percent",
+      "possible"
+    ],
+    "minimalPairs": [
+      [
+        "photograph",
+        "photography"
+      ],
+      [
+        "Canada",
+        "Canadian"
+      ],
+      [
+        "politics",
+        "political"
+      ],
+      [
+        "democrat",
+        "democracy"
+      ],
+      [
+        "economy",
+        "economic"
+      ],
+      [
+        "origin",
+        "original"
+      ]
+    ],
+    "sentences": [
+      "I need to talk to the manager about the problem.",
+      "A lot of the information was out of date.",
+      "We can send it to you by the end of the day.",
+      "What do you think of the agenda for today?",
+      "The company has grown by about ten percent."
+    ],
+    "commonError": "Giving every syllable a full vowel, so 'about' sounds like 'ah-bout' and the rhythm becomes flat and robotic."
+  },
+  {
+    "id": "au-th-sounds",
+    "order": 5,
+    "title": "The TH sounds",
+    "focus": "/θ/ as in 'think' and /ð/ as in 'this'",
+    "howTo": [
+      "Put the tip of your tongue lightly between your teeth, or just behind your top teeth.",
+      "Blow air out over your tongue. For 'think', use no voice: /θ/.",
+      "For 'this', keep the same shape but turn your voice on: /ð/. You should feel a buzz.",
+      "Do not press hard or stop the air. TH is soft and continuous, not a T or D.",
+      "Practice slowly first, 'th-th-think', then speed up."
+    ],
+    "words": [
+      "think",
+      "thanks",
+      "three",
+      "month",
+      "method",
+      "growth",
+      "this",
+      "that",
+      "the",
+      "other",
+      "together",
+      "although"
+    ],
+    "minimalPairs": [
+      [
+        "think",
+        "sink"
+      ],
+      [
+        "thank",
+        "tank"
+      ],
+      [
+        "three",
+        "tree"
+      ],
+      [
+        "math",
+        "mass"
+      ],
+      [
+        "they",
+        "day"
+      ],
+      [
+        "breathe",
+        "breeze"
+      ]
+    ],
+    "sentences": [
+      "Thanks for the update on the third quarter.",
+      "I think the other method is faster.",
+      "They're both available this Thursday.",
+      "Although growth was slow, the month ended well.",
+      "Let's go through the details together."
+    ],
+    "commonError": "Replacing TH with T, D, S or Z, so 'think' becomes 'tink' or 'sink' and 'they' becomes 'day'."
+  },
+  {
+    "id": "au-v-and-w",
+    "order": 6,
+    "title": "V and W",
+    "focus": "/v/ as in 'very' and /w/ as in 'well'",
+    "howTo": [
+      "For V, touch your top teeth lightly to your bottom lip. Push air out with your voice on, so you feel a buzz.",
+      "For W, keep your teeth away from your lips. Round your lips into a small circle, then open them into the vowel.",
+      "Check in a mirror: V shows your top teeth, W shows round lips.",
+      "Practice the two slowly, one after the other: 'vest, west, vest, west'."
+    ],
+    "words": [
+      "very",
+      "value",
+      "video",
+      "review",
+      "provide",
+      "every",
+      "well",
+      "work",
+      "we",
+      "week",
+      "software",
+      "quality"
+    ],
+    "minimalPairs": [
+      [
+        "vest",
+        "west"
+      ],
+      [
+        "vine",
+        "wine"
+      ],
+      [
+        "vet",
+        "wet"
+      ],
+      [
+        "vary",
+        "wary"
+      ],
+      [
+        "verse",
+        "worse"
+      ],
+      [
+        "vow",
+        "wow"
+      ]
+    ],
+    "sentences": [
+      "We will review the video next week.",
+      "Every version of the software works well.",
+      "Our value is in the quality of our work.",
+      "Would you like to move the call to Wednesday?",
+      "We've reviewed twelve invoices so far."
+    ],
+    "commonError": "Using one sound for both V and W, so 'vest' and 'west' or 'vet' and 'wet' sound the same."
+  },
+  {
+    "id": "au-short-long-vowels",
+    "order": 7,
+    "title": "Short and long vowel pairs",
+    "focus": "/ɪ/ vs /i/ (ship, sheep) and /ʊ/ vs /u/ (full, fool)",
+    "howTo": [
+      "For /i/ in 'sheep', spread your lips like a small smile and keep your tongue high and tense. Hold it a little longer.",
+      "For /ɪ/ in 'ship', relax your lips and tongue and lower your jaw slightly. Keep it short.",
+      "For /u/ in 'fool', round your lips tightly and push them forward.",
+      "For /ʊ/ in 'full', round your lips only a little and keep the sound short and relaxed.",
+      "The main difference is the shape of your mouth, not only the length."
+    ],
+    "words": [
+      "ship",
+      "sheep",
+      "sit",
+      "seat",
+      "live",
+      "leave",
+      "full",
+      "fool",
+      "pull",
+      "pool",
+      "book",
+      "boot"
+    ],
+    "minimalPairs": [
+      [
+        "ship",
+        "sheep"
+      ],
+      [
+        "sit",
+        "seat"
+      ],
+      [
+        "live",
+        "leave"
+      ],
+      [
+        "fill",
+        "feel"
+      ],
+      [
+        "full",
+        "fool"
+      ],
+      [
+        "pull",
+        "pool"
+      ]
+    ],
+    "sentences": [
+      "Could you fill in the form and leave it on my desk?",
+      "We need to ship the order before the end of the week.",
+      "I read the full report, and it looks good.",
+      "Please take a seat; this will only take a minute.",
+      "It's a cool idea, but we should look at the cost."
+    ],
+    "commonError": "Making both vowels sound the same, so 'live' sounds like 'leave' and 'full' sounds like 'fool'."
+  },
+  {
+    "id": "au-cot-caught-cut",
+    "order": 8,
+    "title": "The vowels in cot, caught and cut",
+    "focus": "/ɑ/ as in 'cot', /ɔ/ as in 'caught' and /ʌ/ as in 'cut'",
+    "howTo": [
+      "For /ʌ/ in 'cut', keep your mouth relaxed and half open. It is short and central, like a stressed 'uh'.",
+      "For /ɑ/ in 'cot', open your jaw wide and keep your lips unrounded, like saying 'ah' for a doctor.",
+      "Many Americans say 'caught' with the same /ɑ/ as 'cot'. This is called the cot-caught merger, and it is normal and clear.",
+      "If you keep them different, round your lips a little for /ɔ/ in 'caught'. Either choice is fine; just be consistent.",
+      "The contrast that matters most is /ʌ/ vs /ɑ/: 'cut' and 'cot' must sound different."
+    ],
+    "words": [
+      "cut",
+      "cot",
+      "caught",
+      "luck",
+      "lock",
+      "talk",
+      "bus",
+      "box",
+      "cost",
+      "money",
+      "job",
+      "thought"
+    ],
+    "minimalPairs": [
+      [
+        "cut",
+        "cot"
+      ],
+      [
+        "luck",
+        "lock"
+      ],
+      [
+        "duck",
+        "dock"
+      ],
+      [
+        "hut",
+        "hot"
+      ],
+      [
+        "cup",
+        "cop"
+      ],
+      [
+        "cot",
+        "caught"
+      ]
+    ],
+    "sentences": [
+      "I thought the cost was a lot lower.",
+      "Let's not cut the budget for this job.",
+      "I caught the bus just in time.",
+      "We talked about money for over an hour.",
+      "Please lock the office when you're done."
+    ],
+    "commonError": "Saying 'cut' and 'cot' the same way, so 'luck' sounds like 'lock' and 'hut' sounds like 'hot'."
+  },
+  {
+    "id": "au-dark-l",
+    "order": 9,
+    "title": "The dark L",
+    "focus": "/l/ at the end of a word or before a consonant, the 'dark L' [ɫ] (call, help, world)",
+    "howTo": [
+      "At the start of a word, as in 'light', touch the ridge behind your top teeth with the tip of your tongue.",
+      "At the end of a word or before a consonant, as in 'call' or 'help', keep the tip there and also raise the back of your tongue.",
+      "The sound should be deep and full, a little like 'ul'.",
+      "Do not turn the final L into a vowel: say 'feel', not 'fee-o'.",
+      "Do not drop it either: 'old' and 'owed' must sound different."
+    ],
+    "words": [
+      "call",
+      "feel",
+      "tell",
+      "email",
+      "deal",
+      "help",
+      "world",
+      "build",
+      "old",
+      "already",
+      "detail",
+      "schedule"
+    ],
+    "minimalPairs": [
+      [
+        "old",
+        "owed"
+      ],
+      [
+        "goal",
+        "go"
+      ],
+      [
+        "mile",
+        "my"
+      ],
+      [
+        "feel",
+        "fee"
+      ],
+      [
+        "build",
+        "bid"
+      ],
+      [
+        "world",
+        "word"
+      ]
+    ],
+    "sentences": [
+      "I'll call you after the meeting.",
+      "Can you email me the full details?",
+      "We need help to build the new tool.",
+      "I feel the deal is still possible.",
+      "Our goal is to sell all over the world."
+    ],
+    "commonError": "Changing the final L into an 'o' or 'w' sound, so 'call' sounds like 'caw' and 'world' like 'word'."
+  },
+  {
+    "id": "au-ed-and-s-endings",
+    "order": 10,
+    "title": "-ed and -s endings",
+    "focus": "past -ed as /t/, /d/ or /ɪd/; plural and third-person -s as /s/, /z/ or /ɪz/",
+    "howTo": [
+      "After a T or D sound, -ed is a new syllable /ɪd/: 'wanted', 'needed'.",
+      "After voiceless sounds (p, k, f, s, sh, ch), -ed is just /t/: 'helped', 'asked', 'fixed'.",
+      "After all other sounds, -ed is just /d/: 'called', 'planned', 'agreed'.",
+      "After s, z, sh, ch and j sounds, -s is a new syllable /ɪz/: 'changes', 'pages'. After other voiceless sounds it is /s/: 'reports'. Otherwise it is /z/: 'calls'.",
+      "Never drop the ending. It carries the grammar: 'I ask' and 'I asked' mean different things."
+    ],
+    "words": [
+      "wanted",
+      "needed",
+      "asked",
+      "helped",
+      "fixed",
+      "called",
+      "planned",
+      "finished",
+      "changes",
+      "reports",
+      "calls",
+      "pages"
+    ],
+    "minimalPairs": [
+      [
+        "ask",
+        "asked"
+      ],
+      [
+        "walk",
+        "walked"
+      ],
+      [
+        "need",
+        "needed"
+      ],
+      [
+        "plan",
+        "planned"
+      ],
+      [
+        "report",
+        "reports"
+      ],
+      [
+        "change",
+        "changes"
+      ]
+    ],
+    "sentences": [
+      "We finished the project and called the client.",
+      "She checked the numbers and changed two pages.",
+      "He works with three teams and manages their reports.",
+      "They needed more time, so we extended the deadline.",
+      "I looked at your changes and approved them this morning."
+    ],
+    "commonError": "Adding an extra syllable to every -ed, so 'asked' sounds like 'ask-ed', or dropping the ending completely."
+  },
+  {
+    "id": "au-word-stress",
+    "order": 11,
+    "title": "Word stress",
+    "focus": "the strong syllable in a word, including noun and verb pairs (REcord / reCORD)",
+    "howTo": [
+      "Make the stressed syllable longer, louder and a little higher in pitch.",
+      "Make the other syllables short and weak, often with schwa.",
+      "Many two-syllable words are nouns with stress on the first syllable and verbs with stress on the second: a REcord, to reCORD.",
+      "Words ending in -tion, -sion and -ic stress the syllable just before the ending: inforMAtion, ecoNOMic.",
+      "When you learn a new word, learn its stress too. Check it in a dictionary and mark it in your notes."
+    ],
+    "words": [
+      "company",
+      "develop",
+      "information",
+      "economic",
+      "photograph",
+      "photography",
+      "determine",
+      "category",
+      "deliver",
+      "analysis",
+      "appropriate",
+      "comfortable"
+    ],
+    "minimalPairs": [
+      [
+        "REcord",
+        "reCORD"
+      ],
+      [
+        "PREsent",
+        "preSENT"
+      ],
+      [
+        "OBject",
+        "obJECT"
+      ],
+      [
+        "CONtract",
+        "conTRACT"
+      ],
+      [
+        "INcrease",
+        "inCREASE"
+      ],
+      [
+        "PROgress",
+        "proGRESS"
+      ]
+    ],
+    "sentences": [
+      "Can we record this call for our records?",
+      "I'd like to present the progress report now.",
+      "We expect a small increase in costs next year.",
+      "Does anyone object to the new contract?",
+      "The economic analysis took longer than we planned."
+    ],
+    "commonError": "Putting stress on the wrong syllable, such as 'comPAny' or 'DEvelop', which can make a correct word hard to understand."
+  },
+  {
+    "id": "au-sentence-stress-rhythm",
+    "order": 12,
+    "title": "Sentence stress and rhythm",
+    "focus": "stressing content words and reducing function words; English has a stress-timed rhythm",
+    "howTo": [
+      "Stress the content words: nouns, main verbs, adjectives, adverbs and negatives like 'not' and 'never'.",
+      "Say the small words (a, the, to, of, and, is, can) quickly and weakly.",
+      "Keep a steady beat on the stressed words and squeeze the weak words in between.",
+      "Put extra stress on new or important information: 'I said TUESDAY, not Thursday.'",
+      "Tap your finger on each stressed word while you shadow."
+    ],
+    "words": [
+      "a cup of coffee",
+      "send it to me",
+      "the end of the day",
+      "out of the office",
+      "as soon as possible",
+      "talk to you soon",
+      "what do you think",
+      "a lot of work",
+      "in the morning",
+      "for a couple of days",
+      "give me a call",
+      "let me know"
+    ],
+    "minimalPairs": [
+      [
+        "a GREENhouse",
+        "a green HOUSE"
+      ],
+      [
+        "a BLACKboard",
+        "a black BOARD"
+      ],
+      [
+        "a HOT dog",
+        "a hot DOG"
+      ],
+      [
+        "the WHITE House",
+        "a white HOUSE"
+      ],
+      [
+        "SHE sent it",
+        "she SENT it"
+      ],
+      [
+        "I said TUESDAY",
+        "I SAID Tuesday"
+      ]
+    ],
+    "sentences": [
+      "I need to send the report by Monday.",
+      "Can you give me a call at the end of the day?",
+      "We didn't change the price; we changed the scope.",
+      "Let me know as soon as you hear from them.",
+      "It's not a big problem, but it needs a quick fix."
+    ],
+    "commonError": "Giving every word the same weight, which makes speech sound flat and hides the key information."
+  },
+  {
+    "id": "au-linking",
+    "order": 13,
+    "title": "Linking words together",
+    "focus": "connecting words in speech: consonant to vowel, vowel to vowel with /j/ or /w/, and same consonants",
+    "howTo": [
+      "When a word ends in a consonant and the next word starts with a vowel, move the consonant over: 'pick it up' sounds like 'pi-ki-tup'.",
+      "Between two vowels, add a light Y or W sound: 'I agree' sounds like 'I-yagree', 'go on' like 'go-won'.",
+      "When the same consonant ends one word and starts the next, say it once but a little longer: 'big game', 'next time'.",
+      "Do not pause between words inside a short phrase. Pause between ideas instead."
+    ],
+    "words": [
+      "pick it up",
+      "turn it off",
+      "an hour ago",
+      "check it out",
+      "I agree",
+      "go on",
+      "she always",
+      "two others",
+      "next time",
+      "send it",
+      "kind of",
+      "first of all"
+    ],
+    "minimalPairs": [
+      [
+        "an ice man",
+        "a nice man"
+      ],
+      [
+        "an aim",
+        "a name"
+      ],
+      [
+        "I scream",
+        "ice cream"
+      ],
+      [
+        "that's tough",
+        "that stuff"
+      ],
+      [
+        "some others",
+        "some mothers"
+      ],
+      [
+        "grade A",
+        "gray day"
+      ]
+    ],
+    "sentences": [
+      "Can you check it out and get back to me?",
+      "I agree, and I think it's a good idea.",
+      "First of all, let's look at the numbers.",
+      "We sent it an hour ago.",
+      "Hold on, I'll pick it up in a minute."
+    ],
+    "commonError": "Saying each word separately with small breaks, which sounds slow and choppy."
+  },
+  {
+    "id": "au-intonation",
+    "order": 14,
+    "title": "Intonation in statements and questions",
+    "focus": "falling and rising pitch in statements, wh- questions, yes/no questions and lists",
+    "howTo": [
+      "In statements, let your voice fall at the end: 'I'll send it today.' (down)",
+      "In wh- questions (what, when, how), the voice usually falls too: 'When can you start?' (down)",
+      "In yes/no questions, the voice usually rises: 'Can you start on Monday?' (up)",
+      "In lists, rise on each item and fall on the last one: 'design (up), testing (up) and launch (down)'.",
+      "A rise at the end of a statement sounds unsure. Use a clear fall when you give facts, dates or prices."
+    ],
+    "words": [
+      "Really?",
+      "Sure.",
+      "Right.",
+      "Thanks.",
+      "Sorry?",
+      "Of course.",
+      "When?",
+      "Next week.",
+      "Is it ready?",
+      "What's the plan?",
+      "Are you sure?",
+      "That works for me."
+    ],
+    "minimalPairs": [
+      [
+        "You're coming.",
+        "You're coming?"
+      ],
+      [
+        "It's ready.",
+        "It's ready?"
+      ],
+      [
+        "Sorry.",
+        "Sorry?"
+      ],
+      [
+        "Right.",
+        "Right?"
+      ],
+      [
+        "She agreed.",
+        "She agreed?"
+      ],
+      [
+        "The price is fixed.",
+        "The price is fixed?"
+      ]
+    ],
+    "sentences": [
+      "We can deliver the first version next Friday.",
+      "When would you like to start?",
+      "Is this a good time to talk?",
+      "We need a logo, a website and a short video.",
+      "So the deadline is the fifteenth, right?"
+    ],
+    "commonError": "Rising at the end of every sentence, which makes facts and prices sound like questions or makes you sound unsure."
+  },
+  {
+    "id": "au-can-cant",
+    "order": 15,
+    "title": "Can and can't",
+    "focus": "weak 'can' /kən/ vs strong 'can't' /kænt/",
+    "howTo": [
+      "In positive sentences, 'can' is weak and fast, /kən/, almost 'k'n'. Stress the main verb: 'I k'n HELP.'",
+      "'Can't' is strong. Say the full vowel /æ/ and stress it: 'I CAN'T help.'",
+      "The final T in 'can't' is often held, so the strong vowel and the stress carry the meaning.",
+      "In short answers, 'can' is strong: 'Yes, I can.'",
+      "When it really matters, say 'cannot' or 'I'm not able to' so there is no confusion."
+    ],
+    "words": [
+      "can",
+      "can't",
+      "cannot",
+      "could",
+      "couldn't",
+      "I can",
+      "I can't",
+      "you can",
+      "we can't",
+      "can I",
+      "can you",
+      "Yes, I can."
+    ],
+    "minimalPairs": [
+      [
+        "I can come.",
+        "I can't come."
+      ],
+      [
+        "We can meet today.",
+        "We can't meet today."
+      ],
+      [
+        "She can do it.",
+        "She can't do it."
+      ],
+      [
+        "You can call me.",
+        "You can't call me."
+      ],
+      [
+        "They can pay now.",
+        "They can't pay now."
+      ],
+      [
+        "I can see it.",
+        "I can't see it."
+      ]
+    ],
+    "sentences": [
+      "I can send it today, but I can't finish the design.",
+      "We can't change the date, but we can change the time.",
+      "Can you hear me now?",
+      "I'm afraid I can't make it to the meeting.",
+      "Yes, I can do that by Friday."
+    ],
+    "commonError": "Saying 'can' and 'can't' with the same strong vowel and stress, so the listener cannot tell yes from no."
+  },
+  {
+    "id": "au-reductions",
+    "order": 16,
+    "title": "Reductions: gonna, wanna, lemme",
+    "focus": "informal reductions in fast speech (gonna, wanna, gotta, lemme, kinda) and when not to use them",
+    "howTo": [
+      "Learn to understand them first. Native speakers use them all the time in casual speech, podcasts and TV.",
+      "'Going to' + verb becomes 'gonna'; 'want to' becomes 'wanna'; 'got to' becomes 'gotta'; 'let me' becomes 'lemme'.",
+      "Never use 'gonna' for movement: 'I'm going to the office', not 'I'm gonna the office'.",
+      "Never write them in emails, reports, proposals or the IELTS Writing test.",
+      "On formal calls, with new clients and in IELTS Speaking, use mostly full forms. A natural 'gonna' is not an error, but forced slang will not raise your score."
+    ],
+    "words": [
+      "gonna",
+      "wanna",
+      "gotta",
+      "lemme",
+      "gimme",
+      "kinda",
+      "sorta",
+      "dunno",
+      "didja",
+      "whaddaya",
+      "hafta",
+      "outta"
+    ],
+    "minimalPairs": [
+      [
+        "going to",
+        "gonna"
+      ],
+      [
+        "want to",
+        "wanna"
+      ],
+      [
+        "let me",
+        "lemme"
+      ],
+      [
+        "got to",
+        "gotta"
+      ],
+      [
+        "kind of",
+        "kinda"
+      ],
+      [
+        "did you",
+        "didja"
+      ]
+    ],
+    "sentences": [
+      "I'm gonna grab a coffee before the call.",
+      "Lemme check and get back to you.",
+      "Do you wanna join us for lunch?",
+      "I've gotta leave a little early today.",
+      "I'm going to send you the final proposal this afternoon."
+    ],
+    "commonError": "Using 'gonna' or 'wanna' in emails, proposals or formal client calls, where it sounds careless."
+  }
+]

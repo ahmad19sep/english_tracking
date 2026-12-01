@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "gu-articles",
+    "order": 1,
+    "title": "Articles: a, an, the and no article",
+    "categories": [
+      "articles"
+    ],
+    "rule": "Use no article with plural and uncountable nouns when you talk about things in general: 'Technology changes how we work.' Use 'the' when the reader knows exactly which one you mean, often because a phrase after the noun makes it specific: 'the technology we use at work'. Abstract nouns like education, research and poverty take no article in general statements, but they take 'the' when an 'of' phrase limits them. Use 'a' or 'an' for one thing that is not specific yet, including jobs. Choose 'a' or 'an' by sound, not spelling: 'a university', 'an MBA'.",
+    "examples": [
+      "Unemployment remains a serious problem in many rural areas.",
+      "The unemployment rate in the region fell to 4 percent last year.",
+      "She works as an engineer at a company that builds medical devices."
+    ],
+    "typicalError": {
+      "wrong": "The education is the key to reducing the poverty.",
+      "right": "Education is the key to reducing poverty.",
+      "why": "Education and poverty are general, uncountable ideas here, so they take no article."
+    },
+    "items": [
+      {
+        "id": "gu-articles-01",
+        "kind": "mc",
+        "prompt": "He wants to become ____ university lecturer.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": "a",
+        "explanation": "'University' starts with a 'you' sound, so it takes 'a'."
+      },
+      {
+        "id": "gu-articles-02",
+        "kind": "mc",
+        "prompt": "____ in the city fell sharply last year.",
+        "options": [
+          "The unemployment rate",
+          "Unemployment rate",
+          "An unemployment rate"
+        ],
+        "answer": "The unemployment rate",
+        "explanation": "This is one specific rate (the one in the city), so it needs 'the'."
+      },
+      {
+        "id": "gu-articles-03",
+        "kind": "mc",
+        "prompt": "Most experts agree that ____ plays a key role in economic growth.",
+        "options": [
+          "innovation",
+          "the innovation",
+          "an innovation"
+        ],
+        "answer": "innovation",
+        "explanation": "'Innovation' is used in a general sense here, so it takes no article."
+      },
+      {
+        "id": "gu-articles-04",
+        "kind": "mc",
+        "prompt": "The report examines ____ of remote work on small businesses.",
+        "options": [
+          "the impact",
+          "impact",
+          "an impact",
+          "impacts"
+        ],
+        "answer": "the impact",
+        "explanation": "The 'of' phrase makes the impact specific, so use 'the'."
+      },
+      {
+        "id": "gu-articles-05",
+        "kind": "gap",
+        "prompt": "She was ____ first person in her family to attend college. (a / an / the)",
+        "answer": "the",
+        "explanation": "Ordinal numbers like 'first' take 'the'."
+      },
+      {
+        "id": "gu-articles-06",
+        "kind": "gap",
+        "prompt": "It was ____ honor to present our findings at the conference. (a / an / the)",
+        "answer": "an",
+        "explanation": "The 'h' in 'honor' is silent, so the word starts with a vowel sound and takes 'an'."
+      },
+      {
+        "id": "gu-articles-07",
+        "kind": "gap",
+        "prompt": "We need ____ more reliable way to track client feedback. (a / an / the)",
+        "answer": "a",
+        "explanation": "We mean any reliable way, not a specific one, and 'more' starts with a consonant sound."
+      },
+      {
+        "id": "gu-articles-08",
+        "kind": "correct",
+        "prompt": "The globalization has changed the way companies hire staff.",
+        "answer": "Globalization has changed the way companies hire staff.",
+        "explanation": "'Globalization' is a general, abstract idea here, so it takes no article."
+      },
+      {
+        "id": "gu-articles-09",
+        "kind": "correct",
+        "prompt": "He is one of most respected economists in the country.",
+        "answer": "He is one of the most respected economists in the country.",
+        "explanation": "Superlatives like 'most respected' need 'the'."
+      },
+      {
+        "id": "gu-articles-10",
+        "kind": "correct",
+        "prompt": "The government should invest more in the renewable energy over the next decade.",
+        "answer": "The government should invest more in renewable energy over the next decade.",
+        "explanation": "'Renewable energy' is uncountable and general here, so it takes no article."
+      }
+    ]
+  },
+  {
+    "id": "gu-prepositions",
+    "order": 2,
+    "title": "Prepositions after verbs, nouns and adjectives",
+    "categories": [
+      "prepositions"
+    ],
+    "rule": "Many verbs, nouns and adjectives are followed by a fixed preposition, so learn them as one unit: 'depend on', 'responsible for', 'an increase in'. Some verbs take no preposition at all, even though learners often add one: 'discuss the plan', 'contact the client', 'emphasize a point'. The noun and the verb can use different patterns: 'emphasize the risk' but 'put emphasis on the risk'. After a preposition, use a noun or an -ing form, not 'to' + verb.",
+    "examples": [
+      "The success of the project depends on clear communication with the client.",
+      "There has been a sharp increase in the cost of housing since 2020.",
+      "We discussed the proposal in detail at Monday's meeting."
+    ],
+    "typicalError": {
+      "wrong": "We need to discuss about the budget before Friday.",
+      "right": "We need to discuss the budget before Friday.",
+      "why": "'Discuss' takes a direct object, so it needs no preposition."
+    },
+    "items": [
+      {
+        "id": "gu-prepositions-01",
+        "kind": "mc",
+        "prompt": "The final decision depends ____ the client's budget.",
+        "options": [
+          "on",
+          "of",
+          "from",
+          "at"
+        ],
+        "answer": "on",
+        "explanation": "The fixed pattern is 'depend on'."
+      },
+      {
+        "id": "gu-prepositions-02",
+        "kind": "mc",
+        "prompt": "There has been a significant rise ____ the number of students studying online.",
+        "options": [
+          "in",
+          "of",
+          "on",
+          "at"
+        ],
+        "answer": "in",
+        "explanation": "Use 'a rise in' + the thing that grows; 'a rise of' is for the amount, like 'a rise of 10 percent'."
+      },
+      {
+        "id": "gu-prepositions-03",
+        "kind": "mc",
+        "prompt": "Please ____ me if you have any questions about the contract.",
+        "options": [
+          "contact",
+          "contact to",
+          "contact with"
+        ],
+        "answer": "contact",
+        "explanation": "The verb 'contact' takes a direct object with no preposition."
+      },
+      {
+        "id": "gu-prepositions-04",
+        "kind": "mc",
+        "prompt": "Many parents are concerned ____ the amount of time their children spend online.",
+        "options": [
+          "about",
+          "for",
+          "on",
+          "at"
+        ],
+        "answer": "about",
+        "explanation": "To be worried about something is 'concerned about'."
+      },
+      {
+        "id": "gu-prepositions-05",
+        "kind": "gap",
+        "prompt": "She has been responsible ____ the company's social media accounts since March.",
+        "answer": "for",
+        "explanation": "The fixed pattern is 'responsible for'."
+      },
+      {
+        "id": "gu-prepositions-06",
+        "kind": "gap",
+        "prompt": "The new policy had a strong effect ____ employee morale.",
+        "answer": "on",
+        "explanation": "The noun 'effect' takes 'on': 'an effect on something'."
+      },
+      {
+        "id": "gu-prepositions-07",
+        "kind": "gap",
+        "prompt": "I look forward ____ (hear) from you soon.",
+        "answer": "to hearing",
+        "explanation": "'To' in 'look forward to' is a preposition, so it is followed by the -ing form."
+      },
+      {
+        "id": "gu-prepositions-08",
+        "kind": "correct",
+        "prompt": "The manager emphasized on the need for better data security.",
+        "answer": "The manager emphasized the need for better data security.",
+        "accept": [
+          "The manager put emphasis on the need for better data security.",
+          "The manager placed emphasis on the need for better data security."
+        ],
+        "explanation": "The verb 'emphasize' takes a direct object; only the noun 'emphasis' takes 'on'."
+      },
+      {
+        "id": "gu-prepositions-09",
+        "kind": "correct",
+        "prompt": "The report is divided in three main sections.",
+        "answer": "The report is divided into three main sections.",
+        "explanation": "When something is split into parts, use 'divided into'."
+      },
+      {
+        "id": "gu-prepositions-10",
+        "kind": "correct",
+        "prompt": "Despite of the delays, the project was delivered within budget.",
+        "answer": "Despite the delays, the project was delivered within budget.",
+        "accept": [
+          "In spite of the delays, the project was delivered within budget."
+        ],
+        "explanation": "Use 'despite' or 'in spite of', never 'despite of'."
+      }
+    ]
+  },
+  {
+    "id": "gu-tense-aspect",
+    "order": 3,
+    "title": "Tense and aspect: choosing the right time frame",
+    "categories": [
+      "tense"
+    ],
+    "rule": "Use the present perfect for a period that continues up to now, with phrases like 'since 2020', 'so far' and 'in recent years'. Use the past simple with a finished time, like 'in 2019' or 'last week', even if the result still matters today. Do not use the continuous form with state verbs like 'know', 'believe', 'belong' and 'consist'. Use the past perfect only when you need to show that one past event happened before another. Keep the same time frame across a paragraph unless the time really changes.",
+    "examples": [
+      "Internet use among older adults has grown rapidly in recent years.",
+      "The company launched its first product in 2018 and has expanded to six countries since then.",
+      "By the time the client called, we had already sent the revised proposal."
+    ],
+    "typicalError": {
+      "wrong": "I work here since 2019.",
+      "right": "I have worked here since 2019.",
+      "why": "'Since' links a past starting point to now, so use the present perfect."
+    },
+    "items": [
+      {
+        "id": "gu-tense-aspect-01",
+        "kind": "mc",
+        "prompt": "The number of remote workers ____ dramatically since 2020.",
+        "options": [
+          "has increased",
+          "increased",
+          "is increasing",
+          "was increasing"
+        ],
+        "answer": "has increased",
+        "explanation": "'Since 2020' describes a period up to now, so use the present perfect."
+      },
+      {
+        "id": "gu-tense-aspect-02",
+        "kind": "mc",
+        "prompt": "We ____ the contract last Tuesday, so the work can start next week.",
+        "options": [
+          "signed",
+          "have signed",
+          "had signed",
+          "have been signing"
+        ],
+        "answer": "signed",
+        "explanation": "'Last Tuesday' is a finished time, so use the past simple."
+      },
+      {
+        "id": "gu-tense-aspect-03",
+        "kind": "mc",
+        "prompt": "This report ____ of four sections and an appendix.",
+        "options": [
+          "consists",
+          "is consisting",
+          "has consisted",
+          "is consisted"
+        ],
+        "answer": "consists",
+        "explanation": "'Consist' is a state verb, so use the simple form, not the continuous or passive."
+      },
+      {
+        "id": "gu-tense-aspect-04",
+        "kind": "mc",
+        "prompt": "When I joined the team, the project ____ for six months, and it was already behind schedule.",
+        "options": [
+          "had been running",
+          "has been running",
+          "was running",
+          "runs"
+        ],
+        "answer": "had been running",
+        "explanation": "The project ran for a period before another past event (joining), so use the past perfect continuous."
+      },
+      {
+        "id": "gu-tense-aspect-05",
+        "kind": "gap",
+        "prompt": "She ____ (work) as a consultant since she graduated.",
+        "answer": "has worked",
+        "accept": [
+          "has been working",
+          "'s worked",
+          "'s been working"
+        ],
+        "explanation": "'Since' + a past point needs the present perfect (simple or continuous)."
+      },
+      {
+        "id": "gu-tense-aspect-06",
+        "kind": "gap",
+        "prompt": "By the time you read this email, we ____ (complete) the migration to the new system.",
+        "answer": "will have completed",
+        "accept": [
+          "'ll have completed",
+          "will already have completed"
+        ],
+        "explanation": "An action finished before a future moment needs the future perfect."
+      },
+      {
+        "id": "gu-tense-aspect-07",
+        "kind": "gap",
+        "prompt": "I ____ (not / hear) from the client since our call last month.",
+        "answer": "have not heard",
+        "accept": [
+          "haven't heard"
+        ],
+        "explanation": "'Since our call' describes a period up to now, so use the present perfect."
+      },
+      {
+        "id": "gu-tense-aspect-08",
+        "kind": "correct",
+        "prompt": "I am knowing this client for many years.",
+        "answer": "I have known this client for many years.",
+        "accept": [
+          "I've known this client for many years."
+        ],
+        "explanation": "'Know' is a state verb, and 'for many years' up to now needs the present perfect."
+      },
+      {
+        "id": "gu-tense-aspect-09",
+        "kind": "correct",
+        "prompt": "In 2019, the government has introduced a new tax on sugary drinks.",
+        "answer": "In 2019, the government introduced a new tax on sugary drinks.",
+        "explanation": "'In 2019' is a finished time, so use the past simple, not the present perfect."
+      },
+      {
+        "id": "gu-tense-aspect-10",
+        "kind": "correct",
+        "prompt": "When we arrived at the office, the meeting already started, so we waited outside.",
+        "answer": "When we arrived at the office, the meeting had already started, so we waited outside.",
+        "accept": [
+          "When we arrived at the office, the meeting had already begun, so we waited outside."
+        ],
+        "explanation": "The meeting started before we arrived, so use the past perfect."
+      }
+    ]
+  },
+  {
+    "id": "gu-conditionals",
+    "order": 4,
+    "title": "Conditionals, including mixed conditionals",
+    "categories": [
+      "tense",
+      "sentence_structure"
+    ],
+    "rule": "Do not use 'will' or 'would' in the 'if' clause: 'If the client agrees, we will start.' Use the past simple after 'if' for an unreal present and the past perfect for an unreal past. A mixed conditional joins an unreal past with a present result ('If I had studied law, I would be a lawyer now') or an unreal present with a past result ('If she were more careful, she would not have made that mistake'). In formal writing, use 'were' for all persons. You can also drop 'if' and invert: 'Had we known, we would have acted sooner.'",
+    "examples": [
+      "If demand continues to grow, the company will need more staff.",
+      "If the city had invested in public transportation ten years ago, traffic would be much lighter today.",
+      "Were the government to raise taxes, consumer spending would probably fall."
+    ],
+    "typicalError": {
+      "wrong": "If I would have known about the delay, I would have told you.",
+      "right": "If I had known about the delay, I would have told you.",
+      "why": "The 'if' clause of an unreal past condition uses the past perfect, not 'would have'."
+    },
+    "items": [
+      {
+        "id": "gu-conditionals-01",
+        "kind": "mc",
+        "prompt": "If the client ____ the proposal, we will start work on Monday.",
+        "options": [
+          "approves",
+          "will approve",
+          "approved",
+          "would approve"
+        ],
+        "answer": "approves",
+        "explanation": "In a real future condition, the 'if' clause uses the present simple."
+      },
+      {
+        "id": "gu-conditionals-02",
+        "kind": "mc",
+        "prompt": "If I ____ you, I would ask for the agreement in writing.",
+        "options": [
+          "were",
+          "am",
+          "would be",
+          "had been"
+        ],
+        "answer": "were",
+        "explanation": "Unreal present conditions use the past form; 'were' is standard in 'If I were you'."
+      },
+      {
+        "id": "gu-conditionals-03",
+        "kind": "mc",
+        "prompt": "If we had tested the software more carefully, we ____ these problems now.",
+        "options": [
+          "would not have",
+          "will not have",
+          "would not have had",
+          "had not had"
+        ],
+        "answer": "would not have",
+        "explanation": "A past cause with a present result ('now') is a mixed conditional: would + base verb."
+      },
+      {
+        "id": "gu-conditionals-04",
+        "kind": "mc",
+        "prompt": "____ the proposal earlier, we would have had time to make changes.",
+        "options": [
+          "Had we received",
+          "If we received",
+          "We had received",
+          "Did we receive"
+        ],
+        "answer": "Had we received",
+        "explanation": "'Had we received' is the inverted form of 'If we had received'."
+      },
+      {
+        "id": "gu-conditionals-05",
+        "kind": "gap",
+        "prompt": "If she ____ (accept) the job offer last year, she would be living in Singapore now.",
+        "answer": "had accepted",
+        "accept": [
+          "'d accepted"
+        ],
+        "explanation": "The condition is an unreal past, so use the past perfect, even though the result is present."
+      },
+      {
+        "id": "gu-conditionals-06",
+        "kind": "gap",
+        "prompt": "If he ____ (be) more organized, he would not have missed the deadline yesterday.",
+        "answer": "were",
+        "accept": [
+          "was",
+          "had been"
+        ],
+        "explanation": "Use 'were' for a general unreal quality (mixed conditional) or 'had been' for an unreal past."
+      },
+      {
+        "id": "gu-conditionals-07",
+        "kind": "gap",
+        "prompt": "Unless the supplier ____ (lower) its prices, we will look for another one.",
+        "answer": "lowers",
+        "explanation": "'Unless' works like 'if', so it takes the present simple for the future."
+      },
+      {
+        "id": "gu-conditionals-08",
+        "kind": "correct",
+        "prompt": "If the weather will improve, the event will be held outdoors.",
+        "answer": "If the weather improves, the event will be held outdoors.",
+        "explanation": "Do not use 'will' in the 'if' clause of a real condition."
+      },
+      {
+        "id": "gu-conditionals-09",
+        "kind": "correct",
+        "prompt": "If I had more time last week, I would have finished the report.",
+        "answer": "If I had had more time last week, I would have finished the report.",
+        "accept": [
+          "If I'd had more time last week, I would have finished the report.",
+          "Had I had more time last week, I would have finished the report."
+        ],
+        "explanation": "An unreal past condition ('last week') needs the past perfect: 'had had'."
+      },
+      {
+        "id": "gu-conditionals-10",
+        "kind": "correct",
+        "prompt": "If the company didn't expand into Asia in 2015, it would be much smaller today.",
+        "answer": "If the company hadn't expanded into Asia in 2015, it would be much smaller today.",
+        "accept": [
+          "If the company had not expanded into Asia in 2015, it would be much smaller today."
+        ],
+        "explanation": "The condition is in the past (2015), so it needs the past perfect; the result is present."
+      }
+    ]
+  },
+  {
+    "id": "gu-modals-hedging",
+    "order": 5,
+    "title": "Modals and hedging: sounding careful, not certain",
+    "categories": [
+      "word_choice",
+      "register"
+    ],
+    "rule": "In academic and professional writing, avoid claims that are too strong, like 'This always causes crime.' Use modals ('may', 'might', 'could', 'can') and hedging words ('tend to', 'likely', 'appears to') to show how certain you are. Do not stack hedges: 'It might possibly perhaps' sounds weak. Use 'must have' for a confident guess about the past and 'can't have' for a confident negative guess. Use 'should have' for the right action that did not happen, and remember that modals are followed by the base verb, with no 'to' and no '-s'.",
+    "examples": [
+      "Longer working hours may lead to lower productivity in some industries.",
+      "Young people tend to adopt new technologies more quickly than older generations.",
+      "The client must have misread the invoice, because the figures are correct."
+    ],
+    "typicalError": {
+      "wrong": "Social media destroys young people's mental health.",
+      "right": "Social media can harm young people's mental health.",
+      "why": "The first claim is too absolute; a modal makes it careful and easier to defend."
+    },
+    "items": [
+      {
+        "id": "gu-modals-hedging-01",
+        "kind": "mc",
+        "prompt": "The file is not on the server, so someone ____ deleted it by mistake.",
+        "options": [
+          "must have",
+          "should have",
+          "would have",
+          "can have"
+        ],
+        "answer": "must have",
+        "explanation": "'Must have' + past participle is a confident guess about the past."
+      },
+      {
+        "id": "gu-modals-hedging-02",
+        "kind": "mc",
+        "prompt": "Remote work ____ reduce costs for some companies, although the evidence is mixed.",
+        "options": [
+          "can",
+          "will always",
+          "definitely does",
+          "must"
+        ],
+        "answer": "can",
+        "explanation": "'Can' makes a careful claim that matches 'some companies' and 'the evidence is mixed'."
+      },
+      {
+        "id": "gu-modals-hedging-03",
+        "kind": "mc",
+        "prompt": "You ____ told me about the problem earlier; I could have fixed it before the demo.",
+        "options": [
+          "should have",
+          "must have",
+          "would have",
+          "might"
+        ],
+        "answer": "should have",
+        "explanation": "'Should have' describes the right action that did not happen."
+      },
+      {
+        "id": "gu-modals-hedging-04",
+        "kind": "mc",
+        "prompt": "She ____ have received my email, because she replied to it an hour ago.",
+        "options": [
+          "must",
+          "can't",
+          "should",
+          "needn't"
+        ],
+        "answer": "must",
+        "explanation": "Her reply is clear evidence, so 'must have' (certain about the past) fits."
+      },
+      {
+        "id": "gu-modals-hedging-05",
+        "kind": "gap",
+        "prompt": "He ____ have been at the meeting; he was on a flight to Tokyo at the time. (negative, certain)",
+        "answer": "can't",
+        "accept": [
+          "cannot",
+          "couldn't",
+          "could not"
+        ],
+        "explanation": "'Can't have' or 'couldn't have' shows you are sure something did not happen."
+      },
+      {
+        "id": "gu-modals-hedging-06",
+        "kind": "gap",
+        "prompt": "Older employees ____ prefer face-to-face communication, although there are many exceptions. (tend)",
+        "answer": "tend to",
+        "explanation": "'Tend to' + verb is a common hedge that means 'usually, but not always'."
+      },
+      {
+        "id": "gu-modals-hedging-07",
+        "kind": "gap",
+        "prompt": "We ____ have booked such a large venue; only twenty people came. (it was not necessary)",
+        "answer": "needn't",
+        "accept": [
+          "need not",
+          "shouldn't",
+          "should not"
+        ],
+        "explanation": "'Needn't have' + past participle means we did something that was not necessary."
+      },
+      {
+        "id": "gu-modals-hedging-08",
+        "kind": "correct",
+        "prompt": "Applicants must to submit their documents by Friday.",
+        "answer": "Applicants must submit their documents by Friday.",
+        "explanation": "Modals are followed by the base verb without 'to'."
+      },
+      {
+        "id": "gu-modals-hedging-09",
+        "kind": "correct",
+        "prompt": "The client might has forgotten about our meeting.",
+        "answer": "The client might have forgotten about our meeting.",
+        "explanation": "After a modal, always use 'have', never 'has'."
+      },
+      {
+        "id": "gu-modals-hedging-10",
+        "kind": "correct",
+        "prompt": "The report needs not include the raw data.",
+        "answer": "The report need not include the raw data.",
+        "accept": [
+          "The report doesn't need to include the raw data.",
+          "The report does not need to include the raw data."
+        ],
+        "explanation": "As a modal, 'need not' has no '-s'; otherwise use 'does not need to'."
+      }
+    ]
+  },
+  {
+    "id": "gu-passive-causative",
+    "order": 6,
+    "title": "Passive voice and causative have/get",
+    "categories": [
+      "sentence_structure"
+    ],
+    "rule": "Use the passive when the action matters more than the person who did it, or when the doer is unknown: 'The data was collected in 2023.' Form it with 'be' in the right tense plus the past participle, and do not forget 'be' in continuous and perfect forms: 'is being reviewed', 'has been approved'. Verbs with no object, like 'happen', 'occur', 'arrive' and 'consist', cannot be passive. Use 'have/get something done' when you arrange for someone else to do a job for you. Do not overuse the passive; active sentences are often clearer.",
+    "examples": [
+      "The new office is being renovated, so we are working from home this month.",
+      "Thousands of jobs have been created by the renewable energy sector.",
+      "We had the contract checked by a lawyer before we signed it."
+    ],
+    "typicalError": {
+      "wrong": "The accident was happened during the night shift.",
+      "right": "The accident happened during the night shift.",
+      "why": "'Happen' has no object, so it cannot be used in the passive."
+    },
+    "items": [
+      {
+        "id": "gu-passive-causative-01",
+        "kind": "mc",
+        "prompt": "The results ____ at next week's conference.",
+        "options": [
+          "will be presented",
+          "will present",
+          "will presented",
+          "are presenting"
+        ],
+        "answer": "will be presented",
+        "explanation": "Results do not present themselves, so use the passive: will be + past participle."
+      },
+      {
+        "id": "gu-passive-causative-02",
+        "kind": "mc",
+        "prompt": "Your application ____ at the moment, so please wait for our reply.",
+        "options": [
+          "is being reviewed",
+          "is reviewing",
+          "is reviewed",
+          "has reviewed"
+        ],
+        "answer": "is being reviewed",
+        "explanation": "An action in progress now in the passive is 'is being' + past participle."
+      },
+      {
+        "id": "gu-passive-causative-03",
+        "kind": "mc",
+        "prompt": "A serious error ____ in the payroll system last month.",
+        "options": [
+          "occurred",
+          "was occurred",
+          "has been occurred",
+          "is occurred"
+        ],
+        "answer": "occurred",
+        "explanation": "'Occur' has no object, so it cannot be passive."
+      },
+      {
+        "id": "gu-passive-causative-04",
+        "kind": "mc",
+        "prompt": "We are going to ____ before the client visits.",
+        "options": [
+          "have the office cleaned",
+          "have the office cleaning",
+          "have cleaning the office"
+        ],
+        "answer": "have the office cleaned",
+        "explanation": "The causative pattern is 'have' + object + past participle."
+      },
+      {
+        "id": "gu-passive-causative-05",
+        "kind": "gap",
+        "prompt": "The new policy ____ (already / approve) by the board, so it takes effect next month.",
+        "answer": "has already been approved",
+        "accept": [
+          "'s already been approved",
+          "was already approved"
+        ],
+        "explanation": "The board approved it, so use the passive: has been + past participle."
+      },
+      {
+        "id": "gu-passive-causative-06",
+        "kind": "gap",
+        "prompt": "I need to get my laptop ____ (repair) before the trip.",
+        "answer": "repaired",
+        "explanation": "In 'get something done', the verb is a past participle."
+      },
+      {
+        "id": "gu-passive-causative-07",
+        "kind": "gap",
+        "prompt": "More than 500 people ____ (survey) for the study, which was published in 2024.",
+        "answer": "were surveyed",
+        "accept": [
+          "had been surveyed"
+        ],
+        "explanation": "The people did not do the surveying, so use the past passive."
+      },
+      {
+        "id": "gu-passive-causative-08",
+        "kind": "correct",
+        "prompt": "The meeting has postponed until next Thursday.",
+        "answer": "The meeting has been postponed until next Thursday.",
+        "accept": [
+          "The meeting was postponed until next Thursday."
+        ],
+        "explanation": "Someone postponed the meeting, so it needs the passive with 'been'."
+      },
+      {
+        "id": "gu-passive-causative-09",
+        "kind": "correct",
+        "prompt": "The bridge is currently being build by a Korean company.",
+        "answer": "The bridge is currently being built by a Korean company.",
+        "explanation": "The passive needs the past participle 'built', not the base form 'build'."
+      },
+      {
+        "id": "gu-passive-causative-10",
+        "kind": "correct",
+        "prompt": "The committee is consisted of seven members from different departments.",
+        "answer": "The committee consists of seven members from different departments.",
+        "accept": [
+          "The committee is composed of seven members from different departments.",
+          "The committee is made up of seven members from different departments."
+        ],
+        "explanation": "'Consist of' is never passive; 'is composed of' and 'is made up of' are passive alternatives."
+      }
+    ]
+  },
+  {
+    "id": "gu-relative-participle",
+    "order": 7,
+    "title": "Relative clauses and participle clauses",
+    "categories": [
+      "sentence_structure",
+      "punctuation"
+    ],
+    "rule": "A defining relative clause tells us which one; it has no commas and can use 'that': 'The client who called yesterday wants a refund.' A non-defining clause adds extra information; it needs commas on both sides and cannot use 'that'. Use ', which' to refer back to a whole idea: 'Sales fell, which worried investors.' Do not repeat the object inside the clause, as in 'the report that I wrote it'. A participle clause can make a sentence shorter, but its subject must be the same as the subject of the main clause.",
+    "examples": [
+      "The engineers who designed the system have left the company.",
+      "Tokyo, which is home to more than 13 million people, has one of the busiest subway systems in the world.",
+      "Having reviewed the data, the team recommended a new pricing model."
+    ],
+    "typicalError": {
+      "wrong": "Walking into the office, the lights were off.",
+      "right": "Walking into the office, I noticed that the lights were off.",
+      "why": "A participle clause must describe the subject of the main clause, and lights cannot walk."
+    },
+    "items": [
+      {
+        "id": "gu-relative-participle-01",
+        "kind": "mc",
+        "prompt": "The consultant ____ we hired last year has just opened her own firm.",
+        "options": [
+          "whom",
+          "which",
+          "whose",
+          "what"
+        ],
+        "answer": "whom",
+        "explanation": "The consultant is a person and the object of 'hired', so use 'whom' (or 'who' or 'that')."
+      },
+      {
+        "id": "gu-relative-participle-02",
+        "kind": "mc",
+        "prompt": "The company, ____ was founded in 1998, now employs over 2,000 people.",
+        "options": [
+          "which",
+          "that",
+          "what",
+          "who"
+        ],
+        "answer": "which",
+        "explanation": "A non-defining clause between commas uses 'which' for things, never 'that'."
+      },
+      {
+        "id": "gu-relative-participle-03",
+        "kind": "mc",
+        "prompt": "The project was finished two weeks early, ____ impressed the client.",
+        "options": [
+          "which",
+          "that",
+          "what",
+          "it"
+        ],
+        "answer": "which",
+        "explanation": "', which' can refer back to the whole previous idea."
+      },
+      {
+        "id": "gu-relative-participle-04",
+        "kind": "mc",
+        "prompt": "____ in 2010, the law is now considered out of date.",
+        "options": [
+          "Passed",
+          "Passing",
+          "Having passed",
+          "To pass"
+        ],
+        "answer": "Passed",
+        "explanation": "The law was passed by someone, so use the past participle with a passive meaning."
+      },
+      {
+        "id": "gu-relative-participle-05",
+        "kind": "gap",
+        "prompt": "This is the city ____ I spent the first ten years of my career.",
+        "answer": "where",
+        "accept": [
+          "in which"
+        ],
+        "explanation": "Use 'where' or 'in which' for a place when the clause is complete without it."
+      },
+      {
+        "id": "gu-relative-participle-06",
+        "kind": "gap",
+        "prompt": "Candidates ____ applications are incomplete will not be considered.",
+        "answer": "whose",
+        "explanation": "'Whose' shows possession: the applications belong to the candidates."
+      },
+      {
+        "id": "gu-relative-participle-07",
+        "kind": "gap",
+        "prompt": "____ (finish) the report, she sent it to the client and left for the day.",
+        "answer": "Having finished",
+        "accept": [
+          "After finishing",
+          "After having finished"
+        ],
+        "explanation": "'Having' + past participle shows that one action was complete before the next."
+      },
+      {
+        "id": "gu-relative-participle-08",
+        "kind": "correct",
+        "prompt": "My manager, that has worked here for twenty years, knows every client personally.",
+        "answer": "My manager, who has worked here for twenty years, knows every client personally.",
+        "explanation": "Non-defining clauses with commas cannot use 'that'; use 'who' for people."
+      },
+      {
+        "id": "gu-relative-participle-09",
+        "kind": "correct",
+        "prompt": "The software that we bought it last year is already out of date.",
+        "answer": "The software that we bought last year is already out of date.",
+        "accept": [
+          "The software we bought last year is already out of date.",
+          "The software which we bought last year is already out of date."
+        ],
+        "explanation": "'That' already stands for the object, so do not repeat it with 'it'."
+      },
+      {
+        "id": "gu-relative-participle-10",
+        "kind": "correct",
+        "prompt": "The new manager who joined us from Google, has already changed several processes.",
+        "answer": "The new manager, who joined us from Google, has already changed several processes.",
+        "accept": [
+          "The new manager who joined us from Google has already changed several processes."
+        ],
+        "explanation": "A clause in the middle of a sentence needs commas on both sides or none at all."
+      }
+    ]
+  },
+  {
+    "id": "gu-inversion-emphasis",
+    "order": 8,
+    "title": "Inversion for emphasis",
+    "categories": [
+      "word_order"
+    ],
+    "rule": "When a negative or limiting expression starts a sentence, put the auxiliary verb before the subject, as in a question: 'Never have I seen such growth.' Common starters are 'Never', 'Rarely', 'Seldom', 'Little', 'Not only', 'Under no circumstances', 'Only after', 'Not until', 'No sooner ... than' and 'Hardly ... when'. With 'Only after' and 'Not until', the inversion comes in the main clause, not right after the time phrase. If there is no auxiliary, add 'do', 'does' or 'did'. Inversion is formal and strong, so use it only once or twice in a text.",
+    "examples": [
+      "Rarely do clients complain about the quality of our work.",
+      "Not only did the campaign increase sales, but it also improved our reputation.",
+      "Only after the audit was complete did we discover the error."
+    ],
+    "typicalError": {
+      "wrong": "Not only the company cut costs, but it also raised prices.",
+      "right": "Not only did the company cut costs, but it also raised prices.",
+      "why": "After 'Not only' at the start, you need an auxiliary before the subject."
+    },
+    "items": [
+      {
+        "id": "gu-inversion-emphasis-01",
+        "kind": "mc",
+        "prompt": "Never ____ such a strong response to a product launch.",
+        "options": [
+          "have we seen",
+          "we have seen",
+          "we saw",
+          "saw we"
+        ],
+        "answer": "have we seen",
+        "explanation": "After 'Never' at the start, put the auxiliary before the subject."
+      },
+      {
+        "id": "gu-inversion-emphasis-02",
+        "kind": "mc",
+        "prompt": "Rarely ____ to the office on Fridays.",
+        "options": [
+          "does he come",
+          "he comes",
+          "comes he",
+          "he does come"
+        ],
+        "answer": "does he come",
+        "explanation": "There is no auxiliary in 'he comes', so add 'does' and put it before the subject."
+      },
+      {
+        "id": "gu-inversion-emphasis-03",
+        "kind": "mc",
+        "prompt": "Under no circumstances ____ share client data with third parties.",
+        "options": [
+          "should employees",
+          "employees should",
+          "employees must",
+          "do employees should"
+        ],
+        "answer": "should employees",
+        "explanation": "'Under no circumstances' is negative, so the modal comes before the subject."
+      },
+      {
+        "id": "gu-inversion-emphasis-04",
+        "kind": "mc",
+        "prompt": "No sooner had the meeting started ____ the power went out.",
+        "options": [
+          "than",
+          "when",
+          "then",
+          "that"
+        ],
+        "answer": "than",
+        "explanation": "The fixed pair is 'No sooner ... than'; 'when' goes with 'Hardly'."
+      },
+      {
+        "id": "gu-inversion-emphasis-05",
+        "kind": "gap",
+        "prompt": "Not until the contract was signed ____ (we / begin) the work.",
+        "answer": "did we begin",
+        "explanation": "With 'Not until', the inversion comes in the main clause: did + subject + verb."
+      },
+      {
+        "id": "gu-inversion-emphasis-06",
+        "kind": "gap",
+        "prompt": "Hardly ____ (she / arrive) when the client asked for a change.",
+        "answer": "had she arrived",
+        "explanation": "'Hardly ... when' uses the past perfect with inversion: had + subject + past participle."
+      },
+      {
+        "id": "gu-inversion-emphasis-07",
+        "kind": "gap",
+        "prompt": "Only by working together ____ (we / can) meet this deadline.",
+        "answer": "can we",
+        "explanation": "'Only by ...' at the start causes inversion: the modal comes before the subject."
+      },
+      {
+        "id": "gu-inversion-emphasis-08",
+        "kind": "correct",
+        "prompt": "Seldom we receive complaints about delivery times.",
+        "answer": "Seldom do we receive complaints about delivery times.",
+        "accept": [
+          "We seldom receive complaints about delivery times."
+        ],
+        "explanation": "'Seldom' at the start needs inversion with 'do'."
+      },
+      {
+        "id": "gu-inversion-emphasis-09",
+        "kind": "correct",
+        "prompt": "Only after the data was checked the report was sent to the client.",
+        "answer": "Only after the data was checked was the report sent to the client.",
+        "accept": [
+          "The report was sent to the client only after the data was checked."
+        ],
+        "explanation": "With 'Only after', invert the main clause: 'was the report sent'."
+      },
+      {
+        "id": "gu-inversion-emphasis-10",
+        "kind": "correct",
+        "prompt": "Little the client knew that the project was already over budget.",
+        "answer": "Little did the client know that the project was already over budget.",
+        "explanation": "'Little' at the start (meaning 'not at all') needs inversion with 'did'."
+      }
+    ]
+  },
+  {
+    "id": "gu-cleft-sentences",
+    "order": 9,
+    "title": "Cleft sentences for focus",
+    "categories": [
+      "sentence_structure"
+    ],
+    "rule": "A cleft sentence splits one idea into two parts to put the focus on the key information. 'It is/was ... that/who ...' focuses on one part: 'It was the price that worried the client.' 'What ... is/was ...' focuses on an idea or action: 'What we need is more time.' To focus on an action, use 'do': 'What we did was cut costs.' In an 'It' cleft, 'it' always takes 'is' or 'was', but the verb after 'who/that' agrees with the focused noun: 'It is the managers who decide.' Use clefts for emphasis and contrast, not in every sentence.",
+    "examples": [
+      "It was the delivery delay, not the price, that made the client unhappy.",
+      "What most students want is clear feedback on their work.",
+      "All we need to do now is test the final version."
+    ],
+    "typicalError": {
+      "wrong": "What I need it is a clear deadline.",
+      "right": "What I need is a clear deadline.",
+      "why": "The 'What' clause is already the subject, so do not add 'it'."
+    },
+    "items": [
+      {
+        "id": "gu-cleft-sentences-01",
+        "kind": "mc",
+        "prompt": "____ the marketing team that suggested the new name.",
+        "options": [
+          "It was",
+          "There was",
+          "What was",
+          "It had"
+        ],
+        "answer": "It was",
+        "explanation": "An 'It' cleft starts with 'It is/was' + the focused part + 'that/who'."
+      },
+      {
+        "id": "gu-cleft-sentences-02",
+        "kind": "mc",
+        "prompt": "What the client really wants ____ a faster response time.",
+        "options": [
+          "is",
+          "are",
+          "it is",
+          "that is"
+        ],
+        "answer": "is",
+        "explanation": "The 'What' clause is a singular subject, so use 'is' and do not add 'it'."
+      },
+      {
+        "id": "gu-cleft-sentences-03",
+        "kind": "mc",
+        "prompt": "It is the managers who ____ responsible for the final decision.",
+        "options": [
+          "are",
+          "is",
+          "be",
+          "being"
+        ],
+        "answer": "are",
+        "explanation": "The verb after 'who' agrees with 'the managers', which is plural."
+      },
+      {
+        "id": "gu-cleft-sentences-04",
+        "kind": "mc",
+        "prompt": "What we did next was ____ the whole process from the beginning.",
+        "options": [
+          "review",
+          "reviewed",
+          "reviewing",
+          "we reviewed"
+        ],
+        "answer": "review",
+        "explanation": "After 'What ... did ... was', use the base verb (or 'to' + verb)."
+      },
+      {
+        "id": "gu-cleft-sentences-05",
+        "kind": "gap",
+        "prompt": "It was not until 2015 ____ the company started making a profit.",
+        "answer": "that",
+        "explanation": "The pattern is 'It was not until ... that ...'."
+      },
+      {
+        "id": "gu-cleft-sentences-06",
+        "kind": "gap",
+        "prompt": "____ I don't understand is why the client changed the plan so late.",
+        "answer": "What",
+        "explanation": "A 'What' clause can be the subject that puts focus on the second part."
+      },
+      {
+        "id": "gu-cleft-sentences-07",
+        "kind": "gap",
+        "prompt": "All you have to ____ is sign the form and send it back.",
+        "answer": "do",
+        "explanation": "To focus on an action, use 'All/What you have to do is' + base verb."
+      },
+      {
+        "id": "gu-cleft-sentences-08",
+        "kind": "correct",
+        "prompt": "It was in 2020 when the company moved its headquarters to Austin.",
+        "answer": "It was in 2020 that the company moved its headquarters to Austin.",
+        "explanation": "An 'It' cleft that focuses on a phrase like 'in 2020' uses 'that', not 'when'."
+      },
+      {
+        "id": "gu-cleft-sentences-09",
+        "kind": "correct",
+        "prompt": "What surprised me most were the lack of planning.",
+        "answer": "What surprised me most was the lack of planning.",
+        "explanation": "'The lack' is singular, so the verb is 'was'."
+      },
+      {
+        "id": "gu-cleft-sentences-10",
+        "kind": "correct",
+        "prompt": "The reason why the project failed was because the budget was too small.",
+        "answer": "The reason why the project failed was that the budget was too small.",
+        "accept": [
+          "The reason the project failed was that the budget was too small.",
+          "The project failed because the budget was too small."
+        ],
+        "explanation": "'The reason ... was' already means 'because', so follow it with 'that'."
+      }
+    ]
+  },
+  {
+    "id": "gu-nominalization",
+    "order": 10,
+    "title": "Noun phrases and nominalization",
+    "categories": [
+      "word_form"
+    ],
+    "rule": "Formal writing often turns verbs and adjectives into nouns to pack more information into one phrase: 'Prices increased rapidly' becomes 'the rapid increase in prices'. When you do this, the adverb becomes an adjective, and the old subject often follows 'of' or 'in'. Use the real noun form: 'the failure of', not 'the fail of'. A singular countable noun phrase still needs an article or determiner. Do not stack too many nouns together; being clear is more important than sounding formal.",
+    "examples": [
+      "The rapid growth of online shopping has changed city centers.",
+      "There was a significant reduction in energy use after the new policy.",
+      "The government's failure to act quickly made the crisis worse."
+    ],
+    "typicalError": {
+      "wrong": "The rapidly expansion of cities has increased pollution.",
+      "right": "The rapid expansion of cities has increased pollution.",
+      "why": "A noun like 'expansion' is described by an adjective, not an adverb."
+    },
+    "items": [
+      {
+        "id": "gu-nominalization-01",
+        "kind": "mc",
+        "prompt": "The ____ of the new system took longer than expected.",
+        "options": [
+          "implementation",
+          "implement",
+          "implementing of",
+          "implemented"
+        ],
+        "answer": "implementation",
+        "explanation": "After 'the' and before 'of', you need a noun: 'implementation'."
+      },
+      {
+        "id": "gu-nominalization-02",
+        "kind": "mc",
+        "prompt": "There has been a steady ____ in the number of applicants.",
+        "options": [
+          "decline",
+          "declining",
+          "declined",
+          "declination"
+        ],
+        "answer": "decline",
+        "explanation": "'A steady decline in' is the normal noun phrase."
+      },
+      {
+        "id": "gu-nominalization-03",
+        "kind": "mc",
+        "prompt": "The company's ____ to adapt led to its collapse.",
+        "options": [
+          "failure",
+          "fail",
+          "failed"
+        ],
+        "answer": "failure",
+        "explanation": "After a possessive, you need a noun: 'failure to do something'."
+      },
+      {
+        "id": "gu-nominalization-04",
+        "kind": "mc",
+        "prompt": "Sales fell ____.",
+        "options": [
+          "due to a sharp rise in prices",
+          "due to prices rose sharply",
+          "due to a sharply rise of prices",
+          "due to the prices sharp rising"
+        ],
+        "answer": "due to a sharp rise in prices",
+        "explanation": "'Due to' needs a noun phrase: article + adjective + noun + 'in'."
+      },
+      {
+        "id": "gu-nominalization-05",
+        "kind": "gap",
+        "prompt": "The ____ (analyze) of the survey data took three weeks.",
+        "answer": "analysis",
+        "explanation": "The noun form of 'analyze' is 'analysis'."
+      },
+      {
+        "id": "gu-nominalization-06",
+        "kind": "gap",
+        "prompt": "Many employees expressed ____ (dissatisfy) with the new schedule.",
+        "answer": "dissatisfaction",
+        "explanation": "'Express' needs a noun object: 'dissatisfaction'."
+      },
+      {
+        "id": "gu-nominalization-07",
+        "kind": "gap",
+        "prompt": "The ____ (reduce) in costs allowed us to lower our prices.",
+        "answer": "reduction",
+        "explanation": "The noun form of 'reduce' is 'reduction', and it takes 'in'."
+      },
+      {
+        "id": "gu-nominalization-08",
+        "kind": "correct",
+        "prompt": "The significantly increase in demand surprised the manufacturers.",
+        "answer": "The significant increase in demand surprised the manufacturers.",
+        "explanation": "Before a noun, use the adjective 'significant', not the adverb."
+      },
+      {
+        "id": "gu-nominalization-09",
+        "kind": "correct",
+        "prompt": "The government's decide to raise taxes was unpopular.",
+        "answer": "The government's decision to raise taxes was unpopular.",
+        "explanation": "After a possessive, you need the noun 'decision'."
+      },
+      {
+        "id": "gu-nominalization-10",
+        "kind": "correct",
+        "prompt": "The lack of transparent in the process made the client suspicious.",
+        "answer": "The lack of transparency in the process made the client suspicious.",
+        "explanation": "After 'the lack of', you need a noun: 'transparency'."
+      }
+    ]
+  },
+  {
+    "id": "gu-linking",
+    "order": 11,
+    "title": "Linking ideas without overusing connectors",
+    "categories": [
+      "linking"
+    ],
+    "rule": "Strong writers link ideas with more than words like 'Moreover' and 'Furthermore'. Use pronouns and summary nouns, like 'this trend' or 'such policies', to point back to earlier ideas. Check what each connector really means: 'however' shows contrast, 'therefore' shows a result and 'moreover' adds a similar point. 'However' and 'therefore' cannot join two sentences with only a comma; use a semicolon or a period before them. Never use 'although' and 'but' together in the same sentence.",
+    "examples": [
+      "Many workers now commute less. This shift has reduced demand for office space.",
+      "The plan was expensive; however, it paid for itself within two years.",
+      "Although the budget was small, the campaign reached millions of people."
+    ],
+    "typicalError": {
+      "wrong": "Although the product is cheap, but it is very reliable.",
+      "right": "Although the product is cheap, it is very reliable.",
+      "why": "'Although' already shows contrast, so do not add 'but'."
+    },
+    "items": [
+      {
+        "id": "gu-linking-01",
+        "kind": "mc",
+        "prompt": "The new app is easy to use. ____, it is free for students.",
+        "options": [
+          "Moreover",
+          "However",
+          "Therefore",
+          "Otherwise"
+        ],
+        "answer": "Moreover",
+        "explanation": "The second sentence adds another positive point, so use 'Moreover'."
+      },
+      {
+        "id": "gu-linking-02",
+        "kind": "mc",
+        "prompt": "The supplier raised its prices. ____, we had to increase our own fees.",
+        "options": [
+          "As a result",
+          "However",
+          "Moreover",
+          "Instead"
+        ],
+        "answer": "As a result",
+        "explanation": "The second sentence is a result of the first."
+      },
+      {
+        "id": "gu-linking-03",
+        "kind": "mc",
+        "prompt": "Many cities have introduced bike lanes. ____ has encouraged more people to cycle to work.",
+        "options": [
+          "This policy",
+          "Moreover",
+          "Which",
+          "However"
+        ],
+        "answer": "This policy",
+        "explanation": "A summary noun like 'This policy' links back to the previous idea and acts as the subject."
+      },
+      {
+        "id": "gu-linking-04",
+        "kind": "mc",
+        "prompt": "____ the project was delayed, the client was satisfied with the final result.",
+        "options": [
+          "Although",
+          "Despite",
+          "However",
+          "In spite of"
+        ],
+        "answer": "Although",
+        "explanation": "A full clause (subject + verb) follows, so use 'Although', not 'Despite'."
+      },
+      {
+        "id": "gu-linking-05",
+        "kind": "gap",
+        "prompt": "The software is powerful. ____, it is difficult for beginners to learn. (contrast)",
+        "answer": "However",
+        "accept": [
+          "Nevertheless",
+          "Nonetheless",
+          "Still",
+          "Even so",
+          "That said"
+        ],
+        "explanation": "The second sentence contrasts with the first, so use a contrast adverb."
+      },
+      {
+        "id": "gu-linking-06",
+        "kind": "gap",
+        "prompt": "The company cut its marketing budget, ____ led to a fall in sales.",
+        "answer": "which",
+        "explanation": "', which' refers back to the whole previous idea and joins the clauses."
+      },
+      {
+        "id": "gu-linking-07",
+        "kind": "gap",
+        "prompt": "____ the heavy rain, the outdoor event went ahead as planned. (one word)",
+        "answer": "Despite",
+        "accept": [
+          "Notwithstanding"
+        ],
+        "explanation": "Before a noun phrase, use 'Despite' to show contrast."
+      },
+      {
+        "id": "gu-linking-08",
+        "kind": "correct",
+        "prompt": "The project was a success, however, the client paid late.",
+        "answer": "The project was a success; however, the client paid late.",
+        "accept": [
+          "The project was a success. However, the client paid late."
+        ],
+        "explanation": "'However' cannot join two sentences with a comma; use a semicolon or a period."
+      },
+      {
+        "id": "gu-linking-09",
+        "kind": "correct",
+        "prompt": "Although the team worked hard, but they missed the deadline.",
+        "answer": "Although the team worked hard, they missed the deadline.",
+        "accept": [
+          "The team worked hard, but they missed the deadline."
+        ],
+        "explanation": "Use either 'although' or 'but', not both."
+      },
+      {
+        "id": "gu-linking-10",
+        "kind": "correct",
+        "prompt": "Online courses are cheap. Furthermore, they often have low completion rates.",
+        "answer": "Online courses are cheap. However, they often have low completion rates.",
+        "accept": [
+          "Online courses are cheap. Nevertheless, they often have low completion rates.",
+          "Online courses are cheap. Nonetheless, they often have low completion rates.",
+          "Online courses are cheap. On the other hand, they often have low completion rates.",
+          "Online courses are cheap. That said, they often have low completion rates.",
+          "Online courses are cheap. Even so, they often have low completion rates.",
+          "Online courses are cheap. Still, they often have low completion rates."
+        ],
+        "explanation": "The second idea is a disadvantage, so it needs a contrast word, not 'Furthermore'."
+      }
+    ]
+  },
+  {
+    "id": "gu-punctuation",
+    "order": 12,
+    "title": "Punctuation and capitalization",
+    "categories": [
+      "punctuation",
+      "spelling"
+    ],
+    "rule": "Do not join two complete sentences with only a comma; use a period, a semicolon or a linking word. Put a comma after a long opening phrase or clause, but never between a subject and its verb. In American English, commas and periods go inside quotation marks. Capitalize languages, nationalities, days, months and names of specific institutions, but not seasons. Use an apostrophe for possession ('the company's profits'), but never for simple plurals ('KPIs', not 'KPI's').",
+    "examples": [
+      "The client approved the design; however, she asked for a different color.",
+      "When the results arrived, the team met to discuss them.",
+      "She is studying economics at the University of Chicago and starts her internship in the fall."
+    ],
+    "typicalError": {
+      "wrong": "The deadline is tomorrow, we need to finish the slides tonight.",
+      "right": "The deadline is tomorrow, so we need to finish the slides tonight.",
+      "why": "Two complete sentences cannot be joined by a comma alone."
+    },
+    "items": [
+      {
+        "id": "gu-punctuation-01",
+        "kind": "mc",
+        "prompt": "Choose the correctly capitalized sentence: ____",
+        "options": [
+          "We will launch the product in the spring.",
+          "We will launch the product in the Spring.",
+          "we will launch the product in the Spring."
+        ],
+        "answer": "We will launch the product in the spring.",
+        "explanation": "Seasons are not capitalized, but the first word of a sentence is."
+      },
+      {
+        "id": "gu-punctuation-02",
+        "kind": "mc",
+        "prompt": "Choose the correctly punctuated sentence: ____",
+        "options": [
+          "The client loved the design, but she wanted a lower price.",
+          "The client loved the design, she wanted a lower price.",
+          "The client loved the design but, she wanted a lower price."
+        ],
+        "answer": "The client loved the design, but she wanted a lower price.",
+        "explanation": "Two full clauses need a comma plus a linking word like 'but'; the comma goes before 'but'."
+      },
+      {
+        "id": "gu-punctuation-03",
+        "kind": "mc",
+        "prompt": "Our ____ have improved this quarter.",
+        "options": [
+          "KPIs",
+          "KPI's",
+          "KPIs'"
+        ],
+        "answer": "KPIs",
+        "explanation": "A simple plural takes no apostrophe."
+      },
+      {
+        "id": "gu-punctuation-04",
+        "kind": "mc",
+        "prompt": "Choose the correctly punctuated sentence: ____",
+        "options": [
+          "\"We need more time,\" the client said.",
+          "\"We need more time\", the client said.",
+          "\"We need more time\" the client said."
+        ],
+        "answer": "\"We need more time,\" the client said.",
+        "explanation": "In American English, the comma goes inside the closing quotation mark."
+      },
+      {
+        "id": "gu-punctuation-05",
+        "kind": "gap",
+        "prompt": "The ____ (company, singular) profits rose by 12 percent last year.",
+        "answer": "company's",
+        "explanation": "For one company, add an apostrophe + s to show possession."
+      },
+      {
+        "id": "gu-punctuation-06",
+        "kind": "gap",
+        "prompt": "The two ____ (partner, plural) offices are in the same building.",
+        "answer": "partners'",
+        "explanation": "For a plural noun ending in -s, add only an apostrophe after the s."
+      },
+      {
+        "id": "gu-punctuation-07",
+        "kind": "gap",
+        "prompt": "The ____ (child) section of the library was renovated last year.",
+        "answer": "children's",
+        "explanation": "'Children' is an irregular plural without -s, so add an apostrophe + s."
+      },
+      {
+        "id": "gu-punctuation-08",
+        "kind": "correct",
+        "prompt": "Our main office is in Chicago, our second office is in Denver.",
+        "answer": "Our main office is in Chicago, and our second office is in Denver.",
+        "accept": [
+          "Our main office is in Chicago; our second office is in Denver.",
+          "Our main office is in Chicago. Our second office is in Denver."
+        ],
+        "explanation": "Two complete sentences cannot be joined with only a comma."
+      },
+      {
+        "id": "gu-punctuation-09",
+        "kind": "correct",
+        "prompt": "The main problem with the plan, is the cost.",
+        "answer": "The main problem with the plan is the cost.",
+        "explanation": "Do not put a comma between a subject and its verb."
+      },
+      {
+        "id": "gu-punctuation-10",
+        "kind": "correct",
+        "prompt": "We offer three services, design, development and hosting.",
+        "answer": "We offer three services: design, development and hosting.",
+        "accept": [
+          "We offer three services: design, development, and hosting."
+        ],
+        "explanation": "Use a colon after a complete clause to introduce a list."
+      }
+    ]
+  }
+]

@@ -1,0 +1,5858 @@
+[
+  {
+    "id": "v-g-001",
+    "category": "general",
+    "stage": 1,
+    "phrase": "come to terms with",
+    "pos": "verb phrase",
+    "meaning": "To slowly accept a difficult or sad situation.",
+    "ipa": "/kʌm tə ˈtɝmz wɪθ/",
+    "collocations": [
+      "come to terms with a loss",
+      "come to terms with the fact that ...",
+      "struggle to come to terms with sth",
+      "slowly come to terms with sth"
+    ],
+    "examples": [
+      "It took her months to come to terms with losing her job.",
+      "Many employees are still coming to terms with the new remote-work policy."
+    ],
+    "cloze": "After the merger failed, the founders had to ____ the idea of starting again.",
+    "clozeAnswer": "come to terms with",
+    "register": "neutral",
+    "commonMistake": "Not 'come in terms with' — the phrase is 'come to terms with sth'.",
+    "tags": [
+      "emotions",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-002",
+    "category": "general",
+    "stage": 1,
+    "phrase": "make up your mind",
+    "pos": "verb phrase",
+    "meaning": "To decide something after thinking about it.",
+    "ipa": "/meɪk ˈʌp jɚ ˈmaɪnd/",
+    "collocations": [
+      "make up your mind about sth",
+      "can't make up my mind",
+      "have made up my mind to do sth",
+      "make your mind up"
+    ],
+    "examples": [
+      "I can't make up my mind about which job offer to accept.",
+      "Once he makes up his mind, nothing will change it."
+    ],
+    "cloze": "You need to ____ by Friday, or we'll lose the booking.",
+    "clozeAnswer": "make up your mind",
+    "register": "neutral",
+    "commonMistake": "Not 'make my decision up' — say 'make up my mind' or 'make a decision'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-003",
+    "category": "general",
+    "stage": 1,
+    "phrase": "change your mind",
+    "pos": "verb phrase",
+    "meaning": "To form a new opinion or decision that is different from your first one.",
+    "ipa": "/tʃeɪndʒ jɚ ˈmaɪnd/",
+    "collocations": [
+      "change your mind about sth",
+      "change sb's mind",
+      "it's not too late to change your mind",
+      "nothing will change my mind"
+    ],
+    "examples": [
+      "I was against the plan at first, but the data changed my mind.",
+      "Let me know if you change your mind about the conference."
+    ],
+    "cloze": "She was going to quit, but a long talk with her manager made her ____.",
+    "clozeAnswer": "change her mind",
+    "register": "neutral",
+    "commonMistake": "Not 'change my idea' — English says 'change my mind'.",
+    "tags": [
+      "decisions",
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-004",
+    "category": "general",
+    "stage": 1,
+    "phrase": "see eye to eye",
+    "pos": "idiom",
+    "meaning": "To agree with someone, especially about something important.",
+    "ipa": "/si ˈaɪ tə ˈaɪ/",
+    "collocations": [
+      "see eye to eye with sb",
+      "see eye to eye on sth",
+      "don't always see eye to eye",
+      "never really saw eye to eye"
+    ],
+    "examples": [
+      "My co-founder and I don't always see eye to eye on hiring.",
+      "They finally saw eye to eye after a long discussion."
+    ],
+    "cloze": "The two departments rarely ____ on budget priorities.",
+    "clozeAnswer": "see eye to eye",
+    "register": "neutral",
+    "commonMistake": "Not 'see eye in eye' — use 'see eye to eye with sb on sth', usually in negative sentences.",
+    "tags": [
+      "agreeing"
+    ]
+  },
+  {
+    "id": "v-g-005",
+    "category": "general",
+    "stage": 1,
+    "phrase": "have a point",
+    "pos": "verb phrase",
+    "meaning": "To say something that is reasonable or partly true.",
+    "ipa": "/hæv ə ˈpɔɪnt/",
+    "collocations": [
+      "you have a point",
+      "she has a good point",
+      "you have a point there",
+      "I suppose you have a point"
+    ],
+    "examples": [
+      "You have a point; the deadline does look unrealistic.",
+      "He had a point when he said we were spending too much on ads."
+    ],
+    "cloze": "I hate to admit it, but my critics ____ about the length of the report.",
+    "clozeAnswer": "have a point",
+    "register": "neutral",
+    "commonMistake": "Not 'you have a reason' to agree with someone — say 'you have a point' or 'you're right'.",
+    "tags": [
+      "agreeing",
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-006",
+    "category": "general",
+    "stage": 1,
+    "phrase": "take sth into account",
+    "pos": "verb phrase",
+    "meaning": "To think about something when you make a decision or judgment.",
+    "ipa": "/teɪk ˈsʌmθɪŋ ˌɪntu əˈkaʊnt/",
+    "collocations": [
+      "take sth into account",
+      "take into account the fact that ...",
+      "fail to take sth into account",
+      "fully take sth into account"
+    ],
+    "examples": [
+      "The forecast doesn't take seasonal changes into account.",
+      "When you choose a university, take living costs into account."
+    ],
+    "cloze": "Before we set the price, we need to ____ what our competitors charge.",
+    "clozeAnswer": "take into account",
+    "register": "neutral",
+    "commonMistake": "Not 'take in account' or 'take into consideration of' — say 'take sth into account'.",
+    "tags": [
+      "thinking",
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-007",
+    "category": "general",
+    "stage": 1,
+    "phrase": "to be fair",
+    "pos": "linking phrase",
+    "meaning": "Used to add a point that makes your criticism more balanced.",
+    "ipa": "/tə bi ˈfɛr/",
+    "collocations": [
+      "to be fair to sb",
+      "but to be fair, ...",
+      "although, to be fair, ...",
+      "to be fair, it wasn't all bad"
+    ],
+    "examples": [
+      "The service was slow, but to be fair, the restaurant was very busy.",
+      "To be fair to the new manager, she inherited a lot of problems."
+    ],
+    "cloze": "The app still has bugs, but ____, the team only launched it last week.",
+    "clozeAnswer": "to be fair",
+    "register": "neutral",
+    "commonMistake": "Not 'for being fair' — use 'to be fair' at the start or in the middle of a sentence.",
+    "tags": [
+      "argument",
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-008",
+    "category": "general",
+    "stage": 1,
+    "phrase": "come to a decision",
+    "pos": "verb phrase",
+    "meaning": "To finally decide something, often after discussion.",
+    "ipa": "/kʌm tu ə dɪˈsɪʒən/",
+    "collocations": [
+      "come to a decision about sth",
+      "come to a final decision",
+      "come to a quick decision",
+      "reach a decision"
+    ],
+    "examples": [
+      "The committee came to a decision after three hours of debate.",
+      "We haven't come to a decision about the new office yet."
+    ],
+    "cloze": "Take the weekend to think, and let me know when you've ____.",
+    "clozeAnswer": "come to a decision",
+    "register": "neutral",
+    "commonMistake": "Not 'come to decide' — say 'come to a decision', 'reach a decision' or just 'decide'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-009",
+    "category": "general",
+    "stage": 1,
+    "phrase": "weigh the pros and cons",
+    "pos": "verb phrase",
+    "meaning": "To think carefully about the good and bad sides of something.",
+    "ipa": "/weɪ ðə ˈproʊz ən ˈkɑnz/",
+    "collocations": [
+      "weigh the pros and cons of sth",
+      "carefully weigh the pros and cons",
+      "the pros and cons of doing sth",
+      "list the pros and cons"
+    ],
+    "examples": [
+      "Before moving abroad, I spent weeks weighing the pros and cons.",
+      "Let's weigh the pros and cons of hiring a freelancer."
+    ],
+    "cloze": "A good manager will ____ before changing the whole system.",
+    "clozeAnswer": "weigh the pros and cons",
+    "register": "neutral",
+    "commonMistake": "Not 'weight the pros and cons' — the verb is 'weigh' /weɪ/.",
+    "tags": [
+      "decisions",
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-010",
+    "category": "general",
+    "stage": 1,
+    "phrase": "get to the bottom of",
+    "pos": "verb phrase",
+    "meaning": "To find the real cause of a problem or mystery.",
+    "ipa": "/ɡɛt tə ðə ˈbɑtəm əv/",
+    "collocations": [
+      "get to the bottom of the problem",
+      "get to the bottom of what happened",
+      "be determined to get to the bottom of it",
+      "try to get to the bottom of sth"
+    ],
+    "examples": [
+      "IT is trying to get to the bottom of the network failures.",
+      "I won't rest until I get to the bottom of this mistake."
+    ],
+    "cloze": "The auditors were hired to ____ the missing payments.",
+    "clozeAnswer": "get to the bottom of",
+    "register": "neutral",
+    "commonMistake": "Not 'get to the base of' — the idiom is 'get to the bottom of sth'.",
+    "tags": [
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-011",
+    "category": "general",
+    "stage": 1,
+    "phrase": "figure out",
+    "pos": "phrasal verb",
+    "meaning": "To understand something or find the answer to it by thinking.",
+    "ipa": "/ˈfɪɡjɚ ˈaʊt/",
+    "collocations": [
+      "figure out how to do sth",
+      "figure out what went wrong",
+      "figure out a solution",
+      "try to figure it out"
+    ],
+    "examples": [
+      "It took me an hour to figure out how the software works.",
+      "We still need to figure out who will cover the night shift."
+    ],
+    "cloze": "I couldn't ____ why the numbers didn't match until I checked the formula.",
+    "clozeAnswer": "figure out",
+    "register": "neutral",
+    "commonMistake": "With a pronoun, the object goes in the middle: 'figure it out', not 'figure out it'.",
+    "tags": [
+      "problems",
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-012",
+    "category": "general",
+    "stage": 1,
+    "phrase": "run into trouble",
+    "pos": "verb phrase",
+    "meaning": "To start having problems or difficulties.",
+    "ipa": "/rʌn ˌɪntu ˈtrʌbəl/",
+    "collocations": [
+      "run into trouble with sth",
+      "run into financial trouble",
+      "run into problems",
+      "quickly run into difficulties"
+    ],
+    "examples": [
+      "The project ran into trouble when two key developers left.",
+      "Many small firms run into trouble in their first year."
+    ],
+    "cloze": "If you don't back up your files, you'll ____ sooner or later.",
+    "clozeAnswer": "run into trouble",
+    "register": "neutral",
+    "commonMistake": "Not 'run in trouble' — use 'run into trouble/problems'.",
+    "tags": [
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-013",
+    "category": "general",
+    "stage": 1,
+    "phrase": "think twice",
+    "pos": "verb phrase",
+    "meaning": "To think very carefully before you do something, because it may be a mistake.",
+    "ipa": "/θɪŋk ˈtwaɪs/",
+    "collocations": [
+      "think twice before doing sth",
+      "think twice about sth",
+      "make sb think twice",
+      "without thinking twice"
+    ],
+    "examples": [
+      "I would think twice before signing a contract that long.",
+      "The high fees made many students think twice about studying abroad."
+    ],
+    "cloze": "After reading the reviews, I'd ____ about buying that laptop.",
+    "clozeAnswer": "think twice",
+    "register": "neutral",
+    "commonMistake": "Not 'think two times' — the fixed phrase is 'think twice (about/before sth)'.",
+    "tags": [
+      "decisions",
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-014",
+    "category": "general",
+    "stage": 1,
+    "phrase": "make an effort",
+    "pos": "verb + noun",
+    "meaning": "To try hard to do something.",
+    "ipa": "/meɪk ən ˈɛfɚt/",
+    "collocations": [
+      "make an effort to do sth",
+      "make a real effort",
+      "make every effort",
+      "make no effort"
+    ],
+    "examples": [
+      "I make an effort to read in English every day.",
+      "The company made every effort to keep its staff during the crisis."
+    ],
+    "cloze": "If you want them to trust you, ____ to listen before you speak.",
+    "clozeAnswer": "make an effort",
+    "register": "neutral",
+    "commonMistake": "Not 'do an effort' — say 'make an effort to do sth'.",
+    "tags": [
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-015",
+    "category": "general",
+    "stage": 1,
+    "phrase": "give it your best shot",
+    "pos": "idiom",
+    "meaning": "To try as hard as you can, even if you might not succeed.",
+    "ipa": "/ɡɪv ɪt jɚ ˈbɛst ˈʃɑt/",
+    "collocations": [
+      "give it your best shot",
+      "give sth my best shot",
+      "I'll give it my best shot",
+      "at least give it a shot"
+    ],
+    "examples": [
+      "I'm not sure I'll pass, but I'll give it my best shot.",
+      "The odds are against us, so let's just give it our best shot."
+    ],
+    "cloze": "Even if you don't get the job, ____ in the interview.",
+    "clozeAnswer": "give it your best shot",
+    "register": "informal",
+    "commonMistake": "Not 'give your best try' — say 'give it my best shot' or 'do my best'.",
+    "tags": [
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-016",
+    "category": "general",
+    "stage": 1,
+    "phrase": "pay off",
+    "pos": "phrasal verb",
+    "meaning": "When effort or a risk brings a good result.",
+    "ipa": "/peɪ ˈɔf/",
+    "collocations": [
+      "hard work pays off",
+      "the gamble paid off",
+      "finally pay off",
+      "pay off in the long run"
+    ],
+    "examples": [
+      "All those late nights finally paid off when she got the promotion.",
+      "Our decision to invest in training has really paid off."
+    ],
+    "cloze": "The risk ____, and the new product doubled our sales.",
+    "clozeAnswer": "paid off",
+    "register": "neutral",
+    "commonMistake": "Don't use 'pay back' for results — effort or a plan 'pays off'.",
+    "tags": [
+      "success",
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-017",
+    "category": "general",
+    "stage": 1,
+    "phrase": "fall through",
+    "pos": "phrasal verb",
+    "meaning": "When a plan or deal does not happen or is not completed.",
+    "ipa": "/fɔl ˈθru/",
+    "collocations": [
+      "the deal fell through",
+      "plans fell through",
+      "fall through at the last minute",
+      "the sale fell through"
+    ],
+    "examples": [
+      "Our trip fell through because nobody could get time off.",
+      "The deal fell through at the last minute."
+    ],
+    "cloze": "If the funding ____, we'll have to delay the launch.",
+    "clozeAnswer": "falls through",
+    "register": "neutral",
+    "commonMistake": "Not 'fall down' for plans — plans and deals 'fall through' (no object).",
+    "tags": [
+      "failure",
+      "plans"
+    ]
+  },
+  {
+    "id": "v-g-018",
+    "category": "general",
+    "stage": 1,
+    "phrase": "lose touch with",
+    "pos": "verb phrase",
+    "meaning": "To stop communicating with someone or stop knowing about something.",
+    "ipa": "/luz ˈtʌtʃ wɪθ/",
+    "collocations": [
+      "lose touch with old friends",
+      "lose touch with reality",
+      "have lost touch with sb",
+      "gradually lose touch"
+    ],
+    "examples": [
+      "I lost touch with most of my classmates after graduation.",
+      "Some politicians seem to have lost touch with ordinary voters."
+    ],
+    "cloze": "When you move abroad, it's easy to ____ people back home.",
+    "clozeAnswer": "lose touch with",
+    "register": "neutral",
+    "commonMistake": "Not 'lose contact of' — say 'lose touch with sb' or 'lose contact with sb'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-019",
+    "category": "general",
+    "stage": 1,
+    "phrase": "keep in touch",
+    "pos": "verb phrase",
+    "meaning": "To continue to communicate with someone.",
+    "ipa": "/kip ɪn ˈtʌtʃ/",
+    "collocations": [
+      "keep in touch with sb",
+      "keep in touch by email",
+      "let's keep in touch",
+      "stay in touch"
+    ],
+    "examples": [
+      "We still keep in touch through a group chat.",
+      "It was great working with you, so let's keep in touch."
+    ],
+    "cloze": "Social media makes it much easier to ____ with former colleagues.",
+    "clozeAnswer": "keep in touch",
+    "register": "neutral",
+    "commonMistake": "Not 'keep in contact to' — say 'keep in touch with sb'.",
+    "tags": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-020",
+    "category": "general",
+    "stage": 1,
+    "phrase": "get along with",
+    "pos": "phrasal verb",
+    "meaning": "To have a friendly relationship with someone.",
+    "ipa": "/ɡɛt əˈlɔŋ wɪθ/",
+    "collocations": [
+      "get along well with sb",
+      "get along with your colleagues",
+      "don't get along",
+      "get along fine"
+    ],
+    "examples": [
+      "I get along really well with my new team.",
+      "My two managers don't get along, which makes meetings tense."
+    ],
+    "cloze": "The best candidates are people who can ____ almost anyone.",
+    "clozeAnswer": "get along with",
+    "register": "neutral",
+    "commonMistake": "Not 'get along to sb' — use 'get along with sb' (British English also says 'get on with').",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-021",
+    "category": "general",
+    "stage": 1,
+    "phrase": "break the ice",
+    "pos": "idiom",
+    "meaning": "To say or do something that makes people relax when they first meet.",
+    "ipa": "/breɪk ði ˈaɪs/",
+    "collocations": [
+      "break the ice with sb",
+      "a good way to break the ice",
+      "try to break the ice",
+      "an icebreaker"
+    ],
+    "examples": [
+      "He told a funny story to break the ice at the start of the meeting.",
+      "A simple question about the weather can help break the ice."
+    ],
+    "cloze": "Our trainer played a short game to ____ on the first day.",
+    "clozeAnswer": "break the ice",
+    "register": "informal",
+    "commonMistake": "Not 'break the cold' — the idiom is 'break the ice'.",
+    "tags": [
+      "social life",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-022",
+    "category": "general",
+    "stage": 1,
+    "phrase": "get on someone's nerves",
+    "pos": "idiom",
+    "meaning": "To annoy someone, especially again and again.",
+    "ipa": "/ɡɛt ɑn ˈsʌmwʌnz ˈnɝvz/",
+    "collocations": [
+      "really get on my nerves",
+      "start to get on sb's nerves",
+      "it gets on my nerves when ...",
+      "get on each other's nerves"
+    ],
+    "examples": [
+      "The constant notifications really get on my nerves.",
+      "After a week in a small office, we started getting on each other's nerves."
+    ],
+    "cloze": "His habit of interrupting people is starting to ____.",
+    "clozeAnswer": "get on my nerves",
+    "register": "informal",
+    "commonMistake": "Not 'get in my nerves' — use 'get on my nerves'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-023",
+    "category": "general",
+    "stage": 1,
+    "phrase": "lose your temper",
+    "pos": "verb phrase",
+    "meaning": "To suddenly become very angry.",
+    "ipa": "/luz jɚ ˈtɛmpɚ/",
+    "collocations": [
+      "lose your temper with sb",
+      "rarely lose my temper",
+      "lose your temper over sth",
+      "keep your temper"
+    ],
+    "examples": [
+      "I lost my temper with the call center after an hour on hold.",
+      "A good leader doesn't lose her temper in front of the team."
+    ],
+    "cloze": "Try not to ____ when a client criticizes your work.",
+    "clozeAnswer": "lose your temper",
+    "register": "neutral",
+    "commonMistake": "Not 'lose my nerves' — to get angry is 'lose my temper'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-024",
+    "category": "general",
+    "stage": 1,
+    "phrase": "keep your cool",
+    "pos": "idiom",
+    "meaning": "To stay calm in a difficult or stressful situation.",
+    "ipa": "/kip jɚ ˈkul/",
+    "collocations": [
+      "keep your cool under pressure",
+      "manage to keep my cool",
+      "lose your cool",
+      "stay cool"
+    ],
+    "examples": [
+      "She kept her cool even when the presentation crashed.",
+      "It's hard to keep your cool when someone is shouting at you."
+    ],
+    "cloze": "Pilots are trained to ____ in emergencies.",
+    "clozeAnswer": "keep their cool",
+    "register": "informal",
+    "commonMistake": "Not 'keep your cold' — the phrase is 'keep/lose your cool'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-025",
+    "category": "general",
+    "stage": 1,
+    "phrase": "be fed up with",
+    "pos": "adjective phrase",
+    "meaning": "To be bored, annoyed or unhappy with something that has continued too long.",
+    "ipa": "/bi ˌfɛd ˈʌp wɪθ/",
+    "collocations": [
+      "be fed up with sth",
+      "get fed up with sb",
+      "be fed up with waiting",
+      "totally fed up"
+    ],
+    "examples": [
+      "I'm fed up with these endless meetings.",
+      "Many commuters are fed up with delays on the subway."
+    ],
+    "cloze": "After three years without a raise, she was ____ her job.",
+    "clozeAnswer": "fed up with",
+    "register": "informal",
+    "commonMistake": "Not 'fed up of' in American English — say 'fed up with'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-026",
+    "category": "general",
+    "stage": 1,
+    "phrase": "look forward to",
+    "pos": "phrasal verb",
+    "meaning": "To feel happy about something that is going to happen.",
+    "ipa": "/lʊk ˈfɔrwɚd tu/",
+    "collocations": [
+      "look forward to hearing from you",
+      "really look forward to sth",
+      "look forward to working with you",
+      "look forward to + -ing"
+    ],
+    "examples": [
+      "I look forward to hearing from you soon.",
+      "The team is really looking forward to the holiday."
+    ],
+    "cloze": "We ____ working with you on the next stage of the project.",
+    "clozeAnswer": "look forward to",
+    "register": "neutral",
+    "commonMistake": "Not 'look forward to hear' — 'to' is a preposition, so use -ing: 'look forward to hearing'.",
+    "tags": [
+      "emotions",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-027",
+    "category": "general",
+    "stage": 1,
+    "phrase": "feel left out",
+    "pos": "verb phrase",
+    "meaning": "To feel that other people are not including you.",
+    "ipa": "/fil ˌlɛft ˈaʊt/",
+    "collocations": [
+      "feel left out of sth",
+      "make sb feel left out",
+      "feel a bit left out",
+      "be left out of the conversation"
+    ],
+    "examples": [
+      "Remote workers often feel left out of office decisions.",
+      "Speak English in the meeting so no one feels left out."
+    ],
+    "cloze": "The new intern ____ because nobody invited her to lunch.",
+    "clozeAnswer": "felt left out",
+    "register": "neutral",
+    "commonMistake": "Not 'feel left alone' — that means lonely; 'feel left out' means not included.",
+    "tags": [
+      "emotions",
+      "social life"
+    ]
+  },
+  {
+    "id": "v-g-028",
+    "category": "general",
+    "stage": 1,
+    "phrase": "take sth personally",
+    "pos": "verb phrase",
+    "meaning": "To feel hurt because you think a comment or action is about you.",
+    "ipa": "/teɪk ˈsʌmθɪŋ ˈpɝsənəli/",
+    "collocations": [
+      "don't take it personally",
+      "take criticism personally",
+      "take everything personally",
+      "tend to take things personally"
+    ],
+    "examples": [
+      "Don't take it personally; he's rude to everyone.",
+      "Good designers learn not to take feedback personally."
+    ],
+    "cloze": "When the client rejected my draft, I tried not to ____.",
+    "clozeAnswer": "take it personally",
+    "register": "neutral",
+    "commonMistake": "Not 'take it personal' — you need the adverb: 'take it personally'.",
+    "tags": [
+      "emotions",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-029",
+    "category": "general",
+    "stage": 1,
+    "phrase": "hurt someone's feelings",
+    "pos": "verb phrase",
+    "meaning": "To make someone feel sad or upset.",
+    "ipa": "/hɝt ˈsʌmwʌnz ˈfilɪŋz/",
+    "collocations": [
+      "hurt sb's feelings",
+      "didn't mean to hurt your feelings",
+      "be afraid of hurting her feelings",
+      "my feelings were hurt"
+    ],
+    "examples": [
+      "I didn't mean to hurt your feelings with that comment.",
+      "He avoids honest feedback because he's afraid of hurting people's feelings."
+    ],
+    "cloze": "Be careful how you phrase it; you don't want to ____.",
+    "clozeAnswer": "hurt her feelings",
+    "register": "neutral",
+    "commonMistake": "Not 'hurt his feeling' — use the plural 'feelings'.",
+    "tags": [
+      "emotions",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-030",
+    "category": "general",
+    "stage": 1,
+    "phrase": "have mixed feelings about",
+    "pos": "verb phrase",
+    "meaning": "To feel both positive and negative about something.",
+    "ipa": "/hæv ˈmɪkst ˈfilɪŋz əˌbaʊt/",
+    "collocations": [
+      "have mixed feelings about sth",
+      "mixed feelings about leaving",
+      "with mixed feelings",
+      "leave sb with mixed feelings"
+    ],
+    "examples": [
+      "I have mixed feelings about moving to a bigger company.",
+      "Staff had mixed feelings about the new open-plan office."
+    ],
+    "cloze": "Many parents ____ letting their children use social media.",
+    "clozeAnswer": "have mixed feelings about",
+    "register": "neutral",
+    "commonMistake": "Not 'mixed feeling on' — use the plural: 'mixed feelings about sth'.",
+    "tags": [
+      "emotions",
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-031",
+    "category": "general",
+    "stage": 1,
+    "phrase": "get the hang of",
+    "pos": "idiom",
+    "meaning": "To learn how to do something after some practice.",
+    "ipa": "/ɡɛt ðə ˈhæŋ əv/",
+    "collocations": [
+      "get the hang of it",
+      "get the hang of a new system",
+      "soon get the hang of things",
+      "start to get the hang of sth"
+    ],
+    "examples": [
+      "The software is confusing at first, but you'll soon get the hang of it.",
+      "It took me a month to get the hang of working from home."
+    ],
+    "cloze": "After a few lessons, she ____ public speaking.",
+    "clozeAnswer": "got the hang of",
+    "register": "informal",
+    "commonMistake": "Not 'get the hand of' — the word is 'hang': 'get the hang of sth'.",
+    "tags": [
+      "progress",
+      "learning"
+    ]
+  },
+  {
+    "id": "v-g-032",
+    "category": "general",
+    "stage": 1,
+    "phrase": "learn the hard way",
+    "pos": "verb phrase",
+    "meaning": "To learn something through a bad or painful experience.",
+    "ipa": "/lɝn ðə ˈhɑrd ˌweɪ/",
+    "collocations": [
+      "learn the hard way",
+      "find out the hard way",
+      "learn sth the hard way",
+      "learn that lesson the hard way"
+    ],
+    "examples": [
+      "I learned the hard way that you should always save your work.",
+      "Many startups learn the hard way that growth costs money."
+    ],
+    "cloze": "He ____ that you can't promise a client a date you can't meet.",
+    "clozeAnswer": "learned the hard way",
+    "register": "neutral",
+    "commonMistake": "Not 'learn by the hard way' — no 'by': 'learn the hard way'.",
+    "tags": [
+      "failure",
+      "experience"
+    ]
+  },
+  {
+    "id": "v-g-033",
+    "category": "general",
+    "stage": 1,
+    "phrase": "make sense",
+    "pos": "verb + noun",
+    "meaning": "To be clear, logical or a good idea.",
+    "ipa": "/meɪk ˈsɛns/",
+    "collocations": [
+      "it makes sense to do sth",
+      "make perfect sense",
+      "not make any sense",
+      "make sense of sth"
+    ],
+    "examples": [
+      "It makes sense to book flights early.",
+      "His explanation didn't make any sense to me."
+    ],
+    "cloze": "Now that I've seen the data, your proposal ____ to me.",
+    "clozeAnswer": "makes sense",
+    "register": "neutral",
+    "commonMistake": "Not 'it has sense' — English says 'it makes sense'.",
+    "tags": [
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-034",
+    "category": "general",
+    "stage": 1,
+    "phrase": "a waste of time",
+    "pos": "noun phrase",
+    "meaning": "Something that uses time but gives no useful result.",
+    "ipa": "/ə ˈweɪst əv ˈtaɪm/",
+    "collocations": [
+      "a complete waste of time",
+      "a total waste of time and money",
+      "it's a waste of time doing sth",
+      "a waste of everyone's time"
+    ],
+    "examples": [
+      "The meeting was a complete waste of time.",
+      "It's a waste of time arguing with him about politics."
+    ],
+    "cloze": "Without clear goals, the workshop will be ____.",
+    "clozeAnswer": "a waste of time",
+    "register": "neutral",
+    "commonMistake": "Not 'a lose of time' — say 'a waste of time'.",
+    "tags": [
+      "effort",
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-035",
+    "category": "general",
+    "stage": 1,
+    "phrase": "in the long run",
+    "pos": "adverbial phrase",
+    "meaning": "After a long period of time; in the end.",
+    "ipa": "/ɪn ðə ˈlɔŋ ˌrʌn/",
+    "collocations": [
+      "pay off in the long run",
+      "save money in the long run",
+      "in the long run, ...",
+      "in the short run"
+    ],
+    "examples": [
+      "Buying quality equipment saves money in the long run.",
+      "In the long run, good habits matter more than talent."
+    ],
+    "cloze": "Learning to code may be hard now, but it will help your career ____.",
+    "clozeAnswer": "in the long run",
+    "register": "neutral",
+    "commonMistake": "Not 'in the long time' — say 'in the long run' or 'in the long term'.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-036",
+    "category": "general",
+    "stage": 1,
+    "phrase": "sooner or later",
+    "pos": "adverbial phrase",
+    "meaning": "At some time in the future, even if you don't know exactly when.",
+    "ipa": "/ˈsunɚ ɚ ˈleɪtɚ/",
+    "collocations": [
+      "sooner or later, sb will ...",
+      "it will happen sooner or later",
+      "have to face it sooner or later"
+    ],
+    "examples": [
+      "Sooner or later, you'll have to tell him the truth.",
+      "Every company faces a crisis sooner or later."
+    ],
+    "cloze": "If you keep ignoring the warnings, the system will crash ____.",
+    "clozeAnswer": "sooner or later",
+    "register": "neutral",
+    "commonMistake": "Not 'soon or late' — the fixed order is 'sooner or later'.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-037",
+    "category": "general",
+    "stage": 1,
+    "phrase": "keep up with",
+    "pos": "phrasal verb",
+    "meaning": "To move or change at the same speed as someone or something.",
+    "ipa": "/kip ˈʌp wɪθ/",
+    "collocations": [
+      "keep up with the news",
+      "keep up with demand",
+      "struggle to keep up with sth",
+      "keep up with the latest trends"
+    ],
+    "examples": [
+      "It's hard to keep up with all the changes in AI.",
+      "The factory can't keep up with demand."
+    ],
+    "cloze": "She reads two newspapers a day to ____ current events.",
+    "clozeAnswer": "keep up with",
+    "register": "neutral",
+    "commonMistake": "Not 'keep up to' — use 'keep up with sb/sth'.",
+    "tags": [
+      "progress",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-038",
+    "category": "general",
+    "stage": 1,
+    "phrase": "catch up on",
+    "pos": "phrasal verb",
+    "meaning": "To do things you did not have time to do earlier.",
+    "ipa": "/kætʃ ˈʌp ɑn/",
+    "collocations": [
+      "catch up on work",
+      "catch up on sleep",
+      "catch up on the news",
+      "a lot to catch up on"
+    ],
+    "examples": [
+      "I spent Sunday catching up on emails.",
+      "Let's have coffee and catch up on everything."
+    ],
+    "cloze": "After the trip, I needed a whole weekend to ____ sleep.",
+    "clozeAnswer": "catch up on",
+    "register": "neutral",
+    "commonMistake": "'Catch up with' is for people (catch up with a friend); 'catch up on' is for tasks or news.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-039",
+    "category": "general",
+    "stage": 1,
+    "phrase": "run out of time",
+    "pos": "verb phrase",
+    "meaning": "To have no time left to finish something.",
+    "ipa": "/rʌn ˈaʊt əv ˈtaɪm/",
+    "collocations": [
+      "run out of time",
+      "be running out of time",
+      "run out of patience",
+      "run out of ideas"
+    ],
+    "examples": [
+      "I ran out of time and couldn't finish the last question.",
+      "We're running out of time to fix the bug before launch."
+    ],
+    "cloze": "Plan your essay carefully so you don't ____ in the exam.",
+    "clozeAnswer": "run out of time",
+    "register": "neutral",
+    "commonMistake": "Not 'finish the time' — say 'run out of time'.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-040",
+    "category": "general",
+    "stage": 1,
+    "phrase": "a turning point",
+    "pos": "noun phrase",
+    "meaning": "A moment when an important change happens.",
+    "ipa": "/ə ˈtɝnɪŋ ˌpɔɪnt/",
+    "collocations": [
+      "a turning point in sb's life",
+      "mark a turning point",
+      "a major turning point",
+      "reach a turning point"
+    ],
+    "examples": [
+      "Getting that first client was a turning point in my career.",
+      "Historians see the election as a turning point for the country."
+    ],
+    "cloze": "The 2008 crisis marked ____ in how banks were regulated.",
+    "clozeAnswer": "a turning point",
+    "register": "neutral",
+    "commonMistake": "Not 'a turn point' — use the -ing form: 'a turning point'.",
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-041",
+    "category": "general",
+    "stage": 1,
+    "phrase": "go from bad to worse",
+    "pos": "idiom",
+    "meaning": "When a bad situation becomes even worse.",
+    "ipa": "/ɡoʊ frəm ˈbæd tə ˈwɝs/",
+    "collocations": [
+      "things went from bad to worse",
+      "the situation went from bad to worse",
+      "quickly go from bad to worse"
+    ],
+    "examples": [
+      "Things went from bad to worse when the server crashed during the demo.",
+      "After the CEO resigned, the situation went from bad to worse."
+    ],
+    "cloze": "First we missed the train, and then it ____ when it started raining.",
+    "clozeAnswer": "went from bad to worse",
+    "register": "neutral",
+    "commonMistake": "Not 'go from bad to worst' — the phrase is 'from bad to worse'.",
+    "tags": [
+      "change",
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-042",
+    "category": "general",
+    "stage": 1,
+    "phrase": "one step at a time",
+    "pos": "adverbial phrase",
+    "meaning": "Slowly, dealing with one part of something before the next.",
+    "ipa": "/wʌn ˈstɛp ət ə ˈtaɪm/",
+    "collocations": [
+      "take it one step at a time",
+      "take things one step at a time",
+      "one day at a time",
+      "step by step"
+    ],
+    "examples": [
+      "The project is huge, so let's take it one step at a time.",
+      "She rebuilt her business one step at a time."
+    ],
+    "cloze": "Don't try to fix everything at once; take it ____.",
+    "clozeAnswer": "one step at a time",
+    "register": "neutral",
+    "commonMistake": "Not 'one step by time' — say 'one step at a time' (or 'step by step').",
+    "tags": [
+      "progress"
+    ]
+  },
+  {
+    "id": "v-g-043",
+    "category": "general",
+    "stage": 1,
+    "phrase": "learn from your mistakes",
+    "pos": "verb phrase",
+    "meaning": "To use bad experiences to do better next time.",
+    "ipa": "/lɝn frəm jɚ mɪˈsteɪks/",
+    "collocations": [
+      "learn from your mistakes",
+      "learn from past mistakes",
+      "learn from the mistakes of others",
+      "make the same mistake twice"
+    ],
+    "examples": [
+      "The best teams learn from their mistakes instead of hiding them.",
+      "If we don't learn from past mistakes, we'll repeat them."
+    ],
+    "cloze": "Failing is fine as long as you ____.",
+    "clozeAnswer": "learn from your mistakes",
+    "register": "neutral",
+    "commonMistake": "Not 'learn of my mistakes' — say 'learn from my mistakes'.",
+    "tags": [
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-044",
+    "category": "general",
+    "stage": 1,
+    "phrase": "give up on",
+    "pos": "phrasal verb",
+    "meaning": "To stop hoping that someone or something will succeed.",
+    "ipa": "/ɡɪv ˈʌp ɑn/",
+    "collocations": [
+      "give up on a dream",
+      "give up on sb",
+      "never give up on sth",
+      "almost give up on the idea"
+    ],
+    "examples": [
+      "Don't give up on the project just because the first version failed.",
+      "His teachers never gave up on him."
+    ],
+    "cloze": "After five rejections, she nearly ____ becoming a writer.",
+    "clozeAnswer": "gave up on",
+    "register": "neutral",
+    "commonMistake": "'Give up sth' means stop doing it (give up smoking); 'give up on sth/sb' means stop hoping it will work.",
+    "tags": [
+      "failure",
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-045",
+    "category": "general",
+    "stage": 1,
+    "phrase": "succeed in",
+    "pos": "verb + preposition",
+    "meaning": "To manage to do something you tried to do.",
+    "ipa": "/səkˈsid ɪn/",
+    "collocations": [
+      "succeed in doing sth",
+      "succeed in business",
+      "finally succeed in persuading sb",
+      "succeed in life"
+    ],
+    "examples": [
+      "We finally succeeded in getting the permit.",
+      "To succeed in business, you need patience."
+    ],
+    "cloze": "The campaign ____ raising awareness of the issue.",
+    "clozeAnswer": "succeeded in",
+    "register": "neutral",
+    "commonMistake": "Not 'succeed to do sth' — say 'succeed in doing sth'.",
+    "tags": [
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-046",
+    "category": "general",
+    "stage": 1,
+    "phrase": "achieve your goals",
+    "pos": "verb + noun",
+    "meaning": "To do the things you planned and worked for.",
+    "ipa": "/əˈtʃiv jɚ ˈɡoʊlz/",
+    "collocations": [
+      "achieve your goals",
+      "set realistic goals",
+      "work toward a goal",
+      "reach a goal"
+    ],
+    "examples": [
+      "Writing a plan helps you achieve your goals.",
+      "The team achieved all its goals for the quarter."
+    ],
+    "cloze": "With better time management, you'll ____ much faster.",
+    "clozeAnswer": "achieve your goals",
+    "register": "neutral",
+    "commonMistake": "Not 'win my goals' or 'make my goals' — say 'achieve/reach my goals'.",
+    "tags": [
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-047",
+    "category": "general",
+    "stage": 1,
+    "phrase": "reach your full potential",
+    "pos": "verb phrase",
+    "meaning": "To become as good or successful as you can possibly be.",
+    "ipa": "/ritʃ jɚ ˈfʊl pəˈtɛnʃəl/",
+    "collocations": [
+      "reach your full potential",
+      "fulfill your potential",
+      "realize your potential",
+      "help sb reach their potential"
+    ],
+    "examples": [
+      "Good mentors help young employees reach their full potential.",
+      "He never reached his full potential as a player."
+    ],
+    "cloze": "The program is designed to help every student ____.",
+    "clozeAnswer": "reach their full potential",
+    "register": "neutral",
+    "commonMistake": "Not 'arrive to my potential' — say 'reach/fulfill my potential'.",
+    "tags": [
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-048",
+    "category": "general",
+    "stage": 1,
+    "phrase": "a sense of achievement",
+    "pos": "noun phrase",
+    "meaning": "A good feeling you get when you succeed at something difficult.",
+    "ipa": "/ə ˈsɛns əv əˈtʃivmənt/",
+    "collocations": [
+      "a sense of achievement",
+      "give sb a sense of achievement",
+      "a real sense of achievement",
+      "feel a sense of achievement"
+    ],
+    "examples": [
+      "Finishing a marathon gave her a huge sense of achievement.",
+      "Small daily wins create a sense of achievement."
+    ],
+    "cloze": "Completing the course gave me ____ that I hadn't felt in years.",
+    "clozeAnswer": "a sense of achievement",
+    "register": "neutral",
+    "commonMistake": "Not 'a feeling of achieve' — use the noun: 'a sense of achievement'.",
+    "tags": [
+      "success",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-049",
+    "category": "general",
+    "stage": 1,
+    "phrase": "under pressure",
+    "pos": "prepositional phrase",
+    "meaning": "In a situation where you feel stress because of demands or time.",
+    "ipa": "/ˈʌndɚ ˈprɛʃɚ/",
+    "collocations": [
+      "work well under pressure",
+      "be under pressure to do sth",
+      "put sb under pressure",
+      "under a lot of pressure"
+    ],
+    "examples": [
+      "I work well under pressure.",
+      "Teachers are under pressure to improve test scores."
+    ],
+    "cloze": "Doctors in the emergency room have to make decisions ____.",
+    "clozeAnswer": "under pressure",
+    "register": "neutral",
+    "commonMistake": "Not 'in pressure' — say 'under pressure'.",
+    "tags": [
+      "effort",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-050",
+    "category": "general",
+    "stage": 1,
+    "phrase": "work out",
+    "pos": "phrasal verb",
+    "meaning": "To develop in a good way or be successful in the end.",
+    "ipa": "/wɝk ˈaʊt/",
+    "collocations": [
+      "things worked out well",
+      "it didn't work out",
+      "work out for the best",
+      "hope it all works out"
+    ],
+    "examples": [
+      "The job didn't work out, so I went back to freelancing.",
+      "Don't worry; everything will work out in the end."
+    ],
+    "cloze": "Their partnership never really ____, and they split after a year.",
+    "clozeAnswer": "worked out",
+    "register": "neutral",
+    "commonMistake": "Not 'It worked out good' — use the adverb: 'It worked out well'.",
+    "tags": [
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-051",
+    "category": "general",
+    "stage": 1,
+    "phrase": "turn out",
+    "pos": "phrasal verb",
+    "meaning": "To happen in a particular way, or to be discovered to be true.",
+    "ipa": "/tɝn ˈaʊt/",
+    "collocations": [
+      "turn out well",
+      "turn out to be sth",
+      "it turned out that ...",
+      "as it turned out"
+    ],
+    "examples": [
+      "The new hire turned out to be the best developer on the team.",
+      "It turned out that the problem was a missing cable."
+    ],
+    "cloze": "The meeting I was dreading ____ to be quite useful.",
+    "clozeAnswer": "turned out",
+    "register": "neutral",
+    "commonMistake": "Not 'turned out being' — use 'turn out to be' or 'it turned out that'.",
+    "tags": [
+      "change",
+      "results"
+    ]
+  },
+  {
+    "id": "v-g-052",
+    "category": "general",
+    "stage": 1,
+    "phrase": "keep an open mind",
+    "pos": "verb phrase",
+    "meaning": "To be ready to consider new ideas before you decide.",
+    "ipa": "/kip ən ˈoʊpən ˈmaɪnd/",
+    "collocations": [
+      "keep an open mind about sth",
+      "try to keep an open mind",
+      "with an open mind",
+      "open-minded"
+    ],
+    "examples": [
+      "I'm keeping an open mind about the new strategy.",
+      "Go into the interview with an open mind."
+    ],
+    "cloze": "As a juror, you have to ____ until you hear all the evidence.",
+    "clozeAnswer": "keep an open mind",
+    "register": "neutral",
+    "commonMistake": "Not 'have open mind' — say 'keep an open mind' (with 'an').",
+    "tags": [
+      "attitudes",
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-053",
+    "category": "general",
+    "stage": 1,
+    "phrase": "jump to conclusions",
+    "pos": "verb phrase",
+    "meaning": "To decide something too quickly, before you know all the facts.",
+    "ipa": "/dʒʌmp tə kənˈkluʒənz/",
+    "collocations": [
+      "jump to conclusions about sb",
+      "don't jump to conclusions",
+      "be quick to jump to conclusions",
+      "jump to the wrong conclusion"
+    ],
+    "examples": [
+      "Let's not jump to conclusions before we see the full report.",
+      "People often jump to conclusions about others based on their accent."
+    ],
+    "cloze": "The manager ____ and blamed the wrong person.",
+    "clozeAnswer": "jumped to conclusions",
+    "register": "neutral",
+    "commonMistake": "Not 'jump into conclusions' — use 'jump to conclusions'.",
+    "tags": [
+      "thinking",
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-054",
+    "category": "general",
+    "stage": 1,
+    "phrase": "from my point of view",
+    "pos": "linking phrase",
+    "meaning": "Used to give your personal opinion.",
+    "ipa": "/frəm maɪ ˈpɔɪnt əv ˈvju/",
+    "collocations": [
+      "from my point of view",
+      "from a business point of view",
+      "see sth from sb's point of view",
+      "a different point of view"
+    ],
+    "examples": [
+      "From my point of view, the plan is too risky.",
+      "Try to see the problem from the customer's point of view."
+    ],
+    "cloze": "____, remote work has more advantages than disadvantages.",
+    "clozeAnswer": "From my point of view",
+    "register": "neutral",
+    "commonMistake": "Not 'according to my point of view' or 'in my point of view' — say 'from my point of view' or 'in my view'.",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-055",
+    "category": "general",
+    "stage": 1,
+    "phrase": "agree to disagree",
+    "pos": "verb phrase",
+    "meaning": "To accept that two people have different opinions and stop arguing.",
+    "ipa": "/əˈɡri tə ˌdɪsəˈɡri/",
+    "collocations": [
+      "agree to disagree on sth",
+      "let's agree to disagree",
+      "we'll have to agree to disagree"
+    ],
+    "examples": [
+      "We'll have to agree to disagree on this one.",
+      "After an hour of debate, they agreed to disagree."
+    ],
+    "cloze": "Neither of us will change our view, so let's just ____.",
+    "clozeAnswer": "agree to disagree",
+    "register": "neutral",
+    "commonMistake": "Not 'agree for disagreeing' — the fixed phrase is 'agree to disagree'.",
+    "tags": [
+      "disagreeing"
+    ]
+  },
+  {
+    "id": "v-g-056",
+    "category": "general",
+    "stage": 1,
+    "phrase": "couldn't agree more",
+    "pos": "fixed expression",
+    "meaning": "Used to say you agree completely.",
+    "ipa": "/ˈkʊdənt əˈɡri ˈmɔr/",
+    "collocations": [
+      "I couldn't agree more",
+      "couldn't agree more with you",
+      "I couldn't agree with you more"
+    ],
+    "examples": [
+      "\"We need more training.\" \"I couldn't agree more.\"",
+      "I couldn't agree more with your point about hiring."
+    ],
+    "cloze": "\"This meeting should have been an email.\" \"I ____.\"",
+    "clozeAnswer": "couldn't agree more",
+    "register": "neutral",
+    "commonMistake": "This means you agree completely. Don't confuse it with 'I can't agree' (= I disagree).",
+    "tags": [
+      "agreeing"
+    ]
+  },
+  {
+    "id": "v-g-057",
+    "category": "general",
+    "stage": 1,
+    "phrase": "see what you mean",
+    "pos": "verb phrase",
+    "meaning": "To understand someone's idea or point.",
+    "ipa": "/si ˈwʌt ju ˈmin/",
+    "collocations": [
+      "I see what you mean",
+      "I see what you mean, but ...",
+      "do you see what I mean?",
+      "know what you mean"
+    ],
+    "examples": [
+      "I see what you mean, but I still think we should wait.",
+      "Do you see what I mean about the color?"
+    ],
+    "cloze": "Okay, I ____ now that you've shown me the numbers.",
+    "clozeAnswer": "see what you mean",
+    "register": "neutral",
+    "commonMistake": "Not 'I see what do you mean' — no question word order: 'I see what you mean'.",
+    "tags": [
+      "agreeing",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-058",
+    "category": "general",
+    "stage": 1,
+    "phrase": "strongly disagree with",
+    "pos": "adverb + verb",
+    "meaning": "To have a completely different opinion from someone or something.",
+    "ipa": "/ˈstrɔŋli ˌdɪsəˈɡri wɪθ/",
+    "collocations": [
+      "strongly disagree with sb",
+      "strongly disagree with the idea that ...",
+      "strongly agree",
+      "completely disagree"
+    ],
+    "examples": [
+      "I strongly disagree with the decision to cut the training budget.",
+      "Many experts strongly disagree with this claim."
+    ],
+    "cloze": "I ____ the idea that young people are lazy.",
+    "clozeAnswer": "strongly disagree with",
+    "register": "neutral",
+    "commonMistake": "Not 'I am disagree' — 'disagree' is a verb: 'I strongly disagree with ...'.",
+    "tags": [
+      "disagreeing"
+    ]
+  },
+  {
+    "id": "v-g-059",
+    "category": "general",
+    "stage": 1,
+    "phrase": "have an argument with",
+    "pos": "verb phrase",
+    "meaning": "To have an angry discussion with someone because you disagree.",
+    "ipa": "/hæv ən ˈɑrɡjəmənt wɪθ/",
+    "collocations": [
+      "have an argument with sb about sth",
+      "get into an argument",
+      "a heated argument",
+      "win an argument"
+    ],
+    "examples": [
+      "I had an argument with my landlord about the repairs.",
+      "They got into a heated argument about politics."
+    ],
+    "cloze": "She ____ her brother about who should look after their parents.",
+    "clozeAnswer": "had an argument with",
+    "register": "neutral",
+    "commonMistake": "Not 'make an argument with sb' — that means present a case. For a fight in words, say 'have an argument with sb'.",
+    "tags": [
+      "disagreeing",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-060",
+    "category": "general",
+    "stage": 1,
+    "phrase": "get your point across",
+    "pos": "verb phrase",
+    "meaning": "To make other people understand your idea.",
+    "ipa": "/ɡɛt jɚ ˈpɔɪnt əˈkrɔs/",
+    "collocations": [
+      "get your point across",
+      "struggle to get my point across",
+      "get a message across",
+      "get your ideas across clearly"
+    ],
+    "examples": [
+      "Use simple examples to get your point across.",
+      "I struggled to get my point across in the meeting."
+    ],
+    "cloze": "A clear chart can help you ____ faster than a long paragraph.",
+    "clozeAnswer": "get your point across",
+    "register": "neutral",
+    "commonMistake": "Not 'pass my point' — say 'get my point across'.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-061",
+    "category": "general",
+    "stage": 1,
+    "phrase": "speak your mind",
+    "pos": "verb phrase",
+    "meaning": "To say honestly what you think, even if others may not like it.",
+    "ipa": "/spik jɚ ˈmaɪnd/",
+    "collocations": [
+      "speak your mind",
+      "not afraid to speak her mind",
+      "feel free to speak your mind",
+      "speak your mind openly"
+    ],
+    "examples": [
+      "She isn't afraid to speak her mind in meetings.",
+      "Our team culture encourages people to speak their minds."
+    ],
+    "cloze": "If you disagree with the plan, please ____.",
+    "clozeAnswer": "speak your mind",
+    "register": "neutral",
+    "commonMistake": "Not 'say your mind' — the idiom is 'speak your mind'.",
+    "tags": [
+      "communication",
+      "personality"
+    ]
+  },
+  {
+    "id": "v-g-062",
+    "category": "general",
+    "stage": 1,
+    "phrase": "to tell you the truth",
+    "pos": "linking phrase",
+    "meaning": "Used before you say something honest, often surprising.",
+    "ipa": "/tə ˈtɛl ju ðə ˈtruθ/",
+    "collocations": [
+      "to tell you the truth",
+      "to tell the truth",
+      "if I'm honest",
+      "truth be told"
+    ],
+    "examples": [
+      "To tell you the truth, I didn't enjoy the conference.",
+      "To tell you the truth, I'm not sure we're ready."
+    ],
+    "cloze": "____, I forgot about the deadline completely.",
+    "clozeAnswer": "To tell you the truth",
+    "register": "informal",
+    "commonMistake": "Not 'to say you the truth' — use 'tell': 'to tell you the truth'.",
+    "tags": [
+      "communication",
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-063",
+    "category": "general",
+    "stage": 1,
+    "phrase": "a matter of opinion",
+    "pos": "noun phrase",
+    "meaning": "Something people can disagree about because there is no fact to prove it.",
+    "ipa": "/ə ˈmætɚ əv əˈpɪnjən/",
+    "collocations": [
+      "it's a matter of opinion",
+      "a matter of taste",
+      "a matter of personal preference",
+      "purely a matter of opinion"
+    ],
+    "examples": [
+      "Whether the design is better is a matter of opinion.",
+      "Good music is largely a matter of opinion."
+    ],
+    "cloze": "Whether the film was too long is ____.",
+    "clozeAnswer": "a matter of opinion",
+    "register": "neutral",
+    "commonMistake": "Not 'a question of opinions' — say 'a matter of opinion' (singular).",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-064",
+    "category": "general",
+    "stage": 1,
+    "phrase": "make small talk",
+    "pos": "verb phrase",
+    "meaning": "To have a light, polite conversation about simple topics.",
+    "ipa": "/meɪk ˈsmɔl ˌtɔk/",
+    "collocations": [
+      "make small talk with sb",
+      "be good at small talk",
+      "a bit of small talk",
+      "avoid small talk"
+    ],
+    "examples": [
+      "I'm not great at making small talk with strangers.",
+      "We made small talk about the weather while waiting for the client."
+    ],
+    "cloze": "Before the meeting started, we ____ about our weekend plans.",
+    "clozeAnswer": "made small talk",
+    "register": "neutral",
+    "commonMistake": "Not 'do small talks' — 'small talk' is uncountable: 'make small talk'.",
+    "tags": [
+      "social life",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-065",
+    "category": "general",
+    "stage": 1,
+    "phrase": "get to know",
+    "pos": "verb phrase",
+    "meaning": "To learn more about someone or something over time.",
+    "ipa": "/ɡɛt tə ˈnoʊ/",
+    "collocations": [
+      "get to know sb better",
+      "get to know each other",
+      "get to know a city",
+      "a chance to get to know sb"
+    ],
+    "examples": [
+      "Team lunches help new hires get to know their colleagues.",
+      "It takes time to get to know a new city."
+    ],
+    "cloze": "I'd like to ____ you better before we start working together.",
+    "clozeAnswer": "get to know",
+    "register": "neutral",
+    "commonMistake": "For the process, don't say 'know sb better' — say 'get to know sb better'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-066",
+    "category": "general",
+    "stage": 1,
+    "phrase": "have a lot in common",
+    "pos": "verb phrase",
+    "meaning": "To share many interests, ideas or features with someone.",
+    "ipa": "/hæv ə ˈlɑt ɪn ˈkɑmən/",
+    "collocations": [
+      "have a lot in common with sb",
+      "have nothing in common",
+      "have little in common",
+      "have sth in common"
+    ],
+    "examples": [
+      "My new boss and I have a lot in common.",
+      "The two cities have little in common apart from their size."
+    ],
+    "cloze": "We ____, so the conversation was easy.",
+    "clozeAnswer": "had a lot in common",
+    "register": "neutral",
+    "commonMistake": "Not 'have many in common' — say 'have a lot/much in common'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-067",
+    "category": "general",
+    "stage": 1,
+    "phrase": "keep at it",
+    "pos": "phrasal verb",
+    "meaning": "To continue working hard at something difficult.",
+    "ipa": "/kip ˈæt ɪt/",
+    "collocations": [
+      "keep at it",
+      "just keep at it",
+      "if you keep at it, ...",
+      "stick at it"
+    ],
+    "examples": [
+      "Your writing is getting better, so keep at it.",
+      "Learning a language is slow, but if you keep at it, you'll see results."
+    ],
+    "cloze": "The first months of a business are hard, but you have to ____.",
+    "clozeAnswer": "keep at it",
+    "register": "informal",
+    "commonMistake": "Not 'keep on it' — say 'keep at it' (or 'stick with it').",
+    "tags": [
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-068",
+    "category": "general",
+    "stage": 1,
+    "phrase": "look on the bright side",
+    "pos": "idiom",
+    "meaning": "To see the good parts of a bad situation.",
+    "ipa": "/lʊk ɑn ðə ˈbraɪt ˌsaɪd/",
+    "collocations": [
+      "look on the bright side",
+      "on the bright side, ...",
+      "always look on the bright side",
+      "try to see the bright side"
+    ],
+    "examples": [
+      "Look on the bright side; at least we learned something.",
+      "On the bright side, the delay gives us more time to test."
+    ],
+    "cloze": "It's hard to ____ when your flight has been canceled twice.",
+    "clozeAnswer": "look on the bright side",
+    "register": "neutral",
+    "commonMistake": "Say 'look on the bright side' — 'on', not 'at', is the standard form.",
+    "tags": [
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-069",
+    "category": "general",
+    "stage": 1,
+    "phrase": "make a fuss about",
+    "pos": "verb phrase",
+    "meaning": "To show too much worry, anger or excitement about something.",
+    "ipa": "/meɪk ə ˈfʌs əˌbaʊt/",
+    "collocations": [
+      "make a fuss about nothing",
+      "make a big fuss over sth",
+      "without any fuss",
+      "kick up a fuss"
+    ],
+    "examples": [
+      "He made a big fuss about the late delivery.",
+      "She doesn't like people making a fuss over her birthday."
+    ],
+    "cloze": "It's only a small scratch, so don't ____ it.",
+    "clozeAnswer": "make a fuss about",
+    "register": "neutral",
+    "commonMistake": "Not 'do a fuss' — say 'make a fuss about/over sth'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-070",
+    "category": "general",
+    "stage": 1,
+    "phrase": "get sth under control",
+    "pos": "verb phrase",
+    "meaning": "To manage a difficult situation so it stops getting worse.",
+    "ipa": "/ɡɛt ˈsʌmθɪŋ ˈʌndɚ kənˈtroʊl/",
+    "collocations": [
+      "get the situation under control",
+      "bring sth under control",
+      "keep sth under control",
+      "get out of control"
+    ],
+    "examples": [
+      "Firefighters got the fire under control after six hours.",
+      "We need to get our spending under control."
+    ],
+    "cloze": "If we don't ____ soon, the costs will double.",
+    "clozeAnswer": "get this under control",
+    "register": "neutral",
+    "commonMistake": "Not 'take sth under control' — say 'get/bring sth under control'.",
+    "tags": [
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-071",
+    "category": "general",
+    "stage": 1,
+    "phrase": "a piece of cake",
+    "pos": "idiom",
+    "meaning": "Something that is very easy to do.",
+    "ipa": "/ə ˈpis əv ˈkeɪk/",
+    "collocations": [
+      "be a piece of cake",
+      "make it look like a piece of cake",
+      "the exam was a piece of cake"
+    ],
+    "examples": [
+      "After all that practice, the interview was a piece of cake.",
+      "Setting up the new laptop was a piece of cake."
+    ],
+    "cloze": "Don't worry about the test; it'll be ____.",
+    "clozeAnswer": "a piece of cake",
+    "register": "informal",
+    "commonMistake": "The idiom is fixed: 'a piece of cake', not 'a cake piece'.",
+    "tags": [
+      "success",
+      "idioms"
+    ]
+  },
+  {
+    "id": "v-g-072",
+    "category": "general",
+    "stage": 1,
+    "phrase": "call it a day",
+    "pos": "idiom",
+    "meaning": "To stop working, usually because you have done enough.",
+    "ipa": "/kɔl ɪt ə ˈdeɪ/",
+    "collocations": [
+      "let's call it a day",
+      "decide to call it a day",
+      "call it a night",
+      "call it quits"
+    ],
+    "examples": [
+      "We've done enough; let's call it a day.",
+      "After 30 years in teaching, she decided to call it a day."
+    ],
+    "cloze": "It's nearly eight, so I think we should ____.",
+    "clozeAnswer": "call it a day",
+    "register": "informal",
+    "commonMistake": "Not 'call the day' — the idiom is 'call it a day'.",
+    "tags": [
+      "work",
+      "idioms"
+    ]
+  },
+  {
+    "id": "v-g-073",
+    "category": "general",
+    "stage": 1,
+    "phrase": "at the end of the day",
+    "pos": "linking phrase",
+    "meaning": "When everything is considered; in the end.",
+    "ipa": "/ət ði ˈɛnd əv ðə ˈdeɪ/",
+    "collocations": [
+      "at the end of the day, what matters is ...",
+      "at the end of the day, it's your decision",
+      "at the end of the day, it comes down to ..."
+    ],
+    "examples": [
+      "At the end of the day, the client decides.",
+      "We can argue all we want, but at the end of the day, the numbers don't lie."
+    ],
+    "cloze": "Advice is useful, but ____, you have to choose your own career.",
+    "clozeAnswer": "at the end of the day",
+    "register": "informal",
+    "commonMistake": "Common in speech, but don't overuse it in formal essays — use 'ultimately' there.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-074",
+    "category": "general",
+    "stage": 1,
+    "phrase": "on second thought",
+    "pos": "linking phrase",
+    "meaning": "Used when you change your mind about something you just said.",
+    "ipa": "/ɑn ˈsɛkənd ˈθɔt/",
+    "collocations": [
+      "on second thought, let's ...",
+      "on second thought, maybe not",
+      "on reflection"
+    ],
+    "examples": [
+      "I'll have the steak. On second thought, I'll have the fish.",
+      "On second thought, let's postpone the call until Monday."
+    ],
+    "cloze": "Let's meet at noon. ____, ten would be better.",
+    "clozeAnswer": "On second thought",
+    "register": "informal",
+    "commonMistake": "American English uses 'on second thought' (singular); 'on second thoughts' is British.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-075",
+    "category": "general",
+    "stage": 1,
+    "phrase": "keep track of",
+    "pos": "verb phrase",
+    "meaning": "To keep yourself informed about something that changes.",
+    "ipa": "/kip ˈtræk əv/",
+    "collocations": [
+      "keep track of expenses",
+      "keep track of time",
+      "lose track of sth",
+      "hard to keep track of"
+    ],
+    "examples": [
+      "I use an app to keep track of my tasks.",
+      "It's hard to keep track of all the changes in the document."
+    ],
+    "cloze": "Use a spreadsheet to ____ which clients have paid.",
+    "clozeAnswer": "keep track of",
+    "register": "neutral",
+    "commonMistake": "Not 'keep the track of' — no article: 'keep track of sth'.",
+    "tags": [
+      "time",
+      "progress"
+    ]
+  },
+  {
+    "id": "v-g-076",
+    "category": "general",
+    "stage": 1,
+    "phrase": "not the end of the world",
+    "pos": "idiom",
+    "meaning": "Not as serious or bad as it seems.",
+    "ipa": "/ˈnɑt ði ˈɛnd əv ðə ˈwɝld/",
+    "collocations": [
+      "it's not the end of the world",
+      "it won't be the end of the world if ...",
+      "hardly the end of the world"
+    ],
+    "examples": [
+      "Failing one exam is not the end of the world.",
+      "If we miss this deadline, it won't be the end of the world."
+    ],
+    "cloze": "Losing one client hurts, but it's ____.",
+    "clozeAnswer": "not the end of the world",
+    "register": "informal",
+    "commonMistake": "Keep both articles: 'not the end of the world', not 'end of world'.",
+    "tags": [
+      "attitudes",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-077",
+    "category": "general",
+    "stage": 1,
+    "phrase": "take responsibility for",
+    "pos": "verb phrase",
+    "meaning": "To accept that something is your job or your fault.",
+    "ipa": "/teɪk rɪˌspɑnsəˈbɪləti fɔr/",
+    "collocations": [
+      "take full responsibility for sth",
+      "take responsibility for your actions",
+      "refuse to take responsibility",
+      "accept responsibility for sth"
+    ],
+    "examples": [
+      "The manager took full responsibility for the mistake.",
+      "Children need to learn to take responsibility for their actions."
+    ],
+    "cloze": "A good leader will ____ the team's failures, not just its successes.",
+    "clozeAnswer": "take responsibility for",
+    "register": "neutral",
+    "commonMistake": "Not 'take responsibility of' — use 'for': 'take responsibility for sth'.",
+    "tags": [
+      "responsibility",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-078",
+    "category": "general",
+    "stage": 1,
+    "phrase": "trust your gut",
+    "pos": "idiom",
+    "meaning": "To follow your feelings when you make a decision.",
+    "ipa": "/trʌst jɚ ˈɡʌt/",
+    "collocations": [
+      "trust your gut",
+      "go with your gut",
+      "a gut feeling",
+      "trust your instincts"
+    ],
+    "examples": [
+      "When choosing between two good candidates, I sometimes trust my gut.",
+      "Trust your gut if a deal feels wrong."
+    ],
+    "cloze": "The data was unclear, so in the end she decided to ____.",
+    "clozeAnswer": "trust her gut",
+    "register": "informal",
+    "commonMistake": "Not 'trust your belly' — the informal word is 'gut': 'trust your gut' or 'go with your gut'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-079",
+    "category": "general",
+    "stage": 1,
+    "phrase": "cope with",
+    "pos": "verb + preposition",
+    "meaning": "To deal successfully with something difficult.",
+    "ipa": "/koʊp wɪθ/",
+    "collocations": [
+      "cope with stress",
+      "cope with pressure",
+      "learn to cope with change",
+      "struggle to cope with sth"
+    ],
+    "examples": [
+      "Exercise helps me cope with stress.",
+      "Many small businesses struggled to cope with rising costs."
+    ],
+    "cloze": "New parents have to ____ very little sleep.",
+    "clozeAnswer": "cope with",
+    "register": "neutral",
+    "commonMistake": "Not 'cope sth' or 'cope up with' — say 'cope with sth'.",
+    "tags": [
+      "emotions",
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-080",
+    "category": "general",
+    "stage": 1,
+    "phrase": "make an excuse",
+    "pos": "verb + noun",
+    "meaning": "To give a reason, often not true, for why you did or didn't do something.",
+    "ipa": "/meɪk ən ɪkˈskjus/",
+    "collocations": [
+      "make an excuse for sth",
+      "make excuses",
+      "a good excuse for doing sth",
+      "there's no excuse for sth"
+    ],
+    "examples": [
+      "He always makes an excuse when it's his turn to present.",
+      "Stop making excuses and start the work."
+    ],
+    "cloze": "She ____ about a family emergency so she could leave early.",
+    "clozeAnswer": "made an excuse",
+    "register": "neutral",
+    "commonMistake": "Not 'do an excuse' or 'say an excuse' — use 'make an excuse'. The noun ends in /s/; the verb 'excuse' ends in /z/.",
+    "tags": [
+      "responsibility"
+    ]
+  },
+  {
+    "id": "v-g-081",
+    "category": "general",
+    "stage": 2,
+    "phrase": "stand your ground",
+    "pos": "idiom",
+    "meaning": "To refuse to change your position when people pressure you.",
+    "ipa": "/stænd jɚ ˈɡraʊnd/",
+    "collocations": [
+      "stand your ground on sth",
+      "stand your ground against sb",
+      "stand firm",
+      "refuse to back down"
+    ],
+    "examples": [
+      "She stood her ground when the client demanded a lower price.",
+      "It's hard to stand your ground in a room full of senior people."
+    ],
+    "cloze": "If you know you're right, ____ and explain your reasons calmly.",
+    "clozeAnswer": "stand your ground",
+    "register": "neutral",
+    "commonMistake": "Not 'stand on your ground' — say 'stand your ground' (no preposition).",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-082",
+    "category": "general",
+    "stage": 2,
+    "phrase": "beg to differ",
+    "pos": "fixed expression",
+    "meaning": "A polite, sometimes ironic, way to say you disagree.",
+    "ipa": "/bɛɡ tə ˈdɪfɚ/",
+    "collocations": [
+      "I beg to differ",
+      "I'd beg to differ on that",
+      "I must beg to differ"
+    ],
+    "examples": [
+      "You say the plan is cheap, but I beg to differ.",
+      "Some economists beg to differ with this forecast."
+    ],
+    "cloze": "\"Nobody reads long emails.\" \"I ____; I read every one.\"",
+    "clozeAnswer": "beg to differ",
+    "register": "formal",
+    "commonMistake": "Not 'I beg to disagree' — the verb is 'differ'.",
+    "tags": [
+      "disagreeing"
+    ]
+  },
+  {
+    "id": "v-g-083",
+    "category": "general",
+    "stage": 2,
+    "phrase": "play devil's advocate",
+    "pos": "idiom",
+    "meaning": "To argue against an idea, even if you agree with it, to test it.",
+    "ipa": "/pleɪ ˈdɛvəlz ˈædvəkət/",
+    "collocations": [
+      "play devil's advocate",
+      "just to play devil's advocate",
+      "let me play devil's advocate for a moment"
+    ],
+    "examples": [
+      "Let me play devil's advocate: what if customers don't want this feature?",
+      "I don't really believe it; I'm just playing devil's advocate."
+    ],
+    "cloze": "In every planning meeting, someone should ____ to test the idea.",
+    "clozeAnswer": "play devil's advocate",
+    "register": "neutral",
+    "commonMistake": "Not 'play the devil advocate' — say 'play devil's advocate' (possessive, no article).",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-084",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a sweeping generalization",
+    "pos": "adjective + noun",
+    "meaning": "A statement that is too general and ignores many exceptions.",
+    "ipa": "/ə ˈswipɪŋ ˌdʒɛnɚəlɪˈzeɪʃən/",
+    "collocations": [
+      "make a sweeping generalization about sth",
+      "avoid sweeping generalizations",
+      "a sweeping statement",
+      "a broad generalization"
+    ],
+    "examples": [
+      "Saying all teenagers are addicted to phones is a sweeping generalization.",
+      "Good essays avoid sweeping generalizations about entire nations."
+    ],
+    "cloze": "Calling every politician dishonest is ____.",
+    "clozeAnswer": "a sweeping generalization",
+    "register": "neutral",
+    "commonMistake": "Not 'do a generalization' — say 'make a sweeping generalization'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-085",
+    "category": "general",
+    "stage": 2,
+    "phrase": "cut sb some slack",
+    "pos": "idiom",
+    "meaning": "To be less strict or critical with someone because of their situation.",
+    "ipa": "/kʌt ˈsʌmbədi səm ˈslæk/",
+    "collocations": [
+      "cut sb some slack",
+      "cut me some slack",
+      "cut yourself some slack"
+    ],
+    "examples": [
+      "Cut him some slack; it's only his second week.",
+      "I made a few mistakes, so I'm trying to cut myself some slack."
+    ],
+    "cloze": "She's been working nights to cover for us, so let's ____.",
+    "clozeAnswer": "cut her some slack",
+    "register": "informal",
+    "commonMistake": "Not 'give sb some slack' in this idiom — the verb is 'cut': 'cut sb some slack'.",
+    "tags": [
+      "relationships",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-086",
+    "category": "general",
+    "stage": 2,
+    "phrase": "hit the nail on the head",
+    "pos": "idiom",
+    "meaning": "To describe a situation or problem exactly right.",
+    "ipa": "/hɪt ðə ˈneɪl ɑn ðə ˈhɛd/",
+    "collocations": [
+      "you've hit the nail on the head",
+      "really hit the nail on the head",
+      "hit the nail on the head with that comment"
+    ],
+    "examples": [
+      "You hit the nail on the head: the real problem is communication.",
+      "Her report hit the nail on the head about our weak marketing."
+    ],
+    "cloze": "When he said the price was the issue, he ____.",
+    "clozeAnswer": "hit the nail on the head",
+    "register": "informal",
+    "commonMistake": "The order is fixed: 'hit the nail on the head', not 'hit the head of the nail'.",
+    "tags": [
+      "agreeing"
+    ]
+  },
+  {
+    "id": "v-g-087",
+    "category": "general",
+    "stage": 2,
+    "phrase": "miss the point",
+    "pos": "verb phrase",
+    "meaning": "To not understand the most important part of something.",
+    "ipa": "/mɪs ðə ˈpɔɪnt/",
+    "collocations": [
+      "completely miss the point",
+      "you're missing the point",
+      "miss the point of sth",
+      "rather miss the point"
+    ],
+    "examples": [
+      "You're missing the point; it's not about money, it's about trust.",
+      "Critics who focus on the cost miss the point of the program."
+    ],
+    "cloze": "Banning phones ____; the real issue is that students are bored.",
+    "clozeAnswer": "misses the point",
+    "register": "neutral",
+    "commonMistake": "Not 'lose the point' — say 'miss the point'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-088",
+    "category": "general",
+    "stage": 2,
+    "phrase": "beside the point",
+    "pos": "prepositional phrase",
+    "meaning": "Not important or not connected to the main subject.",
+    "ipa": "/bɪˈsaɪd ðə ˈpɔɪnt/",
+    "collocations": [
+      "that's beside the point",
+      "largely beside the point",
+      "rather beside the point",
+      "the point is ..."
+    ],
+    "examples": [
+      "Whether he meant it or not is beside the point; the client is upset.",
+      "The cost is beside the point if the system doesn't work."
+    ],
+    "cloze": "Who started the argument is ____; we need to fix it.",
+    "clozeAnswer": "beside the point",
+    "register": "neutral",
+    "commonMistake": "Not 'besides the point' — the word is 'beside' (no s).",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-089",
+    "category": "general",
+    "stage": 2,
+    "phrase": "off the top of my head",
+    "pos": "idiom",
+    "meaning": "Without checking or thinking carefully; from memory.",
+    "ipa": "/ɔf ðə ˈtɑp əv maɪ ˈhɛd/",
+    "collocations": [
+      "off the top of my head",
+      "I can't remember off the top of my head",
+      "a figure off the top of my head"
+    ],
+    "examples": [
+      "Off the top of my head, I'd say about 200 people came.",
+      "I don't know the exact number off the top of my head."
+    ],
+    "cloze": "I can't give you the price ____, but I'll check and email you.",
+    "clozeAnswer": "off the top of my head",
+    "register": "informal",
+    "commonMistake": "Not 'from the top of my head' — say 'off the top of my head'.",
+    "tags": [
+      "thinking",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-090",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a fair point",
+    "pos": "adjective + noun",
+    "meaning": "A reasonable comment that you accept is partly true.",
+    "ipa": "/ə ˈfɛr ˈpɔɪnt/",
+    "collocations": [
+      "that's a fair point",
+      "make a fair point",
+      "raise a fair point",
+      "a fair point, but ..."
+    ],
+    "examples": [
+      "That's a fair point; we haven't tested it on mobile.",
+      "She made a fair point about the hidden costs."
+    ],
+    "cloze": "\"We haven't asked users what they want.\" \"That's ____.\"",
+    "clozeAnswer": "a fair point",
+    "register": "neutral",
+    "commonMistake": "Not 'a right point' — say 'a fair point' or 'a good point'.",
+    "tags": [
+      "agreeing"
+    ]
+  },
+  {
+    "id": "v-g-091",
+    "category": "general",
+    "stage": 2,
+    "phrase": "take sth with a grain of salt",
+    "pos": "idiom",
+    "meaning": "To not completely believe something because it may not be true.",
+    "ipa": "/teɪk ˈsʌmθɪŋ wɪð ə ˈɡreɪn əv ˈsɔlt/",
+    "collocations": [
+      "take it with a grain of salt",
+      "take online reviews with a grain of salt",
+      "should be taken with a grain of salt"
+    ],
+    "examples": [
+      "Take those sales figures with a grain of salt; they're only estimates.",
+      "I take celebrity health advice with a grain of salt."
+    ],
+    "cloze": "Claims in advertisements should always be ____.",
+    "clozeAnswer": "taken with a grain of salt",
+    "register": "neutral",
+    "commonMistake": "American English says 'with a grain of salt'; British English says 'with a pinch of salt'.",
+    "tags": [
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-092",
+    "category": "general",
+    "stage": 2,
+    "phrase": "give sb the benefit of the doubt",
+    "pos": "idiom",
+    "meaning": "To believe someone is honest or right even though you are not sure.",
+    "ipa": "/ɡɪv ˈsʌmbədi ðə ˈbɛnəfɪt əv ðə ˈdaʊt/",
+    "collocations": [
+      "give sb the benefit of the doubt",
+      "be willing to give him the benefit of the doubt",
+      "deserve the benefit of the doubt"
+    ],
+    "examples": [
+      "He's late again, but I'll give him the benefit of the doubt.",
+      "The judge gave the young driver the benefit of the doubt."
+    ],
+    "cloze": "She has never lied before, so let's ____.",
+    "clozeAnswer": "give her the benefit of the doubt",
+    "register": "neutral",
+    "commonMistake": "Keep both articles: 'the benefit of the doubt', not 'benefit of doubt'.",
+    "tags": [
+      "relationships",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-093",
+    "category": "general",
+    "stage": 2,
+    "phrase": "have second thoughts",
+    "pos": "verb phrase",
+    "meaning": "To start to doubt a decision you have made.",
+    "ipa": "/hæv ˈsɛkənd ˈθɔts/",
+    "collocations": [
+      "have second thoughts about sth",
+      "start to have second thoughts",
+      "have no second thoughts",
+      "without a second thought"
+    ],
+    "examples": [
+      "I'm having second thoughts about the job offer.",
+      "Some investors had second thoughts after the scandal."
+    ],
+    "cloze": "After signing the lease, he began to ____ about living so far from work.",
+    "clozeAnswer": "have second thoughts",
+    "register": "neutral",
+    "commonMistake": "Use the plural: 'have second thoughts about sth', not 'have a second thought'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-094",
+    "category": "general",
+    "stage": 2,
+    "phrase": "sit on the fence",
+    "pos": "idiom",
+    "meaning": "To avoid choosing a side in an argument or decision.",
+    "ipa": "/sɪt ɑn ðə ˈfɛns/",
+    "collocations": [
+      "sit on the fence about sth",
+      "stop sitting on the fence",
+      "can't sit on the fence forever",
+      "a fence-sitter"
+    ],
+    "examples": [
+      "You can't sit on the fence forever; you have to choose a side.",
+      "Many politicians sat on the fence during the debate."
+    ],
+    "cloze": "In an opinion essay, don't ____; state your view clearly.",
+    "clozeAnswer": "sit on the fence",
+    "register": "informal",
+    "commonMistake": "Not 'stay in the fence' — say 'sit on the fence'.",
+    "tags": [
+      "opinion",
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-095",
+    "category": "general",
+    "stage": 2,
+    "phrase": "keep a low profile",
+    "pos": "idiom",
+    "meaning": "To avoid attracting attention to yourself.",
+    "ipa": "/kip ə ˈloʊ ˈproʊfaɪl/",
+    "collocations": [
+      "keep a low profile for a while",
+      "maintain a low profile",
+      "try to keep a low profile",
+      "raise your profile"
+    ],
+    "examples": [
+      "After the mistake, he kept a low profile for a few weeks.",
+      "Some CEOs prefer to keep a low profile in the media."
+    ],
+    "cloze": "During the reorganization, many staff tried to ____ and avoid attention.",
+    "clozeAnswer": "keep a low profile",
+    "register": "neutral",
+    "commonMistake": "Not 'keep a low face' — use 'keep a low profile'.",
+    "tags": [
+      "personality",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-096",
+    "category": "general",
+    "stage": 2,
+    "phrase": "get cold feet",
+    "pos": "idiom",
+    "meaning": "To suddenly feel too nervous to do something you planned.",
+    "ipa": "/ɡɛt ˈkoʊld ˈfit/",
+    "collocations": [
+      "get cold feet about sth",
+      "get cold feet at the last minute",
+      "investors got cold feet"
+    ],
+    "examples": [
+      "The buyer got cold feet and pulled out of the deal.",
+      "Many people get cold feet before a big change."
+    ],
+    "cloze": "Our main investor ____ the day before signing.",
+    "clozeAnswer": "got cold feet",
+    "register": "informal",
+    "commonMistake": "Not 'have cold foot' — use the plural: 'get cold feet'.",
+    "tags": [
+      "decisions",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-097",
+    "category": "general",
+    "stage": 2,
+    "phrase": "hold a grudge",
+    "pos": "verb phrase",
+    "meaning": "To stay angry with someone for a long time because of something they did.",
+    "ipa": "/hoʊld ə ˈɡrʌdʒ/",
+    "collocations": [
+      "hold a grudge against sb",
+      "bear a grudge",
+      "not one to hold a grudge",
+      "hold grudges"
+    ],
+    "examples": [
+      "She doesn't hold a grudge, even after a bad argument.",
+      "He held a grudge against his old boss for years."
+    ],
+    "cloze": "Life is too short to ____ against people who hurt you years ago.",
+    "clozeAnswer": "hold a grudge",
+    "register": "neutral",
+    "commonMistake": "Not 'have a grudge to sb' — use 'hold/bear a grudge against sb'.",
+    "tags": [
+      "relationships",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-098",
+    "category": "general",
+    "stage": 2,
+    "phrase": "hit it off",
+    "pos": "idiom",
+    "meaning": "To like each other and become friendly very quickly.",
+    "ipa": "/hɪt ɪt ˈɔf/",
+    "collocations": [
+      "hit it off with sb",
+      "hit it off right away",
+      "really hit it off",
+      "hit it off immediately"
+    ],
+    "examples": [
+      "We hit it off right away and became good friends.",
+      "The two founders hit it off at a conference."
+    ],
+    "cloze": "I was nervous about meeting her family, but we ____ immediately.",
+    "clozeAnswer": "hit it off",
+    "register": "informal",
+    "commonMistake": "Don't leave out 'it': 'we hit it off', not 'we hit off'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-099",
+    "category": "general",
+    "stage": 2,
+    "phrase": "clear the air",
+    "pos": "idiom",
+    "meaning": "To talk openly about a problem to end bad feelings.",
+    "ipa": "/klɪr ði ˈɛr/",
+    "collocations": [
+      "clear the air with sb",
+      "a meeting to clear the air",
+      "help clear the air",
+      "time to clear the air"
+    ],
+    "examples": [
+      "We had a long talk to clear the air after the argument.",
+      "The manager called a meeting to clear the air between the two teams."
+    ],
+    "cloze": "An honest conversation might ____ before things get worse.",
+    "clozeAnswer": "clear the air",
+    "register": "neutral",
+    "commonMistake": "Not 'clean the air' — the idiom is 'clear the air'.",
+    "tags": [
+      "relationships",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-100",
+    "category": "general",
+    "stage": 2,
+    "phrase": "bury the hatchet",
+    "pos": "idiom",
+    "meaning": "To stop arguing and become friendly again.",
+    "ipa": "/ˈbɛri ðə ˈhætʃɪt/",
+    "collocations": [
+      "bury the hatchet with sb",
+      "finally bury the hatchet",
+      "time to bury the hatchet",
+      "agree to bury the hatchet"
+    ],
+    "examples": [
+      "After years of rivalry, the two companies buried the hatchet.",
+      "It's time we buried the hatchet and moved on."
+    ],
+    "cloze": "The brothers ____ at their father's birthday party.",
+    "clozeAnswer": "buried the hatchet",
+    "register": "informal",
+    "commonMistake": "'Bury' sounds like 'berry' /ˈbɛri/. Not 'bury the ax' — the idiom uses 'hatchet'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-101",
+    "category": "general",
+    "stage": 2,
+    "phrase": "on good terms with",
+    "pos": "prepositional phrase",
+    "meaning": "Having a friendly relationship with someone.",
+    "ipa": "/ɑn ˈɡʊd ˈtɝmz wɪθ/",
+    "collocations": [
+      "be on good terms with sb",
+      "stay on good terms",
+      "leave on good terms",
+      "be on bad terms with sb"
+    ],
+    "examples": [
+      "I left the company on good terms with my manager.",
+      "Are you still on good terms with your former business partner?"
+    ],
+    "cloze": "It's smart to stay ____ former colleagues.",
+    "clozeAnswer": "on good terms with",
+    "register": "neutral",
+    "commonMistake": "Not 'in good terms with' — use 'on good terms with sb'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-102",
+    "category": "general",
+    "stage": 2,
+    "phrase": "strike up a conversation",
+    "pos": "verb phrase",
+    "meaning": "To start talking to someone you don't know.",
+    "ipa": "/straɪk ˌʌp ə ˌkɑnvɚˈseɪʃən/",
+    "collocations": [
+      "strike up a conversation with sb",
+      "strike up a friendship",
+      "strike up a relationship"
+    ],
+    "examples": [
+      "I struck up a conversation with the person next to me on the plane.",
+      "It's not easy to strike up a conversation at networking events."
+    ],
+    "cloze": "She ____ with a stranger at the conference and got a job offer.",
+    "clozeAnswer": "struck up a conversation",
+    "register": "neutral",
+    "commonMistake": "The past tense is 'struck', not 'striked': 'I struck up a conversation'.",
+    "tags": [
+      "social life",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-103",
+    "category": "general",
+    "stage": 2,
+    "phrase": "drift apart",
+    "pos": "phrasal verb",
+    "meaning": "To slowly become less close to someone.",
+    "ipa": "/drɪft əˈpɑrt/",
+    "collocations": [
+      "slowly drift apart",
+      "drift apart over the years",
+      "friends drift apart",
+      "drift away from sb"
+    ],
+    "examples": [
+      "We were close in college but drifted apart after graduation.",
+      "Couples sometimes drift apart when they stop talking."
+    ],
+    "cloze": "Without regular contact, even close friends can ____.",
+    "clozeAnswer": "drift apart",
+    "register": "neutral",
+    "commonMistake": "Not 'drift away each other' — say 'drift apart' (no object).",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-104",
+    "category": "general",
+    "stage": 2,
+    "phrase": "go out of your way to",
+    "pos": "verb phrase",
+    "meaning": "To make a special effort to do something.",
+    "ipa": "/ɡoʊ ˈaʊt əv jɚ ˈweɪ tu/",
+    "collocations": [
+      "go out of your way to help",
+      "go out of his way to avoid sb",
+      "really go out of their way"
+    ],
+    "examples": [
+      "The hotel staff went out of their way to make us comfortable.",
+      "He goes out of his way to avoid conflict."
+    ],
+    "cloze": "Our neighbors ____ help us when we moved in.",
+    "clozeAnswer": "went out of their way to",
+    "register": "neutral",
+    "commonMistake": "Use a possessive: 'go out of my/your/her way to do sth', not 'out of the way'.",
+    "tags": [
+      "relationships",
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-105",
+    "category": "general",
+    "stage": 2,
+    "phrase": "put yourself in sb's shoes",
+    "pos": "idiom",
+    "meaning": "To imagine how another person feels in their situation.",
+    "ipa": "/pʊt jɚˈsɛlf ɪn ˈsʌmbədiz ˈʃuz/",
+    "collocations": [
+      "put yourself in their shoes",
+      "put yourself in the customer's shoes",
+      "if I were in your shoes"
+    ],
+    "examples": [
+      "Put yourself in the customer's shoes: would you wait two weeks for a reply?",
+      "Before you criticize him, try to put yourself in his shoes."
+    ],
+    "cloze": "Good designers ____ before they make decisions.",
+    "clozeAnswer": "put themselves in the user's shoes",
+    "register": "neutral",
+    "commonMistake": "Use the plural 'shoes': 'put yourself in her shoes', not 'her shoe'.",
+    "tags": [
+      "empathy",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-106",
+    "category": "general",
+    "stage": 2,
+    "phrase": "read between the lines",
+    "pos": "idiom",
+    "meaning": "To understand a meaning that is not said directly.",
+    "ipa": "/rid bɪˌtwin ðə ˈlaɪnz/",
+    "collocations": [
+      "read between the lines",
+      "learn to read between the lines",
+      "if you read between the lines, ..."
+    ],
+    "examples": [
+      "If you read between the lines, the email is really a complaint.",
+      "Reading between the lines, I think they're about to cut jobs."
+    ],
+    "cloze": "The report sounds positive, but if you ____, the company is in trouble.",
+    "clozeAnswer": "read between the lines",
+    "register": "neutral",
+    "commonMistake": "Not 'read among the lines' — say 'read between the lines'.",
+    "tags": [
+      "communication",
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-107",
+    "category": "general",
+    "stage": 2,
+    "phrase": "at a loss for words",
+    "pos": "idiom",
+    "meaning": "So surprised or emotional that you can't speak.",
+    "ipa": "/ət ə ˈlɔs fɚ ˈwɝdz/",
+    "collocations": [
+      "be at a loss for words",
+      "leave sb at a loss for words",
+      "rarely at a loss for words",
+      "at a loss to explain sth"
+    ],
+    "examples": [
+      "When they announced my name, I was at a loss for words.",
+      "The news left the whole team at a loss for words."
+    ],
+    "cloze": "He's usually so talkative, but this time he was ____.",
+    "clozeAnswer": "at a loss for words",
+    "register": "neutral",
+    "commonMistake": "Not 'in a loss of words' — say 'at a loss for words' (American English).",
+    "tags": [
+      "emotions",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-108",
+    "category": "general",
+    "stage": 2,
+    "phrase": "down-to-earth",
+    "pos": "compound adjective",
+    "meaning": "Practical, friendly and not trying to seem important.",
+    "ipa": "/ˌdaʊn tu ˈɝθ/",
+    "collocations": [
+      "a down-to-earth person",
+      "down-to-earth advice",
+      "refreshingly down-to-earth",
+      "a down-to-earth approach"
+    ],
+    "examples": [
+      "Despite her success, she's very down-to-earth.",
+      "I liked his down-to-earth advice about starting a business."
+    ],
+    "cloze": "Our CEO is surprisingly ____ and eats lunch with everyone.",
+    "clozeAnswer": "down-to-earth",
+    "register": "neutral",
+    "commonMistake": "Not 'down to the earth' — no article: 'down-to-earth' (with hyphens before a noun).",
+    "tags": [
+      "personality"
+    ]
+  },
+  {
+    "id": "v-g-109",
+    "category": "general",
+    "stage": 2,
+    "phrase": "set in your ways",
+    "pos": "idiom",
+    "meaning": "Not willing to change your habits or opinions.",
+    "ipa": "/ˈsɛt ɪn jɚ ˈweɪz/",
+    "collocations": [
+      "be set in your ways",
+      "become set in his ways",
+      "too set in their ways to change"
+    ],
+    "examples": [
+      "My father is very set in his ways and won't use online banking.",
+      "Older managers can be set in their ways."
+    ],
+    "cloze": "As people get older, some become ____ and resist new ideas.",
+    "clozeAnswer": "set in their ways",
+    "register": "neutral",
+    "commonMistake": "Use the plural 'ways' with a possessive: 'set in her ways', not 'set in the way'.",
+    "tags": [
+      "personality",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-110",
+    "category": "general",
+    "stage": 2,
+    "phrase": "have a short fuse",
+    "pos": "idiom",
+    "meaning": "To get angry very quickly and easily.",
+    "ipa": "/hæv ə ˈʃɔrt ˈfjuz/",
+    "collocations": [
+      "have a short fuse",
+      "be known for his short fuse",
+      "be on a short fuse today"
+    ],
+    "examples": [
+      "Our old manager had a short fuse and shouted a lot.",
+      "I have a short fuse when I'm tired."
+    ],
+    "cloze": "Be careful what you say to him; he ____.",
+    "clozeAnswer": "has a short fuse",
+    "register": "informal",
+    "commonMistake": "Not 'have a short temper fuse' — say 'have a short fuse' or 'be short-tempered'.",
+    "tags": [
+      "personality",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-111",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a people person",
+    "pos": "noun phrase",
+    "meaning": "Someone who enjoys being with and working with other people.",
+    "ipa": "/ə ˈpipəl ˌpɝsən/",
+    "collocations": [
+      "be a people person",
+      "a real people person",
+      "not much of a people person"
+    ],
+    "examples": [
+      "She's a people person, so sales is perfect for her.",
+      "I'm not much of a people person; I prefer working with data."
+    ],
+    "cloze": "The role requires ____ who enjoys talking to customers all day.",
+    "clozeAnswer": "a people person",
+    "register": "informal",
+    "commonMistake": "Not 'a person of people' or 'a people's person' — say 'a people person'.",
+    "tags": [
+      "personality"
+    ]
+  },
+  {
+    "id": "v-g-112",
+    "category": "general",
+    "stage": 2,
+    "phrase": "put things into perspective",
+    "pos": "verb phrase",
+    "meaning": "To help you see how important or unimportant something really is.",
+    "ipa": "/pʊt ˈθɪŋz ˌɪntu pɚˈspɛktɪv/",
+    "collocations": [
+      "put things into perspective",
+      "put sth in perspective",
+      "keep sth in perspective",
+      "a sense of perspective"
+    ],
+    "examples": [
+      "Talking to patients puts my own problems into perspective.",
+      "The figures put the cost of the project into perspective."
+    ],
+    "cloze": "A serious illness in the family really ____.",
+    "clozeAnswer": "puts things into perspective",
+    "register": "neutral",
+    "commonMistake": "Not 'put things in perspectives' — 'perspective' is singular here.",
+    "tags": [
+      "thinking",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-113",
+    "category": "general",
+    "stage": 2,
+    "phrase": "in hindsight",
+    "pos": "adverbial phrase",
+    "meaning": "Thinking about a past event now that you know what happened.",
+    "ipa": "/ɪn ˈhaɪndˌsaɪt/",
+    "collocations": [
+      "in hindsight, ...",
+      "with hindsight",
+      "with the benefit of hindsight",
+      "hindsight is 20/20"
+    ],
+    "examples": [
+      "In hindsight, we should have hired more people earlier.",
+      "With the benefit of hindsight, the decision looks obvious."
+    ],
+    "cloze": "____, I wish I had studied abroad when I had the chance.",
+    "clozeAnswer": "In hindsight",
+    "register": "neutral",
+    "commonMistake": "Not 'in the hindsight' — no article: 'in hindsight' or 'with hindsight'.",
+    "tags": [
+      "time",
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-114",
+    "category": "general",
+    "stage": 2,
+    "phrase": "for the time being",
+    "pos": "adverbial phrase",
+    "meaning": "For now, but probably not for a long time.",
+    "ipa": "/fɚ ðə ˈtaɪm ˌbiɪŋ/",
+    "collocations": [
+      "for the time being",
+      "stay here for the time being",
+      "for now",
+      "for the moment"
+    ],
+    "examples": [
+      "For the time being, we'll keep using the old system.",
+      "She's working from home for the time being."
+    ],
+    "cloze": "The office is closed ____ while the repairs are done.",
+    "clozeAnswer": "for the time being",
+    "register": "neutral",
+    "commonMistake": "Not 'for the moment being' — say 'for the time being' or 'for the moment'.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-115",
+    "category": "general",
+    "stage": 2,
+    "phrase": "only a matter of time",
+    "pos": "noun phrase",
+    "meaning": "Used to say that something will certainly happen soon.",
+    "ipa": "/ˈoʊnli ə ˈmætɚ əv ˈtaɪm/",
+    "collocations": [
+      "it's only a matter of time before ...",
+      "just a matter of time",
+      "a matter of weeks"
+    ],
+    "examples": [
+      "It's only a matter of time before AI changes this industry.",
+      "With his talent, success was only a matter of time."
+    ],
+    "cloze": "If the bridge isn't repaired, it's ____ before there's an accident.",
+    "clozeAnswer": "only a matter of time",
+    "register": "neutral",
+    "commonMistake": "It is usually followed by 'before': 'only a matter of time before it happens'.",
+    "tags": [
+      "time",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-116",
+    "category": "general",
+    "stage": 2,
+    "phrase": "make headway",
+    "pos": "verb + noun",
+    "meaning": "To make progress, especially when it is difficult.",
+    "ipa": "/meɪk ˈhɛdˌweɪ/",
+    "collocations": [
+      "make headway with/on sth",
+      "make little headway",
+      "make significant headway",
+      "make some headway"
+    ],
+    "examples": [
+      "We're finally making headway on the backlog.",
+      "Negotiators made little headway in the first round."
+    ],
+    "cloze": "After years of tests, scientists have ____ in understanding the disease.",
+    "clozeAnswer": "made headway",
+    "register": "neutral",
+    "commonMistake": "Not 'do headway' or 'make a headway' — it's uncountable: 'make headway'.",
+    "tags": [
+      "progress"
+    ]
+  },
+  {
+    "id": "v-g-117",
+    "category": "general",
+    "stage": 2,
+    "phrase": "gain momentum",
+    "pos": "verb + noun",
+    "meaning": "To grow stronger or develop faster over time.",
+    "ipa": "/ɡeɪn moʊˈmɛntəm/",
+    "collocations": [
+      "gain momentum",
+      "gather momentum",
+      "lose momentum",
+      "keep up the momentum"
+    ],
+    "examples": [
+      "The campaign gained momentum after the video went viral.",
+      "We can't afford to lose momentum now."
+    ],
+    "cloze": "The idea of a four-day week is ____ in many countries.",
+    "clozeAnswer": "gaining momentum",
+    "register": "neutral",
+    "commonMistake": "Not 'win momentum' — say 'gain/gather momentum'.",
+    "tags": [
+      "progress",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-118",
+    "category": "general",
+    "stage": 2,
+    "phrase": "come a long way",
+    "pos": "verb phrase",
+    "meaning": "To make a lot of progress.",
+    "ipa": "/kʌm ə ˈlɔŋ ˈweɪ/",
+    "collocations": [
+      "have come a long way",
+      "come a long way since ...",
+      "still have a long way to go"
+    ],
+    "examples": [
+      "Your English has come a long way this year.",
+      "Medicine has come a long way since the 1950s."
+    ],
+    "cloze": "The company has ____ since it started in a garage.",
+    "clozeAnswer": "come a long way",
+    "register": "neutral",
+    "commonMistake": "For progress up to now, use the present perfect: 'You've come a long way', not 'You came a long way'.",
+    "tags": [
+      "progress"
+    ]
+  },
+  {
+    "id": "v-g-119",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a step in the right direction",
+    "pos": "noun phrase",
+    "meaning": "An action that helps to improve a situation, but is not a full solution.",
+    "ipa": "/ə ˈstɛp ɪn ðə ˈraɪt dəˈrɛkʃən/",
+    "collocations": [
+      "a step in the right direction",
+      "a small step in the right direction",
+      "a big step forward"
+    ],
+    "examples": [
+      "The new policy is a step in the right direction.",
+      "Cutting meetings by half is a small step in the right direction."
+    ],
+    "cloze": "It won't solve everything, but the pay raise is ____.",
+    "clozeAnswer": "a step in the right direction",
+    "register": "neutral",
+    "commonMistake": "Not 'a step to the right direction' — use 'in': 'a step in the right direction'.",
+    "tags": [
+      "progress"
+    ]
+  },
+  {
+    "id": "v-g-120",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a last resort",
+    "pos": "noun phrase",
+    "meaning": "Something you do only when everything else has failed.",
+    "ipa": "/ə ˈlæst rɪˈzɔrt/",
+    "collocations": [
+      "as a last resort",
+      "only as a last resort",
+      "the last resort"
+    ],
+    "examples": [
+      "We'll only cut jobs as a last resort.",
+      "Surgery should be a last resort."
+    ],
+    "cloze": "Calling the police should be ____, not the first step.",
+    "clozeAnswer": "a last resort",
+    "register": "neutral",
+    "commonMistake": "Not 'a last source' — the word is 'resort': 'as a last resort'.",
+    "tags": [
+      "decisions",
+      "solutions"
+    ]
+  },
+  {
+    "id": "v-g-121",
+    "category": "general",
+    "stage": 2,
+    "phrase": "keep your options open",
+    "pos": "verb phrase",
+    "meaning": "To avoid making a final choice so you can still choose later.",
+    "ipa": "/kip jɚ ˈɑpʃənz ˈoʊpən/",
+    "collocations": [
+      "keep your options open",
+      "prefer to keep my options open",
+      "leave your options open",
+      "weigh your options"
+    ],
+    "examples": [
+      "I'm keeping my options open until I hear from both companies.",
+      "It's wise to keep your options open early in your career."
+    ],
+    "cloze": "Don't sign anything yet; ____ for a few more weeks.",
+    "clozeAnswer": "keep your options open",
+    "register": "neutral",
+    "commonMistake": "Not 'keep your options opened' — use the adjective 'open'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-122",
+    "category": "general",
+    "stage": 2,
+    "phrase": "think outside the box",
+    "pos": "idiom",
+    "meaning": "To think in a new, creative way.",
+    "ipa": "/θɪŋk ˌaʊtˈsaɪd ðə ˈbɑks/",
+    "collocations": [
+      "think outside the box",
+      "encourage staff to think outside the box",
+      "out-of-the-box thinking"
+    ],
+    "examples": [
+      "We need to think outside the box to solve this problem.",
+      "The workshop encourages students to think outside the box."
+    ],
+    "cloze": "With no budget, the team had to ____ to market the product.",
+    "clozeAnswer": "think outside the box",
+    "register": "informal",
+    "commonMistake": "Say 'think outside the box' (American). It is a bit of a cliché, so avoid it in formal writing.",
+    "tags": [
+      "thinking",
+      "solutions"
+    ]
+  },
+  {
+    "id": "v-g-123",
+    "category": "general",
+    "stage": 2,
+    "phrase": "put sth off",
+    "pos": "phrasal verb",
+    "meaning": "To delay doing something until later, often because you don't want to do it.",
+    "ipa": "/pʊt ˈsʌmθɪŋ ˈɔf/",
+    "collocations": [
+      "put off a decision",
+      "put off doing sth",
+      "keep putting it off",
+      "put sth off until next week"
+    ],
+    "examples": [
+      "I keep putting off my tax return.",
+      "Don't put off difficult conversations; they only get harder."
+    ],
+    "cloze": "We can't ____ the decision any longer; the client needs an answer.",
+    "clozeAnswer": "put off",
+    "register": "neutral",
+    "commonMistake": "Use -ing after it: 'put off going', not 'put off to go'. With a pronoun: 'put it off', not 'put off it'.",
+    "tags": [
+      "time",
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-124",
+    "category": "general",
+    "stage": 2,
+    "phrase": "come to grips with",
+    "pos": "verb phrase",
+    "meaning": "To start to understand and deal with something difficult.",
+    "ipa": "/kʌm tə ˈɡrɪps wɪθ/",
+    "collocations": [
+      "come to grips with a problem",
+      "come to grips with reality",
+      "struggle to come to grips with sth",
+      "get to grips with sth"
+    ],
+    "examples": [
+      "I'm still coming to grips with the new accounting software.",
+      "The government has failed to come to grips with housing costs."
+    ],
+    "cloze": "New managers need time to ____ the company culture.",
+    "clozeAnswer": "come to grips with",
+    "register": "neutral",
+    "commonMistake": "Always plural: 'come to grips with', not 'come to grip with'. British English often says 'get to grips with'.",
+    "tags": [
+      "problems",
+      "learning"
+    ]
+  },
+  {
+    "id": "v-g-125",
+    "category": "general",
+    "stage": 2,
+    "phrase": "go back to the drawing board",
+    "pos": "idiom",
+    "meaning": "To start planning again because the first plan failed.",
+    "ipa": "/ɡoʊ ˈbæk tə ðə ˈdrɔɪŋ ˌbɔrd/",
+    "collocations": [
+      "go back to the drawing board",
+      "it's back to the drawing board",
+      "send sth back to the drawing board"
+    ],
+    "examples": [
+      "The client hated the design, so it's back to the drawing board.",
+      "After the test failed, engineers went back to the drawing board."
+    ],
+    "cloze": "If users don't understand the app, we'll have to ____.",
+    "clozeAnswer": "go back to the drawing board",
+    "register": "neutral",
+    "commonMistake": "Not 'the draw board' — use 'drawing board'.",
+    "tags": [
+      "failure",
+      "solutions"
+    ]
+  },
+  {
+    "id": "v-g-126",
+    "category": "general",
+    "stage": 2,
+    "phrase": "bite off more than you can chew",
+    "pos": "idiom",
+    "meaning": "To try to do more than you are able to do.",
+    "ipa": "/baɪt ɔf ˈmɔr ðən ju kən ˈtʃu/",
+    "collocations": [
+      "bite off more than you can chew",
+      "don't bite off more than you can chew",
+      "realize you've bitten off more than you can chew"
+    ],
+    "examples": [
+      "I bit off more than I could chew when I took three projects at once.",
+      "Startups often bite off more than they can chew."
+    ],
+    "cloze": "Taking a full-time job and a degree at the same time, he ____.",
+    "clozeAnswer": "bit off more than he could chew",
+    "register": "informal",
+    "commonMistake": "The past is 'bit off more than I could chew', not 'bited'.",
+    "tags": [
+      "effort",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-127",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a rule of thumb",
+    "pos": "noun phrase",
+    "meaning": "A simple, practical guide based on experience, not exact science.",
+    "ipa": "/ə ˈrul əv ˈθʌm/",
+    "collocations": [
+      "as a rule of thumb",
+      "a good rule of thumb",
+      "a general rule of thumb",
+      "follow a simple rule of thumb"
+    ],
+    "examples": [
+      "As a rule of thumb, an email should fit on one screen.",
+      "A good rule of thumb is to save 10 percent of your income."
+    ],
+    "cloze": "____, leave twice as much time for testing as you think you need.",
+    "clozeAnswer": "As a rule of thumb",
+    "register": "neutral",
+    "commonMistake": "The 'b' in 'thumb' is silent: /θʌm/. Use 'as a rule of thumb', not 'by rule of thumb'.",
+    "tags": [
+      "thinking",
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-128",
+    "category": "general",
+    "stage": 2,
+    "phrase": "pull your weight",
+    "pos": "idiom",
+    "meaning": "To do your fair share of the work in a group.",
+    "ipa": "/pʊl jɚ ˈweɪt/",
+    "collocations": [
+      "pull your weight",
+      "not pulling his weight",
+      "everyone needs to pull their weight"
+    ],
+    "examples": [
+      "In a small team, everyone has to pull their weight.",
+      "She complained that one member wasn't pulling his weight."
+    ],
+    "cloze": "If you don't ____, the rest of the group has to do your work.",
+    "clozeAnswer": "pull your weight",
+    "register": "informal",
+    "commonMistake": "Use a possessive: 'pull your/his/their weight', not 'pull the weight'.",
+    "tags": [
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-129",
+    "category": "general",
+    "stage": 2,
+    "phrase": "against all odds",
+    "pos": "adverbial phrase",
+    "meaning": "Although success seemed very unlikely.",
+    "ipa": "/əˈɡɛnst ɔl ˈɑdz/",
+    "collocations": [
+      "against all odds",
+      "succeed against all odds",
+      "beat the odds",
+      "the odds are against us"
+    ],
+    "examples": [
+      "Against all odds, the small startup beat its giant rival.",
+      "She recovered against all odds."
+    ],
+    "cloze": "The team won the championship ____, with half its players injured.",
+    "clozeAnswer": "against all odds",
+    "register": "neutral",
+    "commonMistake": "Not 'against all the chances' — say 'against all odds' or 'against the odds'.",
+    "tags": [
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-130",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a close call",
+    "pos": "noun phrase",
+    "meaning": "A situation where something bad almost happened.",
+    "ipa": "/ə ˈkloʊs ˈkɔl/",
+    "collocations": [
+      "that was a close call",
+      "a close call for sb",
+      "a narrow escape"
+    ],
+    "examples": [
+      "We nearly missed the flight; that was a close call.",
+      "The vote was a close call, 51 to 49."
+    ],
+    "cloze": "The car stopped just in time; it was ____.",
+    "clozeAnswer": "a close call",
+    "register": "informal",
+    "commonMistake": "'Close' here is /kloʊs/ (near), not /kloʊz/ (shut).",
+    "tags": [
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-131",
+    "category": "general",
+    "stage": 2,
+    "phrase": "bite your tongue",
+    "pos": "idiom",
+    "meaning": "To stop yourself from saying something you want to say.",
+    "ipa": "/baɪt jɚ ˈtʌŋ/",
+    "collocations": [
+      "bite your tongue",
+      "have to bite my tongue",
+      "learn to bite your tongue"
+    ],
+    "examples": [
+      "I wanted to argue, but I bit my tongue.",
+      "In client meetings, you sometimes have to bite your tongue."
+    ],
+    "cloze": "When my manager took credit for my idea, I had to ____.",
+    "clozeAnswer": "bite my tongue",
+    "register": "informal",
+    "commonMistake": "Use a possessive: 'bite my/your tongue', not 'bite the tongue'.",
+    "tags": [
+      "communication",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-132",
+    "category": "general",
+    "stage": 2,
+    "phrase": "rise to the challenge",
+    "pos": "verb phrase",
+    "meaning": "To deal successfully with a difficult new situation.",
+    "ipa": "/raɪz tə ðə ˈtʃælɪndʒ/",
+    "collocations": [
+      "rise to the challenge",
+      "rise to the occasion",
+      "face a challenge",
+      "meet a challenge"
+    ],
+    "examples": [
+      "The junior staff rose to the challenge during the crisis.",
+      "When the manager got sick, she rose to the challenge and led the team."
+    ],
+    "cloze": "It's a difficult role, but I'm sure you'll ____.",
+    "clozeAnswer": "rise to the challenge",
+    "register": "neutral",
+    "commonMistake": "Not 'raise to the challenge' — 'rise' has no object; 'raise' needs one.",
+    "tags": [
+      "success",
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-133",
+    "category": "general",
+    "stage": 2,
+    "phrase": "learn the ropes",
+    "pos": "idiom",
+    "meaning": "To learn the basic skills of a new job or activity.",
+    "ipa": "/lɝn ðə ˈroʊps/",
+    "collocations": [
+      "learn the ropes",
+      "show sb the ropes",
+      "know the ropes",
+      "still learning the ropes"
+    ],
+    "examples": [
+      "My first month was mostly about learning the ropes.",
+      "A senior colleague showed me the ropes."
+    ],
+    "cloze": "It takes a few weeks to ____ in a new job.",
+    "clozeAnswer": "learn the ropes",
+    "register": "informal",
+    "commonMistake": "Always plural: 'learn the ropes', not 'learn the rope'.",
+    "tags": [
+      "progress",
+      "learning"
+    ]
+  },
+  {
+    "id": "v-g-134",
+    "category": "general",
+    "stage": 2,
+    "phrase": "trial and error",
+    "pos": "noun phrase",
+    "meaning": "Trying different ways until you find one that works.",
+    "ipa": "/ˈtraɪəl ən ˈɛrɚ/",
+    "collocations": [
+      "by trial and error",
+      "through trial and error",
+      "a process of trial and error",
+      "a lot of trial and error"
+    ],
+    "examples": [
+      "I learned to cook by trial and error.",
+      "Finding the right price was a process of trial and error."
+    ],
+    "cloze": "There's no manual, so we figured it out through ____.",
+    "clozeAnswer": "trial and error",
+    "register": "neutral",
+    "commonMistake": "Not 'try and error' — the noun is 'trial': 'by trial and error'.",
+    "tags": [
+      "problems",
+      "solutions"
+    ]
+  },
+  {
+    "id": "v-g-135",
+    "category": "general",
+    "stage": 2,
+    "phrase": "a blessing in disguise",
+    "pos": "idiom",
+    "meaning": "Something that seems bad at first but later brings good results.",
+    "ipa": "/ə ˈblɛsɪŋ ɪn dɪsˈɡaɪz/",
+    "collocations": [
+      "be a blessing in disguise",
+      "turn out to be a blessing in disguise",
+      "prove to be a blessing in disguise"
+    ],
+    "examples": [
+      "Losing that job was a blessing in disguise.",
+      "The delay turned out to be a blessing in disguise."
+    ],
+    "cloze": "Failing the first exam was ____; it made me study properly.",
+    "clozeAnswer": "a blessing in disguise",
+    "register": "neutral",
+    "commonMistake": "Not 'a blessing in disguised' — 'disguise' is a noun here.",
+    "tags": [
+      "change",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-136",
+    "category": "general",
+    "stage": 2,
+    "phrase": "back to square one",
+    "pos": "idiom",
+    "meaning": "Back at the start, because your attempt failed.",
+    "ipa": "/ˈbæk tə ˈskwɛr ˈwʌn/",
+    "collocations": [
+      "be back to square one",
+      "go back to square one",
+      "send sb back to square one",
+      "start from square one"
+    ],
+    "examples": [
+      "The investor pulled out, so we're back to square one.",
+      "If the test fails, we'll be back to square one."
+    ],
+    "cloze": "Our proposal was rejected, and now we're ____.",
+    "clozeAnswer": "back to square one",
+    "register": "informal",
+    "commonMistake": "Not 'back to the square one' — no article.",
+    "tags": [
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-137",
+    "category": "general",
+    "stage": 2,
+    "phrase": "on the right track",
+    "pos": "idiom",
+    "meaning": "Doing something in a way that will probably succeed.",
+    "ipa": "/ɑn ðə ˈraɪt ˈtræk/",
+    "collocations": [
+      "be on the right track",
+      "keep sb on the right track",
+      "get back on track",
+      "on the wrong track"
+    ],
+    "examples": [
+      "Your first draft is on the right track.",
+      "The data suggest we're on the right track."
+    ],
+    "cloze": "Your answer isn't perfect, but you're ____.",
+    "clozeAnswer": "on the right track",
+    "register": "neutral",
+    "commonMistake": "Not 'in the right track' — use 'on the right track'.",
+    "tags": [
+      "progress"
+    ]
+  },
+  {
+    "id": "v-g-138",
+    "category": "general",
+    "stage": 2,
+    "phrase": "the last straw",
+    "pos": "idiom",
+    "meaning": "The final problem that makes you lose patience completely.",
+    "ipa": "/ðə ˈlæst ˈstrɔ/",
+    "collocations": [
+      "the last straw",
+      "be the last straw for sb",
+      "the final straw"
+    ],
+    "examples": [
+      "The third delay was the last straw, and we canceled the contract.",
+      "When they cut our bonus, it was the final straw."
+    ],
+    "cloze": "His rude email to the client was ____, and he was fired.",
+    "clozeAnswer": "the last straw",
+    "register": "neutral",
+    "commonMistake": "Not 'the last drop' — in English it's 'the last straw' or 'the final straw'.",
+    "tags": [
+      "emotions",
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-139",
+    "category": "general",
+    "stage": 2,
+    "phrase": "get the ball rolling",
+    "pos": "idiom",
+    "meaning": "To start an activity or process.",
+    "ipa": "/ɡɛt ðə ˈbɔl ˈroʊlɪŋ/",
+    "collocations": [
+      "get the ball rolling",
+      "start the ball rolling",
+      "keep the ball rolling"
+    ],
+    "examples": [
+      "Let me get the ball rolling with a quick summary.",
+      "We need a small budget to get the ball rolling."
+    ],
+    "cloze": "To ____, could everyone introduce themselves?",
+    "clozeAnswer": "get the ball rolling",
+    "register": "informal",
+    "commonMistake": "Not 'get the ball running' — balls roll: 'get the ball rolling'.",
+    "tags": [
+      "progress"
+    ]
+  },
+  {
+    "id": "v-g-140",
+    "category": "general",
+    "stage": 2,
+    "phrase": "cut corners",
+    "pos": "idiom",
+    "meaning": "To do something cheaply or quickly by skipping important steps.",
+    "ipa": "/kʌt ˈkɔrnɚz/",
+    "collocations": [
+      "cut corners on sth",
+      "cut corners to save money",
+      "refuse to cut corners",
+      "no corners were cut"
+    ],
+    "examples": [
+      "The builder cut corners, and the roof leaked.",
+      "We can't cut corners on safety."
+    ],
+    "cloze": "When deadlines are tight, some teams ____ on testing.",
+    "clozeAnswer": "cut corners",
+    "register": "neutral",
+    "commonMistake": "Plural with no article: 'cut corners', not 'cut the corner'.",
+    "tags": [
+      "effort",
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-141",
+    "category": "general",
+    "stage": 2,
+    "phrase": "take a step back",
+    "pos": "verb phrase",
+    "meaning": "To stop for a moment and think about a situation more calmly.",
+    "ipa": "/teɪk ə ˈstɛp ˈbæk/",
+    "collocations": [
+      "take a step back and think",
+      "take a step back from sth",
+      "step back and look at the big picture"
+    ],
+    "examples": [
+      "Let's take a step back and look at the bigger picture.",
+      "Sometimes you need to take a step back from a problem to see it clearly."
+    ],
+    "cloze": "Before you reply angrily, ____ and read the email again.",
+    "clozeAnswer": "take a step back",
+    "register": "neutral",
+    "commonMistake": "Not 'make a step back' — say 'take a step back'.",
+    "tags": [
+      "thinking",
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-142",
+    "category": "general",
+    "stage": 2,
+    "phrase": "make the most of",
+    "pos": "verb phrase",
+    "meaning": "To use a chance or situation as well as you can.",
+    "ipa": "/meɪk ðə ˈmoʊst əv/",
+    "collocations": [
+      "make the most of an opportunity",
+      "make the most of your time",
+      "make the most of it"
+    ],
+    "examples": [
+      "Make the most of your time at university.",
+      "We made the most of the good weather."
+    ],
+    "cloze": "This is a rare chance, so ____ it.",
+    "clozeAnswer": "make the most of",
+    "register": "neutral",
+    "commonMistake": "Not 'make the best from' — say 'make the most of sth' (or 'make the best of' a bad situation).",
+    "tags": [
+      "success",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-143",
+    "category": "general",
+    "stage": 2,
+    "phrase": "take sth for granted",
+    "pos": "verb phrase",
+    "meaning": "To not value something because you always have it.",
+    "ipa": "/teɪk ˈsʌmθɪŋ fɚ ˈɡræntɪd/",
+    "collocations": [
+      "take sb for granted",
+      "take it for granted that ...",
+      "never take sth for granted",
+      "feel taken for granted"
+    ],
+    "examples": [
+      "We often take clean water for granted.",
+      "Don't take your best employees for granted."
+    ],
+    "cloze": "Many staff felt ____ after years without thanks.",
+    "clozeAnswer": "taken for granted",
+    "register": "neutral",
+    "commonMistake": "Not 'take for grant' — use the past participle: 'take sth for granted'.",
+    "tags": [
+      "attitudes",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-144",
+    "category": "general",
+    "stage": 2,
+    "phrase": "lose sight of",
+    "pos": "verb phrase",
+    "meaning": "To forget about something important.",
+    "ipa": "/luz ˈsaɪt əv/",
+    "collocations": [
+      "lose sight of the goal",
+      "lose sight of what matters",
+      "never lose sight of sth",
+      "lose sight of the bigger picture"
+    ],
+    "examples": [
+      "Don't lose sight of why you started this business.",
+      "In the rush to grow, the company lost sight of its customers."
+    ],
+    "cloze": "Busy with details, the team ____ the main objective.",
+    "clozeAnswer": "lost sight of",
+    "register": "neutral",
+    "commonMistake": "Not 'lose the sight of' — no article: 'lose sight of sth'.",
+    "tags": [
+      "thinking",
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-145",
+    "category": "general",
+    "stage": 2,
+    "phrase": "sleep on it",
+    "pos": "idiom",
+    "meaning": "To wait until the next day before you make a decision.",
+    "ipa": "/ˈslip ɑn ɪt/",
+    "collocations": [
+      "sleep on it",
+      "let me sleep on it",
+      "sleep on the decision"
+    ],
+    "examples": [
+      "It's a big offer; let me sleep on it.",
+      "I always sleep on important decisions."
+    ],
+    "cloze": "Don't decide now; ____ and tell me tomorrow.",
+    "clozeAnswer": "sleep on it",
+    "register": "informal",
+    "commonMistake": "Not 'sleep over it' — that means stay the night somewhere. Say 'sleep on it'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-146",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a foregone conclusion",
+    "pos": "adjective + noun",
+    "meaning": "A result that is certain before it happens.",
+    "ipa": "/ə ˈfɔrɡɔn kənˈkluʒən/",
+    "collocations": [
+      "be a foregone conclusion",
+      "far from a foregone conclusion",
+      "by no means a foregone conclusion"
+    ],
+    "examples": [
+      "The result of the vote was a foregone conclusion.",
+      "Success is far from a foregone conclusion."
+    ],
+    "cloze": "With the champion injured, the final is no longer ____.",
+    "clozeAnswer": "a foregone conclusion",
+    "register": "neutral",
+    "commonMistake": "The standard spelling is 'foregone' (with an e), not 'forgone'.",
+    "tags": [
+      "argument",
+      "results"
+    ]
+  },
+  {
+    "id": "v-g-147",
+    "category": "general",
+    "stage": 3,
+    "phrase": "split hairs",
+    "pos": "idiom",
+    "meaning": "To argue about very small, unimportant differences.",
+    "ipa": "/splɪt ˈhɛrz/",
+    "collocations": [
+      "split hairs over sth",
+      "stop splitting hairs",
+      "hair-splitting"
+    ],
+    "examples": [
+      "We're splitting hairs; both options cost about the same.",
+      "Lawyers sometimes split hairs over a single word."
+    ],
+    "cloze": "Let's not ____ about the wording; the meaning is clear.",
+    "clozeAnswer": "split hairs",
+    "register": "informal",
+    "commonMistake": "Plural with no article: 'split hairs', not 'split the hair'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-148",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a moot point",
+    "pos": "adjective + noun",
+    "meaning": "A point that no longer matters because the situation has changed.",
+    "ipa": "/ə ˈmut ˈpɔɪnt/",
+    "collocations": [
+      "it's a moot point",
+      "become a moot point",
+      "largely a moot point",
+      "render sth moot"
+    ],
+    "examples": [
+      "Since the client canceled, the price question is a moot point.",
+      "Whether we should have hired him is now a moot point."
+    ],
+    "cloze": "The budget debate became ____ once the project was canceled.",
+    "clozeAnswer": "a moot point",
+    "register": "neutral",
+    "commonMistake": "Not 'a mute point' — the word is 'moot' /mut/. In American English it usually means 'no longer relevant'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-149",
+    "category": "general",
+    "stage": 3,
+    "phrase": "play it by ear",
+    "pos": "idiom",
+    "meaning": "To decide what to do as things happen, without a fixed plan.",
+    "ipa": "/pleɪ ɪt baɪ ˈɪr/",
+    "collocations": [
+      "play it by ear",
+      "just play it by ear",
+      "we'll have to play it by ear"
+    ],
+    "examples": [
+      "I don't know how long the meeting will last, so let's play it by ear.",
+      "We didn't plan the trip; we just played it by ear."
+    ],
+    "cloze": "The weather is uncertain, so we'll ____ and decide in the morning.",
+    "clozeAnswer": "play it by ear",
+    "register": "informal",
+    "commonMistake": "Not 'play by the ear' — say 'play it by ear'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-150",
+    "category": "general",
+    "stage": 3,
+    "phrase": "harbor resentment",
+    "pos": "verb + noun",
+    "meaning": "To keep feeling angry for a long time about something unfair.",
+    "ipa": "/ˈhɑrbɚ rɪˈzɛntmənt/",
+    "collocations": [
+      "harbor resentment toward sb",
+      "harbor deep resentment",
+      "feel resentment about sth",
+      "build up resentment"
+    ],
+    "examples": [
+      "Many staff harbor resentment toward the old management.",
+      "If you harbor resentment, it will affect your work."
+    ],
+    "cloze": "He still ____ toward the colleague who got the promotion.",
+    "clozeAnswer": "harbors resentment",
+    "register": "formal",
+    "commonMistake": "American spelling is 'harbor' (British 'harbour'). Use 'toward/against sb', not 'to sb'.",
+    "tags": [
+      "emotions",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-151",
+    "category": "general",
+    "stage": 3,
+    "phrase": "the lesser of two evils",
+    "pos": "idiom",
+    "meaning": "The less bad of two bad choices.",
+    "ipa": "/ðə ˈlɛsɚ əv ˈtu ˈivəlz/",
+    "collocations": [
+      "the lesser of two evils",
+      "choose the lesser of two evils",
+      "the lesser evil"
+    ],
+    "examples": [
+      "Raising prices was the lesser of two evils.",
+      "For many voters, the election was about choosing the lesser of two evils."
+    ],
+    "cloze": "Cutting salaries is painful, but it's ____ compared with layoffs.",
+    "clozeAnswer": "the lesser of two evils",
+    "register": "neutral",
+    "commonMistake": "Not 'the less of two evils' or 'the smaller of two evils' — the fixed phrase uses 'lesser'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-152",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a double-edged sword",
+    "pos": "idiom",
+    "meaning": "Something that has both good and bad effects.",
+    "ipa": "/ə ˈdʌbəl ˌɛdʒd ˈsɔrd/",
+    "collocations": [
+      "a double-edged sword",
+      "prove to be a double-edged sword",
+      "something of a double-edged sword"
+    ],
+    "examples": [
+      "Fame can be a double-edged sword.",
+      "Being the youngest person on the team is a double-edged sword."
+    ],
+    "cloze": "Working from home is ____: more freedom, but more isolation.",
+    "clozeAnswer": "a double-edged sword",
+    "register": "neutral",
+    "commonMistake": "The 'w' in 'sword' is silent: /sɔrd/. Not 'a two-sided sword'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-153",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a catch-22",
+    "pos": "noun phrase",
+    "meaning": "A situation you can't escape because each solution depends on the other.",
+    "ipa": "/ə ˌkætʃ ˌtwɛnti ˈtu/",
+    "collocations": [
+      "a catch-22 situation",
+      "be caught in a catch-22",
+      "a classic catch-22"
+    ],
+    "examples": [
+      "It's a catch-22: you need experience to get a job, but you need a job to get experience.",
+      "Small firms are stuck in a catch-22 over funding."
+    ],
+    "cloze": "Without a credit history you can't get a loan, and without a loan you can't build credit; it's ____.",
+    "clozeAnswer": "a catch-22",
+    "register": "neutral",
+    "commonMistake": "Don't use it for any hard problem — it means the rules themselves make success impossible.",
+    "tags": [
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-154",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a vicious circle",
+    "pos": "adjective + noun",
+    "meaning": "A situation where one problem causes another that makes the first worse.",
+    "ipa": "/ə ˈvɪʃəs ˈsɝkəl/",
+    "collocations": [
+      "a vicious circle of debt",
+      "be caught in a vicious circle",
+      "break the vicious circle",
+      "a virtuous circle"
+    ],
+    "examples": [
+      "Poor sleep and stress can create a vicious circle.",
+      "Many families are trapped in a vicious circle of debt."
+    ],
+    "cloze": "Low pay leads to high turnover, which leads to lower quality; it's ____.",
+    "clozeAnswer": "a vicious circle",
+    "register": "neutral",
+    "commonMistake": "Not 'a viscous circle' — the word is 'vicious' /ˈvɪʃəs/. 'Vicious cycle' is also common in American English.",
+    "tags": [
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-155",
+    "category": "general",
+    "stage": 3,
+    "phrase": "nip sth in the bud",
+    "pos": "idiom",
+    "meaning": "To stop a problem early before it grows.",
+    "ipa": "/nɪp ˈsʌmθɪŋ ɪn ðə ˈbʌd/",
+    "collocations": [
+      "nip the problem in the bud",
+      "nip it in the bud",
+      "try to nip sth in the bud early"
+    ],
+    "examples": [
+      "If a customer complains, nip the problem in the bud.",
+      "The manager nipped the rumor in the bud."
+    ],
+    "cloze": "Small conflicts in a team should be ____ before they grow.",
+    "clozeAnswer": "nipped in the bud",
+    "register": "informal",
+    "commonMistake": "Not 'nip in the butt' — the word is 'bud' (a young flower).",
+    "tags": [
+      "problems",
+      "solutions"
+    ]
+  },
+  {
+    "id": "v-g-156",
+    "category": "general",
+    "stage": 3,
+    "phrase": "come to a head",
+    "pos": "idiom",
+    "meaning": "When a problem reaches a point where something must be done.",
+    "ipa": "/kʌm tu ə ˈhɛd/",
+    "collocations": [
+      "things came to a head",
+      "the crisis came to a head",
+      "bring matters to a head"
+    ],
+    "examples": [
+      "Tensions in the team came to a head at the Friday meeting.",
+      "The dispute came to a head when the union called a strike."
+    ],
+    "cloze": "Months of complaints finally ____ when three managers resigned.",
+    "clozeAnswer": "came to a head",
+    "register": "neutral",
+    "commonMistake": "Not 'come to the head' — use 'a': 'come to a head'.",
+    "tags": [
+      "problems",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-157",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a recipe for disaster",
+    "pos": "noun phrase",
+    "meaning": "Something that is very likely to cause serious problems.",
+    "ipa": "/ə ˈrɛsəpi fɚ dɪˈzæstɚ/",
+    "collocations": [
+      "a recipe for disaster",
+      "a recipe for success",
+      "a sure recipe for disaster"
+    ],
+    "examples": [
+      "Launching without testing is a recipe for disaster.",
+      "Mixing friendship and money can be a recipe for disaster."
+    ],
+    "cloze": "Giving a new hire no training is ____.",
+    "clozeAnswer": "a recipe for disaster",
+    "register": "neutral",
+    "commonMistake": "Not 'a receipt for disaster' — the word is 'recipe' /ˈrɛsəpi/.",
+    "tags": [
+      "problems",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-158",
+    "category": "general",
+    "stage": 3,
+    "phrase": "bear the brunt of",
+    "pos": "verb phrase",
+    "meaning": "To suffer the worst part of something bad.",
+    "ipa": "/bɛr ðə ˈbrʌnt əv/",
+    "collocations": [
+      "bear the brunt of the cuts",
+      "bear the brunt of criticism",
+      "bear the brunt of the storm",
+      "take the brunt of sth"
+    ],
+    "examples": [
+      "Junior staff bore the brunt of the budget cuts.",
+      "The customer service team bore the brunt of the complaints."
+    ],
+    "cloze": "Small businesses will ____ the new tax.",
+    "clozeAnswer": "bear the brunt of",
+    "register": "neutral",
+    "commonMistake": "Not 'carry the brunt' — the usual verb is 'bear': 'bear the brunt of sth'.",
+    "tags": [
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-159",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a steep learning curve",
+    "pos": "adjective + noun",
+    "meaning": "A situation where you must learn a lot very quickly.",
+    "ipa": "/ə ˈstip ˈlɝnɪŋ ˌkɝv/",
+    "collocations": [
+      "a steep learning curve",
+      "face a steep learning curve",
+      "be on a steep learning curve"
+    ],
+    "examples": [
+      "My first year as a manager was a steep learning curve.",
+      "New users face a steep learning curve with this software."
+    ],
+    "cloze": "Moving from teaching to sales involved ____.",
+    "clozeAnswer": "a steep learning curve",
+    "register": "neutral",
+    "commonMistake": "Not 'a high learning curve' — say 'a steep learning curve'.",
+    "tags": [
+      "progress",
+      "learning"
+    ]
+  },
+  {
+    "id": "v-g-160",
+    "category": "general",
+    "stage": 3,
+    "phrase": "rest on your laurels",
+    "pos": "idiom",
+    "meaning": "To stop trying because you are happy with past success.",
+    "ipa": "/rɛst ɑn jɚ ˈlɔrəlz/",
+    "collocations": [
+      "rest on your laurels",
+      "can't afford to rest on our laurels",
+      "no time to rest on our laurels"
+    ],
+    "examples": [
+      "We had a good year, but we can't rest on our laurels.",
+      "Successful companies fail when they rest on their laurels."
+    ],
+    "cloze": "After winning the award, the team didn't ____; they started the next project immediately.",
+    "clozeAnswer": "rest on their laurels",
+    "register": "neutral",
+    "commonMistake": "Not 'sleep on your laurels' — the verb is 'rest'.",
+    "tags": [
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-161",
+    "category": "general",
+    "stage": 3,
+    "phrase": "make a name for yourself",
+    "pos": "verb phrase",
+    "meaning": "To become well known for something.",
+    "ipa": "/meɪk ə ˈneɪm fɚ jɚˈsɛlf/",
+    "collocations": [
+      "make a name for yourself as sth",
+      "make a name for herself in sth",
+      "quickly make a name for himself"
+    ],
+    "examples": [
+      "She made a name for herself as a sharp negotiator.",
+      "He moved to New York to make a name for himself in journalism."
+    ],
+    "cloze": "It takes years to ____ in a competitive industry.",
+    "clozeAnswer": "make a name for yourself",
+    "register": "neutral",
+    "commonMistake": "Not 'do a name for yourself' — say 'make a name for yourself'.",
+    "tags": [
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-162",
+    "category": "general",
+    "stage": 3,
+    "phrase": "take sth in stride",
+    "pos": "idiom",
+    "meaning": "To deal calmly with a problem without letting it upset you.",
+    "ipa": "/teɪk ˈsʌmθɪŋ ɪn ˈstraɪd/",
+    "collocations": [
+      "take it in stride",
+      "take criticism in stride",
+      "take setbacks in stride"
+    ],
+    "examples": [
+      "She took the bad news in stride and kept working.",
+      "Experienced founders take setbacks in stride."
+    ],
+    "cloze": "Rejection is part of sales, so you have to learn to ____.",
+    "clozeAnswer": "take it in stride",
+    "register": "neutral",
+    "commonMistake": "American English says 'take sth in stride'; British English says 'take sth in your stride'.",
+    "tags": [
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-163",
+    "category": "general",
+    "stage": 3,
+    "phrase": "take sth at face value",
+    "pos": "idiom",
+    "meaning": "To accept something as it looks, without questioning it.",
+    "ipa": "/teɪk ˈsʌmθɪŋ ət ˈfeɪs ˈvælju/",
+    "collocations": [
+      "take sth at face value",
+      "accept sth at face value",
+      "don't take it at face value"
+    ],
+    "examples": [
+      "Don't take the company's claims at face value.",
+      "I took his apology at face value."
+    ],
+    "cloze": "His offer seemed generous, and I made the mistake of ____.",
+    "clozeAnswer": "taking it at face value",
+    "register": "neutral",
+    "commonMistake": "Not 'at its face value' in this idiom — say 'at face value'.",
+    "tags": [
+      "thinking"
+    ]
+  },
+  {
+    "id": "v-g-164",
+    "category": "general",
+    "stage": 3,
+    "phrase": "beat around the bush",
+    "pos": "idiom",
+    "meaning": "To avoid saying something directly.",
+    "ipa": "/bit əˌraʊnd ðə ˈbʊʃ/",
+    "collocations": [
+      "beat around the bush",
+      "stop beating around the bush",
+      "not one to beat around the bush"
+    ],
+    "examples": [
+      "Stop beating around the bush and tell me what happened.",
+      "I won't beat around the bush: the project is over budget."
+    ],
+    "cloze": "She doesn't ____; she tells you exactly what she thinks.",
+    "clozeAnswer": "beat around the bush",
+    "register": "informal",
+    "commonMistake": "American English uses 'around'; British English often uses 'about'.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-165",
+    "category": "general",
+    "stage": 3,
+    "phrase": "get a word in edgewise",
+    "pos": "idiom",
+    "meaning": "To manage to say something when another person talks too much.",
+    "ipa": "/ɡɛt ə ˈwɝd ɪn ˈɛdʒˌwaɪz/",
+    "collocations": [
+      "can't get a word in edgewise",
+      "hardly get a word in edgewise",
+      "barely able to get a word in"
+    ],
+    "examples": [
+      "He talked for an hour; I couldn't get a word in edgewise.",
+      "In meetings with her, nobody can get a word in edgewise."
+    ],
+    "cloze": "The client talked so much that I couldn't ____.",
+    "clozeAnswer": "get a word in edgewise",
+    "register": "informal",
+    "commonMistake": "American English says 'edgewise'; British says 'edgeways'. It is usually used with 'can't/couldn't'.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-166",
+    "category": "general",
+    "stage": 3,
+    "phrase": "touch a nerve",
+    "pos": "idiom",
+    "meaning": "To mention something that makes someone upset or sensitive.",
+    "ipa": "/tʌtʃ ə ˈnɝv/",
+    "collocations": [
+      "touch a nerve with sb",
+      "touch a raw nerve",
+      "hit a nerve",
+      "clearly touched a nerve"
+    ],
+    "examples": [
+      "My question about his salary clearly touched a nerve.",
+      "The article touched a nerve with many young readers."
+    ],
+    "cloze": "Her comment about his failed company must have ____; he went quiet.",
+    "clozeAnswer": "touched a nerve",
+    "register": "neutral",
+    "commonMistake": "Not 'touch the nerves' — say 'touch/hit a nerve' (singular).",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-167",
+    "category": "general",
+    "stage": 3,
+    "phrase": "strike a chord with",
+    "pos": "idiom",
+    "meaning": "To make people feel emotion or agreement because it relates to them.",
+    "ipa": "/straɪk ə ˈkɔrd wɪθ/",
+    "collocations": [
+      "strike a chord with sb",
+      "strike a chord with readers",
+      "strike a deep chord"
+    ],
+    "examples": [
+      "Her speech about burnout struck a chord with many employees.",
+      "The ad struck a chord with young parents."
+    ],
+    "cloze": "The novel ____ readers who had moved abroad.",
+    "clozeAnswer": "struck a chord with",
+    "register": "neutral",
+    "commonMistake": "Not 'strike a cord' — the word is 'chord' (musical), pronounced /kɔrd/.",
+    "tags": [
+      "emotions",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-168",
+    "category": "general",
+    "stage": 3,
+    "phrase": "rub sb the wrong way",
+    "pos": "idiom",
+    "meaning": "To annoy someone, often without meaning to.",
+    "ipa": "/rʌb ˈsʌmbədi ðə ˈrɔŋ ˈweɪ/",
+    "collocations": [
+      "rub sb the wrong way",
+      "something about him rubs me the wrong way",
+      "tend to rub people the wrong way"
+    ],
+    "examples": [
+      "His arrogant tone rubs people the wrong way.",
+      "I don't know why, but she rubbed me the wrong way."
+    ],
+    "cloze": "Be careful; overly direct emails can ____.",
+    "clozeAnswer": "rub people the wrong way",
+    "register": "informal",
+    "commonMistake": "American English says 'rub sb the wrong way'; British English says 'rub sb up the wrong way'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-169",
+    "category": "general",
+    "stage": 3,
+    "phrase": "walk on eggshells",
+    "pos": "idiom",
+    "meaning": "To be very careful what you say or do so you don't upset someone.",
+    "ipa": "/wɔk ɑn ˈɛɡˌʃɛlz/",
+    "collocations": [
+      "walk on eggshells around sb",
+      "feel like I'm walking on eggshells",
+      "have to walk on eggshells"
+    ],
+    "examples": [
+      "Since the argument, everyone walks on eggshells around him.",
+      "I hate feeling like I'm walking on eggshells at work."
+    ],
+    "cloze": "When the boss is in a bad mood, we all ____.",
+    "clozeAnswer": "walk on eggshells",
+    "register": "informal",
+    "commonMistake": "Not 'walk on eggs' — the idiom is 'walk on eggshells'.",
+    "tags": [
+      "relationships",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-170",
+    "category": "general",
+    "stage": 3,
+    "phrase": "give sb the cold shoulder",
+    "pos": "idiom",
+    "meaning": "To ignore someone or treat them in an unfriendly way on purpose.",
+    "ipa": "/ɡɪv ˈsʌmbədi ðə ˈkoʊld ˈʃoʊldɚ/",
+    "collocations": [
+      "give sb the cold shoulder",
+      "get the cold shoulder from sb",
+      "receive the cold shoulder"
+    ],
+    "examples": [
+      "After I criticized her plan, she gave me the cold shoulder for a week.",
+      "The proposal got the cold shoulder from investors."
+    ],
+    "cloze": "When he joined the rival company, his old colleagues ____.",
+    "clozeAnswer": "gave him the cold shoulder",
+    "register": "informal",
+    "commonMistake": "Not 'show sb the cold shoulder' — use 'give': 'give sb the cold shoulder'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-171",
+    "category": "general",
+    "stage": 3,
+    "phrase": "have a falling-out",
+    "pos": "verb phrase",
+    "meaning": "To have a serious argument that ends a friendship or relationship.",
+    "ipa": "/hæv ə ˈfɔlɪŋ ˈaʊt/",
+    "collocations": [
+      "have a falling-out with sb",
+      "have a falling-out over sth",
+      "a bitter falling-out",
+      "after their falling-out"
+    ],
+    "examples": [
+      "The founders had a falling-out over the company's direction.",
+      "After a bitter falling-out, the band split up."
+    ],
+    "cloze": "She ____ with her mentor, and they haven't spoken since.",
+    "clozeAnswer": "had a falling-out",
+    "register": "neutral",
+    "commonMistake": "The noun is 'a falling-out' (with a hyphen); the verb is 'fall out with sb'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-172",
+    "category": "general",
+    "stage": 3,
+    "phrase": "on the same wavelength",
+    "pos": "idiom",
+    "meaning": "Thinking in a similar way to someone, so you understand each other easily.",
+    "ipa": "/ɑn ðə ˈseɪm ˈweɪvˌlɛŋθ/",
+    "collocations": [
+      "be on the same wavelength",
+      "on a different wavelength",
+      "immediately on the same wavelength"
+    ],
+    "examples": [
+      "We're on the same wavelength, so we finish each other's sentences.",
+      "The designer and the client were never on the same wavelength."
+    ],
+    "cloze": "It's easy to work with her because we're ____ about design.",
+    "clozeAnswer": "on the same wavelength",
+    "register": "informal",
+    "commonMistake": "Not 'in the same wavelength' — use 'on'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-173",
+    "category": "general",
+    "stage": 3,
+    "phrase": "put on a brave face",
+    "pos": "idiom",
+    "meaning": "To pretend to be happy or calm when you are upset.",
+    "ipa": "/pʊt ɑn ə ˈbreɪv ˈfeɪs/",
+    "collocations": [
+      "put on a brave face",
+      "put a brave face on it",
+      "try to put on a brave face"
+    ],
+    "examples": [
+      "She put on a brave face, but I knew she was upset.",
+      "The CEO put on a brave face after the poor results."
+    ],
+    "cloze": "Even after losing the contract, the team ____ in front of the client.",
+    "clozeAnswer": "put on a brave face",
+    "register": "neutral",
+    "commonMistake": "Not 'make a brave face' — say 'put on a brave face'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-174",
+    "category": "general",
+    "stage": 3,
+    "phrase": "bottle up your emotions",
+    "pos": "verb phrase",
+    "meaning": "To hide your feelings instead of showing or talking about them.",
+    "ipa": "/ˈbɑtəl ʌp jɚ ɪˈmoʊʃənz/",
+    "collocations": [
+      "bottle up your emotions",
+      "bottle up anger",
+      "keep things bottled up",
+      "bottled-up feelings"
+    ],
+    "examples": [
+      "Bottling up your emotions can damage your health.",
+      "He kept his frustration bottled up for months."
+    ],
+    "cloze": "Men are often taught to ____ instead of talking about them.",
+    "clozeAnswer": "bottle up their emotions",
+    "register": "neutral",
+    "commonMistake": "Not 'bottle down' — the particle is 'up': 'bottle up your feelings'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-175",
+    "category": "general",
+    "stage": 3,
+    "phrase": "come across as",
+    "pos": "phrasal verb",
+    "meaning": "To seem to have a certain quality, in the way others see you.",
+    "ipa": "/kʌm əˈkrɔs æz/",
+    "collocations": [
+      "come across as arrogant",
+      "come across as confident",
+      "come across well",
+      "the way you come across"
+    ],
+    "examples": [
+      "In emails, he can come across as rude.",
+      "She came across as very confident in the interview."
+    ],
+    "cloze": "Without a greeting, your message may ____ cold.",
+    "clozeAnswer": "come across as",
+    "register": "neutral",
+    "commonMistake": "Not 'come across like being' — use 'come across as + adjective/noun'.",
+    "tags": [
+      "personality",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-176",
+    "category": "general",
+    "stage": 3,
+    "phrase": "have a chip on your shoulder",
+    "pos": "idiom",
+    "meaning": "To feel angry or bitter because you think you were treated unfairly.",
+    "ipa": "/hæv ə ˈtʃɪp ɑn jɚ ˈʃoʊldɚ/",
+    "collocations": [
+      "have a chip on your shoulder about sth",
+      "carry a chip on his shoulder",
+      "a huge chip on her shoulder"
+    ],
+    "examples": [
+      "He has a chip on his shoulder about not going to college.",
+      "She carried a chip on her shoulder for years after being passed over."
+    ],
+    "cloze": "Because he grew up poor, he ____ about rich people.",
+    "clozeAnswer": "has a chip on his shoulder",
+    "register": "informal",
+    "commonMistake": "Not 'a chip in your shoulder' — use 'on'.",
+    "tags": [
+      "personality"
+    ]
+  },
+  {
+    "id": "v-g-177",
+    "category": "general",
+    "stage": 3,
+    "phrase": "wear your heart on your sleeve",
+    "pos": "idiom",
+    "meaning": "To show your feelings openly.",
+    "ipa": "/wɛr jɚ ˈhɑrt ɑn jɚ ˈsliv/",
+    "collocations": [
+      "wear your heart on your sleeve",
+      "tend to wear his heart on his sleeve",
+      "never wear her heart on her sleeve"
+    ],
+    "examples": [
+      "She wears her heart on her sleeve, so you always know how she feels.",
+      "Leaders who wear their hearts on their sleeves can seem less in control."
+    ],
+    "cloze": "He ____; you can see every emotion on his face.",
+    "clozeAnswer": "wears his heart on his sleeve",
+    "register": "neutral",
+    "commonMistake": "Keep both possessives: 'wear your heart on your sleeve', not 'the heart on the sleeve'.",
+    "tags": [
+      "personality",
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-178",
+    "category": "general",
+    "stage": 3,
+    "phrase": "turn a blind eye to",
+    "pos": "idiom",
+    "meaning": "To pretend not to see something wrong.",
+    "ipa": "/tɝn ə ˈblaɪnd ˈaɪ tu/",
+    "collocations": [
+      "turn a blind eye to sth",
+      "turn a blind eye to corruption",
+      "can no longer turn a blind eye"
+    ],
+    "examples": [
+      "Managers turned a blind eye to safety problems.",
+      "We can't turn a blind eye to bullying."
+    ],
+    "cloze": "For years, regulators ____ the bank's risky practices.",
+    "clozeAnswer": "turned a blind eye to",
+    "register": "neutral",
+    "commonMistake": "Not 'close a blind eye' — the verb is 'turn': 'turn a blind eye to sth'.",
+    "tags": [
+      "attitudes",
+      "problems"
+    ]
+  },
+  {
+    "id": "v-g-179",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a sea change",
+    "pos": "noun phrase",
+    "meaning": "A big, deep change in attitudes or situations.",
+    "ipa": "/ə ˈsi ˌtʃeɪndʒ/",
+    "collocations": [
+      "a sea change in attitudes",
+      "undergo a sea change",
+      "mark a sea change",
+      "a sea change in how we work"
+    ],
+    "examples": [
+      "There has been a sea change in attitudes toward remote work.",
+      "The new CEO brought a sea change in company culture."
+    ],
+    "cloze": "The internet caused ____ in how people buy music.",
+    "clozeAnswer": "a sea change",
+    "register": "neutral",
+    "commonMistake": "Not 'a see change' — the word is 'sea'. Use it for big changes, not small ones.",
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-180",
+    "category": "general",
+    "stage": 3,
+    "phrase": "the tide is turning",
+    "pos": "idiom",
+    "meaning": "A situation is starting to change, often in the opposite direction.",
+    "ipa": "/ðə ˈtaɪd ɪz ˈtɝnɪŋ/",
+    "collocations": [
+      "the tide is turning against sb",
+      "turn the tide",
+      "the tide has turned in favor of sb",
+      "stem the tide"
+    ],
+    "examples": [
+      "The tide is turning against single-use plastic.",
+      "After months of losses, the tide is finally turning in our favor."
+    ],
+    "cloze": "Public opinion was against the policy, but now ____.",
+    "clozeAnswer": "the tide is turning",
+    "register": "neutral",
+    "commonMistake": "Not 'the wave is turning' — say 'the tide is turning' or 'turn the tide'.",
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-181",
+    "category": "general",
+    "stage": 3,
+    "phrase": "weigh in on",
+    "pos": "phrasal verb",
+    "meaning": "To give your opinion in a discussion, often with some authority.",
+    "ipa": "/weɪ ˈɪn ɑn/",
+    "collocations": [
+      "weigh in on a debate",
+      "weigh in on the issue",
+      "experts weighed in",
+      "weigh in with an opinion"
+    ],
+    "examples": [
+      "Several experts weighed in on the debate about screen time.",
+      "I'd like the legal team to weigh in on this contract."
+    ],
+    "cloze": "Everyone ____ the new logo, and the meeting took two hours.",
+    "clozeAnswer": "weighed in on",
+    "register": "neutral",
+    "commonMistake": "Not 'weigh on' — that means 'worry sb'. To give an opinion, say 'weigh in on sth'.",
+    "tags": [
+      "opinion",
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-182",
+    "category": "general",
+    "stage": 3,
+    "phrase": "stand the test of time",
+    "pos": "idiom",
+    "meaning": "To stay good, useful or popular for a long time.",
+    "ipa": "/stænd ðə ˈtɛst əv ˈtaɪm/",
+    "collocations": [
+      "stand the test of time",
+      "has stood the test of time",
+      "ideas that stand the test of time"
+    ],
+    "examples": [
+      "Good design stands the test of time.",
+      "Her advice has stood the test of time."
+    ],
+    "cloze": "Few business books ____; most are forgotten in a year.",
+    "clozeAnswer": "stand the test of time",
+    "register": "neutral",
+    "commonMistake": "Not 'pass the test of time' — the verb is 'stand'.",
+    "tags": [
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-183",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a change of heart",
+    "pos": "noun phrase",
+    "meaning": "A change in your opinion or feelings about something.",
+    "ipa": "/ə ˈtʃeɪndʒ əv ˈhɑrt/",
+    "collocations": [
+      "have a change of heart",
+      "a sudden change of heart",
+      "a last-minute change of heart"
+    ],
+    "examples": [
+      "The CEO had a change of heart and decided not to sell the company.",
+      "After a sudden change of heart, she accepted the offer."
+    ],
+    "cloze": "He was against the merger, but after meeting the team he ____.",
+    "clozeAnswer": "had a change of heart",
+    "register": "neutral",
+    "commonMistake": "Not 'a change of mind' in this idiom — say 'a change of heart' (or simply 'change your mind').",
+    "tags": [
+      "decisions",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-184",
+    "category": "general",
+    "stage": 3,
+    "phrase": "come full circle",
+    "pos": "idiom",
+    "meaning": "To return to the starting point after a series of changes.",
+    "ipa": "/kʌm ˈfʊl ˈsɝkəl/",
+    "collocations": [
+      "come full circle",
+      "things have come full circle",
+      "bring sth full circle"
+    ],
+    "examples": [
+      "Fashion has come full circle, and 90s styles are back.",
+      "My career has come full circle: I'm back at the company where I started."
+    ],
+    "cloze": "After years of open offices, many firms have ____ and gone back to private rooms.",
+    "clozeAnswer": "come full circle",
+    "register": "neutral",
+    "commonMistake": "Not 'make a full circle' — say 'come full circle' (no article).",
+    "tags": [
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-185",
+    "category": "general",
+    "stage": 3,
+    "phrase": "the writing is on the wall",
+    "pos": "idiom",
+    "meaning": "There are clear signs that something bad will happen.",
+    "ipa": "/ðə ˈraɪtɪŋ ɪz ɑn ðə ˈwɔl/",
+    "collocations": [
+      "the writing is on the wall for sb",
+      "see the writing on the wall",
+      "the writing was on the wall"
+    ],
+    "examples": [
+      "When sales fell for the fourth year, the writing was on the wall.",
+      "He saw the writing on the wall and left before the layoffs."
+    ],
+    "cloze": "Once the main client left, ____ for the small agency.",
+    "clozeAnswer": "the writing was on the wall",
+    "register": "neutral",
+    "commonMistake": "Not 'the words on the wall' — say 'the writing is on the wall' or 'see the writing on the wall'.",
+    "tags": [
+      "change",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-186",
+    "category": "general",
+    "stage": 3,
+    "phrase": "at a crossroads",
+    "pos": "prepositional phrase",
+    "meaning": "At a point where you must make an important choice.",
+    "ipa": "/ət ə ˈkrɔsˌroʊdz/",
+    "collocations": [
+      "be at a crossroads",
+      "stand at a crossroads",
+      "reach a crossroads in your career"
+    ],
+    "examples": [
+      "I'm at a crossroads in my career.",
+      "The industry stands at a crossroads."
+    ],
+    "cloze": "After graduation, many young people find themselves ____.",
+    "clozeAnswer": "at a crossroads",
+    "register": "neutral",
+    "commonMistake": "'Crossroads' is both singular and plural: 'at a crossroads', not 'at a crossroad'.",
+    "tags": [
+      "decisions",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-187",
+    "category": "general",
+    "stage": 3,
+    "phrase": "an uphill battle",
+    "pos": "adjective + noun",
+    "meaning": "Something very difficult that needs a lot of effort.",
+    "ipa": "/ən ˈʌpˌhɪl ˈbætəl/",
+    "collocations": [
+      "face an uphill battle",
+      "fight an uphill battle",
+      "an uphill struggle"
+    ],
+    "examples": [
+      "Getting funding for a new idea is an uphill battle.",
+      "Small parties face an uphill battle in national elections."
+    ],
+    "cloze": "Changing the company culture will be ____.",
+    "clozeAnswer": "an uphill battle",
+    "register": "neutral",
+    "commonMistake": "Not 'a hill battle' — the adjective is 'uphill', and it takes 'an'.",
+    "tags": [
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-188",
+    "category": "general",
+    "stage": 3,
+    "phrase": "hit a wall",
+    "pos": "idiom",
+    "meaning": "To reach a point where you can't make more progress.",
+    "ipa": "/hɪt ə ˈwɔl/",
+    "collocations": [
+      "hit a wall",
+      "hit a brick wall",
+      "hit a roadblock",
+      "hit a plateau"
+    ],
+    "examples": [
+      "After six months of fast progress, my English hit a wall.",
+      "The negotiations hit a brick wall."
+    ],
+    "cloze": "Many learners ____ at the intermediate level and stop improving.",
+    "clozeAnswer": "hit a wall",
+    "register": "informal",
+    "commonMistake": "Not 'touch a wall' — use 'hit a wall' (or 'hit a plateau').",
+    "tags": [
+      "progress",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-189",
+    "category": "general",
+    "stage": 3,
+    "phrase": "make or break",
+    "pos": "idiom",
+    "meaning": "To cause either great success or complete failure.",
+    "ipa": "/ˈmeɪk ɚ ˈbreɪk/",
+    "collocations": [
+      "make or break sb/sth",
+      "a make-or-break moment",
+      "a make-or-break year"
+    ],
+    "examples": [
+      "This contract will make or break the company.",
+      "The first five minutes of an interview can make or break your chances."
+    ],
+    "cloze": "This product launch is a ____ moment for the startup.",
+    "clozeAnswer": "make-or-break",
+    "register": "neutral",
+    "commonMistake": "Before a noun, use hyphens: 'a make-or-break decision'.",
+    "tags": [
+      "success",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-190",
+    "category": "general",
+    "stage": 3,
+    "phrase": "bounce back from",
+    "pos": "phrasal verb",
+    "meaning": "To return to a good condition after a problem.",
+    "ipa": "/baʊns ˈbæk frəm/",
+    "collocations": [
+      "bounce back from a setback",
+      "bounce back quickly",
+      "bounce back from defeat",
+      "the economy bounced back"
+    ],
+    "examples": [
+      "She bounced back quickly from the rejection.",
+      "The economy bounced back faster than expected."
+    ],
+    "cloze": "Resilient teams ____ failure and try again.",
+    "clozeAnswer": "bounce back from",
+    "register": "neutral",
+    "commonMistake": "Not 'bounce again from' — say 'bounce back (from sth)'.",
+    "tags": [
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-191",
+    "category": "general",
+    "stage": 3,
+    "phrase": "suffer a setback",
+    "pos": "verb + noun",
+    "meaning": "To have a problem that delays progress.",
+    "ipa": "/ˈsʌfɚ ə ˈsɛtˌbæk/",
+    "collocations": [
+      "suffer a major setback",
+      "a temporary setback",
+      "overcome setbacks",
+      "a serious setback for sb"
+    ],
+    "examples": [
+      "The project suffered a setback when the supplier went bankrupt.",
+      "Every career has setbacks, so don't give up after one."
+    ],
+    "cloze": "Peace talks ____ when one side walked out.",
+    "clozeAnswer": "suffered a setback",
+    "register": "neutral",
+    "commonMistake": "Write 'setback' as one word, and use 'suffer' or 'have', not 'get a setback from'.",
+    "tags": [
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-192",
+    "category": "general",
+    "stage": 3,
+    "phrase": "throw in the towel",
+    "pos": "idiom",
+    "meaning": "To stop trying because you accept that you can't succeed.",
+    "ipa": "/θroʊ ɪn ðə ˈtaʊəl/",
+    "collocations": [
+      "throw in the towel",
+      "not ready to throw in the towel",
+      "finally throw in the towel"
+    ],
+    "examples": [
+      "After three years of losses, he threw in the towel and sold the business.",
+      "Don't throw in the towel yet; we still have a chance."
+    ],
+    "cloze": "Many students ____ in the first semester.",
+    "clozeAnswer": "throw in the towel",
+    "register": "informal",
+    "commonMistake": "Not 'throw the towel' — you need 'in': 'throw in the towel'.",
+    "tags": [
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-193",
+    "category": "general",
+    "stage": 3,
+    "phrase": "fall by the wayside",
+    "pos": "idiom",
+    "meaning": "To stop being done or used, often because people lose interest.",
+    "ipa": "/fɔl baɪ ðə ˈweɪˌsaɪd/",
+    "collocations": [
+      "fall by the wayside",
+      "many plans fall by the wayside",
+      "let sth fall by the wayside"
+    ],
+    "examples": [
+      "Many of our New Year's goals fell by the wayside.",
+      "Hundreds of startups fall by the wayside every year."
+    ],
+    "cloze": "When work got busy, my exercise routine ____.",
+    "clozeAnswer": "fell by the wayside",
+    "register": "neutral",
+    "commonMistake": "Not 'fall on the wayside' — use 'by'.",
+    "tags": [
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-194",
+    "category": "general",
+    "stage": 3,
+    "phrase": "hedge your bets",
+    "pos": "idiom",
+    "meaning": "To reduce risk by choosing more than one option.",
+    "ipa": "/hɛdʒ jɚ ˈbɛts/",
+    "collocations": [
+      "hedge your bets",
+      "hedge your bets by doing sth",
+      "choose to hedge their bets"
+    ],
+    "examples": [
+      "I applied to five schools to hedge my bets.",
+      "Investors are hedging their bets by buying gold."
+    ],
+    "cloze": "She's ____ by keeping her old job while she tests the new business.",
+    "clozeAnswer": "hedging her bets",
+    "register": "neutral",
+    "commonMistake": "Usually plural: 'hedge your bets', not 'hedge your bet'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-195",
+    "category": "general",
+    "stage": 3,
+    "phrase": "a leap of faith",
+    "pos": "noun phrase",
+    "meaning": "A decision to trust or try something without being sure it will work.",
+    "ipa": "/ə ˈlip əv ˈfeɪθ/",
+    "collocations": [
+      "take a leap of faith",
+      "require a leap of faith",
+      "a huge leap of faith"
+    ],
+    "examples": [
+      "Leaving a stable job to start a company was a leap of faith.",
+      "Trusting a new supplier always requires a leap of faith."
+    ],
+    "cloze": "Moving to another country without a job offer was ____.",
+    "clozeAnswer": "a leap of faith",
+    "register": "neutral",
+    "commonMistake": "Not 'a jump of faith' — say 'a leap of faith'.",
+    "tags": [
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-196",
+    "category": "general",
+    "stage": 4,
+    "phrase": "a straw man argument",
+    "pos": "noun phrase",
+    "meaning": "An argument that attacks a weaker, false version of someone's real view.",
+    "ipa": "/ə ˈstrɔ ˌmæn ˈɑrɡjəmənt/",
+    "collocations": [
+      "a straw man argument",
+      "set up a straw man",
+      "attack a straw man",
+      "a straw-man version of sb's view"
+    ],
+    "examples": [
+      "Saying I want to ban all cars is a straw man argument; I only suggested fewer parking spaces.",
+      "Debaters lose credibility when they rely on straw man arguments."
+    ],
+    "cloze": "Instead of answering my real point, he built ____ and attacked that.",
+    "clozeAnswer": "a straw man argument",
+    "register": "neutral",
+    "commonMistake": "It doesn't just mean a weak argument — it means misrepresenting the other side's view so it is easy to attack.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-197",
+    "category": "general",
+    "stage": 4,
+    "phrase": "damn with faint praise",
+    "pos": "idiom",
+    "meaning": "To criticize someone by praising them in a weak, unenthusiastic way.",
+    "ipa": "/dæm wɪθ ˈfeɪnt ˈpreɪz/",
+    "collocations": [
+      "damn sb with faint praise",
+      "be damned with faint praise",
+      "a case of damning with faint praise"
+    ],
+    "examples": [
+      "Calling the report 'adequate' was damning it with faint praise.",
+      "The reviewer damned the film with faint praise, calling it 'competent'."
+    ],
+    "cloze": "Saying a job candidate is 'always on time' can ____.",
+    "clozeAnswer": "damn them with faint praise",
+    "register": "neutral",
+    "commonMistake": "Not 'damn with weak praise' — the fixed phrase uses 'faint'.",
+    "tags": [
+      "communication",
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-198",
+    "category": "general",
+    "stage": 4,
+    "phrase": "be hard-pressed to",
+    "pos": "adjective phrase",
+    "meaning": "To find it very difficult to do something.",
+    "ipa": "/bi ˌhɑrd ˈprɛst tu/",
+    "collocations": [
+      "be hard-pressed to find sth",
+      "be hard-pressed to explain sth",
+      "you'd be hard-pressed to ..."
+    ],
+    "examples": [
+      "You'd be hard-pressed to find a better candidate.",
+      "Economists would be hard-pressed to explain the sudden rise."
+    ],
+    "cloze": "You'd ____ find a cheaper flight at this time of year.",
+    "clozeAnswer": "be hard-pressed to",
+    "register": "formal",
+    "commonMistake": "Not 'hardly pressed to' — use 'hard-pressed to + verb', usually with 'would'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-199",
+    "category": "general",
+    "stage": 4,
+    "phrase": "beg the question",
+    "pos": "verb phrase",
+    "meaning": "To make people want to ask an obvious question.",
+    "ipa": "/bɛɡ ðə ˈkwɛstʃən/",
+    "collocations": [
+      "this begs the question of whether ...",
+      "it begs the question: why ...",
+      "raise the question"
+    ],
+    "examples": [
+      "The huge budget begs the question of where the money will come from.",
+      "His sudden resignation begs the question: what did he know?"
+    ],
+    "cloze": "The drop in sales ____ of whether the new pricing was a mistake.",
+    "clozeAnswer": "begs the question",
+    "register": "neutral",
+    "commonMistake": "In logic it means 'assume what you want to prove'. In formal essays, 'raises the question' is safer.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-200",
+    "category": "general",
+    "stage": 4,
+    "phrase": "a tall order",
+    "pos": "noun phrase",
+    "meaning": "A task that is very difficult to achieve.",
+    "ipa": "/ə ˈtɔl ˈɔrdɚ/",
+    "collocations": [
+      "a tall order",
+      "quite a tall order",
+      "a tall order for a small team"
+    ],
+    "examples": [
+      "Finishing the whole app in two weeks is a tall order.",
+      "Doubling sales in one year is a tall order."
+    ],
+    "cloze": "Hiring fifty engineers by March is ____ in this market.",
+    "clozeAnswer": "a tall order",
+    "register": "neutral",
+    "commonMistake": "Not 'a high order' or 'a big order' — the idiom is 'a tall order'.",
+    "tags": [
+      "effort"
+    ]
+  },
+  {
+    "id": "v-g-201",
+    "category": "general",
+    "stage": 4,
+    "phrase": "a sore point",
+    "pos": "adjective + noun",
+    "meaning": "A subject that makes someone upset or annoyed when it is mentioned.",
+    "ipa": "/ə ˈsɔr ˈpɔɪnt/",
+    "collocations": [
+      "a sore point with sb",
+      "a bit of a sore point",
+      "touch on a sore point",
+      "remain a sore point"
+    ],
+    "examples": [
+      "Salaries are a sore point with the staff right now.",
+      "Don't mention the lost contract; it's a sore point."
+    ],
+    "cloze": "His failed startup is still ____, so avoid the topic.",
+    "clozeAnswer": "a sore point",
+    "register": "neutral",
+    "commonMistake": "Not 'a pain point' (a marketing term for a customer problem) — for a topic that upsets someone, say 'a sore point'.",
+    "tags": [
+      "emotions",
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-202",
+    "category": "general",
+    "stage": 4,
+    "phrase": "tongue-in-cheek",
+    "pos": "compound adjective",
+    "meaning": "Said as a joke while pretending to be serious.",
+    "ipa": "/ˌtʌŋ ɪn ˈtʃik/",
+    "collocations": [
+      "a tongue-in-cheek comment",
+      "tongue-in-cheek humor",
+      "say sth tongue-in-cheek"
+    ],
+    "examples": [
+      "His tongue-in-cheek review of the meeting made everyone laugh.",
+      "She said it tongue-in-cheek, but some people took it seriously."
+    ],
+    "cloze": "The article's title was ____, not a real criticism.",
+    "clozeAnswer": "tongue-in-cheek",
+    "register": "neutral",
+    "commonMistake": "Not 'tongue-on-cheek' — use 'in', with hyphens before a noun.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-203",
+    "category": "general",
+    "stage": 4,
+    "phrase": "a backhanded compliment",
+    "pos": "adjective + noun",
+    "meaning": "Something that sounds like praise but actually contains criticism.",
+    "ipa": "/ə ˈbækˌhændɪd ˈkɑmpləmənt/",
+    "collocations": [
+      "a backhanded compliment",
+      "pay sb a backhanded compliment",
+      "sound like a backhanded compliment"
+    ],
+    "examples": [
+      "'You're smarter than you look' is a backhanded compliment.",
+      "Her comment that my English was 'surprisingly good' felt like a backhanded compliment."
+    ],
+    "cloze": "Telling a colleague the presentation was 'not bad for a beginner' is ____.",
+    "clozeAnswer": "a backhanded compliment",
+    "register": "neutral",
+    "commonMistake": "Not 'a backhand compliment' — use 'backhanded'. And 'compliment' (praise) is not 'complement'.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-204",
+    "category": "general",
+    "stage": 4,
+    "phrase": "ruffle feathers",
+    "pos": "idiom",
+    "meaning": "To upset or annoy people, usually by changing things or speaking openly.",
+    "ipa": "/ˈrʌfəl ˈfɛðɚz/",
+    "collocations": [
+      "ruffle a few feathers",
+      "ruffle sb's feathers",
+      "without ruffling feathers"
+    ],
+    "examples": [
+      "The new manager's changes ruffled a few feathers.",
+      "She knew her report would ruffle feathers at head office."
+    ],
+    "cloze": "If you challenge the senior team publicly, you'll ____.",
+    "clozeAnswer": "ruffle feathers",
+    "register": "informal",
+    "commonMistake": "Use the plural 'feathers': 'ruffle a few feathers', not 'ruffle a feather'.",
+    "tags": [
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-205",
+    "category": "general",
+    "stage": 4,
+    "phrase": "tread a fine line",
+    "pos": "idiom",
+    "meaning": "To act carefully between two things so you don't go too far either way.",
+    "ipa": "/trɛd ə ˈfaɪn ˈlaɪn/",
+    "collocations": [
+      "tread a fine line between A and B",
+      "walk a fine line",
+      "there's a fine line between A and B"
+    ],
+    "examples": [
+      "Managers tread a fine line between support and control.",
+      "Comedians walk a fine line between funny and offensive."
+    ],
+    "cloze": "Good negotiators ____ between being firm and being rude.",
+    "clozeAnswer": "tread a fine line",
+    "register": "neutral",
+    "commonMistake": "Not 'tread a thin line' — the usual adjective is 'fine'.",
+    "tags": [
+      "communication"
+    ]
+  },
+  {
+    "id": "v-g-206",
+    "category": "general",
+    "stage": 4,
+    "phrase": "paper over the cracks",
+    "pos": "idiom",
+    "meaning": "To hide a problem quickly instead of solving it properly.",
+    "ipa": "/ˈpeɪpɚ ˌoʊvɚ ðə ˈkræks/",
+    "collocations": [
+      "paper over the cracks",
+      "merely paper over the cracks",
+      "paper over problems"
+    ],
+    "examples": [
+      "The bonus only papered over the cracks in team morale.",
+      "Cutting prices will just paper over the cracks."
+    ],
+    "cloze": "A new logo won't fix the company; it will just ____.",
+    "clozeAnswer": "paper over the cracks",
+    "register": "neutral",
+    "commonMistake": "It means hiding a problem, not solving it. The verb is 'paper', not 'paint'.",
+    "tags": [
+      "problems",
+      "solutions"
+    ]
+  },
+  {
+    "id": "v-g-207",
+    "category": "general",
+    "stage": 4,
+    "phrase": "the jury is still out",
+    "pos": "idiom",
+    "meaning": "People have not yet decided whether something is good or true.",
+    "ipa": "/ðə ˈdʒʊri ɪz ˈstɪl ˈaʊt/",
+    "collocations": [
+      "the jury is still out on sth",
+      "the jury is out on whether ...",
+      "the jury is still out, but ..."
+    ],
+    "examples": [
+      "The jury is still out on whether the four-day week improves productivity.",
+      "On remote work, the jury is still out."
+    ],
+    "cloze": "____ on whether the new law will reduce crime.",
+    "clozeAnswer": "The jury is still out",
+    "register": "neutral",
+    "commonMistake": "Use 'on': 'the jury is still out on sth'. It means 'not decided yet', not 'the decision was negative'.",
+    "tags": [
+      "opinion",
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-208",
+    "category": "general",
+    "stage": 4,
+    "phrase": "a Pyrrhic victory",
+    "pos": "adjective + noun",
+    "meaning": "A win that costs so much that it is almost a defeat.",
+    "ipa": "/ə ˈpɪrɪk ˈvɪktɚi/",
+    "collocations": [
+      "a Pyrrhic victory",
+      "prove to be a Pyrrhic victory",
+      "win a Pyrrhic victory"
+    ],
+    "examples": [
+      "Winning the lawsuit was a Pyrrhic victory; the legal fees nearly bankrupted us.",
+      "The deal turned out to be a Pyrrhic victory for the buyer."
+    ],
+    "cloze": "Getting the contract at such a low price was ____.",
+    "clozeAnswer": "a Pyrrhic victory",
+    "register": "formal",
+    "commonMistake": "Spell it 'Pyrrhic' (capital P, double r, h). It means a win that costs too much.",
+    "tags": [
+      "success",
+      "failure"
+    ]
+  },
+  {
+    "id": "v-g-209",
+    "category": "general",
+    "stage": 4,
+    "phrase": "on the cusp of",
+    "pos": "prepositional phrase",
+    "meaning": "Very close to an important change or event.",
+    "ipa": "/ɑn ðə ˈkʌsp əv/",
+    "collocations": [
+      "on the cusp of a breakthrough",
+      "on the cusp of success",
+      "on the cusp of adulthood"
+    ],
+    "examples": [
+      "Scientists believe they are on the cusp of a breakthrough.",
+      "The company is on the cusp of becoming profitable."
+    ],
+    "cloze": "At 17, she was ____ adulthood and full of plans.",
+    "clozeAnswer": "on the cusp of",
+    "register": "formal",
+    "commonMistake": "Not 'in the cusp of' — use 'on the cusp of sth'.",
+    "tags": [
+      "change",
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-210",
+    "category": "general",
+    "stage": 4,
+    "phrase": "come into its own",
+    "pos": "idiom",
+    "meaning": "To become successful or useful because the right situation has come.",
+    "ipa": "/kʌm ˌɪntu ɪts ˈoʊn/",
+    "collocations": [
+      "come into its own",
+      "really come into her own",
+      "come into their own as leaders"
+    ],
+    "examples": [
+      "Video calling really came into its own during the pandemic.",
+      "She came into her own as a manager in her second year."
+    ],
+    "cloze": "The software ____ when the team grew to fifty people.",
+    "clozeAnswer": "came into its own",
+    "register": "neutral",
+    "commonMistake": "Match the possessive to the subject: 'it came into its own', 'she came into her own'.",
+    "tags": [
+      "success",
+      "change"
+    ]
+  },
+  {
+    "id": "v-g-211",
+    "category": "general",
+    "stage": 4,
+    "phrase": "a slippery slope",
+    "pos": "adjective + noun",
+    "meaning": "A small action that is likely to lead to worse ones.",
+    "ipa": "/ə ˈslɪpɚi ˈsloʊp/",
+    "collocations": [
+      "a slippery slope to sth",
+      "be on a slippery slope",
+      "the slippery slope argument"
+    ],
+    "examples": [
+      "Allowing one exception is a slippery slope.",
+      "Some critics say more cameras put us on a slippery slope to constant surveillance."
+    ],
+    "cloze": "Ignoring small mistakes can be ____ toward serious failures.",
+    "clozeAnswer": "a slippery slope",
+    "register": "neutral",
+    "commonMistake": "Not 'a slipping slope' — say 'a slippery slope (to/toward sth)'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-212",
+    "category": "general",
+    "stage": 4,
+    "phrase": "move the goalposts",
+    "pos": "idiom",
+    "meaning": "To unfairly change the rules or targets after something has started.",
+    "ipa": "/muv ðə ˈɡoʊlˌpoʊsts/",
+    "collocations": [
+      "move the goalposts",
+      "keep moving the goalposts",
+      "shift the goalposts"
+    ],
+    "examples": [
+      "Every time we meet the target, management moves the goalposts.",
+      "It's unfair to move the goalposts halfway through the year."
+    ],
+    "cloze": "The client keeps ____, so we never know when we're finished.",
+    "clozeAnswer": "moving the goalposts",
+    "register": "neutral",
+    "commonMistake": "Use the plural with 'the': 'move the goalposts', not 'move the goal'.",
+    "tags": [
+      "fairness",
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-213",
+    "category": "general",
+    "stage": 4,
+    "phrase": "throw the baby out with the bathwater",
+    "pos": "idiom",
+    "meaning": "To get rid of something good while trying to remove something bad.",
+    "ipa": "/θroʊ ðə ˈbeɪbi ˈaʊt wɪð ðə ˈbæθˌwɔtɚ/",
+    "collocations": [
+      "throw the baby out with the bathwater",
+      "don't throw the baby out with the bathwater",
+      "risk throwing the baby out with the bathwater"
+    ],
+    "examples": [
+      "The system has flaws, but let's not throw the baby out with the bathwater.",
+      "Canceling the whole program would be throwing the baby out with the bathwater."
+    ],
+    "cloze": "Fix the bugs, but don't ____ by rebuilding the whole app.",
+    "clozeAnswer": "throw the baby out with the bathwater",
+    "register": "informal",
+    "commonMistake": "Use the full idiom: 'throw the baby out with the bathwater', not 'with the water'.",
+    "tags": [
+      "decisions",
+      "solutions"
+    ]
+  },
+  {
+    "id": "v-g-214",
+    "category": "general",
+    "stage": 4,
+    "phrase": "let sleeping dogs lie",
+    "pos": "idiom",
+    "meaning": "To avoid talking about an old problem because it could cause trouble again.",
+    "ipa": "/lɛt ˈslipɪŋ ˈdɔɡz ˈlaɪ/",
+    "collocations": [
+      "let sleeping dogs lie",
+      "better to let sleeping dogs lie",
+      "decide to let sleeping dogs lie"
+    ],
+    "examples": [
+      "I wanted to raise the old dispute, but my manager told me to let sleeping dogs lie.",
+      "Sometimes it's wiser to let sleeping dogs lie."
+    ],
+    "cloze": "The conflict is finally over, so ____.",
+    "clozeAnswer": "let sleeping dogs lie",
+    "register": "neutral",
+    "commonMistake": "Not 'let sleeping dogs lay' — use 'lie' (to rest).",
+    "tags": [
+      "problems",
+      "relationships"
+    ]
+  },
+  {
+    "id": "v-g-215",
+    "category": "general",
+    "stage": 4,
+    "phrase": "have an ax to grind",
+    "pos": "idiom",
+    "meaning": "To have a private, often hidden reason for your opinion or complaint.",
+    "ipa": "/hæv ən ˈæks tə ˈɡraɪnd/",
+    "collocations": [
+      "have an ax to grind with sb",
+      "have no ax to grind",
+      "a personal ax to grind"
+    ],
+    "examples": [
+      "He has an ax to grind with his former employer.",
+      "I have no ax to grind here; I just want the facts."
+    ],
+    "cloze": "Ignore her review; she ____ with the restaurant owner.",
+    "clozeAnswer": "has an ax to grind",
+    "register": "informal",
+    "commonMistake": "American spelling is 'ax'; British is 'axe'. It suggests a hidden personal motive.",
+    "tags": [
+      "argument",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-216",
+    "category": "general",
+    "stage": 4,
+    "phrase": "take umbrage at",
+    "pos": "verb phrase",
+    "meaning": "To feel offended by something.",
+    "ipa": "/teɪk ˈʌmbrɪdʒ æt/",
+    "collocations": [
+      "take umbrage at sth",
+      "take umbrage at a remark",
+      "be quick to take umbrage"
+    ],
+    "examples": [
+      "The director took umbrage at the suggestion that he was out of touch.",
+      "Some readers took umbrage at the article's tone."
+    ],
+    "cloze": "She ____ being called 'junior' in front of the client.",
+    "clozeAnswer": "took umbrage at",
+    "register": "formal",
+    "commonMistake": "Not 'make umbrage' or 'take an umbrage' — say 'take umbrage at sth'.",
+    "tags": [
+      "emotions"
+    ]
+  },
+  {
+    "id": "v-g-217",
+    "category": "general",
+    "stage": 4,
+    "phrase": "give short shrift to",
+    "pos": "idiom",
+    "meaning": "To give very little attention or consideration to something.",
+    "ipa": "/ɡɪv ˈʃɔrt ˈʃrɪft tu/",
+    "collocations": [
+      "give short shrift to sth",
+      "give sb short shrift",
+      "get short shrift from sb"
+    ],
+    "examples": [
+      "The report gives short shrift to the environmental costs.",
+      "The judge gave the argument short shrift."
+    ],
+    "cloze": "Most textbooks ____ the role of women in the war.",
+    "clozeAnswer": "give short shrift to",
+    "register": "formal",
+    "commonMistake": "Not 'give short shift' — the word is 'shrift'.",
+    "tags": [
+      "argument"
+    ]
+  },
+  {
+    "id": "v-g-218",
+    "category": "general",
+    "stage": 4,
+    "phrase": "par for the course",
+    "pos": "idiom",
+    "meaning": "Normal and expected, especially for something unpleasant.",
+    "ipa": "/ˈpɑr fɚ ðə ˈkɔrs/",
+    "collocations": [
+      "be par for the course",
+      "that's par for the course",
+      "par for the course in this industry"
+    ],
+    "examples": [
+      "Long hours are par for the course in consulting.",
+      "Delays are par for the course with this airline."
+    ],
+    "cloze": "Last-minute changes are ____ when you work with startups.",
+    "clozeAnswer": "par for the course",
+    "register": "neutral",
+    "commonMistake": "Not 'part of the course' — the word is 'par' (a golf term for the normal score).",
+    "tags": [
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-219",
+    "category": "general",
+    "stage": 4,
+    "phrase": "a mixed bag",
+    "pos": "noun phrase",
+    "meaning": "A group of things that are partly good and partly bad.",
+    "ipa": "/ə ˈmɪkst ˈbæɡ/",
+    "collocations": [
+      "a mixed bag of results",
+      "a bit of a mixed bag",
+      "a mixed bag of reviews"
+    ],
+    "examples": [
+      "The results were a mixed bag: sales rose, but profits fell.",
+      "The conference was a bit of a mixed bag."
+    ],
+    "cloze": "Reviews of the new phone are ____: great camera, poor battery.",
+    "clozeAnswer": "a mixed bag",
+    "register": "informal",
+    "commonMistake": "Not 'a mix bag' — use 'mixed'.",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-g-220",
+    "category": "general",
+    "stage": 4,
+    "phrase": "have it both ways",
+    "pos": "idiom",
+    "meaning": "To want two things that cannot exist together.",
+    "ipa": "/hæv ɪt ˈboʊθ ˈweɪz/",
+    "collocations": [
+      "you can't have it both ways",
+      "want to have it both ways",
+      "try to have it both ways"
+    ],
+    "examples": [
+      "You can't have it both ways: either cut costs or hire more staff.",
+      "Politicians who want to have it both ways often lose trust."
+    ],
+    "cloze": "The company wants faster delivery and lower prices, but it can't ____.",
+    "clozeAnswer": "have it both ways",
+    "register": "neutral",
+    "commonMistake": "Not 'have it two ways' — the phrase is 'have it both ways', usually with 'can't'.",
+    "tags": [
+      "argument",
+      "decisions"
+    ]
+  },
+  {
+    "id": "v-g-221",
+    "category": "general",
+    "stage": 4,
+    "phrase": "pour cold water on",
+    "pos": "idiom",
+    "meaning": "To criticize an idea or plan so that people lose interest in it.",
+    "ipa": "/pɔr ˈkoʊld ˈwɔtɚ ɑn/",
+    "collocations": [
+      "pour cold water on an idea",
+      "pour cold water on hopes",
+      "pour cold water on a plan"
+    ],
+    "examples": [
+      "The finance director poured cold water on our expansion plans.",
+      "The latest data poured cold water on hopes of a quick recovery."
+    ],
+    "cloze": "Whenever someone suggests something new, he ____ it.",
+    "clozeAnswer": "pours cold water on",
+    "register": "neutral",
+    "commonMistake": "Not 'throw cold water to' — say 'pour/throw cold water on sth'.",
+    "tags": [
+      "disagreeing",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-222",
+    "category": "general",
+    "stage": 4,
+    "phrase": "steal sb's thunder",
+    "pos": "idiom",
+    "meaning": "To take attention or praise that should go to someone else.",
+    "ipa": "/stil ˈsʌmbədiz ˈθʌndɚ/",
+    "collocations": [
+      "steal sb's thunder",
+      "steal the show",
+      "have your thunder stolen"
+    ],
+    "examples": [
+      "My colleague stole my thunder by presenting my idea first.",
+      "The competitor stole our thunder with an earlier launch."
+    ],
+    "cloze": "I was about to announce the news, but my boss ____.",
+    "clozeAnswer": "stole my thunder",
+    "register": "informal",
+    "commonMistake": "Use a possessive: 'steal my thunder', not 'steal the thunder from me'.",
+    "tags": [
+      "relationships",
+      "success"
+    ]
+  },
+  {
+    "id": "v-g-223",
+    "category": "general",
+    "stage": 4,
+    "phrase": "eat humble pie",
+    "pos": "idiom",
+    "meaning": "To admit that you were wrong, often in an embarrassing way.",
+    "ipa": "/it ˈhʌmbəl ˈpaɪ/",
+    "collocations": [
+      "eat humble pie",
+      "be forced to eat humble pie",
+      "a slice of humble pie"
+    ],
+    "examples": [
+      "After his prediction proved wrong, the analyst had to eat humble pie.",
+      "The company ate humble pie and apologized to customers."
+    ],
+    "cloze": "When the data proved her right, her critics had to ____.",
+    "clozeAnswer": "eat humble pie",
+    "register": "informal",
+    "commonMistake": "No article: 'eat humble pie', not 'eat a humble pie'. Americans also say 'eat crow'.",
+    "tags": [
+      "failure",
+      "attitudes"
+    ]
+  },
+  {
+    "id": "v-g-224",
+    "category": "general",
+    "stage": 4,
+    "phrase": "cross that bridge when we come to it",
+    "pos": "idiom",
+    "meaning": "To deal with a problem only when it actually happens, not before.",
+    "ipa": "/krɔs ˈðæt ˈbrɪdʒ wɛn wi ˈkʌm tu ɪt/",
+    "collocations": [
+      "we'll cross that bridge when we come to it",
+      "cross that bridge when you come to it",
+      "let's cross that bridge when we get there"
+    ],
+    "examples": [
+      "If the client asks for a discount, we'll cross that bridge when we come to it.",
+      "Funding for year two? Let's cross that bridge when we come to it."
+    ],
+    "cloze": "Don't worry about the visa yet; we'll ____.",
+    "clozeAnswer": "cross that bridge when we come to it",
+    "register": "informal",
+    "commonMistake": "Not 'pass that bridge' — the verb is 'cross'.",
+    "tags": [
+      "decisions",
+      "time"
+    ]
+  },
+  {
+    "id": "v-g-225",
+    "category": "general",
+    "stage": 4,
+    "phrase": "sweep sth under the rug",
+    "pos": "idiom",
+    "meaning": "To hide a problem or mistake instead of dealing with it.",
+    "ipa": "/swip ˈsʌmθɪŋ ˈʌndɚ ðə ˈrʌɡ/",
+    "collocations": [
+      "sweep sth under the rug",
+      "sweep problems under the rug",
+      "can't be swept under the rug"
+    ],
+    "examples": [
+      "The company tried to sweep the complaints under the rug.",
+      "These issues can't be swept under the rug forever."
+    ],
+    "cloze": "The scandal was ____ for years until a reporter found the documents.",
+    "clozeAnswer": "swept under the rug",
+    "register": "neutral",
+    "commonMistake": "American English says 'under the rug'; British English says 'under the carpet'.",
+    "tags": [
+      "problems"
+    ]
+  }
+]

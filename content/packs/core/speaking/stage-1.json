@@ -1,0 +1,1573 @@
+[
+  {
+    "id": "s1-p1-01",
+    "stage": 1,
+    "type": "part1",
+    "topic": "work",
+    "title": "Your job",
+    "instructions": "Answer each question in 2-4 sentences. Give a reason or an example each time.",
+    "questions": [
+      "What do you do for work?",
+      "What does a typical day at work look like for you?",
+      "Which part of your job do you enjoy most?",
+      "Do you usually work alone or with other people?",
+      "Is there anything about your job you would like to change?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "To be honest, ...",
+      "What I like most about it is ...",
+      "Most days, I ..."
+    ]
+  },
+  {
+    "id": "s1-p1-02",
+    "stage": 1,
+    "type": "part1",
+    "topic": "hometown",
+    "title": "Your hometown",
+    "instructions": "Answer each question in a few sentences. Do not stop at yes or no; add a reason.",
+    "questions": [
+      "Where is your hometown?",
+      "What is your hometown famous for?",
+      "Has your hometown changed much since you were a child?",
+      "What do people there usually do on weekends?",
+      "Would you like to live there in the future? Why or why not?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "It's quite a ... place.",
+      "Back home, people usually ...",
+      "Compared to when I was a kid, ..."
+    ]
+  },
+  {
+    "id": "s1-p1-03",
+    "stage": 1,
+    "type": "part1",
+    "topic": "routines",
+    "title": "Your daily routine",
+    "instructions": "Give short, natural answers of 2-3 sentences. Add one personal detail to each answer.",
+    "questions": [
+      "What time do you usually get up?",
+      "What is the first thing you do in the morning?",
+      "Is your routine different on weekdays and weekends?",
+      "Which part of the day is the busiest for you?",
+      "Would you like to change anything about your routine?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "Usually, the first thing I do is ...",
+      "It depends on the day, but ...",
+      "I'm more of a morning person, so ..."
+    ]
+  },
+  {
+    "id": "s1-p1-04",
+    "stage": 1,
+    "type": "part1",
+    "topic": "apps",
+    "title": "Apps on your phone",
+    "instructions": "Answer each question in 2-4 sentences. Give a reason or an example each time.",
+    "questions": [
+      "Which apps do you use most often?",
+      "Is there an app you could not live without?",
+      "Do you prefer free apps or paid apps?",
+      "How do you usually find new apps?",
+      "Have you ever deleted an app because you used it too much?",
+      "Do you think people spend too much time on apps?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I use it almost every day because ...",
+      "To be honest, I'm a bit addicted to ...",
+      "I'd say the most useful one is ..."
+    ]
+  },
+  {
+    "id": "s1-p1-05",
+    "stage": 1,
+    "type": "part1",
+    "topic": "food",
+    "title": "Food and cooking",
+    "instructions": "Answer each question in a few sentences. Do not stop at yes or no; add a reason.",
+    "questions": [
+      "What kind of food do you like to eat?",
+      "Do you cook at home often?",
+      "Who taught you how to cook?",
+      "Is there a dish from your country that you think everyone should try?",
+      "Do you prefer eating at home or eating out?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I'm a big fan of ...",
+      "It's not very complicated to make. You just ...",
+      "If I had to choose, I'd go for ..."
+    ]
+  },
+  {
+    "id": "s1-p1-06",
+    "stage": 1,
+    "type": "part1",
+    "topic": "weather",
+    "title": "Weather and seasons",
+    "instructions": "Give short, natural answers of 2-3 sentences. Add one personal detail to each answer.",
+    "questions": [
+      "What is the weather usually like where you live?",
+      "Which season do you like best?",
+      "Does the weather change your mood?",
+      "What do you like to do when it rains?",
+      "Do you check the weather forecast every day?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "It gets really hot in ...",
+      "When the weather is nice, I tend to ...",
+      "I'm not a big fan of ..."
+    ]
+  },
+  {
+    "id": "s1-p1-07",
+    "stage": 1,
+    "type": "part1",
+    "topic": "reading",
+    "title": "Reading habits",
+    "instructions": "Answer each question in 2-4 sentences. Give a reason or an example each time.",
+    "questions": [
+      "Do you like reading?",
+      "What kinds of things do you usually read?",
+      "Do you prefer paper books or reading on a screen?",
+      "When do you usually find time to read?",
+      "Did you read a lot when you were a child?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "These days, I mostly read ...",
+      "I used to read a lot more when ...",
+      "I find it easier to ..."
+    ]
+  },
+  {
+    "id": "s1-p1-08",
+    "stage": 1,
+    "type": "part1",
+    "topic": "music",
+    "title": "Music in your life",
+    "instructions": "Answer each question in a few sentences. Do not stop at yes or no; add a reason.",
+    "questions": [
+      "What kind of music do you enjoy?",
+      "When do you usually listen to music?",
+      "Do you listen to music while you work?",
+      "Have your music tastes changed over the years?",
+      "Have you ever learned to play an instrument?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I'm really into ...",
+      "It helps me focus when ...",
+      "When I was younger, I used to ..."
+    ]
+  },
+  {
+    "id": "s1-p1-09",
+    "stage": 1,
+    "type": "part1",
+    "topic": "transport",
+    "title": "Getting around your city",
+    "instructions": "Give short, natural answers of 2-3 sentences. Add one personal detail to each answer.",
+    "questions": [
+      "How do you usually travel around your city?",
+      "How long does it take you to get to work?",
+      "Is public transport good where you live?",
+      "Do you prefer driving or being a passenger?",
+      "How would you improve transport in your city?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "Most of the time, I take ...",
+      "The main problem is that ...",
+      "It would be much better if ..."
+    ]
+  },
+  {
+    "id": "s1-p1-10",
+    "stage": 1,
+    "type": "part1",
+    "topic": "weekends",
+    "title": "How you spend weekends",
+    "instructions": "Answer each question in 2-4 sentences. Give a reason or an example each time.",
+    "questions": [
+      "What do you usually do on weekends?",
+      "Do you prefer busy weekends or quiet ones?",
+      "Do you ever work on weekends?",
+      "Who do you usually spend your weekends with?",
+      "What did you do last weekend?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "On a typical weekend, I ...",
+      "I try not to ... on weekends.",
+      "Last weekend, I actually ..."
+    ]
+  },
+  {
+    "id": "s1-p1-11",
+    "stage": 1,
+    "type": "part1",
+    "topic": "friends",
+    "title": "Friends and friendship",
+    "instructions": "Answer each question in a few sentences. Do not stop at yes or no; add a reason.",
+    "questions": [
+      "Do you have a lot of friends or just a few close ones?",
+      "How do you usually keep in touch with your friends?",
+      "What do you like doing together?",
+      "Have you made any new friends through work?",
+      "What makes someone a good friend?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I'd say I have a small group of ...",
+      "We usually keep in touch through ...",
+      "For me, a good friend is someone who ..."
+    ]
+  },
+  {
+    "id": "s1-p1-12",
+    "stage": 1,
+    "type": "part1",
+    "topic": "sleep",
+    "title": "Sleep and rest",
+    "instructions": "Give short, natural answers of 2-3 sentences. Add one personal detail to each answer.",
+    "questions": [
+      "How many hours do you usually sleep?",
+      "Do you find it easy to fall asleep?",
+      "Do you ever take naps during the day?",
+      "What do you do before you go to bed?",
+      "Do you think you get enough rest?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I usually get around ... hours.",
+      "If I'm honest, I often ...",
+      "One thing that helps me is ..."
+    ]
+  },
+  {
+    "id": "s1-p2-01",
+    "stage": 1,
+    "type": "part2",
+    "topic": "technology",
+    "title": "A useful app",
+    "instructions": "Read the card and make notes for one minute. Then speak for up to 90 seconds and cover every point.",
+    "questions": [
+      "Would you recommend it to your friends?"
+    ],
+    "cueCard": {
+      "topic": "Describe an app that you find very useful.",
+      "bullets": [
+        "what the app is",
+        "how you found it",
+        "how often you use it"
+      ],
+      "closing": "and explain why it is so useful to you."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "The app I'd like to talk about is ...",
+      "I first came across it when ...",
+      "The main reason it's so useful is ..."
+    ]
+  },
+  {
+    "id": "s1-p2-02",
+    "stage": 1,
+    "type": "part2",
+    "topic": "work",
+    "title": "A colleague you work well with",
+    "instructions": "Use the minute to write a few key words. Then talk for up to 90 seconds without stopping.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a person you work well with.",
+      "bullets": [
+        "who this person is",
+        "how you met",
+        "what kind of work you do together"
+      ],
+      "closing": "and explain why you work well together."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I'm going to talk about ...",
+      "We first met when ...",
+      "What makes it work is that ..."
+    ]
+  },
+  {
+    "id": "s1-p2-03",
+    "stage": 1,
+    "type": "part2",
+    "topic": "places",
+    "title": "A place where you relax",
+    "instructions": "Read the card and make notes for one minute. Then speak for up to 90 seconds and cover every point.",
+    "questions": [
+      "Do you usually go there alone or with other people?"
+    ],
+    "cueCard": {
+      "topic": "Describe a place where you like to relax.",
+      "bullets": [
+        "where it is",
+        "how often you go there",
+        "what you do there"
+      ],
+      "closing": "and explain why this place helps you relax."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "There's a place near ... that I really like.",
+      "Whenever I feel stressed, I ...",
+      "I think the reason is that ..."
+    ]
+  },
+  {
+    "id": "s1-p2-04",
+    "stage": 1,
+    "type": "part2",
+    "topic": "food",
+    "title": "A meal you really enjoyed",
+    "instructions": "Use the minute to write a few key words. Then talk for up to 90 seconds without stopping.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a meal you really enjoyed.",
+      "bullets": [
+        "where you had it",
+        "who you were with",
+        "what you ate"
+      ],
+      "closing": "and explain why you enjoyed it so much."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I still remember a meal I had ...",
+      "We ordered ...",
+      "What made it special was ..."
+    ]
+  },
+  {
+    "id": "s1-p2-05",
+    "stage": 1,
+    "type": "part2",
+    "topic": "travel",
+    "title": "A short trip you enjoyed",
+    "instructions": "Read the card and make notes for one minute. Then speak for up to 90 seconds and cover every point.",
+    "questions": [
+      "Would you like to go there again?"
+    ],
+    "cueCard": {
+      "topic": "Describe a short trip that you enjoyed.",
+      "bullets": [
+        "where you went",
+        "who you went with",
+        "what you did there"
+      ],
+      "closing": "and explain why you enjoyed this trip."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "A couple of years ago, I went to ...",
+      "On the first day, we ...",
+      "The best part was ..."
+    ]
+  },
+  {
+    "id": "s1-p2-06",
+    "stage": 1,
+    "type": "part2",
+    "topic": "skills",
+    "title": "A skill you learned recently",
+    "instructions": "Use the minute to write a few key words. Then talk for up to 90 seconds without stopping.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a skill you learned recently.",
+      "bullets": [
+        "what the skill is",
+        "how you learned it",
+        "how long it took you"
+      ],
+      "closing": "and explain how this skill helps you now."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "Recently, I learned how to ...",
+      "At first, it was quite hard because ...",
+      "Now it helps me to ..."
+    ]
+  },
+  {
+    "id": "s1-p2-07",
+    "stage": 1,
+    "type": "part2",
+    "topic": "gifts",
+    "title": "A gift you gave someone",
+    "instructions": "Read the card and make notes for one minute. Then speak for up to 90 seconds and cover every point.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a gift you gave to someone.",
+      "bullets": [
+        "who you gave it to",
+        "what the gift was",
+        "why you chose it"
+      ],
+      "closing": "and explain how the person felt about it."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I'd like to talk about a gift I gave to ...",
+      "I chose it because ...",
+      "When they opened it, they ..."
+    ]
+  },
+  {
+    "id": "s1-p2-08",
+    "stage": 1,
+    "type": "part2",
+    "topic": "reading",
+    "title": "A book you would recommend",
+    "instructions": "Use the minute to write a few key words. Then talk for up to 90 seconds without stopping.",
+    "questions": [
+      "Do you think people read less than they used to?"
+    ],
+    "cueCard": {
+      "topic": "Describe a book you would recommend to others.",
+      "bullets": [
+        "what the book is",
+        "what it is about",
+        "when you read it"
+      ],
+      "closing": "and explain why you would recommend it."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "The book I'd recommend is ...",
+      "Basically, it's about ...",
+      "I think anyone who ... would enjoy it."
+    ]
+  },
+  {
+    "id": "s1-p2-09",
+    "stage": 1,
+    "type": "part2",
+    "topic": "technology",
+    "title": "A device you use every day",
+    "instructions": "Read the card and make notes for one minute. Then speak for up to 90 seconds and cover every point.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a piece of technology you use every day.",
+      "bullets": [
+        "what it is",
+        "when you got it",
+        "what you use it for"
+      ],
+      "closing": "and explain how your life would be different without it."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I use my ... pretty much every day.",
+      "I mainly use it for ...",
+      "Without it, I'd probably ..."
+    ]
+  },
+  {
+    "id": "s1-p2-10",
+    "stage": 1,
+    "type": "part2",
+    "topic": "education",
+    "title": "A teacher you remember",
+    "instructions": "Use the minute to write a few key words. Then talk for up to 90 seconds without stopping.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a teacher who helped you.",
+      "bullets": [
+        "who this teacher was",
+        "what subject they taught",
+        "what they were like"
+      ],
+      "closing": "and explain how this teacher helped you."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "The teacher I remember best is ...",
+      "She always used to ...",
+      "Thanks to her, I ..."
+    ]
+  },
+  {
+    "id": "s1-p2-11",
+    "stage": 1,
+    "type": "part2",
+    "topic": "culture",
+    "title": "A celebration you enjoyed",
+    "instructions": "Read the card and make notes for one minute. Then speak for up to 90 seconds and cover every point.",
+    "questions": [
+      "Are celebrations in your country changing?"
+    ],
+    "cueCard": {
+      "topic": "Describe a celebration you enjoyed.",
+      "bullets": [
+        "what the celebration was",
+        "where it took place",
+        "who was there"
+      ],
+      "closing": "and explain why you enjoyed it."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "One celebration I really enjoyed was ...",
+      "There were lots of people, including ...",
+      "It was memorable because ..."
+    ]
+  },
+  {
+    "id": "s1-p2-12",
+    "stage": 1,
+    "type": "part2",
+    "topic": "helping",
+    "title": "A time you helped someone",
+    "instructions": "Use the minute to write a few key words. Then talk for up to 90 seconds without stopping.",
+    "questions": [],
+    "cueCard": {
+      "topic": "Describe a time when you helped someone.",
+      "bullets": [
+        "who you helped",
+        "what the problem was",
+        "what you did"
+      ],
+      "closing": "and explain how you felt after helping."
+    },
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "A while ago, a friend of mine ...",
+      "So what I did was ...",
+      "Afterwards, I felt ..."
+    ]
+  },
+  {
+    "id": "s1-p3-01",
+    "stage": 1,
+    "type": "part3",
+    "topic": "technology",
+    "title": "Technology at home",
+    "instructions": "Answer each question in 3-5 sentences. Give your opinion, a reason and an example.",
+    "questions": [
+      "How has technology changed the way families spend time at home?",
+      "Do you think children use phones and tablets too much?",
+      "What are the good and bad sides of smart home devices?",
+      "Should parents limit how much time their children spend online?",
+      "Do older people find new technology difficult? Why?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "I'd say that ...",
+      "On the one hand, ... On the other hand, ...",
+      "A good example of this is ..."
+    ]
+  },
+  {
+    "id": "s1-p3-02",
+    "stage": 1,
+    "type": "part3",
+    "topic": "work",
+    "title": "Work and free time",
+    "instructions": "Give your opinion on each question and explain why. Try to mention people in general, not only yourself.",
+    "questions": [
+      "Why do some people find it hard to stop thinking about work?",
+      "Is it better to have a well-paid job or a job with more free time?",
+      "How can companies help their staff have a better work-life balance?",
+      "Do people in your country work longer hours than before?",
+      "What do people usually do to relax after work?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "In my opinion, ...",
+      "The main reason is that ...",
+      "It depends on the person, but ..."
+    ]
+  },
+  {
+    "id": "s1-p3-03",
+    "stage": 1,
+    "type": "part3",
+    "topic": "society",
+    "title": "City life and country life",
+    "instructions": "Answer each question in 3-5 sentences. Give your opinion, a reason and an example.",
+    "questions": [
+      "Why do many young people move to big cities?",
+      "What are the advantages of living in the countryside?",
+      "Is life in cities getting easier or harder?",
+      "How can small towns attract more people?",
+      "Do you think more people will move back to the countryside in the future?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "I think most people move because ...",
+      "The biggest advantage is ...",
+      "In the future, I expect ..."
+    ]
+  },
+  {
+    "id": "s1-p3-04",
+    "stage": 1,
+    "type": "part3",
+    "topic": "health",
+    "title": "Healthy eating",
+    "instructions": "Give your opinion on each question and explain why. Try to mention people in general, not only yourself.",
+    "questions": [
+      "Why do people eat more fast food these days?",
+      "Who should be responsible for teaching children about healthy food?",
+      "Is healthy food too expensive for many families?",
+      "Should schools only serve healthy meals?",
+      "How have eating habits in your country changed?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "The way I see it, ...",
+      "One reason is that ...",
+      "For instance, ..."
+    ]
+  },
+  {
+    "id": "s1-p3-05",
+    "stage": 1,
+    "type": "part3",
+    "topic": "education",
+    "title": "Learning online",
+    "instructions": "Answer each question in 3-5 sentences. Give your opinion, a reason and an example.",
+    "questions": [
+      "What are the advantages of taking courses online?",
+      "Is it harder to stay motivated when you study online?",
+      "Can online learning replace teachers in a classroom?",
+      "What kind of skills are easy to learn online?",
+      "Will universities look very different in twenty years?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "One big advantage is ...",
+      "I'm not sure that ...",
+      "Some skills, like ..., are much easier to ..."
+    ]
+  },
+  {
+    "id": "s1-p3-06",
+    "stage": 1,
+    "type": "part3",
+    "topic": "shopping",
+    "title": "Shopping online and in stores",
+    "instructions": "Give your opinion on each question and explain why. Try to mention people in general, not only yourself.",
+    "questions": [
+      "Why do people prefer shopping online these days?",
+      "What do we lose when local stores close?",
+      "Do people buy more things than they need?",
+      "Are online reviews useful when you buy something?",
+      "Will physical stores still exist in the future?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "It's much more convenient because ...",
+      "The problem is that ...",
+      "I'd say people trust reviews because ..."
+    ]
+  },
+  {
+    "id": "s1-p3-07",
+    "stage": 1,
+    "type": "part3",
+    "topic": "social media",
+    "title": "Friendship and social media",
+    "instructions": "Answer each question in 3-5 sentences. Give your opinion, a reason and an example.",
+    "questions": [
+      "Has social media made it easier to keep friends?",
+      "Is it possible to have a real friendship online?",
+      "Why do some people share so much about their lives online?",
+      "Do people have fewer close friends now than in the past?",
+      "What makes a friendship last for many years?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "In some ways, yes, because ...",
+      "It's true that ..., but ...",
+      "I think the key thing is ..."
+    ]
+  },
+  {
+    "id": "s1-p3-08",
+    "stage": 1,
+    "type": "part3",
+    "topic": "transport",
+    "title": "Public transport",
+    "instructions": "Give your opinion on each question and explain why. Try to mention people in general, not only yourself.",
+    "questions": [
+      "Why do some people prefer cars to public transport?",
+      "What can governments do to make public transport more popular?",
+      "Should public transport be free?",
+      "How does traffic affect people's daily lives?",
+      "Will electric cars solve the problem of pollution in cities?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "A lot of people prefer cars because ...",
+      "If transport were cheaper, ...",
+      "I don't think it's that simple."
+    ]
+  },
+  {
+    "id": "s1-p3-09",
+    "stage": 1,
+    "type": "part3",
+    "topic": "travel",
+    "title": "Tourism",
+    "instructions": "Answer each question in 3-5 sentences. Give your opinion, a reason and an example.",
+    "questions": [
+      "Why do people enjoy traveling to other countries?",
+      "How does tourism help local communities?",
+      "Can tourism cause problems for a city?",
+      "Is it better to travel alone or in a group?",
+      "How has the internet changed the way people plan trips?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "I think people travel because ...",
+      "It brings a lot of money, but ...",
+      "These days, most people ..."
+    ]
+  },
+  {
+    "id": "s1-p3-10",
+    "stage": 1,
+    "type": "part3",
+    "topic": "reading",
+    "title": "Reading in the digital age",
+    "instructions": "Give your opinion on each question and explain why. Try to mention people in general, not only yourself.",
+    "questions": [
+      "Do young people read less than older people?",
+      "Is reading on a screen as good as reading a printed book?",
+      "Why is reading important for children?",
+      "Should public libraries still receive money from the government?",
+      "Will printed newspapers disappear?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "From what I've seen, ...",
+      "It's not exactly the same, because ...",
+      "I believe libraries are still important because ..."
+    ]
+  },
+  {
+    "id": "s1-p3-11",
+    "stage": 1,
+    "type": "part3",
+    "topic": "sport",
+    "title": "Sport and exercise",
+    "instructions": "Answer each question in 3-5 sentences. Give your opinion, a reason and an example.",
+    "questions": [
+      "Why don't some adults exercise regularly?",
+      "Should sport be compulsory at school?",
+      "Do professional athletes earn too much money?",
+      "How can cities encourage people to be more active?",
+      "Is it better to exercise alone or in a team?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "I think the main problem is time.",
+      "It would help if ...",
+      "Personally, I prefer ... because ..."
+    ]
+  },
+  {
+    "id": "s1-p3-12",
+    "stage": 1,
+    "type": "part3",
+    "topic": "culture",
+    "title": "Music and culture",
+    "instructions": "Give your opinion on each question and explain why. Try to mention people in general, not only yourself.",
+    "questions": [
+      "Why is music important in people's lives?",
+      "Do young people still listen to traditional music in your country?",
+      "Should children learn to play an instrument at school?",
+      "How has streaming changed the music industry?",
+      "Can music bring people from different cultures together?"
+    ],
+    "followUp": [],
+    "prepSeconds": 0,
+    "speakingSeconds": 120,
+    "usefulPhrases": [
+      "Music helps people to ...",
+      "Not as much as before, because ...",
+      "A good example is ..."
+    ]
+  },
+  {
+    "id": "s1-rt-01",
+    "stage": 1,
+    "type": "retell",
+    "topic": "technology",
+    "title": "A technology news story",
+    "instructions": "Retell a news story about technology that you read or heard this week. Explain the main facts and give your opinion.",
+    "questions": [
+      "What was the story about?",
+      "Who was involved?",
+      "Why was it in the news?",
+      "Do you think it will affect you?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I read a story this week about ...",
+      "Basically, what happened was ...",
+      "I think it matters because ..."
+    ]
+  },
+  {
+    "id": "s1-rt-02",
+    "stage": 1,
+    "type": "retell",
+    "topic": "health",
+    "title": "A health tip you heard",
+    "instructions": "Retell a short article or video about health that you saw this week. Explain the main advice and say if you agree.",
+    "questions": [
+      "What was the article or video about?",
+      "What advice did it give?",
+      "Is the advice easy to follow?",
+      "Will you try it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I came across a video about ...",
+      "The main advice was to ...",
+      "I'm going to try it because ..."
+    ]
+  },
+  {
+    "id": "s1-rt-03",
+    "stage": 1,
+    "type": "retell",
+    "topic": "travel",
+    "title": "A place someone showed online",
+    "instructions": "Retell a video, post or article from this week about a place in another country. Describe the place and say if you would like to go.",
+    "questions": [
+      "Where was the place?",
+      "What did the video or article show?",
+      "What was the most interesting detail?",
+      "Would you like to visit it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I watched a video about ...",
+      "What surprised me was ...",
+      "I'd love to go there because ..."
+    ]
+  },
+  {
+    "id": "s1-rt-04",
+    "stage": 1,
+    "type": "retell",
+    "topic": "people",
+    "title": "A story a colleague told you",
+    "instructions": "Retell a story that a friend or colleague told you this week. Tell it in order, from beginning to end.",
+    "questions": [
+      "Who told you the story?",
+      "What happened first?",
+      "How did it end?",
+      "How did you react?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "A colleague of mine told me that ...",
+      "So, first of all, ...",
+      "In the end, ..."
+    ]
+  },
+  {
+    "id": "s1-rt-05",
+    "stage": 1,
+    "type": "retell",
+    "topic": "podcasts",
+    "title": "A podcast episode you enjoyed",
+    "instructions": "Retell a podcast episode you listened to this week. Explain the main idea and why you enjoyed it.",
+    "questions": [
+      "What was the podcast called?",
+      "What was this episode about?",
+      "What was the most interesting part?",
+      "Would you recommend it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "This week, I listened to an episode of ...",
+      "The main idea was that ...",
+      "What I liked was ..."
+    ]
+  },
+  {
+    "id": "s1-rt-06",
+    "stage": 1,
+    "type": "retell",
+    "topic": "social media",
+    "title": "A post that got attention",
+    "instructions": "Retell a social media post from this week that many people talked about. Explain why it got so much attention.",
+    "questions": [
+      "What was the post about?",
+      "Who posted it?",
+      "How did people react?",
+      "What do you think about it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "There was a post this week that ...",
+      "A lot of people were saying ...",
+      "Honestly, I think ..."
+    ]
+  },
+  {
+    "id": "s1-rt-07",
+    "stage": 1,
+    "type": "retell",
+    "topic": "food",
+    "title": "A recipe or cooking video",
+    "instructions": "Retell a recipe or cooking video you saw this week. Explain the steps in order and say if you would make it.",
+    "questions": [
+      "What dish was it?",
+      "What were the main ingredients?",
+      "What were the main steps?",
+      "Would you try making it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "The recipe was for ...",
+      "First, you ..., then you ...",
+      "It looks pretty easy, so ..."
+    ]
+  },
+  {
+    "id": "s1-rt-08",
+    "stage": 1,
+    "type": "retell",
+    "topic": "sport",
+    "title": "A sports result or story",
+    "instructions": "Retell a sports story or match result from this week. Explain what happened and why it was important.",
+    "questions": [
+      "Which sport and which teams or players were involved?",
+      "What happened?",
+      "Was the result a surprise?",
+      "How did fans react?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "Did you hear about ...?",
+      "Nobody expected that ...",
+      "It was a big deal because ..."
+    ]
+  },
+  {
+    "id": "s1-rt-09",
+    "stage": 1,
+    "type": "retell",
+    "topic": "shopping",
+    "title": "A product review you read",
+    "instructions": "Retell a product review you read or watched this week. Explain what the reviewer liked and disliked.",
+    "questions": [
+      "What product was reviewed?",
+      "What did the reviewer like?",
+      "What were the problems?",
+      "Would you buy it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "The reviewer was really impressed by ...",
+      "On the downside, ...",
+      "Personally, I wouldn't ..."
+    ]
+  },
+  {
+    "id": "s1-rt-10",
+    "stage": 1,
+    "type": "retell",
+    "topic": "environment",
+    "title": "A weather or climate story",
+    "instructions": "Retell a news story about the weather or the climate from this week. Explain where it happened and how it affected people.",
+    "questions": [
+      "Where did it happen?",
+      "What happened?",
+      "How were people affected?",
+      "Could it happen where you live?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "There was a news story about ...",
+      "Many people had to ...",
+      "I hope that ..."
+    ]
+  },
+  {
+    "id": "s1-rt-11",
+    "stage": 1,
+    "type": "retell",
+    "topic": "careers",
+    "title": "An interview with a successful person",
+    "instructions": "Retell an interview with a successful person that you heard or read this week. Explain one piece of advice they gave.",
+    "questions": [
+      "Who was interviewed?",
+      "What are they known for?",
+      "What advice did they give?",
+      "Do you agree with it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "I listened to an interview with ...",
+      "One thing they said was ...",
+      "I agree with this because ..."
+    ]
+  },
+  {
+    "id": "s1-rt-12",
+    "stage": 1,
+    "type": "retell",
+    "topic": "everyday life",
+    "title": "A funny or unusual story",
+    "instructions": "Retell a funny or unusual story you read or heard this week. Try to make the listener smile.",
+    "questions": [
+      "Where did you hear or read it?",
+      "What happened?",
+      "What was the funniest part?",
+      "Why do you think people shared it?"
+    ],
+    "followUp": [],
+    "prepSeconds": 60,
+    "speakingSeconds": 90,
+    "usefulPhrases": [
+      "You won't believe what I read this week.",
+      "And then, out of nowhere, ...",
+      "The funny thing is ..."
+    ]
+  },
+  {
+    "id": "s1-mk-01",
+    "stage": 1,
+    "type": "mock",
+    "topic": "places",
+    "title": "Mock test: home and neighborhoods",
+    "instructions": "This is a full practice test. Answer the Part 1 questions, then speak about the card, then answer the discussion questions.",
+    "questions": [
+      "Do you live in a house or an apartment?",
+      "What do you like about your neighborhood?",
+      "How long have you lived in your current home?",
+      "Is there anything you would change about your home?"
+    ],
+    "cueCard": {
+      "topic": "Describe a neighborhood you would like to live in.",
+      "bullets": [
+        "where it is",
+        "what it looks like",
+        "what facilities it has"
+      ],
+      "closing": "and explain why you would like to live there."
+    },
+    "followUp": [
+      "What makes a neighborhood a good place for families?",
+      "Why are houses so expensive in many big cities?",
+      "Should cities have more parks and green spaces?",
+      "How have neighborhoods in your country changed in recent years?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I live in a fairly quiet area.",
+      "What I like most is ...",
+      "In my opinion, a good neighborhood needs ..."
+    ]
+  },
+  {
+    "id": "s1-mk-02",
+    "stage": 1,
+    "type": "mock",
+    "topic": "work",
+    "title": "Mock test: jobs and careers",
+    "instructions": "Do all three parts in order, like the real test. Keep Part 1 answers short and give longer answers in Part 3.",
+    "questions": [
+      "Do you work or are you a student?",
+      "Why did you choose this kind of work?",
+      "What skills do you use most in your job?",
+      "Would you like to do the same job in ten years?"
+    ],
+    "cueCard": {
+      "topic": "Describe a job you would like to try.",
+      "bullets": [
+        "what the job is",
+        "what people in this job do",
+        "what skills it needs"
+      ],
+      "closing": "and explain why you would like to try it."
+    },
+    "followUp": [
+      "What do young people look for when they choose a job?",
+      "Is it better to stay in one company or change jobs often?",
+      "Which jobs do you think will be more important in the future?",
+      "Should schools teach students about different careers?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I work in ..., mainly with ...",
+      "I've always wanted to try ...",
+      "I think young people care more about ..."
+    ]
+  },
+  {
+    "id": "s1-mk-03",
+    "stage": 1,
+    "type": "mock",
+    "topic": "food",
+    "title": "Mock test: food and eating out",
+    "instructions": "This is a full practice test. Answer the Part 1 questions, then speak about the card, then answer the discussion questions.",
+    "questions": [
+      "What did you eat for breakfast today?",
+      "Do you like trying new kinds of food?",
+      "How often do you eat in restaurants?",
+      "Is there any food you did not like as a child?"
+    ],
+    "cueCard": {
+      "topic": "Describe a restaurant you like.",
+      "bullets": [
+        "where it is",
+        "what kind of food it serves",
+        "how often you go there"
+      ],
+      "closing": "and explain why you like this restaurant."
+    },
+    "followUp": [
+      "Why do people enjoy eating out?",
+      "Has food delivery changed the way people eat?",
+      "Is it important to keep traditional dishes alive?",
+      "Should restaurants show how healthy their food is?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I'm not a big breakfast person, so ...",
+      "The food there is always ...",
+      "People eat out because ..."
+    ]
+  },
+  {
+    "id": "s1-mk-04",
+    "stage": 1,
+    "type": "mock",
+    "topic": "technology",
+    "title": "Mock test: phones and technology",
+    "instructions": "Do all three parts in order, like the real test. Keep Part 1 answers short and give longer answers in Part 3.",
+    "questions": [
+      "How often do you use your phone?",
+      "What do you mostly use your phone for?",
+      "Do you remember your first phone?",
+      "Could you go a whole day without your phone?"
+    ],
+    "cueCard": {
+      "topic": "Describe a piece of technology you would like to buy.",
+      "bullets": [
+        "what it is",
+        "where you saw it",
+        "how much it costs"
+      ],
+      "closing": "and explain why you want to buy it."
+    },
+    "followUp": [
+      "Why do people change their phones so often?",
+      "Has technology made people's lives easier or more stressful?",
+      "Should children have their own phones? At what age?",
+      "What new technology will change our lives in the next ten years?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I probably check my phone ... times a day.",
+      "I first saw it ...",
+      "I think technology has made life ..."
+    ]
+  },
+  {
+    "id": "s1-mk-05",
+    "stage": 1,
+    "type": "mock",
+    "topic": "travel",
+    "title": "Mock test: travel and holidays",
+    "instructions": "This is a full practice test. Answer the Part 1 questions, then speak about the card, then answer the discussion questions.",
+    "questions": [
+      "Do you like traveling?",
+      "Do you prefer traveling by plane, train or car?",
+      "How do you usually plan a trip?",
+      "Where did you go on your last vacation?"
+    ],
+    "cueCard": {
+      "topic": "Describe a place you would like to visit in the future.",
+      "bullets": [
+        "where it is",
+        "how you know about it",
+        "what you would do there"
+      ],
+      "closing": "and explain why you want to visit this place."
+    },
+    "followUp": [
+      "Why do some people prefer to travel abroad and others prefer to stay in their own country?",
+      "What can tourists learn from visiting other countries?",
+      "Is cheap air travel a good thing?",
+      "How can tourists show respect for local culture?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I love traveling, especially ...",
+      "I first heard about it from ...",
+      "Tourists can learn a lot about ..."
+    ]
+  },
+  {
+    "id": "s1-mk-06",
+    "stage": 1,
+    "type": "mock",
+    "topic": "reading",
+    "title": "Mock test: books and stories",
+    "instructions": "Do all three parts in order, like the real test. Keep Part 1 answers short and give longer answers in Part 3.",
+    "questions": [
+      "What did you like to read as a child?",
+      "Do you have a favorite writer?",
+      "Do you ever listen to audiobooks?",
+      "Where do you like to read?"
+    ],
+    "cueCard": {
+      "topic": "Describe a story that you remember from your childhood.",
+      "bullets": [
+        "what the story was",
+        "who told it to you or where you read it",
+        "what happened in it"
+      ],
+      "closing": "and explain why you still remember it."
+    },
+    "followUp": [
+      "Why do parents read stories to their children?",
+      "Are films a good way to tell stories?",
+      "Do traditional stories still matter to young people?",
+      "Should children read more books instead of watching videos?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "When I was little, I loved ...",
+      "The story was about ...",
+      "Stories help children to ..."
+    ]
+  },
+  {
+    "id": "s1-mk-07",
+    "stage": 1,
+    "type": "mock",
+    "topic": "friends",
+    "title": "Mock test: friends and people",
+    "instructions": "This is a full practice test. Answer the Part 1 questions, then speak about the card, then answer the discussion questions.",
+    "questions": [
+      "Do you prefer spending time with friends or with family?",
+      "How often do you see your friends?",
+      "Where do you usually meet them?",
+      "Do you still have friends from school?"
+    ],
+    "cueCard": {
+      "topic": "Describe a friend you have known for a long time.",
+      "bullets": [
+        "who this friend is",
+        "how you met",
+        "what you do together"
+      ],
+      "closing": "and explain why your friendship has lasted so long."
+    },
+    "followUp": [
+      "Is it easy for adults to make new friends?",
+      "What is the difference between a friend and a colleague?",
+      "Can people be friends with their boss?",
+      "How do friendships change as people get older?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "We've known each other since ...",
+      "We usually meet at ...",
+      "As people get older, they ..."
+    ]
+  },
+  {
+    "id": "s1-mk-08",
+    "stage": 1,
+    "type": "mock",
+    "topic": "health",
+    "title": "Mock test: health and exercise",
+    "instructions": "Do all three parts in order, like the real test. Keep Part 1 answers short and give longer answers in Part 3.",
+    "questions": [
+      "Do you do any kind of exercise?",
+      "Did you play sports at school?",
+      "Do you prefer exercising indoors or outdoors?",
+      "What do you do to stay healthy?"
+    ],
+    "cueCard": {
+      "topic": "Describe a healthy habit you have.",
+      "bullets": [
+        "what the habit is",
+        "when you started it",
+        "how often you do it"
+      ],
+      "closing": "and explain how it helps you."
+    },
+    "followUp": [
+      "Why do people find it hard to keep healthy habits?",
+      "Should the government do more to help people live healthily?",
+      "Are people healthier now than in the past?",
+      "How does working at a computer all day affect people's health?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I try to ... at least three times a week.",
+      "I started doing it after ...",
+      "The problem is that people ..."
+    ]
+  },
+  {
+    "id": "s1-mk-09",
+    "stage": 1,
+    "type": "mock",
+    "topic": "shopping",
+    "title": "Mock test: shopping and money",
+    "instructions": "This is a full practice test. Answer the Part 1 questions, then speak about the card, then answer the discussion questions.",
+    "questions": [
+      "Do you enjoy shopping?",
+      "What kind of shops do you like to visit?",
+      "Do you usually plan what you buy?",
+      "Have you ever bought something and then regretted it?"
+    ],
+    "cueCard": {
+      "topic": "Describe something you bought that you are happy with.",
+      "bullets": [
+        "what it was",
+        "where you bought it",
+        "how much it cost"
+      ],
+      "closing": "and explain why you are happy with it."
+    },
+    "followUp": [
+      "Why do people sometimes buy things they don't need?",
+      "Is it a good idea for children to get pocket money?",
+      "How does advertising affect what we buy?",
+      "Do people in your country save money or spend it?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "Not really, to be honest.",
+      "It was a bit expensive, but ...",
+      "Advertising makes people feel that ..."
+    ]
+  },
+  {
+    "id": "s1-mk-10",
+    "stage": 1,
+    "type": "mock",
+    "topic": "music",
+    "title": "Mock test: music and entertainment",
+    "instructions": "Do all three parts in order, like the real test. Keep Part 1 answers short and give longer answers in Part 3.",
+    "questions": [
+      "What kind of music do you listen to?",
+      "Do you ever go to concerts?",
+      "Is there a song that reminds you of a special time?",
+      "Do you like singing?"
+    ],
+    "cueCard": {
+      "topic": "Describe a concert or live performance you enjoyed.",
+      "bullets": [
+        "what it was",
+        "where and when it happened",
+        "who you went with"
+      ],
+      "closing": "and explain why you enjoyed it."
+    },
+    "followUp": [
+      "Why do people enjoy live music more than recorded music?",
+      "Should the government spend money on the arts?",
+      "How do famous musicians influence young people?",
+      "Is it easier to become famous today than in the past?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I listen to all sorts of things, but mostly ...",
+      "The atmosphere was amazing because ...",
+      "Famous people can influence ..."
+    ]
+  },
+  {
+    "id": "s1-mk-11",
+    "stage": 1,
+    "type": "mock",
+    "topic": "nature",
+    "title": "Mock test: nature and the outdoors",
+    "instructions": "This is a full practice test. Answer the Part 1 questions, then speak about the card, then answer the discussion questions.",
+    "questions": [
+      "Do you like spending time outdoors?",
+      "Is there a park near where you live?",
+      "What is your favorite time of year?",
+      "Did you spend a lot of time outside as a child?"
+    ],
+    "cueCard": {
+      "topic": "Describe a natural place you have visited.",
+      "bullets": [
+        "where it is",
+        "when you went there",
+        "what you saw"
+      ],
+      "closing": "and explain how you felt there."
+    },
+    "followUp": [
+      "Why is it important for people to spend time in nature?",
+      "Do children today spend less time outdoors than before?",
+      "How can people protect natural areas?",
+      "Should tourists be allowed to visit every natural place?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "I try to get outside whenever ...",
+      "The view was absolutely ...",
+      "Being in nature helps people ..."
+    ]
+  },
+  {
+    "id": "s1-mk-12",
+    "stage": 1,
+    "type": "mock",
+    "topic": "learning",
+    "title": "Mock test: learning new things",
+    "instructions": "Do all three parts in order, like the real test. Keep Part 1 answers short and give longer answers in Part 3.",
+    "questions": [
+      "Are you learning anything new at the moment?",
+      "How do you prefer to learn: from books, videos or people?",
+      "What was your favorite subject at school?",
+      "Is there anything you would like to learn in the future?"
+    ],
+    "cueCard": {
+      "topic": "Describe something you learned from the internet.",
+      "bullets": [
+        "what you learned",
+        "where you found it",
+        "how long it took"
+      ],
+      "closing": "and explain how useful it was for you."
+    },
+    "followUp": [
+      "Is the internet a reliable place to learn new things?",
+      "Why do some adults go back to studying?",
+      "Is it harder to learn new things as you get older?",
+      "What skills should everyone learn at school?"
+    ],
+    "prepSeconds": 60,
+    "speakingSeconds": 480,
+    "usefulPhrases": [
+      "At the moment, I'm trying to learn ...",
+      "I found a really good video that ...",
+      "I think everyone should learn ..."
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "src-01",
+    "name": "The Daily (The New York Times)",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Twenty-minute stories on one news topic with clear narration and real interviews, ideal for daily American listening practice.",
+    "url": "https://www.nytimes.com/column/the-daily"
+  },
+  {
+    "id": "src-02",
+    "name": "Up First (NPR)",
+    "kind": "news",
+    "skill": "listening",
+    "accent": "american",
+    "level": "B2+",
+    "why": "A short morning news briefing in clear broadcast English that builds the habit of listening at native speed.",
+    "url": "https://www.npr.org/podcasts/510318/up-first"
+  },
+  {
+    "id": "src-03",
+    "name": "Planet Money (NPR)",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Explains business and economics through lively stories, giving you the vocabulary you need for client work and IELTS topics.",
+    "url": "https://www.npr.org/podcasts/510289/planet-money"
+  },
+  {
+    "id": "src-04",
+    "name": "The Indicator from Planet Money (NPR)",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "B2+",
+    "why": "Ten-minute episodes on one economic idea, short enough to listen to twice and shadow.",
+    "url": "https://www.npr.org/podcasts/510325/the-indicator-from-planet-money"
+  },
+  {
+    "id": "src-05",
+    "name": "Hidden Brain",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Calm, clear conversations about psychology and behavior that model how to explain abstract ideas, which IELTS Part 3 asks for.",
+    "url": "https://www.hiddenbrain.org/"
+  },
+  {
+    "id": "src-06",
+    "name": "Freakonomics Radio",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Argues for and against surprising ideas with data and experts, a good model for building a nuanced argument.",
+    "url": "https://freakonomics.com/"
+  },
+  {
+    "id": "src-07",
+    "name": "HBR IdeaCast",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Interviews with business leaders and researchers full of professional vocabulary for meetings, proposals and negotiations.",
+    "url": "https://hbr.org/2018/01/podcast-ideacast"
+  },
+  {
+    "id": "src-08",
+    "name": "How I Built This",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "B2+",
+    "why": "Founders tell their stories in natural, unscripted American English, which trains your ear for real conversation.",
+    "url": "https://www.npr.org/series/490248027/how-i-built-this"
+  },
+  {
+    "id": "src-09",
+    "name": "99% Invisible",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Well-written stories about design and cities with rich descriptive language you can borrow for speaking and writing.",
+    "url": "https://99percentinvisible.org/"
+  },
+  {
+    "id": "src-10",
+    "name": "Fresh Air (NPR)",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Long, thoughtful interviews that show how skilled speakers ask follow-up questions and develop their answers.",
+    "url": "https://www.npr.org/programs/fresh-air/"
+  },
+  {
+    "id": "src-11",
+    "name": "Radiolab",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C2",
+    "why": "Fast, layered storytelling with overlapping voices, a real challenge that pushes your listening toward C2.",
+    "url": "https://radiolab.org/"
+  },
+  {
+    "id": "src-12",
+    "name": "This American Life",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C2",
+    "why": "Real people telling real stories, with the hesitations, humor and idioms of everyday American speech.",
+    "url": "https://www.thisamericanlife.org/"
+  },
+  {
+    "id": "src-13",
+    "name": "TED Radio Hour (NPR)",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Connects several TED talks around one theme, giving you many speakers and viewpoints on the same IELTS-style topic.",
+    "url": "https://www.npr.org/podcasts/510298/ted-radio-hour"
+  },
+  {
+    "id": "src-14",
+    "name": "PBS NewsHour",
+    "kind": "news",
+    "skill": "both",
+    "accent": "american",
+    "level": "C1",
+    "why": "Balanced news with full transcripts, so you can listen first and then read to check what you missed.",
+    "url": "https://www.pbs.org/newshour/"
+  },
+  {
+    "id": "src-15",
+    "name": "Vox (YouTube)",
+    "kind": "video",
+    "skill": "listening",
+    "accent": "american",
+    "level": "B2+",
+    "why": "Short explainer videos with visuals and captions that make complex topics easy to follow at native speed.",
+    "url": "https://www.youtube.com/@Vox"
+  },
+  {
+    "id": "src-16",
+    "name": "Crash Course (YouTube)",
+    "kind": "video",
+    "skill": "listening",
+    "accent": "american",
+    "level": "C1",
+    "why": "Very fast, dense explanations of history, science and economics that train you to follow quick American speech.",
+    "url": "https://www.youtube.com/@CrashCourse"
+  },
+  {
+    "id": "src-17",
+    "name": "TED Talks",
+    "kind": "video",
+    "skill": "both",
+    "accent": "mixed",
+    "level": "B2+",
+    "why": "Short, well-structured talks with transcripts; copy how speakers open, organize and close an idea.",
+    "url": "https://www.ted.com/talks"
+  },
+  {
+    "id": "src-18",
+    "name": "Harvard Business Review",
+    "kind": "article",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C1",
+    "why": "Clear, persuasive articles on management and work that model the professional tone you need with clients.",
+    "url": "https://hbr.org/"
+  },
+  {
+    "id": "src-19",
+    "name": "The Atlantic",
+    "kind": "article",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C2",
+    "why": "Long-form essays on society, culture and politics with the complex sentences and precise vocabulary of C2 writing.",
+    "url": "https://www.theatlantic.com/"
+  },
+  {
+    "id": "src-20",
+    "name": "The New Yorker",
+    "kind": "article",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C2",
+    "why": "Elegant long-form reporting that shows how top writers control style, tone and detail.",
+    "url": "https://www.newyorker.com/"
+  },
+  {
+    "id": "src-21",
+    "name": "Scientific American",
+    "kind": "article",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C1",
+    "why": "Science explained for general readers, close in style to IELTS Academic Reading passages.",
+    "url": "https://www.scientificamerican.com/"
+  },
+  {
+    "id": "src-22",
+    "name": "Wired",
+    "kind": "article",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C1",
+    "why": "Lively writing about technology and its effect on business and society, a frequent IELTS topic.",
+    "url": "https://www.wired.com/"
+  },
+  {
+    "id": "src-23",
+    "name": "Quanta Magazine",
+    "kind": "article",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C2",
+    "why": "Careful explanations of hard ideas in math and science that train you to read dense text closely.",
+    "url": "https://www.quantamagazine.org/"
+  },
+  {
+    "id": "src-24",
+    "name": "In Our Time (BBC Radio 4)",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "british",
+    "level": "C2",
+    "why": "Academic discussions with three experts on history, science and ideas; tough British listening for the top bands.",
+    "url": "https://www.bbc.co.uk/sounds/brand/b006qykl"
+  },
+  {
+    "id": "src-25",
+    "name": "Today in Focus (The Guardian)",
+    "kind": "podcast",
+    "skill": "listening",
+    "accent": "british",
+    "level": "C1",
+    "why": "Daily news stories in British English that prepare you for the range of accents in the IELTS Listening test.",
+    "url": "https://www.theguardian.com/news/series/todayinfocus"
+  },
+  {
+    "id": "src-26",
+    "name": "The Economist",
+    "kind": "news",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C2",
+    "why": "Concise, analytical writing on world affairs and business, a strong model for precise IELTS Task 2 arguments.",
+    "url": "https://www.economist.com/"
+  },
+  {
+    "id": "src-27",
+    "name": "IELTS sample test questions (ielts.org)",
+    "kind": "ielts",
+    "skill": "both",
+    "accent": "mixed",
+    "level": "B2+",
+    "why": "Official sample questions for every part of the test, so you practice with the real format and timing.",
+    "url": "https://www.ielts.org/take-a-test/preparation-resources/sample-test-questions"
+  },
+  {
+    "id": "src-28",
+    "name": "IELTS scoring in detail (ielts.org)",
+    "kind": "ielts",
+    "skill": "reading",
+    "accent": "none",
+    "level": "C1",
+    "why": "The official band descriptors show exactly what examiners expect at Band 8 and 9, so you know what to aim for.",
+    "url": "https://www.ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+  },
+  {
+    "id": "src-29",
+    "name": "IDP IELTS free practice tests",
+    "kind": "ielts",
+    "skill": "both",
+    "accent": "mixed",
+    "level": "B2+",
+    "why": "Free official practice tests for all four skills from IDP, one of the IELTS owners.",
+    "url": "https://ielts.idp.com/prepare/all-test-types/all-skills/practice-test"
+  },
+  {
+    "id": "src-30",
+    "name": "IELTS at Cambridge English",
+    "kind": "ielts",
+    "skill": "both",
+    "accent": "british",
+    "level": "B2+",
+    "why": "Official information and preparation materials from Cambridge, which develops the IELTS test.",
+    "url": "https://www.cambridgeenglish.org/exams-and-tests/ielts/"
+  }
+]

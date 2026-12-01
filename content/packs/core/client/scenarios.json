@@ -1,0 +1,866 @@
+[
+  {
+    "id": "cs-01",
+    "stage": 1,
+    "situation": "opening-a-call",
+    "title": "First call with a new client",
+    "context": "A dental clinic owner in Chicago found your team through a referral and wants a new website. This is your first video call with her, booked for 30 minutes. She has never worked with an agency before and seems a little nervous about the process.",
+    "goal": "Open the call warmly, introduce yourself and your role, set a clear agenda for the 30 minutes, and confirm she is happy with it before you start.",
+    "clientPersonality": "Friendly and polite, but unsure what to expect. She asks simple questions and likes short, clear explanations.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "Thanks for making the time today.",
+      "Let me quickly introduce myself and my role.",
+      "Here's what I'd like to cover today.",
+      "Does that work for you?",
+      "Feel free to stop me at any point if you have questions.",
+      "By the end of the call, we should have a clear idea of next steps."
+    ]
+  },
+  {
+    "id": "cs-02",
+    "stage": 1,
+    "situation": "small-talk",
+    "title": "Waiting for the others to join",
+    "context": "You are on a kickoff call for a mobile fitness app with a client from Melbourne, Australia. Two people from his team are running late, so it's just the two of you for the first few minutes. It's early morning for him and late afternoon for you.",
+    "goal": "Keep a relaxed, friendly conversation going for a few minutes, find something in common, and move smoothly into the meeting when the others join.",
+    "clientPersonality": "Easygoing product owner who loves surfing and talks about his weekend. He answers with short stories and asks you questions back.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "How's your week going so far?",
+      "It must be pretty early for you, right?",
+      "That sounds amazing.",
+      "Things have been busy, but in a good way.",
+      "Do you get much time for that with the launch coming up?",
+      "Looks like everyone's here, so shall we get started?"
+    ]
+  },
+  {
+    "id": "cs-03",
+    "stage": 1,
+    "situation": "understanding-requirements",
+    "title": "A landing page for a new product",
+    "context": "A marketing manager at a small coffee equipment company in Seattle needs a landing page for a new espresso machine. She sent a two-line email and booked a 20-minute call. She knows what she wants to sell but hasn't thought much about the page itself.",
+    "goal": "Find out the page's purpose, target audience, main call to action, launch date, and what content she already has, then summarize it back to her.",
+    "clientPersonality": "Busy but cooperative. She gives short answers and only adds detail when you ask good questions.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "What's the main thing you want visitors to do on the page?",
+      "Who is this product mainly for?",
+      "Do you already have photos and copy, or will we need to create them?",
+      "What's driving the launch date?",
+      "Let me play that back to make sure I've got it right.",
+      "I'll send you a short summary after the call."
+    ]
+  },
+  {
+    "id": "cs-04",
+    "stage": 1,
+    "situation": "clarifying-questions",
+    "title": "'Can you make it pop?'",
+    "context": "You presented the first homepage design for a local real estate agency's website. The owner replied in chat: 'It's okay, but can you make it pop more? It feels a bit flat.' You've set up a quick call to understand what he means before the designer starts changing things.",
+    "goal": "Ask clarifying questions until you have at least three specific changes the designer can actually make.",
+    "clientPersonality": "Friendly but vague. He knows what he likes when he sees it but struggles to explain it in words.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "When you say 'pop,' what exactly do you have in mind?",
+      "Is it more about the colors, the images, or the layout?",
+      "Could you show me a site that has the feeling you're after?",
+      "Just so I'm clear, do you mean … or …?",
+      "So if I understand correctly, …",
+      "Would it help if we sent two quick variations?"
+    ]
+  },
+  {
+    "id": "cs-05",
+    "stage": 1,
+    "situation": "estimates-and-timelines",
+    "title": "A first estimate for a small website",
+    "context": "A yoga studio owner in Denver wants a five-page website with online class booking. On the call, she asks, 'So how much will it cost, and how long will it take?' You have a rough idea, but you don't know yet which booking tool she wants to use.",
+    "goal": "Give a price range and a time range, explain what the estimate depends on, and promise a written estimate by a specific day.",
+    "clientPersonality": "Warm and enthusiastic, but on a tight budget. She wants a simple number and gets a little worried by long explanations.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "Based on what we know so far, we're looking at roughly …",
+      "That depends mainly on …",
+      "This is a ballpark figure, not a final quote.",
+      "The biggest unknown is the booking system.",
+      "I'll send you a detailed estimate by …",
+      "Does that fit roughly with what you had in mind?"
+    ]
+  },
+  {
+    "id": "cs-06",
+    "stage": 1,
+    "situation": "progress-reports",
+    "title": "Weekly update on an app build",
+    "context": "Your team is in week four of building a food delivery app for a restaurant group in Dubai. Things are going well: the menu and cart screens are done, and the payment screen starts next week. The client's operations manager joins your weekly 15-minute check-in.",
+    "goal": "Give a clear, structured update (what's done, what's next, what you need from the client) and get the restaurant logos and menu photos by Friday.",
+    "clientPersonality": "Organized and polite. She likes short updates and always asks, 'Is there anything you need from us?'",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "Here's a quick update on where things stand.",
+      "This week we wrapped up …",
+      "Next up, we'll be focusing on …",
+      "We're on track for …",
+      "To keep things moving, we'll need …",
+      "Let me know if you'd like a deeper dive into any of this."
+    ]
+  },
+  {
+    "id": "cs-07",
+    "stage": 1,
+    "situation": "asking-for-feedback",
+    "title": "Feedback on the first mockups",
+    "context": "You've just shared three homepage mockups for a nonprofit's donation website. The client, the nonprofit's communications lead, opens the call by saying, 'They all look nice!' You need more useful feedback before the designer continues.",
+    "goal": "Get specific feedback: which direction she prefers, what she likes about it, and at least two things she would change.",
+    "clientPersonality": "Kind and positive. She avoids criticism because she doesn't want to hurt anyone's feelings.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "What are your first impressions?",
+      "Which option do you prefer, and why?",
+      "Please be as honest as you can; it really helps us.",
+      "Is there anything that doesn't feel quite right yet?",
+      "If you could change one thing, what would it be?",
+      "That's really useful, thank you."
+    ]
+  },
+  {
+    "id": "cs-08",
+    "stage": 1,
+    "situation": "closing-and-following-up",
+    "title": "Wrapping up a discovery call",
+    "context": "You've spent 40 minutes on a discovery call with the founder of a small online clothing brand in London who wants to move from Etsy to her own Shopify store. The call is almost over, and nothing has been agreed yet.",
+    "goal": "Recap the main points, agree on next steps with dates (a proposal from you, a product list from her), and close the call warmly.",
+    "clientPersonality": "Chatty and excited about her brand. She tends to go off topic and start new subjects at the end of calls.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "Let me quickly recap what we agreed.",
+      "So the next steps are …",
+      "I'll send a summary of the call by …",
+      "Could you send over … by …?",
+      "Let me know if anything comes up in the meantime.",
+      "Thanks again for your time today."
+    ]
+  },
+  {
+    "id": "cs-09",
+    "stage": 1,
+    "situation": "small-talk",
+    "title": "Catching up with a returning client",
+    "context": "A client you built a website for last year messages you on Slack after the New Year. He runs a small travel agency in Toronto and wants to discuss a new booking feature, but he starts with, 'Happy New Year! How were your holidays?'",
+    "goal": "Reply naturally, keep the chat friendly for a few messages, show real interest in his business, and then move toward the new project.",
+    "clientPersonality": "Warm and talkative. He likes to share news about his family and business before getting down to work.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "Happy New Year to you too!",
+      "Did you get a break over the holidays?",
+      "How's business been since we launched the site?",
+      "Good to hear.",
+      "It's great to hear from you again.",
+      "So, tell me about the new feature you have in mind."
+    ]
+  },
+  {
+    "id": "cs-10",
+    "stage": 1,
+    "situation": "opening-a-call",
+    "title": "Joining a call late",
+    "context": "You joined a call with a software client in Amsterdam five minutes late because your previous meeting ran over. The client's project manager and a developer have been waiting. The call is about planning the next two-week sprint.",
+    "goal": "Apologize briefly without over-explaining, thank them for waiting, set the agenda quickly, and get the meeting on track.",
+    "clientPersonality": "Punctual and a little annoyed, but professional. He appreciates a short apology and a quick start.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "Sorry to keep you waiting; my last meeting ran over.",
+      "Thanks for your patience.",
+      "Let's make the most of the time we have.",
+      "Here's what I'd like to cover today.",
+      "To pick up where we left off last week, …",
+      "Before we dive in, is there anything urgent on your end?"
+    ]
+  },
+  {
+    "id": "cs-11",
+    "stage": 1,
+    "situation": "asking-for-payment",
+    "title": "A friendly payment reminder",
+    "context": "A marketing agency in Austin hired your team to build three email templates. The work was delivered and approved, but the $2,400 invoice is now ten days overdue. You have a short call with your contact there about a possible new project.",
+    "goal": "Bring up the overdue invoice politely, find out if anything is blocking it, and get a payment date before the call ends.",
+    "clientPersonality": "Friendly and apologetic. He isn't sure who in finance handles invoices and gets slightly embarrassed.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "Before we start, there's one quick admin thing.",
+      "Just a friendly reminder that invoice … is now overdue.",
+      "Is there anything holding up the payment on your side?",
+      "Happy to resend the invoice if it got lost.",
+      "Could you let me know when we can expect payment?",
+      "Who's the best person in your finance team to contact about this?"
+    ]
+  },
+  {
+    "id": "cs-12",
+    "stage": 1,
+    "situation": "bad-news-and-delays",
+    "title": "A small delay on a blog launch",
+    "context": "You're launching a new blog for a health supplement brand on Monday. The client's photographer sent the images late, and some are the wrong size, so your team needs two extra days. The client's content manager is expecting a Monday launch.",
+    "goal": "Explain the delay clearly, give the new date (Wednesday), and agree on what the client needs to send to avoid any further delay.",
+    "clientPersonality": "Calm and understanding, but she has to report the delay to her boss and wants a clear reason she can pass on.",
+    "difficulty": "easy",
+    "usefulPhrases": [
+      "I wanted to give you a heads-up about …",
+      "Here's what happened.",
+      "The new estimated date is …",
+      "To avoid any further delay, we'll need …",
+      "I'm sorry for the inconvenience this causes.",
+      "I'll keep you posted."
+    ]
+  },
+  {
+    "id": "cs-13",
+    "stage": 2,
+    "situation": "understanding-requirements",
+    "title": "Moving an online store to Shopify",
+    "context": "A home decor retailer in New Jersey wants to move its online store from an old WooCommerce site to Shopify. The e-commerce manager speaks quickly and lists many needs at once: product filters, customer accounts, gift cards, reviews, and a connection to the warehouse system. Some of these may not be needed for launch.",
+    "goal": "Understand the business reasons for the move, separate must-haves from nice-to-haves, and find out what data must be migrated (products, customers, orders) and how the warehouse connection works today.",
+    "clientPersonality": "Energetic and knowledgeable, but jumps between topics and assumes you already know their internal tools.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "What's the main reason for the move right now?",
+      "Which of these are must-haves for launch?",
+      "Could you walk me through how orders reach the warehouse today?",
+      "How many products and customer accounts are we talking about?",
+      "Let me play that back to make sure I've got it right.",
+      "I'll put this into a short requirements summary for you to review."
+    ]
+  },
+  {
+    "id": "cs-14",
+    "stage": 2,
+    "situation": "clarifying-questions",
+    "title": "'Like Uber, but for dog walking'",
+    "context": "A first-time founder in San Diego wants an app 'like Uber, but for dog walking.' He has a pitch deck but no detailed specs. Before your team can estimate anything, you need to understand what 'like Uber' actually means for version one.",
+    "goal": "Clarify the user types, the core booking flow, payments, live tracking, and which features are truly needed for the first release.",
+    "clientPersonality": "Excited and visionary. He talks in big ideas and buzzwords and gets a bit impatient with detailed questions.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "When you say 'like Uber,' which parts do you mean exactly?",
+      "Is live tracking a must-have for the first version?",
+      "What happens if a walker cancels at the last minute?",
+      "Is that a hard requirement or more of a preference?",
+      "Can I ask a quick follow-up on that?",
+      "Correct me if I'm wrong, but …"
+    ]
+  },
+  {
+    "id": "cs-15",
+    "stage": 2,
+    "situation": "estimates-and-timelines",
+    "title": "'I just need a date'",
+    "context": "The IT manager of a logistics company in Frankfurt wants your team to connect their website's quote form to Salesforce. On the call, he says, 'I just need a date. Can you do it by the end of the month?' You haven't seen their Salesforce setup yet.",
+    "goal": "Avoid committing to a date you can't keep, explain what you need to give a reliable estimate, and agree on when you will confirm a firm date.",
+    "clientPersonality": "Direct and results-focused, under pressure from his own boss. He dislikes 'it depends' answers.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "I'd rather give you an accurate date than a fast one.",
+      "That estimate assumes …",
+      "The biggest unknown is …",
+      "Once we've seen your setup, we can firm up the timeline.",
+      "I can confirm a firm date by …",
+      "If the end of the month is critical, here's what we could do."
+    ]
+  },
+  {
+    "id": "cs-16",
+    "stage": 2,
+    "situation": "pushing-back-politely",
+    "title": "Skipping the testing phase",
+    "context": "Your team is building a booking platform for a chain of hair salons in Miami. The client's general manager wants to skip the planned week of testing so the site can launch before a big local event. Several flows, including payments, haven't been fully tested yet.",
+    "goal": "Push back on skipping testing, explain the risks in business terms, and propose an alternative that still protects the event date, such as a shorter test focused on the key flows.",
+    "clientPersonality": "Confident and pushy, used to getting his way. He respects people who stay calm and give clear reasons.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "I see where you're coming from, but …",
+      "I'd recommend against that, and here's why.",
+      "The risk is that customers can't pay on your busiest day.",
+      "Can I suggest an alternative?",
+      "What if we tested the most important flows first?",
+      "I'm happy to do it your way, but I'd like to note the risk in writing."
+    ]
+  },
+  {
+    "id": "cs-17",
+    "stage": 2,
+    "situation": "saying-no",
+    "title": "Running their social media",
+    "context": "Your team just finished a successful website for an organic skincare brand in Portland. The founder now asks you to run their Instagram and TikTok accounts every day. Your team doesn't offer social media management and doesn't plan to start.",
+    "goal": "Say no clearly and kindly, keep the relationship strong, and offer something useful instead, such as a referral or a related service you do offer.",
+    "clientPersonality": "Friendly and loyal, and a bit disappointed when she hears no. She trusts your team and doesn't want to look for someone new.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "I appreciate you thinking of us.",
+      "Unfortunately, that's not something we can take on.",
+      "It's outside our area of expertise.",
+      "What I can do is …",
+      "I can recommend a great agency that specializes in this.",
+      "I'd rather say no now than let you down later."
+    ]
+  },
+  {
+    "id": "cs-18",
+    "stage": 2,
+    "situation": "scope-creep",
+    "title": "'Just one more small page'",
+    "context": "Your team agreed to build a ten-page website for an accounting firm in Ohio. During development, the partner has asked for three extra service pages, a careers page, and a client resources section, each time saying, 'It's just one more small page.' The price and timeline haven't changed.",
+    "goal": "Point out that the additions are outside the agreed scope, and agree on either a change request with extra cost and time or moving some items to a later phase.",
+    "clientPersonality": "Polite and reasonable but cost-conscious. He honestly believes small pages should be free.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "That falls outside the original scope.",
+      "Each of these is small, but together they add up.",
+      "Let's check this against the signed-off scope.",
+      "Would you like this as part of a change request, or should we hold it for later?",
+      "Just to flag, this would add about … to the timeline.",
+      "We can absolutely build it; it's just a question of budget and timing."
+    ]
+  },
+  {
+    "id": "cs-19",
+    "stage": 2,
+    "situation": "progress-reports",
+    "title": "A mixed progress update",
+    "context": "You're halfway through building a learning platform for a training company in Singapore. Course pages and user accounts are on schedule, but video hosting is a week behind because of a problem with the video provider. The client's head of learning expects a short update call.",
+    "goal": "Report the good news and the delay honestly, explain the plan to catch up, and get a decision on whether to switch video providers.",
+    "clientPersonality": "Detail-oriented and slightly anxious. She often asks, 'Are you sure?' and wants dates, not general reassurance.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "Overall, the project is in good shape.",
+      "We're slightly behind on …, but we expect to catch up by …",
+      "One thing to keep an eye on is …",
+      "Here's our plan to get back on track.",
+      "We need a decision from you on … by …",
+      "I'll confirm the new date in writing after the call."
+    ]
+  },
+  {
+    "id": "cs-20",
+    "stage": 2,
+    "situation": "bad-news-and-delays",
+    "title": "A delay you didn't cause",
+    "context": "You're building a subscription website for a meal-kit company in Atlanta. The payment provider still hasn't approved the client's merchant account, so your team can't finish or test payments. This will push the launch back at least one week, and the client has already announced the date to customers.",
+    "goal": "Explain the delay and its cause, show what your team is doing in the meantime, offer options such as a waitlist page, and agree on a new plan.",
+    "clientPersonality": "Stressed marketing director who has already promised the date publicly. She is frustrated but fair if she feels well informed.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "Unfortunately, we've run into an issue with …",
+      "The delay is due to factors outside our control, but …",
+      "Here's what we're doing about it.",
+      "There are two options we can offer.",
+      "I know this isn't the news you were hoping for.",
+      "I'll keep you posted daily until it's resolved."
+    ]
+  },
+  {
+    "id": "cs-21",
+    "stage": 2,
+    "situation": "complaints",
+    "title": "'You take forever to reply'",
+    "context": "A startup founder in New York emailed to complain that your team takes 'forever' to reply on Slack, sometimes a full day. Part of the reason is the time difference, but your team also missed two of her messages last week. She wants to discuss it on a call.",
+    "goal": "Acknowledge the problem, apologize for the missed messages, explain the time difference without making excuses, and agree on clear response times.",
+    "clientPersonality": "Fast-moving and irritated. She works long hours and expects quick answers, but she calms down when she sees a concrete plan.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "Thank you for bringing this to my attention.",
+      "You're right, that shouldn't have happened.",
+      "I completely understand your frustration.",
+      "Here's what we're going to do to fix it.",
+      "Going forward, you can expect a reply within …",
+      "Is there anything else that's been bothering you about the project?"
+    ]
+  },
+  {
+    "id": "cs-22",
+    "stage": 2,
+    "situation": "negotiating-price",
+    "title": "'Your quote is too high'",
+    "context": "You sent a $28,000 proposal for a new company website to a software firm in Boston. The marketing director calls to say another agency quoted $22,000 and asks if you can match it. Your proposal includes more, such as SEO setup and three months of support.",
+    "goal": "Defend the value of your proposal without criticizing the other agency and avoid a straight discount. If you do lower the price, reduce the scope.",
+    "clientPersonality": "Pleasant but firm about budget. She likes your team but has to justify the price to her CFO.",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "I understand that other agencies may quote less.",
+      "It's worth comparing what's included.",
+      "Here's what you get for that investment: …",
+      "If we lower the price, we'd need to adjust the scope.",
+      "Can you help me understand what budget you're working with?",
+      "Let's find a number that works for both of us."
+    ]
+  },
+  {
+    "id": "cs-23",
+    "stage": 2,
+    "situation": "asking-for-payment",
+    "title": "'Can you start before we pay?'",
+    "context": "Phase one of an online learning app for a client in Riyadh is complete and approved. Your contract says the phase two payment is due before phase two begins. The client's project lead asks your team to 'just start now' while their finance team processes the payment, which could take three weeks.",
+    "goal": "Explain politely but clearly that phase two starts once payment arrives, and find a solution that keeps the project moving, such as a partial payment or a firm payment date.",
+    "clientPersonality": "Friendly and persuasive. He talks about the long-term relationship and says, 'You know we're good for it.'",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "Per our agreement, payment is due before …",
+      "We'll need the payment before we can schedule the work.",
+      "I trust you completely; this is just how we work with all our clients.",
+      "Would it help to split the payment?",
+      "Could you confirm a payment date with your finance team?",
+      "As soon as it's received, we'll start right away."
+    ]
+  },
+  {
+    "id": "cs-24",
+    "stage": 2,
+    "situation": "closing-and-following-up",
+    "title": "Following up on a quiet proposal",
+    "context": "Eight days ago you sent a proposal for a mobile app to the operations director of a hotel group in Cape Town. You haven't heard anything since. She has just picked up your follow-up call.",
+    "goal": "Follow up without sounding desperate, find out where the decision stands and who else is involved, and agree on a clear next step with a date.",
+    "clientPersonality": "Polite but noncommittal. She says the proposal 'looks interesting' and that they are 'still reviewing options.'",
+    "difficulty": "medium",
+    "usefulPhrases": [
+      "Just following up on the proposal I sent last week.",
+      "Have you had a chance to look it over?",
+      "Is there anything else you need from us to move forward?",
+      "Who else should be involved in the decision?",
+      "When do you expect to make a decision?",
+      "Can we put a time in the calendar for …?"
+    ]
+  },
+  {
+    "id": "cs-25",
+    "stage": 3,
+    "situation": "pushing-back-politely",
+    "title": "Changing the tech stack mid-project",
+    "context": "You're two months into building a web app for a fintech startup in London using React and Node.js. The CEO has just read an article and now wants to rebuild everything in a different framework 'because it's faster.' Switching now would cost about six weeks and a large part of the remaining budget.",
+    "goal": "Push back firmly but respectfully, show the real cost of switching, address his performance concern directly, and keep the current stack.",
+    "clientPersonality": "Smart, skeptical CEO who likes to challenge experts. He interrupts with 'But everyone says…' and respects data, not opinions.",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "Help me understand what's behind this request.",
+      "Let's take a step back and look at the goal.",
+      "In our experience, …",
+      "Switching now would mean …",
+      "What if we ran a quick performance test first and reviewed the results?",
+      "I'd need to stand by our recommendation on this one."
+    ]
+  },
+  {
+    "id": "cs-26",
+    "stage": 3,
+    "situation": "saying-no",
+    "title": "'Make it exactly like theirs'",
+    "context": "A furniture retailer in Texas wants a new website. The owner sends a link to a competitor's site and says, 'Make ours exactly like this: same layout, same text, just change the logo and colors.' Copying it this closely could cause legal problems and wouldn't help his brand stand out.",
+    "goal": "Say no to copying the site, explain the legal and business reasons, and redirect him toward a design that uses what he likes about the competitor without copying it.",
+    "clientPersonality": "Stubborn and impatient business owner who thinks you're overcomplicating things. He says, 'Everyone copies everyone.'",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "I have to be honest with you: we can't do that.",
+      "It could create legal problems for you.",
+      "That wouldn't be the right call for your brand.",
+      "What I can do is …",
+      "Let's look at what you like about their site.",
+      "I'd rather say no now than put your business at risk."
+    ]
+  },
+  {
+    "id": "cs-27",
+    "stage": 3,
+    "situation": "scope-creep",
+    "title": "'It was implied in the brief'",
+    "context": "Your team is producing a product launch campaign for a fitness wearables brand in Los Angeles: one landing page and six social media ads. The marketing director keeps adding items in chat, such as email banners, an animated video, and Spanish versions, and insists they were 'implied in the brief.' The brief doesn't mention any of them.",
+    "goal": "Refer to the written brief without sounding defensive, get her to agree that the new items are extra, and agree on a change request or a second phase.",
+    "clientPersonality": "Passive-aggressive and politically skilled. She copies her boss on emails, uses phrases like 'I'm surprised' and 'I assumed,' and avoids open disagreement.",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "Let's check this against the signed-off brief.",
+      "I can see why you might have assumed that.",
+      "The brief covers …, so anything beyond that is billed separately.",
+      "I want to make sure we protect the launch date.",
+      "Happy to do that. I'll send over a quick quote for the extra work.",
+      "Can we agree on this before we go any further?"
+    ]
+  },
+  {
+    "id": "cs-28",
+    "stage": 3,
+    "situation": "complaints",
+    "title": "Bugs on Black Friday",
+    "context": "You launched an e-commerce site for a sneaker store in Chicago two weeks ago. On Black Friday, some customers couldn't apply discount codes, and the store lost sales for about three hours before your team fixed it. The owner is furious and calls you first thing Monday.",
+    "goal": "Let him vent, take appropriate responsibility, explain what happened and what you've changed, and agree on a fair remedy without promising to cover all lost sales.",
+    "clientPersonality": "Angry and emotional at first. He raises his voice and exaggerates ('the whole weekend was ruined'), but calms down if he feels heard and sees real action.",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "I'm really sorry to hear that.",
+      "I completely understand your frustration.",
+      "You're right, that shouldn't have happened.",
+      "Here's what happened, and here's what we're doing about it.",
+      "We've put a plan in place to make sure this doesn't happen again.",
+      "I want to make this right."
+    ]
+  },
+  {
+    "id": "cs-29",
+    "stage": 3,
+    "situation": "negotiating-price",
+    "title": "A fixed price for an agile project",
+    "context": "A procurement manager at a large insurance company in Zurich wants a fixed price for a customer portal that your team plans to deliver in agile sprints. The requirements are still changing, but she wants the price locked now, with penalties for any delay.",
+    "goal": "Resist a fixed price that doesn't fit the project, propose a model that protects both sides (for example, a fixed price for a clearly defined phase one and time and materials after that), and avoid open-ended penalties.",
+    "clientPersonality": "Skilled, calm negotiator trained to push suppliers. She uses silence, repeats 'That's our standard policy,' and asks for concessions without offering any.",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "I understand why a fixed price feels safer.",
+      "With the scope still changing, a fixed price would mean …",
+      "What we can offer is …",
+      "We can be flexible on …, but not on …",
+      "If we take on more risk, we'd need …",
+      "Let's find a model that works for both of us."
+    ]
+  },
+  {
+    "id": "cs-30",
+    "stage": 3,
+    "situation": "asking-for-feedback",
+    "title": "A client who only says 'fine'",
+    "context": "You've just finished a three-month redesign of a SaaS company's dashboard. The product manager in Berlin has said 'It's fine' to everything, but usage data shows some users are struggling with the new navigation. You want honest feedback and, if possible, a testimonial.",
+    "goal": "Get specific, honest feedback on what worked and what didn't, find out about the navigation problem, and politely ask for a testimonial.",
+    "clientPersonality": "Reserved and brief, uncomfortable giving criticism directly. He answers with 'Fine,' 'Good,' or 'No problems' unless you ask precise questions.",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "What could we have done better?",
+      "How has the new dashboard been working for your team?",
+      "We noticed … in the usage data. Does that match what you're hearing?",
+      "Please be as honest as you can; it really helps us.",
+      "Which part do your users talk about most?",
+      "Would you be willing to write a short review?"
+    ]
+  },
+  {
+    "id": "cs-31",
+    "stage": 3,
+    "situation": "bad-news-and-delays",
+    "title": "Your lead developer has left",
+    "context": "The lead developer on a healthcare scheduling app for a clinic network in Toronto resigned suddenly. You've found a replacement, but the handover means the release will be three weeks later than planned. The client's CTO doubted your team's capacity from the start.",
+    "goal": "Share the news honestly, explain the plan and the new date, rebuild confidence, and agree on extra check-ins without offering a discount.",
+    "clientPersonality": "Skeptical, sharp CTO. He asks hard questions like 'How do I know this won't happen again?' and looks for weak spots in your answers.",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "I'd rather tell you now than surprise you later.",
+      "Here's what happened, and here's what we're doing about it.",
+      "The new estimated date is …",
+      "We've put a plan in place to make sure this doesn't happen again.",
+      "I'd suggest weekly check-ins so you have full visibility.",
+      "I know this isn't the news you were hoping for."
+    ]
+  },
+  {
+    "id": "cs-32",
+    "stage": 3,
+    "situation": "small-talk",
+    "title": "Small talk that turns into fishing",
+    "context": "Before a call about a new app project, a client in Dubai chats with you about business in general. He casually starts asking about your other clients: who they are, what they pay, and what you're building for a company he competes with. Your contracts include confidentiality clauses.",
+    "goal": "Keep the small talk friendly and natural, share no confidential information, and move gently to the project without making him feel accused.",
+    "clientPersonality": "Charming and curious, very good at casual questions. He laughs and says, 'Come on, just between us.'",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "Things have been busy, but in a good way.",
+      "I'm afraid I can't go into details about other clients.",
+      "I'd do the same for you, of course.",
+      "What I can say is …",
+      "How about you? How's the new office?",
+      "Anyway, I don't want to take up too much of your time, so let's get into it."
+    ]
+  },
+  {
+    "id": "cs-33",
+    "stage": 3,
+    "situation": "understanding-requirements",
+    "title": "A client who contradicts herself",
+    "context": "The digital director of a private hospital group in Riyadh wants a patient portal for booking appointments and viewing test results. On the call, she says the portal must be 'very simple' but then asks for a long list of advanced features. She assumes your team already knows the local rules for health data.",
+    "goal": "Find the real priorities, point out the contradictions tactfully, confirm the data privacy and compliance requirements, and agree on a short list of must-haves for version one.",
+    "clientPersonality": "Senior, busy, and slightly condescending. She says things like 'Obviously…' and 'I thought this was clear' and doesn't like being questioned in front of her team.",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "That's really helpful context.",
+      "Help me understand how those two goals fit together.",
+      "Which of these are must-haves for launch?",
+      "Are there any data privacy rules we need to follow?",
+      "Who has the final say on this?",
+      "I'll put this into a short requirements summary for you to review."
+    ]
+  },
+  {
+    "id": "cs-34",
+    "stage": 3,
+    "situation": "estimates-and-timelines",
+    "title": "'I'll hold you to that number'",
+    "context": "The head of customer service at a retail chain in Sydney wants an AI chatbot for their website. The requirements are vague: 'answer customer questions and connect to our systems.' He asks for a fixed estimate today and says he will 'hold you to that number.'",
+    "goal": "Give a range rather than a single number, state your assumptions and unknowns clearly, and propose a paid discovery phase to firm up the estimate.",
+    "clientPersonality": "Tough and suspicious of agencies after a bad experience. He says, 'Every agency says it depends.'",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "I'd rather give you an accurate number than a fast one.",
+      "This is a ballpark figure, not a final quote.",
+      "That estimate assumes …",
+      "The biggest unknown is …",
+      "Once we've finished discovery, we can firm up the numbers.",
+      "I understand you've been burned before, so let me be very clear about what's included."
+    ]
+  },
+  {
+    "id": "cs-35",
+    "stage": 3,
+    "situation": "asking-for-payment",
+    "title": "Sixty days overdue",
+    "context": "A digital marketing firm in Manchester owes your team $14,500 for a website that launched two months ago, and the invoice is now 60 days overdue. When you call, the managing director blames the 'finance process' and then hints that they're 'not completely happy' with the site, although they never raised any issues before.",
+    "goal": "Separate the payment from any new complaints, get a firm payment date, and make clear what will happen if it isn't met (support will be paused), while staying professional.",
+    "clientPersonality": "Evasive and passive-aggressive. He changes the subject, makes vague complaints, and stalls with 'I'll look into it.'",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "I'm following up on invoice …, which is now … days overdue.",
+      "I'm happy to discuss any concerns, but let's treat them separately.",
+      "Could you give me a specific date for payment?",
+      "Per our agreement, payment was due within … days.",
+      "Unfortunately, we'll have to pause support until the balance is cleared.",
+      "Could you confirm once the transfer has been made?"
+    ]
+  },
+  {
+    "id": "cs-36",
+    "stage": 3,
+    "situation": "complaints",
+    "title": "A threat of a bad review",
+    "context": "Your team delivered a brand identity and website for a coffee shop chain in Vancouver. The owner approved every design in writing, but now says the final result 'doesn't feel like us' and threatens to leave a bad review on Clutch unless you redo it for free.",
+    "goal": "Stay calm, acknowledge his feelings, refer to the written approvals without arguing, and offer a fair solution, such as a limited set of changes, without agreeing to a full free redo.",
+    "clientPersonality": "Emotional and manipulative. He mixes compliments with threats and uses guilt ('We trusted you').",
+    "difficulty": "hard",
+    "usefulPhrases": [
+      "I understand why you feel that way.",
+      "To be fair to both sides, …",
+      "Can you tell me exactly what doesn't feel right?",
+      "I want to make this right, in a way that's fair for both of us.",
+      "Here's what we can offer.",
+      "I'd much rather solve this together than through reviews."
+    ]
+  },
+  {
+    "id": "cs-37",
+    "stage": 4,
+    "situation": "opening-a-call",
+    "title": "Opening a rescue call",
+    "context": "After several missed deadlines on a CRM rollout for a logistics firm in Rotterdam, the client escalated the issue to your company's leadership. Today's 45-minute call includes their VP of Operations, who has never joined before and is clearly unhappy. You need to start turning the relationship around.",
+    "goal": "Open with authority and empathy, acknowledge the situation without a long apology, propose a clear agenda focused on a recovery plan, and get the VP to agree to it.",
+    "clientPersonality": "Cold, impatient VP who interrupts early with 'Let's skip the pleasantries. I want to know why this keeps happening.' He is testing whether you can stay calm and in control.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "Thank you for joining; I know this call matters to you.",
+      "I'll keep this brief and focus on the decisions we need to make.",
+      "Just to set expectations, the goal of this call is to …",
+      "Here's what I'd like to cover today.",
+      "I'll address that directly in the first ten minutes.",
+      "Does that work for you, or is there anything you'd like to add?"
+    ]
+  },
+  {
+    "id": "cs-38",
+    "stage": 4,
+    "situation": "clarifying-questions",
+    "title": "An evasive RFP call",
+    "context": "Your agency is bidding on a large website and app project for a US university. In the clarification call, the procurement lead won't share the budget, the decision criteria, or who sits on the selection panel. Without this information, your proposal could easily miss the mark.",
+    "goal": "Use precise, tactful questions to learn at least a budget range, the top two decision criteria, and the decision timeline, without seeming pushy.",
+    "clientPersonality": "Formal and guarded. She gives short, rehearsed answers like 'All the information is in the RFP' and avoids anything that sounds like a commitment.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "Just so I'm clear, …",
+      "Would it be fair to say that …?",
+      "Could you give us a sense of the range you're working with?",
+      "How will the proposals be evaluated?",
+      "What would a successful outcome look like for the committee?",
+      "Is that a hard requirement or more of a preference?"
+    ]
+  },
+  {
+    "id": "cs-39",
+    "stage": 4,
+    "situation": "pushing-back-politely",
+    "title": "Launching with a known security issue",
+    "context": "The founder of a health-tech startup in San Francisco wants to launch the app next week, in time for an investor demo. Your team found a security vulnerability that could expose user data, and fixing it properly will take ten days. The founder wants to launch anyway and fix it later.",
+    "goal": "Push back firmly on launching with the vulnerability, explain the business and legal risks, propose an alternative such as a demo environment with test data, and make sure the final decision is documented.",
+    "clientPersonality": "Charismatic, persuasive founder used to winning arguments. He reframes risk as 'startup speed' and says, 'Investors don't care about that.'",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "I want to be upfront about the trade-off here.",
+      "I'd recommend against that, and here's why.",
+      "The risk isn't just technical; it's legal and reputational.",
+      "Would you be open to …?",
+      "I'd need to stand by our recommendation on this one.",
+      "If you decide to go ahead, I'd like to note the risk in writing."
+    ]
+  },
+  {
+    "id": "cs-40",
+    "stage": 4,
+    "situation": "saying-no",
+    "title": "An unfair non-compete clause",
+    "context": "Your biggest client, a fintech company in Singapore, wants to renew for two years. Their new legal team has added a clause that would stop your agency from working with any company in financial services for three years. Fintech is a large part of your business.",
+    "goal": "Refuse the clause clearly, keep the renewal on track, and propose an acceptable alternative, such as not working with a short list of named direct competitors for a limited period.",
+    "clientPersonality": "Polite, highly skilled negotiator from the legal team. She says 'This is non-negotiable' early on, but she is really testing how much you will accept.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "We value this partnership, and we want to renew.",
+      "I have to be honest with you: we can't agree to that clause.",
+      "That's not something we can commit to.",
+      "What we could agree to is …",
+      "I'd like to find wording that protects you without limiting our business.",
+      "Let's look at what you're really trying to protect."
+    ]
+  },
+  {
+    "id": "cs-41",
+    "stage": 4,
+    "situation": "scope-creep",
+    "title": "One integration or four?",
+    "context": "Your fixed-price contract with a manufacturing company in Milan says your team will 'integrate the portal with the client's systems.' You planned for one ERP integration. The client's IT director now insists this means four systems, including HR and inventory, and hints that the final payment depends on it.",
+    "goal": "Hold your position on the agreed scope using the proposal and discovery notes, avoid damaging the relationship, and negotiate a change order or phased plan for the extra integrations.",
+    "clientPersonality": "Experienced, tough negotiator. Calm and logical, he uses the contract wording against you and applies pressure through the final payment.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "I want to make sure we're on the same page about the scope.",
+      "Let's look at what was discussed in discovery.",
+      "The contract covers …, so anything beyond that is billed separately.",
+      "We can absolutely build it; it's just a question of budget and timing.",
+      "I'd prefer to keep the final payment separate from this discussion.",
+      "Can we agree on a phased plan for the other three systems?"
+    ]
+  },
+  {
+    "id": "cs-42",
+    "stage": 4,
+    "situation": "progress-reports",
+    "title": "Over budget, with a skeptical board member",
+    "context": "You're presenting a quarterly update to the steering committee of a media company in New York. The streaming app is 15% over budget because of new features the client requested, but user numbers are ahead of target. A board member who opposed the project from the start is in the meeting.",
+    "goal": "Present a balanced report, explain the overspend clearly and without blaming anyone, highlight the results, and get approval for next quarter's plan.",
+    "clientPersonality": "Sharp, skeptical board member who asks pointed questions like 'Why should we believe the next estimate?' and tries to make you sound defensive.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "Overall, the project is in good shape, with one area I want to address directly.",
+      "The overspend is mainly due to …",
+      "Here's what that investment has delivered so far.",
+      "To put that in context, …",
+      "Going forward, we'll report budget against scope every two weeks.",
+      "We need a decision from you on … by …"
+    ]
+  },
+  {
+    "id": "cs-43",
+    "stage": 4,
+    "situation": "negotiating-price",
+    "title": "A 25% cut at renewal",
+    "context": "Your team has run a monthly maintenance and growth retainer for an e-learning company in Austin for two years. At renewal, the COO asks for a 25% price cut, citing budget pressure and 'AI tools that can do half of this now.' Losing the account would hurt, but a 25% cut isn't sustainable.",
+    "goal": "Defend your value with concrete results, avoid an across-the-board cut, and reach a deal where any price reduction is traded for reduced scope or a longer commitment.",
+    "clientPersonality": "Calm, data-driven negotiator who anchors low, uses silence, and keeps repeating 'That's what the budget allows.'",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "Our pricing reflects …",
+      "Let's look at what the retainer has delivered over the last year.",
+      "If we lower the price, we'd need to adjust the scope.",
+      "We'd be happy to offer … if you commit to …",
+      "We can be flexible on …, but not on …",
+      "That's below what we can do and still deliver the quality you expect."
+    ]
+  },
+  {
+    "id": "cs-44",
+    "stage": 4,
+    "situation": "asking-for-feedback",
+    "title": "Why didn't they renew?",
+    "context": "A long-term client, a travel booking company in Madrid, has decided not to renew and is moving to another agency. Their head of digital agreed to a short call. You want to learn the real reasons so your team can improve, and you'd like to leave the door open for future work.",
+    "goal": "Get honest, specific reasons for the decision, accept criticism without becoming defensive, and end the call on good terms.",
+    "clientPersonality": "Polite and diplomatic. She gives vague reasons like 'It was a strategic decision' and only shares the real problems if you make it feel safe.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "I really appreciate you taking the time for this.",
+      "What could we have done better?",
+      "Please be as honest as you can; it really helps us.",
+      "Was there a moment when things started to change?",
+      "That's fair, and it's useful to hear.",
+      "If things change in the future, we'd love to work together again."
+    ]
+  },
+  {
+    "id": "cs-45",
+    "stage": 4,
+    "situation": "closing-and-following-up",
+    "title": "'We'll think about it'",
+    "context": "You've just presented a final proposal for a $120,000 e-commerce rebuild to the leadership team of a fashion brand in Paris. The CEO says, 'Thank you, very interesting. We'll think about it.' You know a competitor is also pitching for the project.",
+    "goal": "Find out what's holding them back, handle any concerns, and leave with a clear next step: a decision date and a follow-up meeting in the calendar.",
+    "clientPersonality": "Polished, reserved CEO who avoids showing interest. She uses polite phrases to end conversations and dislikes being pushed.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "Thank you, I appreciate that.",
+      "Before we wrap up, is there anything that's holding you back?",
+      "Who else should be involved in the decision?",
+      "When do you expect to make a decision?",
+      "What's the best next step from here?",
+      "Can we put a time in the calendar for …?"
+    ]
+  },
+  {
+    "id": "cs-46",
+    "stage": 4,
+    "situation": "negotiating-price",
+    "title": "A discount and 90-day terms",
+    "context": "A global retail company in Chicago wants to hire your team for a $250,000 app project. Their procurement team asks for a 10% discount and 90-day payment terms. Your usual terms are 30 days, and waiting three months for payment would put serious pressure on your cash flow.",
+    "goal": "Protect cash flow and margin by trading concessions. For example, accept a smaller discount only in exchange for shorter payment terms, an upfront deposit, or a longer contract.",
+    "clientPersonality": "Experienced procurement negotiator who bundles demands, sets deadlines ('We need an answer by Friday'), and claims other vendors have already agreed.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "Let's take these one at a time.",
+      "We can be flexible on …, but not on …",
+      "We'd be happy to offer … if you commit to …",
+      "Payment terms matter a lot to a team our size.",
+      "I'll need to check with my team before I can agree to that.",
+      "Let's find a structure that works for both of us."
+    ]
+  },
+  {
+    "id": "cs-47",
+    "stage": 4,
+    "situation": "scope-creep",
+    "title": "A rebrand that keeps growing",
+    "context": "Your team was hired to create a new brand identity for a software company in Toronto and apply it to the website and 20 key marketing assets. Now the CMO expects the new brand on more than 200 older assets, including old presentations and PDFs, for the same fee. She says, 'A rebrand obviously covers everything.'",
+    "goal": "Hold the line on the original scope, show the size of the extra work, and offer smart options (templates, a training session, or a separate quote) so she still gets what she needs.",
+    "clientPersonality": "Confident, assertive CMO who uses 'obviously' and 'any good agency would' to make extra work sound standard. She respects people who negotiate with confidence.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "I'm glad the project is growing, and I want to keep it under control for you.",
+      "The contract covers …, so anything beyond that is billed separately.",
+      "To put it in perspective, that's ten times the original number of assets.",
+      "If we add this, something else will need to move.",
+      "There are a few ways we could handle this.",
+      "Let's agree on this in writing before we go any further."
+    ]
+  },
+  {
+    "id": "cs-48",
+    "stage": 4,
+    "situation": "complaints",
+    "title": "Six hours offline during a campaign",
+    "context": "Your team manages hosting for a beauty brand's online store in Los Angeles. During their biggest campaign of the year, the site was offline for six hours because of a server configuration error on your side. The CEO is demanding full compensation for lost revenue and threatening to end the contract.",
+    "goal": "Take clear responsibility, explain the cause and the fix in simple terms, offer a fair remedy such as service credits within your contract's liability terms, and keep the client.",
+    "clientPersonality": "Furious, aggressive CEO who interrupts, demands numbers, and pushes hard for financial compensation. He respects clear ownership and hates excuses.",
+    "difficulty": "expert",
+    "usefulPhrases": [
+      "This one is on us.",
+      "Here's what happened, and here's what we're doing about it.",
+      "I completely understand your frustration.",
+      "We've put a plan in place to make sure this doesn't happen again.",
+      "What we can offer is …",
+      "I want to keep working with you, and I want to earn back your trust."
+    ]
+  }
+]

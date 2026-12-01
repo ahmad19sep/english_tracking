@@ -1,0 +1,478 @@
+[
+  {
+    "id": "tip-01",
+    "trigger": {
+      "kind": "criterion",
+      "key": "task"
+    },
+    "message": "Before you write, underline every part of the question. At the end, check that you answered each part."
+  },
+  {
+    "id": "tip-02",
+    "trigger": {
+      "kind": "criterion",
+      "key": "task"
+    },
+    "message": "Give your answer to the question in the first paragraph, then support it. Do not make the reader guess your position."
+  },
+  {
+    "id": "tip-03",
+    "trigger": {
+      "kind": "criterion",
+      "key": "task"
+    },
+    "message": "For a client email, ask yourself what the reader must know or do after reading. Make sure the email says it clearly."
+  },
+  {
+    "id": "tip-04",
+    "trigger": {
+      "kind": "criterion",
+      "key": "task"
+    },
+    "message": "Stay within the word range. Going under the minimum loses marks in IELTS, and going far over it often means you drifted from the question."
+  },
+  {
+    "id": "tip-05",
+    "trigger": {
+      "kind": "criterion",
+      "key": "coherence"
+    },
+    "message": "Give each paragraph one main idea and state it in the first sentence."
+  },
+  {
+    "id": "tip-06",
+    "trigger": {
+      "kind": "criterion",
+      "key": "coherence"
+    },
+    "message": "Use linking words to show a real relationship between ideas, not as decoration. If 'Moreover' does not add a new point, remove it."
+  },
+  {
+    "id": "tip-07",
+    "trigger": {
+      "kind": "criterion",
+      "key": "coherence"
+    },
+    "message": "Refer back with 'this' or 'these' plus a noun. 'This change saves time' is clearer than 'This saves time'."
+  },
+  {
+    "id": "tip-08",
+    "trigger": {
+      "kind": "criterion",
+      "key": "coherence"
+    },
+    "message": "Before you submit, read only the first sentence of each paragraph. Together, they should tell the whole argument."
+  },
+  {
+    "id": "tip-09",
+    "trigger": {
+      "kind": "criterion",
+      "key": "vocabulary"
+    },
+    "message": "Replace one general word per paragraph with a precise one. 'Big' might become 'significant', 'widespread' or 'costly', depending on what you mean."
+  },
+  {
+    "id": "tip-10",
+    "trigger": {
+      "kind": "criterion",
+      "key": "vocabulary"
+    },
+    "message": "Learn words in chunks, such as 'meet a deadline' or 'raise a concern', not as single words."
+  },
+  {
+    "id": "tip-11",
+    "trigger": {
+      "kind": "criterion",
+      "key": "vocabulary"
+    },
+    "message": "Do not use a rare word you are not sure about. A correct common word scores better than a wrong advanced one."
+  },
+  {
+    "id": "tip-12",
+    "trigger": {
+      "kind": "criterion",
+      "key": "vocabulary"
+    },
+    "message": "If you repeat the same key noun three times in a row, swap one for a synonym, a pronoun or 'this' plus a noun."
+  },
+  {
+    "id": "tip-13",
+    "trigger": {
+      "kind": "criterion",
+      "key": "grammar"
+    },
+    "message": "Mix simple and complex sentences. Try one relative clause and one conditional in each answer, but only where they fit naturally."
+  },
+  {
+    "id": "tip-14",
+    "trigger": {
+      "kind": "criterion",
+      "key": "grammar"
+    },
+    "message": "Accuracy matters as much as range. Write a complex sentence only if you can control it."
+  },
+  {
+    "id": "tip-15",
+    "trigger": {
+      "kind": "criterion",
+      "key": "grammar"
+    },
+    "message": "Keep a list of your three most common grammar mistakes. Check for those three before every submission."
+  },
+  {
+    "id": "tip-16",
+    "trigger": {
+      "kind": "criterion",
+      "key": "grammar"
+    },
+    "message": "Read your answer once just for the verbs. Check the tense, the agreement and the form of each one."
+  },
+  {
+    "id": "tip-17",
+    "trigger": {
+      "kind": "criterion",
+      "key": "fluency"
+    },
+    "message": "When you need time to think, use a short phrase like 'Let me think about that for a second' instead of silence or 'uh'."
+  },
+  {
+    "id": "tip-18",
+    "trigger": {
+      "kind": "criterion",
+      "key": "fluency"
+    },
+    "message": "Extend each answer with a reason and an example. Aim for two or three sentences in IELTS Part 1 and much longer answers in Part 3."
+  },
+  {
+    "id": "tip-19",
+    "trigger": {
+      "kind": "criterion",
+      "key": "fluency"
+    },
+    "message": "Do not stop to fix small slips. Keep going, and correct yourself only if the meaning changes."
+  },
+  {
+    "id": "tip-20",
+    "trigger": {
+      "kind": "criterion",
+      "key": "fluency"
+    },
+    "message": "Shadow a native speaker for five minutes a day. Copy the speed, the pauses and the melody, not just the words."
+  },
+  {
+    "id": "tip-21",
+    "trigger": {
+      "kind": "criterion",
+      "key": "clarity"
+    },
+    "message": "Slow down on numbers, names and dates. Say them, then confirm them another way: 'the fifteenth, so that's Friday'."
+  },
+  {
+    "id": "tip-22",
+    "trigger": {
+      "kind": "criterion",
+      "key": "clarity"
+    },
+    "message": "Pause between ideas, not in the middle of a phrase. Short pauses in the right places make you easier to follow."
+  },
+  {
+    "id": "tip-23",
+    "trigger": {
+      "kind": "criterion",
+      "key": "clarity"
+    },
+    "message": "Stress the key word in each sentence so the listener knows what matters most."
+  },
+  {
+    "id": "tip-24",
+    "trigger": {
+      "kind": "criterion",
+      "key": "clarity"
+    },
+    "message": "Record yourself for one minute and listen back. Mark any word a stranger might not understand, and practice it."
+  },
+  {
+    "id": "tip-25",
+    "trigger": {
+      "kind": "criterion",
+      "key": "tone"
+    },
+    "message": "Soften requests with 'Could you...' or 'Would it be possible to...' instead of 'You must...' or 'Send me...'."
+  },
+  {
+    "id": "tip-26",
+    "trigger": {
+      "kind": "criterion",
+      "key": "tone"
+    },
+    "message": "When you say no, give a reason and an alternative: 'We can't do that by Friday, but we can deliver it on Tuesday.'"
+  },
+  {
+    "id": "tip-27",
+    "trigger": {
+      "kind": "criterion",
+      "key": "tone"
+    },
+    "message": "Match the client's level of formality. If they write 'Hi Sam', you do not need 'Dear Mr. Smith'."
+  },
+  {
+    "id": "tip-28",
+    "trigger": {
+      "kind": "criterion",
+      "key": "tone"
+    },
+    "message": "Start a difficult email with a calm, factual sentence, not a long apology or a complaint. Then explain the next steps."
+  },
+  {
+    "id": "tip-29",
+    "trigger": {
+      "kind": "category",
+      "key": "articles"
+    },
+    "message": "Before you submit, read only the nouns. Ask: does each one need a, an or the?"
+  },
+  {
+    "id": "tip-30",
+    "trigger": {
+      "kind": "category",
+      "key": "articles"
+    },
+    "message": "Use 'a' or 'an' when you first mention one countable thing. Use 'the' when the reader already knows which one you mean."
+  },
+  {
+    "id": "tip-31",
+    "trigger": {
+      "kind": "category",
+      "key": "tense"
+    },
+    "message": "Decide the time frame of each paragraph first: past, present or future. Keep it unless the meaning really changes."
+  },
+  {
+    "id": "tip-32",
+    "trigger": {
+      "kind": "category",
+      "key": "tense"
+    },
+    "message": "Use the present perfect for a result that matters now: 'We have finished the design.' Use the past simple with a finished time: 'We finished it yesterday.'"
+  },
+  {
+    "id": "tip-33",
+    "trigger": {
+      "kind": "category",
+      "key": "prepositions"
+    },
+    "message": "Learn prepositions together with the word before them: 'interested in', 'responsible for', 'depend on'. Write them as one chunk in your notes."
+  },
+  {
+    "id": "tip-34",
+    "trigger": {
+      "kind": "category",
+      "key": "prepositions"
+    },
+    "message": "For time, use 'at' for clock times, 'on' for days and dates, and 'in' for months, years and longer periods."
+  },
+  {
+    "id": "tip-35",
+    "trigger": {
+      "kind": "category",
+      "key": "agreement"
+    },
+    "message": "Find the real subject before you choose the verb. In 'The list of tasks is long', the subject is 'list', so the verb is 'is'."
+  },
+  {
+    "id": "tip-36",
+    "trigger": {
+      "kind": "category",
+      "key": "agreement"
+    },
+    "message": "Watch words like 'everyone', 'each' and 'the number of'. They take a singular verb."
+  },
+  {
+    "id": "tip-37",
+    "trigger": {
+      "kind": "category",
+      "key": "word_order"
+    },
+    "message": "Put words like 'usually' and 'always' before the main verb but after 'be': 'We usually reply within a day', 'She is always on time'."
+  },
+  {
+    "id": "tip-38",
+    "trigger": {
+      "kind": "category",
+      "key": "word_order"
+    },
+    "message": "In indirect questions, use statement order: 'Could you tell me when the call starts?', not 'when does the call start'."
+  },
+  {
+    "id": "tip-39",
+    "trigger": {
+      "kind": "category",
+      "key": "word_choice"
+    },
+    "message": "If a word came from a direct translation, check it in an English dictionary. Read the example sentences to confirm it means what you want."
+  },
+  {
+    "id": "tip-40",
+    "trigger": {
+      "kind": "category",
+      "key": "word_choice"
+    },
+    "message": "Watch close pairs like 'economic' and 'economical', 'affect' and 'effect', or 'advice' and 'advise'. Keep a list of the ones you mix up."
+  },
+  {
+    "id": "tip-41",
+    "trigger": {
+      "kind": "category",
+      "key": "collocation"
+    },
+    "message": "Check which verb goes with your noun. We 'make a decision', 'do research' and 'take responsibility'."
+  },
+  {
+    "id": "tip-42",
+    "trigger": {
+      "kind": "category",
+      "key": "collocation"
+    },
+    "message": "When you are unsure about a word combination, look it up in a collocations dictionary or search the exact phrase in quotes to see if native writers use it."
+  },
+  {
+    "id": "tip-43",
+    "trigger": {
+      "kind": "category",
+      "key": "word_form"
+    },
+    "message": "After you choose a word, check its ending. 'It was a success', 'It succeeded' and 'a successful launch' each need a different form."
+  },
+  {
+    "id": "tip-44",
+    "trigger": {
+      "kind": "category",
+      "key": "word_form"
+    },
+    "message": "Let the position tell you the form. Use an adjective after 'is' ('The plan is effective') and an adverb to describe a verb ('The team worked effectively')."
+  },
+  {
+    "id": "tip-45",
+    "trigger": {
+      "kind": "category",
+      "key": "punctuation"
+    },
+    "message": "Do not join two full sentences with only a comma. Use a period, a semicolon, or a word like 'and' or 'but'."
+  },
+  {
+    "id": "tip-46",
+    "trigger": {
+      "kind": "category",
+      "key": "punctuation"
+    },
+    "message": "Put a comma after an opening phrase or clause: 'However, ...', 'In 2024, ...', 'If the client agrees, ...'."
+  },
+  {
+    "id": "tip-47",
+    "trigger": {
+      "kind": "category",
+      "key": "spelling"
+    },
+    "message": "Use American spelling every time: 'color', 'organize', 'center', 'program'. Set your spell checker to US English."
+  },
+  {
+    "id": "tip-48",
+    "trigger": {
+      "kind": "category",
+      "key": "spelling"
+    },
+    "message": "Keep a personal list of words you misspell. Test yourself on them once a week until you get them all right."
+  },
+  {
+    "id": "tip-49",
+    "trigger": {
+      "kind": "category",
+      "key": "sentence_structure"
+    },
+    "message": "If a sentence is longer than about 30 words, split it. Two clear sentences are better than one confusing one."
+  },
+  {
+    "id": "tip-50",
+    "trigger": {
+      "kind": "category",
+      "key": "sentence_structure"
+    },
+    "message": "Check that every sentence has a subject and a main verb. 'Because the server was down.' is not a full sentence."
+  },
+  {
+    "id": "tip-51",
+    "trigger": {
+      "kind": "category",
+      "key": "linking"
+    },
+    "message": "Use 'however' to show contrast between two sentences. Use 'although' to join the contrast inside one sentence."
+  },
+  {
+    "id": "tip-52",
+    "trigger": {
+      "kind": "category",
+      "key": "linking"
+    },
+    "message": "Do not start every sentence with a linking word. Use one where the logic changes, about once or twice per paragraph."
+  },
+  {
+    "id": "tip-53",
+    "trigger": {
+      "kind": "category",
+      "key": "register"
+    },
+    "message": "In formal writing, avoid contractions and slang. Replace informal phrases like 'a lot of' with 'many' or 'a large number of'."
+  },
+  {
+    "id": "tip-54",
+    "trigger": {
+      "kind": "category",
+      "key": "register"
+    },
+    "message": "With clients, be friendly but not too casual. 'Thanks for your patience' works well; 'Hey guys, what's up?' does not."
+  },
+  {
+    "id": "tip-55",
+    "trigger": {
+      "kind": "category",
+      "key": "other"
+    },
+    "message": "Read the correction, then write the full sentence again from memory. Writing it yourself helps you remember it."
+  },
+  {
+    "id": "tip-56",
+    "trigger": {
+      "kind": "category",
+      "key": "other"
+    },
+    "message": "If you do not understand a correction, look for the same pattern in something you read or heard this week. Seeing it in real use makes it clear."
+  },
+  {
+    "id": "tip-57",
+    "trigger": {
+      "kind": "general"
+    },
+    "message": "Short daily practice beats one long session a week. Fifteen focused minutes every day is enough to make steady progress."
+  },
+  {
+    "id": "tip-58",
+    "trigger": {
+      "kind": "general"
+    },
+    "message": "Review your Mistake Bank before each writing task. Most errors stop after you catch and fix them a few times."
+  },
+  {
+    "id": "tip-59",
+    "trigger": {
+      "kind": "general"
+    },
+    "message": "Read and listen to native English every day. Your own English can only grow as fast as the English you take in."
+  },
+  {
+    "id": "tip-60",
+    "trigger": {
+      "kind": "general"
+    },
+    "message": "Moving from C1 to C2 is slow work. Measure your progress over months, not days, and keep going."
+  }
+]
