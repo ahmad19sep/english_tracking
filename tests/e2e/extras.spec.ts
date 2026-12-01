@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { newLearner } from "./helpers";
 
-test("listening log with noticed expressions, Library tabs, IELTS mock", async ({ page }) => {
+test("input log, learning library, and IELTS mock", async ({ page }) => {
   await newLearner(page);
 
   await page.getByRole("link", { name: /Listen to native speakers/ }).click();
@@ -18,6 +18,7 @@ test("listening log with noticed expressions, Library tabs, IELTS mock", async (
   await expect(page.getByText("a sticky price")).toBeVisible();
 
   for (const [tab, text] of [
+    ["words", "Find the language you need"],
     ["phrases", "Situation"],
     ["scenarios", "Goal:"],
     ["grammar", "Articles"],
@@ -28,6 +29,21 @@ test("listening log with noticed expressions, Library tabs, IELTS mock", async (
     await page.goto(`/library?tab=${tab}`);
     await expect(page.getByText(text).first()).toBeVisible();
   }
+
+  await page.goto("/words?q=come+to+terms+with&category=general&stage=1&register=neutral");
+  await page.getByRole("link", { name: /come to terms with/i }).click();
+  await expect(page.getByRole("heading", { name: "come to terms with" })).toBeVisible();
+  await expect(page.getByText("To slowly accept a difficult or sad situation.")).toBeVisible();
+  await page.getByRole("button", { name: "Learn now" }).click();
+  await expect(page.getByRole("button", { name: "In your deck" })).toBeVisible();
+  await page.goto("/deck?q=come+to+terms+with");
+  await expect(page.getByText("come to terms with", { exact: true })).toBeVisible();
+
+  await page.goto("/words?q=thanks+for+making+the+time&category=client&tag=opening-a-call");
+  await page.getByRole("link", { name: /Thanks for making the time today/i }).click();
+  await expect(page.getByText(/I know it's a busy week for your team/)).toBeVisible();
+  await page.getByRole("button", { name: "Learn now" }).click();
+  await expect(page.getByRole("button", { name: "In your deck" })).toBeVisible();
 
   await page.goto("/ielts");
   await page.getByRole("button", { name: "Save mock result" }).click();

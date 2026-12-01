@@ -17,6 +17,7 @@ content/
       accent/units.json                         AccentUnit[]
       client/phrases.json                       ClientPhrase[]
       client/scenarios.json                     ClientScenario[]
+      reading/stage-1.json … stage-4.json        ReadingArticle[]
       sources.json                              Source[]
       tips.json                                 Tip[]
 ```

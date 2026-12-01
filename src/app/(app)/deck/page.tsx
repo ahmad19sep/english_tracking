@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookMarked, Search, Sparkles } from "lucide-react";
+import { BookMarked, BookOpenText, Search, Sparkles } from "lucide-react";
 import { VOCAB } from "@/content";
 import { EmptyState, PageHeader, PageShell } from "@/components/page-header";
+import { buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { requireLearner } from "@/lib/server/auth";
 import { countDue } from "@/lib/server/vocab";
@@ -46,8 +47,14 @@ export default async function DeckPage({ searchParams }: PageProps<"/deck">) {
   ]);
   const counts = Object.fromEntries(STATES.map((s) => [s, (allStates ?? []).filter((r) => r.state === s).length]));
   const totalCards = (allStates ?? []).length;
-  const { count: inDeckSeed } = await supabase.from("vocab_cards").select("id", { count: "exact", head: true }).eq("user_id", userId).eq("source", "seed");
-  const waiting = VOCAB.length - (inDeckSeed ?? 0);
+  const { data: seededCards } = await supabase
+    .from("vocab_cards")
+    .select("content_id")
+    .eq("user_id", userId)
+    .eq("source", "seed");
+  const courseIds = new Set(VOCAB.map((item) => item.id));
+  const learnedCourseIds = new Set((seededCards ?? []).flatMap((card) => card.content_id && courseIds.has(card.content_id) ? [card.content_id] : []));
+  const waiting = VOCAB.length - learnedCourseIds.size;
   const tags = [...new Set((cards ?? []).flatMap((c) => c.tags))].slice(0, 16);
 
   const href = (patch: Record<string, string>) => {
@@ -61,6 +68,11 @@ export default async function DeckPage({ searchParams }: PageProps<"/deck">) {
   return (
     <PageShell>
       <PageHeader
+        actions={
+          <Link href="/words" className={cn(buttonVariants({ variant: "outline" }), "tap rounded-xl")}>
+            <BookOpenText aria-hidden /> Browse all
+          </Link>
+        }
         title="Deck"
         subtitle={`${totalCards} phrases in your deck · ${due} due today · ${waiting} waiting in the course${pending?.length ? ` · ${pending.length} of yours to learn` : ""}`}
       />

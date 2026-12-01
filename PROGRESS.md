@@ -52,11 +52,16 @@ Plan, assumptions and questions sent. Building with the brief's defaults.
 - Sample data tools (dev only): 30 deterministic days, all rows flagged `is_sample`; Clear removes only those and restores the start date.
 - E2E: Progress numbers (rolling score, check count, journey hours) match independent queries on the 30-day sample data; coach report contains the same numbers.
 
-## Phase 7: Finish (local) ✅, deploy ⏳
+## Phase 7: Finish and deploy ✅
 - PWA: manifest (standalone, start at /today, maskable icon), icons rendered from the logo, service worker (cache-first static assets, network-first navigation, offline page; personal pages never cached). Verified against a production build: installable manifest, worker in control, offline page shown when the network drops.
 - Accessibility: axe scan of every screen (public, app, every task type, Library tabs) in light and dark: 0 WCAG A/AA violations. Lighthouse (mobile, 360 px, signed in, production build): accessibility 100 and best practices 100 on all 12 audited screens. Text on colored fills uses one dark-ink utility.
 - Row Level Security test: a second user reads nothing from any of the 15 tables or 4 views, cannot update, delete, insert as the first user, or call `record_check_v2` on their submission; signed-out requests see nothing.
 - No-AI test: package.json has no AI package; the code calls no AI endpoint and reads no AI key.
 - Content pass: fixed two grammar items flagged by review, two British usages in vocabulary.
 - README with local setup, env vars, database, deploy, tests, content packs, renaming.
-- Remaining: deploy to Vercel with a Supabase cloud project, then the smoke test on the live URL.
+- Deployed to Vercel with a Supabase cloud project. The authenticated live smoke test still needs the cloud grants and Auth URL settings described in `HANDOFF.md`.
+
+## Phase 8: In-app learning library ⏳
+- Words & Phrases browser: all 900 vocabulary items and 200 client phrases are searchable at `/words`, with category, stage, topic, and register filters; complete detail pages; American browser pronunciation; YouGlish links; and idempotent **Learn now** insertion into the SRS deck.
+- Added direct entry points from Library, Deck, and the desktop sidebar, plus unit, end-to-end, and light/dark accessibility coverage.
+- Next: the in-app Reading library (original articles, glossary, comprehension, timer, and task integration).

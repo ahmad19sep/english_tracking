@@ -240,6 +240,69 @@ export const ClientScenario = z.object({
 });
 export type ClientScenario = z.infer<typeof ClientScenario>;
 
+// ---------- Reading ----------
+export const ReadingQuestion = z
+  .object({
+    q: NonEmpty,
+    options: z.array(NonEmpty).length(4),
+    answer: NonEmpty,
+    explanation: NonEmpty,
+  })
+  .superRefine((question, ctx) => {
+    if (!question.options.includes(question.answer)) {
+      ctx.addIssue({ code: "custom", path: ["answer"], message: "answer must be one of the four options" });
+    }
+    if (new Set(question.options).size !== question.options.length) {
+      ctx.addIssue({ code: "custom", path: ["options"], message: "options must be unique" });
+    }
+  });
+export type ReadingQuestion = z.infer<typeof ReadingQuestion>;
+
+export const ReadingArticle = z
+  .object({
+    id: Id,
+    stage: Stage,
+    topic: NonEmpty,
+    title: NonEmpty,
+    dek: NonEmpty,
+    body: z.array(NonEmpty).min(5).max(24),
+    wordCount: z.number().int().positive(),
+    glossary: z
+      .array(
+        z.object({
+          phrase: NonEmpty,
+          meaning: NonEmpty,
+          vocabId: Id.optional(),
+        }),
+      )
+      .min(5)
+      .max(12),
+    questions: z.array(ReadingQuestion).length(5),
+    discussion: z.array(NonEmpty).length(3),
+    usefulPhrases: z.array(NonEmpty).length(5),
+  })
+  .superRefine((article, ctx) => {
+    const actual = article.body.join(" ").trim().split(/\s+/).filter(Boolean).length;
+    if (article.wordCount !== actual) {
+      ctx.addIssue({ code: "custom", path: ["wordCount"], message: `wordCount is ${article.wordCount}; body contains ${actual}` });
+    }
+    const ranges: Record<Stage, readonly [number, number]> = {
+      1: [400, 650],
+      2: [550, 850],
+      3: [750, 1100],
+      4: [950, 1400],
+    };
+    const [min, max] = ranges[article.stage];
+    if (actual < min || actual > max) {
+      ctx.addIssue({ code: "custom", path: ["body"], message: `stage ${article.stage} articles need ${min}-${max} words` });
+    }
+    const phrases = article.glossary.map((entry) => entry.phrase.toLowerCase());
+    if (new Set(phrases).size !== phrases.length) {
+      ctx.addIssue({ code: "custom", path: ["glossary"], message: "glossary phrases must be unique" });
+    }
+  });
+export type ReadingArticle = z.infer<typeof ReadingArticle>;
+
 // ---------- Sources and tips ----------
 export const Source = z.object({
   id: Id,

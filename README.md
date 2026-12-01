@@ -97,7 +97,7 @@ npx playwright test # end-to-end tests against the local stack (starts `npm run 
 
 On Windows, run Vitest from PowerShell or a path with an uppercase drive letter (`D:\…`); see `DECISIONS.md` D-003.
 
-The unit tests cover the plan generator (including 12 weeks without a repeated prompt on the real content), streaks and time zones, the SM-2 scheduler, the RESULT parser (17 messy replies and one real Claude reply), the score scale, IELTS band rounding (the ielts.org examples) and the stage move-up rule. The end-to-end tests cover sign-up and onboarding, both check paths, the Mistake Bank, vocabulary sessions, input logs, the Library, the IELTS log, Progress numbers on sample data, Row Level Security between two users, and an accessibility scan of every screen in both themes.
+The unit tests cover the plan generator (including 12 weeks without a repeated prompt on the real content), streaks and time zones, the SM-2 scheduler, the RESULT parser (17 messy replies and one real Claude reply), the score scale, IELTS band rounding (the ielts.org examples), the stage move-up rule, and Words & Phrases catalog filtering. The end-to-end tests cover sign-up and onboarding, both check paths, the Mistake Bank, vocabulary sessions, the searchable Words & Phrases browser and Learn-now flow, input logs, the Library, the IELTS log, Progress numbers on sample data, Row Level Security between two users, and an accessibility scan of every screen in both themes.
 
 ## 6. Adding a content pack
 
@@ -125,7 +125,7 @@ The UI, the manifest and the RESULT block marker (`===<NAME> RESULT===`) all fol
 ```
 content/                 seed content (JSON packs) and prompt templates
 supabase/migrations/     schema, RLS, views, functions
-src/app/                 routes: (auth), onboarding, (app)/today, task/[id], progress, deck, library, me, journal, weekly, mistakes, ielts
+src/app/                 routes: (auth), onboarding, (app)/today, task/[id], progress, deck, words, library, me, journal, weekly, mistakes, ielts
 src/lib/domain/          pure logic + unit tests (plan, streak, srs, parser, scale, ielts, stages, insights, progress)
 src/lib/server/          data access (Supabase), plan saving, progress loading
 src/components/          UI: check loop, task screens, charts

@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ExternalLink } from "lucide-react";
-import { ACCENT, GRAMMAR, PHRASES, SCENARIOS, SOURCES } from "@/content";
+import { ArrowRight, BookOpenText, ExternalLink } from "lucide-react";
+import { ACCENT, GRAMMAR, PHRASES, SCENARIOS, SOURCES, VOCAB } from "@/content";
 import { CLIENT_SITUATIONS } from "@/content/schemas";
 import { PROMPT_INFO, PROMPT_KINDS, PROMPT_TEMPLATES } from "../../../../content/prompts";
 import { CopyButton } from "@/components/copy-button";
 import { PageHeader, PageShell } from "@/components/page-header";
+import { buttonVariants } from "@/components/ui/button";
 import { requireLearner } from "@/lib/server/auth";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = { title: "Library" };
 
 const TABS = [
+  { key: "words", label: "Words & phrases" },
   { key: "phrases", label: "Client phrases" },
   { key: "scenarios", label: "Scenarios" },
   { key: "grammar", label: "Grammar" },
@@ -29,7 +31,7 @@ const TONE: Record<string, string> = {
 export default async function LibraryPage({ searchParams }: PageProps<"/library">) {
   await requireLearner();
   const sp = await searchParams;
-  const tab = TABS.find((t) => t.key === sp.tab)?.key ?? "phrases";
+  const tab = TABS.find((t) => t.key === sp.tab)?.key ?? "words";
   const situation = typeof sp.situation === "string" && (CLIENT_SITUATIONS as readonly string[]).includes(sp.situation) ? sp.situation : CLIENT_SITUATIONS[0];
 
   return (
@@ -53,6 +55,21 @@ export default async function LibraryPage({ searchParams }: PageProps<"/library"
           ))}
         </ul>
       </nav>
+
+      {tab === "words" && (
+        <section className="mt-6 rounded-3xl border bg-card p-6 sm:p-8">
+          <span className="grid size-12 place-items-center rounded-2xl bg-vocabulary/12 text-vocabulary-ink">
+            <BookOpenText className="size-6" aria-hidden />
+          </span>
+          <h2 className="mt-4 text-2xl font-medium">Find the language you need</h2>
+          <p className="mt-2 max-w-xl leading-relaxed text-muted-foreground">
+            Search all {VOCAB.length.toLocaleString("en-US")} vocabulary items and {PHRASES.length.toLocaleString("en-US")} client phrases by category, stage, topic, or register. Open any item for examples, pronunciation, and one-tap learning.
+          </p>
+          <Link href="/words" className={cn(buttonVariants({ size: "lg" }), "tap mt-5 h-11 rounded-xl")}>
+            Browse words & phrases <ArrowRight aria-hidden />
+          </Link>
+        </section>
+      )}
 
       {tab === "phrases" && (
         <section className="mt-6">

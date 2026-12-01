@@ -31,8 +31,8 @@ test("no WCAG A/AA violations on any screen, light and dark", async ({ page }) =
   await page.goto("/today");
   const taskLinks = await page.locator('a[href^="/task/"]').evaluateAll((as) => as.map((a) => a.getAttribute("href")!));
   const urls = [
-    "/today", "/progress", "/deck", "/mistakes", "/journal", "/weekly", "/ielts", "/me",
-    "/library?tab=phrases", "/library?tab=scenarios", "/library?tab=grammar", "/library?tab=accent", "/library?tab=sources", "/library?tab=prompts",
+    "/today", "/progress", "/deck", "/words", "/words/v-g-001", "/mistakes", "/journal", "/weekly", "/ielts", "/me",
+    "/library?tab=words", "/library?tab=phrases", "/library?tab=scenarios", "/library?tab=grammar", "/library?tab=accent", "/library?tab=sources", "/library?tab=prompts",
     "/library/grammar/gu-articles", "/library/accent/au-american-r", "/offline",
     ...taskLinks,
   ];

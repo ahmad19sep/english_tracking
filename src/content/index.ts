@@ -38,6 +38,7 @@ const index = <T extends { id: string }>(items: T[]) => new Map(items.map((i) =>
 const writingById = index([...WRITING, BASELINE_WRITING]);
 const speakingById = index([...SPEAKING, BASELINE_SPEAKING]);
 const vocabById = index(VOCAB);
+const phraseById = index(PHRASES);
 const grammarById = index(GRAMMAR);
 const accentById = index(ACCENT);
 const scenarioById = index(SCENARIOS);
@@ -45,6 +46,7 @@ const scenarioById = index(SCENARIOS);
 export const getWriting = (id: string) => writingById.get(id) ?? null;
 export const getSpeaking = (id: string) => speakingById.get(id) ?? null;
 export const getVocab = (id: string) => vocabById.get(id) ?? null;
+export const getClientPhrase = (id: string) => phraseById.get(id) ?? null;
 export const getGrammarUnit = (id: string) => grammarById.get(id) ?? null;
 export const getAccentUnit = (id: string) => accentById.get(id) ?? null;
 export const getScenario = (id: string) => scenarioById.get(id) ?? null;

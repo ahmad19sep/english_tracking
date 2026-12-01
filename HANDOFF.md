@@ -20,7 +20,7 @@ All 7 build phases of the original brief are done, committed and deployed (see `
 2. **Supabase Auth → URL Configuration:** Site URL must be `https://ascend-nine-mocha.vercel.app` (it defaulted to localhost, so the first confirmation link went to localhost). Redirect URLs: `https://ascend-nine-mocha.vercel.app/**`, `https://*-ahmadwork665-8154s-projects.vercel.app/**`, `http://localhost:3000/**`.
 
 ### Verified
-- 113 unit and content tests, and 9 Playwright end-to-end tests (sign-up → onboarding → day 1, both check paths, Mistake Bank + next-day review, vocabulary session, input logs, Library, IELTS log, Progress numbers vs. database, Row Level Security between two users, accessibility scan of every screen in both themes).
+- 118 unit and content tests, and 9 Playwright end-to-end tests (sign-up → onboarding → day 1, both check paths, Mistake Bank + next-day review, vocabulary session, Words & Phrases search + Learn now, input logs, Library, IELTS log, Progress numbers vs. database, Row Level Security between two users, accessibility scan of every screen in both themes).
 - Lighthouse accessibility 100 on every screen; the PWA installs and works offline (also tested on the live URL).
 
 ### Not yet verified (needs a human or a real account)
@@ -42,8 +42,8 @@ All 7 build phases of the original brief are done, committed and deployed (see `
 ### What is already inside the app (typed JSON under `content/packs/core/`)
 | Content | Count | Where it shows today |
 |---|---|---|
-| Vocabulary (phrase, simple meaning, American IPA, 3–5 collocations, 2 examples, cloze sentence, register, common mistake, tags, stage) | 900 | Only in the daily vocabulary session and the **Deck**, and only after an item is introduced (10 a day). **The full list cannot be browsed yet.** |
-| Client phrases (15 situations, tone, example) | 200 | Library → Client phrases; one a day on Today |
+| Vocabulary (phrase, simple meaning, American IPA, 3–5 collocations, 2 examples, cloze sentence, register, common mistake, tags, stage) | 900 | Daily vocabulary, Deck, and the complete searchable `/words` browser |
+| Client phrases (15 situations, tone, example) | 200 | Library → Client phrases, the `/words` browser, and one a day on Today |
 | Client scenarios | 48 | Library → Scenarios; Tuesday role-play |
 | Writing prompts (5 types × 4 stages, charts for Task 1) | 320 | Daily writing task |
 | Speaking prompts (Part 1/2/3, retell, mock × 4 stages) | 240 | Daily speaking task |
@@ -52,10 +52,10 @@ All 7 build phases of the original brief are done, committed and deployed (see `
 | Tips | 60 | Weekly review focus |
 | Recommended sources (external links) | 30 | Listening/Reading tasks: **these open outside the app** |
 
-### What is missing, the work to do next
-Build these in order. Each needs a Zod schema in `src/content/schemas.ts`, JSON packs under `content/packs/core/`, an entry in `src/content/packs.ts`, a validator mapping in `scripts/check-content.ts`, and content tests in `src/content/content.test.ts`.
+### Learning-library roadmap
+The Dictionary is complete. Build the remaining items in order. Each content-heavy feature needs a Zod schema in `src/content/schemas.ts`, JSON packs under `content/packs/core/`, an entry in `src/content/packs.ts`, a validator mapping in `scripts/check-content.ts`, and content tests in `src/content/content.test.ts`.
 
-1. **Words & Phrases browser ("Dictionary")**, at `/words` or as a Library tab. Browse and search all 900 vocabulary items and 200 client phrases, without waiting for the SRS. Filters: category (general/academic/client), stage, topic tag, register. Item page: everything in the item, a play button (browser `speechSynthesis`, `en-US`), YouGlish link (`https://youglish.com/pronounce/<phrase>/english/us`, verified), and **"Learn now"**, which creates the `vocab_cards` + `vocab_state` rows so it enters the deck. No new content is needed; it all exists.
+1. ✅ **Words & Phrases browser ("Dictionary")** at `/words`. Completed 2026-12-01: searchable and paginated access to all 900 vocabulary items and 200 client phrases; category, stage, topic, and register filters; full detail pages; `en-US` browser speech; YouGlish; and idempotent **Learn now** creation of `vocab_cards` + `vocab_state`. It is linked from Library, Deck, and the desktop sidebar and covered by unit, E2E, and accessibility tests.
 2. **In-app Reading library** (replaces the external link as the default reading task).
    - Schema `ReadingArticle`: `{ id, stage, topic, title, dek, body: string[] (paragraphs), wordCount, glossary: [{ phrase, meaning, vocabId? }], questions: [{ q, options[4], answer, explanation }] (5), discussion: string[3], usefulPhrases: string[5] }`.
    - Content: **at least 60 original articles** (15 per stage; stage 1 ≈ 500 words → stage 4 ≈ 1,200), adult topics (technology, work, client life, society, science, health, culture), American English, written for native-level readers (the brief requires native-level input). Glossary phrases should reuse vocabulary ids where possible.

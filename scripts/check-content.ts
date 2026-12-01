@@ -2,7 +2,7 @@
  * Validate one content file against a schema.
  * Usage: npx tsx scripts/check-content.ts <SchemaName> <file.json> [more files...]
  * SchemaName: WritingPrompt | SpeakingPrompt | VocabItem | GrammarUnit | AccentUnit |
- *             ClientPhrase | ClientScenario | Source | Tip
+ *             ClientPhrase | ClientScenario | ReadingArticle | Source | Tip
  */
 import { readFileSync } from "node:fs";
 import { z } from "zod";
@@ -17,6 +17,7 @@ const schemas: Record<string, z.ZodType> = {
   AccentUnit: S.AccentUnit,
   ClientPhrase: S.ClientPhrase,
   ClientScenario: S.ClientScenario,
+  ReadingArticle: S.ReadingArticle,
   Source: S.Source,
   Tip: S.Tip,
 };

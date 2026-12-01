@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookMarked,
+  BookOpenText,
   CalendarDays,
   GraduationCap,
   Library,
@@ -24,6 +25,7 @@ const TABS = [
   { href: "/me", label: "Me", icon: UserRound },
 ];
 const MORE = [
+  { href: "/words", label: "Words & phrases", icon: BookOpenText },
   { href: "/journal", label: "Journal", icon: NotebookText },
   { href: "/mistakes", label: "Mistake Bank", icon: Repeat2 },
   { href: "/weekly", label: "Weekly review", icon: CalendarDays },
@@ -102,7 +104,7 @@ export function Sidebar({ name }: { name: string }) {
       </Link>
       <nav aria-label="Main" className="flex-1">
         <ul className="grid gap-1">{TABS.map((t) => item(t.href, t.label, t.icon))}</ul>
-        <p className="mt-8 mb-2 px-3 text-xs font-medium tracking-wide text-muted-foreground uppercase">Records</p>
+        <p className="mt-8 mb-2 px-3 text-xs font-medium tracking-wide text-muted-foreground uppercase">More</p>
         <ul className="grid gap-1">{MORE.map((t) => item(t.href, t.label, t.icon))}</ul>
       </nav>
       <p className="px-3 text-xs text-muted-foreground">Signed in as {name || "you"}</p>
