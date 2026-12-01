@@ -156,8 +156,8 @@ export default async function TodayPage() {
             </div>
             <p className="mt-3 font-heading text-xl leading-snug">&ldquo;{phrase.phrase}&rdquo;</p>
             <p className="mt-2 text-sm text-muted-foreground">{phrase.example}</p>
-            <p className="mt-3 text-xs text-muted-foreground capitalize">
-              {phrase.situation.replaceAll("-", " ")} · {phrase.tone}
+            <p className="mt-3 text-xs text-muted-foreground">
+              {phrase.situation[0].toUpperCase() + phrase.situation.slice(1).replaceAll("-", " ")} · {phrase.tone}
             </p>
           </div>
 

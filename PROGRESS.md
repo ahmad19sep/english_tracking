@@ -41,3 +41,13 @@ Plan, assumptions and questions sent. Building with the brief's defaults.
 - Library: client phrases by situation (tone labels), 48 scenarios, 24 grammar units (practice outside the plan), 16 accent units, 30 sources, all 12 prompt templates with Copy.
 - IELTS mock log: raw scores to bands with module-specific Reading tables (labeled approximate), Writing/Speaking prefilled from AI-checked bands, overall with the IELTS rounding rule (verified on ielts.org: 6.25→6.5, 3.875→4.0, 6.125→6.0).
 - E2E: listening log, noticed expressions reach the deck, all Library tabs, a saved mock.
+
+## Phase 6: Progress ✅
+- Progress screen: level card (evidence level, B2→C2 bar, stages, "Move up?" offered only when the rule holds and re-checked on the server), score trends per track (dots = first checks, line = rolling score, stage markers, move-up and C2 lines; 30/90/all), sub-scores (last 30 days vs the 30 before, weakest marked), consistency heatmap, current/longest streak, active days this month, weekly minutes by track, journey hours with pace and projected finish ("at this pace"), vocabulary counts/learned per week/review accuracy, mistakes this month vs last and fixed count, speaking WPM, IELTS bands vs target. Every chart has tooltips, a legend for 2+ series and a table view.
+- Chart palette validated with the dataviz validator (light and dark); dark fills adjusted (D-023).
+- Weekly review: active vs planned days, minutes per track vs plan, average score per track and change, best piece, weakest sub-score, top 3 mistake categories with examples, vocabulary added and accuracy, 3-sentence reflection, next week's focus by rule (tip + grammar unit + nudge for the most-skipped track).
+- Coach report: plain text from stored numbers, ending with the brief's request; on Progress and on the weekly review.
+- Insights: 17 rules, at most one a day on Today.
+- Journal: day-by-day timeline (missed days visible), day detail with every task, text, score and feedback, search across all past writing.
+- Sample data tools (dev only): 30 deterministic days, all rows flagged `is_sample`; Clear removes only those and restores the start date.
+- E2E: Progress numbers (rolling score, check count, journey hours) match independent queries on the 30-day sample data; coach report contains the same numbers.

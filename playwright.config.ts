@@ -7,6 +7,7 @@ export default defineConfig({
   timeout: 90_000,
   expect: { timeout: 15_000 },
   retries: 0,
+  workers: 1, // one shared dev server and one local database: run serially
   use: { baseURL, trace: "retain-on-failure" },
   projects: [{ name: "phone", use: { ...devices["Pixel 7"], viewport: { width: 360, height: 780 } } }],
   webServer: process.env.E2E_BASE_URL

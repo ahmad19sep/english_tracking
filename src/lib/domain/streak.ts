@@ -2,6 +2,7 @@ import { addDays, weekday, type LocalDate } from "./dates";
 
 export type DaySummary = {
   local_date: LocalDate;
+  day_number?: number;
   is_rest_day: boolean;
   planned_minutes: number;
   planned_tasks: number;

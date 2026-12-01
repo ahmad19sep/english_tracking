@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
+import { weekStart } from "@/lib/domain/dates";
 import { ArrowLeft, Lightbulb } from "lucide-react";
 import { getAccentUnit, getGrammarUnit, getScenario, getSpeaking, getWriting, SOURCES } from "@/content";
 import { AccentDrill } from "@/components/task/accent-drill";
@@ -37,6 +38,7 @@ export default async function TaskPage({ params }: PageProps<"/task/[id]">) {
   const { data: task } = await supabase.from("tasks").select("*").eq("id", id).eq("user_id", userId).maybeSingle();
   if (!task) notFound();
 
+  if (task.task_type === "weekly_review") redirect(`/weekly?week=${weekStart(task.local_date)}`);
   const meta = (task.meta ?? {}) as Meta;
   const tr = trackOf(task.track);
   const Icon = tr.icon;

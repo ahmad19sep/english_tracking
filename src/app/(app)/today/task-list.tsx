@@ -101,7 +101,7 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
                       {t.is_bonus ? "Bonus · " : ""}
                       {t.label}
                     </span>
-                    <span className={cn("block truncate font-medium", done && "text-muted-foreground line-through decoration-1")}>
+                    <span className={cn("line-clamp-2 block font-medium", done && "text-muted-foreground line-through decoration-1")}>
                       {t.title}
                     </span>
                     <span className="mt-0.5 flex items-center gap-2 text-xs text-muted-foreground">

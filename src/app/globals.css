@@ -168,19 +168,19 @@
 
   --writing: oklch(0.68 0.16 276);
   --writing-ink: oklch(0.8 0.11 276);
-  --speaking: oklch(0.72 0.15 24);
+  --speaking: oklch(0.69 0.15 24);
   --speaking-ink: oklch(0.82 0.1 24);
-  --vocabulary: oklch(0.7 0.14 162);
+  --vocabulary: oklch(0.68 0.14 162);
   --vocabulary-ink: oklch(0.82 0.11 162);
-  --listening: oklch(0.72 0.12 235);
+  --listening: oklch(0.69 0.12 235);
   --listening-ink: oklch(0.83 0.09 235);
-  --reading: oklch(0.7 0.16 305);
+  --reading: oklch(0.68 0.16 305);
   --reading-ink: oklch(0.82 0.11 305);
-  --grammar: oklch(0.8 0.14 78);
+  --grammar: oklch(0.69 0.13 75);
   --grammar-ink: oklch(0.85 0.12 80);
-  --client: oklch(0.7 0.11 192);
+  --client: oklch(0.68 0.11 192);
   --client-ink: oklch(0.83 0.08 192);
-  --accent-track: oklch(0.72 0.17 350);
+  --accent-track: oklch(0.69 0.17 350);
   --accent-track-ink: oklch(0.83 0.11 350);
 
   --sidebar: oklch(0.185 0.026 266);
