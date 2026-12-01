@@ -49,3 +49,4 @@ supabase/.temp/
 .vercel
 .env*
 ascend-setup.sql
+ascend-fix-grants.sql

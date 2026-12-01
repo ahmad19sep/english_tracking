@@ -22,11 +22,14 @@ export const getAuth = cache(async () => {
 
 export const getProfile = cache(async (): Promise<Profile> => {
   const { supabase, userId } = await getAuth();
-  const { data } = await supabase.from("profiles").select("*").eq("user_id", userId).maybeSingle();
+  const { data, error: readError } = await supabase.from("profiles").select("*").eq("user_id", userId).maybeSingle();
   if (data) return data;
   // The sign-up trigger normally creates this row. Create it if it is missing.
   const { data: created, error } = await supabase.from("profiles").insert({ user_id: userId }).select("*").single();
-  if (error || !created) throw new Error("Could not load your profile.");
+  if (error || !created) {
+    console.error("getProfile failed", { read: readError?.message, insert: error?.message, code: error?.code });
+    throw new Error("Could not load your profile.");
+  }
   return created;
 });
 

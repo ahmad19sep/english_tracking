@@ -12,6 +12,12 @@ test("sign up → onboarding → day 1 baseline", async ({ page }) => {
     await page.getByLabel("Email").fill(process.env.E2E_EMAIL!);
     await page.getByLabel("Password").fill(process.env.E2E_PASSWORD!);
     await page.getByRole("button", { name: "Sign in" }).click();
+    await expect(page).toHaveURL(/\/(today|onboarding)/);
+    if (page.url().includes("/onboarding")) {
+      for (let i = 0; i < 8; i++) await page.getByRole("button", { name: /^(Next|Skip)/ }).click();
+      await page.getByRole("button", { name: "Start day 1" }).click();
+      await expect(page).toHaveURL(/\/today/);
+    }
   } else {
     const email = `smoke+${Date.now()}@example.com`;
     await page.goto("/signup");
