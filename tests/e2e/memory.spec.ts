@@ -1,13 +1,11 @@
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { expect, test } from "@playwright/test";
-import { newLearner, REPLY_SAMPLE } from "./helpers";
+import { localServiceKey, newLearner, REPLY_SAMPLE } from "./helpers";
 
 // Local Supabase only: the service key lets the test move rows one day back in time.
-const admin = createClient(
-  process.env.E2E_SUPABASE_URL ?? "http://127.0.0.1:54321",
-  process.env.E2E_SUPABASE_SECRET ?? "LOCAL_SERVICE_KEY_REDACTED",
-  { auth: { persistSession: false } },
-);
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+let _admin: SupabaseClient<any> | null = null;
+const admin = () => (_admin ??= createClient(process.env.E2E_SUPABASE_URL ?? "http://127.0.0.1:54321", localServiceKey(), { auth: { persistSession: false } }));
 
 test("vocabulary session: learn new phrases, rate them, finish", async ({ page }) => {
   await newLearner(page);
@@ -42,11 +40,11 @@ test("mistakes from a check reach the Mistake Bank and the next day's review", a
   await expect(page.getByText("Articles")).toBeVisible();
 
   // Same day: nothing to review yet. Move the mistakes to "yesterday".
-  const { data: users } = await admin.auth.admin.listUsers({ perPage: 1000 });
+  const { data: users } = await admin().auth.admin.listUsers({ perPage: 1000 });
   const user = users.users.find((u) => u.email === email)!;
-  const { data: rows } = await admin.from("mistakes").select("id, first_seen").eq("user_id", user.id);
+  const { data: rows } = await admin().from("mistakes").select("id, first_seen").eq("user_id", user.id);
   const y = new Date(Date.parse(`${rows![0].first_seen}T00:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
-  await admin.from("mistakes").update({ first_seen: y, last_seen: y }).eq("user_id", user.id);
+  await admin().from("mistakes").update({ first_seen: y, last_seen: y }).eq("user_id", user.id);
 
   await page.goto("/mistakes/review");
   await expect(page.getByText("from yesterday").first()).toBeVisible();

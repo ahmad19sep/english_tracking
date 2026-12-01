@@ -29,3 +29,16 @@ export const HOBBIES_TEXT =
   "What I enjoy most about it is the feeling of freedom on long country roads, far away from screens and deadlines. Reading is quieter. I usually read history books and long articles " +
   "about technology before bed. Both hobbies have changed me. Cycling has taught me to be patient and to plan my energy, and reading has given me a wider vocabulary, which helps me at work " +
   "when I write to clients. I would like to cycle across my country one day, and I hope to read fifty books this year.";
+
+/**
+ * Local Supabase service key for tests that need admin access (moving rows back in time,
+ * checking sample rows). Read at run time from `supabase status`, never stored in the repo.
+ */
+export function localServiceKey(): string {
+  if (process.env.E2E_SUPABASE_SECRET) return process.env.E2E_SUPABASE_SECRET;
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const { execSync } = require("node:child_process") as typeof import("node:child_process");
+  const out = execSync("npx supabase status -o json", { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] });
+  const json = JSON.parse(out.slice(out.indexOf("{")));
+  return json.SECRET_KEY ?? json.SERVICE_ROLE_KEY;
+}
