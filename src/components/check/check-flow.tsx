@@ -271,7 +271,7 @@ export function CheckFlow(props: Props) {
       {!props.canCheck && props.disabledReason && <p className="text-center text-sm text-muted-foreground">{props.disabledReason}</p>}
 
       <div className={cn("grid grid-cols-2 gap-2", !copied && "opacity-80")}>
-        <Button variant={copied ? "default" : "outline"} className={cn("tap h-12 rounded-xl", copied && "bg-flame text-primary hover:bg-flame/90")} onClick={() => openResult("paste")}>
+        <Button variant={copied ? "default" : "outline"} className={cn("tap h-12 rounded-xl", copied && "bg-flame text-on-color hover:bg-flame/90")} onClick={() => openResult("paste")}>
           <ClipboardPaste /> Paste AI reply
         </Button>
         <Button variant="outline" className="tap h-12 rounded-xl" onClick={() => openResult("hand")}>

@@ -1,0 +1,49 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+import { newLearner } from "./helpers";
+
+async function scan(page: Page, label: string) {
+  const run = () => new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+  let r;
+  try {
+    r = await run();
+  } catch (e) {
+    console.log(`retrying ${label}: ${(e as Error).message.slice(0, 80)}`);
+    await page.waitForLoadState("networkidle");
+    await page.waitForTimeout(1000);
+    r = await run();
+  }
+  const bad = r.violations.map((v) => `${label}: ${v.id} (${v.impact}) ×${v.nodes.length}: ${v.nodes.slice(0, 2).map((n) => n.target.join(" ")).join(" | ")}`);
+  return bad;
+}
+
+test("no WCAG A/AA violations on any screen, light and dark", async ({ page }) => {
+  test.setTimeout(1_200_000);
+  const problems: string[] = [];
+  for (const url of ["/", "/login", "/signup", "/forgot-password"]) {
+    await page.goto(url);
+    problems.push(...(await scan(page, url)));
+  }
+  await newLearner(page);
+  await page.goto("/me");
+  await page.getByRole("button", { name: "Load 30 days" }).click();
+  await expect(page.getByText("Loaded 30 days of sample data.")).toBeVisible({ timeout: 180_000 });
+  await page.goto("/today");
+  const taskLinks = await page.locator('a[href^="/task/"]').evaluateAll((as) => as.map((a) => a.getAttribute("href")!));
+  const urls = [
+    "/today", "/progress", "/deck", "/mistakes", "/journal", "/weekly", "/ielts", "/me",
+    "/library?tab=phrases", "/library?tab=scenarios", "/library?tab=grammar", "/library?tab=accent", "/library?tab=sources", "/library?tab=prompts",
+    "/library/grammar/gu-articles", "/library/accent/au-american-r", "/offline",
+    ...taskLinks,
+  ];
+  for (const scheme of ["light", "dark"] as const) {
+    await page.emulateMedia({ colorScheme: scheme });
+    for (const url of urls) {
+      await page.goto(url);
+      await page.waitForLoadState("networkidle");
+      problems.push(...(await scan(page, `${scheme} ${url}`)));
+    }
+  }
+  console.log(problems.join("\n"));
+  expect(problems).toEqual([]);
+});

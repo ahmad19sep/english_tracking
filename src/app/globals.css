@@ -238,6 +238,10 @@
     background-image: radial-gradient(color-mix(in oklch, var(--foreground) 4%, transparent) 0.6px, transparent 0.6px);
     background-size: 3px 3px;
   }
+  /* Text on a colored fill (track hues, flame): dark ink in both themes for AA contrast. */
+  .text-on-color {
+    color: oklch(0.2 0.03 265);
+  }
   .safe-bottom {
     padding-bottom: env(safe-area-inset-bottom);
   }

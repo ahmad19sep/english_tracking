@@ -121,7 +121,7 @@ export function AccentDrill({ unit, taskId, estMinutes }: { unit: AccentUnit; ta
             </li>
           ))}
         </ul>
-        <Button size="lg" className={cn("tap mt-4 h-14 w-full rounded-2xl", rec ? "bg-destructive text-white" : "bg-accent-track text-white hover:bg-accent-track/90")} onClick={record}>
+        <Button size="lg" className={cn("tap mt-4 h-14 w-full rounded-2xl", rec ? "bg-destructive/10 text-destructive hover:bg-destructive/20" : "bg-accent-track text-on-color hover:bg-accent-track/90")} onClick={record}>
           {rec ? <Square /> : <Mic />} {rec ? "Stop" : "Record myself"}
         </Button>
         {clips.length > 0 && (

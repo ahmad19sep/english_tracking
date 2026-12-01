@@ -184,7 +184,7 @@ export function SpeakingTask(p: SpeakingTaskProps) {
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
           {!recording ? (
             <>
-              <Button size="lg" className="tap h-14 rounded-2xl bg-speaking text-white hover:bg-speaking/90" onClick={() => startSpeaking(recognitionSupported)}>
+              <Button size="lg" className="tap h-14 rounded-2xl bg-speaking text-on-color hover:bg-speaking/90" onClick={() => startSpeaking(recognitionSupported)}>
                 <Mic /> {recognitionSupported ? "Record + live transcript" : "Start recording"}
               </Button>
               {recognitionSupported && (

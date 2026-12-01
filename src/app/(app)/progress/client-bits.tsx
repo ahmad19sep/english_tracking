@@ -12,7 +12,7 @@ export function MoveUpButton({ track, nextStage, nextName }: { track: "writing" 
   return (
     <Button
       size="sm"
-      className="tap rounded-xl bg-flame text-primary hover:bg-flame/90"
+      className="tap rounded-xl bg-flame text-on-color hover:bg-flame/90"
       disabled={pending}
       onClick={() => {
         if (!confirm(`Your ${track} meets the move-up rule. Move up to Stage ${nextStage} (${nextName})? Tasks get harder from tomorrow.`)) return;

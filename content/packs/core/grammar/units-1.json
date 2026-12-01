@@ -592,11 +592,9 @@
         "prompt": "We ____ have booked such a large venue; only twenty people came. (it was not necessary)",
         "answer": "needn't",
         "accept": [
-          "need not",
-          "shouldn't",
-          "should not"
+          "need not"
         ],
-        "explanation": "'Needn't have' + past participle means we did something that was not necessary."
+        "explanation": "'Needn't have' + past participle: we did it, but it was not necessary. ('Shouldn't have' means it was a mistake.)"
       },
       {
         "id": "gu-modals-hedging-08",
