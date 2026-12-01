@@ -4,6 +4,18 @@ import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "./env";
 
 const PUBLIC_PATHS = ["/login", "/signup", "/forgot-password", "/auth", "/offline", "/welcome"];
 
+/** Redirects must keep the cookies and the no-store cache headers that @supabase/ssr set. */
+function redirectWithSession(url: URL, from: NextResponse) {
+  const redirect = NextResponse.redirect(url);
+  from.cookies.getAll().forEach((c) => redirect.cookies.set(c));
+  for (const h of ["cache-control", "expires", "pragma"]) {
+    const v = from.headers.get(h);
+    if (v) redirect.headers.set(h, v);
+  }
+  if (from.cookies.getAll().length) redirect.headers.set("Cache-Control", "private, no-cache, no-store, must-revalidate, max-age=0");
+  return redirect;
+}
+
 export function isPublicPath(pathname: string): boolean {
   return pathname === "/" || PUBLIC_PATHS.some((p) => pathname === p || pathname.startsWith(`${p}/`));
 }
@@ -38,17 +50,13 @@ export async function updateSession(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
     url.search = `?next=${encodeURIComponent(pathname + search)}`;
-    const redirect = NextResponse.redirect(url);
-    response.cookies.getAll().forEach((c) => redirect.cookies.set(c));
-    return redirect;
+    return redirectWithSession(url, response);
   }
   if (signedIn && (pathname === "/" || pathname === "/login" || pathname === "/signup")) {
     const url = request.nextUrl.clone();
     url.pathname = "/today";
     url.search = "";
-    const redirect = NextResponse.redirect(url);
-    response.cookies.getAll().forEach((c) => redirect.cookies.set(c));
-    return redirect;
+    return redirectWithSession(url, response);
   }
   return response;
 }

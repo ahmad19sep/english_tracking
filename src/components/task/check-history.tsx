@@ -19,7 +19,7 @@ export type HistoryItem = {
 const LABEL: Record<string, string> = { chatgpt: "ChatGPT", claude: "Claude", other: "AI", self: "Self" };
 
 /** The saved view of a task: text, score, sub-scores, feedback and extracted mistakes. */
-export function CheckHistory({ items }: { items: HistoryItem[] }) {
+export function CheckHistory({ items, timeZone }: { items: HistoryItem[]; timeZone: string }) {
   if (items.length === 0) return null;
   return (
     <section className="grid gap-3">
@@ -29,7 +29,7 @@ export function CheckHistory({ items }: { items: HistoryItem[] }) {
           <header className="flex items-start justify-between gap-3">
             <div>
               <p className="text-sm text-muted-foreground">
-                {new Date(c.created_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })} · {LABEL[c.provider] ?? c.provider}
+                {new Date(c.created_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short", timeZone })} · {LABEL[c.provider] ?? c.provider}
                 {!c.is_first && " · re-check (not in trends)"}
               </p>
               {c.focus_next && <p className="mt-1 text-sm"><span className="font-medium">Focus next:</span> {c.focus_next}</p>}

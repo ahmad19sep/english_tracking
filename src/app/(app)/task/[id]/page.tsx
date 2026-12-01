@@ -330,7 +330,7 @@ export default async function TaskPage({ params }: PageProps<"/task/[id]">) {
       <div className={cn("mt-6 grid gap-6", aside && "lg:grid-cols-[1fr_300px]")}>
         <div className="grid min-w-0 gap-6">
           {intro}
-          {history.length > 0 && <CheckHistory items={history} />}
+          {history.length > 0 && <CheckHistory items={history} timeZone={profile.timezone} />}
           {history.length > 0 && body && <h2 className="text-xl font-medium">Rewrite and check again</h2>}
           {body}
         </div>

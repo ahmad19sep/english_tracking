@@ -1,6 +1,7 @@
 import type { EmailOtpType } from "@supabase/supabase-js";
 import { NextResponse, type NextRequest } from "next/server";
 import { createClient } from "@/lib/supabase/server";
+import { safeNext } from "@/lib/safe-next";
 
 /**
  * Handles every auth email link: sign-up confirmation, magic link and password reset.
@@ -11,8 +12,7 @@ export async function GET(request: NextRequest) {
   const code = searchParams.get("code");
   const tokenHash = searchParams.get("token_hash");
   const type = searchParams.get("type") as EmailOtpType | null;
-  const nextParam = searchParams.get("next") ?? "/today";
-  const next = nextParam.startsWith("/") && !nextParam.startsWith("//") ? nextParam : "/today";
+  const next = safeNext(searchParams.get("next"));
 
   const supabase = await createClient();
   let ok = false;
@@ -23,6 +23,10 @@ export async function GET(request: NextRequest) {
     const { error } = await supabase.auth.verifyOtp({ type, token_hash: tokenHash });
     ok = !error;
   }
-  if (ok) return NextResponse.redirect(new URL(type === "recovery" ? "/auth/update-password" : next, origin));
-  return NextResponse.redirect(new URL("/login?error=link", origin));
+  const res = ok
+    ? NextResponse.redirect(new URL(type === "recovery" ? "/auth/update-password" : next, origin))
+    : NextResponse.redirect(new URL("/login?error=link", origin));
+  // These responses can carry session cookies: never cache them.
+  res.headers.set("Cache-Control", "private, no-cache, no-store, must-revalidate, max-age=0");
+  return res;
 }

@@ -15,7 +15,7 @@ export const metadata: Metadata = { title: "Day" };
 export default async function JournalDay({ params }: PageProps<"/journal/[date]">) {
   const { date } = await params;
   if (!isLocalDate(date)) notFound();
-  const { supabase, userId } = await requireLearner();
+  const { supabase, userId, profile } = await requireLearner();
   const [{ data: plan }, { data: tasks }, { data: logs }, { data: subs }] = await Promise.all([
     supabase.from("daily_plans").select("*").eq("user_id", userId).eq("local_date", date).maybeSingle(),
     supabase.from("tasks").select("*").eq("user_id", userId).eq("local_date", date).order("sort_order"),
@@ -62,7 +62,7 @@ export default async function JournalDay({ params }: PageProps<"/journal/[date]"
               {sub?.kind === "accent" && <p className="mt-2 text-sm text-muted-foreground">Self-rating: {(sub.self_checks as { rating?: number })?.rating}/5</p>}
               {histories[i].length > 0 && (
                 <div className="mt-4">
-                  <CheckHistory items={histories[i]} />
+                  <CheckHistory items={histories[i]} timeZone={profile.timezone} />
                 </div>
               )}
             </li>

@@ -4,16 +4,13 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
 import { getOrigin } from "@/lib/server/auth";
+import { safeNext } from "@/lib/safe-next";
 
 export type AuthState = { error?: string; message?: string; email?: string };
 
 const Email = z.email("Enter a valid email address.");
 const Password = z.string().min(8, "Use at least 8 characters.");
 
-function safeNext(next: FormDataEntryValue | null): string {
-  const n = typeof next === "string" ? next : "";
-  return n.startsWith("/") && !n.startsWith("//") ? n : "/today";
-}
 
 export async function signInWithPassword(_: AuthState, form: FormData): Promise<AuthState> {
   const email = String(form.get("email") ?? "").trim();
@@ -62,8 +59,12 @@ export async function signUp(_: AuthState, form: FormData): Promise<AuthState> {
     if (/registered|exists/i.test(error.message)) return { error: "This email already has an account. Sign in instead.", email };
     return { error: error.message, email };
   }
+  // With email confirmation on, Supabase hides existing accounts: it returns a user with no identities.
+  if (data.user && (data.user.identities?.length ?? 0) === 0) {
+    return { error: "This email already has an account. Sign in instead, or reset your password.", email };
+  }
   if (data.session) redirect("/onboarding");
-  return { message: "Almost done. Check your email and open the link to confirm your account.", email };
+  return { message: "Almost done. Check your email and open the link on this device to confirm your account.", email };
 }
 
 export async function requestPasswordReset(_: AuthState, form: FormData): Promise<AuthState> {

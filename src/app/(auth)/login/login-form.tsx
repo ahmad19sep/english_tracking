@@ -33,7 +33,7 @@ export function LoginForm({ next, linkError }: { next: string; linkError: boolea
       </div>
 
       {linkError && !state.error && !state.message && (
-        <FormMessage error="That link did not work or has expired. Try again." />
+        <FormMessage error="That link did not work here. If you were confirming your email, it is probably confirmed already: sign in with your password. Email links work best on the device where you asked for them." />
       )}
 
       <form action={mode === "password" ? pwAction : mlAction} className="grid gap-5" key={mode}>
