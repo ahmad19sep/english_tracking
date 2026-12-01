@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useOptimistic, useState, useTransition } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { toast } from "sonner";
-import { Check, ChevronRight, Footprints, Focus } from "lucide-react";
+import { ArrowRight, Check, ChevronRight, Clock, Footprints, Focus } from "lucide-react";
 import { Switch } from "@/components/ui/switch";
 import { setOnTheGo } from "@/app/(app)/me/actions";
 import { trackOf } from "@/lib/tracks";
@@ -36,6 +36,8 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
 
   const visible = optimistic.filter((t) => !onTheGo || t.context === "anywhere");
   const hidden = optimistic.length - visible.length;
+  const nextId = visible.find((t) => t.status !== "done")?.id;
+  const minutesLeft = visible.filter((t) => t.status !== "done").reduce((s, t) => s + t.est_minutes, 0);
 
   const toggle = (t: TaskView) => {
     const done = t.status !== "done";
@@ -47,81 +49,95 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
   };
 
   return (
-    <div>
-      <div className="mb-4 flex items-center justify-between gap-3 rounded-2xl border bg-card px-4 py-3">
-        <label htmlFor="otg" className="flex min-w-0 items-center gap-3">
-          <Footprints className="size-5 shrink-0 text-muted-foreground" aria-hidden />
-          <span className="min-w-0">
-            <span className="block font-medium">On the go</span>
-            <span className="block text-sm text-muted-foreground">
-              {onTheGo ? `Showing tasks you can do anywhere. ${hidden} hidden.` : "Hide tasks that need a quiet place."}
-            </span>
-          </span>
+    <section aria-label="Today's tasks">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+        <div>
+          <h2 className="text-[1.35rem] leading-tight font-medium tracking-tight">Your plan</h2>
+          <p className="text-sm text-muted-foreground">
+            {minutesLeft > 0 ? `About ${minutesLeft} minutes left.` : "Nothing left in this view."}
+            {onTheGo && hidden > 0 ? ` ${hidden} hidden.` : ""}
+          </p>
+        </div>
+        <label
+          htmlFor="otg"
+          className={cn(
+            "tap flex cursor-pointer items-center gap-2.5 rounded-full border py-1 pr-1.5 pl-3.5 text-sm font-medium transition-colors",
+            onTheGo ? "border-primary bg-primary text-primary-foreground" : "bg-card shadow-card",
+          )}
+        >
+          <Footprints className="size-4" aria-hidden />
+          <span>On the go</span>
+          <Switch
+            id="otg"
+            checked={onTheGo}
+            aria-describedby="otg-hint"
+            onCheckedChange={(v) => {
+              setOtg(v);
+              start(() => setOnTheGo(v));
+            }}
+          />
         </label>
-        <Switch
-          id="otg"
-          checked={onTheGo}
-          onCheckedChange={(v) => {
-            setOtg(v);
-            start(() => setOnTheGo(v));
-          }}
-        />
+        <span id="otg-hint" className="sr-only">
+          Hide tasks that need a quiet place.
+        </span>
       </div>
 
-      <ul className="grid gap-2.5">
+      <ul className="grid gap-3">
         <AnimatePresence initial={false}>
           {visible.map((t) => {
             const tr = trackOf(t.track);
             const Icon = tr.icon;
             const done = t.status === "done";
+            const next = t.id === nextId;
             const tickable = !NEEDS_CHECK.has(t.task_type);
             return (
               <motion.li
                 key={t.id}
                 layout={!reduce}
-                initial={reduce ? false : { opacity: 0, y: 6 }}
+                initial={reduce ? false : { opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={reduce ? { opacity: 0 } : { opacity: 0, height: 0, marginBottom: -10 }}
-                transition={{ duration: 0.2 }}
-                className={cn(
-                  "group relative flex items-stretch overflow-hidden rounded-2xl border bg-card transition-colors",
-                  done && "bg-card/60",
-                )}
+                exit={reduce ? { opacity: 0 } : { opacity: 0, height: 0, marginBottom: -12 }}
+                transition={{ duration: 0.22 }}
+                style={{ "--tint": tr.cssVar } as React.CSSProperties}
+                className={cn("lift relative flex items-stretch overflow-hidden", next ? "tint shadow-raised" : "surface", done && "bg-card/60 shadow-none")}
               >
-                <span className={cn("w-1.5 shrink-0", tr.bg, done && "opacity-40")} aria-hidden />
                 <Link
                   href={`/task/${t.id}`}
-                  className="flex min-w-0 flex-1 items-center gap-3 py-3.5 pr-2 pl-3.5 outline-none focus-visible:bg-muted"
+                  className="flex min-w-0 flex-1 items-center gap-3.5 p-3.5 outline-none focus-visible:bg-muted/60 sm:p-4"
                 >
-                  <span className={cn("grid size-10 shrink-0 place-items-center rounded-xl", tr.soft)}>
-                    <Icon className={cn("size-5", tr.text)} aria-hidden />
+                  <span className={cn("tint-icon size-12 shrink-0", done && "opacity-50")}>
+                    <Icon className={cn("size-[22px]", tr.text)} aria-hidden />
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className={cn("block text-xs font-medium", tr.text)}>
-                      {t.is_bonus ? "Bonus · " : ""}
-                      {t.label}
+                    <span className={cn("flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold tracking-wide uppercase", tr.text)}>
+                      {next && <span className="rounded-full bg-primary px-2 py-0.5 text-[10px] tracking-wider whitespace-nowrap text-primary-foreground">Up next</span>}
+                      <span className="truncate">
+                        {t.is_bonus ? "Bonus · " : ""}
+                        {t.label}
+                      </span>
                     </span>
-                    <span className={cn("line-clamp-2 block font-medium", done && "text-muted-foreground line-through decoration-1")}>
+                    <span className={cn("mt-0.5 line-clamp-2 block text-[17px] leading-snug font-medium", done && "text-muted-foreground line-through decoration-1")}>
                       {t.title}
                     </span>
-                    <span className="mt-0.5 flex items-center gap-2 text-xs text-muted-foreground">
-                      <span className="tabular-nums">{t.est_minutes} min</span>
-                      <span aria-hidden>·</span>
+                    <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-muted-foreground">
+                      <span className="inline-flex items-center gap-1 tabular-nums">
+                        <Clock className="size-3" aria-hidden />
+                        {t.est_minutes} min
+                      </span>
                       <span className="inline-flex items-center gap-1">
                         {t.context === "focus" ? <Focus className="size-3" aria-hidden /> : <Footprints className="size-3" aria-hidden />}
                         {t.context === "focus" ? "Focus" : "Anywhere"}
                       </span>
-                      {t.status === "in_progress" && (
-                        <>
-                          <span aria-hidden>·</span>
-                          <span className="font-medium text-flame-ink">In progress</span>
-                        </>
-                      )}
+                      {t.status === "in_progress" && <span className="font-medium text-flame-ink">In progress</span>}
                     </span>
                   </span>
                   {t.score != null ? (
-                    <span className="numeral shrink-0 rounded-xl bg-muted px-2.5 py-1 text-lg font-medium" aria-label={`Score ${t.score}`}>
+                    <span className="numeral shrink-0 rounded-xl bg-primary px-3 py-1.5 text-lg font-medium text-primary-foreground" aria-label={`Score ${t.score}`}>
                       {formatScore(t.score)}
+                    </span>
+                  ) : next && !tickable ? (
+                    <span className="hidden shrink-0 items-center gap-1.5 rounded-full bg-primary px-3.5 py-2 text-sm font-medium text-primary-foreground sm:inline-flex" aria-hidden>
+                      Start <ArrowRight className="size-4" />
                     </span>
                   ) : (
                     !tickable && <ChevronRight className="size-5 shrink-0 text-muted-foreground" aria-hidden />
@@ -133,7 +149,7 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
                     onClick={() => toggle(t)}
                     aria-pressed={done}
                     aria-label={done ? `Mark "${t.title}" as not done` : `Mark "${t.title}" as done`}
-                    className="tap grid w-16 shrink-0 place-items-center border-l outline-none focus-visible:bg-muted"
+                    className="tap grid w-16 shrink-0 place-items-center border-l outline-none hover:bg-muted/60 focus-visible:bg-muted"
                   >
                     <motion.span
                       initial={false}
@@ -141,7 +157,7 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
                       transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 400, damping: 15 }}
                       className={cn(
                         "grid size-8 place-items-center rounded-full border-2 transition-colors",
-                        done ? "border-success bg-success text-card" : "border-border",
+                        done ? "border-success bg-success text-card" : "border-foreground/25",
                       )}
                     >
                       {done && <Check className="size-4" strokeWidth={3} aria-hidden />}
@@ -158,6 +174,6 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
           Every task left today needs a quiet place. Switch off &ldquo;On the go&rdquo; when you are ready.
         </p>
       )}
-    </div>
+    </section>
   );
 }

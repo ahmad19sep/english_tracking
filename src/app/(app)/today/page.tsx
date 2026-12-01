@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AlertTriangle, MessageSquareQuote, Moon, Send, Sparkles } from "lucide-react";
+import { AlertTriangle, ArrowRight, BookOpen, BookOpenText, Headphones, MessageSquareQuote, Moon, Send, Sparkles } from "lucide-react";
 import { PHRASES } from "@/content";
 import { PageShell } from "@/components/page-header";
 import { ProgressRing } from "@/components/progress-ring";
@@ -16,8 +16,15 @@ import { trackOf } from "@/lib/tracks";
 import { cn, plural } from "@/lib/utils";
 import { startRealWorkCheck } from "./actions";
 import { TaskList, type TaskView } from "./task-list";
+import { WeekStrip } from "./week-strip";
 
 export const metadata: Metadata = { title: "Today" };
+
+const EXPLORE = [
+  { href: "/words", label: "Words & phrases", icon: BookOpenText },
+  { href: "/read", label: "Read an article", icon: BookOpen },
+  { href: "/listen", label: "Listen to a dialogue", icon: Headphones },
+];
 
 export default async function TodayPage() {
   const { supabase, userId, profile, today, startDate } = await requireLearner();
@@ -73,53 +80,90 @@ export default async function TodayPage() {
       ? "Every task is done."
       : `${plural(left, "task")} left.`;
 
+  // The greeting follows the learner's clock, not the server's.
+  const hour = Number(new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: "h23", timeZone: profile.timezone }).format(new Date()));
+  const greeting = hour < 5 ? "Still up" : hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
+  const firstName = profile.display_name.trim().split(/\s+/)[0];
+  const showWatch = !!watch?.[0] && !plan.is_rest_day;
+
   return (
     <PageShell wide>
-      <div className="grid gap-6 lg:grid-cols-[1fr_340px] lg:gap-10">
+      <div className="grid gap-6 lg:grid-cols-[1fr_340px] lg:gap-8">
         <div className="min-w-0">
-          <header className="flex items-start justify-between gap-4">
-            <div className="min-w-0">
-              <p className="text-sm font-medium text-muted-foreground">{formatLocalDate(today, "EEEE, MMMM d")}</p>
-              <h1 className="mt-1 text-4xl leading-none font-medium md:text-5xl">
-                Day <span className="numeral">{plan.day_number}</span>
-              </h1>
-              <p className="mt-3 text-lg">{statusLine}</p>
-            </div>
-            <div className="flex shrink-0 flex-col items-center gap-2">
-              <div className="relative">
-                <ProgressRing value={minutesDone} max={plan.planned_minutes} size={96} stroke={9} label={`${minutesDone} of ${plan.planned_minutes} minutes done`}>
+          <header className="hero p-5 sm:p-7">
+            <div className="flex items-start justify-between gap-4">
+              <div className="min-w-0">
+                <p className="eyebrow">{formatLocalDate(today, "EEEE, MMMM d")}</p>
+                <h1 className="mt-2 text-5xl leading-none font-medium tracking-tight sm:text-6xl">
+                  Day <span className="numeral">{plan.day_number}</span>
+                </h1>
+                <p className="mt-3 text-[17px] leading-snug text-hero-foreground/90">
+                  {greeting}
+                  {firstName ? `, ${firstName}` : ""}. <span className="font-medium text-hero-foreground">{statusLine}</span>
+                </p>
+              </div>
+              <div className="relative shrink-0">
+                <ProgressRing
+                  value={minutesDone}
+                  max={plan.planned_minutes}
+                  size={104}
+                  stroke={10}
+                  trackClassName="stroke-hero-foreground/15"
+                  label={`${minutesDone} of ${plan.planned_minutes} minutes done`}
+                >
                   <span>
-                    <span className="numeral block text-2xl leading-none font-medium">{minutesDone}</span>
-                    <span className="text-xs text-muted-foreground">of {plan.planned_minutes} min</span>
+                    <span className="numeral block text-[1.7rem] leading-none font-medium">{minutesDone}</span>
+                    <span className="text-[11px] text-hero-muted">of {plan.planned_minutes} min</span>
                   </span>
                 </ProgressRing>
                 {perfect && <Burst />}
               </div>
-              <StreakFlame days={streak} />
+            </div>
+            <div className="mt-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
+              <WeekStrip days={summaries} today={today} startDate={startDate} restWeekday={profile.rest_weekday} />
+              <dl className="flex gap-6">
+                <div>
+                  <dt className="eyebrow">Streak</dt>
+                  <dd className="mt-1">
+                    <StreakFlame days={streak} />
+                  </dd>
+                </div>
+                <div>
+                  <dt className="eyebrow">Tasks</dt>
+                  <dd className="numeral mt-1 text-xl font-medium">
+                    {doneCount}
+                    <span className="text-hero-muted">/{planned.length}</span>
+                  </dd>
+                </div>
+              </dl>
             </div>
           </header>
 
-          {watch?.[0] && !plan.is_rest_day && (
-            <Link
-              href="/mistakes"
-              className="mt-6 flex items-start gap-3 rounded-2xl border border-grammar/40 bg-grammar/10 px-4 py-3 outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-            >
-              <AlertTriangle className="mt-0.5 size-5 shrink-0 text-grammar-ink" aria-hidden />
-              <span className="min-w-0 text-sm">
-                <span className="block font-medium">Watch out today</span>
-                <span className="block text-muted-foreground">
-                  <span className="line-through decoration-destructive/60">{watch[0].wrong}</span> →{" "}
-                  <span className="font-medium text-foreground">{watch[0].right}</span>
-                  {watch[0].occurrences > 1 && <> · seen {watch[0].occurrences} times</>}
-                </span>
-              </span>
-            </Link>
-          )}
-
-          {insight && (
-            <div className="mt-4 flex items-start gap-3 rounded-2xl border bg-card px-4 py-3">
-              <Sparkles className="mt-0.5 size-5 shrink-0 text-flame-ink" aria-hidden />
-              <p className="text-sm">{insight}</p>
+          {(showWatch || insight) && (
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              {showWatch && (
+                <Link
+                  href="/mistakes"
+                  style={{ "--tint": "var(--grammar)" } as React.CSSProperties}
+                  className={cn("tint lift flex items-start gap-3 px-4 py-3.5 outline-none focus-visible:ring-3 focus-visible:ring-ring/50", !insight && "sm:col-span-2")}
+                >
+                  <AlertTriangle className="mt-0.5 size-5 shrink-0 text-grammar-ink" aria-hidden />
+                  <span className="min-w-0 text-sm">
+                    <span className="block font-medium">Watch out today</span>
+                    <span className="block text-muted-foreground">
+                      <span className="line-through decoration-destructive/60">{watch![0].wrong}</span> →{" "}
+                      <span className="font-medium text-foreground">{watch![0].right}</span>
+                      {watch![0].occurrences > 1 && <> · seen {watch![0].occurrences} times</>}
+                    </span>
+                  </span>
+                </Link>
+              )}
+              {insight && (
+                <div className={cn("surface flex items-start gap-3 px-4 py-3.5", !showWatch && "sm:col-span-2")}>
+                  <Sparkles className="mt-0.5 size-5 shrink-0 text-flame-ink" aria-hidden />
+                  <p className="text-sm leading-relaxed">{insight}</p>
+                </div>
+              )}
             </div>
           )}
 
@@ -128,7 +172,7 @@ export default async function TodayPage() {
           </div>
 
           {allDone && (
-            <div className="relative mt-6 overflow-hidden rounded-2xl border bg-card p-5">
+            <div className="surface relative mt-6 overflow-hidden p-5">
               <div className="flex items-center gap-3">
                 <Moon className="size-5 text-muted-foreground" aria-hidden />
                 <p className="font-medium">{plan.is_rest_day ? "Rest well." : "Done for today. Tomorrow looks like this:"}</p>
@@ -149,25 +193,40 @@ export default async function TodayPage() {
           )}
         </div>
 
-        <aside className="grid content-start gap-4">
-          <div className="rounded-2xl border bg-card p-5">
+        <aside className="stagger grid content-start gap-4">
+          <div className="tint p-5" style={{ "--tint": "var(--client)" } as React.CSSProperties}>
             <div className="flex items-center gap-2 text-sm font-medium text-client-ink">
               <MessageSquareQuote className="size-4" aria-hidden /> Phrase for clients
             </div>
-            <p className="mt-3 font-heading text-xl leading-snug">&ldquo;{phrase.phrase}&rdquo;</p>
-            <p className="mt-2 text-sm text-muted-foreground">{phrase.example}</p>
+            <p className="mt-3 font-heading text-[1.35rem] leading-snug">&ldquo;{phrase.phrase}&rdquo;</p>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{phrase.example}</p>
             <p className="mt-3 text-xs text-muted-foreground">
               {phrase.situation[0].toUpperCase() + phrase.situation.slice(1).replaceAll("-", " ")} · {phrase.tone}
             </p>
           </div>
 
-          <form action={startRealWorkCheck} className="rounded-2xl border bg-card p-5">
+          <form action={startRealWorkCheck} className="surface p-5">
             <p className="font-medium">About to send a client message?</p>
-            <p className="mt-1 text-sm text-muted-foreground">Check it first. You get a send-ready version and a bonus score.</p>
+            <p className="mt-1 text-sm leading-relaxed text-muted-foreground">Check it first. You get a send-ready version and a bonus score.</p>
             <Button type="submit" variant="outline" className="tap mt-4 w-full rounded-xl">
               <Send /> Check a real message
             </Button>
           </form>
+
+          <nav aria-label="Extra practice" className="surface p-2">
+            <p className="eyebrow px-3 pt-2.5 pb-1">Extra practice</p>
+            {EXPLORE.map(({ href, label, icon: Icon }) => (
+              <Link
+                key={href}
+                href={href}
+                className="tap flex items-center gap-3 rounded-xl px-3 text-sm font-medium outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50"
+              >
+                <Icon className="size-[18px] text-muted-foreground" aria-hidden />
+                <span className="flex-1">{label}</span>
+                <ArrowRight className="size-4 text-muted-foreground" aria-hidden />
+              </Link>
+            ))}
+          </nav>
         </aside>
       </div>
     </PageShell>

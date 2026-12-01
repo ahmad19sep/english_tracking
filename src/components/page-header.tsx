@@ -16,9 +16,9 @@ export function PageHeader({
   return (
     <header className={cn("flex flex-wrap items-end justify-between gap-4", className)}>
       <div className="min-w-0">
-        {eyebrow && <p className="text-sm font-medium text-muted-foreground">{eyebrow}</p>}
-        <h1 className="mt-1 text-3xl leading-tight font-medium md:text-4xl">{title}</h1>
-        {subtitle && <p className="mt-2 text-muted-foreground">{subtitle}</p>}
+        {eyebrow && <p className="eyebrow">{eyebrow}</p>}
+        <h1 className="mt-1.5 text-[2rem] leading-[1.1] font-medium tracking-tight text-balance md:text-[2.6rem]">{title}</h1>
+        {subtitle && <p className="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-pretty text-muted-foreground">{subtitle}</p>}
       </div>
       {actions && <div className="flex shrink-0 items-center gap-2">{actions}</div>}
     </header>
@@ -50,7 +50,7 @@ export function Section({
     <section className={cn("mt-8", className)}>
       <div className="mb-3 flex items-end justify-between gap-3">
         <div>
-          <h2 className="text-xl font-medium">{title}</h2>
+          <h2 className="text-[1.35rem] leading-tight font-medium tracking-tight">{title}</h2>
           {description && <p className="mt-0.5 text-sm text-muted-foreground">{description}</p>}
         </div>
         {action}
@@ -72,9 +72,9 @@ export function EmptyState({
   action?: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-col items-center rounded-2xl border border-dashed bg-card/50 px-6 py-12 text-center">
-      <span className="grid size-12 place-items-center rounded-2xl bg-muted">
-        <Icon className="size-6 text-muted-foreground" />
+    <div className="flex flex-col items-center rounded-3xl border border-dashed bg-card/60 px-6 py-14 text-center">
+      <span className="tint-icon size-14">
+        <Icon className="size-6 text-flame-ink" />
       </span>
       <p className="mt-4 font-medium">{title}</p>
       <p className="mt-1 max-w-sm text-sm text-muted-foreground">{body}</p>

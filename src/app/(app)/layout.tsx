@@ -7,8 +7,8 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
   const { profile } = await requireLearner();
   return (
     <div className="flex min-h-dvh">
-      <Sidebar name={profile.display_name} />
-      <div className="min-w-0 flex-1 pb-24 md:pb-0">
+      <Sidebar name={profile.display_name} level={profile.current_level} />
+      <div className="min-w-0 flex-1 pb-28 md:pb-0">
         <OfflineBanner />
         {children}
       </div>

@@ -37,9 +37,12 @@ test("no WCAG A/AA violations on any screen, light and dark", async ({ page }) =
     "/read", "/read/r2-01", "/listen", "/listen/l2-01", "/sentences", "/sentences?fn=hedging&practice=1", "/library?tab=models", "/library/models/ma-t1a-s2",
     ...taskLinks,
   ];
+  // A11Y_MATCH=regex limits the app scan to matching URLs (task links are matched as "/task/").
+  const match = process.env.A11Y_MATCH ? new RegExp(process.env.A11Y_MATCH) : null;
+  const scan_urls = match ? urls.filter((u) => match.test(u)) : urls;
   for (const scheme of ["light", "dark"] as const) {
     await page.emulateMedia({ colorScheme: scheme });
-    for (const url of urls) {
+    for (const url of scan_urls) {
       await page.goto(url);
       await page.waitForLoadState("networkidle");
       problems.push(...(await scan(page, `${scheme} ${url}`)));

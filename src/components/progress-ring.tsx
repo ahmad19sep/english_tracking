@@ -12,6 +12,7 @@ export function ProgressRing({
   className,
   label,
   children,
+  trackClassName = "stroke-muted",
 }: {
   value: number;
   max: number;
@@ -20,6 +21,8 @@ export function ProgressRing({
   className?: string;
   label: string;
   children?: React.ReactNode;
+  /** Stroke class for the empty track (override on dark panels). */
+  trackClassName?: string;
 }) {
   const reduce = useReducedMotion();
   const r = (size - stroke) / 2;
@@ -33,7 +36,7 @@ export function ProgressRing({
       aria-label={label}
     >
       <svg width={size} height={size} className="-rotate-90" aria-hidden>
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" strokeWidth={stroke} className="stroke-muted" />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" strokeWidth={stroke} className={trackClassName} />
         <motion.circle
           cx={size / 2}
           cy={size / 2}
