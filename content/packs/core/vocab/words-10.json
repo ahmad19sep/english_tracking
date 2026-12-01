@@ -1,0 +1,3766 @@
+[
+  {
+    "id": "v-w-10-001",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "radical",
+    "pos": "adjective",
+    "meaning": "Very new, different and complete, or (of people and ideas) wanting great political or social change.",
+    "ipa": "/ˈrædɪkəl/",
+    "collocations": [
+      "radical change",
+      "a radical shift",
+      "radical reform",
+      "a radical approach",
+      "radical ideas"
+    ],
+    "examples": [
+      "Moving the whole company to remote work was a radical change for the founders.",
+      "Some experts call for radical reform of the tax system."
+    ],
+    "cloze": "The new CEO took a ____ approach and closed half of the company's offices.",
+    "clozeAnswer": "radical",
+    "register": "neutral",
+    "commonMistake": "Learners use 'radical' only to mean 'extreme' in politics. In professional English it often just means 'basic and complete': 'a radical redesign of the website'.",
+    "tags": [
+      "change",
+      "politics"
+    ],
+    "family": [
+      "radical (adjective)",
+      "radical (noun)",
+      "radically (adverb)",
+      "radicalism (noun)",
+      "radicalize (verb)"
+    ],
+    "synonyms": [
+      "fundamental",
+      "drastic",
+      "sweeping",
+      "revolutionary"
+    ],
+    "opposites": [
+      "minor",
+      "superficial",
+      "moderate"
+    ]
+  },
+  {
+    "id": "v-w-10-002",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "ramification",
+    "pos": "noun",
+    "meaning": "A possible result of an action or decision, often one that is complicated and was not expected.",
+    "ipa": "/ˌræməfəˈkeɪʃən/",
+    "collocations": [
+      "legal ramifications",
+      "financial ramifications",
+      "consider the ramifications",
+      "far-reaching ramifications",
+      "the full ramifications of"
+    ],
+    "examples": [
+      "Few people understood the full ramifications of the new data law for small businesses.",
+      "Before you change the contract, think carefully about the legal ramifications."
+    ],
+    "cloze": "The decision to cut the research budget could have far-reaching ____.",
+    "clozeAnswer": "ramifications",
+    "register": "formal",
+    "commonMistake": "Learners use the singular in general statements: 'the ramification of the decision'. The word is almost always plural: 'the ramifications of the decision'.",
+    "tags": [
+      "consequences",
+      "decisions"
+    ],
+    "family": [
+      "ramification (noun)",
+      "ramify (verb)"
+    ],
+    "synonyms": [
+      "consequence",
+      "implication",
+      "repercussion",
+      "effect"
+    ],
+    "opposites": [
+      "cause"
+    ]
+  },
+  {
+    "id": "v-w-10-003",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "range",
+    "pos": "noun",
+    "meaning": "A set of different things of the same general type, or the limits between which an amount can vary.",
+    "ipa": "/reɪndʒ/",
+    "collocations": [
+      "a wide range of",
+      "a broad range of",
+      "price range",
+      "age range",
+      "within range"
+    ],
+    "examples": [
+      "The agency offers a wide range of services, from web design to data analysis.",
+      "Most participants in the study were in the 25-to-40 age range."
+    ],
+    "cloze": "Our clients come from a broad ____ of industries, including retail and health care.",
+    "clozeAnswer": "range",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a wide range of product'. After 'a range of', use a plural noun: 'a wide range of products'.",
+    "tags": [
+      "description",
+      "data"
+    ],
+    "family": [
+      "range (noun)",
+      "range (verb)"
+    ],
+    "synonyms": [
+      "variety",
+      "array",
+      "spectrum",
+      "selection"
+    ]
+  },
+  {
+    "id": "v-w-10-004",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "rapid",
+    "pos": "adjective",
+    "meaning": "Happening or moving very quickly, often within a short period of time.",
+    "ipa": "/ˈræpɪd/",
+    "collocations": [
+      "rapid growth",
+      "rapid change",
+      "a rapid increase in",
+      "rapid expansion",
+      "make rapid progress"
+    ],
+    "examples": [
+      "The country has seen rapid growth in online banking over the last five years.",
+      "Rapid changes in technology mean that workers need to keep learning throughout their careers."
+    ],
+    "cloze": "The team made ____ progress once the client approved the final design.",
+    "clozeAnswer": "rapid",
+    "register": "neutral",
+    "commonMistake": "Learners use 'rapid' for people in casual speech: 'He is very rapid.' For people and everyday speed, use 'fast' or 'quick'; 'rapid' fits processes and changes: 'rapid growth', 'a rapid response'.",
+    "tags": [
+      "change",
+      "economy"
+    ],
+    "family": [
+      "rapid (adjective)",
+      "rapidly (adverb)",
+      "rapidity (noun)"
+    ],
+    "synonyms": [
+      "swift",
+      "fast",
+      "quick",
+      "speedy"
+    ],
+    "opposites": [
+      "slow",
+      "gradual"
+    ]
+  },
+  {
+    "id": "v-w-10-005",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "rapport",
+    "pos": "noun",
+    "meaning": "A friendly relationship in which people understand each other and communicate well.",
+    "ipa": "/ræˈpɔr/",
+    "collocations": [
+      "build rapport",
+      "establish a rapport with",
+      "a good rapport",
+      "develop rapport",
+      "rapport with clients"
+    ],
+    "examples": [
+      "Small talk at the start of a call helps build rapport with new clients.",
+      "She quickly established a good rapport with the team in Tokyo."
+    ],
+    "cloze": "It takes time to develop real ____ with a client you have never met in person.",
+    "clozeAnswer": "rapport",
+    "register": "neutral",
+    "commonMistake": "Learners pronounce the final 't'. The 't' is silent: /ræˈpɔr/. Also say 'rapport with someone', not 'rapport to someone'.",
+    "tags": [
+      "relationships",
+      "client work"
+    ],
+    "family": [
+      "rapport (noun)",
+      "rapport-building (noun)"
+    ],
+    "synonyms": [
+      "connection",
+      "understanding",
+      "bond",
+      "relationship"
+    ],
+    "opposites": [
+      "hostility",
+      "tension"
+    ]
+  },
+  {
+    "id": "v-w-10-006",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "rate",
+    "pos": "noun",
+    "meaning": "The amount of money charged for a piece of work or a service, or how often or how fast something happens.",
+    "ipa": "/reɪt/",
+    "collocations": [
+      "hourly rate",
+      "day rate",
+      "at a rate of",
+      "interest rate",
+      "success rate"
+    ],
+    "examples": [
+      "My hourly rate for development work is $60, and design is billed separately.",
+      "The unemployment rate fell to its lowest level in a decade."
+    ],
+    "cloze": "Before we sign, could you confirm whether your ____ includes project management time?",
+    "clozeAnswer": "rate",
+    "register": "business",
+    "commonMistake": "Learners write 'growing with a rate of 10 percent'. The usual preposition is 'at': 'growing at a rate of 10 percent a year'.",
+    "tags": [
+      "money",
+      "client work"
+    ],
+    "family": [
+      "rate (noun)",
+      "rate (verb)",
+      "rating (noun)"
+    ],
+    "synonyms": [
+      "fee",
+      "charge",
+      "price"
+    ]
+  },
+  {
+    "id": "v-w-10-007",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "rationale",
+    "pos": "noun",
+    "meaning": "The reasons or principles that explain why a particular decision or plan was made.",
+    "ipa": "/ˌræʃəˈnæl/",
+    "collocations": [
+      "the rationale behind",
+      "the rationale for",
+      "a clear rationale",
+      "explain the rationale",
+      "the economic rationale"
+    ],
+    "examples": [
+      "Could you explain the rationale behind the new pricing model?",
+      "The report does not offer a clear rationale for closing the rural clinics."
+    ],
+    "cloze": "Before the meeting, write a short note explaining the ____ for each design decision.",
+    "clozeAnswer": "rationale",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'rationale' (a noun: the reasons) with 'rational' (an adjective: logical). They also sound different: 'rationale' is stressed on the last syllable, ra-tion-ALE.",
+    "tags": [
+      "argument",
+      "decisions"
+    ],
+    "family": [
+      "rationale (noun)",
+      "rational (adjective)",
+      "rationally (adverb)",
+      "rationalize (verb)",
+      "rationality (noun)"
+    ],
+    "synonyms": [
+      "reasoning",
+      "justification",
+      "basis",
+      "grounds"
+    ]
+  },
+  {
+    "id": "v-w-10-008",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "readily",
+    "pos": "adverb",
+    "meaning": "Quickly and easily, or willingly and without hesitating.",
+    "ipa": "/ˈrɛdəli/",
+    "collocations": [
+      "readily available",
+      "readily accessible",
+      "readily accept",
+      "readily admit",
+      "readily apparent"
+    ],
+    "examples": [
+      "Spare parts are readily available, so repairs are cheap and quick.",
+      "She readily admitted that the first version of the plan had gaps."
+    ],
+    "cloze": "Information about the product is ____ accessible in our help center.",
+    "clozeAnswer": "readily",
+    "register": "formal",
+    "commonMistake": "Learners pronounce it 'reed-ily'. The first vowel is short, as in 'ready': /ˈrɛdəli/.",
+    "tags": [
+      "description",
+      "access"
+    ],
+    "family": [
+      "ready (adjective)",
+      "readily (adverb)",
+      "readiness (noun)"
+    ],
+    "synonyms": [
+      "easily",
+      "freely",
+      "willingly",
+      "promptly"
+    ],
+    "opposites": [
+      "reluctantly",
+      "with difficulty"
+    ]
+  },
+  {
+    "id": "v-w-10-009",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "realistic",
+    "pos": "adjective",
+    "meaning": "Based on what is actually possible in real life rather than on hopes or wishes.",
+    "ipa": "/ˌriəˈlɪstɪk/",
+    "collocations": [
+      "a realistic goal",
+      "a realistic deadline",
+      "realistic expectations",
+      "a realistic estimate",
+      "be realistic about"
+    ],
+    "examples": [
+      "It is not realistic to expect a full rebuild of the platform in two weeks.",
+      "Students who set realistic goals are more likely to stay motivated."
+    ],
+    "cloze": "Let's agree on a ____ timeline before we promise anything to the client.",
+    "clozeAnswer": "realistic",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a realistic problem' when they mean 'a real problem'. 'Realistic' means sensible or possible to achieve: 'a realistic goal', 'a realistic deadline'.",
+    "tags": [
+      "planning",
+      "client work"
+    ],
+    "family": [
+      "real (adjective)",
+      "reality (noun)",
+      "realistic (adjective)",
+      "realistically (adverb)",
+      "realism (noun)",
+      "unrealistic (adjective)"
+    ],
+    "synonyms": [
+      "practical",
+      "achievable",
+      "sensible",
+      "feasible"
+    ],
+    "opposites": [
+      "unrealistic",
+      "idealistic"
+    ]
+  },
+  {
+    "id": "v-w-10-010",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "realm",
+    "pos": "noun",
+    "meaning": "An area of activity, interest or knowledge.",
+    "ipa": "/rɛlm/",
+    "collocations": [
+      "in the realm of",
+      "within the realm of possibility",
+      "the realm of politics",
+      "the digital realm",
+      "beyond the realm of"
+    ],
+    "examples": [
+      "A fully automated support desk is now within the realm of possibility.",
+      "Her research moves between the realms of psychology and economics."
+    ],
+    "cloze": "Flying cars still belong to the ____ of science fiction.",
+    "clozeAnswer": "realm",
+    "register": "formal",
+    "commonMistake": "Learners pronounce it like 'real' plus 'm', /rilm/. The vowel is short, as in 'help': /rɛlm/, and the 'l' is pronounced.",
+    "tags": [
+      "ideas",
+      "society"
+    ],
+    "family": [
+      "realm (noun)"
+    ],
+    "synonyms": [
+      "sphere",
+      "domain",
+      "field",
+      "area"
+    ]
+  },
+  {
+    "id": "v-w-10-011",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "reasonable",
+    "pos": "adjective",
+    "meaning": "Fair and sensible, or (of a price) not too expensive.",
+    "ipa": "/ˈrizənəbəl/",
+    "collocations": [
+      "a reasonable price",
+      "a reasonable request",
+      "within a reasonable time",
+      "it is reasonable to assume",
+      "perfectly reasonable"
+    ],
+    "examples": [
+      "The client's request for a weekly update seemed perfectly reasonable.",
+      "It is reasonable to assume that remote work will remain popular."
+    ],
+    "cloze": "We offer high-quality work at a ____ price, and there are no hidden fees.",
+    "clozeAnswer": "reasonable",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'reasonable' (fair, sensible) with 'rational' (based on logic). A fair price is a 'reasonable price', not a 'rational price'.",
+    "tags": [
+      "opinion",
+      "money"
+    ],
+    "family": [
+      "reason (noun)",
+      "reason (verb)",
+      "reasonable (adjective)",
+      "reasonably (adverb)",
+      "unreasonable (adjective)"
+    ],
+    "synonyms": [
+      "fair",
+      "sensible",
+      "moderate",
+      "justified"
+    ],
+    "opposites": [
+      "unreasonable",
+      "excessive"
+    ]
+  },
+  {
+    "id": "v-w-10-012",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "reassess",
+    "pos": "verb",
+    "meaning": "To think again about something to decide whether you should change your opinion or plan.",
+    "ipa": "/ˌriəˈsɛs/",
+    "collocations": [
+      "reassess priorities",
+      "reassess the situation",
+      "reassess the risks",
+      "force someone to reassess",
+      "reassess the strategy"
+    ],
+    "examples": [
+      "The drop in sales forced the company to reassess its marketing strategy.",
+      "After the outage, we reassessed the risks of relying on a single provider."
+    ],
+    "cloze": "Changes in the job market have led many graduates to ____ their career plans.",
+    "clozeAnswer": "reassess",
+    "register": "neutral",
+    "commonMistake": "Learners spell it 'reasess' or 'reassesss'. It has two pairs of 's': re-a-ss-e-ss.",
+    "tags": [
+      "planning",
+      "decisions"
+    ],
+    "family": [
+      "assess (verb)",
+      "reassess (verb)",
+      "assessment (noun)",
+      "reassessment (noun)"
+    ],
+    "synonyms": [
+      "reconsider",
+      "reevaluate",
+      "rethink",
+      "review"
+    ]
+  },
+  {
+    "id": "v-w-10-013",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "reassure",
+    "pos": "verb",
+    "meaning": "To say or do something that makes someone feel less worried.",
+    "ipa": "/ˌriəˈʃʊr/",
+    "collocations": [
+      "reassure clients",
+      "reassure someone that",
+      "be reassured by",
+      "seek to reassure",
+      "reassure investors"
+    ],
+    "examples": [
+      "I called the client to reassure her that the data was safe.",
+      "Investors were reassured by the company's strong quarterly results."
+    ],
+    "cloze": "We want to ____ you that the outage did not affect any customer payments.",
+    "clozeAnswer": "reassure",
+    "register": "neutral",
+    "commonMistake": "Learners write 'reassure that the data is safe' with no person. 'Reassure' needs an object: 'reassure the client that the data is safe'.",
+    "tags": [
+      "client work",
+      "feelings"
+    ],
+    "family": [
+      "reassure (verb)",
+      "reassurance (noun)",
+      "reassuring (adjective)",
+      "reassuringly (adverb)"
+    ],
+    "synonyms": [
+      "comfort",
+      "calm",
+      "put someone's mind at rest",
+      "encourage"
+    ],
+    "opposites": [
+      "alarm",
+      "worry",
+      "unsettle"
+    ]
+  },
+  {
+    "id": "v-w-10-014",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "recalcitrant",
+    "pos": "adjective",
+    "meaning": "Refusing to obey or cooperate, even when told or asked to.",
+    "ipa": "/rɪˈkælsɪtrənt/",
+    "collocations": [
+      "recalcitrant employees",
+      "recalcitrant governments",
+      "recalcitrant members",
+      "remain recalcitrant",
+      "a recalcitrant child"
+    ],
+    "examples": [
+      "The project stalled because one recalcitrant stakeholder refused to approve the budget.",
+      "Teachers need patience and a clear plan to deal with recalcitrant students."
+    ],
+    "cloze": "Diplomats struggled to bring the most ____ countries back to the negotiating table.",
+    "clozeAnswer": "recalcitrant",
+    "register": "formal",
+    "commonMistake": "Learners use 'recalcitrant' in everyday speech about small things. It is a formal word, mainly for people or groups that refuse to cooperate; in casual speech, 'stubborn' or 'uncooperative' is more natural.",
+    "tags": [
+      "behavior",
+      "politics"
+    ],
+    "family": [
+      "recalcitrant (adjective)",
+      "recalcitrance (noun)"
+    ],
+    "synonyms": [
+      "uncooperative",
+      "defiant",
+      "obstinate",
+      "intractable"
+    ],
+    "opposites": [
+      "cooperative",
+      "compliant",
+      "obedient"
+    ]
+  },
+  {
+    "id": "v-w-10-015",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "receptive",
+    "pos": "adjective",
+    "meaning": "Willing to listen to and consider new ideas or suggestions.",
+    "ipa": "/rɪˈsɛptɪv/",
+    "collocations": [
+      "receptive to",
+      "a receptive audience",
+      "highly receptive",
+      "receptive to feedback",
+      "remain receptive"
+    ],
+    "examples": [
+      "The new manager has been very receptive to suggestions from junior staff.",
+      "Younger voters were more receptive to the idea of a four-day week."
+    ],
+    "cloze": "The client seemed ____ to our proposal, so we will send a detailed plan next week.",
+    "clozeAnswer": "receptive",
+    "register": "neutral",
+    "commonMistake": "Learners write 'receptive for new ideas'. Use 'receptive to': 'receptive to new ideas'.",
+    "tags": [
+      "communication",
+      "attitudes"
+    ],
+    "family": [
+      "receive (verb)",
+      "reception (noun)",
+      "receptive (adjective)",
+      "receptiveness (noun)",
+      "unreceptive (adjective)"
+    ],
+    "synonyms": [
+      "open",
+      "responsive",
+      "open-minded",
+      "amenable"
+    ],
+    "opposites": [
+      "closed",
+      "resistant",
+      "unreceptive"
+    ]
+  },
+  {
+    "id": "v-w-10-016",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "recipient",
+    "pos": "noun",
+    "meaning": "A person or organization that receives something, such as a message, payment or prize.",
+    "ipa": "/rɪˈsɪpiənt/",
+    "collocations": [
+      "the recipient of",
+      "the intended recipient",
+      "email recipients",
+      "an award recipient",
+      "aid recipients"
+    ],
+    "examples": [
+      "Check the recipient's address before you send the invoice.",
+      "She was the youngest recipient of the national science award."
+    ],
+    "cloze": "If you are not the intended ____ of this email, please delete it.",
+    "clozeAnswer": "recipient",
+    "register": "formal",
+    "commonMistake": "Learners use 'receiver' in formal writing. 'Recipient' is the normal word for the person who gets an email, payment or award; 'receiver' is used mostly for equipment and in sports.",
+    "tags": [
+      "communication",
+      "email"
+    ],
+    "family": [
+      "receive (verb)",
+      "recipient (noun)",
+      "receipt (noun)",
+      "reception (noun)"
+    ],
+    "synonyms": [
+      "receiver",
+      "beneficiary",
+      "addressee"
+    ],
+    "opposites": [
+      "sender",
+      "donor"
+    ]
+  },
+  {
+    "id": "v-w-10-017",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "reciprocal",
+    "pos": "adjective",
+    "meaning": "Given or done by each of two people or groups to the other, so that both sides act in the same way or benefit.",
+    "ipa": "/rɪˈsɪprəkəl/",
+    "collocations": [
+      "a reciprocal agreement",
+      "a reciprocal relationship",
+      "a reciprocal arrangement",
+      "on a reciprocal basis",
+      "reciprocal trade"
+    ],
+    "examples": [
+      "The two universities have a reciprocal agreement that lets students take courses at either campus.",
+      "Trust in a client relationship has to be reciprocal to last."
+    ],
+    "cloze": "The countries signed a ____ deal that removes visa fees for each other's citizens.",
+    "clozeAnswer": "reciprocal",
+    "register": "formal",
+    "commonMistake": "Learners use 'reciprocal' for one-way actions. It needs two sides doing the same thing for each other; for a one-way favor returned later, say 'in return'.",
+    "tags": [
+      "relationships",
+      "international relations"
+    ],
+    "family": [
+      "reciprocate (verb)",
+      "reciprocal (adjective)",
+      "reciprocally (adverb)",
+      "reciprocity (noun)"
+    ],
+    "synonyms": [
+      "mutual",
+      "two-way",
+      "shared",
+      "corresponding"
+    ],
+    "opposites": [
+      "one-sided",
+      "unilateral"
+    ]
+  },
+  {
+    "id": "v-w-10-018",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "recognize",
+    "pos": "verb",
+    "meaning": "To know who or what someone or something is, or to accept officially that something is true or important.",
+    "ipa": "/ˈrɛkəɡˌnaɪz/",
+    "collocations": [
+      "recognize the need for",
+      "widely recognized",
+      "recognize the importance of",
+      "be recognized as",
+      "fail to recognize"
+    ],
+    "examples": [
+      "The company was recognized as one of the best places to work in the region.",
+      "Governments now recognize the need for stronger data protection laws."
+    ],
+    "cloze": "It took the board months to ____ that the old pricing model was no longer working.",
+    "clozeAnswer": "recognize",
+    "register": "neutral",
+    "commonMistake": "Learners write 'recognize about the problem'. 'Recognize' takes a direct object or a that-clause: 'recognize the problem' or 'recognize that there is a problem'.",
+    "tags": [
+      "thinking",
+      "society"
+    ],
+    "family": [
+      "recognize (verb)",
+      "recognition (noun)",
+      "recognizable (adjective)",
+      "recognized (adjective)",
+      "unrecognizable (adjective)"
+    ],
+    "synonyms": [
+      "acknowledge",
+      "accept",
+      "identify",
+      "realize"
+    ],
+    "opposites": [
+      "ignore",
+      "overlook",
+      "deny"
+    ]
+  },
+  {
+    "id": "v-w-10-019",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "recommend",
+    "pos": "verb",
+    "meaning": "To say that someone or something is good or suitable, or to advise someone to do something.",
+    "ipa": "/ˌrɛkəˈmɛnd/",
+    "collocations": [
+      "highly recommend",
+      "strongly recommend",
+      "recommend that someone do",
+      "come highly recommended",
+      "recommend doing"
+    ],
+    "examples": [
+      "I strongly recommend that we test the new checkout flow before the holiday sale.",
+      "The report recommends reducing class sizes in primary schools."
+    ],
+    "cloze": "Based on your traffic, we would ____ moving to a larger hosting plan.",
+    "clozeAnswer": "recommend",
+    "register": "neutral",
+    "commonMistake": "Learners write 'I recommend you to use this tool'. Say 'I recommend using this tool' or 'I recommend that you use this tool'.",
+    "tags": [
+      "advice",
+      "client work"
+    ],
+    "family": [
+      "recommend (verb)",
+      "recommendation (noun)",
+      "recommended (adjective)"
+    ],
+    "synonyms": [
+      "suggest",
+      "advise",
+      "advocate",
+      "propose"
+    ],
+    "opposites": [
+      "discourage",
+      "advise against"
+    ]
+  },
+  {
+    "id": "v-w-10-020",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "recourse",
+    "pos": "noun",
+    "meaning": "A possible way of getting help or solving a problem, especially when other ways have failed.",
+    "ipa": "/ˈriˌkɔrs/",
+    "collocations": [
+      "have recourse to",
+      "without recourse to",
+      "legal recourse",
+      "the only recourse",
+      "have no recourse"
+    ],
+    "examples": [
+      "If the client does not pay, our only recourse may be legal action.",
+      "Consumers have little recourse when an online seller disappears."
+    ],
+    "cloze": "The contract gives us no ____ if the supplier delivers late.",
+    "clozeAnswer": "recourse",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'recourse' with 'resource'. 'Recourse' is a way to get help or justice, often legal: 'legal recourse'. A 'resource' is something you can use, such as money or time.",
+    "tags": [
+      "law",
+      "contracts"
+    ],
+    "family": [
+      "recourse (noun)"
+    ],
+    "synonyms": [
+      "option",
+      "remedy",
+      "way out",
+      "alternative"
+    ]
+  },
+  {
+    "id": "v-w-10-021",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "recover",
+    "pos": "verb",
+    "meaning": "To become healthy, strong or successful again after a problem, or to get back something that was lost.",
+    "ipa": "/rɪˈkʌvɚ/",
+    "collocations": [
+      "recover from",
+      "fully recover",
+      "recover quickly",
+      "recover the costs",
+      "recover lost data"
+    ],
+    "examples": [
+      "The tourism industry took almost three years to recover from the pandemic.",
+      "Our team managed to recover most of the lost data from the backup."
+    ],
+    "cloze": "Sales are slowly starting to ____ after a difficult first quarter.",
+    "clozeAnswer": "recover",
+    "register": "neutral",
+    "commonMistake": "Learners write 'recover the illness'. You recover 'from' a problem: 'She recovered from the illness'. Without 'from', 'recover' means to get something back: 'recover the files'.",
+    "tags": [
+      "health",
+      "economy"
+    ],
+    "family": [
+      "recover (verb)",
+      "recovery (noun)",
+      "recoverable (adjective)",
+      "unrecoverable (adjective)"
+    ],
+    "synonyms": [
+      "bounce back",
+      "improve",
+      "rally",
+      "regain"
+    ],
+    "opposites": [
+      "decline",
+      "deteriorate",
+      "worsen"
+    ]
+  },
+  {
+    "id": "v-w-10-022",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "recruit",
+    "pos": "verb",
+    "meaning": "To find new people to work for an organization or to take part in something.",
+    "ipa": "/rɪˈkrut/",
+    "collocations": [
+      "recruit staff",
+      "recruit new talent",
+      "recruit participants",
+      "actively recruit",
+      "struggle to recruit"
+    ],
+    "examples": [
+      "The agency plans to recruit three senior developers before the end of the year.",
+      "Researchers recruited 200 volunteers for the sleep study."
+    ],
+    "cloze": "It is getting harder to ____ experienced designers in such a competitive market.",
+    "clozeAnswer": "recruit",
+    "register": "business",
+    "commonMistake": "Learners use 'recruit' for the final decision: 'We recruited him yesterday.' 'Recruit' usually describes the whole process of finding and attracting people; for the moment of giving the job, say 'hire': 'We hired him yesterday.'",
+    "tags": [
+      "work",
+      "careers"
+    ],
+    "family": [
+      "recruit (verb)",
+      "recruit (noun)",
+      "recruitment (noun)",
+      "recruiter (noun)"
+    ],
+    "synonyms": [
+      "hire",
+      "take on",
+      "enlist",
+      "sign up"
+    ],
+    "opposites": [
+      "dismiss",
+      "lay off"
+    ]
+  },
+  {
+    "id": "v-w-10-023",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "rectify",
+    "pos": "verb",
+    "meaning": "To correct something that is wrong.",
+    "ipa": "/ˈrɛktəˌfaɪ/",
+    "collocations": [
+      "rectify the situation",
+      "rectify a mistake",
+      "rectify the problem",
+      "take steps to rectify",
+      "rectify an error"
+    ],
+    "examples": [
+      "We apologize for the billing error and have taken steps to rectify it.",
+      "The audit found several issues that must be rectified before the renewal."
+    ],
+    "cloze": "Please let us know if anything is wrong, and we will ____ it immediately.",
+    "clozeAnswer": "rectify",
+    "register": "formal",
+    "commonMistake": "Learners use 'rectify' in quick, casual chat: 'I'll rectify that typo.' It sounds formal; in quick messages 'fix' is more natural. Save 'rectify' for formal emails, complaints and reports.",
+    "tags": [
+      "customer service",
+      "problems"
+    ],
+    "family": [
+      "rectify (verb)",
+      "rectification (noun)",
+      "rectifiable (adjective)"
+    ],
+    "synonyms": [
+      "correct",
+      "fix",
+      "remedy",
+      "put right"
+    ],
+    "opposites": [
+      "worsen",
+      "aggravate"
+    ]
+  },
+  {
+    "id": "v-w-10-024",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "recurring",
+    "pos": "adjective",
+    "meaning": "Happening again and again, often at regular times.",
+    "ipa": "/rɪˈkɝɪŋ/",
+    "collocations": [
+      "a recurring problem",
+      "recurring revenue",
+      "a recurring payment",
+      "a recurring theme",
+      "recurring costs"
+    ],
+    "examples": [
+      "The agency wants to shift from one-off projects to recurring revenue.",
+      "Slow page loading is a recurring complaint in our user surveys."
+    ],
+    "cloze": "Set up a ____ payment so the invoice is paid automatically each month.",
+    "clozeAnswer": "recurring",
+    "register": "business",
+    "commonMistake": "Learners spell it 'recuring' with one 'r'. The verb is 'recur', and the 'r' doubles before -ing and -ed: 'recurring', 'recurred'.",
+    "tags": [
+      "business",
+      "money"
+    ],
+    "family": [
+      "recur (verb)",
+      "recurrence (noun)",
+      "recurring (adjective)",
+      "recurrent (adjective)"
+    ],
+    "synonyms": [
+      "repeated",
+      "regular",
+      "periodic",
+      "persistent"
+    ],
+    "opposites": [
+      "one-off",
+      "one-time",
+      "isolated"
+    ]
+  },
+  {
+    "id": "v-w-10-025",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "redress",
+    "pos": "verb",
+    "meaning": "To correct something that is wrong or unfair.",
+    "ipa": "/rɪˈdrɛs/",
+    "collocations": [
+      "redress the balance",
+      "redress grievances",
+      "redress an injustice",
+      "seek redress",
+      "a means of redress"
+    ],
+    "examples": [
+      "The new hiring policy aims to redress the gender imbalance in senior roles.",
+      "Customers who were overcharged can seek redress through the industry ombudsman."
+    ],
+    "cloze": "The program was set up to ____ decades of underinvestment in rural schools.",
+    "clozeAnswer": "redress",
+    "register": "formal",
+    "commonMistake": "Learners read it as 're-dress' (to dress again). 'Redress' means to put right something unfair, and it is formal: 'redress the balance'. The noun is the same word: 'seek redress'.",
+    "tags": [
+      "justice",
+      "society"
+    ],
+    "family": [
+      "redress (verb)",
+      "redress (noun)"
+    ],
+    "synonyms": [
+      "rectify",
+      "remedy",
+      "correct",
+      "set right"
+    ],
+    "opposites": [
+      "perpetuate",
+      "worsen"
+    ]
+  },
+  {
+    "id": "v-w-10-026",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "redundant",
+    "pos": "adjective",
+    "meaning": "Not needed or useful anymore, or repeating something that is already there.",
+    "ipa": "/rɪˈdʌndənt/",
+    "collocations": [
+      "redundant code",
+      "redundant information",
+      "render something redundant",
+      "a redundant system",
+      "largely redundant"
+    ],
+    "examples": [
+      "We removed a lot of redundant code when we rebuilt the checkout page.",
+      "Keep a redundant server ready in case the main one fails."
+    ],
+    "cloze": "In the phrase 'past history', the word 'past' is ____.",
+    "clozeAnswer": "redundant",
+    "register": "neutral",
+    "commonMistake": "In British English, 'be made redundant' means to lose your job. In American English, say 'be laid off'; use 'redundant' for things that are not needed or are repeated, such as code, words or backup systems.",
+    "tags": [
+      "technology",
+      "writing"
+    ],
+    "family": [
+      "redundant (adjective)",
+      "redundancy (noun)",
+      "redundantly (adverb)"
+    ],
+    "synonyms": [
+      "unnecessary",
+      "superfluous",
+      "surplus",
+      "duplicate"
+    ],
+    "opposites": [
+      "necessary",
+      "essential"
+    ]
+  },
+  {
+    "id": "v-w-10-027",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "refine",
+    "pos": "verb",
+    "meaning": "To improve something by making small changes so that it is more exact or effective.",
+    "ipa": "/rɪˈfaɪn/",
+    "collocations": [
+      "refine a process",
+      "refine your skills",
+      "refine the design",
+      "further refine",
+      "refine a search"
+    ],
+    "examples": [
+      "We refined the onboarding flow after watching ten users try it.",
+      "Over the years she refined her writing style until it was clear and concise."
+    ],
+    "cloze": "After the first round of feedback, we will ____ the design and share a new version.",
+    "clozeAnswer": "refine",
+    "register": "neutral",
+    "commonMistake": "Learners use 'refine' for big changes: 'We refined the whole strategy from zero.' 'Refine' means small improvements to something that already works; for big changes, use 'overhaul' or 'rebuild'.",
+    "tags": [
+      "improvement",
+      "work"
+    ],
+    "family": [
+      "refine (verb)",
+      "refinement (noun)",
+      "refined (adjective)",
+      "refinery (noun)"
+    ],
+    "synonyms": [
+      "improve",
+      "polish",
+      "fine-tune",
+      "hone"
+    ]
+  },
+  {
+    "id": "v-w-10-028",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "reform",
+    "pos": "noun",
+    "meaning": "A change made to a system, law or organization to improve it.",
+    "ipa": "/rɪˈfɔrm/",
+    "collocations": [
+      "economic reform",
+      "education reform",
+      "sweeping reforms",
+      "push for reform",
+      "reform of the system"
+    ],
+    "examples": [
+      "The government promised sweeping reforms of the health care system.",
+      "Many teachers support reform but disagree about the details."
+    ],
+    "cloze": "Without serious tax ____, the gap between rich and poor will keep growing.",
+    "clozeAnswer": "reform",
+    "register": "neutral",
+    "commonMistake": "Learners use 'reform' for buildings: 'reform the kitchen'. In American English, use 'remodel' or 'renovate' for buildings; 'reform' is for systems, laws and institutions.",
+    "tags": [
+      "politics",
+      "society"
+    ],
+    "family": [
+      "reform (noun)",
+      "reform (verb)",
+      "reformer (noun)",
+      "reformed (adjective)",
+      "reformist (adjective)"
+    ],
+    "synonyms": [
+      "change",
+      "improvement",
+      "overhaul",
+      "reorganization"
+    ]
+  },
+  {
+    "id": "v-w-10-029",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "refund",
+    "pos": "noun",
+    "meaning": "Money that is paid back to a customer, for example when a product or service was not acceptable.",
+    "ipa": "/ˈriˌfʌnd/",
+    "collocations": [
+      "a full refund",
+      "a partial refund",
+      "request a refund",
+      "issue a refund",
+      "be entitled to a refund"
+    ],
+    "examples": [
+      "The client asked for a partial refund because the launch was two weeks late.",
+      "Customers are entitled to a full refund within 30 days of purchase."
+    ],
+    "cloze": "We have processed your ____, and the money should reach your account within five business days.",
+    "clozeAnswer": "refund",
+    "register": "business",
+    "commonMistake": "Learners say 'give me back my refund'. A refund is already the money given back, so say 'I would like a refund' or 'Could you refund the payment?'. Note that the verb is usually stressed on the second syllable: re-FUND.",
+    "tags": [
+      "money",
+      "customer service"
+    ],
+    "family": [
+      "refund (noun)",
+      "refund (verb)",
+      "refundable (adjective)",
+      "nonrefundable (adjective)"
+    ],
+    "synonyms": [
+      "reimbursement",
+      "repayment",
+      "money back"
+    ],
+    "opposites": [
+      "charge",
+      "payment"
+    ]
+  },
+  {
+    "id": "v-w-10-030",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "regardless",
+    "pos": "adverb",
+    "meaning": "Without being affected by something, or despite a problem or difficulty.",
+    "ipa": "/rɪˈɡɑrdləs/",
+    "collocations": [
+      "regardless of",
+      "regardless of whether",
+      "regardless of cost",
+      "regardless of age",
+      "go ahead regardless"
+    ],
+    "examples": [
+      "Every client receives the same level of support, regardless of the size of the contract.",
+      "The forecast was bad, but the outdoor event went ahead regardless."
+    ],
+    "cloze": "The law applies to all companies, ____ of where they are based.",
+    "clozeAnswer": "regardless",
+    "register": "neutral",
+    "commonMistake": "Learners write 'irregardless'. This form is considered nonstandard; use 'regardless' or 'irrespective of'.",
+    "tags": [
+      "linking",
+      "argument"
+    ],
+    "family": [
+      "regard (verb)",
+      "regard (noun)",
+      "regardless (adverb)",
+      "regarding (preposition)"
+    ],
+    "synonyms": [
+      "irrespective of",
+      "anyway",
+      "nonetheless",
+      "nevertheless"
+    ]
+  },
+  {
+    "id": "v-w-10-031",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "region",
+    "pos": "noun",
+    "meaning": "A large area of a country or of the world, often with its own features.",
+    "ipa": "/ˈridʒən/",
+    "collocations": [
+      "across the region",
+      "a remote region",
+      "the surrounding region",
+      "coastal regions",
+      "the wider region"
+    ],
+    "examples": [
+      "Unemployment is highest in the northern regions of the country.",
+      "The new factory will bring hundreds of jobs to the surrounding region."
+    ],
+    "cloze": "Water shortages are becoming a serious problem in many dry ____ of the world.",
+    "clozeAnswer": "regions",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a region of the city'. For a small part of a city, use 'area', 'district' or 'neighborhood'; 'region' usually means a large part of a country or the world.",
+    "tags": [
+      "geography",
+      "society"
+    ],
+    "family": [
+      "region (noun)",
+      "regional (adjective)",
+      "regionally (adverb)"
+    ],
+    "synonyms": [
+      "area",
+      "zone",
+      "territory",
+      "district"
+    ]
+  },
+  {
+    "id": "v-w-10-032",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "regulation",
+    "pos": "noun",
+    "meaning": "An official rule made by a government or organization, or the control of an activity by such rules.",
+    "ipa": "/ˌrɛɡjəˈleɪʃən/",
+    "collocations": [
+      "strict regulations",
+      "comply with regulations",
+      "government regulation",
+      "data protection regulations",
+      "tighten regulations"
+    ],
+    "examples": [
+      "New regulations require companies to report data breaches within 72 hours.",
+      "Some economists argue that too much regulation slows down innovation."
+    ],
+    "cloze": "All of our hosting servers comply with European data protection ____.",
+    "clozeAnswer": "regulations",
+    "register": "formal",
+    "commonMistake": "Learners write 'follow the regulation' when they mean a whole set of rules. Use the plural for a set of rules: 'follow the regulations', 'comply with safety regulations'.",
+    "tags": [
+      "law",
+      "government"
+    ],
+    "family": [
+      "regulate (verb)",
+      "regulation (noun)",
+      "regulator (noun)",
+      "regulatory (adjective)",
+      "deregulation (noun)"
+    ],
+    "synonyms": [
+      "rule",
+      "law",
+      "requirement",
+      "directive"
+    ],
+    "opposites": [
+      "deregulation"
+    ]
+  },
+  {
+    "id": "v-w-10-033",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "reinforce",
+    "pos": "verb",
+    "meaning": "To make an idea, belief or feeling stronger, or to make a structure stronger.",
+    "ipa": "/ˌriɪnˈfɔrs/",
+    "collocations": [
+      "reinforce the message",
+      "reinforce stereotypes",
+      "reinforce a point",
+      "mutually reinforcing",
+      "reinforce learning"
+    ],
+    "examples": [
+      "Short daily reviews reinforce what students learn in class.",
+      "Critics say the advertisement reinforces gender stereotypes."
+    ],
+    "cloze": "The case study ____ the argument that small teams move faster.",
+    "clozeAnswer": "reinforces",
+    "register": "academic",
+    "commonMistake": "Learners write 'reinforce on the idea'. 'Reinforce' takes a direct object: 'reinforce the idea'.",
+    "tags": [
+      "argument",
+      "education"
+    ],
+    "family": [
+      "reinforce (verb)",
+      "reinforcement (noun)",
+      "reinforced (adjective)"
+    ],
+    "synonyms": [
+      "strengthen",
+      "support",
+      "bolster",
+      "underline"
+    ],
+    "opposites": [
+      "weaken",
+      "undermine"
+    ]
+  },
+  {
+    "id": "v-w-10-034",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "reiterate",
+    "pos": "verb",
+    "meaning": "To say something again, usually to make it clearer or to emphasize it.",
+    "ipa": "/riˈɪtəˌreɪt/",
+    "collocations": [
+      "reiterate a point",
+      "reiterate the importance of",
+      "reiterate that",
+      "reiterate our commitment to",
+      "let me reiterate"
+    ],
+    "examples": [
+      "I want to reiterate that the deadline for feedback is this Friday.",
+      "The CEO reiterated the company's commitment to data privacy."
+    ],
+    "cloze": "To ____ what I said on the call, the extra features will need a separate budget.",
+    "clozeAnswer": "reiterate",
+    "register": "formal",
+    "commonMistake": "Learners write 'reiterate again'. 'Reiterate' already means to say again, so 'again' is redundant.",
+    "tags": [
+      "communication",
+      "client work"
+    ],
+    "family": [
+      "reiterate (verb)",
+      "reiteration (noun)"
+    ],
+    "synonyms": [
+      "repeat",
+      "restate",
+      "emphasize",
+      "stress"
+    ]
+  },
+  {
+    "id": "v-w-10-035",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "reject",
+    "pos": "verb",
+    "meaning": "To refuse to accept, believe in or agree to something.",
+    "ipa": "/rɪˈdʒɛkt/",
+    "collocations": [
+      "reject a proposal",
+      "reject an offer",
+      "reject a claim",
+      "firmly reject",
+      "reject the idea that"
+    ],
+    "examples": [
+      "The board rejected the proposal because the costs were too high.",
+      "Most scientists reject the claim that the data was manipulated."
+    ],
+    "cloze": "The client may ____ the first draft, so we should prepare a second option.",
+    "clozeAnswer": "reject",
+    "register": "neutral",
+    "commonMistake": "Learners write 'They rejected to pay'. 'Reject' takes a noun; before a verb, use 'refuse': 'They refused to pay'.",
+    "tags": [
+      "decisions",
+      "work"
+    ],
+    "family": [
+      "reject (verb)",
+      "reject (noun)",
+      "rejection (noun)"
+    ],
+    "synonyms": [
+      "turn down",
+      "refuse",
+      "decline",
+      "dismiss"
+    ],
+    "opposites": [
+      "accept",
+      "approve",
+      "welcome"
+    ]
+  },
+  {
+    "id": "v-w-10-036",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "release",
+    "pos": "verb",
+    "meaning": "To make a product, update or piece of information available to the public.",
+    "ipa": "/rɪˈlis/",
+    "collocations": [
+      "release an update",
+      "release a new version",
+      "release figures",
+      "be released to the public",
+      "officially release"
+    ],
+    "examples": [
+      "We plan to release the new version of the app next Tuesday.",
+      "The government released figures showing a rise in house prices."
+    ],
+    "cloze": "The company decided to ____ the feature to a small group of users first.",
+    "clozeAnswer": "release",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the update will be released at Monday'. Use 'on' with days and dates and 'in' with months: 'released on Monday', 'released in March'.",
+    "tags": [
+      "technology",
+      "media"
+    ],
+    "family": [
+      "release (verb)",
+      "release (noun)"
+    ],
+    "synonyms": [
+      "launch",
+      "publish",
+      "roll out",
+      "issue"
+    ],
+    "opposites": [
+      "withhold",
+      "hold back"
+    ]
+  },
+  {
+    "id": "v-w-10-037",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "relegate",
+    "pos": "verb",
+    "meaning": "To move someone or something to a less important position.",
+    "ipa": "/ˈrɛləˌɡeɪt/",
+    "collocations": [
+      "be relegated to",
+      "relegate to the background",
+      "relegate to the sidelines",
+      "relegated to a minor role",
+      "relegate to second place"
+    ],
+    "examples": [
+      "Once the new dashboard arrived, the old reporting tool was relegated to the background.",
+      "In many companies, security is relegated to an afterthought until something goes wrong."
+    ],
+    "cloze": "Too often, environmental concerns are ____ to the bottom of the agenda.",
+    "clozeAnswer": "relegated",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'relegate' with 'delegate'. You 'delegate' a task to someone so they do it; you 'relegate' something to a lower, less important position.",
+    "tags": [
+      "priorities",
+      "work"
+    ],
+    "family": [
+      "relegate (verb)",
+      "relegation (noun)"
+    ],
+    "synonyms": [
+      "demote",
+      "downgrade",
+      "sideline",
+      "consign"
+    ],
+    "opposites": [
+      "promote",
+      "elevate"
+    ]
+  },
+  {
+    "id": "v-w-10-038",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "relevant",
+    "pos": "adjective",
+    "meaning": "Directly connected with the subject or situation you are discussing.",
+    "ipa": "/ˈrɛləvənt/",
+    "collocations": [
+      "relevant to",
+      "highly relevant",
+      "relevant experience",
+      "relevant information",
+      "remain relevant"
+    ],
+    "examples": [
+      "Please include only information that is relevant to the client's request.",
+      "Applicants should have at least three years of relevant experience."
+    ],
+    "cloze": "Your essay will lose points if the examples are not ____ to the question.",
+    "clozeAnswer": "relevant",
+    "register": "neutral",
+    "commonMistake": "Learners write 'relevant with' or 'relevant for'. The usual preposition is 'to': 'relevant to the topic'.",
+    "tags": [
+      "writing",
+      "study"
+    ],
+    "family": [
+      "relevant (adjective)",
+      "relevance (noun)",
+      "irrelevant (adjective)",
+      "irrelevance (noun)"
+    ],
+    "synonyms": [
+      "pertinent",
+      "applicable",
+      "related",
+      "appropriate"
+    ],
+    "opposites": [
+      "irrelevant",
+      "unrelated"
+    ]
+  },
+  {
+    "id": "v-w-10-039",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "reliable",
+    "pos": "adjective",
+    "meaning": "Able to be trusted to work well or to behave in the way you expect.",
+    "ipa": "/rɪˈlaɪəbəl/",
+    "collocations": [
+      "a reliable source",
+      "reliable data",
+      "highly reliable",
+      "a reliable partner",
+      "prove reliable"
+    ],
+    "examples": [
+      "We need a reliable payment provider that does not go down during busy periods.",
+      "Anonymous blogs are not usually considered reliable sources for academic work."
+    ],
+    "cloze": "He has been a ____ contractor for years and always meets his deadlines.",
+    "clozeAnswer": "reliable",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'reliable' with 'reliant'. 'Reliable' means trustworthy; 'reliant on' means depending on something: 'The company is reliant on one big client.'",
+    "tags": [
+      "trust",
+      "work"
+    ],
+    "family": [
+      "rely (verb)",
+      "reliable (adjective)",
+      "reliably (adverb)",
+      "reliability (noun)",
+      "unreliable (adjective)"
+    ],
+    "synonyms": [
+      "dependable",
+      "trustworthy",
+      "consistent",
+      "solid"
+    ],
+    "opposites": [
+      "unreliable",
+      "inconsistent"
+    ]
+  },
+  {
+    "id": "v-w-10-040",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "reliance",
+    "pos": "noun",
+    "meaning": "The state of depending on someone or something.",
+    "ipa": "/rɪˈlaɪəns/",
+    "collocations": [
+      "reliance on",
+      "heavy reliance on",
+      "reduce reliance on",
+      "excessive reliance on",
+      "growing reliance on"
+    ],
+    "examples": [
+      "The country aims to reduce its reliance on imported gas.",
+      "Heavy reliance on a single client is risky for any small agency."
+    ],
+    "cloze": "Teachers worry about students' growing ____ on AI tools for homework.",
+    "clozeAnswer": "reliance",
+    "register": "formal",
+    "commonMistake": "Learners write 'reliance to' or 'reliance in'. Use 'reliance on': 'reliance on technology'.",
+    "tags": [
+      "economy",
+      "technology"
+    ],
+    "family": [
+      "rely (verb)",
+      "reliance (noun)",
+      "reliant (adjective)",
+      "reliable (adjective)"
+    ],
+    "synonyms": [
+      "dependence",
+      "dependency",
+      "trust"
+    ],
+    "opposites": [
+      "independence",
+      "self-sufficiency"
+    ]
+  },
+  {
+    "id": "v-w-10-041",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "relinquish",
+    "pos": "verb",
+    "meaning": "To give up power, control or a right, often unwillingly.",
+    "ipa": "/rɪˈlɪŋkwɪʃ/",
+    "collocations": [
+      "relinquish control",
+      "relinquish power",
+      "relinquish a claim",
+      "relinquish a role",
+      "be reluctant to relinquish"
+    ],
+    "examples": [
+      "Founders often find it hard to relinquish control as their companies grow.",
+      "The minister agreed to relinquish his seat on the board."
+    ],
+    "cloze": "The client was unwilling to ____ ownership of the source code.",
+    "clozeAnswer": "relinquish",
+    "register": "formal",
+    "commonMistake": "Learners write 'relinquish from power'. 'Relinquish' takes a direct object: 'relinquish power'.",
+    "tags": [
+      "power",
+      "management"
+    ],
+    "family": [
+      "relinquish (verb)",
+      "relinquishment (noun)"
+    ],
+    "synonyms": [
+      "give up",
+      "surrender",
+      "hand over",
+      "cede"
+    ],
+    "opposites": [
+      "retain",
+      "keep",
+      "seize"
+    ]
+  },
+  {
+    "id": "v-w-10-042",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "reluctant",
+    "pos": "adjective",
+    "meaning": "Not wanting to do something, and so slow or unwilling to do it.",
+    "ipa": "/rɪˈlʌktənt/",
+    "collocations": [
+      "reluctant to",
+      "increasingly reluctant",
+      "remain reluctant",
+      "a reluctant participant",
+      "understandably reluctant"
+    ],
+    "examples": [
+      "Many clients are reluctant to pay the full amount before seeing any work.",
+      "The manager was reluctant to approve overtime during the slow season."
+    ],
+    "cloze": "Older employees are sometimes ____ to adopt new software.",
+    "clozeAnswer": "reluctant",
+    "register": "neutral",
+    "commonMistake": "Learners write 'reluctant for doing something'. Use 'reluctant to' with the base verb: 'reluctant to change'.",
+    "tags": [
+      "feelings",
+      "work"
+    ],
+    "family": [
+      "reluctant (adjective)",
+      "reluctantly (adverb)",
+      "reluctance (noun)"
+    ],
+    "synonyms": [
+      "unwilling",
+      "hesitant",
+      "disinclined",
+      "averse"
+    ],
+    "opposites": [
+      "willing",
+      "eager",
+      "keen"
+    ]
+  },
+  {
+    "id": "v-w-10-043",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "rely",
+    "pos": "verb",
+    "meaning": "To need someone or something in order to work or succeed, or to trust someone to do something.",
+    "ipa": "/rɪˈlaɪ/",
+    "collocations": [
+      "rely on",
+      "rely heavily on",
+      "rely solely on",
+      "can rely on someone to",
+      "come to rely on"
+    ],
+    "examples": [
+      "Small businesses rely heavily on word-of-mouth recommendations.",
+      "You can rely on me to send the report by Friday."
+    ],
+    "cloze": "Many students ____ too much on online translators when they write in English.",
+    "clozeAnswer": "rely",
+    "register": "neutral",
+    "commonMistake": "Learners write 'rely in' or 'rely to'. The verb always takes 'on' (or 'upon' in formal writing): 'rely on data'.",
+    "tags": [
+      "trust",
+      "work"
+    ],
+    "family": [
+      "rely (verb)",
+      "reliance (noun)",
+      "reliant (adjective)",
+      "reliable (adjective)",
+      "reliability (noun)"
+    ],
+    "synonyms": [
+      "depend on",
+      "count on",
+      "trust",
+      "lean on"
+    ]
+  },
+  {
+    "id": "v-w-10-044",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "remarkable",
+    "pos": "adjective",
+    "meaning": "Unusual or special in a way that makes people notice it and admire it.",
+    "ipa": "/rɪˈmɑrkəbəl/",
+    "collocations": [
+      "a remarkable achievement",
+      "remarkable progress",
+      "a remarkable degree of",
+      "truly remarkable",
+      "remarkable for"
+    ],
+    "examples": [
+      "The team made remarkable progress in only three months.",
+      "What is remarkable about the study is how small the sample was."
+    ],
+    "cloze": "It is ____ how quickly the startup grew from five people to two hundred.",
+    "clozeAnswer": "remarkable",
+    "register": "neutral",
+    "commonMistake": "Learners write 'remarkable with its design'. Use 'remarkable for' a quality: 'The city is remarkable for its clean streets'.",
+    "tags": [
+      "description",
+      "success"
+    ],
+    "family": [
+      "remark (noun)",
+      "remark (verb)",
+      "remarkable (adjective)",
+      "remarkably (adverb)",
+      "unremarkable (adjective)"
+    ],
+    "synonyms": [
+      "extraordinary",
+      "outstanding",
+      "striking",
+      "exceptional"
+    ],
+    "opposites": [
+      "ordinary",
+      "unremarkable"
+    ]
+  },
+  {
+    "id": "v-w-10-045",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "remedy",
+    "pos": "noun",
+    "meaning": "A way of solving or correcting a problem, or a treatment for an illness.",
+    "ipa": "/ˈrɛmədi/",
+    "collocations": [
+      "a remedy for",
+      "an effective remedy",
+      "seek a remedy",
+      "a legal remedy",
+      "no simple remedy"
+    ],
+    "examples": [
+      "There is no simple remedy for the shortage of affordable housing.",
+      "If the supplier breaks the contract, the client can seek a legal remedy."
+    ],
+    "cloze": "Better training is the most practical ____ for the high error rate.",
+    "clozeAnswer": "remedy",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a remedy of the problem'. Use 'a remedy for': 'a remedy for the problem'. The verb takes a direct object: 'remedy the situation'.",
+    "tags": [
+      "problems",
+      "solutions"
+    ],
+    "family": [
+      "remedy (noun)",
+      "remedy (verb)",
+      "remedial (adjective)"
+    ],
+    "synonyms": [
+      "solution",
+      "cure",
+      "fix",
+      "answer"
+    ]
+  },
+  {
+    "id": "v-w-10-046",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "remote",
+    "pos": "adjective",
+    "meaning": "Far away from towns or other people, or done from a distance using technology rather than in the same place.",
+    "ipa": "/rɪˈmoʊt/",
+    "collocations": [
+      "remote work",
+      "a remote team",
+      "remote access",
+      "a remote area",
+      "a remote possibility"
+    ],
+    "examples": [
+      "Our design team is fully remote, with members in four time zones.",
+      "Internet access is still poor in many remote areas."
+    ],
+    "cloze": "The chances of a full outage are ____, but we still keep a backup plan.",
+    "clozeAnswer": "remote",
+    "register": "neutral",
+    "commonMistake": "Learners write 'I work remote'. In careful writing, use the adverb: 'I work remotely', or the noun phrase 'I do remote work'.",
+    "tags": [
+      "work",
+      "technology"
+    ],
+    "family": [
+      "remote (adjective)",
+      "remotely (adverb)",
+      "remoteness (noun)"
+    ],
+    "synonyms": [
+      "distant",
+      "isolated",
+      "faraway",
+      "virtual"
+    ],
+    "opposites": [
+      "on-site",
+      "in-person",
+      "nearby"
+    ]
+  },
+  {
+    "id": "v-w-10-047",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "remuneration",
+    "pos": "noun",
+    "meaning": "Payment for work or services, especially the full package of salary and benefits.",
+    "ipa": "/rɪˌmjunəˈreɪʃən/",
+    "collocations": [
+      "a remuneration package",
+      "executive remuneration",
+      "fair remuneration",
+      "remuneration for",
+      "receive remuneration"
+    ],
+    "examples": [
+      "The remuneration package includes a salary, a bonus and health insurance.",
+      "Shareholders voted against the CEO's remuneration plan."
+    ],
+    "cloze": "Freelancers expect fair ____ for the extra hours spent on urgent changes.",
+    "clozeAnswer": "remuneration",
+    "register": "formal",
+    "commonMistake": "Learners say and spell it 'renumeration', swapping the 'm' and the 'n'. The correct order is re-MU-ner-ation; think of 'money', which also starts with 'm'.",
+    "tags": [
+      "money",
+      "employment"
+    ],
+    "family": [
+      "remunerate (verb)",
+      "remuneration (noun)",
+      "remunerative (adjective)"
+    ],
+    "synonyms": [
+      "pay",
+      "compensation",
+      "salary",
+      "earnings"
+    ]
+  },
+  {
+    "id": "v-w-10-048",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "renew",
+    "pos": "verb",
+    "meaning": "To make an agreement, contract or subscription continue for a further period, or to start something again with new energy.",
+    "ipa": "/rɪˈnu/",
+    "collocations": [
+      "renew a contract",
+      "renew a subscription",
+      "renew your license",
+      "renewed interest in",
+      "renew efforts to"
+    ],
+    "examples": [
+      "The client decided to renew the maintenance contract for another year.",
+      "There has been renewed interest in nuclear power as a low-carbon option."
+    ],
+    "cloze": "Remember to ____ the domain before it expires next month.",
+    "clozeAnswer": "renew",
+    "register": "business",
+    "commonMistake": "Learners say 'renew the contract again'. 'Renew' already means continue for another period, so 'again' is not needed: 'renew the contract'.",
+    "tags": [
+      "contracts",
+      "client work"
+    ],
+    "family": [
+      "renew (verb)",
+      "renewal (noun)",
+      "renewable (adjective)",
+      "renewed (adjective)"
+    ],
+    "synonyms": [
+      "extend",
+      "prolong",
+      "restart",
+      "revive"
+    ],
+    "opposites": [
+      "cancel",
+      "terminate",
+      "let lapse"
+    ]
+  },
+  {
+    "id": "v-w-10-049",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "renowned",
+    "pos": "adjective",
+    "meaning": "Famous and admired for a special skill or quality.",
+    "ipa": "/rɪˈnaʊnd/",
+    "collocations": [
+      "world-renowned",
+      "renowned for",
+      "internationally renowned",
+      "a renowned expert",
+      "renowned as"
+    ],
+    "examples": [
+      "The university is renowned for its research in artificial intelligence.",
+      "We invited a world-renowned designer to speak at the conference."
+    ],
+    "cloze": "The city is ____ for its food and its friendly people.",
+    "clozeAnswer": "renowned",
+    "register": "formal",
+    "commonMistake": "Learners write 'renowned with' or 'renowned by'. Use 'renowned for' a quality and 'renowned as' a role: 'renowned for its quality', 'renowned as a leader'.",
+    "tags": [
+      "description",
+      "culture"
+    ],
+    "family": [
+      "renown (noun)",
+      "renowned (adjective)"
+    ],
+    "synonyms": [
+      "famous",
+      "celebrated",
+      "acclaimed",
+      "eminent"
+    ],
+    "opposites": [
+      "unknown",
+      "obscure"
+    ]
+  },
+  {
+    "id": "v-w-10-050",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "repeatedly",
+    "pos": "adverb",
+    "meaning": "Many times, again and again.",
+    "ipa": "/rɪˈpitɪdli/",
+    "collocations": [
+      "repeatedly ask",
+      "repeatedly warn",
+      "repeatedly fail to",
+      "have repeatedly said",
+      "be repeatedly delayed"
+    ],
+    "examples": [
+      "The client repeatedly asked for changes after the design had been approved.",
+      "Experts have repeatedly warned about the risks of weak passwords."
+    ],
+    "cloze": "The launch was ____ delayed because of problems with the payment system.",
+    "clozeAnswer": "repeatedly",
+    "register": "neutral",
+    "commonMistake": "Learners write 'He asked many times repeatedly'. Using both is repetitive; choose one: 'He asked repeatedly' or 'He asked many times'.",
+    "tags": [
+      "frequency",
+      "work"
+    ],
+    "family": [
+      "repeat (verb)",
+      "repetition (noun)",
+      "repeated (adjective)",
+      "repeatedly (adverb)",
+      "repetitive (adjective)"
+    ],
+    "synonyms": [
+      "again and again",
+      "frequently",
+      "constantly",
+      "persistently"
+    ],
+    "opposites": [
+      "once",
+      "rarely",
+      "occasionally"
+    ]
+  },
+  {
+    "id": "v-w-10-051",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "repercussion",
+    "pos": "noun",
+    "meaning": "An effect of an action or event, usually a bad one that continues for some time.",
+    "ipa": "/ˌripɚˈkʌʃən/",
+    "collocations": [
+      "serious repercussions",
+      "political repercussions",
+      "face repercussions",
+      "have repercussions for",
+      "without repercussions"
+    ],
+    "examples": [
+      "The data breach had serious repercussions for the company's share price.",
+      "Employees who report safety problems should not face any repercussions."
+    ],
+    "cloze": "Missing this deadline could have ____ for our relationship with the client.",
+    "clozeAnswer": "repercussions",
+    "register": "formal",
+    "commonMistake": "Learners use 'repercussions' for good results. It almost always refers to bad effects; for positive results, use 'benefits' or 'positive effects'.",
+    "tags": [
+      "consequences",
+      "business"
+    ],
+    "family": [
+      "repercussion (noun)"
+    ],
+    "synonyms": [
+      "consequence",
+      "fallout",
+      "aftermath",
+      "ramification"
+    ]
+  },
+  {
+    "id": "v-w-10-052",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "represent",
+    "pos": "verb",
+    "meaning": "To speak or act officially for a person or group, or to be a sign, example or amount of something.",
+    "ipa": "/ˌrɛprɪˈzɛnt/",
+    "collocations": [
+      "represent a company",
+      "represent a significant increase",
+      "represent the interests of",
+      "be well represented",
+      "represent a challenge"
+    ],
+    "examples": [
+      "I will be representing our agency at the client meeting in Berlin.",
+      "This figure represents a 20 percent increase on last year."
+    ],
+    "cloze": "Women still ____ less than a third of senior managers in the tech industry.",
+    "clozeAnswer": "represent",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'represent' with 'present'. You 'present' results or a talk; you 'represent' a company or a group: 'She represented the firm at the conference.'",
+    "tags": [
+      "work",
+      "data"
+    ],
+    "family": [
+      "represent (verb)",
+      "representation (noun)",
+      "representative (noun)",
+      "representative (adjective)",
+      "underrepresented (adjective)"
+    ],
+    "synonyms": [
+      "stand for",
+      "act for",
+      "constitute",
+      "symbolize"
+    ]
+  },
+  {
+    "id": "v-w-10-053",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "reputation",
+    "pos": "noun",
+    "meaning": "The opinion that people generally have about someone or something, based on past behavior.",
+    "ipa": "/ˌrɛpjəˈteɪʃən/",
+    "collocations": [
+      "build a reputation",
+      "damage your reputation",
+      "a reputation for",
+      "earn a reputation as",
+      "a strong reputation"
+    ],
+    "examples": [
+      "The agency has built a strong reputation for fast, reliable delivery.",
+      "One bad review can seriously damage a small company's reputation."
+    ],
+    "cloze": "She earned a ____ as the person who could calm down any angry client.",
+    "clozeAnswer": "reputation",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a reputation of being reliable'. The more common pattern is 'a reputation for': 'a reputation for being reliable' or 'a reputation for quality'.",
+    "tags": [
+      "business",
+      "trust"
+    ],
+    "family": [
+      "reputation (noun)",
+      "reputable (adjective)",
+      "reputed (adjective)",
+      "disreputable (adjective)"
+    ],
+    "synonyms": [
+      "standing",
+      "name",
+      "image",
+      "status"
+    ]
+  },
+  {
+    "id": "v-w-10-054",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "request",
+    "pos": "noun",
+    "meaning": "A polite or formal act of asking for something.",
+    "ipa": "/rɪˈkwɛst/",
+    "collocations": [
+      "make a request",
+      "a request for",
+      "at the request of",
+      "on request",
+      "a change request"
+    ],
+    "examples": [
+      "We received a request for a quote from a hotel chain in Dubai.",
+      "Additional samples are available on request."
+    ],
+    "cloze": "At the client's ____, we moved the weekly call to Thursday afternoons.",
+    "clozeAnswer": "request",
+    "register": "business",
+    "commonMistake": "Learners write 'I request for more time'. As a verb, 'request' takes a direct object: 'I request more time'. Only the noun takes 'for': 'a request for more time'.",
+    "tags": [
+      "communication",
+      "client work"
+    ],
+    "family": [
+      "request (noun)",
+      "request (verb)"
+    ],
+    "synonyms": [
+      "inquiry",
+      "appeal",
+      "application"
+    ]
+  },
+  {
+    "id": "v-w-10-055",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "require",
+    "pos": "verb",
+    "meaning": "To need something, or to make something necessary or compulsory.",
+    "ipa": "/rɪˈkwaɪɚ/",
+    "collocations": [
+      "require attention",
+      "be required to",
+      "require approval",
+      "as required",
+      "require further investigation"
+    ],
+    "examples": [
+      "All visitors are required to sign in at reception.",
+      "The migration will require at least two weeks of testing."
+    ],
+    "cloze": "This role ____ strong communication skills and three years of experience.",
+    "clozeAnswer": "requires",
+    "register": "formal",
+    "commonMistake": "Learners write 'The law requires to publish results'. Add the person: 'The law requires companies to publish results', or use the passive: 'Companies are required to publish results'.",
+    "tags": [
+      "rules",
+      "work"
+    ],
+    "family": [
+      "require (verb)",
+      "requirement (noun)",
+      "required (adjective)",
+      "requisite (adjective)"
+    ],
+    "synonyms": [
+      "need",
+      "demand",
+      "call for",
+      "necessitate"
+    ]
+  },
+  {
+    "id": "v-w-10-056",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "rescind",
+    "pos": "verb",
+    "meaning": "To officially cancel a law, decision, contract or offer.",
+    "ipa": "/rɪˈsɪnd/",
+    "collocations": [
+      "rescind an offer",
+      "rescind a decision",
+      "rescind a contract",
+      "rescind a policy",
+      "vote to rescind"
+    ],
+    "examples": [
+      "The company rescinded the job offer after the background check.",
+      "The city council voted to rescind the ban on food trucks."
+    ],
+    "cloze": "The client threatened to ____ the contract if the launch slipped again.",
+    "clozeAnswer": "rescind",
+    "register": "formal",
+    "commonMistake": "Learners use 'rescind' in casual speech: 'I rescinded my coffee order.' It is formal and used for laws, contracts and official offers; in everyday speech, say 'cancel' or 'take back'.",
+    "tags": [
+      "law",
+      "contracts"
+    ],
+    "family": [
+      "rescind (verb)",
+      "rescission (noun)"
+    ],
+    "synonyms": [
+      "revoke",
+      "cancel",
+      "withdraw",
+      "overturn"
+    ],
+    "opposites": [
+      "enact",
+      "confirm",
+      "uphold"
+    ]
+  },
+  {
+    "id": "v-w-10-057",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "resent",
+    "pos": "verb",
+    "meaning": "To feel angry or upset about something that you think is unfair.",
+    "ipa": "/rɪˈzɛnt/",
+    "collocations": [
+      "deeply resent",
+      "resent being told",
+      "resent the fact that",
+      "resent the implication that",
+      "come to resent"
+    ],
+    "examples": [
+      "Many employees resented the new rule about tracking their screen time.",
+      "She resented being blamed for a delay that the client had caused."
+    ],
+    "cloze": "Staff may ____ the changes if they are not consulted first.",
+    "clozeAnswer": "resent",
+    "register": "neutral",
+    "commonMistake": "Learners write 'I resent to be told'. Use the -ing form after 'resent': 'I resent being told what to do'. Also, the 's' sounds like /z/.",
+    "tags": [
+      "feelings",
+      "workplace"
+    ],
+    "family": [
+      "resent (verb)",
+      "resentment (noun)",
+      "resentful (adjective)",
+      "resentfully (adverb)"
+    ],
+    "synonyms": [
+      "begrudge",
+      "object to",
+      "be bitter about",
+      "take offense at"
+    ],
+    "opposites": [
+      "welcome",
+      "appreciate"
+    ]
+  },
+  {
+    "id": "v-w-10-058",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "resilient",
+    "pos": "adjective",
+    "meaning": "Able to recover quickly from difficulties or to keep working well under pressure.",
+    "ipa": "/rɪˈzɪljənt/",
+    "collocations": [
+      "remarkably resilient",
+      "a resilient economy",
+      "resilient to",
+      "resilient infrastructure",
+      "emotionally resilient"
+    ],
+    "examples": [
+      "Small businesses with online sales proved more resilient during the crisis.",
+      "We designed the system to be resilient to sudden spikes in traffic."
+    ],
+    "cloze": "Children are often more ____ than adults expect after a big move.",
+    "clozeAnswer": "resilient",
+    "register": "neutral",
+    "commonMistake": "Learners write 'resilient from problems'. Use 'resilient to' a threat, or 'recover from' a problem: 'resilient to shocks'.",
+    "tags": [
+      "psychology",
+      "economy"
+    ],
+    "family": [
+      "resilient (adjective)",
+      "resilience (noun)",
+      "resiliently (adverb)"
+    ],
+    "synonyms": [
+      "tough",
+      "adaptable",
+      "robust",
+      "hardy"
+    ],
+    "opposites": [
+      "fragile",
+      "vulnerable"
+    ]
+  },
+  {
+    "id": "v-w-10-059",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "resolve",
+    "pos": "verb",
+    "meaning": "To find a satisfactory way of dealing with a problem or disagreement.",
+    "ipa": "/rɪˈzɑlv/",
+    "collocations": [
+      "resolve an issue",
+      "resolve a dispute",
+      "resolve a conflict",
+      "be quickly resolved",
+      "remain unresolved"
+    ],
+    "examples": [
+      "Our support team resolved the login issue within an hour.",
+      "The two companies resolved the dispute without going to court."
+    ],
+    "cloze": "We will keep you updated until the problem is fully ____.",
+    "clozeAnswer": "resolved",
+    "register": "neutral",
+    "commonMistake": "Learners say 'solve a dispute'. With disagreements, 'resolve' is the natural verb: 'resolve a dispute', 'resolve a conflict'. 'Solve' fits puzzles and math problems better.",
+    "tags": [
+      "problems",
+      "customer service"
+    ],
+    "family": [
+      "resolve (verb)",
+      "resolve (noun)",
+      "resolution (noun)",
+      "resolved (adjective)",
+      "unresolved (adjective)"
+    ],
+    "synonyms": [
+      "settle",
+      "fix",
+      "sort out",
+      "address"
+    ],
+    "opposites": [
+      "aggravate",
+      "escalate"
+    ]
+  },
+  {
+    "id": "v-w-10-060",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "resource",
+    "pos": "noun",
+    "meaning": "Something such as money, people, time or materials that can be used to do a task or reach a goal.",
+    "ipa": "/ˈriˌsɔrs/",
+    "collocations": [
+      "limited resources",
+      "natural resources",
+      "allocate resources",
+      "a valuable resource",
+      "human resources"
+    ],
+    "examples": [
+      "With limited resources, the team had to choose between two important features.",
+      "The library offers free online resources for students preparing for exams."
+    ],
+    "cloze": "Governments must invest more ____ in mental health services.",
+    "clozeAnswer": "resources",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a lot of resource'. Use the plural in most cases: 'a lot of resources', 'limited resources'.",
+    "tags": [
+      "economy",
+      "management"
+    ],
+    "family": [
+      "resource (noun)",
+      "resource (verb)",
+      "resourceful (adjective)",
+      "resourcefulness (noun)",
+      "under-resourced (adjective)"
+    ],
+    "synonyms": [
+      "asset",
+      "supply",
+      "means",
+      "funds"
+    ]
+  },
+  {
+    "id": "v-w-10-061",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "respectively",
+    "pos": "adverb",
+    "meaning": "In the same order as the things you have just mentioned.",
+    "ipa": "/rɪˈspɛktɪvli/",
+    "collocations": [
+      "X and Y, respectively",
+      "rose by 5 and 8 percent, respectively",
+      "first and second, respectively",
+      "accounted for 30 and 20 percent, respectively"
+    ],
+    "examples": [
+      "Revenue and profit rose by 12 and 5 percent, respectively.",
+      "Ana and Tom lead the design and development teams, respectively."
+    ],
+    "cloze": "Japan and Canada came second and third, ____.",
+    "clozeAnswer": "respectively",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'respectively' with 'respectfully' (politely). 'Respectively' only shows the order of items in a list: 'A and B were 10 and 20, respectively.'",
+    "tags": [
+      "data",
+      "writing"
+    ],
+    "family": [
+      "respect (noun)",
+      "respective (adjective)",
+      "respectively (adverb)",
+      "respectful (adjective)",
+      "respectfully (adverb)"
+    ],
+    "synonyms": [
+      "in that order",
+      "correspondingly"
+    ]
+  },
+  {
+    "id": "v-w-10-062",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "respond",
+    "pos": "verb",
+    "meaning": "To say or do something as a reaction to a question, message or event.",
+    "ipa": "/rɪˈspɑnd/",
+    "collocations": [
+      "respond to",
+      "respond quickly",
+      "respond positively",
+      "fail to respond",
+      "respond to feedback"
+    ],
+    "examples": [
+      "We aim to respond to every support ticket within four hours.",
+      "The government responded to the crisis by cutting interest rates."
+    ],
+    "cloze": "Thank you for your patience. We will ____ to your inquiry as soon as possible.",
+    "clozeAnswer": "respond",
+    "register": "neutral",
+    "commonMistake": "Learners write 'respond the email'. 'Respond' needs 'to': 'respond to the email'. Or use 'answer', which takes a direct object: 'answer the email'.",
+    "tags": [
+      "communication",
+      "customer service"
+    ],
+    "family": [
+      "respond (verb)",
+      "response (noun)",
+      "responsive (adjective)",
+      "respondent (noun)",
+      "responsiveness (noun)"
+    ],
+    "synonyms": [
+      "reply",
+      "answer",
+      "react",
+      "get back to"
+    ],
+    "opposites": [
+      "ignore"
+    ]
+  },
+  {
+    "id": "v-w-10-063",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "restore",
+    "pos": "verb",
+    "meaning": "To bring something back to a good condition or to the way it was before.",
+    "ipa": "/rɪˈstɔr/",
+    "collocations": [
+      "restore confidence",
+      "restore order",
+      "be fully restored",
+      "restore from a backup",
+      "restore the balance"
+    ],
+    "examples": [
+      "It took the engineers six hours to restore the website from a backup.",
+      "The government is trying to restore public confidence in the banks."
+    ],
+    "cloze": "A clear apology is often the first step toward ____ a client's trust.",
+    "clozeAnswer": "restoring",
+    "register": "neutral",
+    "commonMistake": "Learners write 'restore back the data'. 'Restore' already includes the idea of 'back', so just say 'restore the data'.",
+    "tags": [
+      "technology",
+      "trust"
+    ],
+    "family": [
+      "restore (verb)",
+      "restoration (noun)",
+      "restorative (adjective)"
+    ],
+    "synonyms": [
+      "bring back",
+      "reinstate",
+      "repair",
+      "revive"
+    ],
+    "opposites": [
+      "damage",
+      "destroy",
+      "remove"
+    ]
+  },
+  {
+    "id": "v-w-10-064",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "restraint",
+    "pos": "noun",
+    "meaning": "Calm, controlled behavior, or something that limits what people can do.",
+    "ipa": "/rɪˈstreɪnt/",
+    "collocations": [
+      "show restraint",
+      "exercise restraint",
+      "fiscal restraint",
+      "wage restraint",
+      "without restraint"
+    ],
+    "examples": [
+      "The manager showed great restraint when the client shouted at her on the call.",
+      "Spending restraint will be necessary if the city wants to reduce its debt."
+    ],
+    "cloze": "Both sides were urged to exercise ____ and return to talks.",
+    "clozeAnswer": "restraint",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'restraint' with 'restriction'. A 'restriction' is a rule that limits something; 'restraint' is often self-control: 'show restraint'. For limits on a project, such as time or budget, use 'constraint'.",
+    "tags": [
+      "behavior",
+      "politics"
+    ],
+    "family": [
+      "restrain (verb)",
+      "restraint (noun)",
+      "restrained (adjective)",
+      "unrestrained (adjective)"
+    ],
+    "synonyms": [
+      "self-control",
+      "moderation",
+      "limitation",
+      "discipline"
+    ],
+    "opposites": [
+      "excess",
+      "indulgence"
+    ]
+  },
+  {
+    "id": "v-w-10-065",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "resurgence",
+    "pos": "noun",
+    "meaning": "The return and growth of an activity, idea or interest that had become less common.",
+    "ipa": "/rɪˈsɝdʒəns/",
+    "collocations": [
+      "a resurgence of",
+      "a resurgence in",
+      "enjoy a resurgence",
+      "a recent resurgence",
+      "a dramatic resurgence"
+    ],
+    "examples": [
+      "Vinyl records have enjoyed a surprising resurgence among young listeners.",
+      "Health officials warn of a resurgence of the disease in winter."
+    ],
+    "cloze": "The city has seen a ____ in cycling since the new bike lanes opened.",
+    "clozeAnswer": "resurgence",
+    "register": "formal",
+    "commonMistake": "Learners use 'resurgence' for something completely new. It means something coming back after a decline: 'a resurgence of interest in board games'.",
+    "tags": [
+      "trends",
+      "society"
+    ],
+    "family": [
+      "resurge (verb)",
+      "resurgence (noun)",
+      "resurgent (adjective)"
+    ],
+    "synonyms": [
+      "revival",
+      "comeback",
+      "renewal",
+      "rebirth"
+    ],
+    "opposites": [
+      "decline",
+      "decay"
+    ]
+  },
+  {
+    "id": "v-w-10-066",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "retain",
+    "pos": "verb",
+    "meaning": "To keep something or continue to have it.",
+    "ipa": "/rɪˈteɪn/",
+    "collocations": [
+      "retain staff",
+      "retain customers",
+      "retain control",
+      "retain information",
+      "retain the right to"
+    ],
+    "examples": [
+      "It is cheaper to retain existing clients than to find new ones.",
+      "Students retain more when they test themselves instead of rereading notes."
+    ],
+    "cloze": "The founders ____ full control of the company after the investment.",
+    "clozeAnswer": "retained",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'retain' with 'remain': 'Prices retained stable.' 'Remain' means to stay in a state and takes no object: 'Prices remained stable.' 'Retain' needs an object: 'retain staff', 'retain control'.",
+    "tags": [
+      "business",
+      "learning"
+    ],
+    "family": [
+      "retain (verb)",
+      "retention (noun)",
+      "retentive (adjective)",
+      "retainer (noun)"
+    ],
+    "synonyms": [
+      "keep",
+      "hold on to",
+      "preserve",
+      "maintain"
+    ],
+    "opposites": [
+      "lose",
+      "give up",
+      "release"
+    ]
+  },
+  {
+    "id": "v-w-10-067",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "retention",
+    "pos": "noun",
+    "meaning": "The act of keeping customers, employees or information instead of losing them.",
+    "ipa": "/rɪˈtɛnʃən/",
+    "collocations": [
+      "customer retention",
+      "staff retention",
+      "retention rate",
+      "improve retention",
+      "a data retention policy"
+    ],
+    "examples": [
+      "Our main goal this year is to improve customer retention, not just to win new clients.",
+      "Flexible hours have helped the company boost staff retention."
+    ],
+    "cloze": "The new onboarding emails raised our 30-day ____ rate by eight percent.",
+    "clozeAnswer": "retention",
+    "register": "business",
+    "commonMistake": "Learners write 'retainment' or 'customer retaining'. The noun is 'retention': 'customer retention', 'staff retention', 'a high retention rate'.",
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "family": [
+      "retain (verb)",
+      "retention (noun)",
+      "retentive (adjective)"
+    ],
+    "synonyms": [
+      "keeping",
+      "preservation",
+      "maintenance"
+    ],
+    "opposites": [
+      "churn",
+      "turnover",
+      "loss"
+    ]
+  },
+  {
+    "id": "v-w-10-068",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "reticent",
+    "pos": "adjective",
+    "meaning": "Not willing to tell people what you think or feel, or to share information.",
+    "ipa": "/ˈrɛtɪsənt/",
+    "collocations": [
+      "reticent about",
+      "remain reticent",
+      "notoriously reticent",
+      "reticent in public",
+      "a reticent manner"
+    ],
+    "examples": [
+      "The client was reticent about the budget, so we offered three pricing options.",
+      "Many patients are reticent about discussing mental health with their doctors."
+    ],
+    "cloze": "The company has been ____ about the cause of the outage.",
+    "clozeAnswer": "reticent",
+    "register": "formal",
+    "commonMistake": "Learners use 'reticent to do something' as a copy of 'reluctant to do something'. Many careful writers object to this; the safest use is 'reticent about' sharing information: 'reticent about his plans'.",
+    "tags": [
+      "personality",
+      "communication"
+    ],
+    "family": [
+      "reticent (adjective)",
+      "reticence (noun)"
+    ],
+    "synonyms": [
+      "reserved",
+      "tight-lipped",
+      "guarded",
+      "secretive"
+    ],
+    "opposites": [
+      "open",
+      "forthcoming",
+      "outspoken"
+    ]
+  },
+  {
+    "id": "v-w-10-069",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "retrieve",
+    "pos": "verb",
+    "meaning": "To find and bring back something, especially information stored on a computer.",
+    "ipa": "/rɪˈtriv/",
+    "collocations": [
+      "retrieve data",
+      "retrieve information",
+      "retrieve files",
+      "retrieve a password",
+      "easily retrieved"
+    ],
+    "examples": [
+      "The system retrieves customer records in less than a second.",
+      "I couldn't retrieve the email after it was deleted from the server."
+    ],
+    "cloze": "Our support team can help you ____ your account if you lose your password.",
+    "clozeAnswer": "retrieve",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'retrieve' with 'receive'. You 'receive' something someone sends you; you 'retrieve' something you go and get back: 'retrieve the deleted files'.",
+    "tags": [
+      "technology",
+      "data"
+    ],
+    "family": [
+      "retrieve (verb)",
+      "retrieval (noun)",
+      "retrievable (adjective)",
+      "irretrievable (adjective)"
+    ],
+    "synonyms": [
+      "recover",
+      "get back",
+      "fetch",
+      "access"
+    ],
+    "opposites": [
+      "lose",
+      "delete"
+    ]
+  },
+  {
+    "id": "v-w-10-070",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "retrospect",
+    "pos": "noun",
+    "meaning": "Thinking about a past event with knowledge that you did not have at the time.",
+    "ipa": "/ˈrɛtrəˌspɛkt/",
+    "collocations": [
+      "in retrospect",
+      "only in retrospect",
+      "obvious in retrospect",
+      "clear in retrospect"
+    ],
+    "examples": [
+      "In retrospect, we should have asked for a deposit before starting the work.",
+      "The decision to expand so quickly looks unwise in retrospect."
+    ],
+    "cloze": "In ____, the warning signs were there from the very first meeting.",
+    "clozeAnswer": "retrospect",
+    "register": "neutral",
+    "commonMistake": "Learners write 'in the retrospect' or 'in retrospective'. The fixed phrase is 'in retrospect', with no article.",
+    "tags": [
+      "reflection",
+      "time"
+    ],
+    "family": [
+      "retrospect (noun)",
+      "retrospective (adjective)",
+      "retrospective (noun)",
+      "retrospectively (adverb)"
+    ],
+    "synonyms": [
+      "hindsight",
+      "looking back",
+      "on reflection"
+    ],
+    "opposites": [
+      "foresight"
+    ]
+  },
+  {
+    "id": "v-w-10-071",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "revamp",
+    "pos": "verb",
+    "meaning": "To change and improve something to make it more modern or effective.",
+    "ipa": "/riˈvæmp/",
+    "collocations": [
+      "revamp the website",
+      "a complete revamp",
+      "revamp the brand",
+      "revamp a process",
+      "newly revamped"
+    ],
+    "examples": [
+      "The client wants to revamp its website before the trade show in March.",
+      "The school revamped its curriculum to include more practical projects."
+    ],
+    "cloze": "Sign-ups doubled after we ____ the pricing page.",
+    "clozeAnswer": "revamped",
+    "register": "business",
+    "commonMistake": "Learners use 'revamp' in formal academic essays. It is a lively business and media word; in academic writing, 'reform' or 'restructure' often sounds better.",
+    "tags": [
+      "design",
+      "business"
+    ],
+    "family": [
+      "revamp (verb)",
+      "revamp (noun)",
+      "revamped (adjective)"
+    ],
+    "synonyms": [
+      "overhaul",
+      "redesign",
+      "renovate",
+      "update"
+    ]
+  },
+  {
+    "id": "v-w-10-072",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "reveal",
+    "pos": "verb",
+    "meaning": "To make known something that was secret or unknown before, or to show something that was hidden.",
+    "ipa": "/rɪˈvil/",
+    "collocations": [
+      "the study revealed that",
+      "reveal the truth",
+      "reveal details",
+      "reveal a gap",
+      "publicly reveal"
+    ],
+    "examples": [
+      "The survey revealed that most users never read the terms of service.",
+      "The company refused to reveal how much it paid for the startup."
+    ],
+    "cloze": "Data from the first month ____ a sharp drop in mobile sign-ups.",
+    "clozeAnswer": "revealed",
+    "register": "neutral",
+    "commonMistake": "Learners write 'reveal about the results'. 'Reveal' takes a direct object or a that-clause: 'reveal the results' or 'reveal that the results were poor'.",
+    "tags": [
+      "research",
+      "data"
+    ],
+    "family": [
+      "reveal (verb)",
+      "revelation (noun)",
+      "revealing (adjective)"
+    ],
+    "synonyms": [
+      "disclose",
+      "show",
+      "uncover",
+      "expose"
+    ],
+    "opposites": [
+      "hide",
+      "conceal",
+      "keep secret"
+    ]
+  },
+  {
+    "id": "v-w-10-073",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "revenue",
+    "pos": "noun",
+    "meaning": "The money that a company or government receives from its business activities or from taxes.",
+    "ipa": "/ˈrɛvəˌnu/",
+    "collocations": [
+      "annual revenue",
+      "generate revenue",
+      "a source of revenue",
+      "revenue growth",
+      "tax revenue"
+    ],
+    "examples": [
+      "The agency's annual revenue doubled after it won two large contracts.",
+      "Tourism is the country's main source of revenue."
+    ],
+    "cloze": "Online sales now generate more than half of the company's ____.",
+    "clozeAnswer": "revenue",
+    "register": "business",
+    "commonMistake": "Learners use 'revenue' and 'profit' as if they were the same. Revenue is all the money that comes in; profit is what is left after costs: 'Revenue rose, but profit fell.'",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "family": [
+      "revenue (noun)"
+    ],
+    "synonyms": [
+      "income",
+      "turnover",
+      "earnings",
+      "sales"
+    ],
+    "opposites": [
+      "expenditure",
+      "costs"
+    ]
+  },
+  {
+    "id": "v-w-10-074",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "review",
+    "pos": "verb",
+    "meaning": "To look at or examine something carefully, especially to decide whether changes are needed.",
+    "ipa": "/rɪˈvju/",
+    "collocations": [
+      "review a contract",
+      "review progress",
+      "carefully review",
+      "review the code",
+      "be under review"
+    ],
+    "examples": [
+      "Please review the attached proposal and let me know if anything is missing.",
+      "The policy is currently under review and may change next year."
+    ],
+    "cloze": "Our lawyer will ____ the terms before we sign the agreement.",
+    "clozeAnswer": "review",
+    "register": "neutral",
+    "commonMistake": "Learners write 'review on the document'. The verb takes a direct object: 'review the document'. 'Of' goes with the noun: 'a review of the document'.",
+    "tags": [
+      "work",
+      "client work"
+    ],
+    "family": [
+      "review (verb)",
+      "review (noun)",
+      "reviewer (noun)"
+    ],
+    "synonyms": [
+      "examine",
+      "go over",
+      "assess",
+      "check"
+    ],
+    "opposites": [
+      "ignore",
+      "overlook"
+    ]
+  },
+  {
+    "id": "v-w-10-075",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "revise",
+    "pos": "verb",
+    "meaning": "To change something, such as a plan, an estimate or a piece of writing, to improve it or make it more accurate.",
+    "ipa": "/rɪˈvaɪz/",
+    "collocations": [
+      "revise an estimate",
+      "revise a draft",
+      "revise upward",
+      "revise downward",
+      "a revised version"
+    ],
+    "examples": [
+      "We revised the estimate after the client added two new features.",
+      "Please find attached the revised version of the contract."
+    ],
+    "cloze": "Economists have ____ their growth forecast downward for the second time this year.",
+    "clozeAnswer": "revised",
+    "register": "neutral",
+    "commonMistake": "In American English, 'revise' does not mean 'study for an exam' as it does in British English. Say 'review for an exam' or 'study for an exam'; use 'revise' for changing a text or plan.",
+    "tags": [
+      "writing",
+      "planning"
+    ],
+    "family": [
+      "revise (verb)",
+      "revision (noun)",
+      "revised (adjective)"
+    ],
+    "synonyms": [
+      "amend",
+      "update",
+      "edit",
+      "modify"
+    ]
+  },
+  {
+    "id": "v-w-10-076",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "reward",
+    "pos": "noun",
+    "meaning": "Something good that you get because you have worked hard or done something useful.",
+    "ipa": "/rɪˈwɔrd/",
+    "collocations": [
+      "a reward for",
+      "financial rewards",
+      "reap the rewards",
+      "risk and reward",
+      "offer a reward"
+    ],
+    "examples": [
+      "The rewards of learning a language well include better job opportunities.",
+      "Investors expect higher rewards for taking higher risks."
+    ],
+    "cloze": "After years of hard work, the team is finally reaping the ____ of its effort.",
+    "clozeAnswer": "rewards",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'reward' and 'award'. A 'reward' is something you get for effort or good behavior; an 'award' is a prize given at a ceremony: 'She won an award for her design.'",
+    "tags": [
+      "work",
+      "motivation"
+    ],
+    "family": [
+      "reward (noun)",
+      "reward (verb)",
+      "rewarding (adjective)",
+      "unrewarding (adjective)"
+    ],
+    "synonyms": [
+      "benefit",
+      "payoff",
+      "return",
+      "prize"
+    ],
+    "opposites": [
+      "penalty",
+      "punishment"
+    ]
+  },
+  {
+    "id": "v-w-10-077",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "rhetoric",
+    "pos": "noun",
+    "meaning": "Speech or writing that is meant to persuade people, often suggesting that the words are not sincere or not matched by action.",
+    "ipa": "/ˈrɛtɚɪk/",
+    "collocations": [
+      "political rhetoric",
+      "empty rhetoric",
+      "rhetoric and reality",
+      "tone down the rhetoric",
+      "heated rhetoric"
+    ],
+    "examples": [
+      "Despite all the rhetoric about green growth, emissions continued to rise.",
+      "The candidate's rhetoric appealed to voters who felt ignored."
+    ],
+    "cloze": "There is a large gap between the company's ____ about diversity and its hiring data.",
+    "clozeAnswer": "rhetoric",
+    "register": "academic",
+    "commonMistake": "Learners use 'rhetoric' as praise for good speaking. It is often negative, suggesting words without action. Note the stress too: RHET-o-ric, but rhe-TOR-i-cal.",
+    "tags": [
+      "politics",
+      "media"
+    ],
+    "family": [
+      "rhetoric (noun)",
+      "rhetorical (adjective)",
+      "rhetorically (adverb)"
+    ],
+    "synonyms": [
+      "spin",
+      "oratory",
+      "bombast"
+    ]
+  },
+  {
+    "id": "v-w-10-078",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "rife",
+    "pos": "adjective",
+    "meaning": "(Of something bad or unwanted) very common or widespread.",
+    "ipa": "/raɪf/",
+    "collocations": [
+      "rife with",
+      "corruption is rife",
+      "speculation is rife",
+      "rife in",
+      "rife with errors"
+    ],
+    "examples": [
+      "The first draft was rife with errors, so we asked for a full edit.",
+      "Speculation is rife that the two tech companies will merge."
+    ],
+    "cloze": "Before the new rules, fraud was ____ in the online advertising industry.",
+    "clozeAnswer": "rife",
+    "register": "formal",
+    "commonMistake": "Learners put 'rife' before a noun: 'a rife problem'. It is normally used after a verb: 'The problem is rife' or 'The city is rife with crime'.",
+    "tags": [
+      "problems",
+      "society"
+    ],
+    "family": [
+      "rife (adjective)"
+    ],
+    "synonyms": [
+      "widespread",
+      "rampant",
+      "prevalent",
+      "endemic"
+    ],
+    "opposites": [
+      "rare",
+      "scarce"
+    ]
+  },
+  {
+    "id": "v-w-10-079",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "rigorous",
+    "pos": "adjective",
+    "meaning": "Very careful, detailed and thorough, so that everything is correct.",
+    "ipa": "/ˈrɪɡɚəs/",
+    "collocations": [
+      "rigorous testing",
+      "rigorous analysis",
+      "rigorous standards",
+      "a rigorous process",
+      "academically rigorous"
+    ],
+    "examples": [
+      "Every release goes through rigorous testing before it reaches users.",
+      "The study was praised for its rigorous methods and large sample."
+    ],
+    "cloze": "Medical devices must meet ____ safety standards before they can be sold.",
+    "clozeAnswer": "rigorous",
+    "register": "academic",
+    "commonMistake": "Learners use 'rigorous' for people: 'a rigorous boss'. It usually describes methods and standards: 'rigorous research'. For a person, 'strict' or 'demanding' is more natural.",
+    "tags": [
+      "research",
+      "quality"
+    ],
+    "family": [
+      "rigor (noun)",
+      "rigorous (adjective)",
+      "rigorously (adverb)"
+    ],
+    "synonyms": [
+      "thorough",
+      "meticulous",
+      "exacting",
+      "strict"
+    ],
+    "opposites": [
+      "careless",
+      "superficial",
+      "sloppy"
+    ]
+  },
+  {
+    "id": "v-w-10-080",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "rival",
+    "pos": "noun",
+    "meaning": "A person, company or team that competes with another for the same goal.",
+    "ipa": "/ˈraɪvəl/",
+    "collocations": [
+      "a main rival",
+      "a close rival",
+      "business rivals",
+      "outperform its rivals",
+      "a rival company"
+    ],
+    "examples": [
+      "The startup's main rival cut its prices by half last month.",
+      "Our product loads faster than anything our rivals offer."
+    ],
+    "cloze": "The two firms have been bitter ____ for over a decade.",
+    "clozeAnswer": "rivals",
+    "register": "neutral",
+    "commonMistake": "Learners use 'rival' for an enemy in a war. A rival is a competitor, usually in business, sports or politics; in war, use 'enemy'.",
+    "tags": [
+      "business",
+      "competition"
+    ],
+    "family": [
+      "rival (noun)",
+      "rival (verb)",
+      "rival (adjective)",
+      "rivalry (noun)"
+    ],
+    "synonyms": [
+      "competitor",
+      "opponent",
+      "challenger",
+      "adversary"
+    ],
+    "opposites": [
+      "ally",
+      "partner"
+    ]
+  },
+  {
+    "id": "v-w-10-081",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "roadmap",
+    "pos": "noun",
+    "meaning": "A plan that shows the main steps and goals of a project or strategy over time.",
+    "ipa": "/ˈroʊdˌmæp/",
+    "collocations": [
+      "a product roadmap",
+      "a clear roadmap",
+      "a roadmap for",
+      "lay out a roadmap",
+      "on the roadmap"
+    ],
+    "examples": [
+      "The client asked us to share the product roadmap for the next six months.",
+      "The report sets out a roadmap for cutting emissions by 2040."
+    ],
+    "cloze": "Dark mode is on our ____ for the third quarter.",
+    "clozeAnswer": "roadmap",
+    "register": "business",
+    "commonMistake": "Learners write 'the roadmap of the product'. Native writers say 'the product roadmap', or 'a roadmap for' a goal: 'a roadmap for growth'. Also, when dates are not certain, add 'planned' or 'subject to change' so clients do not read the roadmap as a promise.",
+    "tags": [
+      "planning",
+      "project management"
+    ],
+    "family": [
+      "roadmap (noun)",
+      "roadmapping (noun)"
+    ],
+    "synonyms": [
+      "plan",
+      "blueprint",
+      "strategy",
+      "timeline"
+    ]
+  },
+  {
+    "id": "v-w-10-082",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "robust",
+    "pos": "adjective",
+    "meaning": "Strong and unlikely to fail or break, or (of an argument or evidence) strong and hard to criticize.",
+    "ipa": "/roʊˈbʌst/",
+    "collocations": [
+      "a robust system",
+      "robust evidence",
+      "robust security",
+      "a robust economy",
+      "a robust debate"
+    ],
+    "examples": [
+      "We need a robust backup system that works even if one data center goes down.",
+      "There is robust evidence that regular exercise improves mood."
+    ],
+    "cloze": "Before launch, the payment flow must be ____ enough to handle thousands of users at once.",
+    "clozeAnswer": "robust",
+    "register": "neutral",
+    "commonMistake": "Learners use 'robust' only for strong bodies. In professional English it is very common for systems, plans, evidence and arguments: 'a robust process', 'robust data'.",
+    "tags": [
+      "technology",
+      "quality"
+    ],
+    "family": [
+      "robust (adjective)",
+      "robustly (adverb)",
+      "robustness (noun)"
+    ],
+    "synonyms": [
+      "strong",
+      "solid",
+      "sturdy",
+      "resilient"
+    ],
+    "opposites": [
+      "fragile",
+      "weak",
+      "flimsy"
+    ]
+  },
+  {
+    "id": "v-w-10-083",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "rollout",
+    "pos": "noun",
+    "meaning": "The process of introducing a new product, service or system to users, often step by step.",
+    "ipa": "/ˈroʊlˌaʊt/",
+    "collocations": [
+      "a phased rollout",
+      "a gradual rollout",
+      "a nationwide rollout",
+      "the rollout of",
+      "delay the rollout"
+    ],
+    "examples": [
+      "We recommend a phased rollout, starting with ten percent of users.",
+      "The vaccine rollout was faster in cities than in rural areas."
+    ],
+    "cloze": "The ____ of the new billing system has been delayed until next quarter.",
+    "clozeAnswer": "rollout",
+    "register": "business",
+    "commonMistake": "Learners mix up the noun and the verb. The noun is one word: 'the rollout'. The verb is two words: 'We will roll out the update.'",
+    "tags": [
+      "technology",
+      "project management"
+    ],
+    "family": [
+      "roll out (phrasal verb)",
+      "rollout (noun)"
+    ],
+    "synonyms": [
+      "launch",
+      "release",
+      "introduction",
+      "deployment"
+    ],
+    "opposites": [
+      "rollback",
+      "withdrawal"
+    ]
+  },
+  {
+    "id": "v-w-10-084",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "rough",
+    "pos": "adjective",
+    "meaning": "Not exact or detailed, or (of a surface or a period of time) not smooth or easy.",
+    "ipa": "/rʌf/",
+    "collocations": [
+      "a rough estimate",
+      "a rough idea",
+      "a rough draft",
+      "a rough outline",
+      "a rough time"
+    ],
+    "examples": [
+      "Can you give me a rough estimate of the cost before we discuss the details?",
+      "I'll send you a rough draft of the proposal by tomorrow morning."
+    ],
+    "cloze": "I only have a ____ idea of the timeline, so please treat these dates as flexible.",
+    "clozeAnswer": "rough",
+    "register": "neutral",
+    "commonMistake": "Learners pronounce the 'gh' as /g/ or leave it silent. In 'rough', the 'gh' sounds like /f/: /rʌf/, rhyming with 'stuff'.",
+    "tags": [
+      "planning",
+      "client work"
+    ],
+    "family": [
+      "rough (adjective)",
+      "roughly (adverb)",
+      "roughness (noun)",
+      "rough out (phrasal verb)"
+    ],
+    "synonyms": [
+      "approximate",
+      "preliminary",
+      "loose",
+      "ballpark"
+    ],
+    "opposites": [
+      "exact",
+      "precise",
+      "detailed"
+    ]
+  },
+  {
+    "id": "v-w-10-085",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "rudimentary",
+    "pos": "adjective",
+    "meaning": "Very basic and simple, or not developed very much.",
+    "ipa": "/ˌrudəˈmɛntɚi/",
+    "collocations": [
+      "rudimentary knowledge",
+      "a rudimentary understanding of",
+      "rudimentary skills",
+      "rudimentary tools",
+      "at a rudimentary level"
+    ],
+    "examples": [
+      "I have only a rudimentary knowledge of Python, so I rely on the developers for scripts.",
+      "The first prototype was rudimentary, but it showed the core idea clearly."
+    ],
+    "cloze": "In the village, health care is still very ____, with one clinic for ten thousand people.",
+    "clozeAnswer": "rudimentary",
+    "register": "formal",
+    "commonMistake": "Learners connect 'rudimentary' with 'rude'. It has nothing to do with manners; it means basic or undeveloped: 'rudimentary skills'.",
+    "tags": [
+      "skills",
+      "development"
+    ],
+    "family": [
+      "rudiment (noun)",
+      "rudiments (plural noun)",
+      "rudimentary (adjective)"
+    ],
+    "synonyms": [
+      "basic",
+      "elementary",
+      "primitive",
+      "crude"
+    ],
+    "opposites": [
+      "advanced",
+      "sophisticated"
+    ]
+  }
+]

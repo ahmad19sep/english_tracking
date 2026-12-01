@@ -1,0 +1,4013 @@
+[
+  {
+    "id": "v-t-2-001",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sustainability",
+    "pos": "noun",
+    "meaning": "The practice of using resources in a way that does not harm the environment or leave less for future generations.",
+    "ipa": "/səˌsteɪnəˈbɪləti/",
+    "collocations": [
+      "environmental sustainability",
+      "long-term sustainability",
+      "promote sustainability",
+      "sustainability goals",
+      "a commitment to sustainability"
+    ],
+    "examples": [
+      "The university has hired a director to lead its sustainability efforts across all campuses.",
+      "Investors increasingly ask companies to report on the sustainability of their supply chains."
+    ],
+    "cloze": "Many clients now expect agencies to show a real commitment to ____, not just a green logo on the website.",
+    "clozeAnswer": "sustainability",
+    "register": "academic",
+    "commonMistake": "Learners use 'sustainability' for any object that lasts, e.g. 'the sustainability of my laptop'. For objects, say 'durability'. 'Sustainability' is about using resources without harming the future.",
+    "tags": [
+      "environment",
+      "economy"
+    ],
+    "family": [
+      "sustain (verb)",
+      "sustainable (adjective)",
+      "sustainably (adverb)",
+      "sustainability (noun)",
+      "unsustainable (adjective)"
+    ],
+    "synonyms": [
+      "environmental responsibility",
+      "viability",
+      "green practice"
+    ],
+    "opposites": [
+      "unsustainability"
+    ]
+  },
+  {
+    "id": "v-t-2-002",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "biodiversity",
+    "pos": "noun",
+    "meaning": "The variety of plants, animals and other living things in a particular place or in the world.",
+    "ipa": "/ˌbaɪoʊdaɪˈvɝsəti/",
+    "collocations": [
+      "biodiversity loss",
+      "protect biodiversity",
+      "rich biodiversity",
+      "a biodiversity hotspot",
+      "threaten biodiversity"
+    ],
+    "examples": [
+      "Rainforests hold an extraordinary level of biodiversity, much of it still unrecorded.",
+      "Intensive farming is one of the main drivers of biodiversity loss in Europe."
+    ],
+    "cloze": "Planting native trees and flowers in city parks can help restore local ____.",
+    "clozeAnswer": "biodiversity",
+    "register": "academic",
+    "commonMistake": "Learners write 'a biodiversity' or 'biodiversities'. It is uncountable: say 'high biodiversity' or 'a loss of biodiversity'.",
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "family": [
+      "biodiversity (noun)",
+      "biodiverse (adjective)",
+      "diversity (noun)",
+      "diverse (adjective)"
+    ],
+    "synonyms": [
+      "biological diversity",
+      "variety of species"
+    ],
+    "opposites": [
+      "monoculture"
+    ]
+  },
+  {
+    "id": "v-t-2-003",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "deforestation",
+    "pos": "noun",
+    "meaning": "The cutting down or burning of large areas of forest, usually to use the land for farming or building.",
+    "ipa": "/diˌfɔrəˈsteɪʃən/",
+    "collocations": [
+      "large-scale deforestation",
+      "illegal deforestation",
+      "rates of deforestation",
+      "tackle deforestation",
+      "deforestation in the Amazon"
+    ],
+    "examples": [
+      "Deforestation for cattle ranching has cleared huge areas of the Amazon.",
+      "Satellite images now allow researchers to track deforestation almost in real time."
+    ],
+    "cloze": "Several global food brands have promised to remove ____ from their supply chains by 2030.",
+    "clozeAnswer": "deforestation",
+    "register": "academic",
+    "commonMistake": "Learners write 'the deforestation of trees'. Deforestation already means removing trees, so say 'the deforestation of the region' or just 'deforestation'.",
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "family": [
+      "forest (noun)",
+      "deforest (verb)",
+      "deforestation (noun)",
+      "deforested (adjective)",
+      "reforestation (noun)"
+    ],
+    "synonyms": [
+      "forest clearance",
+      "logging",
+      "clear-cutting"
+    ],
+    "opposites": [
+      "reforestation",
+      "afforestation"
+    ]
+  },
+  {
+    "id": "v-t-2-004",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "emissions",
+    "pos": "noun (usually plural)",
+    "meaning": "Gases or other substances that are sent into the air, especially from cars, factories and power plants.",
+    "ipa": "/ɪˈmɪʃənz/",
+    "collocations": [
+      "carbon emissions",
+      "reduce emissions",
+      "cut emissions",
+      "greenhouse gas emissions",
+      "emissions targets"
+    ],
+    "examples": [
+      "Transportation accounts for nearly a third of the country's carbon emissions.",
+      "The new law requires large firms to publish their emissions every year."
+    ],
+    "cloze": "The airline says it will halve its ____ by 2040 by switching to cleaner fuels.",
+    "clozeAnswer": "emissions",
+    "register": "academic",
+    "commonMistake": "Learners write 'decrease the emissions of the environment'. Emissions come from a source: 'emissions from cars', 'the factory's emissions'. The natural verbs are 'cut' and 'reduce'.",
+    "tags": [
+      "environment",
+      "energy"
+    ],
+    "family": [
+      "emit (verb)",
+      "emission (noun)",
+      "emitter (noun)",
+      "low-emission (adjective)"
+    ],
+    "synonyms": [
+      "discharge",
+      "release",
+      "output"
+    ]
+  },
+  {
+    "id": "v-t-2-005",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "conservation",
+    "pos": "noun",
+    "meaning": "The protection of nature, wildlife or natural resources so that they are not damaged or used up.",
+    "ipa": "/ˌkɑnsɚˈveɪʃən/",
+    "collocations": [
+      "wildlife conservation",
+      "energy conservation",
+      "conservation efforts",
+      "a conservation area",
+      "marine conservation"
+    ],
+    "examples": [
+      "Conservation groups raised money to protect the last nesting sites of the sea turtle.",
+      "Water conservation became a priority after three dry summers in a row."
+    ],
+    "cloze": "Local farmers were paid to support ____ projects along the river.",
+    "clozeAnswer": "conservation",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'conservation' (protecting nature or resources) with 'conversation' (talking). Check the spelling: con-SER-va-tion has 's-e-r', while con-VER-sa-tion has 'v-e-r'.",
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "family": [
+      "conserve (verb)",
+      "conservation (noun)",
+      "conservationist (noun)"
+    ],
+    "synonyms": [
+      "preservation",
+      "protection",
+      "safeguarding"
+    ],
+    "opposites": [
+      "destruction",
+      "exploitation"
+    ]
+  },
+  {
+    "id": "v-t-2-006",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "ecosystem",
+    "pos": "noun",
+    "meaning": "All the living things in an area and the way they depend on each other and on their environment.",
+    "ipa": "/ˈikoʊˌsɪstəm/",
+    "collocations": [
+      "a fragile ecosystem",
+      "the marine ecosystem",
+      "damage an ecosystem",
+      "the local ecosystem",
+      "ecosystem services"
+    ],
+    "examples": [
+      "Coral reefs are among the most fragile ecosystems on the planet.",
+      "Removing a single predator can upset an entire ecosystem."
+    ],
+    "cloze": "Plastic waste is causing serious harm to the marine ____ around the islands.",
+    "clozeAnswer": "ecosystem",
+    "register": "academic",
+    "commonMistake": "Learners write 'eco system' as two words. It is one word. In business it can also mean a network of linked products or companies, as in 'the app ecosystem'.",
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "family": [
+      "ecosystem (noun)",
+      "ecology (noun)",
+      "ecological (adjective)",
+      "ecologically (adverb)",
+      "ecologist (noun)"
+    ],
+    "synonyms": [
+      "environment",
+      "habitat",
+      "biome"
+    ]
+  },
+  {
+    "id": "v-t-2-007",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pollutant",
+    "pos": "noun",
+    "meaning": "A substance that makes air, water or soil dirty and harmful.",
+    "ipa": "/pəˈlutənt/",
+    "collocations": [
+      "air pollutants",
+      "harmful pollutants",
+      "release pollutants",
+      "industrial pollutants",
+      "a major pollutant"
+    ],
+    "examples": [
+      "Fine particles are the air pollutant most strongly linked to heart disease.",
+      "The factory was fined for releasing pollutants into the river."
+    ],
+    "cloze": "Diesel engines produce several ____ that damage the lungs.",
+    "clozeAnswer": "pollutants",
+    "register": "academic",
+    "commonMistake": "Learners write 'nitrogen dioxide is a pollution'. 'Pollution' is the general problem (uncountable); a 'pollutant' is one harmful substance.",
+    "tags": [
+      "environment",
+      "health"
+    ],
+    "family": [
+      "pollute (verb)",
+      "pollution (noun)",
+      "pollutant (noun)",
+      "polluter (noun)",
+      "polluted (adjective)"
+    ],
+    "synonyms": [
+      "contaminant",
+      "toxin"
+    ]
+  },
+  {
+    "id": "v-t-2-008",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "drought",
+    "pos": "noun",
+    "meaning": "A long period with little or no rain, when there is not enough water.",
+    "ipa": "/draʊt/",
+    "collocations": [
+      "a severe drought",
+      "a prolonged drought",
+      "suffer from drought",
+      "drought conditions",
+      "drought-resistant crops"
+    ],
+    "examples": [
+      "A prolonged drought has cut the region's wheat harvest by half.",
+      "Farmers are switching to drought-resistant crops as summers get hotter."
+    ],
+    "cloze": "The city banned lawn watering during the worst ____ in forty years.",
+    "clozeAnswer": "drought",
+    "register": "neutral",
+    "commonMistake": "Learners pronounce it like 'thought'. 'Drought' rhymes with 'out': /draʊt/. It means a long dry period, not one dry day.",
+    "tags": [
+      "environment",
+      "climate"
+    ],
+    "family": [
+      "drought (noun)",
+      "drought-stricken (adjective)",
+      "drought-resistant (adjective)"
+    ],
+    "synonyms": [
+      "dry spell",
+      "water shortage"
+    ],
+    "opposites": [
+      "flood",
+      "deluge"
+    ]
+  },
+  {
+    "id": "v-t-2-009",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "desertification",
+    "pos": "noun",
+    "meaning": "The process by which land that could grow plants slowly turns into desert, often because of drought, overgrazing or cutting down trees.",
+    "ipa": "/dɪˌzɝtəfəˈkeɪʃən/",
+    "collocations": [
+      "combat desertification",
+      "the spread of desertification",
+      "land degradation and desertification",
+      "desertification in the Sahel",
+      "prevent desertification"
+    ],
+    "examples": [
+      "Overgrazing and drought have accelerated desertification across parts of northern China.",
+      "The project plants belts of trees to combat desertification at the edge of the Sahara."
+    ],
+    "cloze": "Without better water management, ____ could turn this farmland into dust within a generation.",
+    "clozeAnswer": "desertification",
+    "register": "academic",
+    "commonMistake": "Learners use it for any dry place: 'Arizona has desertification'. It describes a change over time, so say 'the region is suffering from desertification'.",
+    "tags": [
+      "environment",
+      "climate"
+    ],
+    "family": [
+      "desert (noun)",
+      "desertify (verb)",
+      "desertification (noun)"
+    ],
+    "synonyms": [
+      "land degradation",
+      "desert encroachment"
+    ],
+    "opposites": [
+      "land restoration",
+      "reforestation"
+    ]
+  },
+  {
+    "id": "v-t-2-010",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "contamination",
+    "pos": "noun",
+    "meaning": "The process of making something dirty, poisonous or unsafe by adding a harmful substance to it.",
+    "ipa": "/kənˌtæməˈneɪʃən/",
+    "collocations": [
+      "water contamination",
+      "soil contamination",
+      "the risk of contamination",
+      "cross-contamination",
+      "contamination of the water supply"
+    ],
+    "examples": [
+      "Residents were told to boil tap water after tests found bacterial contamination.",
+      "Strict hygiene rules reduce the risk of contamination in food factories."
+    ],
+    "cloze": "Chemical ____ of the groundwater forced dozens of families to leave the area.",
+    "clozeAnswer": "contamination",
+    "register": "academic",
+    "commonMistake": "Learners write 'contamination on the water'. Use 'contamination of' the thing affected: 'contamination of the soil', 'contamination of the water supply'.",
+    "tags": [
+      "environment",
+      "health"
+    ],
+    "family": [
+      "contaminate (verb)",
+      "contamination (noun)",
+      "contaminant (noun)",
+      "contaminated (adjective)",
+      "uncontaminated (adjective)"
+    ],
+    "synonyms": [
+      "pollution",
+      "poisoning",
+      "infection"
+    ],
+    "opposites": [
+      "purity",
+      "purification"
+    ]
+  },
+  {
+    "id": "v-t-2-011",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "landfill",
+    "pos": "noun",
+    "meaning": "A large place where waste is buried under the ground, or the method of getting rid of waste this way.",
+    "ipa": "/ˈlændˌfɪl/",
+    "collocations": [
+      "end up in landfills",
+      "divert waste from landfills",
+      "a municipal landfill",
+      "landfill space",
+      "send waste to a landfill"
+    ],
+    "examples": [
+      "Most of the clothes Americans throw away end up in landfills within a year.",
+      "The city aims to divert 70 percent of household waste from landfills by 2030."
+    ],
+    "cloze": "Recycling old laptops keeps toxic metals out of the local ____.",
+    "clozeAnswer": "landfill",
+    "register": "neutral",
+    "commonMistake": "Learners write 'land fill' as two words, or 'put it to the landfill'. It is one word, and waste is 'sent to' or 'ends up in' a landfill.",
+    "tags": [
+      "environment",
+      "waste"
+    ],
+    "family": [
+      "landfill (noun)",
+      "landfill (verb)",
+      "landfilling (noun)"
+    ],
+    "synonyms": [
+      "garbage dump",
+      "dump",
+      "waste site"
+    ]
+  },
+  {
+    "id": "v-t-2-012",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "irreversible",
+    "pos": "adjective",
+    "meaning": "Impossible to change back to how it was before.",
+    "ipa": "/ˌɪrɪˈvɝsəbəl/",
+    "collocations": [
+      "irreversible damage",
+      "irreversible change",
+      "an irreversible decline",
+      "largely irreversible",
+      "an irreversible decision"
+    ],
+    "examples": [
+      "Scientists warn that some melting of the polar ice may already be irreversible.",
+      "Deleting the account is irreversible, so the client asked us for a full backup first."
+    ],
+    "cloze": "Decades of overfishing have caused ____ damage to some coastal fisheries.",
+    "clozeAnswer": "irreversible",
+    "register": "formal",
+    "commonMistake": "Learners write 'unreversible'. The negative prefix is 'ir-': 'irreversible', like 'irrelevant' and 'irregular'.",
+    "tags": [
+      "environment",
+      "change"
+    ],
+    "family": [
+      "reverse (verb)",
+      "reversal (noun)",
+      "reversible (adjective)",
+      "irreversible (adjective)",
+      "irreversibly (adverb)"
+    ],
+    "synonyms": [
+      "permanent",
+      "irreparable",
+      "irrevocable"
+    ],
+    "opposites": [
+      "reversible",
+      "temporary"
+    ]
+  },
+  {
+    "id": "v-t-2-013",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "degradation",
+    "pos": "noun",
+    "meaning": "The slow process of something becoming worse or damaged, especially land, water or natural habitats.",
+    "ipa": "/ˌdɛɡrəˈdeɪʃən/",
+    "collocations": [
+      "environmental degradation",
+      "land degradation",
+      "soil degradation",
+      "habitat degradation",
+      "the degradation of"
+    ],
+    "examples": [
+      "Environmental degradation often hits the poorest communities first.",
+      "Years of intensive plowing have led to serious soil degradation on the plains."
+    ],
+    "cloze": "Uncontrolled mining in the hills has caused widespread ____ of the surrounding forest.",
+    "clozeAnswer": "degradation",
+    "register": "academic",
+    "commonMistake": "Learners use 'degradation' only for people losing rank. In environmental writing it means slow damage to land, water or habitats; used about a person, it means humiliation, so choose it carefully.",
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "family": [
+      "degrade (verb)",
+      "degradation (noun)",
+      "degraded (adjective)",
+      "degrading (adjective)"
+    ],
+    "synonyms": [
+      "deterioration",
+      "decline",
+      "damage"
+    ],
+    "opposites": [
+      "restoration",
+      "improvement"
+    ]
+  },
+  {
+    "id": "v-t-2-014",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "overconsumption",
+    "pos": "noun",
+    "meaning": "Using more of something, such as goods, food or natural resources, than is needed or than the planet can replace.",
+    "ipa": "/ˌoʊvɚkənˈsʌmpʃən/",
+    "collocations": [
+      "the overconsumption of resources",
+      "tackle overconsumption",
+      "a culture of overconsumption",
+      "the overconsumption of meat",
+      "overconsumption in rich countries"
+    ],
+    "examples": [
+      "Critics argue that fast fashion depends on a culture of overconsumption.",
+      "The overconsumption of water by large farms has drained the lake to record lows."
+    ],
+    "cloze": "The essay argues that ____ in wealthy nations matters more than population growth.",
+    "clozeAnswer": "overconsumption",
+    "register": "academic",
+    "commonMistake": "Learners write 'over consumption' or 'the over-consuming of'. The noun is one word and takes 'of': 'the overconsumption of plastic'.",
+    "tags": [
+      "environment",
+      "economy"
+    ],
+    "family": [
+      "consume (verb)",
+      "consumption (noun)",
+      "consumer (noun)",
+      "overconsume (verb)",
+      "overconsumption (noun)"
+    ],
+    "synonyms": [
+      "excessive consumption",
+      "overuse",
+      "wastefulness"
+    ],
+    "opposites": [
+      "moderation",
+      "frugality"
+    ]
+  },
+  {
+    "id": "v-t-2-015",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "biodegradable",
+    "pos": "adjective",
+    "meaning": "Able to be broken down naturally by bacteria into harmless substances.",
+    "ipa": "/ˌbaɪoʊdɪˈɡreɪdəbəl/",
+    "collocations": [
+      "biodegradable packaging",
+      "biodegradable plastic",
+      "fully biodegradable",
+      "biodegradable materials",
+      "non-biodegradable waste"
+    ],
+    "examples": [
+      "The cafe switched to biodegradable cups made from plant fibers.",
+      "Some biodegradable plastics only break down in industrial composting plants."
+    ],
+    "cloze": "The startup sells phone cases that are fully ____ within two years.",
+    "clozeAnswer": "biodegradable",
+    "register": "neutral",
+    "commonMistake": "Learners think 'biodegradable' means 'harmless' or 'quick to disappear'. It only means bacteria can break it down, which may still take years. Write it as one word, not 'bio-degradable'.",
+    "tags": [
+      "environment",
+      "waste"
+    ],
+    "family": [
+      "biodegrade (verb)",
+      "biodegradable (adjective)",
+      "biodegradation (noun)",
+      "non-biodegradable (adjective)"
+    ],
+    "synonyms": [
+      "compostable",
+      "decomposable"
+    ],
+    "opposites": [
+      "non-biodegradable"
+    ]
+  },
+  {
+    "id": "v-t-2-016",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "carbon footprint",
+    "pos": "noun phrase",
+    "meaning": "The total amount of carbon dioxide and similar gases produced by a person, company or activity.",
+    "ipa": "/ˈkɑrbən ˈfʊtˌprɪnt/",
+    "collocations": [
+      "cut your carbon footprint",
+      "a large carbon footprint",
+      "calculate the carbon footprint of",
+      "shrink the company's carbon footprint",
+      "a low carbon footprint"
+    ],
+    "examples": [
+      "One long-haul flight can add more to a person's carbon footprint than a year of driving to work.",
+      "The agency measured the carbon footprint of its cloud servers for the first time."
+    ],
+    "cloze": "Switching to video calls instead of flights helped the firm cut its ____ by a fifth.",
+    "clozeAnswer": "carbon footprint",
+    "register": "neutral",
+    "commonMistake": "Learners say 'carbon footstep' or 'carbon print'. The term is 'carbon footprint', and the natural verbs are 'reduce', 'cut' and 'shrink', not 'decrease from' or 'lower down'.",
+    "tags": [
+      "environment",
+      "climate"
+    ],
+    "synonyms": [
+      "environmental impact",
+      "emissions"
+    ]
+  },
+  {
+    "id": "v-t-2-017",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "greenhouse gas",
+    "pos": "noun phrase",
+    "meaning": "A gas, such as carbon dioxide or methane, that traps heat in the earth's atmosphere and causes warming.",
+    "ipa": "/ˈɡrinˌhaʊs ˌɡæs/",
+    "collocations": [
+      "greenhouse gas emissions",
+      "reduce greenhouse gases",
+      "release greenhouse gases",
+      "a potent greenhouse gas",
+      "greenhouse gas levels"
+    ],
+    "examples": [
+      "Methane is a far more potent greenhouse gas than carbon dioxide in the short term.",
+      "Agriculture produces about a quarter of global greenhouse gas emissions."
+    ],
+    "cloze": "Cattle farming releases large amounts of methane, a powerful ____.",
+    "clozeAnswer": "greenhouse gas",
+    "register": "academic",
+    "commonMistake": "Learners write 'green house gas'. 'Greenhouse' is one word. Do not confuse the gas with 'the greenhouse effect', which is the warming process these gases cause.",
+    "tags": [
+      "environment",
+      "climate"
+    ],
+    "synonyms": [
+      "heat-trapping gas",
+      "GHG"
+    ]
+  },
+  {
+    "id": "v-t-2-018",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "global warming",
+    "pos": "noun phrase",
+    "meaning": "The slow rise in the average temperature of the earth, caused mainly by greenhouse gases from human activity.",
+    "ipa": "/ˌɡloʊbəl ˈwɔrmɪŋ/",
+    "collocations": [
+      "the effects of global warming",
+      "combat global warming",
+      "contribute to global warming",
+      "slow global warming",
+      "the causes of global warming"
+    ],
+    "examples": [
+      "Global warming is making heat waves longer and more frequent.",
+      "Many scientists prefer the term 'climate change' because global warming affects much more than temperature."
+    ],
+    "cloze": "Burning coal for electricity is one of the biggest contributors to ____.",
+    "clozeAnswer": "global warming",
+    "register": "neutral",
+    "commonMistake": "Learners add 'the': 'The global warming is a big problem.' In general statements use no article: 'Global warming is a big problem.'",
+    "tags": [
+      "environment",
+      "climate"
+    ],
+    "synonyms": [
+      "climate change",
+      "rising temperatures"
+    ],
+    "opposites": [
+      "global cooling"
+    ]
+  },
+  {
+    "id": "v-t-2-019",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "carbon neutral",
+    "pos": "adjective phrase",
+    "meaning": "Producing no overall carbon dioxide, because any emissions are balanced by removing or saving the same amount.",
+    "ipa": "/ˌkɑrbən ˈnutrəl/",
+    "collocations": [
+      "become carbon neutral",
+      "certified carbon neutral",
+      "a carbon-neutral company",
+      "go carbon neutral",
+      "carbon-neutral operations"
+    ],
+    "examples": [
+      "The tech firm has pledged to become carbon neutral by 2035.",
+      "Planting a few trees rarely makes a business truly carbon neutral."
+    ],
+    "cloze": "The conference organizers claimed the event was ____ because they bought carbon offsets.",
+    "clozeAnswer": "carbon neutral",
+    "register": "business",
+    "commonMistake": "Learners use 'carbon neutral' to mean 'zero emissions'. A carbon-neutral company may still pollute but balances it with offsets. Use a hyphen before a noun ('a carbon-neutral building') and no hyphen after a verb ('the building is carbon neutral').",
+    "tags": [
+      "environment",
+      "business"
+    ],
+    "synonyms": [
+      "net zero",
+      "climate neutral"
+    ],
+    "opposites": [
+      "carbon-intensive"
+    ]
+  },
+  {
+    "id": "v-t-2-020",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "waste management",
+    "pos": "noun phrase",
+    "meaning": "The collection, transport, recycling and disposal of garbage and other waste.",
+    "ipa": "/ˈweɪst ˌmænɪdʒmənt/",
+    "collocations": [
+      "a waste management system",
+      "effective waste management",
+      "improve waste management",
+      "waste management policy",
+      "the waste management industry"
+    ],
+    "examples": [
+      "Poor waste management means much of the city's plastic ends up in the sea.",
+      "The resort invested in a waste management system that turns food scraps into compost."
+    ],
+    "cloze": "Rapid urban growth has put huge pressure on the city's ____ services.",
+    "clozeAnswer": "waste management",
+    "register": "academic",
+    "commonMistake": "Learners write 'wastes management' or 'the management of wastes'. 'Waste' is usually uncountable: 'waste management', 'household waste'.",
+    "tags": [
+      "environment",
+      "waste"
+    ],
+    "synonyms": [
+      "waste disposal",
+      "garbage collection",
+      "recycling"
+    ]
+  },
+  {
+    "id": "v-t-2-021",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "water scarcity",
+    "pos": "noun phrase",
+    "meaning": "A situation where there is not enough clean water to meet the needs of people, farms and industry in an area.",
+    "ipa": "/ˈwɔtɚ ˌskɛrsəti/",
+    "collocations": [
+      "face water scarcity",
+      "growing water scarcity",
+      "regions affected by water scarcity",
+      "address water scarcity",
+      "severe water scarcity"
+    ],
+    "examples": [
+      "Nearly half the world's population could face water scarcity by 2050.",
+      "Water scarcity has forced farmers in the valley to switch to drip irrigation."
+    ],
+    "cloze": "Desalination plants are one response to ____ in coastal desert cities.",
+    "clozeAnswer": "water scarcity",
+    "register": "academic",
+    "commonMistake": "Learners write 'water scarceness' or 'scarce of water'. The noun is 'scarcity': 'water scarcity', 'a scarcity of water'. The adjective is 'scarce': 'water is scarce'.",
+    "tags": [
+      "environment",
+      "resources"
+    ],
+    "synonyms": [
+      "water shortage",
+      "water stress"
+    ],
+    "opposites": [
+      "water abundance"
+    ]
+  },
+  {
+    "id": "v-t-2-022",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "natural disaster",
+    "pos": "noun phrase",
+    "meaning": "A sudden event caused by nature, such as a flood, earthquake or hurricane, that causes great damage or loss of life.",
+    "ipa": "/ˌnætʃərəl dɪˈzæstɚ/",
+    "collocations": [
+      "a devastating natural disaster",
+      "be hit by a natural disaster",
+      "recover from a natural disaster",
+      "prepare for natural disasters",
+      "natural disasters such as floods"
+    ],
+    "examples": [
+      "The coastal region is still recovering from the natural disasters of the past decade.",
+      "Home insurance costs rise as natural disasters become more frequent."
+    ],
+    "cloze": "Early warning systems save thousands of lives when a ____ strikes.",
+    "clozeAnswer": "natural disaster",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a nature disaster'. Use the adjective: 'natural disaster'. Disasters caused by people, like oil spills, are 'man-made' or 'human-caused' disasters.",
+    "tags": [
+      "environment",
+      "climate"
+    ],
+    "synonyms": [
+      "catastrophe",
+      "calamity"
+    ],
+    "opposites": [
+      "man-made disaster"
+    ]
+  },
+  {
+    "id": "v-t-2-023",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "clean energy",
+    "pos": "noun phrase",
+    "meaning": "Energy, such as solar or wind power, that produces little or no pollution or greenhouse gas.",
+    "ipa": "/ˌklin ˈɛnɚdʒi/",
+    "collocations": [
+      "invest in clean energy",
+      "the transition to clean energy",
+      "clean energy sources",
+      "clean energy jobs",
+      "a shift to clean energy"
+    ],
+    "examples": [
+      "Governments are offering tax credits to speed up the transition to clean energy.",
+      "Clean energy now employs more people than coal in many states."
+    ],
+    "cloze": "The city plans to run all its public buildings on ____ by 2030.",
+    "clozeAnswer": "clean energy",
+    "register": "neutral",
+    "commonMistake": "Learners say 'cleaning energy' or 'clear energy'. The term is 'clean energy'. Note that 'clean' and 'renewable' are not identical: nuclear power is often called clean but not renewable.",
+    "tags": [
+      "environment",
+      "energy"
+    ],
+    "synonyms": [
+      "renewable energy",
+      "green energy"
+    ],
+    "opposites": [
+      "fossil fuels",
+      "dirty energy"
+    ]
+  },
+  {
+    "id": "v-t-2-024",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "circular economy",
+    "pos": "noun phrase",
+    "meaning": "An economic system that keeps materials in use for as long as possible through repair, reuse and recycling, instead of throwing them away.",
+    "ipa": "/ˌsɝkjəlɚ ɪˈkɑnəmi/",
+    "collocations": [
+      "move toward a circular economy",
+      "circular economy principles",
+      "the transition to a circular economy",
+      "a circular economy model",
+      "build a circular economy"
+    ],
+    "examples": [
+      "In a circular economy, products are designed from the start to be repaired, reused and recycled.",
+      "The furniture brand rents out office desks as part of its circular economy model."
+    ],
+    "cloze": "Supporters of the ____ argue that waste is simply a design flaw.",
+    "clozeAnswer": "circular economy",
+    "register": "academic",
+    "commonMistake": "Learners use it to mean 'a local economy' or 'money moving in circles'. It means a system that keeps materials in use instead of the 'take, make, throw away' model.",
+    "tags": [
+      "environment",
+      "economy"
+    ],
+    "synonyms": [
+      "closed-loop economy",
+      "regenerative economy"
+    ],
+    "opposites": [
+      "linear economy"
+    ]
+  },
+  {
+    "id": "v-t-2-025",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "ecological balance",
+    "pos": "noun phrase",
+    "meaning": "The stable relationship between living things and their environment, where each species is kept at a healthy level.",
+    "ipa": "/ˌikəˈlɑdʒɪkəl ˈbæləns/",
+    "collocations": [
+      "upset the ecological balance",
+      "maintain the ecological balance",
+      "restore the ecological balance",
+      "a delicate ecological balance",
+      "threaten the ecological balance"
+    ],
+    "examples": [
+      "Introducing rabbits to Australia upset the ecological balance of the whole continent.",
+      "Wolves were brought back to Yellowstone to help restore its ecological balance."
+    ],
+    "cloze": "Overfishing a single species can disturb the delicate ____ of a coral reef.",
+    "clozeAnswer": "ecological balance",
+    "register": "academic",
+    "commonMistake": "Learners write 'the balance of ecology'. The fixed term is 'ecological balance' (or 'the balance of nature'), usually with verbs like 'upset', 'disturb', 'maintain' or 'restore'.",
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "synonyms": [
+      "balance of nature",
+      "natural equilibrium"
+    ],
+    "opposites": [
+      "ecological imbalance"
+    ]
+  },
+  {
+    "id": "v-t-2-026",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "obesity",
+    "pos": "noun",
+    "meaning": "The condition of being so overweight that it is a danger to your health.",
+    "ipa": "/oʊˈbisəti/",
+    "collocations": [
+      "childhood obesity",
+      "obesity rates",
+      "tackle obesity",
+      "the obesity epidemic",
+      "be linked to obesity"
+    ],
+    "examples": [
+      "Childhood obesity rates have more than tripled since the 1970s.",
+      "Some cities have taxed sugary drinks to help fight obesity."
+    ],
+    "cloze": "Doctors link the rise in ____ to cheap processed food and long hours at a desk.",
+    "clozeAnswer": "obesity",
+    "register": "academic",
+    "commonMistake": "Learners write 'obesity people'. 'Obesity' is the condition (a noun). For people, use the adjective 'obese' or, more politely, 'people with obesity'.",
+    "tags": [
+      "health",
+      "lifestyle"
+    ],
+    "family": [
+      "obese (adjective)",
+      "obesity (noun)",
+      "overweight (adjective)"
+    ],
+    "synonyms": [
+      "excess weight",
+      "being overweight"
+    ]
+  },
+  {
+    "id": "v-t-2-027",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "epidemic",
+    "pos": "noun",
+    "meaning": "A large number of cases of a disease, or of a social problem, that spread quickly in one area or community.",
+    "ipa": "/ˌɛpəˈdɛmɪk/",
+    "collocations": [
+      "an epidemic of",
+      "a flu epidemic",
+      "the obesity epidemic",
+      "reach epidemic proportions",
+      "contain an epidemic"
+    ],
+    "examples": [
+      "Health officials moved quickly to contain a cholera epidemic after the floods.",
+      "Loneliness has been described as a silent epidemic among older adults."
+    ],
+    "cloze": "Cases of type 2 diabetes have reached ____ proportions in some cities.",
+    "clozeAnswer": "epidemic",
+    "register": "academic",
+    "commonMistake": "Learners mix up 'epidemic' and 'pandemic'. An epidemic spreads in one region or community; a pandemic spreads across many countries.",
+    "tags": [
+      "health",
+      "society"
+    ],
+    "family": [
+      "epidemic (noun)",
+      "epidemic (adjective)",
+      "epidemiology (noun)",
+      "epidemiologist (noun)",
+      "epidemiological (adjective)"
+    ],
+    "synonyms": [
+      "outbreak",
+      "plague",
+      "surge"
+    ]
+  },
+  {
+    "id": "v-t-2-028",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pandemic",
+    "pos": "noun",
+    "meaning": "A disease that spreads across many countries or the whole world at the same time.",
+    "ipa": "/pænˈdɛmɪk/",
+    "collocations": [
+      "a global pandemic",
+      "during the pandemic",
+      "pandemic preparedness",
+      "when the pandemic hit",
+      "post-pandemic recovery"
+    ],
+    "examples": [
+      "The pandemic forced millions of office workers to switch to remote work almost overnight.",
+      "Many countries have since invested heavily in pandemic preparedness."
+    ],
+    "cloze": "Since the ____, the agency has held almost every client meeting online.",
+    "clozeAnswer": "pandemic",
+    "register": "neutral",
+    "commonMistake": "Learners use 'pandemic' for a local outbreak. A pandemic crosses many countries; for one city or region, say 'outbreak' or 'epidemic'.",
+    "tags": [
+      "health",
+      "society"
+    ],
+    "family": [
+      "pandemic (noun)",
+      "pandemic (adjective)",
+      "post-pandemic (adjective)",
+      "pre-pandemic (adjective)"
+    ],
+    "synonyms": [
+      "global outbreak",
+      "worldwide epidemic"
+    ]
+  },
+  {
+    "id": "v-t-2-029",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "diagnosis",
+    "pos": "noun",
+    "meaning": "The act of finding out what illness someone has, or the doctor's decision about what it is.",
+    "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+    "collocations": [
+      "early diagnosis",
+      "receive a diagnosis",
+      "make a diagnosis",
+      "a diagnosis of cancer",
+      "an accurate diagnosis"
+    ],
+    "examples": [
+      "Early diagnosis greatly improves survival rates for most cancers.",
+      "AI tools now help radiologists reach a faster diagnosis from scans."
+    ],
+    "cloze": "After weeks of tests, she finally received a ____ of a rare thyroid condition.",
+    "clozeAnswer": "diagnosis",
+    "register": "neutral",
+    "commonMistake": "The plural is 'diagnoses', not 'diagnosises'. Doctors 'make' a diagnosis; patients 'receive' or 'are given' one.",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "family": [
+      "diagnose (verb)",
+      "diagnosis (noun)",
+      "diagnostic (adjective)",
+      "misdiagnose (verb)",
+      "misdiagnosis (noun)"
+    ],
+    "synonyms": [
+      "identification",
+      "assessment"
+    ],
+    "opposites": [
+      "misdiagnosis"
+    ]
+  },
+  {
+    "id": "v-t-2-030",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "vaccination",
+    "pos": "noun",
+    "meaning": "The act of giving someone a vaccine to protect them against a disease.",
+    "ipa": "/ˌvæksəˈneɪʃən/",
+    "collocations": [
+      "a vaccination program",
+      "vaccination rates",
+      "mandatory vaccination",
+      "routine vaccinations",
+      "vaccination against measles"
+    ],
+    "examples": [
+      "Falling vaccination rates have led to new outbreaks of measles.",
+      "The health department ran a free vaccination program in every public school."
+    ],
+    "cloze": "Some employers required proof of ____ before staff could return to the office.",
+    "clozeAnswer": "vaccination",
+    "register": "neutral",
+    "commonMistake": "Learners write 'vaccination for measles'. The usual preposition is 'against': 'vaccination against measles'. You 'get vaccinated', not 'get vaccination'.",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "family": [
+      "vaccinate (verb)",
+      "vaccination (noun)",
+      "vaccine (noun)",
+      "vaccinated (adjective)",
+      "unvaccinated (adjective)"
+    ],
+    "synonyms": [
+      "immunization",
+      "inoculation",
+      "shot"
+    ]
+  },
+  {
+    "id": "v-t-2-031",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "nutrition",
+    "pos": "noun",
+    "meaning": "The food that you eat and the way it affects your health and growth, or the study of this.",
+    "ipa": "/nuˈtrɪʃən/",
+    "collocations": [
+      "good nutrition",
+      "poor nutrition",
+      "nutrition labels",
+      "child nutrition",
+      "nutrition and exercise"
+    ],
+    "examples": [
+      "Poor nutrition in early childhood can affect brain development.",
+      "Clear nutrition labels help shoppers compare sugar and salt levels."
+    ],
+    "cloze": "The school hired an expert to improve ____ in its cafeteria meals.",
+    "clozeAnswer": "nutrition",
+    "register": "neutral",
+    "commonMistake": "Learners write 'this fruit has many nutritions'. 'Nutrition' is uncountable. For the useful substances in food, say 'nutrients': 'this fruit is rich in nutrients'.",
+    "tags": [
+      "health",
+      "food"
+    ],
+    "family": [
+      "nutrition (noun)",
+      "nutritional (adjective)",
+      "nutritious (adjective)",
+      "nutritionist (noun)",
+      "nutrient (noun)",
+      "malnutrition (noun)"
+    ],
+    "synonyms": [
+      "diet",
+      "nourishment"
+    ],
+    "opposites": [
+      "malnutrition"
+    ]
+  },
+  {
+    "id": "v-t-2-032",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "hygiene",
+    "pos": "noun",
+    "meaning": "The practice of keeping yourself and your surroundings clean to prevent disease.",
+    "ipa": "/ˈhaɪdʒin/",
+    "collocations": [
+      "personal hygiene",
+      "poor hygiene",
+      "hand hygiene",
+      "hygiene standards",
+      "food hygiene"
+    ],
+    "examples": [
+      "Better hand hygiene can sharply cut infections in hospitals.",
+      "The restaurant was closed after inspectors found poor hygiene standards in the kitchen."
+    ],
+    "cloze": "Teachers taught the children simple ____ habits, like washing their hands before lunch.",
+    "clozeAnswer": "hygiene",
+    "register": "neutral",
+    "commonMistake": "Learners spell it 'hygene' and write 'a good hygiene'. Spell it h-y-g-i-e-n-e; it is uncountable. The adjective is 'hygienic', not 'hygienical'.",
+    "tags": [
+      "health",
+      "daily life"
+    ],
+    "family": [
+      "hygiene (noun)",
+      "hygienic (adjective)",
+      "unhygienic (adjective)",
+      "hygienist (noun)",
+      "hygienically (adverb)"
+    ],
+    "synonyms": [
+      "cleanliness",
+      "sanitation"
+    ],
+    "opposites": [
+      "dirtiness",
+      "uncleanliness"
+    ]
+  },
+  {
+    "id": "v-t-2-033",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "immunity",
+    "pos": "noun",
+    "meaning": "The body's ability to fight a disease so that you do not catch it or get very sick.",
+    "ipa": "/ɪˈmjunəti/",
+    "collocations": [
+      "build immunity",
+      "natural immunity",
+      "immunity to a disease",
+      "weakened immunity",
+      "long-lasting immunity"
+    ],
+    "examples": [
+      "Children build immunity to many common viruses in their first years at school.",
+      "Researchers are studying how long immunity lasts after an infection."
+    ],
+    "cloze": "Good sleep and a healthy diet help support your ____ during the winter months.",
+    "clozeAnswer": "immunity",
+    "register": "academic",
+    "commonMistake": "Learners write 'immunity of the flu'. Use 'immunity to' or 'immunity against' a disease. In law, 'immunity from' means protection from prosecution.",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "family": [
+      "immune (adjective)",
+      "immunity (noun)",
+      "immunize (verb)",
+      "immunization (noun)",
+      "immunology (noun)"
+    ],
+    "synonyms": [
+      "resistance",
+      "protection"
+    ],
+    "opposites": [
+      "susceptibility",
+      "vulnerability"
+    ]
+  },
+  {
+    "id": "v-t-2-034",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "longevity",
+    "pos": "noun",
+    "meaning": "Long life, or the fact of lasting for a long time.",
+    "ipa": "/lɑnˈdʒɛvəti/",
+    "collocations": [
+      "increase longevity",
+      "the secret of longevity",
+      "longevity research",
+      "be linked to longevity",
+      "the longevity of"
+    ],
+    "examples": [
+      "Researchers have studied the diets of villages known for the longevity of their residents.",
+      "Regular exercise is one of the strongest predictors of longevity."
+    ],
+    "cloze": "Strong friendships seem to matter as much for ____ as not smoking.",
+    "clozeAnswer": "longevity",
+    "register": "academic",
+    "commonMistake": "Learners use 'longevity' for any long period: 'the longevity of the meeting'. It means long life or long existence, as in 'human longevity' or 'the longevity of a brand'. For time, say 'length'.",
+    "tags": [
+      "health",
+      "lifestyle"
+    ],
+    "family": [
+      "longevity (noun)",
+      "long-lived (adjective)",
+      "long-lasting (adjective)"
+    ],
+    "synonyms": [
+      "long life",
+      "lifespan",
+      "durability"
+    ],
+    "opposites": [
+      "short life"
+    ]
+  },
+  {
+    "id": "v-t-2-035",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "well-being",
+    "pos": "noun",
+    "meaning": "The state of being healthy, comfortable and happy.",
+    "ipa": "/ˌwɛlˈbiɪŋ/",
+    "collocations": [
+      "mental well-being",
+      "employee well-being",
+      "physical and emotional well-being",
+      "improve well-being",
+      "a sense of well-being"
+    ],
+    "examples": [
+      "The company offers flexible hours to support employee well-being.",
+      "Time spent in green spaces is linked to a greater sense of well-being."
+    ],
+    "cloze": "Long commutes and constant overtime can harm workers' mental ____.",
+    "clozeAnswer": "well-being",
+    "register": "neutral",
+    "commonMistake": "Learners write 'I feel well-being'. It is a noun: say 'I feel well' or 'it improves my well-being'. American English usually keeps the hyphen.",
+    "tags": [
+      "health",
+      "work"
+    ],
+    "family": [
+      "well (adjective)",
+      "well-being (noun)",
+      "wellness (noun)"
+    ],
+    "synonyms": [
+      "welfare",
+      "wellness",
+      "health",
+      "happiness"
+    ],
+    "opposites": [
+      "ill health",
+      "distress"
+    ]
+  },
+  {
+    "id": "v-t-2-036",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "malnutrition",
+    "pos": "noun",
+    "meaning": "Poor health caused by not eating enough food or not eating the right kinds of food.",
+    "ipa": "/ˌmælnuˈtrɪʃən/",
+    "collocations": [
+      "suffer from malnutrition",
+      "severe malnutrition",
+      "child malnutrition",
+      "malnutrition rates",
+      "die of malnutrition"
+    ],
+    "examples": [
+      "Drought and conflict have left thousands of children suffering from severe malnutrition.",
+      "Malnutrition can affect people who eat plenty of calories but too few vitamins."
+    ],
+    "cloze": "Aid workers set up feeding centers to treat ____ in the refugee camps.",
+    "clozeAnswer": "malnutrition",
+    "register": "academic",
+    "commonMistake": "Learners write 'a malnutrition' or 'bad nutrition' in formal essays. Use the single word 'malnutrition'; it is uncountable.",
+    "tags": [
+      "health",
+      "poverty"
+    ],
+    "family": [
+      "nutrition (noun)",
+      "malnutrition (noun)",
+      "malnourished (adjective)",
+      "undernourished (adjective)"
+    ],
+    "synonyms": [
+      "undernourishment",
+      "starvation",
+      "hunger"
+    ],
+    "opposites": [
+      "good nutrition"
+    ]
+  },
+  {
+    "id": "v-t-2-037",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "rehabilitation",
+    "pos": "noun",
+    "meaning": "The process of helping someone return to a healthy or normal life after an illness, injury, addiction or time in prison.",
+    "ipa": "/ˌrihəˌbɪləˈteɪʃən/",
+    "collocations": [
+      "drug rehabilitation",
+      "a rehabilitation center",
+      "physical rehabilitation",
+      "a rehabilitation program",
+      "the rehabilitation of offenders"
+    ],
+    "examples": [
+      "After the knee operation, he spent three months in physical rehabilitation.",
+      "Some experts argue that prisons should focus more on rehabilitation than punishment."
+    ],
+    "cloze": "The clinic offers a twelve-week ____ program for patients recovering from strokes.",
+    "clozeAnswer": "rehabilitation",
+    "register": "formal",
+    "commonMistake": "Americans often shorten it to 'rehab' in speech. Do not use 'rehab' in an IELTS essay; write 'rehabilitation'. It is used for offenders as well as patients.",
+    "tags": [
+      "health",
+      "society"
+    ],
+    "family": [
+      "rehabilitate (verb)",
+      "rehabilitation (noun)",
+      "rehab (noun, informal)",
+      "rehabilitative (adjective)"
+    ],
+    "synonyms": [
+      "recovery",
+      "therapy",
+      "reintegration"
+    ]
+  },
+  {
+    "id": "v-t-2-038",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sanitation",
+    "pos": "noun",
+    "meaning": "Systems that keep places clean and healthy, especially by providing clean water and removing sewage.",
+    "ipa": "/ˌsænəˈteɪʃən/",
+    "collocations": [
+      "poor sanitation",
+      "access to sanitation",
+      "sanitation facilities",
+      "improve sanitation",
+      "basic sanitation"
+    ],
+    "examples": [
+      "Billions of people still lack access to basic sanitation.",
+      "Better sanitation did more for public health in the 1800s than any medicine."
+    ],
+    "cloze": "Cholera spreads quickly where ____ is poor and drinking water is not treated.",
+    "clozeAnswer": "sanitation",
+    "register": "academic",
+    "commonMistake": "Learners write 'I did sanitation on my desk'. 'Sanitation' means public systems for clean water and sewage. For cleaning a surface, use 'sanitize' or 'disinfect'.",
+    "tags": [
+      "health",
+      "development"
+    ],
+    "family": [
+      "sanitation (noun)",
+      "sanitary (adjective)",
+      "sanitize (verb)",
+      "sanitizer (noun)",
+      "unsanitary (adjective)"
+    ],
+    "synonyms": [
+      "hygiene",
+      "sewage systems",
+      "public health"
+    ]
+  },
+  {
+    "id": "v-t-2-039",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "pathogen",
+    "pos": "noun",
+    "meaning": "A bacterium, virus or other tiny living thing that causes disease.",
+    "ipa": "/ˈpæθədʒən/",
+    "collocations": [
+      "a deadly pathogen",
+      "airborne pathogens",
+      "foodborne pathogens",
+      "exposure to pathogens",
+      "emerging pathogens"
+    ],
+    "examples": [
+      "Hospitals use special filters to remove airborne pathogens from the air.",
+      "Scientists monitor bats and birds for new pathogens that could jump to humans."
+    ],
+    "cloze": "Cooking chicken thoroughly kills most of the ____ that cause food poisoning.",
+    "clozeAnswer": "pathogens",
+    "register": "academic",
+    "commonMistake": "Learners use 'pathogen' for an illness: 'cancer is a pathogen'. A pathogen is the organism that causes a disease, such as a virus or bacterium, not the disease itself.",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "family": [
+      "pathogen (noun)",
+      "pathogenic (adjective)",
+      "pathology (noun)",
+      "pathologist (noun)"
+    ],
+    "synonyms": [
+      "germ",
+      "microbe",
+      "bacterium",
+      "virus"
+    ]
+  },
+  {
+    "id": "v-t-2-040",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "debilitating",
+    "pos": "adjective",
+    "meaning": "Making someone very weak or unable to live and work normally.",
+    "ipa": "/dɪˈbɪləˌteɪtɪŋ/",
+    "collocations": [
+      "a debilitating illness",
+      "debilitating pain",
+      "debilitating effects",
+      "a debilitating condition",
+      "debilitating side effects"
+    ],
+    "examples": [
+      "Chronic migraines can be debilitating and force people to miss weeks of work.",
+      "The drug works, but some patients stop taking it because of its debilitating side effects."
+    ],
+    "cloze": "Long COVID left some patients with ____ fatigue for many months.",
+    "clozeAnswer": "debilitating",
+    "register": "formal",
+    "commonMistake": "Learners write 'he is debilitating' about a sick person. The illness is 'debilitating' (it weakens); the person is 'debilitated' (weakened).",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "family": [
+      "debilitate (verb)",
+      "debilitating (adjective)",
+      "debilitated (adjective)",
+      "debility (noun)"
+    ],
+    "synonyms": [
+      "crippling",
+      "disabling",
+      "weakening"
+    ],
+    "opposites": [
+      "mild",
+      "invigorating"
+    ]
+  },
+  {
+    "id": "v-t-2-041",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "side effects",
+    "pos": "noun phrase",
+    "meaning": "Extra, usually unwanted, effects of a medicine or treatment, or of an action or decision.",
+    "ipa": "/ˈsaɪd ɪˌfɛkts/",
+    "collocations": [
+      "serious side effects",
+      "have side effects",
+      "common side effects",
+      "cause side effects",
+      "unwanted side effects"
+    ],
+    "examples": [
+      "The most common side effects of the vaccine are a sore arm and a mild fever.",
+      "Cheap fast fashion has environmental side effects that shoppers rarely see."
+    ],
+    "cloze": "Patients must be told about the possible ____ before they start the new drug.",
+    "clozeAnswer": "side effects",
+    "register": "neutral",
+    "commonMistake": "Learners write 'side affects'. The noun is 'effect': 'side effects'. 'Affect' is usually the verb.",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "synonyms": [
+      "adverse effects",
+      "adverse reactions",
+      "complications"
+    ]
+  },
+  {
+    "id": "v-t-2-042",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "health insurance",
+    "pos": "noun phrase",
+    "meaning": "An arrangement where you pay a company regularly and it pays some or all of your medical costs.",
+    "ipa": "/ˈhɛlθ ɪnˌʃʊrəns/",
+    "collocations": [
+      "private health insurance",
+      "health insurance coverage",
+      "health insurance premiums",
+      "be covered by health insurance",
+      "employer-sponsored health insurance"
+    ],
+    "examples": [
+      "Most Americans under 65 get health insurance through their employer.",
+      "Freelancers usually have to buy private health insurance for themselves."
+    ],
+    "cloze": "The job offer included a good salary but no ____, so she turned it down.",
+    "clozeAnswer": "health insurance",
+    "register": "neutral",
+    "commonMistake": "Learners say 'health assurance' or 'insurance of health'. The term is 'health insurance', and you 'have' it or 'are covered by' it.",
+    "tags": [
+      "health",
+      "money"
+    ],
+    "synonyms": [
+      "medical insurance",
+      "health coverage",
+      "health plan"
+    ]
+  },
+  {
+    "id": "v-t-2-043",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "processed food",
+    "pos": "noun phrase",
+    "meaning": "Food that has been changed in a factory, often with added salt, sugar, fat or chemicals, so that it lasts longer or is easier to eat.",
+    "ipa": "/ˌprɑsɛst ˈfud/",
+    "collocations": [
+      "highly processed food",
+      "eat processed food",
+      "cut down on processed food",
+      "ultra-processed food",
+      "processed food and sugary drinks"
+    ],
+    "examples": [
+      "Diets high in processed food are linked to obesity and heart disease.",
+      "Busy professionals often rely on processed food when they work late."
+    ],
+    "cloze": "The new guidelines advise families to limit ____ and cook more meals from scratch.",
+    "clozeAnswer": "processed food",
+    "register": "neutral",
+    "commonMistake": "Learners write 'process food'. Use the past participle as an adjective: 'processed food'. 'Processed foods' (plural) is used when you mean different types.",
+    "tags": [
+      "health",
+      "food"
+    ],
+    "synonyms": [
+      "convenience food",
+      "packaged food",
+      "junk food"
+    ],
+    "opposites": [
+      "whole foods",
+      "fresh food"
+    ]
+  },
+  {
+    "id": "v-t-2-044",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "underlying condition",
+    "pos": "noun phrase",
+    "meaning": "A health problem that a person already has, which can make another illness more serious.",
+    "ipa": "/ˌʌndɚˌlaɪɪŋ kənˈdɪʃən/",
+    "collocations": [
+      "people with underlying conditions",
+      "a serious underlying condition",
+      "an underlying health condition",
+      "treat the underlying condition",
+      "underlying conditions such as diabetes"
+    ],
+    "examples": [
+      "Patients with underlying conditions such as diabetes face a higher risk from the virus.",
+      "The doctor ordered more tests to rule out an underlying condition."
+    ],
+    "cloze": "Her constant tiredness turned out to be caused by an ____ that had gone undiagnosed for years.",
+    "clozeAnswer": "underlying condition",
+    "register": "formal",
+    "commonMistake": "Learners say 'under condition' or 'basic condition'. The term is 'underlying condition': an existing health problem that can make another illness worse.",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "synonyms": [
+      "pre-existing condition",
+      "chronic illness",
+      "comorbidity"
+    ]
+  },
+  {
+    "id": "v-t-2-045",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "primary care",
+    "pos": "noun phrase",
+    "meaning": "The basic health care that people get first, usually from a family doctor or local clinic, before seeing a specialist.",
+    "ipa": "/ˌpraɪˌmɛri ˈkɛr/",
+    "collocations": [
+      "a primary care doctor",
+      "a primary care physician",
+      "access to primary care",
+      "primary care services",
+      "invest in primary care"
+    ],
+    "examples": [
+      "Strong primary care reduces the number of people who end up in emergency rooms.",
+      "Rural areas often have a shortage of primary care physicians."
+    ],
+    "cloze": "Most everyday health problems can be handled in ____ without seeing a specialist.",
+    "clozeAnswer": "primary care",
+    "register": "neutral",
+    "commonMistake": "Learners say 'first care' or 'basic hospital'. 'Primary care' is the first point of contact, such as a family doctor. Do not confuse it with 'primary school'.",
+    "tags": [
+      "health",
+      "public services"
+    ],
+    "synonyms": [
+      "general practice",
+      "family medicine"
+    ],
+    "opposites": [
+      "specialist care",
+      "secondary care"
+    ]
+  },
+  {
+    "id": "v-t-2-046",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "infectious disease",
+    "pos": "noun phrase",
+    "meaning": "An illness caused by bacteria or a virus that can pass from one person or animal to another.",
+    "ipa": "/ɪnˌfɛkʃəs dɪˈziz/",
+    "collocations": [
+      "the spread of infectious diseases",
+      "infectious disease control",
+      "a highly infectious disease",
+      "prevent infectious diseases",
+      "an infectious disease specialist"
+    ],
+    "examples": [
+      "Vaccines have nearly wiped out several infectious diseases that once killed millions.",
+      "Crowded cities make it easier for infectious diseases to spread."
+    ],
+    "cloze": "Measles is a highly ____ that spreads through the air.",
+    "clozeAnswer": "infectious disease",
+    "register": "academic",
+    "commonMistake": "Learners say 'infection disease' or 'infected disease'. The adjective is 'infectious': 'infectious disease'. 'Infected' describes a person or wound that already has the infection.",
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "synonyms": [
+      "communicable disease",
+      "contagious disease"
+    ],
+    "opposites": [
+      "non-communicable disease"
+    ]
+  },
+  {
+    "id": "v-t-2-047",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "eating disorder",
+    "pos": "noun phrase",
+    "meaning": "A mental health condition in which a person has a very unhealthy relationship with food, such as eating far too little or too much.",
+    "ipa": "/ˈitɪŋ dɪsˌɔrdɚ/",
+    "collocations": [
+      "suffer from an eating disorder",
+      "develop an eating disorder",
+      "treatment for eating disorders",
+      "an eating disorder clinic",
+      "eating disorders among teenagers"
+    ],
+    "examples": [
+      "Social media pressure has been linked to a rise in eating disorders among teenagers.",
+      "Early treatment gives people with an eating disorder a much better chance of recovery."
+    ],
+    "cloze": "The school counselor was trained to spot the early signs of an ____.",
+    "clozeAnswer": "eating disorder",
+    "register": "neutral",
+    "commonMistake": "Learners say 'eating disease' or 'eat disorder'. The term is 'eating disorder', and people 'have', 'suffer from' or 'develop' one.",
+    "tags": [
+      "health",
+      "mental health"
+    ],
+    "synonyms": [
+      "disordered eating"
+    ]
+  },
+  {
+    "id": "v-t-2-048",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "medical breakthrough",
+    "pos": "noun phrase",
+    "meaning": "An important new discovery or development in medicine that improves how a disease is treated or understood.",
+    "ipa": "/ˌmɛdɪkəl ˈbreɪkˌθru/",
+    "collocations": [
+      "a major medical breakthrough",
+      "be hailed as a medical breakthrough",
+      "lead to a medical breakthrough",
+      "the latest medical breakthroughs",
+      "a potential medical breakthrough"
+    ],
+    "examples": [
+      "The discovery of insulin was one of the great medical breakthroughs of the twentieth century.",
+      "Journalists should be careful not to report every small study as a medical breakthrough."
+    ],
+    "cloze": "Gene therapy for inherited blindness was hailed as a ____ when the first trial succeeded.",
+    "clozeAnswer": "medical breakthrough",
+    "register": "neutral",
+    "commonMistake": "Learners write 'medical break through' or 'medical breakout'. 'Breakthrough' is one word. Use the phrase carefully: one small study is rarely a real breakthrough.",
+    "tags": [
+      "health",
+      "science"
+    ],
+    "synonyms": [
+      "medical advance",
+      "scientific breakthrough"
+    ],
+    "opposites": [
+      "setback"
+    ]
+  },
+  {
+    "id": "v-t-2-049",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "preventable disease",
+    "pos": "noun phrase",
+    "meaning": "An illness that could be stopped from happening, for example with vaccines, clean water or a healthier lifestyle.",
+    "ipa": "/prɪˌvɛntəbəl dɪˈziz/",
+    "collocations": [
+      "deaths from preventable diseases",
+      "vaccine-preventable diseases",
+      "a largely preventable disease",
+      "tackle preventable diseases",
+      "the burden of preventable disease"
+    ],
+    "examples": [
+      "Millions of children still die each year from preventable diseases such as malaria and measles.",
+      "Type 2 diabetes is largely a preventable disease linked to diet and exercise."
+    ],
+    "cloze": "Cheap bed nets have cut deaths from malaria, a ____ that still kills hundreds of thousands every year.",
+    "clozeAnswer": "preventable disease",
+    "register": "academic",
+    "commonMistake": "Learners write 'preventive disease'. 'Preventive' describes the action that stops a disease (preventive care); 'preventable' describes the disease that can be stopped.",
+    "tags": [
+      "health",
+      "development"
+    ],
+    "synonyms": [
+      "avoidable illness"
+    ],
+    "opposites": [
+      "incurable disease"
+    ]
+  },
+  {
+    "id": "v-t-2-050",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "mortality rate",
+    "pos": "noun phrase",
+    "meaning": "The number of deaths in a particular group or from a particular cause during a certain period.",
+    "ipa": "/mɔrˈtæləti ˌreɪt/",
+    "collocations": [
+      "the infant mortality rate",
+      "a high mortality rate",
+      "reduce the mortality rate",
+      "the mortality rate from",
+      "mortality rates fell"
+    ],
+    "examples": [
+      "The infant mortality rate fell sharply once clean water reached rural villages.",
+      "The mortality rate from heart disease has dropped thanks to better drugs and less smoking."
+    ],
+    "cloze": "Improved hospital hygiene helped cut the ____ after surgery by almost half.",
+    "clozeAnswer": "mortality rate",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'mortality' (death) with 'morality' (right and wrong). Say 'the mortality rate from a disease' or 'among a group'.",
+    "tags": [
+      "health",
+      "statistics"
+    ],
+    "synonyms": [
+      "death rate",
+      "fatality rate"
+    ],
+    "opposites": [
+      "survival rate"
+    ]
+  },
+  {
+    "id": "v-t-2-051",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "findings",
+    "pos": "noun (usually plural)",
+    "meaning": "The information or results that come out of a study, investigation or piece of research.",
+    "ipa": "/ˈfaɪndɪŋz/",
+    "collocations": [
+      "research findings",
+      "publish your findings",
+      "the findings suggest",
+      "key findings",
+      "present your findings"
+    ],
+    "examples": [
+      "The findings suggest that short daily walks can lower blood pressure.",
+      "The team will present its findings at a conference in Boston next month."
+    ],
+    "cloze": "Before the redesign, the UX team shared its ____ from twenty user interviews.",
+    "clozeAnswer": "findings",
+    "register": "academic",
+    "commonMistake": "Learners write 'the findings shows' or 'the finds of the study'. 'Findings' is plural, so the verb is plural: 'the findings show'.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "find (verb)",
+      "finding (noun)",
+      "findings (plural noun)",
+      "finder (noun)"
+    ],
+    "synonyms": [
+      "results",
+      "conclusions",
+      "discoveries"
+    ]
+  },
+  {
+    "id": "v-t-2-052",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "funding",
+    "pos": "noun",
+    "meaning": "Money that a government, organization or investor gives for a particular purpose, such as research.",
+    "ipa": "/ˈfʌndɪŋ/",
+    "collocations": [
+      "research funding",
+      "secure funding",
+      "government funding",
+      "cut funding",
+      "apply for funding"
+    ],
+    "examples": [
+      "The lab lost its government funding after the budget cuts.",
+      "The startup finally secured funding for its next stage of research."
+    ],
+    "cloze": "Many promising projects are abandoned because scientists cannot get enough ____.",
+    "clozeAnswer": "funding",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a funding' or 'fundings'. 'Funding' is uncountable. You 'secure' or 'receive' funding 'for' a project, not 'take a funding'.",
+    "tags": [
+      "science",
+      "money"
+    ],
+    "family": [
+      "fund (noun)",
+      "fund (verb)",
+      "funding (noun)",
+      "funder (noun)",
+      "underfunded (adjective)"
+    ],
+    "synonyms": [
+      "financing",
+      "financial support",
+      "grants",
+      "investment"
+    ]
+  },
+  {
+    "id": "v-t-2-053",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "observation",
+    "pos": "noun",
+    "meaning": "The act of watching something carefully to learn about it, or a comment based on something you noticed.",
+    "ipa": "/ˌɑbzɚˈveɪʃən/",
+    "collocations": [
+      "careful observation",
+      "direct observation",
+      "be based on observation",
+      "make an observation",
+      "under observation"
+    ],
+    "examples": [
+      "Darwin's theory grew out of years of careful observation.",
+      "The patient was kept under observation overnight."
+    ],
+    "cloze": "The study was based on direct ____ of children in the classroom, not on surveys.",
+    "clozeAnswer": "observation",
+    "register": "academic",
+    "commonMistake": "Learners use 'observation' to mean a complaint, as in 'the client had some observations about the invoice'. In English it means careful watching, or a comment on what you noticed; for problems, say 'concerns' or 'comments'.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "observe (verb)",
+      "observation (noun)",
+      "observer (noun)",
+      "observant (adjective)",
+      "observable (adjective)",
+      "observational (adjective)"
+    ],
+    "synonyms": [
+      "monitoring",
+      "examination",
+      "remark"
+    ]
+  },
+  {
+    "id": "v-t-2-054",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "simulation",
+    "pos": "noun",
+    "meaning": "A model of a real situation, often made on a computer, used to study or practice something without real risk.",
+    "ipa": "/ˌsɪmjəˈleɪʃən/",
+    "collocations": [
+      "a computer simulation",
+      "run a simulation",
+      "a flight simulation",
+      "a simulation of",
+      "simulation software"
+    ],
+    "examples": [
+      "Climate scientists run simulations to predict how sea levels might change.",
+      "Pilots spend hundreds of hours in flight simulations before they carry passengers."
+    ],
+    "cloze": "The engineers ran a computer ____ to test the bridge under hurricane-force winds.",
+    "clozeAnswer": "simulation",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'simulate' (copy a real situation) with 'stimulate' (encourage or excite). Also, you 'run' or 'carry out' a simulation; 'do a simulation' sounds informal in writing.",
+    "tags": [
+      "science",
+      "technology"
+    ],
+    "family": [
+      "simulate (verb)",
+      "simulation (noun)",
+      "simulator (noun)",
+      "simulated (adjective)"
+    ],
+    "synonyms": [
+      "model",
+      "modeling",
+      "imitation"
+    ]
+  },
+  {
+    "id": "v-t-2-055",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "genetics",
+    "pos": "noun",
+    "meaning": "The study of genes and of how features are passed from parents to children; also the genes a person has.",
+    "ipa": "/dʒəˈnɛtɪks/",
+    "collocations": [
+      "advances in genetics",
+      "human genetics",
+      "modern genetics",
+      "genetics and environment",
+      "genetics plays a role"
+    ],
+    "examples": [
+      "Advances in genetics have made it cheap to test for some inherited diseases.",
+      "Height is largely determined by genetics, but diet also plays a role."
+    ],
+    "cloze": "Experts still debate how much intelligence depends on ____ and how much on upbringing.",
+    "clozeAnswer": "genetics",
+    "register": "academic",
+    "commonMistake": "Learners write 'genetics are a new science'. When it means the science, 'genetics' takes a singular verb: 'Genetics is a fast-growing field.' The adjective is 'genetic', not 'genetical'.",
+    "tags": [
+      "science",
+      "health"
+    ],
+    "family": [
+      "gene (noun)",
+      "genetic (adjective)",
+      "genetically (adverb)",
+      "genetics (noun)",
+      "geneticist (noun)"
+    ],
+    "synonyms": [
+      "heredity",
+      "inheritance"
+    ]
+  },
+  {
+    "id": "v-t-2-056",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "variable",
+    "pos": "noun",
+    "meaning": "A factor in a study or situation that can change and may affect the result.",
+    "ipa": "/ˈvɛriəbəl/",
+    "collocations": [
+      "a key variable",
+      "control for variables",
+      "an independent variable",
+      "a dependent variable",
+      "the variables involved"
+    ],
+    "examples": [
+      "The study controlled for variables such as age, income and education.",
+      "Weather is a variable that farmers can never fully plan for."
+    ],
+    "cloze": "Sleep quality was the only ____ that clearly predicted the students' exam results.",
+    "clozeAnswer": "variable",
+    "register": "academic",
+    "commonMistake": "Learners use 'variant' when they mean a factor in a study. A 'variable' is a factor that changes; a 'variant' is a different version of something, such as a virus variant.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "vary (verb)",
+      "variable (noun)",
+      "variable (adjective)",
+      "variation (noun)",
+      "variability (noun)",
+      "invariably (adverb)"
+    ],
+    "synonyms": [
+      "factor",
+      "element",
+      "parameter"
+    ],
+    "opposites": [
+      "constant"
+    ]
+  },
+  {
+    "id": "v-t-2-057",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "quantitative",
+    "pos": "adjective",
+    "meaning": "Related to numbers and amounts that can be measured, rather than to qualities.",
+    "ipa": "/ˈkwɑntəˌteɪtɪv/",
+    "collocations": [
+      "quantitative data",
+      "quantitative research",
+      "quantitative analysis",
+      "quantitative methods",
+      "quantitative and qualitative"
+    ],
+    "examples": [
+      "The report combines quantitative data from surveys with in-depth interviews.",
+      "Many economics degrees now include a strong quantitative component."
+    ],
+    "cloze": "We need ____ evidence, like conversion rates, before we redesign the checkout page.",
+    "clozeAnswer": "quantitative",
+    "register": "academic",
+    "commonMistake": "Learners spell it 'quantitive'. The correct spelling has five syllables: QUAN-ti-ta-tive. Do not confuse it with 'qualitative', which is about qualities, not numbers.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "quantity (noun)",
+      "quantify (verb)",
+      "quantitative (adjective)",
+      "quantitatively (adverb)",
+      "quantifiable (adjective)"
+    ],
+    "synonyms": [
+      "numerical",
+      "statistical",
+      "measurable"
+    ],
+    "opposites": [
+      "qualitative"
+    ]
+  },
+  {
+    "id": "v-t-2-058",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "correlation",
+    "pos": "noun",
+    "meaning": "A connection between two things in which one changes when the other changes.",
+    "ipa": "/ˌkɔrəˈleɪʃən/",
+    "collocations": [
+      "a strong correlation",
+      "a positive correlation",
+      "a correlation between",
+      "correlation and causation",
+      "find a correlation"
+    ],
+    "examples": [
+      "The study found a strong correlation between screen time and poor sleep.",
+      "A correlation between two trends does not prove that one causes the other."
+    ],
+    "cloze": "Our data show a clear ____ between faster page loads and higher sales.",
+    "clozeAnswer": "correlation",
+    "register": "academic",
+    "commonMistake": "Learners write 'a correlation of A and B' and treat a correlation as proof. Use 'a correlation between A and B', and remember that correlation does not prove causation.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "correlate (verb)",
+      "correlation (noun)",
+      "correlated (adjective)",
+      "correlative (adjective)"
+    ],
+    "synonyms": [
+      "connection",
+      "link",
+      "relationship",
+      "association"
+    ]
+  },
+  {
+    "id": "v-t-2-059",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "inconclusive",
+    "pos": "adjective",
+    "meaning": "Not giving a clear result or answer, so that questions or doubts remain.",
+    "ipa": "/ˌɪnkənˈklusɪv/",
+    "collocations": [
+      "inconclusive results",
+      "inconclusive evidence",
+      "remain inconclusive",
+      "the findings were inconclusive",
+      "largely inconclusive"
+    ],
+    "examples": [
+      "The evidence on whether coffee protects the heart remains inconclusive.",
+      "The first round of talks with the client was inconclusive, so we scheduled a second call."
+    ],
+    "cloze": "Because the sample was so small, the results of the trial were ____.",
+    "clozeAnswer": "inconclusive",
+    "register": "academic",
+    "commonMistake": "Learners write 'unconclusive'. The word is 'inconclusive'. It means no clear answer was reached, not that the work was badly done.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "conclude (verb)",
+      "conclusion (noun)",
+      "conclusive (adjective)",
+      "inconclusive (adjective)",
+      "conclusively (adverb)"
+    ],
+    "synonyms": [
+      "unresolved",
+      "uncertain",
+      "indecisive"
+    ],
+    "opposites": [
+      "conclusive",
+      "definitive"
+    ]
+  },
+  {
+    "id": "v-t-2-060",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "objectivity",
+    "pos": "noun",
+    "meaning": "The quality of judging things by facts and evidence, without letting personal feelings or opinions affect you.",
+    "ipa": "/ˌɑbdʒɛkˈtɪvəti/",
+    "collocations": [
+      "scientific objectivity",
+      "maintain objectivity",
+      "lack objectivity",
+      "journalistic objectivity",
+      "a degree of objectivity"
+    ],
+    "examples": [
+      "Researchers use blind trials to protect the objectivity of their results.",
+      "Critics questioned the report's objectivity because an oil company paid for it."
+    ],
+    "cloze": "Peer review helps protect the ____ of published research.",
+    "clozeAnswer": "objectivity",
+    "register": "academic",
+    "commonMistake": "Learners write 'objectiveness' or confuse 'objective' (based on facts) with 'objection' (a reason against something). The noun is 'objectivity'; the adjective is 'objective'.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "objective (adjective)",
+      "objectively (adverb)",
+      "objectivity (noun)",
+      "subjective (adjective)",
+      "subjectivity (noun)"
+    ],
+    "synonyms": [
+      "impartiality",
+      "neutrality",
+      "fairness"
+    ],
+    "opposites": [
+      "subjectivity",
+      "bias",
+      "partiality"
+    ]
+  },
+  {
+    "id": "v-t-2-061",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "interdisciplinary",
+    "pos": "adjective",
+    "meaning": "Involving two or more different subjects or areas of knowledge.",
+    "ipa": "/ˌɪntɚˈdɪsəpləˌnɛri/",
+    "collocations": [
+      "an interdisciplinary approach",
+      "interdisciplinary research",
+      "an interdisciplinary team",
+      "interdisciplinary studies",
+      "highly interdisciplinary"
+    ],
+    "examples": [
+      "Climate research is highly interdisciplinary, combining physics, biology and economics.",
+      "The university set up an interdisciplinary team of engineers and doctors."
+    ],
+    "cloze": "Solving city traffic problems needs an ____ approach that includes planners, engineers and psychologists.",
+    "clozeAnswer": "interdisciplinary",
+    "register": "academic",
+    "commonMistake": "Learners write 'inter-disciplinary' or 'interdisciplinar'. American English writes it as one word ending in '-ary'.",
+    "tags": [
+      "science",
+      "education"
+    ],
+    "family": [
+      "discipline (noun)",
+      "disciplinary (adjective)",
+      "interdisciplinary (adjective)",
+      "multidisciplinary (adjective)"
+    ],
+    "synonyms": [
+      "cross-disciplinary",
+      "multidisciplinary"
+    ],
+    "opposites": [
+      "single-discipline",
+      "specialized"
+    ]
+  },
+  {
+    "id": "v-t-2-062",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "biotechnology",
+    "pos": "noun",
+    "meaning": "The use of living cells, bacteria and similar biological processes to develop new products, especially in medicine and farming.",
+    "ipa": "/ˌbaɪoʊtɛkˈnɑlədʒi/",
+    "collocations": [
+      "the biotechnology industry",
+      "advances in biotechnology",
+      "a biotechnology company",
+      "agricultural biotechnology",
+      "biotechnology research"
+    ],
+    "examples": [
+      "Advances in biotechnology have made it possible to grow crops that resist drought.",
+      "The city is trying to attract biotechnology companies with tax breaks."
+    ],
+    "cloze": "Insulin for diabetics is now produced through ____ rather than taken from animals.",
+    "clozeAnswer": "biotechnology",
+    "register": "academic",
+    "commonMistake": "Learners write 'bio technology' as two words. It is one word. 'Biotech' is a common short form in business, but write 'biotechnology' in essays.",
+    "tags": [
+      "science",
+      "technology"
+    ],
+    "family": [
+      "biotechnology (noun)",
+      "biotech (noun, informal)",
+      "biotechnological (adjective)",
+      "technology (noun)"
+    ],
+    "synonyms": [
+      "biotech",
+      "bioengineering"
+    ]
+  },
+  {
+    "id": "v-t-2-063",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "anomaly",
+    "pos": "noun",
+    "meaning": "Something that is different from what is normal or expected, especially in data or results.",
+    "ipa": "/əˈnɑməli/",
+    "collocations": [
+      "a statistical anomaly",
+      "detect anomalies",
+      "an apparent anomaly",
+      "a temporary anomaly",
+      "an anomaly in the data"
+    ],
+    "examples": [
+      "The researchers first thought the sudden spike was a statistical anomaly.",
+      "The monitoring software flags anomalies in server traffic within seconds."
+    ],
+    "cloze": "One unusually warm winter is an ____, but ten in a row is a trend.",
+    "clozeAnswer": "anomaly",
+    "register": "academic",
+    "commonMistake": "Learners put the stress on the third syllable. It is a-NOM-a-ly, /əˈnɑməli/. The adjective is 'anomalous', not 'anomalic'.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "anomaly (noun)",
+      "anomalous (adjective)",
+      "anomalously (adverb)"
+    ],
+    "synonyms": [
+      "irregularity",
+      "deviation",
+      "outlier",
+      "oddity"
+    ],
+    "opposites": [
+      "norm",
+      "pattern"
+    ]
+  },
+  {
+    "id": "v-t-2-064",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "causation",
+    "pos": "noun",
+    "meaning": "The relationship in which one event directly causes another.",
+    "ipa": "/kɔˈzeɪʃən/",
+    "collocations": [
+      "correlation and causation",
+      "prove causation",
+      "establish causation",
+      "direct causation",
+      "the question of causation"
+    ],
+    "examples": [
+      "Observational studies can show a link but rarely prove causation.",
+      "The lawyers had to establish causation between the chemical and the workers' illnesses."
+    ],
+    "cloze": "A famous rule in statistics is that correlation does not imply ____.",
+    "clozeAnswer": "causation",
+    "register": "academic",
+    "commonMistake": "Learners use 'causation' as a fancy word for 'cause': 'the causation of the delay was the client'. For one reason, use 'cause'. 'Causation' is the cause-and-effect relationship, used mostly in research and law.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "cause (noun)",
+      "cause (verb)",
+      "causation (noun)",
+      "causal (adjective)",
+      "causally (adverb)",
+      "causality (noun)"
+    ],
+    "synonyms": [
+      "causality",
+      "cause and effect"
+    ],
+    "opposites": [
+      "coincidence",
+      "mere correlation"
+    ]
+  },
+  {
+    "id": "v-t-2-065",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "reproducibility",
+    "pos": "noun",
+    "meaning": "The ability of a study or experiment to give the same results when other researchers repeat it.",
+    "ipa": "/ˌriprəˌdusəˈbɪləti/",
+    "collocations": [
+      "the reproducibility crisis",
+      "improve reproducibility",
+      "concerns about reproducibility",
+      "the reproducibility of results",
+      "ensure reproducibility"
+    ],
+    "examples": [
+      "Psychology has faced a reproducibility crisis, as many famous findings failed when other teams repeated them.",
+      "Sharing raw data and code improves the reproducibility of research."
+    ],
+    "cloze": "Journals now ask authors to share their data to improve the ____ of their findings.",
+    "clozeAnswer": "reproducibility",
+    "register": "academic",
+    "commonMistake": "Learners write 'reproductivity' or 'reproduction', which mean having babies or making copies. The research word is 'reproducibility'; the adjective is 'reproducible'.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "family": [
+      "reproduce (verb)",
+      "reproducible (adjective)",
+      "reproducibility (noun)",
+      "irreproducible (adjective)"
+    ],
+    "synonyms": [
+      "replicability",
+      "repeatability"
+    ],
+    "opposites": [
+      "irreproducibility"
+    ]
+  },
+  {
+    "id": "v-t-2-066",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "scientific method",
+    "pos": "noun phrase",
+    "meaning": "The process scientists use to find knowledge: observing, making a hypothesis, testing it and checking the results.",
+    "ipa": "/ˌsaɪənˈtɪfɪk ˈmɛθəd/",
+    "collocations": [
+      "follow the scientific method",
+      "the principles of the scientific method",
+      "apply the scientific method",
+      "the basis of the scientific method",
+      "teach the scientific method"
+    ],
+    "examples": [
+      "The scientific method requires that other researchers can test and repeat the results.",
+      "Good product teams apply the scientific method by testing one change at a time."
+    ],
+    "cloze": "Students learn the steps of the ____ by designing their own small experiments.",
+    "clozeAnswer": "scientific method",
+    "register": "academic",
+    "commonMistake": "Learners say 'a scientific method' when they mean the general process. Use 'the': 'the scientific method'.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "synonyms": [
+      "empirical method",
+      "experimental approach"
+    ]
+  },
+  {
+    "id": "v-t-2-067",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "animal testing",
+    "pos": "noun phrase",
+    "meaning": "The use of animals in experiments to check whether medicines, chemicals or products are safe.",
+    "ipa": "/ˈænəməl ˌtɛstɪŋ/",
+    "collocations": [
+      "ban animal testing",
+      "the ethics of animal testing",
+      "alternatives to animal testing",
+      "oppose animal testing",
+      "end animal testing"
+    ],
+    "examples": [
+      "The European Union banned animal testing for cosmetics in 2013.",
+      "Supporters argue that animal testing is still necessary for some medical research."
+    ],
+    "cloze": "The brand advertises that none of its products involve ____.",
+    "clozeAnswer": "animal testing",
+    "register": "neutral",
+    "commonMistake": "Learners write 'animals testing' or say products are 'tested by animals'. The term is 'animal testing', and products are 'tested on animals'.",
+    "tags": [
+      "science",
+      "ethics"
+    ],
+    "synonyms": [
+      "animal experimentation",
+      "animal research"
+    ]
+  },
+  {
+    "id": "v-t-2-068",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "clinical trial",
+    "pos": "noun phrase",
+    "meaning": "A carefully controlled test of a new medicine or treatment on people, done to check that it is safe and works.",
+    "ipa": "/ˌklɪnɪkəl ˈtraɪəl/",
+    "collocations": [
+      "conduct a clinical trial",
+      "take part in a clinical trial",
+      "a phase three clinical trial",
+      "large-scale clinical trials",
+      "the results of a clinical trial"
+    ],
+    "examples": [
+      "The vaccine was tested on thirty thousand volunteers in a clinical trial.",
+      "Women were left out of many clinical trials until the 1990s."
+    ],
+    "cloze": "The new drug is still in the final phase of a ____ and has not been approved yet.",
+    "clozeAnswer": "clinical trial",
+    "register": "academic",
+    "commonMistake": "Learners say 'clinic trial' or 'clinical test'. The term is 'clinical trial'. Researchers 'run' or 'conduct' one; patients 'take part in' or 'enroll in' it.",
+    "tags": [
+      "science",
+      "health"
+    ],
+    "synonyms": [
+      "drug trial",
+      "medical trial"
+    ]
+  },
+  {
+    "id": "v-t-2-069",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "control group",
+    "pos": "noun phrase",
+    "meaning": "In an experiment, the group that does not receive the treatment, so that its results can be compared with the group that does.",
+    "ipa": "/kənˈtroʊl ˌɡrup/",
+    "collocations": [
+      "compared with a control group",
+      "a placebo control group",
+      "the control group received",
+      "be assigned to the control group",
+      "the treatment and control groups"
+    ],
+    "examples": [
+      "Patients in the control group received a placebo instead of the real drug.",
+      "Without a control group, it is hard to know whether the new teaching method caused the improvement."
+    ],
+    "cloze": "To measure the email campaign's real effect, we left 10 percent of customers out as a ____.",
+    "clozeAnswer": "control group",
+    "register": "academic",
+    "commonMistake": "Learners say 'controlling group' or 'controlled group'. The term is 'control group'.",
+    "tags": [
+      "science",
+      "research"
+    ],
+    "synonyms": [
+      "comparison group",
+      "baseline group"
+    ],
+    "opposites": [
+      "experimental group",
+      "treatment group"
+    ]
+  },
+  {
+    "id": "v-t-2-070",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "sample size",
+    "pos": "noun phrase",
+    "meaning": "The number of people or things included in a study or survey.",
+    "ipa": "/ˈsæmpəl ˌsaɪz/",
+    "collocations": [
+      "a small sample size",
+      "a large sample size",
+      "increase the sample size",
+      "an adequate sample size",
+      "be limited by the sample size"
+    ],
+    "examples": [
+      "With a sample size of only twenty people, the study cannot prove much.",
+      "Larger sample sizes usually give more reliable results."
+    ],
+    "cloze": "The survey's ____ was too small to draw conclusions about the whole country.",
+    "clozeAnswer": "sample size",
+    "register": "academic",
+    "commonMistake": "Learners write 'the sample number' or 'the number of the sample'. The term is 'sample size', described as 'large' or 'small', not 'many' or 'few'.",
+    "tags": [
+      "science",
+      "statistics"
+    ],
+    "synonyms": [
+      "number of participants"
+    ]
+  },
+  {
+    "id": "v-t-2-071",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "margin of error",
+    "pos": "noun phrase",
+    "meaning": "In statistics, the amount by which a result, such as a poll, may differ from the true figure.",
+    "ipa": "/ˌmɑrdʒən əv ˈɛrɚ/",
+    "collocations": [
+      "a margin of error of",
+      "within the margin of error",
+      "a small margin of error",
+      "the poll's margin of error",
+      "allow for a margin of error"
+    ],
+    "examples": [
+      "The poll has a margin of error of three percentage points.",
+      "The two candidates are tied within the margin of error."
+    ],
+    "cloze": "Because the difference falls within the ____, we can't say the new design performs better.",
+    "clozeAnswer": "margin of error",
+    "register": "academic",
+    "commonMistake": "Learners use 'margin of error' for 'room for mistakes' in daily life. The everyday phrase is 'margin for error': 'there is no margin for error'. 'Margin of error' is the statistical term.",
+    "tags": [
+      "science",
+      "statistics"
+    ],
+    "synonyms": [
+      "error margin",
+      "confidence interval"
+    ]
+  },
+  {
+    "id": "v-t-2-072",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "scientific consensus",
+    "pos": "noun phrase",
+    "meaning": "The general agreement among most scientists in a field about what the evidence shows.",
+    "ipa": "/ˌsaɪənˈtɪfɪk kənˈsɛnsəs/",
+    "collocations": [
+      "a broad scientific consensus",
+      "the scientific consensus on",
+      "an overwhelming scientific consensus",
+      "challenge the scientific consensus",
+      "a scientific consensus emerges"
+    ],
+    "examples": [
+      "There is an overwhelming scientific consensus that human activity is driving climate change.",
+      "Some politicians still reject the scientific consensus on vaccine safety."
+    ],
+    "cloze": "Over time, a ____ emerged that smoking causes lung cancer.",
+    "clozeAnswer": "scientific consensus",
+    "register": "academic",
+    "commonMistake": "Learners spell it 'concensus'. It is spelled with an 's', not a 'c': con-SEN-sus. Use 'the scientific consensus on' a topic.",
+    "tags": [
+      "science",
+      "society"
+    ],
+    "synonyms": [
+      "expert agreement",
+      "general agreement"
+    ],
+    "opposites": [
+      "scientific controversy"
+    ]
+  },
+  {
+    "id": "v-t-2-073",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "unintended consequences",
+    "pos": "noun phrase",
+    "meaning": "Results of an action or decision that the people involved did not plan or expect.",
+    "ipa": "/ˌʌnɪnˈtɛndɪd ˈkɑnsəˌkwɛnsɪz/",
+    "collocations": [
+      "have unintended consequences",
+      "lead to unintended consequences",
+      "the unintended consequences of",
+      "serious unintended consequences",
+      "the law of unintended consequences"
+    ],
+    "examples": [
+      "The new rule had the unintended consequence of pushing small farms out of business.",
+      "Engineers must think about the unintended consequences of automating jobs."
+    ],
+    "cloze": "Banning thin plastic bags had some ____, such as people buying thicker bags for their trash.",
+    "clozeAnswer": "unintended consequences",
+    "register": "formal",
+    "commonMistake": "Learners say 'unexpected results' for the effects of a policy. 'Unintended consequences' is the standard phrase for outcomes nobody planned. They are often negative, but not always.",
+    "tags": [
+      "science",
+      "society"
+    ],
+    "synonyms": [
+      "side effects",
+      "knock-on effects",
+      "ripple effects"
+    ],
+    "opposites": [
+      "intended outcomes"
+    ]
+  },
+  {
+    "id": "v-t-2-074",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "stem cell research",
+    "pos": "noun phrase",
+    "meaning": "Scientific study of special cells that can develop into many different types of cells, done to find new treatments.",
+    "ipa": "/ˈstɛm ˌsɛl rɪˈsɝtʃ/",
+    "collocations": [
+      "fund stem cell research",
+      "advances in stem cell research",
+      "the ethics of stem cell research",
+      "embryonic stem cell research",
+      "restrictions on stem cell research"
+    ],
+    "examples": [
+      "Stem cell research could one day help repair damaged hearts and spinal cords.",
+      "Debates over the ethics of stem cell research shaped science policy for years."
+    ],
+    "cloze": "Patients with spinal injuries are following progress in ____ very closely.",
+    "clozeAnswer": "stem cell research",
+    "register": "academic",
+    "commonMistake": "Learners write 'stem cells research'. When a noun describes another noun, it usually stays singular: 'stem cell research', like 'cancer research'.",
+    "tags": [
+      "science",
+      "health"
+    ],
+    "synonyms": [
+      "regenerative medicine research"
+    ]
+  },
+  {
+    "id": "v-t-2-075",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "scientific literacy",
+    "pos": "noun phrase",
+    "meaning": "Enough basic knowledge of science to understand scientific ideas and judge evidence and claims.",
+    "ipa": "/ˌsaɪənˈtɪfɪk ˈlɪtərəsi/",
+    "collocations": [
+      "improve scientific literacy",
+      "a lack of scientific literacy",
+      "promote scientific literacy",
+      "basic scientific literacy",
+      "scientific literacy among the public"
+    ],
+    "examples": [
+      "Low scientific literacy makes it easier for false health claims to spread online.",
+      "The museum aims to promote scientific literacy among young people."
+    ],
+    "cloze": "Without basic ____, voters struggle to judge claims about climate and vaccines.",
+    "clozeAnswer": "scientific literacy",
+    "register": "academic",
+    "commonMistake": "Learners think 'literacy' only means reading and writing. In phrases like 'scientific literacy', 'digital literacy' and 'financial literacy', it means basic knowledge and skills in that area.",
+    "tags": [
+      "science",
+      "education"
+    ],
+    "synonyms": [
+      "science literacy",
+      "scientific understanding"
+    ],
+    "opposites": [
+      "scientific illiteracy"
+    ]
+  },
+  {
+    "id": "v-t-2-076",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "curriculum",
+    "pos": "noun",
+    "meaning": "All the subjects and courses that are taught in a school, college or program.",
+    "ipa": "/kəˈrɪkjələm/",
+    "collocations": [
+      "the school curriculum",
+      "a national curriculum",
+      "design a curriculum",
+      "a broad curriculum",
+      "be part of the curriculum"
+    ],
+    "examples": [
+      "Coding is now part of the curriculum in many elementary schools.",
+      "Critics say the curriculum leaves too little time for art and music."
+    ],
+    "cloze": "The academy updated its ____ to include data analysis and AI tools.",
+    "clozeAnswer": "curriculum",
+    "register": "academic",
+    "commonMistake": "Learners use 'curriculum' for the plan of one course. That is the 'syllabus'; the 'curriculum' is the whole set of courses. The plural is 'curricula' (formal) or 'curriculums'.",
+    "tags": [
+      "education",
+      "school"
+    ],
+    "family": [
+      "curriculum (noun)",
+      "curricula (plural noun)",
+      "curricular (adjective)",
+      "extracurricular (adjective)"
+    ],
+    "synonyms": [
+      "program of study",
+      "course of study"
+    ]
+  },
+  {
+    "id": "v-t-2-077",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "tuition",
+    "pos": "noun",
+    "meaning": "In American English, the money that students pay for their classes at a school or college.",
+    "ipa": "/tuˈɪʃən/",
+    "collocations": [
+      "college tuition",
+      "pay tuition",
+      "rising tuition costs",
+      "free tuition",
+      "in-state tuition"
+    ],
+    "examples": [
+      "Rising tuition has pushed many students into heavy debt.",
+      "Some states now offer free tuition at community colleges."
+    ],
+    "cloze": "Her employer agreed to cover the ____ for her part-time MBA.",
+    "clozeAnswer": "tuition",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a tuition' or 'tuitions'. It is uncountable: 'tuition is $12,000 a year'. In British English it often means teaching, but in American English it usually means the cost.",
+    "tags": [
+      "education",
+      "money"
+    ],
+    "family": [
+      "tuition (noun)",
+      "tutor (noun)",
+      "tutor (verb)",
+      "tutoring (noun)"
+    ],
+    "synonyms": [
+      "tuition fees",
+      "school fees",
+      "course fees"
+    ]
+  },
+  {
+    "id": "v-t-2-078",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "compulsory",
+    "pos": "adjective",
+    "meaning": "Required by a law or rule, so that you must do it.",
+    "ipa": "/kəmˈpʌlsəri/",
+    "collocations": [
+      "compulsory education",
+      "compulsory for all",
+      "make something compulsory",
+      "compulsory subjects",
+      "compulsory military service"
+    ],
+    "examples": [
+      "School attendance is compulsory until the age of sixteen in many states.",
+      "Some argue that voting should be compulsory, as it is in Australia."
+    ],
+    "cloze": "The university made a short ethics course ____ for all engineering students.",
+    "clozeAnswer": "compulsory",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'compulsory' with 'compulsive'. 'Compulsory' means required by a rule; 'compulsive' means unable to stop doing something, as in 'a compulsive gambler'. In daily American speech, 'mandatory' and 'required' are more common.",
+    "tags": [
+      "education",
+      "law"
+    ],
+    "family": [
+      "compel (verb)",
+      "compulsion (noun)",
+      "compulsory (adjective)",
+      "compulsorily (adverb)"
+    ],
+    "synonyms": [
+      "mandatory",
+      "required",
+      "obligatory"
+    ],
+    "opposites": [
+      "optional",
+      "voluntary",
+      "elective"
+    ]
+  },
+  {
+    "id": "v-t-2-079",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "scholarship",
+    "pos": "noun",
+    "meaning": "Money given to a student to help pay for their education, usually because of good grades or financial need; also serious academic study.",
+    "ipa": "/ˈskɑlɚˌʃɪp/",
+    "collocations": [
+      "win a scholarship",
+      "a full scholarship",
+      "apply for a scholarship",
+      "on a scholarship",
+      "a scholarship to study"
+    ],
+    "examples": [
+      "She won a full scholarship to study engineering in Canada.",
+      "The foundation offers scholarships to students from low-income families."
+    ],
+    "cloze": "He could only afford the university because he was awarded a ____.",
+    "clozeAnswer": "scholarship",
+    "register": "neutral",
+    "commonMistake": "Learners say 'take a scholarship'. Students 'win', 'receive' or 'are awarded' a scholarship, and they study 'on a scholarship'.",
+    "tags": [
+      "education",
+      "money"
+    ],
+    "family": [
+      "scholar (noun)",
+      "scholarship (noun)",
+      "scholarly (adjective)",
+      "scholastic (adjective)"
+    ],
+    "synonyms": [
+      "grant",
+      "award",
+      "fellowship"
+    ]
+  },
+  {
+    "id": "v-t-2-080",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "syllabus",
+    "pos": "noun",
+    "meaning": "A list of the topics, readings and deadlines for one course.",
+    "ipa": "/ˈsɪləbəs/",
+    "collocations": [
+      "the course syllabus",
+      "on the syllabus",
+      "cover the syllabus",
+      "a detailed syllabus",
+      "the exam syllabus"
+    ],
+    "examples": [
+      "The professor posted the syllabus online a week before the first class.",
+      "Teachers complain that the exam syllabus leaves no time for open discussion."
+    ],
+    "cloze": "Check the ____ to see when each essay is due.",
+    "clozeAnswer": "syllabus",
+    "register": "academic",
+    "commonMistake": "Learners use 'syllabus' for everything a school teaches; that is the 'curriculum'. A syllabus covers one course. The plural is 'syllabi' or 'syllabuses'.",
+    "tags": [
+      "education",
+      "university"
+    ],
+    "family": [
+      "syllabus (noun)",
+      "syllabi (plural noun)",
+      "syllabuses (plural noun)"
+    ],
+    "synonyms": [
+      "course outline",
+      "course plan"
+    ]
+  },
+  {
+    "id": "v-t-2-081",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "coursework",
+    "pos": "noun",
+    "meaning": "Work such as essays and projects that students do during a course, often counted toward the final grade.",
+    "ipa": "/ˈkɔrsˌwɝk/",
+    "collocations": [
+      "complete coursework",
+      "a coursework deadline",
+      "be assessed by coursework",
+      "coursework and exams",
+      "a heavy coursework load"
+    ],
+    "examples": [
+      "Half of the final grade comes from coursework and half from the exam.",
+      "Many part-time students struggle to balance a full-time job with their coursework."
+    ],
+    "cloze": "She stayed up late to finish her ____ before the Friday deadline.",
+    "clozeAnswer": "coursework",
+    "register": "academic",
+    "commonMistake": "Learners write 'a coursework' or 'courseworks'. It is one uncountable word. For one task, say 'a piece of coursework' or 'an assignment'.",
+    "tags": [
+      "education",
+      "university"
+    ],
+    "family": [
+      "course (noun)",
+      "coursework (noun)",
+      "course load (noun)"
+    ],
+    "synonyms": [
+      "assignments",
+      "schoolwork"
+    ]
+  },
+  {
+    "id": "v-t-2-082",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "extracurricular",
+    "pos": "adjective",
+    "meaning": "Done by students outside their normal classes, such as sports, clubs and volunteering.",
+    "ipa": "/ˌɛkstrəkəˈrɪkjəlɚ/",
+    "collocations": [
+      "extracurricular activities",
+      "take part in extracurricular activities",
+      "extracurricular clubs",
+      "extracurricular programs",
+      "academic and extracurricular"
+    ],
+    "examples": [
+      "Colleges look at extracurricular activities as well as grades.",
+      "Budget cuts forced the school to drop most of its extracurricular programs."
+    ],
+    "cloze": "Debate club was her favorite ____ activity in high school.",
+    "clozeAnswer": "extracurricular",
+    "register": "academic",
+    "commonMistake": "Learners write 'extra-curriculum activities'. The adjective is one word, 'extracurricular'. In speech, Americans also use 'extracurriculars' as a plural noun.",
+    "tags": [
+      "education",
+      "school"
+    ],
+    "family": [
+      "curriculum (noun)",
+      "curricular (adjective)",
+      "extracurricular (adjective)",
+      "extracurriculars (plural noun, informal)"
+    ],
+    "synonyms": [
+      "after-school",
+      "out-of-class"
+    ]
+  },
+  {
+    "id": "v-t-2-083",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "enrollment",
+    "pos": "noun",
+    "meaning": "The act of officially joining a school, course or program, or the number of people who have joined.",
+    "ipa": "/ɪnˈroʊlmənt/",
+    "collocations": [
+      "student enrollment",
+      "enrollment rates",
+      "open enrollment",
+      "a drop in enrollment",
+      "school enrollment"
+    ],
+    "examples": [
+      "College enrollment fell during the pandemic but has since recovered.",
+      "The online course limits enrollment to two hundred learners."
+    ],
+    "cloze": "Free school meals helped raise ____ in rural primary schools.",
+    "clozeAnswer": "enrollment",
+    "register": "formal",
+    "commonMistake": "American English spells it 'enrollment' (double l); British English uses 'enrolment'. Students 'enroll in' a course, not 'enroll to' it.",
+    "tags": [
+      "education",
+      "statistics"
+    ],
+    "family": [
+      "enroll (verb)",
+      "enrollment (noun)",
+      "enrollee (noun)"
+    ],
+    "synonyms": [
+      "registration",
+      "admission",
+      "sign-up"
+    ],
+    "opposites": [
+      "withdrawal"
+    ]
+  },
+  {
+    "id": "v-t-2-084",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "plagiarism",
+    "pos": "noun",
+    "meaning": "Using someone else's words or ideas and presenting them as your own.",
+    "ipa": "/ˈpleɪdʒəˌrɪzəm/",
+    "collocations": [
+      "be accused of plagiarism",
+      "commit plagiarism",
+      "detect plagiarism",
+      "plagiarism software",
+      "an act of plagiarism"
+    ],
+    "examples": [
+      "The student failed the course after his essay was flagged for plagiarism.",
+      "Universities now use plagiarism software to check every submission."
+    ],
+    "cloze": "Copying a few paragraphs without citing the source still counts as ____.",
+    "clozeAnswer": "plagiarism",
+    "register": "academic",
+    "commonMistake": "Learners say 'do plagiarism' or 'make plagiarism'. Say 'commit plagiarism' or use the verb: 'he plagiarized the article'.",
+    "tags": [
+      "education",
+      "ethics"
+    ],
+    "family": [
+      "plagiarize (verb)",
+      "plagiarism (noun)",
+      "plagiarist (noun)",
+      "plagiarized (adjective)"
+    ],
+    "synonyms": [
+      "copying",
+      "cheating",
+      "intellectual theft"
+    ],
+    "opposites": [
+      "original work"
+    ]
+  },
+  {
+    "id": "v-t-2-085",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "numeracy",
+    "pos": "noun",
+    "meaning": "The ability to understand and work with numbers.",
+    "ipa": "/ˈnumərəsi/",
+    "collocations": [
+      "literacy and numeracy",
+      "basic numeracy",
+      "numeracy skills",
+      "improve numeracy",
+      "adult numeracy"
+    ],
+    "examples": [
+      "Basic literacy and numeracy are still the main goals of primary school.",
+      "Employers complain that some graduates lack basic numeracy skills."
+    ],
+    "cloze": "The charity runs evening classes to improve adult ____ in low-income neighborhoods.",
+    "clozeAnswer": "numeracy",
+    "register": "academic",
+    "commonMistake": "Learners say 'mathematics literacy' or 'numericity'. The word is 'numeracy'. The adjective is 'numerate', and the opposite is 'innumerate'.",
+    "tags": [
+      "education",
+      "skills"
+    ],
+    "family": [
+      "number (noun)",
+      "numeracy (noun)",
+      "numerate (adjective)",
+      "innumerate (adjective)",
+      "innumeracy (noun)"
+    ],
+    "synonyms": [
+      "number skills",
+      "math skills"
+    ],
+    "opposites": [
+      "innumeracy"
+    ]
+  },
+  {
+    "id": "v-t-2-086",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "dropout",
+    "pos": "noun",
+    "meaning": "A person who leaves school or college before finishing; also used for the act of leaving early.",
+    "ipa": "/ˈdrɑpˌaʊt/",
+    "collocations": [
+      "the dropout rate",
+      "a high school dropout",
+      "a college dropout",
+      "reduce the dropout rate",
+      "dropout rates among"
+    ],
+    "examples": [
+      "The school cut its dropout rate by offering mentors to struggling students.",
+      "Several famous tech founders were college dropouts."
+    ],
+    "cloze": "Online courses often have a very high ____ rate.",
+    "clozeAnswer": "dropout",
+    "register": "neutral",
+    "commonMistake": "Learners mix up the noun and the verb. The noun is one word, 'dropout'; the verb is two words, 'drop out (of)': 'He dropped out of college and became a dropout.'",
+    "tags": [
+      "education",
+      "society"
+    ],
+    "family": [
+      "drop out (phrasal verb)",
+      "dropout (noun)"
+    ],
+    "synonyms": [
+      "early leaver",
+      "non-completer"
+    ],
+    "opposites": [
+      "graduate"
+    ]
+  },
+  {
+    "id": "v-t-2-087",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "accreditation",
+    "pos": "noun",
+    "meaning": "Official approval showing that a school, course or organization meets the required standards.",
+    "ipa": "/əˌkrɛdəˈteɪʃən/",
+    "collocations": [
+      "gain accreditation",
+      "lose accreditation",
+      "an accreditation body",
+      "full accreditation",
+      "professional accreditation"
+    ],
+    "examples": [
+      "The new online university is still waiting for accreditation.",
+      "Employers may ignore degrees from colleges without proper accreditation."
+    ],
+    "cloze": "The business school spent two years preparing for international ____.",
+    "clozeAnswer": "accreditation",
+    "register": "formal",
+    "commonMistake": "Learners write 'the course has accreditation by the board'. Say 'the course is accredited by the board' or 'it has gained accreditation from the board'.",
+    "tags": [
+      "education",
+      "quality"
+    ],
+    "family": [
+      "accredit (verb)",
+      "accreditation (noun)",
+      "accredited (adjective)",
+      "unaccredited (adjective)"
+    ],
+    "synonyms": [
+      "certification",
+      "official recognition",
+      "approval"
+    ]
+  },
+  {
+    "id": "v-t-2-088",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "pedagogy",
+    "pos": "noun",
+    "meaning": "The methods and practice of teaching.",
+    "ipa": "/ˈpɛdəˌɡoʊdʒi/",
+    "collocations": [
+      "modern pedagogy",
+      "effective pedagogy",
+      "pedagogy and assessment",
+      "innovative pedagogy",
+      "a shift in pedagogy"
+    ],
+    "examples": [
+      "The teacher training course covers both subject knowledge and pedagogy.",
+      "Online teaching requires a different pedagogy from the traditional lecture."
+    ],
+    "cloze": "Good teachers adapt their ____ to the needs of each class.",
+    "clozeAnswer": "pedagogy",
+    "register": "academic",
+    "commonMistake": "Learners use 'pedagogy' as a fancy word for education in general. It means how teaching is done. The adjective 'pedagogical' is common in writing: 'pedagogical approaches'.",
+    "tags": [
+      "education",
+      "teaching"
+    ],
+    "family": [
+      "pedagogy (noun)",
+      "pedagogical (adjective)",
+      "pedagogically (adverb)",
+      "pedagogue (noun)"
+    ],
+    "synonyms": [
+      "teaching methods",
+      "instruction",
+      "didactics"
+    ]
+  },
+  {
+    "id": "v-t-2-089",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "attainment",
+    "pos": "noun",
+    "meaning": "The level of success that a person or group reaches, especially in education.",
+    "ipa": "/əˈteɪnmənt/",
+    "collocations": [
+      "educational attainment",
+      "academic attainment",
+      "levels of attainment",
+      "the attainment gap",
+      "raise attainment"
+    ],
+    "examples": [
+      "Educational attainment is one of the strongest predictors of future income.",
+      "The program aims to close the attainment gap between rich and poor students."
+    ],
+    "cloze": "Parents' education levels have a strong influence on their children's ____.",
+    "clozeAnswer": "attainment",
+    "register": "academic",
+    "commonMistake": "Learners use 'attainment' for one single success: 'his attainment of the prize'. In education writing it usually means the level a group reaches; for one success, use 'achievement'.",
+    "tags": [
+      "education",
+      "society"
+    ],
+    "family": [
+      "attain (verb)",
+      "attainment (noun)",
+      "attainable (adjective)",
+      "unattainable (adjective)"
+    ],
+    "synonyms": [
+      "achievement",
+      "accomplishment",
+      "performance"
+    ]
+  },
+  {
+    "id": "v-t-2-090",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "truancy",
+    "pos": "noun",
+    "meaning": "Staying away from school without permission.",
+    "ipa": "/ˈtruənsi/",
+    "collocations": [
+      "truancy rates",
+      "tackle truancy",
+      "persistent truancy",
+      "be fined for truancy",
+      "truancy laws"
+    ],
+    "examples": [
+      "Truancy rates tend to rise in the last two years of high school.",
+      "In some states, parents can be fined for their child's persistent truancy."
+    ],
+    "cloze": "The school hired a social worker to reduce ____ among teenagers from troubled homes.",
+    "clozeAnswer": "truancy",
+    "register": "formal",
+    "commonMistake": "Learners write 'escaping school' in essays. 'Skipping school' or 'cutting class' is fine in speech; in formal writing, use 'truancy' for repeated absence without permission.",
+    "tags": [
+      "education",
+      "society"
+    ],
+    "family": [
+      "truant (noun)",
+      "truant (adjective)",
+      "truancy (noun)"
+    ],
+    "synonyms": [
+      "absenteeism",
+      "skipping school",
+      "cutting class"
+    ],
+    "opposites": [
+      "attendance"
+    ]
+  },
+  {
+    "id": "v-t-2-091",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "higher education",
+    "pos": "noun phrase",
+    "meaning": "Education at a college or university, after high school.",
+    "ipa": "/ˌhaɪɚ ˌɛdʒəˈkeɪʃən/",
+    "collocations": [
+      "access to higher education",
+      "institutions of higher education",
+      "the cost of higher education",
+      "go on to higher education",
+      "funding for higher education"
+    ],
+    "examples": [
+      "Access to higher education has widened, but costs have risen sharply.",
+      "Governments should invest more in higher education to build a skilled workforce."
+    ],
+    "cloze": "Only one in five students from the village goes on to ____.",
+    "clozeAnswer": "higher education",
+    "register": "academic",
+    "commonMistake": "Learners write 'the higher education' or 'high education'. In general statements use no article: 'Higher education should be free.'",
+    "tags": [
+      "education",
+      "university"
+    ],
+    "synonyms": [
+      "tertiary education",
+      "college education",
+      "university education"
+    ],
+    "opposites": [
+      "primary education",
+      "secondary education"
+    ]
+  },
+  {
+    "id": "v-t-2-092",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "distance learning",
+    "pos": "noun phrase",
+    "meaning": "A way of studying where students learn from home, usually online, instead of attending classes in person.",
+    "ipa": "/ˈdɪstəns ˌlɝnɪŋ/",
+    "collocations": [
+      "a distance learning course",
+      "study through distance learning",
+      "distance learning programs",
+      "the rise of distance learning",
+      "offer distance learning"
+    ],
+    "examples": [
+      "Distance learning lets working adults earn a degree without quitting their jobs.",
+      "Critics say distance learning lacks the social side of campus life."
+    ],
+    "cloze": "He completed his master's degree through ____ while working full time.",
+    "clozeAnswer": "distance learning",
+    "register": "neutral",
+    "commonMistake": "Learners say 'distant learning' or 'far learning'. The fixed term is 'distance learning'; 'online learning' and 'remote learning' are close alternatives.",
+    "tags": [
+      "education",
+      "technology"
+    ],
+    "synonyms": [
+      "online learning",
+      "remote learning",
+      "e-learning"
+    ],
+    "opposites": [
+      "face-to-face learning",
+      "in-person classes"
+    ]
+  },
+  {
+    "id": "v-t-2-093",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "critical thinking",
+    "pos": "noun phrase",
+    "meaning": "The ability to analyze information and arguments carefully and form your own reasoned judgment.",
+    "ipa": "/ˌkrɪtɪkəl ˈθɪŋkɪŋ/",
+    "collocations": [
+      "critical thinking skills",
+      "develop critical thinking",
+      "encourage critical thinking",
+      "teach critical thinking",
+      "a lack of critical thinking"
+    ],
+    "examples": [
+      "Employers value critical thinking more than memorized facts.",
+      "Debate classes help students develop critical thinking."
+    ],
+    "cloze": "Spotting fake news online requires strong ____ skills.",
+    "clozeAnswer": "critical thinking",
+    "register": "academic",
+    "commonMistake": "Learners think 'critical' means negative here. 'Critical thinking' means analyzing evidence and arguments carefully, not criticizing everything.",
+    "tags": [
+      "education",
+      "skills"
+    ],
+    "synonyms": [
+      "analytical thinking",
+      "reasoning",
+      "independent thinking"
+    ],
+    "opposites": [
+      "blind acceptance"
+    ]
+  },
+  {
+    "id": "v-t-2-094",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "gap year",
+    "pos": "noun phrase",
+    "meaning": "A year that a student takes off between high school and college, often to travel, work or volunteer.",
+    "ipa": "/ˈɡæp ˌjɪr/",
+    "collocations": [
+      "take a gap year",
+      "a gap year abroad",
+      "spend a gap year",
+      "during my gap year",
+      "plan a gap year"
+    ],
+    "examples": [
+      "She took a gap year to volunteer in Peru before starting college.",
+      "Some colleges encourage students to take a gap year to gain real-world experience."
+    ],
+    "cloze": "Instead of going straight to college, he took a ____ and worked at a startup.",
+    "clozeAnswer": "gap year",
+    "register": "neutral",
+    "commonMistake": "Learners say 'make a gap year' or 'have a year gap'. The verb is 'take': 'take a gap year'.",
+    "tags": [
+      "education",
+      "lifestyle"
+    ],
+    "synonyms": [
+      "year off",
+      "time off"
+    ]
+  },
+  {
+    "id": "v-t-2-095",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "peer pressure",
+    "pos": "noun phrase",
+    "meaning": "The influence that people of your own age or group have on you to behave the way they do.",
+    "ipa": "/ˈpɪr ˌprɛʃɚ/",
+    "collocations": [
+      "give in to peer pressure",
+      "resist peer pressure",
+      "be under peer pressure",
+      "intense peer pressure",
+      "peer pressure to conform"
+    ],
+    "examples": [
+      "Many teenagers start vaping because of peer pressure.",
+      "Peer pressure at work can push people to stay late even when they have nothing left to do."
+    ],
+    "cloze": "The program teaches young people how to resist ____ and make their own choices.",
+    "clozeAnswer": "peer pressure",
+    "register": "neutral",
+    "commonMistake": "Learners say 'pressure of friends' or 'peers pressure'. The fixed term is 'peer pressure', and you 'give in to' or 'resist' it.",
+    "tags": [
+      "education",
+      "society"
+    ],
+    "synonyms": [
+      "social pressure",
+      "pressure to conform"
+    ]
+  },
+  {
+    "id": "v-t-2-096",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "academic performance",
+    "pos": "noun phrase",
+    "meaning": "How well a student does in their studies, usually measured by grades and test scores.",
+    "ipa": "/ˌækəˈdɛmɪk pɚˈfɔrməns/",
+    "collocations": [
+      "improve academic performance",
+      "poor academic performance",
+      "affect academic performance",
+      "the academic performance of students",
+      "a decline in academic performance"
+    ],
+    "examples": [
+      "Studies link poor sleep to weaker academic performance in teenagers.",
+      "Schools often judge academic performance by test scores alone."
+    ],
+    "cloze": "Eating a regular breakfast has been shown to boost children's ____.",
+    "clozeAnswer": "academic performance",
+    "register": "academic",
+    "commonMistake": "Learners say 'study performance' or 'education performance'. Use 'academic performance' or 'academic achievement'.",
+    "tags": [
+      "education",
+      "school"
+    ],
+    "synonyms": [
+      "academic achievement",
+      "school performance",
+      "grades"
+    ]
+  },
+  {
+    "id": "v-t-2-097",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "student debt",
+    "pos": "noun phrase",
+    "meaning": "Money that a person owes because they borrowed it to pay for college or university.",
+    "ipa": "/ˌstudənt ˈdɛt/",
+    "collocations": [
+      "crippling student debt",
+      "graduate with student debt",
+      "student debt relief",
+      "pay off student debt",
+      "the student debt crisis"
+    ],
+    "examples": [
+      "Many graduates delay buying a home because of crippling student debt.",
+      "The government announced a new plan for student debt relief."
+    ],
+    "cloze": "She spent ten years paying off her ____ after law school.",
+    "clozeAnswer": "student debt",
+    "register": "neutral",
+    "commonMistake": "Learners pronounce the 'b' in 'debt'. It is silent: /dɛt/. Also, 'student debt' is usually uncountable: not 'many student debts' unless you mean separate loans.",
+    "tags": [
+      "education",
+      "money"
+    ],
+    "synonyms": [
+      "student loans",
+      "education debt"
+    ]
+  },
+  {
+    "id": "v-t-2-098",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "learning outcomes",
+    "pos": "noun phrase",
+    "meaning": "What students know or can do as a result of a course or a period of study.",
+    "ipa": "/ˈlɝnɪŋ ˌaʊtˌkʌmz/",
+    "collocations": [
+      "improve learning outcomes",
+      "measurable learning outcomes",
+      "expected learning outcomes",
+      "learning outcomes for students",
+      "assess learning outcomes"
+    ],
+    "examples": [
+      "Smaller classes do not always lead to better learning outcomes.",
+      "Each module lists the learning outcomes that students should achieve."
+    ],
+    "cloze": "The study found that one-to-one tutoring improved ____ more than new technology did.",
+    "clozeAnswer": "learning outcomes",
+    "register": "academic",
+    "commonMistake": "Learners write 'learning results'. In education writing, the standard term is 'learning outcomes', and it is usually plural.",
+    "tags": [
+      "education",
+      "research"
+    ],
+    "synonyms": [
+      "learning objectives",
+      "educational outcomes"
+    ]
+  },
+  {
+    "id": "v-t-2-099",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "early childhood education",
+    "pos": "noun phrase",
+    "meaning": "Education and care for young children, usually from birth to about age eight, and especially before they start school.",
+    "ipa": "/ˌɝli ˈtʃaɪldˌhʊd ˌɛdʒəˈkeɪʃən/",
+    "collocations": [
+      "invest in early childhood education",
+      "access to early childhood education",
+      "high-quality early childhood education",
+      "early childhood education programs",
+      "the benefits of early childhood education"
+    ],
+    "examples": [
+      "Research shows that high-quality early childhood education pays off for decades.",
+      "Several states now fund free early childhood education for four-year-olds."
+    ],
+    "cloze": "Economists argue that every dollar spent on ____ saves several dollars later.",
+    "clozeAnswer": "early childhood education",
+    "register": "academic",
+    "commonMistake": "Learners say 'small children education' or 'baby school'. Use 'early childhood education', or 'preschool' for the years before kindergarten.",
+    "tags": [
+      "education",
+      "society"
+    ],
+    "synonyms": [
+      "preschool education",
+      "pre-K"
+    ]
+  },
+  {
+    "id": "v-t-2-100",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "academic integrity",
+    "pos": "noun phrase",
+    "meaning": "Honesty in study and research, such as not cheating and always giving credit for other people's work.",
+    "ipa": "/ˌækəˈdɛmɪk ɪnˈtɛɡrəti/",
+    "collocations": [
+      "an academic integrity policy",
+      "a breach of academic integrity",
+      "uphold academic integrity",
+      "violate academic integrity",
+      "academic integrity in the age of AI"
+    ],
+    "examples": [
+      "Universities are rewriting their academic integrity policies to deal with AI tools.",
+      "Buying essays online is a serious breach of academic integrity."
+    ],
+    "cloze": "All students must sign a statement on ____ before their first exam.",
+    "clozeAnswer": "academic integrity",
+    "register": "formal",
+    "commonMistake": "Learners write 'academic integration'. The word is 'integrity' (honesty and strong moral principles), and it is uncountable.",
+    "tags": [
+      "education",
+      "ethics"
+    ],
+    "synonyms": [
+      "academic honesty",
+      "honesty"
+    ],
+    "opposites": [
+      "academic dishonesty",
+      "cheating"
+    ]
+  }
+]

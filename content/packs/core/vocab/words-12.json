@@ -1,0 +1,3749 @@
+[
+  {
+    "id": "v-w-12-001",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "tacit",
+    "pos": "adjective",
+    "meaning": "Understood or accepted without being said directly.",
+    "ipa": "/ˈtæsɪt/",
+    "collocations": [
+      "tacit approval",
+      "tacit agreement",
+      "tacit knowledge",
+      "tacit support",
+      "a tacit understanding"
+    ],
+    "examples": [
+      "By not objecting to the new timeline, the client gave it their tacit approval.",
+      "Much of a senior engineer's value lies in tacit knowledge that is never written down."
+    ],
+    "cloze": "There was a ____ understanding in the office that nobody sent emails after 7 p.m.",
+    "clozeAnswer": "tacit",
+    "register": "formal",
+    "commonMistake": "Do not confuse 'tacit' (unspoken) with 'tactic' (a plan) or 'tactful' (polite). Use it mainly with 'approval', 'agreement' and 'knowledge'.",
+    "tags": [
+      "communication",
+      "workplace"
+    ],
+    "family": [
+      "tacit (adjective)",
+      "tacitly (adverb)"
+    ],
+    "synonyms": [
+      "implicit",
+      "unspoken",
+      "implied",
+      "understood"
+    ],
+    "opposites": [
+      "explicit",
+      "stated",
+      "express"
+    ]
+  },
+  {
+    "id": "v-w-12-002",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "tackle",
+    "pos": "verb",
+    "meaning": "To start dealing with a difficult problem or task in a serious way.",
+    "ipa": "/ˈtækəl/",
+    "collocations": [
+      "tackle a problem",
+      "tackle the issue of",
+      "tackle climate change",
+      "tackle the root causes",
+      "tackle head-on"
+    ],
+    "examples": [
+      "The new manager decided to tackle the backlog of support tickets before anything else.",
+      "Governments need to tackle youth unemployment with training, not just short-term grants."
+    ],
+    "cloze": "Instead of hiding the delay, we chose to ____ the problem head-on and called the client the same day.",
+    "clozeAnswer": "tackle",
+    "register": "neutral",
+    "commonMistake": "Not 'tackle with a problem' - tackle takes a direct object: 'tackle a problem'.",
+    "tags": [
+      "problem-solving",
+      "essay-language"
+    ],
+    "family": [
+      "tackle (verb)",
+      "tackle (noun)"
+    ],
+    "synonyms": [
+      "address",
+      "deal with",
+      "confront",
+      "take on"
+    ],
+    "opposites": [
+      "ignore",
+      "avoid"
+    ]
+  },
+  {
+    "id": "v-w-12-003",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "tailor",
+    "pos": "verb",
+    "meaning": "To make or change something so that it fits a particular person or need.",
+    "ipa": "/ˈteɪlɚ/",
+    "collocations": [
+      "tailor to",
+      "tailor a proposal",
+      "tailored to your needs",
+      "a tailored solution",
+      "specifically tailored"
+    ],
+    "examples": [
+      "We tailor every proposal to the client's industry and budget.",
+      "The course is tailored to professionals who need English for meetings."
+    ],
+    "cloze": "Our support plans can be ____ to the size of your team.",
+    "clozeAnswer": "tailored",
+    "register": "business",
+    "commonMistake": "Not 'tailor for your needs' - the natural pattern is 'tailor something TO someone's needs' or 'tailored to'.",
+    "tags": [
+      "sales",
+      "customization"
+    ],
+    "family": [
+      "tailor (verb)",
+      "tailor (noun)",
+      "tailored (adjective)",
+      "tailor-made (adjective)"
+    ],
+    "synonyms": [
+      "customize",
+      "adapt",
+      "adjust",
+      "personalize"
+    ],
+    "opposites": [
+      "standardize"
+    ]
+  },
+  {
+    "id": "v-w-12-004",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "tangible",
+    "pos": "adjective",
+    "meaning": "Real and clear enough to be seen, measured or proved.",
+    "ipa": "/ˈtændʒəbəl/",
+    "collocations": [
+      "tangible results",
+      "tangible benefits",
+      "tangible evidence",
+      "a tangible impact",
+      "tangible assets"
+    ],
+    "examples": [
+      "Clients want tangible results, such as more leads, not just a nicer website.",
+      "There is little tangible evidence that the new policy has reduced crime."
+    ],
+    "cloze": "After three months of coaching, the sales team saw ____ improvements in their closing rate.",
+    "clozeAnswer": "tangible",
+    "register": "formal",
+    "commonMistake": "Not 'touchable results' - say 'tangible results'. It usually comes before the noun: 'tangible benefits'.",
+    "tags": [
+      "results",
+      "business"
+    ],
+    "family": [
+      "tangible (adjective)",
+      "tangibly (adverb)",
+      "intangible (adjective)"
+    ],
+    "synonyms": [
+      "concrete",
+      "real",
+      "measurable",
+      "visible"
+    ],
+    "opposites": [
+      "intangible",
+      "abstract",
+      "vague"
+    ]
+  },
+  {
+    "id": "v-w-12-005",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "target",
+    "pos": "noun",
+    "meaning": "A result or level that you plan and try to reach.",
+    "ipa": "/ˈtɑrɡət/",
+    "collocations": [
+      "meet a target",
+      "set a target",
+      "miss the target",
+      "a realistic target",
+      "a sales target"
+    ],
+    "examples": [
+      "The team met its quarterly sales target two weeks early.",
+      "If the target is unrealistic, people stop trying to reach it."
+    ],
+    "cloze": "We missed our ____ for new sign-ups this month because the campaign launched late.",
+    "clozeAnswer": "target",
+    "register": "business",
+    "commonMistake": "Not 'reach to the target' or 'complete a target' - say 'meet / hit / reach a target' with no 'to'.",
+    "tags": [
+      "business",
+      "goals"
+    ],
+    "family": [
+      "target (noun)",
+      "target (verb)",
+      "targeted (adjective)"
+    ],
+    "synonyms": [
+      "goal",
+      "objective",
+      "aim"
+    ]
+  },
+  {
+    "id": "v-w-12-006",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "temporary",
+    "pos": "adjective",
+    "meaning": "Lasting or used for only a limited time, not forever.",
+    "ipa": "/ˈtɛmpəˌrɛri/",
+    "collocations": [
+      "a temporary solution",
+      "on a temporary basis",
+      "a temporary contract",
+      "temporary staff",
+      "purely temporary"
+    ],
+    "examples": [
+      "The fix we deployed last night is only a temporary solution until the new server arrives.",
+      "Many graduates start on temporary contracts before they find permanent jobs."
+    ],
+    "cloze": "The office will move to a ____ location while the building is renovated.",
+    "clozeAnswer": "temporary",
+    "register": "neutral",
+    "commonMistake": "Not 'temporal' when you mean 'not permanent' - 'temporal' means 'related to time'. Say 'a temporary job'.",
+    "tags": [
+      "time",
+      "work"
+    ],
+    "family": [
+      "temporary (adjective)",
+      "temporarily (adverb)"
+    ],
+    "synonyms": [
+      "short-term",
+      "interim",
+      "provisional"
+    ],
+    "opposites": [
+      "permanent",
+      "lasting"
+    ]
+  },
+  {
+    "id": "v-w-12-007",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "tend",
+    "pos": "verb",
+    "meaning": "To usually do something or be likely to happen.",
+    "ipa": "/tɛnd/",
+    "collocations": [
+      "tend to agree",
+      "tend to be",
+      "people tend to",
+      "tend to overlook",
+      "tend to forget"
+    ],
+    "examples": [
+      "Clients tend to reply faster when the email asks one clear question.",
+      "Older employees tend to prefer phone calls to video meetings."
+    ],
+    "cloze": "Small businesses ____ to underestimate how much time marketing takes.",
+    "clozeAnswer": "tend",
+    "register": "neutral",
+    "commonMistake": "Not 'tend to doing' - use the base verb: 'tend to do'. In essays, 'tend to' softens a claim: 'Young people tend to...'.",
+    "tags": [
+      "hedging",
+      "essay-language"
+    ],
+    "family": [
+      "tend (verb)",
+      "tendency (noun)"
+    ],
+    "synonyms": [
+      "be inclined to",
+      "be likely to",
+      "be apt to"
+    ]
+  },
+  {
+    "id": "v-w-12-008",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "tension",
+    "pos": "noun",
+    "meaning": "A feeling of worry or unfriendliness between people or groups, or nervous stress.",
+    "ipa": "/ˈtɛnʃən/",
+    "collocations": [
+      "ease the tension",
+      "growing tension",
+      "tension between",
+      "rising tensions",
+      "a source of tension"
+    ],
+    "examples": [
+      "There was clear tension between the design team and the developers over the deadline.",
+      "A short joke at the start of the call helped to ease the tension."
+    ],
+    "cloze": "Unclear roles are a common source of ____ in remote teams.",
+    "clozeAnswer": "tension",
+    "register": "neutral",
+    "commonMistake": "Not 'tension with' for two sides - say 'tension BETWEEN A and B'. Use 'tensions' (plural) for political conflict.",
+    "tags": [
+      "relationships",
+      "conflict"
+    ],
+    "family": [
+      "tension (noun)",
+      "tense (adjective)",
+      "tensely (adverb)"
+    ],
+    "synonyms": [
+      "strain",
+      "friction",
+      "unease",
+      "stress"
+    ],
+    "opposites": [
+      "calm",
+      "harmony"
+    ]
+  },
+  {
+    "id": "v-w-12-009",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "tentative",
+    "pos": "adjective",
+    "meaning": "Not yet certain or final, and possible to change later.",
+    "ipa": "/ˈtɛntətɪv/",
+    "collocations": [
+      "a tentative date",
+      "a tentative agreement",
+      "tentative plans",
+      "a tentative step",
+      "tentative conclusions"
+    ],
+    "examples": [
+      "Let's set a tentative date of March 10 for the launch and confirm it next week.",
+      "The two sides reached a tentative agreement late on Friday."
+    ],
+    "cloze": "We have ____ plans to open a second office, but nothing is confirmed yet.",
+    "clozeAnswer": "tentative",
+    "register": "business",
+    "commonMistake": "Not 'temptative' - the word is 'tentative'. It is useful in emails to show a plan can still change: 'tentatively scheduled for Monday'.",
+    "tags": [
+      "planning",
+      "email",
+      "hedging"
+    ],
+    "family": [
+      "tentative (adjective)",
+      "tentatively (adverb)",
+      "tentativeness (noun)"
+    ],
+    "synonyms": [
+      "provisional",
+      "preliminary",
+      "unconfirmed",
+      "hesitant"
+    ],
+    "opposites": [
+      "definite",
+      "confirmed",
+      "final"
+    ]
+  },
+  {
+    "id": "v-w-12-010",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "tenuous",
+    "pos": "adjective",
+    "meaning": "Very weak, slight or easy to doubt.",
+    "ipa": "/ˈtɛnjuəs/",
+    "collocations": [
+      "a tenuous link",
+      "a tenuous connection",
+      "tenuous evidence",
+      "a tenuous grip on",
+      "at best tenuous"
+    ],
+    "examples": [
+      "The link between the ad campaign and the sales increase is tenuous at best.",
+      "After the scandal, the CEO had only a tenuous grip on power."
+    ],
+    "cloze": "The article draws a ____ connection between video games and crime, with very little evidence.",
+    "clozeAnswer": "tenuous",
+    "register": "academic",
+    "commonMistake": "Use it for links, connections and arguments, not for physical objects. Not 'tenacious', which means determined.",
+    "tags": [
+      "argument",
+      "evidence",
+      "essay-language"
+    ],
+    "family": [
+      "tenuous (adjective)",
+      "tenuously (adverb)",
+      "tenuousness (noun)"
+    ],
+    "synonyms": [
+      "weak",
+      "flimsy",
+      "slight",
+      "shaky"
+    ],
+    "opposites": [
+      "strong",
+      "solid",
+      "firm"
+    ]
+  },
+  {
+    "id": "v-w-12-011",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "terminate",
+    "pos": "verb",
+    "meaning": "To end something officially, especially a contract or agreement.",
+    "ipa": "/ˈtɝməˌneɪt/",
+    "collocations": [
+      "terminate a contract",
+      "terminate an agreement",
+      "terminate employment",
+      "the right to terminate",
+      "terminate for cause"
+    ],
+    "examples": [
+      "Either party may terminate this agreement with thirty days' written notice.",
+      "The client threatened to terminate the contract after the third missed deadline."
+    ],
+    "cloze": "The company decided to ____ its partnership with the supplier after repeated quality issues.",
+    "clozeAnswer": "terminate",
+    "register": "formal",
+    "commonMistake": "Not 'terminate from the contract' - say 'terminate the contract'. In everyday speech, 'end' or 'cancel' is more natural; 'terminate' is legal and formal.",
+    "tags": [
+      "contracts",
+      "legal"
+    ],
+    "family": [
+      "terminate (verb)",
+      "termination (noun)",
+      "terminated (adjective)"
+    ],
+    "synonyms": [
+      "end",
+      "cancel",
+      "discontinue",
+      "conclude"
+    ],
+    "opposites": [
+      "extend",
+      "renew",
+      "continue"
+    ]
+  },
+  {
+    "id": "v-w-12-012",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "terse",
+    "pos": "adjective",
+    "meaning": "Using very few words in a way that can seem rude or unfriendly.",
+    "ipa": "/tɝs/",
+    "collocations": [
+      "a terse email",
+      "a terse reply",
+      "a terse statement",
+      "terse and to the point",
+      "sound terse"
+    ],
+    "examples": [
+      "The client's terse reply - 'Fine.' - suggested that something was wrong.",
+      "The company issued a terse statement denying the claims."
+    ],
+    "cloze": "Short messages can sound ____ in writing, so add a friendly line before the request.",
+    "clozeAnswer": "terse",
+    "register": "formal",
+    "commonMistake": "'Terse' is not the same as 'concise': concise is positive, terse often suggests annoyance. Choose 'concise' to praise short writing.",
+    "tags": [
+      "email",
+      "tone"
+    ],
+    "family": [
+      "terse (adjective)",
+      "tersely (adverb)",
+      "terseness (noun)"
+    ],
+    "synonyms": [
+      "curt",
+      "brusque",
+      "abrupt",
+      "clipped"
+    ],
+    "opposites": [
+      "wordy",
+      "warm",
+      "effusive"
+    ]
+  },
+  {
+    "id": "v-w-12-013",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "thereby",
+    "pos": "adverb",
+    "meaning": "As a result of the action just mentioned.",
+    "ipa": "/ˌðɛrˈbaɪ/",
+    "collocations": [
+      "thereby reducing",
+      "thereby increasing",
+      "thereby making it",
+      "thereby allowing",
+      "and thereby"
+    ],
+    "examples": [
+      "The city expanded its bus network, thereby reducing traffic in the center.",
+      "We automated the reports, thereby saving the team about five hours a week."
+    ],
+    "cloze": "Remote work removes the daily commute, ____ giving employees more free time.",
+    "clozeAnswer": "thereby",
+    "register": "academic",
+    "commonMistake": "Use it with an -ing form after a comma: '..., thereby reducing costs.' Do not start a new sentence with 'Thereby' as if it meant 'Therefore'.",
+    "tags": [
+      "linking",
+      "cause-effect",
+      "essay-language"
+    ],
+    "family": [
+      "thereby (adverb)"
+    ],
+    "synonyms": [
+      "as a result",
+      "in this way",
+      "consequently",
+      "thus"
+    ]
+  },
+  {
+    "id": "v-w-12-014",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "thorough",
+    "pos": "adjective",
+    "meaning": "Done carefully and completely, with attention to every detail.",
+    "ipa": "/ˈθɝoʊ/",
+    "collocations": [
+      "a thorough review",
+      "a thorough understanding of",
+      "a thorough investigation",
+      "thorough testing",
+      "be thorough"
+    ],
+    "examples": [
+      "We ran thorough testing on every browser before the launch.",
+      "A thorough understanding of the task is the first step to a high IELTS writing score."
+    ],
+    "cloze": "The auditors carried out a ____ review of the company's accounts.",
+    "clozeAnswer": "thorough",
+    "register": "neutral",
+    "commonMistake": "Do not confuse 'thorough' (complete) with 'through' (preposition) or 'though' (but). Spell it t-h-o-r-o-u-g-h.",
+    "tags": [
+      "quality",
+      "work"
+    ],
+    "family": [
+      "thorough (adjective)",
+      "thoroughly (adverb)",
+      "thoroughness (noun)"
+    ],
+    "synonyms": [
+      "careful",
+      "detailed",
+      "comprehensive",
+      "rigorous"
+    ],
+    "opposites": [
+      "careless",
+      "superficial",
+      "sloppy"
+    ]
+  },
+  {
+    "id": "v-w-12-015",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "threshold",
+    "pos": "noun",
+    "meaning": "The level or point at which something starts to happen or change.",
+    "ipa": "/ˈθrɛʃˌhoʊld/",
+    "collocations": [
+      "above the threshold",
+      "reach a threshold",
+      "a low threshold",
+      "the poverty threshold",
+      "on the threshold of"
+    ],
+    "examples": [
+      "Orders above a threshold of 100 dollars qualify for free shipping.",
+      "Families living below the poverty threshold receive extra support."
+    ],
+    "cloze": "The system sends an alert when server use goes above a set ____.",
+    "clozeAnswer": "threshold",
+    "register": "academic",
+    "commonMistake": "Not 'threshhold' - there is only one 'h' in the middle. Say 'ABOVE / BELOW the threshold'; 'on the threshold of' means 'about to begin'.",
+    "tags": [
+      "data",
+      "limits"
+    ],
+    "family": [
+      "threshold (noun)"
+    ],
+    "synonyms": [
+      "limit",
+      "level",
+      "cutoff",
+      "point"
+    ]
+  },
+  {
+    "id": "v-w-12-016",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "thrive",
+    "pos": "verb",
+    "meaning": "To grow, develop or succeed very well.",
+    "ipa": "/θraɪv/",
+    "collocations": [
+      "thrive on",
+      "continue to thrive",
+      "thrive in a competitive market",
+      "allow businesses to thrive",
+      "a thriving economy"
+    ],
+    "examples": [
+      "Some people thrive under pressure, while others need a calm environment.",
+      "Local shops can still thrive if they offer service that online stores cannot."
+    ],
+    "cloze": "Children ____ when they feel safe and supported at school.",
+    "clozeAnswer": "thrive",
+    "register": "neutral",
+    "commonMistake": "Not 'thrive with pressure' - say 'thrive ON pressure / challenges'. 'Thrive IN' is for places: 'thrive in a startup'.",
+    "tags": [
+      "success",
+      "growth"
+    ],
+    "family": [
+      "thrive (verb)",
+      "thriving (adjective)"
+    ],
+    "synonyms": [
+      "flourish",
+      "prosper",
+      "succeed",
+      "do well"
+    ],
+    "opposites": [
+      "struggle",
+      "decline",
+      "fail"
+    ]
+  },
+  {
+    "id": "v-w-12-017",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "tight",
+    "pos": "adjective",
+    "meaning": "With very little time, money or space to spare.",
+    "ipa": "/taɪt/",
+    "collocations": [
+      "a tight deadline",
+      "a tight budget",
+      "a tight schedule",
+      "money is tight",
+      "keep tight control of"
+    ],
+    "examples": [
+      "The deadline is tight, but we can deliver if the content arrives by Monday.",
+      "With a tight budget, the client chose a simple design over custom animation."
+    ],
+    "cloze": "Our schedule is very ____ this week, so could we move the call to Friday?",
+    "clozeAnswer": "tight",
+    "register": "neutral",
+    "commonMistake": "Not 'a short budget' or 'a narrow deadline' - the natural partners are 'a tight budget' and 'a tight deadline'.",
+    "tags": [
+      "deadlines",
+      "budget",
+      "projects"
+    ],
+    "family": [
+      "tight (adjective)",
+      "tightly (adverb)",
+      "tighten (verb)",
+      "tightness (noun)"
+    ],
+    "synonyms": [
+      "limited",
+      "restricted",
+      "pressured"
+    ],
+    "opposites": [
+      "generous",
+      "flexible",
+      "relaxed"
+    ]
+  },
+  {
+    "id": "v-w-12-018",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "timely",
+    "pos": "adjective",
+    "meaning": "Happening at exactly the right time or without delay.",
+    "ipa": "/ˈtaɪmli/",
+    "collocations": [
+      "in a timely manner",
+      "a timely reminder",
+      "timely delivery",
+      "a timely response",
+      "timely payment"
+    ],
+    "examples": [
+      "We appreciate timely payment, as it helps us keep the project on schedule.",
+      "Thank you for the timely reminder about the renewal date."
+    ],
+    "cloze": "The support team is known for answering every ticket in a ____ manner.",
+    "clozeAnswer": "timely",
+    "register": "business",
+    "commonMistake": "'Timely' looks like an adverb but it is an adjective. Not 'he replied timely' - say 'he replied promptly' or 'in a timely manner'.",
+    "tags": [
+      "deadlines",
+      "email"
+    ],
+    "family": [
+      "timely (adjective)",
+      "untimely (adjective)",
+      "timeliness (noun)",
+      "time (noun)"
+    ],
+    "synonyms": [
+      "prompt",
+      "punctual",
+      "well-timed",
+      "opportune"
+    ],
+    "opposites": [
+      "late",
+      "delayed",
+      "untimely"
+    ]
+  },
+  {
+    "id": "v-w-12-019",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "tolerate",
+    "pos": "verb",
+    "meaning": "To accept something unpleasant or different without trying to stop it.",
+    "ipa": "/ˈtɑləˌreɪt/",
+    "collocations": [
+      "refuse to tolerate",
+      "will not tolerate",
+      "tolerate delays",
+      "tolerate criticism",
+      "be widely tolerated"
+    ],
+    "examples": [
+      "The company will not tolerate rude behavior toward support staff.",
+      "Users tolerate small bugs, but they leave quickly if the app loses their data."
+    ],
+    "cloze": "A good manager does not ____ bullying in the team, even from top performers.",
+    "clozeAnswer": "tolerate",
+    "register": "neutral",
+    "commonMistake": "Not 'tolerate with noise' - no preposition: 'tolerate noise'. Use '-ing' after it: 'tolerate being interrupted'.",
+    "tags": [
+      "behavior",
+      "society"
+    ],
+    "family": [
+      "tolerate (verb)",
+      "tolerance (noun)",
+      "tolerant (adjective)",
+      "intolerant (adjective)",
+      "tolerable (adjective)"
+    ],
+    "synonyms": [
+      "put up with",
+      "accept",
+      "endure",
+      "stand"
+    ],
+    "opposites": [
+      "reject",
+      "forbid"
+    ]
+  },
+  {
+    "id": "v-w-12-020",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "toll",
+    "pos": "noun",
+    "meaning": "The bad effect or damage that something has over time, or a fee for using a road.",
+    "ipa": "/toʊl/",
+    "collocations": [
+      "take a toll on",
+      "take its toll",
+      "the death toll",
+      "a heavy toll",
+      "the human toll"
+    ],
+    "examples": [
+      "Months of late-night calls with overseas clients began to take a toll on his health.",
+      "The death toll from the earthquake rose to over two hundred."
+    ],
+    "cloze": "Constant notifications can take a serious ____ on our ability to concentrate.",
+    "clozeAnswer": "toll",
+    "register": "neutral",
+    "commonMistake": "Not 'take a toll to' or 'make a toll on' - the fixed phrase is 'take a toll ON' or 'take its toll'.",
+    "tags": [
+      "health",
+      "effects"
+    ],
+    "family": [
+      "toll (noun)"
+    ],
+    "synonyms": [
+      "damage",
+      "cost",
+      "harm",
+      "strain"
+    ]
+  },
+  {
+    "id": "v-w-12-021",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "track",
+    "pos": "verb",
+    "meaning": "To follow the progress or development of something over time.",
+    "ipa": "/træk/",
+    "collocations": [
+      "track progress",
+      "track performance",
+      "keep track of",
+      "track changes",
+      "on track"
+    ],
+    "examples": [
+      "We use a shared board to track progress on every task.",
+      "The app tracks how long users stay on each page."
+    ],
+    "cloze": "Please turn on the feature that lets us ____ changes in the contract draft.",
+    "clozeAnswer": "track",
+    "register": "neutral",
+    "commonMistake": "Not 'keep the track of' - say 'keep track of' (no 'the'). 'We are on track' means we will meet the deadline.",
+    "tags": [
+      "projects",
+      "data"
+    ],
+    "family": [
+      "track (verb)",
+      "track (noun)",
+      "tracker (noun)",
+      "tracking (noun)"
+    ],
+    "synonyms": [
+      "monitor",
+      "follow",
+      "trace",
+      "record"
+    ]
+  },
+  {
+    "id": "v-w-12-022",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "trait",
+    "pos": "noun",
+    "meaning": "A particular quality in someone's character or in something's nature.",
+    "ipa": "/treɪt/",
+    "collocations": [
+      "a personality trait",
+      "a character trait",
+      "a common trait",
+      "share a trait",
+      "a desirable trait"
+    ],
+    "examples": [
+      "Patience is a valuable trait when you work with demanding clients.",
+      "Successful founders often share one trait: they keep going after failure."
+    ],
+    "cloze": "Curiosity is a ____ that most good researchers have in common.",
+    "clozeAnswer": "trait",
+    "register": "neutral",
+    "commonMistake": "Not 'a trait of character' - say 'a character trait' or 'a personality trait'. Use 'trait' for people's qualities; for products, 'feature' is more natural.",
+    "tags": [
+      "personality",
+      "people"
+    ],
+    "family": [
+      "trait (noun)"
+    ],
+    "synonyms": [
+      "quality",
+      "characteristic",
+      "feature",
+      "attribute"
+    ]
+  },
+  {
+    "id": "v-w-12-023",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "trajectory",
+    "pos": "noun",
+    "meaning": "The direction in which something develops over time, or the path of a moving object.",
+    "ipa": "/trəˈdʒɛktəri/",
+    "collocations": [
+      "career trajectory",
+      "growth trajectory",
+      "an upward trajectory",
+      "on its current trajectory",
+      "change the trajectory of"
+    ],
+    "examples": [
+      "On its current trajectory, the company will double its revenue in three years.",
+      "A single good mentor can change the trajectory of a young person's career."
+    ],
+    "cloze": "Global emissions remain on an upward ____ despite international agreements.",
+    "clozeAnswer": "trajectory",
+    "register": "academic",
+    "commonMistake": "Not 'trajectory of growing' - use a noun: 'growth trajectory' or 'the trajectory of growth'. Stress is on the second syllable: tra-JEC-tory.",
+    "tags": [
+      "change",
+      "data",
+      "careers"
+    ],
+    "family": [
+      "trajectory (noun)"
+    ],
+    "synonyms": [
+      "path",
+      "course",
+      "direction",
+      "trend"
+    ]
+  },
+  {
+    "id": "v-w-12-024",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "transfer",
+    "pos": "verb",
+    "meaning": "To move someone or something from one place, person or system to another.",
+    "ipa": "/trænsˈfɝ/",
+    "collocations": [
+      "transfer money",
+      "transfer funds",
+      "transfer data",
+      "transfer ownership",
+      "transfer to another department"
+    ],
+    "examples": [
+      "The client transferred the first payment on Monday morning.",
+      "Skills like negotiation transfer easily from one industry to another."
+    ],
+    "cloze": "We will ____ all your files to the new server over the weekend.",
+    "clozeAnswer": "transfer",
+    "register": "neutral",
+    "commonMistake": "Stress moves: the verb is trans-FER, the noun is TRANS-fer. Also say 'transfer TO', not 'transfer at'.",
+    "tags": [
+      "money",
+      "technology"
+    ],
+    "family": [
+      "transfer (verb)",
+      "transfer (noun)",
+      "transferable (adjective)"
+    ],
+    "synonyms": [
+      "move",
+      "shift",
+      "relocate",
+      "pass on"
+    ]
+  },
+  {
+    "id": "v-w-12-025",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "transform",
+    "pos": "verb",
+    "meaning": "To change something completely, usually in a way that improves it.",
+    "ipa": "/trænsˈfɔrm/",
+    "collocations": [
+      "transform the way",
+      "completely transform",
+      "transform X into Y",
+      "be transformed by",
+      "radically transform"
+    ],
+    "examples": [
+      "Online banking has transformed the way people manage their money.",
+      "The new layout transformed a confusing page into a clear one."
+    ],
+    "cloze": "Cheap solar panels could ____ energy access in rural areas.",
+    "clozeAnswer": "transform",
+    "register": "neutral",
+    "commonMistake": "Not 'transform to' for the result - say 'transform X INTO Y'. Do not overuse it for small changes; use 'improve' or 'adjust'.",
+    "tags": [
+      "change",
+      "technology",
+      "essay-language"
+    ],
+    "family": [
+      "transform (verb)",
+      "transformation (noun)",
+      "transformative (adjective)"
+    ],
+    "synonyms": [
+      "revolutionize",
+      "overhaul",
+      "change",
+      "reshape"
+    ],
+    "opposites": [
+      "preserve",
+      "maintain"
+    ]
+  },
+  {
+    "id": "v-w-12-026",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "transient",
+    "pos": "adjective",
+    "meaning": "Lasting for only a short time, or staying in a place for only a short time.",
+    "ipa": "/ˈtrænʃənt/",
+    "collocations": [
+      "a transient population",
+      "transient effects",
+      "a transient phase",
+      "largely transient",
+      "transient workers"
+    ],
+    "examples": [
+      "The spike in traffic was transient and disappeared after the news cycle ended.",
+      "Tourist towns often have a transient population that changes every season."
+    ],
+    "cloze": "Most side effects of the treatment are mild and ____.",
+    "clozeAnswer": "transient",
+    "register": "academic",
+    "commonMistake": "Do not confuse 'transient' (short-lived) with 'transparent' (clear) or 'transition' (change).",
+    "tags": [
+      "time",
+      "change"
+    ],
+    "family": [
+      "transient (adjective)",
+      "transient (noun)",
+      "transience (noun)"
+    ],
+    "synonyms": [
+      "temporary",
+      "fleeting",
+      "short-lived",
+      "passing"
+    ],
+    "opposites": [
+      "permanent",
+      "lasting",
+      "enduring"
+    ]
+  },
+  {
+    "id": "v-w-12-027",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "transition",
+    "pos": "noun",
+    "meaning": "The process of changing from one state or system to another.",
+    "ipa": "/trænˈzɪʃən/",
+    "collocations": [
+      "a smooth transition",
+      "the transition from X to Y",
+      "make the transition",
+      "a period of transition",
+      "energy transition"
+    ],
+    "examples": [
+      "We will support your team during the transition to the new platform.",
+      "The transition from school to university is hard for many students."
+    ],
+    "cloze": "The handover plan should ensure a smooth ____ when the new manager arrives.",
+    "clozeAnswer": "transition",
+    "register": "neutral",
+    "commonMistake": "Not 'the transition of paper to digital' - say 'the transition FROM paper TO digital'. The verb is also 'transition to': 'we transitioned to cloud servers'.",
+    "tags": [
+      "change",
+      "projects"
+    ],
+    "family": [
+      "transition (noun)",
+      "transition (verb)",
+      "transitional (adjective)"
+    ],
+    "synonyms": [
+      "change",
+      "shift",
+      "move",
+      "changeover"
+    ]
+  },
+  {
+    "id": "v-w-12-028",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "transparent",
+    "pos": "adjective",
+    "meaning": "Open and honest, so that people can see clearly how something is done.",
+    "ipa": "/trænsˈpɛrənt/",
+    "collocations": [
+      "transparent pricing",
+      "fully transparent",
+      "be transparent about",
+      "a transparent process",
+      "open and transparent"
+    ],
+    "examples": [
+      "We try to be transparent about costs, so every estimate lists the hours for each task.",
+      "Voters expect a transparent process for spending public money."
+    ],
+    "cloze": "Clients trust agencies that are ____ about delays instead of hiding them.",
+    "clozeAnswer": "transparent",
+    "register": "business",
+    "commonMistake": "Not 'transparent with the price' - say 'transparent ABOUT pricing' or 'transparent WITH clients'.",
+    "tags": [
+      "trust",
+      "business"
+    ],
+    "family": [
+      "transparent (adjective)",
+      "transparency (noun)",
+      "transparently (adverb)"
+    ],
+    "synonyms": [
+      "open",
+      "honest",
+      "clear",
+      "candid"
+    ],
+    "opposites": [
+      "secretive",
+      "opaque",
+      "hidden"
+    ]
+  },
+  {
+    "id": "v-w-12-029",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "trend",
+    "pos": "noun",
+    "meaning": "A general direction in which something is changing or developing.",
+    "ipa": "/trɛnd/",
+    "collocations": [
+      "a growing trend",
+      "an upward trend",
+      "follow the trend",
+      "the latest trends",
+      "reverse the trend"
+    ],
+    "examples": [
+      "The graph shows an upward trend in online sales between 2015 and 2025.",
+      "Remote work began as a short-term response but became a lasting trend."
+    ],
+    "cloze": "There is a growing ____ toward subscription pricing in the software industry.",
+    "clozeAnswer": "trend",
+    "register": "neutral",
+    "commonMistake": "Not 'a trend of more people working from home' - say 'a trend TOWARD remote work' or 'a trend IN sales'.",
+    "tags": [
+      "data",
+      "change",
+      "ielts-task-1"
+    ],
+    "family": [
+      "trend (noun)",
+      "trend (verb)",
+      "trendy (adjective)",
+      "trending (adjective)"
+    ],
+    "synonyms": [
+      "pattern",
+      "tendency",
+      "movement",
+      "shift"
+    ]
+  },
+  {
+    "id": "v-w-12-030",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "trigger",
+    "pos": "verb",
+    "meaning": "To make something happen suddenly, often a bad reaction or event.",
+    "ipa": "/ˈtrɪɡɚ/",
+    "collocations": [
+      "trigger a reaction",
+      "trigger an alert",
+      "trigger a debate",
+      "be triggered by",
+      "trigger a crisis"
+    ],
+    "examples": [
+      "A single failed payment can trigger an automatic email to the customer.",
+      "The new tax triggered a wave of protests across the country."
+    ],
+    "cloze": "The minister's comments ____ a heated debate about free speech online.",
+    "clozeAnswer": "triggered",
+    "register": "neutral",
+    "commonMistake": "Not 'trigger to a crisis' - it takes a direct object: 'trigger a crisis'. Compare 'lead TO a crisis'.",
+    "tags": [
+      "cause-effect",
+      "technology"
+    ],
+    "family": [
+      "trigger (verb)",
+      "trigger (noun)"
+    ],
+    "synonyms": [
+      "cause",
+      "spark",
+      "set off",
+      "provoke"
+    ],
+    "opposites": [
+      "prevent",
+      "stop"
+    ]
+  },
+  {
+    "id": "v-w-12-031",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "trite",
+    "pos": "adjective",
+    "meaning": "Used so often that it no longer seems interesting, original or sincere.",
+    "ipa": "/traɪt/",
+    "collocations": [
+      "sound trite",
+      "a trite phrase",
+      "trite advice",
+      "at the risk of sounding trite",
+      "trite but true"
+    ],
+    "examples": [
+      "'Think outside the box' has become a trite phrase in business writing.",
+      "At the risk of sounding trite, the best way to improve is to practice every day."
+    ],
+    "cloze": "Examiners are not impressed by ____ expressions such as 'every coin has two sides'.",
+    "clozeAnswer": "trite",
+    "register": "formal",
+    "commonMistake": "Use it for ideas and phrases, not for people. Not 'a trite person' - say 'a trite remark'.",
+    "tags": [
+      "writing-style",
+      "ielts-writing"
+    ],
+    "family": [
+      "trite (adjective)",
+      "tritely (adverb)",
+      "triteness (noun)"
+    ],
+    "synonyms": [
+      "clichéd",
+      "hackneyed",
+      "banal",
+      "overused"
+    ],
+    "opposites": [
+      "original",
+      "fresh",
+      "novel"
+    ]
+  },
+  {
+    "id": "v-w-12-032",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "turnover",
+    "pos": "noun",
+    "meaning": "The rate at which people leave a company and are replaced, or the total money a business earns.",
+    "ipa": "/ˈtɝnˌoʊvɚ/",
+    "collocations": [
+      "high staff turnover",
+      "employee turnover",
+      "reduce turnover",
+      "annual turnover",
+      "turnover rate"
+    ],
+    "examples": [
+      "High staff turnover means the client keeps changing the person we report to.",
+      "Better training and fair pay helped the company reduce employee turnover."
+    ],
+    "cloze": "The call center struggles with high ____ because the work is stressful and poorly paid.",
+    "clozeAnswer": "turnover",
+    "register": "business",
+    "commonMistake": "In American business English, 'turnover' usually means staff leaving; for money earned, Americans more often say 'revenue' or 'sales'.",
+    "tags": [
+      "business",
+      "hr"
+    ],
+    "family": [
+      "turnover (noun)",
+      "turn over (phrasal verb)"
+    ],
+    "synonyms": [
+      "attrition",
+      "staff churn",
+      "revenue"
+    ],
+    "opposites": [
+      "retention"
+    ]
+  },
+  {
+    "id": "v-w-12-033",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "ubiquitous",
+    "pos": "adjective",
+    "meaning": "Seeming to be everywhere at the same time.",
+    "ipa": "/juˈbɪkwətəs/",
+    "collocations": [
+      "become ubiquitous",
+      "almost ubiquitous",
+      "the ubiquitous smartphone",
+      "ubiquitous in",
+      "ubiquitous presence"
+    ],
+    "examples": [
+      "Video calls have become ubiquitous in client work since 2020.",
+      "Advertising is now so ubiquitous that many people no longer notice it."
+    ],
+    "cloze": "Security cameras are now ____ in large cities.",
+    "clozeAnswer": "ubiquitous",
+    "register": "formal",
+    "commonMistake": "Not 'very ubiquitous' - it already means 'everywhere'; say 'almost ubiquitous' or 'increasingly ubiquitous'. Spell it u-b-i-q-u-i-t-o-u-s.",
+    "tags": [
+      "technology",
+      "society",
+      "essay-language"
+    ],
+    "family": [
+      "ubiquitous (adjective)",
+      "ubiquity (noun)",
+      "ubiquitously (adverb)"
+    ],
+    "synonyms": [
+      "omnipresent",
+      "everywhere",
+      "pervasive",
+      "universal"
+    ],
+    "opposites": [
+      "rare",
+      "scarce"
+    ]
+  },
+  {
+    "id": "v-w-12-034",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "ultimately",
+    "pos": "adverb",
+    "meaning": "In the end, after a long process, or at the most basic level.",
+    "ipa": "/ˈʌltəmətli/",
+    "collocations": [
+      "ultimately responsible for",
+      "ultimately lead to",
+      "ultimately decide",
+      "but ultimately",
+      "ultimately depends on"
+    ],
+    "examples": [
+      "We can advise you, but ultimately the decision is yours.",
+      "Cutting the testing budget may ultimately cost more than it saves."
+    ],
+    "cloze": "Whether the campaign works ____ depends on the quality of the product.",
+    "clozeAnswer": "ultimately",
+    "register": "neutral",
+    "commonMistake": "Not 'ultimately' to mean 'recently' or 'lately' - it means 'in the end'. Do not confuse it with 'ultimate' (the adjective).",
+    "tags": [
+      "linking",
+      "conclusions",
+      "essay-language"
+    ],
+    "family": [
+      "ultimate (adjective)",
+      "ultimately (adverb)"
+    ],
+    "synonyms": [
+      "in the end",
+      "eventually",
+      "finally",
+      "fundamentally"
+    ]
+  },
+  {
+    "id": "v-w-12-035",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "unanimous",
+    "pos": "adjective",
+    "meaning": "Agreed on by everyone in a group.",
+    "ipa": "/juˈnænəməs/",
+    "collocations": [
+      "a unanimous decision",
+      "a unanimous vote",
+      "unanimous support",
+      "unanimous agreement",
+      "almost unanimous"
+    ],
+    "examples": [
+      "The board reached a unanimous decision to approve the merger.",
+      "Feedback on the new design was almost unanimous: users loved it."
+    ],
+    "cloze": "The proposal passed with ____ support from all twelve members.",
+    "clozeAnswer": "unanimous",
+    "register": "formal",
+    "commonMistake": "Write 'a unanimous', not 'an unanimous' (it begins with a /j/ sound). Not 'unanimous people' - it describes decisions and votes.",
+    "tags": [
+      "decisions",
+      "meetings"
+    ],
+    "family": [
+      "unanimous (adjective)",
+      "unanimously (adverb)",
+      "unanimity (noun)"
+    ],
+    "synonyms": [
+      "united",
+      "undivided",
+      "with one voice"
+    ],
+    "opposites": [
+      "divided",
+      "split"
+    ]
+  },
+  {
+    "id": "v-w-12-036",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "undergo",
+    "pos": "verb",
+    "meaning": "To experience a process of change, or something difficult or unpleasant.",
+    "ipa": "/ˌʌndɚˈɡoʊ/",
+    "collocations": [
+      "undergo surgery",
+      "undergo changes",
+      "undergo training",
+      "undergo a transformation",
+      "undergo testing"
+    ],
+    "examples": [
+      "All new developers undergo two weeks of training before they work on client code.",
+      "The retail industry has undergone huge changes since online shopping became common."
+    ],
+    "cloze": "The app will ____ a full security test before it is released to the public.",
+    "clozeAnswer": "undergo",
+    "register": "formal",
+    "commonMistake": "The subject is the thing that changes: 'The city underwent changes', not 'Changes underwent the city'. Past forms: 'underwent', 'undergone'.",
+    "tags": [
+      "change",
+      "process"
+    ],
+    "family": [
+      "undergo (verb)"
+    ],
+    "synonyms": [
+      "experience",
+      "go through",
+      "be subjected to",
+      "endure"
+    ]
+  },
+  {
+    "id": "v-w-12-037",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "underlying",
+    "pos": "adjective",
+    "meaning": "Real and basic but not immediately obvious.",
+    "ipa": "/ˌʌndɚˈlaɪɪŋ/",
+    "collocations": [
+      "the underlying cause",
+      "underlying problems",
+      "underlying assumptions",
+      "underlying health conditions",
+      "the underlying reason"
+    ],
+    "examples": [
+      "Restarting the server fixed the error, but we still need to find the underlying cause.",
+      "Poverty is often the underlying reason for poor school results."
+    ],
+    "cloze": "The survey revealed several ____ problems with how the teams communicate.",
+    "clozeAnswer": "underlying",
+    "register": "academic",
+    "commonMistake": "Use it before a noun: 'the underlying cause'. Not 'the cause is underlying' - say 'the cause lies deeper' or 'the cause underlies...'.",
+    "tags": [
+      "causes",
+      "analysis",
+      "essay-language"
+    ],
+    "family": [
+      "underlie (verb)",
+      "underlying (adjective)"
+    ],
+    "synonyms": [
+      "fundamental",
+      "root",
+      "basic",
+      "hidden"
+    ],
+    "opposites": [
+      "surface",
+      "superficial"
+    ]
+  },
+  {
+    "id": "v-w-12-038",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "undermine",
+    "pos": "verb",
+    "meaning": "To slowly make something weaker or less effective.",
+    "ipa": "/ˌʌndɚˈmaɪn/",
+    "collocations": [
+      "undermine confidence",
+      "undermine trust",
+      "undermine the authority of",
+      "seriously undermine",
+      "undermine efforts to"
+    ],
+    "examples": [
+      "Changing the scope every week undermines the team's confidence in the plan.",
+      "Fake reviews undermine trust in online shopping."
+    ],
+    "cloze": "Repeated delays could ____ the client's trust in our agency.",
+    "clozeAnswer": "undermine",
+    "register": "formal",
+    "commonMistake": "Not 'undermine to the project' - it takes a direct object: 'undermine the project'. It means weaken, not 'look down on' (that is 'underestimate' or 'belittle').",
+    "tags": [
+      "trust",
+      "argument"
+    ],
+    "family": [
+      "undermine (verb)"
+    ],
+    "synonyms": [
+      "weaken",
+      "erode",
+      "damage",
+      "sabotage"
+    ],
+    "opposites": [
+      "strengthen",
+      "reinforce",
+      "support"
+    ]
+  },
+  {
+    "id": "v-w-12-039",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "undertake",
+    "pos": "verb",
+    "meaning": "To accept and start a task, project or responsibility.",
+    "ipa": "/ˌʌndɚˈteɪk/",
+    "collocations": [
+      "undertake a project",
+      "undertake research",
+      "undertake a review",
+      "undertake to do",
+      "undertake a study"
+    ],
+    "examples": [
+      "Before we undertake a project of this size, we need a signed scope of work.",
+      "The university undertook a study of student mental health."
+    ],
+    "cloze": "The firm agreed to ____ a full review of its security practices.",
+    "clozeAnswer": "undertake",
+    "register": "formal",
+    "commonMistake": "Past forms are 'undertook' and 'undertaken'. Do not confuse it with 'undertaker' (a person who organizes funerals).",
+    "tags": [
+      "projects",
+      "research"
+    ],
+    "family": [
+      "undertake (verb)",
+      "undertaking (noun)"
+    ],
+    "synonyms": [
+      "carry out",
+      "take on",
+      "embark on",
+      "conduct"
+    ],
+    "opposites": [
+      "abandon",
+      "decline"
+    ]
+  },
+  {
+    "id": "v-w-12-040",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "unequivocal",
+    "pos": "adjective",
+    "meaning": "Completely clear, with no doubt or other possible meaning.",
+    "ipa": "/ˌʌnɪˈkwɪvəkəl/",
+    "collocations": [
+      "unequivocal support",
+      "an unequivocal answer",
+      "unequivocal evidence",
+      "an unequivocal commitment",
+      "be unequivocal about"
+    ],
+    "examples": [
+      "The board gave its unequivocal support to the new strategy.",
+      "Scientists say the evidence that the climate is warming is unequivocal."
+    ],
+    "cloze": "The client's answer was ____: they wanted the site live before the holiday season.",
+    "clozeAnswer": "unequivocal",
+    "register": "formal",
+    "commonMistake": "Not 'unequivocable' - that is a common error. The correct word is 'unequivocal'.",
+    "tags": [
+      "certainty",
+      "argument"
+    ],
+    "family": [
+      "unequivocal (adjective)",
+      "unequivocally (adverb)",
+      "equivocal (adjective)",
+      "equivocate (verb)"
+    ],
+    "synonyms": [
+      "unambiguous",
+      "clear-cut",
+      "definite",
+      "categorical"
+    ],
+    "opposites": [
+      "ambiguous",
+      "equivocal",
+      "vague"
+    ]
+  },
+  {
+    "id": "v-w-12-041",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "unique",
+    "pos": "adjective",
+    "meaning": "Being the only one of its kind, or very special and unusual.",
+    "ipa": "/juˈnik/",
+    "collocations": [
+      "a unique opportunity",
+      "unique to",
+      "a unique selling point",
+      "truly unique",
+      "unique challenges"
+    ],
+    "examples": [
+      "Each client has unique needs, so we never reuse a proposal without changes.",
+      "This problem is not unique to small companies; large firms face it too."
+    ],
+    "cloze": "The startup's ____ selling point is that it offers support in twelve languages.",
+    "clozeAnswer": "unique",
+    "register": "neutral",
+    "commonMistake": "Write 'a unique' (not 'an unique') because it starts with a /j/ sound. Careful writers avoid 'very unique'; say 'truly unique' or 'unusual'.",
+    "tags": [
+      "description",
+      "marketing"
+    ],
+    "family": [
+      "unique (adjective)",
+      "uniquely (adverb)",
+      "uniqueness (noun)"
+    ],
+    "synonyms": [
+      "distinctive",
+      "one of a kind",
+      "singular",
+      "special"
+    ],
+    "opposites": [
+      "common",
+      "ordinary",
+      "typical"
+    ]
+  },
+  {
+    "id": "v-w-12-042",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "unprecedented",
+    "pos": "adjective",
+    "meaning": "Never having happened or existed before.",
+    "ipa": "/ʌnˈprɛsəˌdɛntɪd/",
+    "collocations": [
+      "an unprecedented level of",
+      "unprecedented growth",
+      "on an unprecedented scale",
+      "unprecedented times",
+      "almost unprecedented"
+    ],
+    "examples": [
+      "The platform saw unprecedented demand on the first day of the sale.",
+      "Artificial intelligence is changing work on an unprecedented scale."
+    ],
+    "cloze": "The region has experienced ____ levels of rainfall this year.",
+    "clozeAnswer": "unprecedented",
+    "register": "formal",
+    "commonMistake": "Do not use it for things that are only unusual - it means 'never before'. Spell it un-pre-ce-dent-ed (from 'precedent').",
+    "tags": [
+      "change",
+      "description",
+      "essay-language"
+    ],
+    "family": [
+      "unprecedented (adjective)",
+      "precedent (noun)",
+      "unprecedentedly (adverb)"
+    ],
+    "synonyms": [
+      "unparalleled",
+      "record-breaking",
+      "unheard of",
+      "extraordinary"
+    ],
+    "opposites": [
+      "routine",
+      "familiar",
+      "commonplace"
+    ]
+  },
+  {
+    "id": "v-w-12-043",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "untenable",
+    "pos": "adjective",
+    "meaning": "Impossible to defend, continue or accept.",
+    "ipa": "/ʌnˈtɛnəbəl/",
+    "collocations": [
+      "an untenable position",
+      "an untenable situation",
+      "become untenable",
+      "an untenable argument",
+      "economically untenable"
+    ],
+    "examples": [
+      "With three key staff gone, the project timeline became untenable.",
+      "The minister's position was untenable after the report was published."
+    ],
+    "cloze": "Paying for two offices with half the clients is financially ____.",
+    "clozeAnswer": "untenable",
+    "register": "formal",
+    "commonMistake": "It is mostly used after 'be' or 'become' or before 'position / situation'. Do not confuse it with 'unattainable' (impossible to reach).",
+    "tags": [
+      "argument",
+      "decisions"
+    ],
+    "family": [
+      "untenable (adjective)",
+      "tenable (adjective)"
+    ],
+    "synonyms": [
+      "indefensible",
+      "unsustainable",
+      "unworkable",
+      "unjustifiable"
+    ],
+    "opposites": [
+      "tenable",
+      "defensible",
+      "sustainable"
+    ]
+  },
+  {
+    "id": "v-w-12-044",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "unveil",
+    "pos": "verb",
+    "meaning": "To show or announce something new to the public for the first time.",
+    "ipa": "/ʌnˈveɪl/",
+    "collocations": [
+      "unveil a plan",
+      "unveil a new product",
+      "officially unveil",
+      "unveil a strategy",
+      "be unveiled at"
+    ],
+    "examples": [
+      "The company will unveil its new app at the conference in June.",
+      "The mayor unveiled a plan to plant ten thousand trees."
+    ],
+    "cloze": "The government is expected to ____ its new climate strategy next week.",
+    "clozeAnswer": "unveil",
+    "register": "formal",
+    "commonMistake": "Use it for official announcements of plans or products, not for small personal news. Not 'unveil about' - say 'unveil a plan'.",
+    "tags": [
+      "marketing",
+      "news"
+    ],
+    "family": [
+      "unveil (verb)",
+      "unveiling (noun)",
+      "veil (noun)"
+    ],
+    "synonyms": [
+      "reveal",
+      "launch",
+      "introduce",
+      "announce"
+    ],
+    "opposites": [
+      "conceal",
+      "hide"
+    ]
+  },
+  {
+    "id": "v-w-12-045",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "unwieldy",
+    "pos": "adjective",
+    "meaning": "Too large, complex or badly organized to manage or use easily.",
+    "ipa": "/ʌnˈwildi/",
+    "collocations": [
+      "an unwieldy process",
+      "an unwieldy system",
+      "become unwieldy",
+      "unwieldy bureaucracy",
+      "large and unwieldy"
+    ],
+    "examples": [
+      "The approval process had become so unwieldy that simple changes took weeks.",
+      "With forty columns, the spreadsheet was too unwieldy to use in meetings."
+    ],
+    "cloze": "As the company grew, its old customer database became slow and ____.",
+    "clozeAnswer": "unwieldy",
+    "register": "formal",
+    "commonMistake": "Spell it 'unwieldy' (from 'wield'), not 'unweildy'. Use it for systems and objects, not for people.",
+    "tags": [
+      "process",
+      "organizations"
+    ],
+    "family": [
+      "unwieldy (adjective)",
+      "wield (verb)",
+      "unwieldiness (noun)"
+    ],
+    "synonyms": [
+      "cumbersome",
+      "clumsy",
+      "awkward",
+      "unmanageable"
+    ],
+    "opposites": [
+      "streamlined",
+      "manageable",
+      "handy"
+    ]
+  },
+  {
+    "id": "v-w-12-046",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "update",
+    "pos": "noun",
+    "meaning": "The newest information about something, or a newer version of software.",
+    "ipa": "/ˈʌpˌdeɪt/",
+    "collocations": [
+      "a quick update",
+      "a status update",
+      "give an update on",
+      "a software update",
+      "regular updates"
+    ],
+    "examples": [
+      "I'll send you a quick update on the project by the end of the day.",
+      "The latest software update fixed the login problem."
+    ],
+    "cloze": "Could you give the team a short ____ on the budget at the start of the meeting?",
+    "clozeAnswer": "update",
+    "register": "business",
+    "commonMistake": "Say 'an update ON the project', not 'an update of the project' or 'an update about the project status'. The noun is stressed UP-date; the verb is up-DATE.",
+    "tags": [
+      "communication",
+      "projects"
+    ],
+    "family": [
+      "update (noun)",
+      "update (verb)",
+      "updated (adjective)",
+      "up to date (adjective)"
+    ],
+    "synonyms": [
+      "report",
+      "briefing",
+      "news",
+      "progress report"
+    ]
+  },
+  {
+    "id": "v-w-12-047",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "upfront",
+    "pos": "adjective",
+    "meaning": "Paid or done at the start, or honest and direct about something.",
+    "ipa": "/ˌʌpˈfrʌnt/",
+    "collocations": [
+      "an upfront payment",
+      "upfront costs",
+      "be upfront about",
+      "upfront fees",
+      "pay upfront"
+    ],
+    "examples": [
+      "We ask for a 30 percent upfront payment before work begins.",
+      "I prefer to be upfront about risks so there are no surprises later."
+    ],
+    "cloze": "Solar panels have high ____ costs, but they save money over time.",
+    "clozeAnswer": "upfront",
+    "register": "business",
+    "commonMistake": "Not 'be upfront of the price' - say 'be upfront ABOUT the price'. As an adverb it is also 'pay up front' or 'pay upfront'.",
+    "tags": [
+      "payments",
+      "honesty",
+      "contracts"
+    ],
+    "family": [
+      "upfront (adjective)",
+      "upfront (adverb)"
+    ],
+    "synonyms": [
+      "in advance",
+      "frank",
+      "candid"
+    ],
+    "opposites": [
+      "deferred",
+      "evasive"
+    ]
+  },
+  {
+    "id": "v-w-12-048",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "upgrade",
+    "pos": "verb",
+    "meaning": "To change to a better, newer or more powerful version of something.",
+    "ipa": "/ˌʌpˈɡreɪd/",
+    "collocations": [
+      "upgrade to",
+      "upgrade the system",
+      "upgrade your plan",
+      "upgrade the hardware",
+      "a free upgrade"
+    ],
+    "examples": [
+      "If you upgrade to the business plan, you get priority support.",
+      "The school upgraded its computers so students could use modern design software."
+    ],
+    "cloze": "We need to ____ the server before traffic doubles next month.",
+    "clozeAnswer": "upgrade",
+    "register": "neutral",
+    "commonMistake": "Not 'upgrade into a premium plan' - say 'upgrade TO a premium plan'. The noun is stressed UP-grade; the verb is usually up-GRADE.",
+    "tags": [
+      "technology",
+      "sales"
+    ],
+    "family": [
+      "upgrade (verb)",
+      "upgrade (noun)",
+      "upgraded (adjective)"
+    ],
+    "synonyms": [
+      "improve",
+      "update",
+      "enhance",
+      "modernize"
+    ],
+    "opposites": [
+      "downgrade"
+    ]
+  },
+  {
+    "id": "v-w-12-049",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "uphold",
+    "pos": "verb",
+    "meaning": "To support or protect a rule, principle or decision and make sure it continues.",
+    "ipa": "/ʌpˈhoʊld/",
+    "collocations": [
+      "uphold the law",
+      "uphold standards",
+      "uphold a decision",
+      "uphold values",
+      "uphold human rights"
+    ],
+    "examples": [
+      "Our code review process helps us uphold high standards on every project.",
+      "The court upheld the decision to fine the company."
+    ],
+    "cloze": "Journalists have a duty to ____ the principles of accuracy and fairness.",
+    "clozeAnswer": "uphold",
+    "register": "formal",
+    "commonMistake": "Past form is 'upheld', not 'upholded'. Use it for rules and values, not for physical objects ('hold up' a shelf).",
+    "tags": [
+      "law",
+      "values"
+    ],
+    "family": [
+      "uphold (verb)"
+    ],
+    "synonyms": [
+      "maintain",
+      "support",
+      "defend",
+      "preserve"
+    ],
+    "opposites": [
+      "overturn",
+      "violate",
+      "abandon"
+    ]
+  },
+  {
+    "id": "v-w-12-050",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "urgent",
+    "pos": "adjective",
+    "meaning": "Needing attention or action immediately.",
+    "ipa": "/ˈɝdʒənt/",
+    "collocations": [
+      "an urgent request",
+      "urgent attention",
+      "in urgent need of",
+      "an urgent matter",
+      "nothing urgent"
+    ],
+    "examples": [
+      "The client marked the bug as urgent because customers could not pay.",
+      "Many coastal towns are in urgent need of better flood defenses."
+    ],
+    "cloze": "Please call me back as soon as you can - it's an ____ matter about the invoice.",
+    "clozeAnswer": "urgent",
+    "register": "neutral",
+    "commonMistake": "Not 'I need it urgent' - use the adverb: 'I need it urgently'. Say 'in urgent need OF', not 'in urgent need for'.",
+    "tags": [
+      "priorities",
+      "email"
+    ],
+    "family": [
+      "urgent (adjective)",
+      "urgently (adverb)",
+      "urgency (noun)"
+    ],
+    "synonyms": [
+      "pressing",
+      "critical",
+      "time-sensitive"
+    ],
+    "opposites": [
+      "non-urgent",
+      "low-priority"
+    ]
+  },
+  {
+    "id": "v-w-12-051",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "utilize",
+    "pos": "verb",
+    "meaning": "To use something in an effective or practical way.",
+    "ipa": "/ˈjutəˌlaɪz/",
+    "collocations": [
+      "fully utilize",
+      "utilize resources",
+      "effectively utilize",
+      "utilize the potential of",
+      "be underutilized"
+    ],
+    "examples": [
+      "Many small businesses do not fully utilize the data they already collect.",
+      "The hospital utilizes AI tools to sort patient records more quickly."
+    ],
+    "cloze": "Schools should ____ their buildings in the evening for adult classes.",
+    "clozeAnswer": "utilize",
+    "register": "formal",
+    "commonMistake": "Do not use 'utilize' where 'use' is enough - it can sound heavy. American spelling is '-ize': 'utilize', not 'utilise'.",
+    "tags": [
+      "resources",
+      "essay-language"
+    ],
+    "family": [
+      "utilize (verb)",
+      "utilization (noun)",
+      "utility (noun)",
+      "underutilized (adjective)"
+    ],
+    "synonyms": [
+      "use",
+      "employ",
+      "make use of",
+      "exploit"
+    ],
+    "opposites": [
+      "waste",
+      "neglect"
+    ]
+  },
+  {
+    "id": "v-w-12-052",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "vacillate",
+    "pos": "verb",
+    "meaning": "To keep changing your opinion or decision, so you cannot decide.",
+    "ipa": "/ˈvæsəˌleɪt/",
+    "collocations": [
+      "vacillate between",
+      "continue to vacillate",
+      "vacillate over",
+      "vacillating policy",
+      "vacillate wildly"
+    ],
+    "examples": [
+      "The client vacillated between two logo designs for nearly a month.",
+      "The government has vacillated over the tax plan, which worries investors."
+    ],
+    "cloze": "He ____ between accepting the offer and staying in his current job for weeks.",
+    "clozeAnswer": "vacillated",
+    "register": "formal",
+    "commonMistake": "Not 'vacillate from A and B' - say 'vacillate BETWEEN A AND B'. Spell it with one 'c' and two 'l's.",
+    "tags": [
+      "decisions",
+      "personality"
+    ],
+    "family": [
+      "vacillate (verb)",
+      "vacillation (noun)",
+      "vacillating (adjective)"
+    ],
+    "synonyms": [
+      "waver",
+      "hesitate",
+      "dither",
+      "fluctuate"
+    ],
+    "opposites": [
+      "decide",
+      "commit",
+      "stand firm"
+    ]
+  },
+  {
+    "id": "v-w-12-053",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "valid",
+    "pos": "adjective",
+    "meaning": "Based on good reasons, or officially accepted and usable.",
+    "ipa": "/ˈvælɪd/",
+    "collocations": [
+      "a valid point",
+      "a valid argument",
+      "a valid concern",
+      "remain valid",
+      "a valid passport"
+    ],
+    "examples": [
+      "You make a valid point about the cost, so let's look at a cheaper option.",
+      "This offer is valid until the end of the month."
+    ],
+    "cloze": "The client raised a ____ concern about data privacy, and we added a section on it.",
+    "clozeAnswer": "valid",
+    "register": "neutral",
+    "commonMistake": "Not 'a valid reason of' - say 'a valid reason FOR'. Do not confuse 'valid' (acceptable) with 'valuable' (worth a lot).",
+    "tags": [
+      "argument",
+      "essay-language"
+    ],
+    "family": [
+      "valid (adjective)",
+      "validity (noun)",
+      "validate (verb)",
+      "invalid (adjective)",
+      "invalidate (verb)"
+    ],
+    "synonyms": [
+      "sound",
+      "reasonable",
+      "legitimate",
+      "justified"
+    ],
+    "opposites": [
+      "invalid",
+      "unfounded",
+      "expired"
+    ]
+  },
+  {
+    "id": "v-w-12-054",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "validate",
+    "pos": "verb",
+    "meaning": "To check or prove that something is correct, true or useful.",
+    "ipa": "/ˈvæləˌdeɪt/",
+    "collocations": [
+      "validate an idea",
+      "validate the data",
+      "validate assumptions",
+      "be validated by",
+      "validate user input"
+    ],
+    "examples": [
+      "Before building the full product, we should validate the idea with a few real users.",
+      "The form validates each field so customers cannot enter an invalid phone number."
+    ],
+    "cloze": "The research team used a second survey to ____ their early findings.",
+    "clozeAnswer": "validate",
+    "register": "formal",
+    "commonMistake": "Not 'validate about the results' - no preposition: 'validate the results'. It can also mean making someone feel their feelings are reasonable: 'validate her concerns'.",
+    "tags": [
+      "testing",
+      "startups"
+    ],
+    "family": [
+      "validate (verb)",
+      "validation (noun)",
+      "valid (adjective)",
+      "validity (noun)"
+    ],
+    "synonyms": [
+      "confirm",
+      "verify",
+      "prove",
+      "test"
+    ],
+    "opposites": [
+      "invalidate",
+      "disprove"
+    ]
+  },
+  {
+    "id": "v-w-12-055",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "valuable",
+    "pos": "adjective",
+    "meaning": "Very useful or important, or worth a lot of money.",
+    "ipa": "/ˈvæljuəbəl/",
+    "collocations": [
+      "valuable experience",
+      "valuable feedback",
+      "a valuable lesson",
+      "extremely valuable",
+      "valuable insight into"
+    ],
+    "examples": [
+      "Your feedback on the first draft was extremely valuable.",
+      "Working with international clients gave her valuable experience in negotiation."
+    ],
+    "cloze": "Failing the first exam taught him a ____ lesson about time management.",
+    "clozeAnswer": "valuable",
+    "register": "neutral",
+    "commonMistake": "Not 'valueable' - drop the 'e'. And 'invaluable' means VERY valuable, not 'not valuable'.",
+    "tags": [
+      "feedback",
+      "experience"
+    ],
+    "family": [
+      "value (noun)",
+      "value (verb)",
+      "valuable (adjective)",
+      "invaluable (adjective)",
+      "valuables (noun)"
+    ],
+    "synonyms": [
+      "useful",
+      "beneficial",
+      "precious",
+      "worthwhile"
+    ],
+    "opposites": [
+      "worthless",
+      "useless"
+    ]
+  },
+  {
+    "id": "v-w-12-056",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "vary",
+    "pos": "verb",
+    "meaning": "To be different in different situations, or to change in amount or level.",
+    "ipa": "/ˈvɛri/",
+    "collocations": [
+      "vary from X to Y",
+      "vary widely",
+      "vary considerably",
+      "vary according to",
+      "prices vary"
+    ],
+    "examples": [
+      "Prices vary depending on the number of pages and the features you need.",
+      "Attitudes toward remote work vary widely between countries."
+    ],
+    "cloze": "Response times ____ considerably from one support agent to another.",
+    "clozeAnswer": "vary",
+    "register": "academic",
+    "commonMistake": "Not 'vary between 10 to 20' - say 'vary FROM 10 TO 20' or 'vary BETWEEN 10 AND 20'. Do not confuse 'vary' with 'very'.",
+    "tags": [
+      "data",
+      "comparison",
+      "ielts-task-1"
+    ],
+    "family": [
+      "vary (verb)",
+      "variety (noun)",
+      "variation (noun)",
+      "various (adjective)",
+      "variable (adjective)",
+      "varied (adjective)"
+    ],
+    "synonyms": [
+      "differ",
+      "fluctuate",
+      "range",
+      "change"
+    ],
+    "opposites": [
+      "stay the same",
+      "remain constant"
+    ]
+  },
+  {
+    "id": "v-w-12-057",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "venue",
+    "pos": "noun",
+    "meaning": "The place where an event such as a meeting, concert or conference happens.",
+    "ipa": "/ˈvɛnju/",
+    "collocations": [
+      "book a venue",
+      "the venue for",
+      "a conference venue",
+      "change of venue",
+      "a suitable venue"
+    ],
+    "examples": [
+      "We booked a small venue near the station for the product launch.",
+      "The city plans to build a new sports venue for international events."
+    ],
+    "cloze": "The organizers announced a change of ____ because the hotel was overbooked.",
+    "clozeAnswer": "venue",
+    "register": "neutral",
+    "commonMistake": "Not 'the venue of the meeting is at the hotel' - say 'the venue FOR the meeting is the hotel' or 'the meeting will be held at...'.",
+    "tags": [
+      "events",
+      "business"
+    ],
+    "family": [
+      "venue (noun)"
+    ],
+    "synonyms": [
+      "location",
+      "site",
+      "place"
+    ]
+  },
+  {
+    "id": "v-w-12-058",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "verbose",
+    "pos": "adjective",
+    "meaning": "Using more words than needed, so that writing or speech is hard to follow.",
+    "ipa": "/vɚˈboʊs/",
+    "collocations": [
+      "overly verbose",
+      "a verbose style",
+      "verbose writing",
+      "a verbose report",
+      "verbose and repetitive"
+    ],
+    "examples": [
+      "The first draft was too verbose, so we cut it from three pages to one.",
+      "Verbose answers can lower your IELTS score if they lose the main point."
+    ],
+    "cloze": "Clients rarely read ____ proposals, so keep each section short.",
+    "clozeAnswer": "verbose",
+    "register": "formal",
+    "commonMistake": "It is negative. Do not use it to praise someone's rich vocabulary; say 'articulate' or 'eloquent' instead.",
+    "tags": [
+      "writing-style",
+      "tone"
+    ],
+    "family": [
+      "verbose (adjective)",
+      "verbosity (noun)",
+      "verbosely (adverb)"
+    ],
+    "synonyms": [
+      "wordy",
+      "long-winded",
+      "rambling",
+      "prolix"
+    ],
+    "opposites": [
+      "concise",
+      "succinct",
+      "brief"
+    ]
+  },
+  {
+    "id": "v-w-12-059",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "verify",
+    "pos": "verb",
+    "meaning": "To check that something is true, correct or real.",
+    "ipa": "/ˈvɛrəˌfaɪ/",
+    "collocations": [
+      "verify your identity",
+      "verify the details",
+      "verify that",
+      "independently verified",
+      "verify your email address"
+    ],
+    "examples": [
+      "Before we release the payment, please verify the bank details with the client.",
+      "Journalists should verify a story with two sources before they publish it."
+    ],
+    "cloze": "Click the link we sent you to ____ your email address.",
+    "clozeAnswer": "verify",
+    "register": "formal",
+    "commonMistake": "Not 'verify about the data' - no preposition: 'verify the data' or 'verify THAT the data is correct'.",
+    "tags": [
+      "accuracy",
+      "security"
+    ],
+    "family": [
+      "verify (verb)",
+      "verification (noun)",
+      "verifiable (adjective)",
+      "unverified (adjective)"
+    ],
+    "synonyms": [
+      "confirm",
+      "check",
+      "validate",
+      "authenticate"
+    ]
+  },
+  {
+    "id": "v-w-12-060",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "versatile",
+    "pos": "adjective",
+    "meaning": "Able to do many different things or be used in many different ways.",
+    "ipa": "/ˈvɝsətəl/",
+    "collocations": [
+      "highly versatile",
+      "a versatile tool",
+      "a versatile performer",
+      "versatile enough to",
+      "extremely versatile"
+    ],
+    "examples": [
+      "She is a versatile developer who can work on both design and back-end code.",
+      "A spreadsheet is a surprisingly versatile tool for planning projects."
+    ],
+    "cloze": "The platform is ____ enough to support online shops, blogs and booking systems.",
+    "clozeAnswer": "versatile",
+    "register": "neutral",
+    "commonMistake": "Pronounce the end as /təl/ in American English, not /taɪl/. Do not confuse it with 'volatile' (changing quickly).",
+    "tags": [
+      "skills",
+      "description"
+    ],
+    "family": [
+      "versatile (adjective)",
+      "versatility (noun)"
+    ],
+    "synonyms": [
+      "adaptable",
+      "flexible",
+      "all-around",
+      "multipurpose"
+    ],
+    "opposites": [
+      "limited",
+      "inflexible"
+    ]
+  },
+  {
+    "id": "v-w-12-061",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "version",
+    "pos": "noun",
+    "meaning": "One form of something that is slightly different from other forms of it.",
+    "ipa": "/ˈvɝʒən/",
+    "collocations": [
+      "the latest version",
+      "an updated version",
+      "the final version",
+      "a simplified version",
+      "a free version"
+    ],
+    "examples": [
+      "Please send me the final version of the proposal as a PDF.",
+      "The free version of the app has fewer features but no ads."
+    ],
+    "cloze": "Each witness gave a slightly different ____ of what happened.",
+    "clozeAnswer": "version",
+    "register": "neutral",
+    "commonMistake": "Not 'the last version' when you mean the newest - say 'the latest version'. 'The last version' can mean the final one ever.",
+    "tags": [
+      "documents",
+      "technology"
+    ],
+    "family": [
+      "version (noun)",
+      "versioning (noun)"
+    ],
+    "synonyms": [
+      "edition",
+      "variant",
+      "draft",
+      "form"
+    ]
+  },
+  {
+    "id": "v-w-12-062",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "via",
+    "pos": "preposition",
+    "meaning": "Through or by using a particular person, system or place.",
+    "ipa": "/ˈvaɪə/",
+    "collocations": [
+      "via email",
+      "via a link",
+      "via video call",
+      "available via",
+      "travel via"
+    ],
+    "examples": [
+      "I'll send the contract via email and the invoice via the client portal.",
+      "Most students now access course materials via their phones."
+    ],
+    "cloze": "You can join the meeting ____ the link in the calendar invite.",
+    "clozeAnswer": "via",
+    "register": "formal",
+    "commonMistake": "Not 'via by email' - 'via' already means 'by/through'. In casual speech, 'by email' or 'over the phone' sounds more natural.",
+    "tags": [
+      "communication",
+      "linking"
+    ],
+    "family": [
+      "via (preposition)"
+    ],
+    "synonyms": [
+      "through",
+      "by means of",
+      "by way of"
+    ]
+  },
+  {
+    "id": "v-w-12-063",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "viable",
+    "pos": "adjective",
+    "meaning": "Able to work successfully or be practical in real life.",
+    "ipa": "/ˈvaɪəbəl/",
+    "collocations": [
+      "a viable option",
+      "a viable alternative",
+      "commercially viable",
+      "economically viable",
+      "a viable solution"
+    ],
+    "examples": [
+      "A custom app is not viable on this budget, but a mobile-friendly website is.",
+      "Electric trucks are becoming a viable alternative to diesel ones."
+    ],
+    "cloze": "The idea is interesting, but is it commercially ____ in such a small market?",
+    "clozeAnswer": "viable",
+    "register": "formal",
+    "commonMistake": "Do not confuse 'viable' (able to work) with 'available' or 'variable'. Put it before the noun or after 'be': 'a viable option', 'The plan is viable'.",
+    "tags": [
+      "business",
+      "decisions"
+    ],
+    "family": [
+      "viable (adjective)",
+      "viability (noun)",
+      "unviable (adjective)"
+    ],
+    "synonyms": [
+      "feasible",
+      "workable",
+      "practical",
+      "realistic"
+    ],
+    "opposites": [
+      "unworkable",
+      "impractical",
+      "unviable"
+    ]
+  },
+  {
+    "id": "v-w-12-064",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "vindicate",
+    "pos": "verb",
+    "meaning": "To prove that someone was right or innocent after others doubted them.",
+    "ipa": "/ˈvɪndəˌkeɪt/",
+    "collocations": [
+      "feel vindicated",
+      "be vindicated by",
+      "fully vindicate",
+      "vindicate a decision",
+      "vindicate a claim"
+    ],
+    "examples": [
+      "The strong launch results vindicated her decision to delay for more testing.",
+      "He felt vindicated when the report confirmed his warnings."
+    ],
+    "cloze": "The later data ____ the scientists who had predicted the decline.",
+    "clozeAnswer": "vindicated",
+    "register": "formal",
+    "commonMistake": "Do not confuse 'vindicate' (prove right) with 'vindictive' (wanting revenge). It is often passive: 'was vindicated by the results'.",
+    "tags": [
+      "decisions",
+      "argument"
+    ],
+    "family": [
+      "vindicate (verb)",
+      "vindication (noun)",
+      "vindicated (adjective)"
+    ],
+    "synonyms": [
+      "justify",
+      "prove right",
+      "exonerate",
+      "clear"
+    ],
+    "opposites": [
+      "discredit",
+      "disprove",
+      "incriminate"
+    ]
+  },
+  {
+    "id": "v-w-12-065",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "virtually",
+    "pos": "adverb",
+    "meaning": "Almost completely, or done online instead of in person.",
+    "ipa": "/ˈvɝtʃuəli/",
+    "collocations": [
+      "virtually impossible",
+      "virtually all",
+      "virtually every",
+      "virtually identical",
+      "meet virtually"
+    ],
+    "examples": [
+      "Without the original files, it is virtually impossible to edit the logo.",
+      "Virtually every client now asks for a mobile-friendly design."
+    ],
+    "cloze": "The two versions of the report are ____ identical, apart from the cover page.",
+    "clozeAnswer": "virtually",
+    "register": "neutral",
+    "commonMistake": "Use it with absolute words: 'virtually all / every / impossible / no one'. Not 'virtually good' - say 'very good' or 'almost perfect'.",
+    "tags": [
+      "degree",
+      "remote-work"
+    ],
+    "family": [
+      "virtual (adjective)",
+      "virtually (adverb)"
+    ],
+    "synonyms": [
+      "almost",
+      "nearly",
+      "practically",
+      "all but"
+    ]
+  },
+  {
+    "id": "v-w-12-066",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "visible",
+    "pos": "adjective",
+    "meaning": "Able to be seen or easily noticed.",
+    "ipa": "/ˈvɪzəbəl/",
+    "collocations": [
+      "clearly visible",
+      "highly visible",
+      "visible to",
+      "visible results",
+      "become visible"
+    ],
+    "examples": [
+      "Put the contact button where it is clearly visible on every page.",
+      "The effects of the new policy were visible within six months."
+    ],
+    "cloze": "The damage to the roof was ____ from the street.",
+    "clozeAnswer": "visible",
+    "register": "neutral",
+    "commonMistake": "Not 'visible for everyone' - say 'visible TO everyone'. Spell it -ible, not -able.",
+    "tags": [
+      "design",
+      "description"
+    ],
+    "family": [
+      "visible (adjective)",
+      "visibly (adverb)",
+      "visibility (noun)",
+      "invisible (adjective)",
+      "vision (noun)"
+    ],
+    "synonyms": [
+      "noticeable",
+      "apparent",
+      "evident",
+      "observable"
+    ],
+    "opposites": [
+      "invisible",
+      "hidden"
+    ]
+  },
+  {
+    "id": "v-w-12-067",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "vital",
+    "pos": "adjective",
+    "meaning": "Extremely important or necessary for success or survival.",
+    "ipa": "/ˈvaɪtəl/",
+    "collocations": [
+      "play a vital role in",
+      "absolutely vital",
+      "vital for",
+      "it is vital that",
+      "vital information"
+    ],
+    "examples": [
+      "Clear communication plays a vital role in keeping remote clients happy.",
+      "It is vital that we test the payment system before launch."
+    ],
+    "cloze": "Teachers play a ____ role in helping children develop confidence.",
+    "clozeAnswer": "vital",
+    "register": "neutral",
+    "commonMistake": "Not 'very vital' - vital is already strong; say 'absolutely vital'. After 'it is vital that', use the base verb: 'it is vital that he attend / attends'.",
+    "tags": [
+      "importance",
+      "essay-language"
+    ],
+    "family": [
+      "vital (adjective)",
+      "vitally (adverb)",
+      "vitality (noun)"
+    ],
+    "synonyms": [
+      "essential",
+      "crucial",
+      "critical",
+      "indispensable"
+    ],
+    "opposites": [
+      "unimportant",
+      "minor",
+      "trivial"
+    ]
+  },
+  {
+    "id": "v-w-12-068",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "volatile",
+    "pos": "adjective",
+    "meaning": "Likely to change suddenly and unpredictably, often for the worse.",
+    "ipa": "/ˈvɑlətəl/",
+    "collocations": [
+      "a volatile market",
+      "highly volatile",
+      "volatile prices",
+      "a volatile situation",
+      "politically volatile"
+    ],
+    "examples": [
+      "Cryptocurrency prices are highly volatile, so they are risky for small savers.",
+      "The political situation in the region remains volatile."
+    ],
+    "cloze": "Fuel prices have been extremely ____ this year, which makes budgeting difficult.",
+    "clozeAnswer": "volatile",
+    "register": "formal",
+    "commonMistake": "Pronounce it VOL-a-tl in American English, not vo-LA-tile. Do not confuse it with 'versatile' (useful in many ways).",
+    "tags": [
+      "finance",
+      "risk"
+    ],
+    "family": [
+      "volatile (adjective)",
+      "volatility (noun)"
+    ],
+    "synonyms": [
+      "unstable",
+      "unpredictable",
+      "erratic",
+      "explosive"
+    ],
+    "opposites": [
+      "stable",
+      "steady",
+      "predictable"
+    ]
+  },
+  {
+    "id": "v-w-12-069",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "volume",
+    "pos": "noun",
+    "meaning": "The amount or quantity of something, especially when it is large.",
+    "ipa": "/ˈvɑljum/",
+    "collocations": [
+      "a high volume of",
+      "the sheer volume of",
+      "sales volume",
+      "traffic volume",
+      "increase in volume"
+    ],
+    "examples": [
+      "We receive a high volume of support requests every Monday morning.",
+      "The sheer volume of information online makes it hard to find reliable sources."
+    ],
+    "cloze": "The ____ of online orders doubled during the holiday season.",
+    "clozeAnswer": "volume",
+    "register": "neutral",
+    "commonMistake": "Not 'a big volume of' - say 'a large / high volume of'. Use 'number of' for things you can count one by one in simple contexts.",
+    "tags": [
+      "data",
+      "quantity",
+      "ielts-task-1"
+    ],
+    "family": [
+      "volume (noun)",
+      "voluminous (adjective)"
+    ],
+    "synonyms": [
+      "amount",
+      "quantity",
+      "level",
+      "bulk"
+    ]
+  },
+  {
+    "id": "v-w-12-070",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "voluntary",
+    "pos": "adjective",
+    "meaning": "Done because you choose to, not because you must, or done without payment.",
+    "ipa": "/ˈvɑlənˌtɛri/",
+    "collocations": [
+      "on a voluntary basis",
+      "purely voluntary",
+      "voluntary participation",
+      "a voluntary program",
+      "strictly voluntary"
+    ],
+    "examples": [
+      "Attendance at the Friday training is voluntary, but most of the team joins.",
+      "Participation in the study was voluntary, and anyone could leave at any time."
+    ],
+    "cloze": "Should community service be compulsory for teenagers, or should it remain ____?",
+    "clozeAnswer": "voluntary",
+    "register": "formal",
+    "commonMistake": "Not 'voluntary' as a noun for a person - the person is a 'volunteer'. Say 'She works as a volunteer', not 'as a voluntary'.",
+    "tags": [
+      "society",
+      "work"
+    ],
+    "family": [
+      "voluntary (adjective)",
+      "voluntarily (adverb)",
+      "volunteer (noun)",
+      "volunteer (verb)",
+      "involuntary (adjective)"
+    ],
+    "synonyms": [
+      "optional",
+      "by choice",
+      "elective",
+      "unpaid"
+    ],
+    "opposites": [
+      "compulsory",
+      "mandatory",
+      "obligatory"
+    ]
+  },
+  {
+    "id": "v-w-12-071",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "warrant",
+    "pos": "verb",
+    "meaning": "To make an action or reaction seem necessary or reasonable.",
+    "ipa": "/ˈwɔrənt/",
+    "collocations": [
+      "warrant further investigation",
+      "warrant attention",
+      "the situation warrants",
+      "hardly warrants",
+      "warrant a response"
+    ],
+    "examples": [
+      "The drop in sign-ups is large enough to warrant further investigation.",
+      "A small typo hardly warrants a formal complaint."
+    ],
+    "cloze": "The results are promising and ____ a larger study with more participants.",
+    "clozeAnswer": "warrant",
+    "register": "formal",
+    "commonMistake": "Not 'warrant to investigate' - it takes a noun: 'warrant an investigation'. Do not confuse it with 'guarantee' or 'warranty' (a promise to repair).",
+    "tags": [
+      "argument",
+      "research",
+      "essay-language"
+    ],
+    "family": [
+      "warrant (verb)",
+      "warrant (noun)",
+      "unwarranted (adjective)",
+      "warranty (noun)"
+    ],
+    "synonyms": [
+      "justify",
+      "merit",
+      "deserve",
+      "call for"
+    ]
+  },
+  {
+    "id": "v-w-12-072",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "weakness",
+    "pos": "noun",
+    "meaning": "A part or quality of someone or something that is not good or strong enough.",
+    "ipa": "/ˈwiknəs/",
+    "collocations": [
+      "strengths and weaknesses",
+      "a major weakness",
+      "expose a weakness",
+      "a sign of weakness",
+      "a weakness in the system"
+    ],
+    "examples": [
+      "Every proposal should be honest about the strengths and weaknesses of each option.",
+      "The audit exposed a serious weakness in the company's password policy."
+    ],
+    "cloze": "In the interview, she described impatience as her main ____ and explained how she manages it.",
+    "clozeAnswer": "weakness",
+    "register": "neutral",
+    "commonMistake": "Not 'a weakness of me' - say 'MY weakness' or 'a weakness IN the plan'. 'A weakness FOR chocolate' means you love it.",
+    "tags": [
+      "evaluation",
+      "interviews"
+    ],
+    "family": [
+      "weak (adjective)",
+      "weakness (noun)",
+      "weaken (verb)",
+      "weakly (adverb)"
+    ],
+    "synonyms": [
+      "flaw",
+      "shortcoming",
+      "limitation",
+      "drawback"
+    ],
+    "opposites": [
+      "strength",
+      "advantage"
+    ]
+  },
+  {
+    "id": "v-w-12-073",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "welfare",
+    "pos": "noun",
+    "meaning": "The health, comfort and happiness of a person or group, or government help for people in need.",
+    "ipa": "/ˈwɛlˌfɛr/",
+    "collocations": [
+      "animal welfare",
+      "employee welfare",
+      "the welfare state",
+      "social welfare",
+      "concern for the welfare of"
+    ],
+    "examples": [
+      "Good companies care about employee welfare, not just productivity.",
+      "Critics argue that the welfare system discourages some people from looking for work."
+    ],
+    "cloze": "Strict rules on animal ____ have changed how farms raise chickens.",
+    "clozeAnswer": "welfare",
+    "register": "formal",
+    "commonMistake": "Not 'welfares' - it is uncountable. In American English, 'on welfare' means receiving money from the government.",
+    "tags": [
+      "society",
+      "health",
+      "government"
+    ],
+    "family": [
+      "welfare (noun)",
+      "welfare state (noun)"
+    ],
+    "synonyms": [
+      "well-being",
+      "health",
+      "benefits",
+      "social assistance"
+    ]
+  },
+  {
+    "id": "v-w-12-074",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "whereby",
+    "pos": "adverb",
+    "meaning": "By which, or according to which (used to explain how a system or arrangement works).",
+    "ipa": "/wɛrˈbaɪ/",
+    "collocations": [
+      "a system whereby",
+      "an arrangement whereby",
+      "a process whereby",
+      "a mechanism whereby",
+      "an agreement whereby"
+    ],
+    "examples": [
+      "We use a system whereby every change must be approved by two developers.",
+      "The two firms signed an agreement whereby they share office space."
+    ],
+    "cloze": "Some countries have a program ____ graduates repay their loans only when they earn above a certain salary.",
+    "clozeAnswer": "whereby",
+    "register": "academic",
+    "commonMistake": "Use it after a noun like 'system' or 'process' to explain how it works. Not 'whereby' as a synonym of 'whereas' (which shows contrast).",
+    "tags": [
+      "linking",
+      "essay-language"
+    ],
+    "family": [
+      "whereby (adverb)"
+    ],
+    "synonyms": [
+      "by which",
+      "through which",
+      "under which"
+    ]
+  },
+  {
+    "id": "v-w-12-075",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "widespread",
+    "pos": "adjective",
+    "meaning": "Happening in many places or among many people.",
+    "ipa": "/ˌwaɪdˈsprɛd/",
+    "collocations": [
+      "widespread support",
+      "widespread concern",
+      "widespread use of",
+      "become widespread",
+      "widespread damage"
+    ],
+    "examples": [
+      "The plan to cut library funding caused widespread anger in the city.",
+      "The widespread use of smartphones has changed how people read the news."
+    ],
+    "cloze": "There is ____ concern that automation will replace many office jobs.",
+    "clozeAnswer": "widespread",
+    "register": "neutral",
+    "commonMistake": "Write it as one word: 'widespread', not 'wide spread'. It describes things, not people: say 'widespread fear', not 'widespread people'.",
+    "tags": [
+      "society",
+      "essay-language"
+    ],
+    "family": [
+      "widespread (adjective)",
+      "spread (verb)",
+      "spread (noun)"
+    ],
+    "synonyms": [
+      "common",
+      "extensive",
+      "prevalent",
+      "pervasive"
+    ],
+    "opposites": [
+      "rare",
+      "limited",
+      "isolated"
+    ]
+  },
+  {
+    "id": "v-w-12-076",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "wield",
+    "pos": "verb",
+    "meaning": "To have and use power, authority or influence.",
+    "ipa": "/wild/",
+    "collocations": [
+      "wield power",
+      "wield influence",
+      "wield considerable influence",
+      "wield authority",
+      "wield enormous power"
+    ],
+    "examples": [
+      "A few large platforms wield enormous power over what news people see.",
+      "Although she has no formal title, she wields considerable influence in the team."
+    ],
+    "cloze": "Big tech companies ____ significant influence over government policy.",
+    "clozeAnswer": "wield",
+    "register": "formal",
+    "commonMistake": "Spell it 'wield' (i before e). Use it with 'power', 'influence' and 'authority', not with 'money' ('spend' or 'control' money).",
+    "tags": [
+      "power",
+      "politics",
+      "society"
+    ],
+    "family": [
+      "wield (verb)",
+      "wielder (noun)",
+      "unwieldy (adjective)"
+    ],
+    "synonyms": [
+      "exercise",
+      "exert",
+      "hold",
+      "command"
+    ]
+  },
+  {
+    "id": "v-w-12-077",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "willingness",
+    "pos": "noun",
+    "meaning": "The quality of being happy and ready to do something.",
+    "ipa": "/ˈwɪlɪŋnəs/",
+    "collocations": [
+      "willingness to learn",
+      "show a willingness to",
+      "willingness to compromise",
+      "a lack of willingness",
+      "willingness to pay"
+    ],
+    "examples": [
+      "The client appreciated our willingness to compromise on the timeline.",
+      "Employers often value a willingness to learn more than specific skills."
+    ],
+    "cloze": "Market research measures customers' ____ to pay for premium features.",
+    "clozeAnswer": "willingness",
+    "register": "neutral",
+    "commonMistake": "Not 'willingness of doing' or 'willingness for' - say 'willingness TO do something'.",
+    "tags": [
+      "attitude",
+      "negotiation"
+    ],
+    "family": [
+      "willing (adjective)",
+      "willingly (adverb)",
+      "willingness (noun)",
+      "unwilling (adjective)",
+      "unwillingness (noun)"
+    ],
+    "synonyms": [
+      "readiness",
+      "eagerness",
+      "openness",
+      "inclination"
+    ],
+    "opposites": [
+      "reluctance",
+      "unwillingness"
+    ]
+  },
+  {
+    "id": "v-w-12-078",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "withdraw",
+    "pos": "verb",
+    "meaning": "To take something back or out, or to stop taking part in something.",
+    "ipa": "/wɪðˈdrɔ/",
+    "collocations": [
+      "withdraw money",
+      "withdraw from",
+      "withdraw an offer",
+      "withdraw support",
+      "withdraw a proposal"
+    ],
+    "examples": [
+      "The investor withdrew from the deal after seeing the latest figures.",
+      "You can withdraw cash from any ATM without a fee."
+    ],
+    "cloze": "The company had to ____ the product after customers reported safety problems.",
+    "clozeAnswer": "withdraw",
+    "register": "formal",
+    "commonMistake": "The past forms are irregular: 'withdrew' and 'withdrawn', not 'withdrawed'. Say 'withdraw FROM a race', not 'withdraw of'.",
+    "tags": [
+      "money",
+      "decisions"
+    ],
+    "family": [
+      "withdraw (verb)",
+      "withdrawal (noun)",
+      "withdrawn (adjective)"
+    ],
+    "synonyms": [
+      "pull out",
+      "remove",
+      "retract",
+      "take out"
+    ],
+    "opposites": [
+      "deposit",
+      "join",
+      "commit"
+    ]
+  },
+  {
+    "id": "v-w-12-079",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "withstand",
+    "pos": "verb",
+    "meaning": "To be strong enough not to be harmed or changed by something.",
+    "ipa": "/wɪθˈstænd/",
+    "collocations": [
+      "withstand pressure",
+      "withstand high temperatures",
+      "withstand scrutiny",
+      "withstand the test of time",
+      "built to withstand"
+    ],
+    "examples": [
+      "The servers are designed to withstand sudden spikes in traffic.",
+      "Her argument was strong enough to withstand close scrutiny."
+    ],
+    "cloze": "New buildings in the region must be designed to ____ earthquakes.",
+    "clozeAnswer": "withstand",
+    "register": "formal",
+    "commonMistake": "Past form is 'withstood', not 'withstanded'. Not 'withstand against' - no preposition: 'withstand the storm'.",
+    "tags": [
+      "strength",
+      "technology"
+    ],
+    "family": [
+      "withstand (verb)"
+    ],
+    "synonyms": [
+      "resist",
+      "endure",
+      "survive",
+      "hold up against"
+    ],
+    "opposites": [
+      "give way",
+      "collapse",
+      "succumb"
+    ]
+  },
+  {
+    "id": "v-w-12-080",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "workaround",
+    "pos": "noun",
+    "meaning": "A temporary way of avoiding a problem without fixing its cause.",
+    "ipa": "/ˈwɝkəˌraʊnd/",
+    "collocations": [
+      "find a workaround",
+      "a temporary workaround",
+      "a quick workaround",
+      "a workaround for",
+      "suggest a workaround"
+    ],
+    "examples": [
+      "Until the bug is fixed, here is a quick workaround: export the file as CSV first.",
+      "The team found a workaround for the payment issue within an hour."
+    ],
+    "cloze": "There is no permanent fix yet, but we have a temporary ____ that keeps the site running.",
+    "clozeAnswer": "workaround",
+    "register": "business",
+    "commonMistake": "The noun is one word: 'a workaround'. The verb is two words: 'we can work around the problem'.",
+    "tags": [
+      "technology",
+      "problem-solving",
+      "support"
+    ],
+    "family": [
+      "workaround (noun)",
+      "work around (phrasal verb)"
+    ],
+    "synonyms": [
+      "stopgap",
+      "quick fix",
+      "interim solution"
+    ],
+    "opposites": [
+      "permanent fix",
+      "solution"
+    ]
+  },
+  {
+    "id": "v-w-12-081",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "workload",
+    "pos": "noun",
+    "meaning": "The amount of work that a person or team has to do.",
+    "ipa": "/ˈwɝkˌloʊd/",
+    "collocations": [
+      "a heavy workload",
+      "manage your workload",
+      "reduce the workload",
+      "an increased workload",
+      "share the workload"
+    ],
+    "examples": [
+      "With my current workload, I can start your project on the 15th.",
+      "Teachers often complain that their workload leaves little time for planning."
+    ],
+    "cloze": "We hired a second designer to share the ____ during the busy season.",
+    "clozeAnswer": "workload",
+    "register": "business",
+    "commonMistake": "Not 'a big workload' or 'many workloads' - say 'a heavy workload'. It is usually singular.",
+    "tags": [
+      "work",
+      "time-management"
+    ],
+    "family": [
+      "workload (noun)",
+      "work (noun)",
+      "work (verb)"
+    ],
+    "synonyms": [
+      "volume of work",
+      "commitments",
+      "load"
+    ]
+  },
+  {
+    "id": "v-w-12-082",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "xenophobia",
+    "pos": "noun",
+    "meaning": "Strong dislike or fear of people from other countries.",
+    "ipa": "/ˌzɛnəˈfoʊbiə/",
+    "collocations": [
+      "rising xenophobia",
+      "combat xenophobia",
+      "racism and xenophobia",
+      "a wave of xenophobia",
+      "fuel xenophobia"
+    ],
+    "examples": [
+      "Some politicians fuel xenophobia by blaming migrants for economic problems.",
+      "Schools can help combat xenophobia by teaching students about other cultures."
+    ],
+    "cloze": "Economic crises are often followed by rising ____ and calls to close borders.",
+    "clozeAnswer": "xenophobia",
+    "register": "formal",
+    "commonMistake": "The first sound is /z/, not /ks/: ZEN-o-pho-bia. It is uncountable: not 'a xenophobia'.",
+    "tags": [
+      "society",
+      "immigration",
+      "ielts-writing"
+    ],
+    "family": [
+      "xenophobia (noun)",
+      "xenophobic (adjective)",
+      "xenophobe (noun)"
+    ],
+    "synonyms": [
+      "nativism",
+      "intolerance",
+      "prejudice"
+    ],
+    "opposites": [
+      "tolerance",
+      "openness",
+      "cosmopolitanism"
+    ]
+  },
+  {
+    "id": "v-w-12-083",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "yield",
+    "pos": "verb",
+    "meaning": "To produce a result, profit or amount, or to finally agree to pressure.",
+    "ipa": "/jild/",
+    "collocations": [
+      "yield results",
+      "yield a profit",
+      "yield insights",
+      "yield a return",
+      "yield to pressure"
+    ],
+    "examples": [
+      "The new email campaign yielded far better results than we expected.",
+      "After weeks of protests, the government yielded to public pressure."
+    ],
+    "cloze": "The interviews did not ____ any useful data, so we redesigned the questions.",
+    "clozeAnswer": "yield",
+    "register": "formal",
+    "commonMistake": "Not 'yield to results' - when it means 'produce', there is no preposition: 'yield results'. Use 'yield TO' only for giving in: 'yield to pressure'.",
+    "tags": [
+      "results",
+      "research",
+      "finance"
+    ],
+    "family": [
+      "yield (verb)",
+      "yield (noun)",
+      "unyielding (adjective)"
+    ],
+    "synonyms": [
+      "produce",
+      "generate",
+      "give in",
+      "surrender"
+    ],
+    "opposites": [
+      "resist",
+      "withstand"
+    ]
+  },
+  {
+    "id": "v-w-12-084",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "youth",
+    "pos": "noun",
+    "meaning": "The time of life when someone is young, or young people as a group.",
+    "ipa": "/juθ/",
+    "collocations": [
+      "youth unemployment",
+      "in my youth",
+      "youth culture",
+      "the youth of today",
+      "youth programs"
+    ],
+    "examples": [
+      "Youth unemployment remains high in many southern European countries.",
+      "He spent much of his youth working in his father's shop."
+    ],
+    "cloze": "The government launched a training program to tackle ____ unemployment.",
+    "clozeAnswer": "youth",
+    "register": "neutral",
+    "commonMistake": "Not 'the youths of today' for all young people - say 'young people' or 'the youth of today'. 'Youths' (plural) often sounds negative, like teenage troublemakers.",
+    "tags": [
+      "society",
+      "age"
+    ],
+    "family": [
+      "youth (noun)",
+      "young (adjective)",
+      "youthful (adjective)",
+      "youngster (noun)"
+    ],
+    "synonyms": [
+      "young people",
+      "adolescence",
+      "the young"
+    ],
+    "opposites": [
+      "old age",
+      "adulthood"
+    ]
+  },
+  {
+    "id": "v-w-12-085",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "zealous",
+    "pos": "adjective",
+    "meaning": "Showing great energy and enthusiasm for a belief or goal, sometimes too much.",
+    "ipa": "/ˈzɛləs/",
+    "collocations": [
+      "overly zealous",
+      "a zealous supporter",
+      "zealous in pursuing",
+      "zealous enforcement",
+      "a zealous advocate"
+    ],
+    "examples": [
+      "An overly zealous editor removed half the jokes from the speech.",
+      "She is a zealous advocate for data privacy in every project she joins."
+    ],
+    "cloze": "The rules were fine, but the ____ enforcement made staff afraid to try anything new.",
+    "clozeAnswer": "zealous",
+    "register": "formal",
+    "commonMistake": "Pronounce it ZEL-us, not ZEE-lus (although 'zeal' is /zil/). Do not confuse it with 'jealous'.",
+    "tags": [
+      "personality",
+      "attitude"
+    ],
+    "family": [
+      "zeal (noun)",
+      "zealous (adjective)",
+      "zealously (adverb)",
+      "zealot (noun)",
+      "overzealous (adjective)"
+    ],
+    "synonyms": [
+      "passionate",
+      "fervent",
+      "eager",
+      "ardent"
+    ],
+    "opposites": [
+      "apathetic",
+      "indifferent",
+      "half-hearted"
+    ]
+  }
+]

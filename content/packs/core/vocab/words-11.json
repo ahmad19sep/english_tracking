@@ -1,0 +1,3826 @@
+[
+  {
+    "id": "v-w-11-001",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sacrifice",
+    "pos": "verb, noun",
+    "meaning": "To give up something you value so that you can get something more important.",
+    "ipa": "/ˈsækrəˌfaɪs/",
+    "collocations": [
+      "make sacrifices",
+      "sacrifice quality for speed",
+      "a personal sacrifice",
+      "sacrifice your free time",
+      "be willing to sacrifice"
+    ],
+    "examples": [
+      "Many parents sacrifice their own careers so that their children can study abroad.",
+      "Launching the product early meant sacrificing some features we had promised."
+    ],
+    "cloze": "We should not ____ code quality just to hit an unrealistic deadline.",
+    "clozeAnswer": "sacrifice",
+    "register": "neutral",
+    "commonMistake": "Learners say 'do a sacrifice'. The noun goes with 'make': 'She made a lot of sacrifices to finish her degree.'",
+    "tags": [
+      "work",
+      "choices"
+    ],
+    "family": [
+      "sacrifice (verb)",
+      "sacrifice (noun)",
+      "sacrificial (adjective)"
+    ],
+    "synonyms": [
+      "give up",
+      "forgo",
+      "surrender"
+    ],
+    "opposites": [
+      "keep",
+      "hold on to"
+    ]
+  },
+  {
+    "id": "v-w-11-002",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "safeguard",
+    "pos": "verb, noun",
+    "meaning": "To protect something from harm or loss; or a rule or system that gives this protection.",
+    "ipa": "/ˈseɪfˌɡɑrd/",
+    "collocations": [
+      "safeguard privacy",
+      "safeguard against",
+      "safeguard the interests of",
+      "adequate safeguards",
+      "put safeguards in place"
+    ],
+    "examples": [
+      "The new law is meant to safeguard the privacy of online shoppers.",
+      "We put safeguards in place so that no one can delete client data by mistake."
+    ],
+    "cloze": "Regular backups ____ the business against data loss after a cyberattack.",
+    "clozeAnswer": "safeguard",
+    "register": "formal",
+    "commonMistake": "Learners write 'safeguard from'. The usual pattern is 'safeguard against' a danger, or 'safeguard' + the thing protected: 'safeguard jobs', 'safeguard against fraud'.",
+    "tags": [
+      "safety",
+      "law",
+      "technology"
+    ],
+    "family": [
+      "safe (adjective)",
+      "safety (noun)",
+      "safeguard (verb)",
+      "safeguard (noun)",
+      "safeguarding (noun)"
+    ],
+    "synonyms": [
+      "protect",
+      "shield",
+      "secure",
+      "preserve"
+    ],
+    "opposites": [
+      "endanger",
+      "threaten",
+      "expose"
+    ]
+  },
+  {
+    "id": "v-w-11-003",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "salient",
+    "pos": "adjective",
+    "meaning": "Most important or most noticeable among several things.",
+    "ipa": "/ˈseɪliənt/",
+    "collocations": [
+      "the salient points",
+      "salient features",
+      "the most salient",
+      "a salient issue",
+      "particularly salient"
+    ],
+    "examples": [
+      "The executive summary should cover only the salient points of the audit.",
+      "One salient feature of the data is the sharp drop in rural employment."
+    ],
+    "cloze": "Let me quickly go over the ____ points of the proposal before we discuss pricing.",
+    "clozeAnswer": "salient",
+    "register": "academic",
+    "commonMistake": "Learners use 'salient' for anything good: 'a salient product'. It means most important or most noticeable, and it usually goes with 'points', 'features', 'facts' or 'issues'.",
+    "tags": [
+      "writing",
+      "reports"
+    ],
+    "family": [
+      "salient (adjective)",
+      "salience (noun)"
+    ],
+    "synonyms": [
+      "main",
+      "key",
+      "prominent",
+      "striking"
+    ],
+    "opposites": [
+      "minor",
+      "peripheral",
+      "trivial"
+    ]
+  },
+  {
+    "id": "v-w-11-004",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sanction",
+    "pos": "noun, verb",
+    "meaning": "An official penalty, often against a country; also official permission. As a verb it can mean to punish or to approve.",
+    "ipa": "/ˈsæŋkʃən/",
+    "collocations": [
+      "impose sanctions on",
+      "economic sanctions",
+      "lift sanctions",
+      "tough sanctions",
+      "officially sanctioned"
+    ],
+    "examples": [
+      "Several governments imposed economic sanctions on the regime.",
+      "The trip was officially sanctioned by the university, so it was covered by insurance."
+    ],
+    "cloze": "The country's economy improved quickly after the ____ were lifted.",
+    "clozeAnswer": "sanctions",
+    "register": "formal",
+    "commonMistake": "'Sanction' can mean two opposite things: a punishment (plural, 'sanctions against a country') or approval ('the plan was sanctioned by the board'). Check the context before you use it.",
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "family": [
+      "sanction (noun)",
+      "sanction (verb)",
+      "sanctioned (adjective)",
+      "unsanctioned (adjective)"
+    ],
+    "synonyms": [
+      "penalty",
+      "embargo",
+      "approval",
+      "authorization"
+    ],
+    "opposites": [
+      "reward",
+      "ban",
+      "prohibition"
+    ]
+  },
+  {
+    "id": "v-w-11-005",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "saturate",
+    "pos": "verb",
+    "meaning": "To fill something so completely that no more can be added, especially a market with products.",
+    "ipa": "/ˈsætʃəˌreɪt/",
+    "collocations": [
+      "a saturated market",
+      "market saturation",
+      "saturate the market",
+      "become saturated with",
+      "highly saturated"
+    ],
+    "examples": [
+      "The food delivery market is so saturated that new apps struggle to survive.",
+      "Social media feeds are saturated with ads for online courses."
+    ],
+    "cloze": "Cheap smartphones have ____ the market, so brands now compete on camera quality.",
+    "clozeAnswer": "saturated",
+    "register": "business",
+    "commonMistake": "Learners write 'the market is saturate'. Use the adjective 'saturated' after 'be': 'The market is saturated.' The noun is 'saturation': 'market saturation'.",
+    "tags": [
+      "marketing",
+      "competition",
+      "business"
+    ],
+    "family": [
+      "saturate (verb)",
+      "saturated (adjective)",
+      "saturation (noun)",
+      "unsaturated (adjective)"
+    ],
+    "synonyms": [
+      "flood",
+      "overwhelm",
+      "fill"
+    ]
+  },
+  {
+    "id": "v-w-11-006",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "scalable",
+    "pos": "adjective",
+    "meaning": "Able to grow or handle much more work or users without needing to be rebuilt.",
+    "ipa": "/ˈskeɪləbəl/",
+    "collocations": [
+      "a scalable solution",
+      "highly scalable",
+      "scalable architecture",
+      "a scalable business model",
+      "easily scalable"
+    ],
+    "examples": [
+      "We recommend a scalable architecture so the platform can handle a million users later.",
+      "Investors look for scalable business models that can grow without huge costs."
+    ],
+    "cloze": "A cloud-based system is more ____ than a single physical server.",
+    "clozeAnswer": "scalable",
+    "register": "business",
+    "commonMistake": "Learners write 'scaleable'. The standard spelling is 'scalable', with no 'e' after 'l'.",
+    "tags": [
+      "technology",
+      "startups",
+      "growth"
+    ],
+    "family": [
+      "scale (noun)",
+      "scale (verb)",
+      "scale up (phrasal verb)",
+      "scalable (adjective)",
+      "scalability (noun)"
+    ],
+    "synonyms": [
+      "expandable",
+      "flexible",
+      "extensible"
+    ],
+    "opposites": [
+      "rigid",
+      "fixed",
+      "limited"
+    ]
+  },
+  {
+    "id": "v-w-11-007",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "scarce",
+    "pos": "adjective",
+    "meaning": "Not available in large enough amounts to meet what people need.",
+    "ipa": "/skɛrs/",
+    "collocations": [
+      "scarce resources",
+      "become increasingly scarce",
+      "water is scarce",
+      "scarce skills",
+      "jobs are scarce"
+    ],
+    "examples": [
+      "In many dry regions, clean water is becoming increasingly scarce.",
+      "Experienced data engineers are scarce, so salaries in the field keep rising."
+    ],
+    "cloze": "When funding is ____, universities have to decide which research to cut first.",
+    "clozeAnswer": "scarce",
+    "register": "neutral",
+    "commonMistake": "Learners write 'The city is scarce of water.' Make the resource the subject: 'Water is scarce in the city', or say 'The city is short of water.'",
+    "tags": [
+      "resources",
+      "economy"
+    ],
+    "family": [
+      "scarce (adjective)",
+      "scarcity (noun)",
+      "scarcely (adverb)"
+    ],
+    "synonyms": [
+      "in short supply",
+      "limited",
+      "rare"
+    ],
+    "opposites": [
+      "plentiful",
+      "abundant"
+    ]
+  },
+  {
+    "id": "v-w-11-008",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "scheme",
+    "pos": "noun",
+    "meaning": "A clever and often dishonest plan to get something, or an organized system of parts.",
+    "ipa": "/skim/",
+    "collocations": [
+      "a scheme to",
+      "a fraud scheme",
+      "an elaborate scheme",
+      "a color scheme",
+      "in the grand scheme of things"
+    ],
+    "examples": [
+      "The two managers were fired after their scheme to inflate sales figures came to light.",
+      "The designer suggested a calmer color scheme for the client's dashboard."
+    ],
+    "cloze": "A missed deadline feels huge today, but in the grand ____ of things it is a small problem.",
+    "clozeAnswer": "scheme",
+    "register": "neutral",
+    "commonMistake": "In American English 'scheme' usually sounds dishonest. For a neutral official plan, use 'plan' or 'program': 'a retirement plan', not 'a pension scheme'.",
+    "tags": [
+      "business",
+      "planning"
+    ],
+    "family": [
+      "scheme (noun)",
+      "scheme (verb)",
+      "schemer (noun)",
+      "scheming (adjective)"
+    ],
+    "synonyms": [
+      "plot",
+      "ploy",
+      "plan",
+      "arrangement"
+    ]
+  },
+  {
+    "id": "v-w-11-009",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "scope",
+    "pos": "noun",
+    "meaning": "The range of work or subjects that something covers; also the chance or opportunity to do something.",
+    "ipa": "/skoʊp/",
+    "collocations": [
+      "the scope of the project",
+      "outside the scope of",
+      "expand the scope",
+      "limited in scope",
+      "scope for improvement"
+    ],
+    "examples": [
+      "Mobile app development is outside the scope of this contract.",
+      "The report is thorough, but there is still scope for improvement in the summary."
+    ],
+    "cloze": "Before we start, let's agree on the exact ____ of the work and what is not included.",
+    "clozeAnswer": "scope",
+    "register": "business",
+    "commonMistake": "Learners write 'scope to improvement'. Use 'scope for + noun': 'scope for improvement', 'scope for growth'.",
+    "tags": [
+      "client-work",
+      "projects"
+    ],
+    "family": [
+      "scope (noun)",
+      "scope (verb)",
+      "scoping (noun)"
+    ],
+    "synonyms": [
+      "range",
+      "extent",
+      "remit",
+      "breadth"
+    ]
+  },
+  {
+    "id": "v-w-11-010",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "scrutinize",
+    "pos": "verb",
+    "meaning": "To examine something very carefully, looking for mistakes or problems.",
+    "ipa": "/ˈskrutəˌnaɪz/",
+    "collocations": [
+      "carefully scrutinize",
+      "closely scrutinized",
+      "scrutinize the data",
+      "scrutinize every detail",
+      "come under scrutiny"
+    ],
+    "examples": [
+      "Investors will scrutinize the company's accounts before they commit any money.",
+      "Government spending on the project has come under close scrutiny."
+    ],
+    "cloze": "The legal team ____ every clause of the agreement before the client signed it.",
+    "clozeAnswer": "scrutinized",
+    "register": "formal",
+    "commonMistake": "Learners write 'scrutinize on the report'. The verb takes a direct object: 'scrutinize the report'. For the noun, say 'come under scrutiny', not 'get scrutinize'.",
+    "tags": [
+      "research",
+      "critical-thinking"
+    ],
+    "family": [
+      "scrutinize (verb)",
+      "scrutiny (noun)"
+    ],
+    "synonyms": [
+      "examine",
+      "inspect",
+      "study closely",
+      "analyze"
+    ],
+    "opposites": [
+      "skim",
+      "glance at",
+      "overlook"
+    ]
+  },
+  {
+    "id": "v-w-11-011",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "seamless",
+    "pos": "adjective",
+    "meaning": "Happening smoothly without any problems, breaks or delays.",
+    "ipa": "/ˈsimləs/",
+    "collocations": [
+      "a seamless experience",
+      "a seamless transition",
+      "seamless integration",
+      "seamlessly integrated",
+      "ensure a seamless"
+    ],
+    "examples": [
+      "Our goal is a seamless transition from the old system to the new one.",
+      "Customers expect a seamless experience on both mobile and desktop."
+    ],
+    "cloze": "The new payment tool offers ____ integration with most online stores.",
+    "clozeAnswer": "seamless",
+    "register": "business",
+    "commonMistake": "Do not overpromise with 'seamless' in proposals. Clients may hold you to it. Write 'a smooth transition with minimal downtime' if you cannot guarantee zero problems.",
+    "tags": [
+      "client-work",
+      "user-experience"
+    ],
+    "family": [
+      "seam (noun)",
+      "seamless (adjective)",
+      "seamlessly (adverb)"
+    ],
+    "synonyms": [
+      "smooth",
+      "uninterrupted",
+      "effortless",
+      "flawless"
+    ],
+    "opposites": [
+      "disjointed",
+      "clunky",
+      "disrupted"
+    ]
+  },
+  {
+    "id": "v-w-11-012",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sector",
+    "pos": "noun",
+    "meaning": "One part of a country's economy or of a particular area of activity.",
+    "ipa": "/ˈsɛktɚ/",
+    "collocations": [
+      "the public sector",
+      "the private sector",
+      "the tech sector",
+      "across all sectors",
+      "a fast-growing sector"
+    ],
+    "examples": [
+      "Salaries in the private sector are often higher than in the public sector.",
+      "Tourism is one of the fastest-growing sectors of the local economy."
+    ],
+    "cloze": "Job losses were reported across almost every ____ of the economy during the recession.",
+    "clozeAnswer": "sector",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'sector' and 'section'. A 'sector' is part of the economy or an industry; a 'section' is part of a document, building or object.",
+    "tags": [
+      "economy",
+      "business"
+    ],
+    "family": [
+      "sector (noun)",
+      "sectoral (adjective)",
+      "subsector (noun)"
+    ],
+    "synonyms": [
+      "industry",
+      "field",
+      "area",
+      "branch"
+    ]
+  },
+  {
+    "id": "v-w-11-013",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "secure",
+    "pos": "verb",
+    "meaning": "To get something important, often after a lot of effort or competition.",
+    "ipa": "/sɪˈkjʊr/",
+    "collocations": [
+      "secure funding",
+      "secure a contract",
+      "secure a deal",
+      "secure a place",
+      "secure approval"
+    ],
+    "examples": [
+      "The agency secured a two-year contract with a European retailer.",
+      "She worked on her application for months and finally secured a place on the program."
+    ],
+    "cloze": "A strong case study helped us ____ the deal against three larger competitors.",
+    "clozeAnswer": "secure",
+    "register": "business",
+    "commonMistake": "Learners write 'secure for funding'. The verb takes a direct object: 'We secured funding', not 'We secured for funding'.",
+    "tags": [
+      "client-work",
+      "business"
+    ],
+    "family": [
+      "secure (verb)",
+      "secure (adjective)",
+      "security (noun)",
+      "securely (adverb)",
+      "insecure (adjective)",
+      "insecurity (noun)"
+    ],
+    "synonyms": [
+      "obtain",
+      "win",
+      "land",
+      "gain"
+    ],
+    "opposites": [
+      "lose",
+      "miss out on"
+    ]
+  },
+  {
+    "id": "v-w-11-014",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "seek",
+    "pos": "verb",
+    "meaning": "To try to find or get something, especially help, advice or an opportunity.",
+    "ipa": "/sik/",
+    "collocations": [
+      "seek advice",
+      "seek help",
+      "seek to improve",
+      "seek approval",
+      "seek employment"
+    ],
+    "examples": [
+      "Employees who feel overwhelmed should seek support before they burn out.",
+      "The company is seeking to expand into South American markets next year."
+    ],
+    "cloze": "Before signing the agreement, we ____ legal advice to check the payment terms.",
+    "clozeAnswer": "sought",
+    "register": "formal",
+    "commonMistake": "The past form is irregular: 'sought', not 'seeked'. Also, do not add 'for': write 'seek advice', not 'seek for advice'.",
+    "tags": [
+      "work",
+      "goals"
+    ],
+    "family": [
+      "seek (verb)",
+      "seeker (noun)",
+      "sought-after (adjective)"
+    ],
+    "synonyms": [
+      "look for",
+      "pursue",
+      "try to get",
+      "request"
+    ],
+    "opposites": [
+      "avoid",
+      "shun"
+    ]
+  },
+  {
+    "id": "v-w-11-015",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "seemingly",
+    "pos": "adverb",
+    "meaning": "In a way that appears to be true, although it may not really be true.",
+    "ipa": "/ˈsimɪŋli/",
+    "collocations": [
+      "seemingly simple",
+      "seemingly endless",
+      "seemingly impossible",
+      "seemingly minor",
+      "seemingly unrelated"
+    ],
+    "examples": [
+      "A seemingly minor bug in the checkout page cost the store thousands of dollars.",
+      "The meeting dragged on with a seemingly endless list of questions."
+    ],
+    "cloze": "The team spent two full weeks on a ____ simple request from the client.",
+    "clozeAnswer": "seemingly",
+    "register": "neutral",
+    "commonMistake": "Do not use 'seemingly' when you are sure something is true. It means 'it looks this way, but maybe not'. For a known fact, use 'clearly' or 'obviously'.",
+    "tags": [
+      "thinking",
+      "essay-language"
+    ],
+    "family": [
+      "seem (verb)",
+      "seeming (adjective)",
+      "seemingly (adverb)"
+    ],
+    "synonyms": [
+      "apparently",
+      "on the surface",
+      "outwardly",
+      "ostensibly"
+    ]
+  },
+  {
+    "id": "v-w-11-016",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "segment",
+    "pos": "noun, verb",
+    "meaning": "One of the parts that something is divided into; or to divide something into parts.",
+    "ipa": "/ˈsɛɡmənt/",
+    "collocations": [
+      "a segment of the population",
+      "market segment",
+      "a growing segment",
+      "customer segments",
+      "segment the audience"
+    ],
+    "examples": [
+      "Older adults are the fastest-growing segment of online shoppers.",
+      "We segmented our email list by country to send more relevant offers."
+    ],
+    "cloze": "Young professionals make up the most profitable ____ of the gym's members.",
+    "clozeAnswer": "segment",
+    "register": "academic",
+    "commonMistake": "Learners write 'market section' or 'customer section'. In marketing and data work the word is 'segment': 'a market segment', 'customer segments'. A 'section' is part of a document or a building.",
+    "tags": [
+      "marketing",
+      "data"
+    ],
+    "family": [
+      "segment (noun)",
+      "segment (verb)",
+      "segmentation (noun)",
+      "segmented (adjective)"
+    ],
+    "synonyms": [
+      "section",
+      "part",
+      "portion",
+      "group"
+    ],
+    "opposites": [
+      "whole",
+      "entirety"
+    ]
+  },
+  {
+    "id": "v-w-11-017",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sensible",
+    "pos": "adjective",
+    "meaning": "Based on good judgment and practical thinking rather than emotion.",
+    "ipa": "/ˈsɛnsəbəl/",
+    "collocations": [
+      "a sensible decision",
+      "a sensible approach",
+      "it would be sensible to",
+      "sensible advice",
+      "seem sensible"
+    ],
+    "examples": [
+      "Given the tight budget, it would be sensible to launch with fewer features.",
+      "Saving part of every paycheck is a sensible habit for freelancers."
+    ],
+    "cloze": "Testing the new process with one client first seems like the most ____ option.",
+    "clozeAnswer": "sensible",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'sensible' and 'sensitive'. 'Sensible' means reasonable and practical; 'sensitive' means easily affected or upset. A careful plan is 'sensible', not 'sensitive'.",
+    "tags": [
+      "decision-making",
+      "thinking"
+    ],
+    "family": [
+      "sense (noun)",
+      "sensible (adjective)",
+      "sensibly (adverb)",
+      "sensibility (noun)"
+    ],
+    "synonyms": [
+      "reasonable",
+      "practical",
+      "wise",
+      "sound"
+    ],
+    "opposites": [
+      "foolish",
+      "unwise",
+      "reckless"
+    ]
+  },
+  {
+    "id": "v-w-11-018",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sensitive",
+    "pos": "adjective",
+    "meaning": "Easily hurt or affected, or needing careful handling because it is private or could cause problems.",
+    "ipa": "/ˈsɛnsətɪv/",
+    "collocations": [
+      "sensitive data",
+      "a sensitive issue",
+      "sensitive to criticism",
+      "commercially sensitive",
+      "culturally sensitive"
+    ],
+    "examples": [
+      "Customer passwords and payment details are sensitive data and must be encrypted.",
+      "Immigration is a sensitive issue, so the speaker chose her words carefully."
+    ],
+    "cloze": "Some team members are quite ____ to criticism, so give feedback in private.",
+    "clozeAnswer": "sensitive",
+    "register": "neutral",
+    "commonMistake": "Learners write 'sensitive about criticism' or 'sensitive for light'. The usual preposition is 'to': 'sensitive to criticism', 'sensitive to light'.",
+    "tags": [
+      "communication",
+      "technology"
+    ],
+    "family": [
+      "sensitive (adjective)",
+      "sensitivity (noun)",
+      "sensitively (adverb)",
+      "insensitive (adjective)",
+      "sensitize (verb)"
+    ],
+    "synonyms": [
+      "delicate",
+      "confidential",
+      "touchy",
+      "thin-skinned"
+    ],
+    "opposites": [
+      "insensitive",
+      "thick-skinned",
+      "robust"
+    ]
+  },
+  {
+    "id": "v-w-11-019",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sentiment",
+    "pos": "noun",
+    "meaning": "A feeling or opinion, especially one shared by many people.",
+    "ipa": "/ˈsɛntəmənt/",
+    "collocations": [
+      "public sentiment",
+      "consumer sentiment",
+      "anti-government sentiment",
+      "share the sentiment",
+      "growing sentiment"
+    ],
+    "examples": [
+      "Consumer sentiment improved after inflation started to fall.",
+      "There is a growing sentiment that big tech companies should pay more tax."
+    ],
+    "cloze": "The minister changed her position after public ____ turned against the plan.",
+    "clozeAnswer": "sentiment",
+    "register": "formal",
+    "commonMistake": "Learners use 'sentiment' for a personal emotion like sadness: 'I had a sentiment of sadness.' Say 'I felt sad'. 'Sentiment' is usually a general opinion shared by a group.",
+    "tags": [
+      "opinions",
+      "society",
+      "economy"
+    ],
+    "family": [
+      "sentiment (noun)",
+      "sentimental (adjective)",
+      "sentimentality (noun)",
+      "sentimentally (adverb)"
+    ],
+    "synonyms": [
+      "feeling",
+      "attitude",
+      "mood",
+      "opinion"
+    ]
+  },
+  {
+    "id": "v-w-11-020",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "settle",
+    "pos": "verb",
+    "meaning": "To end a disagreement, pay money that is owed, or make a final decision about something.",
+    "ipa": "/ˈsɛtəl/",
+    "collocations": [
+      "settle a dispute",
+      "settle an invoice",
+      "settle on a date",
+      "settle the matter",
+      "settle into a new role"
+    ],
+    "examples": [
+      "The two companies settled the dispute out of court to avoid long legal fees.",
+      "Please settle the outstanding invoice within thirty days."
+    ],
+    "cloze": "After a long discussion, the team finally ____ on a simpler design for the homepage.",
+    "clozeAnswer": "settled",
+    "register": "neutral",
+    "commonMistake": "Learners use 'settle' alone to mean 'choose': 'We settled the blue logo.' For a choice, use 'settle on': 'We settled on the blue logo.'",
+    "tags": [
+      "client-work",
+      "negotiation",
+      "money"
+    ],
+    "family": [
+      "settle (verb)",
+      "settlement (noun)",
+      "settled (adjective)",
+      "unsettled (adjective)",
+      "unsettling (adjective)"
+    ],
+    "synonyms": [
+      "resolve",
+      "pay",
+      "decide on",
+      "agree on"
+    ]
+  },
+  {
+    "id": "v-w-11-021",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "severe",
+    "pos": "adjective",
+    "meaning": "Very bad, serious or harmful.",
+    "ipa": "/səˈvɪr/",
+    "collocations": [
+      "severe consequences",
+      "severe weather",
+      "a severe shortage",
+      "severe criticism",
+      "severely damaged"
+    ],
+    "examples": [
+      "The flooding caused severe damage to roads and homes across the region.",
+      "A data breach could have severe consequences for the company's reputation."
+    ],
+    "cloze": "The hospital is facing a ____ shortage of nurses this winter.",
+    "clozeAnswer": "severe",
+    "register": "neutral",
+    "commonMistake": "Use 'severe' only for bad things. Not 'a severe success' but 'a huge success'. Also write 'severely damaged', not 'severe damaged'.",
+    "tags": [
+      "problems",
+      "health"
+    ],
+    "family": [
+      "severe (adjective)",
+      "severely (adverb)",
+      "severity (noun)"
+    ],
+    "synonyms": [
+      "serious",
+      "harsh",
+      "extreme",
+      "acute"
+    ],
+    "opposites": [
+      "mild",
+      "minor",
+      "slight"
+    ]
+  },
+  {
+    "id": "v-w-11-022",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sharply",
+    "pos": "adverb",
+    "meaning": "Suddenly and by a large amount, or in a strong and critical way.",
+    "ipa": "/ˈʃɑrpli/",
+    "collocations": [
+      "rise sharply",
+      "fall sharply",
+      "contrast sharply with",
+      "sharply divided",
+      "sharply criticize"
+    ],
+    "examples": [
+      "Sales of electric cars rose sharply between 2019 and 2023.",
+      "Public opinion remains sharply divided on the new tax."
+    ],
+    "cloze": "The number of visitors fell ____ after the museum raised its ticket prices.",
+    "clozeAnswer": "sharply",
+    "register": "neutral",
+    "commonMistake": "After a verb, use the adverb: 'Prices increased sharply', not 'Prices increased sharp'. Use 'sharp' before a noun: 'a sharp increase'.",
+    "tags": [
+      "data",
+      "trends",
+      "task1"
+    ],
+    "family": [
+      "sharp (adjective)",
+      "sharply (adverb)",
+      "sharpen (verb)",
+      "sharpness (noun)"
+    ],
+    "synonyms": [
+      "steeply",
+      "dramatically",
+      "rapidly",
+      "suddenly"
+    ],
+    "opposites": [
+      "gradually",
+      "slightly",
+      "steadily"
+    ]
+  },
+  {
+    "id": "v-w-11-023",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "shift",
+    "pos": "noun, verb",
+    "meaning": "A change in position, direction or opinion, or to make such a change.",
+    "ipa": "/ʃɪft/",
+    "collocations": [
+      "a shift in attitudes",
+      "a major shift",
+      "shift the focus",
+      "shift the blame",
+      "shift priorities"
+    ],
+    "examples": [
+      "There has been a clear shift in attitudes toward remote work since 2020.",
+      "The client shifted the focus of the project from design to performance."
+    ],
+    "cloze": "The move to online learning marked a major ____ in how universities teach.",
+    "clozeAnswer": "shift",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a shift of public opinion'. With change in attitudes, policy or focus, use 'in': 'a shift in public opinion'.",
+    "tags": [
+      "change",
+      "trends"
+    ],
+    "family": [
+      "shift (noun)",
+      "shift (verb)",
+      "shifting (adjective)"
+    ],
+    "synonyms": [
+      "change",
+      "move",
+      "transition",
+      "swing"
+    ]
+  },
+  {
+    "id": "v-w-11-024",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "shortage",
+    "pos": "noun",
+    "meaning": "A situation in which there is not enough of something that people need.",
+    "ipa": "/ˈʃɔrtɪdʒ/",
+    "collocations": [
+      "a shortage of",
+      "a labor shortage",
+      "a housing shortage",
+      "an acute shortage",
+      "face a shortage"
+    ],
+    "examples": [
+      "Many rural areas face a shortage of qualified teachers.",
+      "The chip shortage delayed the launch of several new laptops."
+    ],
+    "cloze": "The city is building thousands of new apartments to ease the housing ____.",
+    "clozeAnswer": "shortage",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a shortage in doctors'. Use 'of': 'a shortage of doctors'.",
+    "tags": [
+      "economy",
+      "resources"
+    ],
+    "family": [
+      "short (adjective)",
+      "shortage (noun)",
+      "shorten (verb)",
+      "shortfall (noun)"
+    ],
+    "synonyms": [
+      "lack",
+      "scarcity",
+      "deficit",
+      "dearth"
+    ],
+    "opposites": [
+      "surplus",
+      "abundance",
+      "glut"
+    ]
+  },
+  {
+    "id": "v-w-11-025",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "shortcoming",
+    "pos": "noun",
+    "meaning": "A fault or weakness that makes someone or something less effective.",
+    "ipa": "/ˈʃɔrtˌkʌmɪŋ/",
+    "collocations": [
+      "serious shortcomings",
+      "address the shortcomings",
+      "despite its shortcomings",
+      "a major shortcoming",
+      "acknowledge shortcomings"
+    ],
+    "examples": [
+      "Despite its shortcomings, the new system is much faster than the old one.",
+      "A good report acknowledges the shortcomings of its own research."
+    ],
+    "cloze": "The update addresses several ____ that users reported in the first version.",
+    "clozeAnswer": "shortcomings",
+    "register": "formal",
+    "commonMistake": "'Shortcoming' is usually plural and countable: 'its shortcomings'. Do not write 'a lot of shortcoming'. It is a softer, more professional word than 'failure' in client reports.",
+    "tags": [
+      "feedback",
+      "quality"
+    ],
+    "family": [
+      "shortcoming (noun)",
+      "fall short (phrasal verb)",
+      "short (adjective)"
+    ],
+    "synonyms": [
+      "weakness",
+      "flaw",
+      "drawback",
+      "limitation"
+    ],
+    "opposites": [
+      "strength",
+      "merit",
+      "advantage"
+    ]
+  },
+  {
+    "id": "v-w-11-026",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "shortfall",
+    "pos": "noun",
+    "meaning": "The amount by which something, often money, is less than what is needed or expected.",
+    "ipa": "/ˈʃɔrtˌfɔl/",
+    "collocations": [
+      "a budget shortfall",
+      "a revenue shortfall",
+      "cover the shortfall",
+      "a funding shortfall",
+      "make up the shortfall"
+    ],
+    "examples": [
+      "The city faces a budget shortfall of nearly two hundred million dollars.",
+      "We used our savings to cover the shortfall when a client paid late."
+    ],
+    "cloze": "The school asked parents for donations to make up the funding ____.",
+    "clozeAnswer": "shortfall",
+    "register": "business",
+    "commonMistake": "Learners confuse 'shortfall' with 'shortage'. A 'shortfall' is a gap between an amount and a target (often money); a 'shortage' is a general lack of something people need, like food or workers.",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "family": [
+      "short (adjective)",
+      "shortfall (noun)",
+      "fall short (phrasal verb)"
+    ],
+    "synonyms": [
+      "deficit",
+      "gap",
+      "deficiency"
+    ],
+    "opposites": [
+      "surplus",
+      "excess"
+    ]
+  },
+  {
+    "id": "v-w-11-027",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "shrewd",
+    "pos": "adjective",
+    "meaning": "Clever at understanding situations and making good decisions, especially to gain an advantage.",
+    "ipa": "/ʃrud/",
+    "collocations": [
+      "a shrewd move",
+      "a shrewd negotiator",
+      "a shrewd investment",
+      "a shrewd judge of",
+      "shrewd business sense"
+    ],
+    "examples": [
+      "Buying the domain name early turned out to be a shrewd investment.",
+      "She is a shrewd negotiator who always knows when to stop pushing."
+    ],
+    "cloze": "Offering a free audit was a ____ move that won us three new clients.",
+    "clozeAnswer": "shrewd",
+    "register": "neutral",
+    "commonMistake": "'Shrewd' is mostly positive, but it suggests practical cleverness, not academic intelligence. Say 'a shrewd businessperson', not 'a shrewd professor of physics'.",
+    "tags": [
+      "business",
+      "negotiation",
+      "character"
+    ],
+    "family": [
+      "shrewd (adjective)",
+      "shrewdly (adverb)",
+      "shrewdness (noun)"
+    ],
+    "synonyms": [
+      "astute",
+      "sharp",
+      "savvy",
+      "canny"
+    ],
+    "opposites": [
+      "naive",
+      "foolish",
+      "gullible"
+    ]
+  },
+  {
+    "id": "v-w-11-028",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "significant",
+    "pos": "adjective",
+    "meaning": "Large or important enough to have an effect or to be noticed.",
+    "ipa": "/sɪɡˈnɪfɪkənt/",
+    "collocations": [
+      "a significant increase",
+      "a significant impact",
+      "a significant number of",
+      "play a significant role",
+      "significantly higher"
+    ],
+    "examples": [
+      "The new policy had a significant impact on youth unemployment.",
+      "A significant number of users left the app after the price change."
+    ],
+    "cloze": "Between 2010 and 2020 there was a ____ rise in the number of people working from home.",
+    "clozeAnswer": "significant",
+    "register": "academic",
+    "commonMistake": "Learners write 'a significant amount of people'. Use 'number' with countable nouns: 'a significant number of people'.",
+    "tags": [
+      "essay-language",
+      "data"
+    ],
+    "family": [
+      "signify (verb)",
+      "significance (noun)",
+      "significant (adjective)",
+      "significantly (adverb)",
+      "insignificant (adjective)"
+    ],
+    "synonyms": [
+      "considerable",
+      "substantial",
+      "notable",
+      "major"
+    ],
+    "opposites": [
+      "insignificant",
+      "minor",
+      "negligible"
+    ]
+  },
+  {
+    "id": "v-w-11-029",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "simulate",
+    "pos": "verb",
+    "meaning": "To create conditions that look and behave like a real situation, often for testing or training.",
+    "ipa": "/ˈsɪmjəˌleɪt/",
+    "collocations": [
+      "simulate real conditions",
+      "simulate traffic",
+      "computer-simulated",
+      "simulate a crisis",
+      "designed to simulate"
+    ],
+    "examples": [
+      "Engineers simulated ten thousand users to test how the website handled heavy traffic.",
+      "Pilots train in machines that simulate emergency landings."
+    ],
+    "cloze": "The mock exam is designed to ____ real IELTS conditions, including the timer.",
+    "clozeAnswer": "simulate",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'simulate' and 'stimulate'. 'Simulate' means copy a real situation; 'stimulate' means encourage growth or activity: 'stimulate the economy'.",
+    "tags": [
+      "technology",
+      "science"
+    ],
+    "family": [
+      "simulate (verb)",
+      "simulation (noun)",
+      "simulator (noun)",
+      "simulated (adjective)"
+    ],
+    "synonyms": [
+      "imitate",
+      "replicate",
+      "model",
+      "reproduce"
+    ]
+  },
+  {
+    "id": "v-w-11-030",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "simultaneously",
+    "pos": "adverb",
+    "meaning": "At exactly the same time.",
+    "ipa": "/ˌsaɪməlˈteɪniəsli/",
+    "collocations": [
+      "happen simultaneously",
+      "run simultaneously",
+      "simultaneously with",
+      "work on several projects simultaneously",
+      "almost simultaneously"
+    ],
+    "examples": [
+      "The film was released simultaneously in theaters and on streaming platforms.",
+      "Many freelancers manage several client projects simultaneously."
+    ],
+    "cloze": "Both teams can test the app ____, which will save us a full week.",
+    "clozeAnswer": "simultaneously",
+    "register": "formal",
+    "commonMistake": "Learners write 'simultaneously at the same time'. That repeats the meaning. Use one: 'simultaneously' or 'at the same time'.",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "family": [
+      "simultaneous (adjective)",
+      "simultaneously (adverb)",
+      "simultaneity (noun)"
+    ],
+    "synonyms": [
+      "at the same time",
+      "concurrently",
+      "in parallel",
+      "at once"
+    ],
+    "opposites": [
+      "consecutively",
+      "one after another",
+      "sequentially"
+    ]
+  },
+  {
+    "id": "v-w-11-031",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "skeptical",
+    "pos": "adjective",
+    "meaning": "Having doubts that something is true, useful or likely to happen.",
+    "ipa": "/ˈskɛptɪkəl/",
+    "collocations": [
+      "skeptical about",
+      "skeptical of",
+      "remain skeptical",
+      "deeply skeptical",
+      "a skeptical client"
+    ],
+    "examples": [
+      "Many economists remain skeptical about the government's growth forecast.",
+      "The client was skeptical of AI tools until we showed real results."
+    ],
+    "cloze": "I was ____ about the four-day week at first, but our output actually improved.",
+    "clozeAnswer": "skeptical",
+    "register": "neutral",
+    "commonMistake": "American spelling is 'skeptical', not British 'sceptical'. Use 'about' or 'of', not 'to': 'skeptical about the plan'.",
+    "tags": [
+      "opinions",
+      "critical-thinking"
+    ],
+    "family": [
+      "skeptic (noun)",
+      "skeptical (adjective)",
+      "skeptically (adverb)",
+      "skepticism (noun)"
+    ],
+    "synonyms": [
+      "doubtful",
+      "unconvinced",
+      "dubious",
+      "wary"
+    ],
+    "opposites": [
+      "convinced",
+      "confident",
+      "trusting"
+    ]
+  },
+  {
+    "id": "v-w-11-032",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sole",
+    "pos": "adjective",
+    "meaning": "Being the only one; not shared with anyone else.",
+    "ipa": "/soʊl/",
+    "collocations": [
+      "the sole purpose",
+      "sole responsibility",
+      "the sole owner",
+      "sole reason",
+      "solely responsible"
+    ],
+    "examples": [
+      "The sole purpose of this call is to agree on the launch date.",
+      "As a freelancer, she has sole responsibility for every part of the project."
+    ],
+    "cloze": "Price should not be the ____ reason for choosing a supplier.",
+    "clozeAnswer": "sole",
+    "register": "formal",
+    "commonMistake": "Learners write 'the sole and only reason'. 'Sole' already means only, so write 'the sole reason' or 'the only reason'. The adverb keeps the 'e': 'solely', not 'soley'.",
+    "tags": [
+      "business",
+      "responsibility"
+    ],
+    "family": [
+      "sole (adjective)",
+      "solely (adverb)"
+    ],
+    "synonyms": [
+      "only",
+      "single",
+      "exclusive",
+      "one and only"
+    ],
+    "opposites": [
+      "shared",
+      "joint",
+      "multiple"
+    ]
+  },
+  {
+    "id": "v-w-11-033",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "solicit",
+    "pos": "verb",
+    "meaning": "To ask for something, such as feedback, money or support, in a formal or organized way.",
+    "ipa": "/səˈlɪsɪt/",
+    "collocations": [
+      "solicit feedback",
+      "solicit input from",
+      "solicit donations",
+      "actively solicit",
+      "unsolicited advice"
+    ],
+    "examples": [
+      "We solicit feedback from every client at the end of each project.",
+      "The charity solicited donations from local businesses."
+    ],
+    "cloze": "Before redesigning the app, the team ____ input from fifty active users.",
+    "clozeAnswer": "solicited",
+    "register": "formal",
+    "commonMistake": "Learners write 'solicit for feedback'. Do not add 'for': 'solicit feedback'. The adjective 'unsolicited' (not asked for) is very common: 'unsolicited emails', 'unsolicited advice'.",
+    "tags": [
+      "feedback",
+      "client-work"
+    ],
+    "family": [
+      "solicit (verb)",
+      "solicitation (noun)",
+      "unsolicited (adjective)",
+      "solicitor (noun)"
+    ],
+    "synonyms": [
+      "request",
+      "ask for",
+      "seek",
+      "invite"
+    ]
+  },
+  {
+    "id": "v-w-11-034",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sophisticated",
+    "pos": "adjective",
+    "meaning": "Advanced, complex and well designed; or having a lot of experience and good taste.",
+    "ipa": "/səˈfɪstəˌkeɪtɪd/",
+    "collocations": [
+      "highly sophisticated",
+      "sophisticated technology",
+      "a sophisticated analysis",
+      "increasingly sophisticated",
+      "a sophisticated audience"
+    ],
+    "examples": [
+      "Cyberattacks are becoming increasingly sophisticated and harder to detect.",
+      "The brand targets a sophisticated audience that values quality over price."
+    ],
+    "cloze": "Band 9 essays use ____ grammar naturally, not just to impress the examiner.",
+    "clozeAnswer": "sophisticated",
+    "register": "neutral",
+    "commonMistake": "Learners use 'sophisticated' to mean 'complicated' in a negative way. It is usually positive: advanced and smart. For something confusing, say 'complicated' or 'convoluted'.",
+    "tags": [
+      "technology",
+      "quality"
+    ],
+    "family": [
+      "sophisticated (adjective)",
+      "sophistication (noun)",
+      "unsophisticated (adjective)"
+    ],
+    "synonyms": [
+      "advanced",
+      "refined",
+      "complex",
+      "cutting-edge"
+    ],
+    "opposites": [
+      "unsophisticated",
+      "crude",
+      "primitive",
+      "naive"
+    ]
+  },
+  {
+    "id": "v-w-11-035",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "spearhead",
+    "pos": "verb",
+    "meaning": "To lead an important effort, project or campaign.",
+    "ipa": "/ˈspɪrˌhɛd/",
+    "collocations": [
+      "spearhead a campaign",
+      "spearhead the project",
+      "spearhead efforts to",
+      "spearhead the move to",
+      "spearhead an initiative"
+    ],
+    "examples": [
+      "She spearheaded the company's move to remote work in 2020.",
+      "Our team will spearhead the redesign, with support from the client's in-house developers."
+    ],
+    "cloze": "He ____ an initiative to cut the agency's energy use by forty percent.",
+    "clozeAnswer": "spearheaded",
+    "register": "business",
+    "commonMistake": "Learners write 'spearhead on the project'. The verb takes a direct object: 'spearhead the project'. Use it for big efforts you led, not small tasks; it is strong on a resume.",
+    "tags": [
+      "leadership",
+      "projects",
+      "careers"
+    ],
+    "family": [
+      "spearhead (verb)",
+      "spearhead (noun)"
+    ],
+    "synonyms": [
+      "lead",
+      "head",
+      "drive",
+      "champion"
+    ]
+  },
+  {
+    "id": "v-w-11-036",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "specification",
+    "pos": "noun",
+    "meaning": "A detailed description of how something should be made or what it must do.",
+    "ipa": "/ˌspɛsəfəˈkeɪʃən/",
+    "collocations": [
+      "technical specifications",
+      "meet the specifications",
+      "detailed specifications",
+      "according to the specification",
+      "a design specification"
+    ],
+    "examples": [
+      "The client sent a twenty-page specification for the new booking platform.",
+      "The final build met every technical specification in the contract."
+    ],
+    "cloze": "We cannot give an accurate quote until we see the full technical ____.",
+    "clozeAnswer": "specification",
+    "register": "business",
+    "commonMistake": "In client work, people often say 'specs' informally. In a contract or proposal, write the full word: 'technical specifications', not 'tech specs'.",
+    "tags": [
+      "client-work",
+      "documents",
+      "technology"
+    ],
+    "family": [
+      "specify (verb)",
+      "specific (adjective)",
+      "specification (noun)",
+      "specs (noun, informal)"
+    ],
+    "synonyms": [
+      "requirements",
+      "spec",
+      "brief",
+      "blueprint"
+    ]
+  },
+  {
+    "id": "v-w-11-037",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "specify",
+    "pos": "verb",
+    "meaning": "To state something clearly and in exact detail.",
+    "ipa": "/ˈspɛsəˌfaɪ/",
+    "collocations": [
+      "clearly specify",
+      "specify requirements",
+      "as specified in the contract",
+      "unless otherwise specified",
+      "specify a deadline"
+    ],
+    "examples": [
+      "The contract specifies that all source code belongs to the client.",
+      "Could you specify which browsers the site needs to support?"
+    ],
+    "cloze": "The brief did not ____ a budget, so we sent three pricing options.",
+    "clozeAnswer": "specify",
+    "register": "formal",
+    "commonMistake": "Learners write 'specify about the deadline'. 'Specify' takes a direct object: 'Please specify the deadline.'",
+    "tags": [
+      "client-work",
+      "documents"
+    ],
+    "family": [
+      "specify (verb)",
+      "specific (adjective)",
+      "specifically (adverb)",
+      "specification (noun)",
+      "unspecified (adjective)"
+    ],
+    "synonyms": [
+      "state",
+      "define",
+      "set out",
+      "stipulate"
+    ]
+  },
+  {
+    "id": "v-w-11-038",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "spectrum",
+    "pos": "noun",
+    "meaning": "A complete range of different but related ideas, opinions or things.",
+    "ipa": "/ˈspɛktrəm/",
+    "collocations": [
+      "a broad spectrum",
+      "the political spectrum",
+      "across the spectrum",
+      "at the other end of the spectrum",
+      "a wide spectrum of"
+    ],
+    "examples": [
+      "The proposal received support from across the political spectrum.",
+      "Our clients cover a wide spectrum of industries, from banking to fashion."
+    ],
+    "cloze": "Some users want every feature, while those at the other end of the ____ want a simple app.",
+    "clozeAnswer": "spectrum",
+    "register": "formal",
+    "commonMistake": "Learners write 'in the political spectrum'. For a position, use 'on': 'on the left of the political spectrum'. For the whole range, use 'across': 'support from across the spectrum'.",
+    "tags": [
+      "society",
+      "politics"
+    ],
+    "family": [
+      "spectrum (noun)",
+      "spectral (adjective)",
+      "spectra (noun, plural)"
+    ],
+    "synonyms": [
+      "range",
+      "scale",
+      "variety",
+      "span"
+    ]
+  },
+  {
+    "id": "v-w-11-039",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "speculate",
+    "pos": "verb",
+    "meaning": "To guess about the cause or result of something without having enough facts to be sure.",
+    "ipa": "/ˈspɛkjəˌleɪt/",
+    "collocations": [
+      "speculate about",
+      "speculate on",
+      "it is too early to speculate",
+      "widely speculated",
+      "speculate that"
+    ],
+    "examples": [
+      "It is too early to speculate about the cause of the outage.",
+      "Analysts have speculated that the two companies may merge next year."
+    ],
+    "cloze": "The media continued to ____ about the minister's resignation for weeks.",
+    "clozeAnswer": "speculate",
+    "register": "formal",
+    "commonMistake": "Learners write 'speculate the reason'. Use 'about' or 'on': 'speculate about the reason'. Use 'speculate that + clause' for a specific guess.",
+    "tags": [
+      "thinking",
+      "news"
+    ],
+    "family": [
+      "speculate (verb)",
+      "speculation (noun)",
+      "speculative (adjective)",
+      "speculator (noun)"
+    ],
+    "synonyms": [
+      "guess",
+      "conjecture",
+      "theorize",
+      "hypothesize"
+    ],
+    "opposites": [
+      "know for certain",
+      "confirm"
+    ]
+  },
+  {
+    "id": "v-w-11-040",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sphere",
+    "pos": "noun",
+    "meaning": "A particular area of activity, interest or influence.",
+    "ipa": "/sfɪr/",
+    "collocations": [
+      "the public sphere",
+      "the political sphere",
+      "sphere of influence",
+      "in the private sphere",
+      "across every sphere"
+    ],
+    "examples": [
+      "Women are still underrepresented in the political sphere in many countries.",
+      "Social media has changed how ideas spread in the public sphere."
+    ],
+    "cloze": "Technology now shapes almost every ____ of daily life, from banking to health care.",
+    "clozeAnswer": "sphere",
+    "register": "academic",
+    "commonMistake": "Learners use 'sphere' as a casual word for 'field': 'my sphere is web design'. In speech, say 'my field' or 'my area'. Keep 'sphere' for formal writing about society: 'the public sphere'.",
+    "tags": [
+      "society",
+      "politics"
+    ],
+    "family": [
+      "sphere (noun)",
+      "spherical (adjective)",
+      "hemisphere (noun)"
+    ],
+    "synonyms": [
+      "domain",
+      "realm",
+      "area",
+      "field"
+    ]
+  },
+  {
+    "id": "v-w-11-041",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "spontaneous",
+    "pos": "adjective",
+    "meaning": "Happening naturally because you suddenly want to, not because it was planned.",
+    "ipa": "/spɑnˈteɪniəs/",
+    "collocations": [
+      "a spontaneous decision",
+      "spontaneous conversation",
+      "a spontaneous reaction",
+      "fairly spontaneous",
+      "spontaneous applause"
+    ],
+    "examples": [
+      "Remote teams miss the spontaneous conversations that happen in an office kitchen.",
+      "Booking the trip was a spontaneous decision, but it turned out well."
+    ],
+    "cloze": "The speaker's joke drew ____ applause from the audience.",
+    "clozeAnswer": "spontaneous",
+    "register": "neutral",
+    "commonMistake": "In IELTS Speaking, 'spontaneous' is praise: natural, unprepared answers score well. Do not confuse it with 'simultaneous', which means 'at the same time'.",
+    "tags": [
+      "speaking",
+      "lifestyle"
+    ],
+    "family": [
+      "spontaneous (adjective)",
+      "spontaneously (adverb)",
+      "spontaneity (noun)"
+    ],
+    "synonyms": [
+      "unplanned",
+      "impulsive",
+      "unprompted",
+      "natural"
+    ],
+    "opposites": [
+      "planned",
+      "deliberate",
+      "rehearsed"
+    ]
+  },
+  {
+    "id": "v-w-11-042",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "sporadic",
+    "pos": "adjective",
+    "meaning": "Happening only sometimes, at irregular times, not continuously.",
+    "ipa": "/spəˈrædɪk/",
+    "collocations": [
+      "sporadic fighting",
+      "sporadic outages",
+      "only sporadically",
+      "sporadic attempts",
+      "sporadic contact"
+    ],
+    "examples": [
+      "Users reported sporadic outages during the first week after the migration.",
+      "The client's replies were sporadic, which made planning difficult."
+    ],
+    "cloze": "Rain was ____ throughout the day, so the outdoor event went ahead.",
+    "clozeAnswer": "sporadic",
+    "register": "formal",
+    "commonMistake": "'Sporadic' describes how often, not how much. A 'sporadic problem' appears now and then. For something weak or small, use 'minor' or 'slight'. With a verb, use 'sporadically': 'It happens sporadically.'",
+    "tags": [
+      "technology",
+      "time"
+    ],
+    "family": [
+      "sporadic (adjective)",
+      "sporadically (adverb)"
+    ],
+    "synonyms": [
+      "occasional",
+      "intermittent",
+      "irregular",
+      "infrequent"
+    ],
+    "opposites": [
+      "constant",
+      "continuous",
+      "regular",
+      "frequent"
+    ]
+  },
+  {
+    "id": "v-w-11-043",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "spurious",
+    "pos": "adjective",
+    "meaning": "False or not based on good reasoning, although it may look true at first.",
+    "ipa": "/ˈspjʊriəs/",
+    "collocations": [
+      "a spurious claim",
+      "spurious correlation",
+      "spurious argument",
+      "on spurious grounds",
+      "entirely spurious"
+    ],
+    "examples": [
+      "The link between ice cream sales and crime is a spurious correlation; both rise in summer.",
+      "The company rejected the refund request on spurious grounds."
+    ],
+    "cloze": "Critics dismissed the report's ____ claim that the app doubles productivity.",
+    "clozeAnswer": "spurious",
+    "register": "academic",
+    "commonMistake": "Learners use 'spurious' to mean 'surprising' because they look similar. 'Spurious' means false or badly reasoned. In academic writing it often goes with 'correlation' or 'claim'.",
+    "tags": [
+      "critical-thinking",
+      "research",
+      "argument"
+    ],
+    "family": [
+      "spurious (adjective)",
+      "spuriously (adverb)",
+      "spuriousness (noun)"
+    ],
+    "synonyms": [
+      "false",
+      "bogus",
+      "invalid",
+      "specious"
+    ],
+    "opposites": [
+      "genuine",
+      "valid",
+      "sound",
+      "legitimate"
+    ]
+  },
+  {
+    "id": "v-w-11-044",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "stable",
+    "pos": "adjective",
+    "meaning": "Steady and not likely to change suddenly or fail.",
+    "ipa": "/ˈsteɪbəl/",
+    "collocations": [
+      "remain stable",
+      "a stable income",
+      "a stable economy",
+      "a stable connection",
+      "financially stable"
+    ],
+    "examples": [
+      "Unemployment remained stable at around five percent for most of the decade.",
+      "Many young people want a stable income before they start a family."
+    ],
+    "cloze": "The release was delayed because the new version was not ____ enough for real users.",
+    "clozeAnswer": "stable",
+    "register": "neutral",
+    "commonMistake": "'Stable' is not a verb. Not 'prices stabled' but 'prices stabilized' or 'prices remained stable'.",
+    "tags": [
+      "economy",
+      "data"
+    ],
+    "family": [
+      "stable (adjective)",
+      "stability (noun)",
+      "stabilize (verb)",
+      "unstable (adjective)",
+      "instability (noun)"
+    ],
+    "synonyms": [
+      "steady",
+      "secure",
+      "constant",
+      "settled"
+    ],
+    "opposites": [
+      "unstable",
+      "volatile",
+      "fluctuating"
+    ]
+  },
+  {
+    "id": "v-w-11-045",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "stagnant",
+    "pos": "adjective",
+    "meaning": "Not growing, changing or developing; also used for water that does not flow.",
+    "ipa": "/ˈstæɡnənt/",
+    "collocations": [
+      "stagnant wages",
+      "a stagnant economy",
+      "remain stagnant",
+      "stagnant growth",
+      "stagnant water"
+    ],
+    "examples": [
+      "Wages have remained stagnant while housing costs keep rising.",
+      "Without new ideas, the company's sales became stagnant."
+    ],
+    "cloze": "Many young workers leave the region because of its ____ job market.",
+    "clozeAnswer": "stagnant",
+    "register": "formal",
+    "commonMistake": "'Stagnant' is an adjective. For the verb, use 'stagnate': 'Sales stagnated', not 'Sales stagnant'. The noun is 'stagnation'.",
+    "tags": [
+      "economy",
+      "trends"
+    ],
+    "family": [
+      "stagnate (verb)",
+      "stagnant (adjective)",
+      "stagnation (noun)"
+    ],
+    "synonyms": [
+      "flat",
+      "static",
+      "sluggish",
+      "inactive"
+    ],
+    "opposites": [
+      "thriving",
+      "booming",
+      "dynamic"
+    ]
+  },
+  {
+    "id": "v-w-11-046",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "stakeholder",
+    "pos": "noun",
+    "meaning": "A person or group that is involved in a project or business and is affected by its results.",
+    "ipa": "/ˈsteɪkˌhoʊldɚ/",
+    "collocations": [
+      "key stakeholders",
+      "internal stakeholders",
+      "keep stakeholders informed",
+      "stakeholder buy-in",
+      "consult stakeholders"
+    ],
+    "examples": [
+      "Before we change the checkout flow, we need buy-in from all the key stakeholders.",
+      "The project manager sends a weekly update to keep stakeholders informed."
+    ],
+    "cloze": "The redesign stalled because nobody had consulted the sales team, one of the main ____.",
+    "clozeAnswer": "stakeholders",
+    "register": "business",
+    "commonMistake": "Learners use 'stakeholder' only for people who own shares. That is a 'shareholder'. A 'stakeholder' is anyone affected by the project: staff, clients, users or the public.",
+    "tags": [
+      "client-work",
+      "projects"
+    ],
+    "family": [
+      "stake (noun)",
+      "stakeholder (noun)",
+      "stakeholder engagement (noun)"
+    ],
+    "synonyms": [
+      "interested party",
+      "partner",
+      "participant"
+    ]
+  },
+  {
+    "id": "v-w-11-047",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "stance",
+    "pos": "noun",
+    "meaning": "A publicly stated opinion or attitude about an issue.",
+    "ipa": "/stæns/",
+    "collocations": [
+      "take a stance on",
+      "a firm stance",
+      "adopt a tough stance",
+      "a neutral stance",
+      "change your stance"
+    ],
+    "examples": [
+      "The company has taken a firm stance against unpaid internships.",
+      "In your essay, make your stance clear in the introduction."
+    ],
+    "cloze": "The government has adopted a tougher ____ on illegal data collection.",
+    "clozeAnswer": "stance",
+    "register": "formal",
+    "commonMistake": "Learners write 'take a stance about'. The usual preposition is 'on': 'take a stance on climate policy'. Use 'against' when you oppose something.",
+    "tags": [
+      "opinions",
+      "argument"
+    ],
+    "family": [
+      "stance (noun)",
+      "stand (noun)",
+      "standpoint (noun)"
+    ],
+    "synonyms": [
+      "position",
+      "standpoint",
+      "view",
+      "attitude"
+    ]
+  },
+  {
+    "id": "v-w-11-048",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "stark",
+    "pos": "adjective",
+    "meaning": "Very clear and obvious, often in an unpleasant way; also plain with no decoration.",
+    "ipa": "/stɑrk/",
+    "collocations": [
+      "a stark contrast",
+      "a stark reminder",
+      "a stark warning",
+      "stark differences",
+      "in stark contrast to"
+    ],
+    "examples": [
+      "The report gives a stark warning about the cost of doing nothing on climate change.",
+      "There is a stark difference between the wealthiest and poorest parts of the city."
+    ],
+    "cloze": "This year's profits stand in ____ contrast to last year's heavy losses.",
+    "clozeAnswer": "stark",
+    "register": "formal",
+    "commonMistake": "Learners use 'stark' as a general word for 'strong': 'a stark team'. It means clear and harsh. Use it with contrast, warning, reminder, reality and choice.",
+    "tags": [
+      "essay-language",
+      "society"
+    ],
+    "family": [
+      "stark (adjective)",
+      "starkly (adverb)",
+      "starkness (noun)"
+    ],
+    "synonyms": [
+      "sharp",
+      "striking",
+      "harsh",
+      "blunt"
+    ],
+    "opposites": [
+      "subtle",
+      "slight",
+      "vague"
+    ]
+  },
+  {
+    "id": "v-w-11-049",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "steady",
+    "pos": "adjective",
+    "meaning": "Developing or happening at a regular, even rate without sudden changes.",
+    "ipa": "/ˈstɛdi/",
+    "collocations": [
+      "steady growth",
+      "a steady increase",
+      "a steady stream of",
+      "a steady income",
+      "hold steady"
+    ],
+    "examples": [
+      "The company has seen steady growth since it moved to a subscription model.",
+      "Good reviews brought a steady stream of new clients to the agency."
+    ],
+    "cloze": "Oil prices held ____ throughout the second half of the year.",
+    "clozeAnswer": "steady",
+    "register": "neutral",
+    "commonMistake": "With a verb, use the adverb: 'Sales grew steadily', not 'Sales grew steady'. Use 'steady' before a noun: 'a steady rise'.",
+    "tags": [
+      "data",
+      "trends"
+    ],
+    "family": [
+      "steady (adjective)",
+      "steadily (adverb)",
+      "steadiness (noun)",
+      "unsteady (adjective)"
+    ],
+    "synonyms": [
+      "gradual",
+      "consistent",
+      "constant",
+      "regular"
+    ],
+    "opposites": [
+      "erratic",
+      "sudden",
+      "irregular"
+    ]
+  },
+  {
+    "id": "v-w-11-050",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "stipulate",
+    "pos": "verb",
+    "meaning": "To state clearly that something must be done, especially in a contract or official rule.",
+    "ipa": "/ˈstɪpjəˌleɪt/",
+    "collocations": [
+      "the contract stipulates",
+      "clearly stipulate",
+      "stipulate that",
+      "as stipulated in",
+      "stipulate a deadline"
+    ],
+    "examples": [
+      "The contract stipulates that payment is due within thirty days of delivery.",
+      "The grant stipulates that the money must be spent on research, not salaries."
+    ],
+    "cloze": "The agreement ____ that either side can end the contract with sixty days' notice.",
+    "clozeAnswer": "stipulates",
+    "register": "formal",
+    "commonMistake": "Learners write 'stipulate about the terms'. Use a direct object or a 'that' clause: 'The contract stipulates the terms' or 'stipulates that...'. Do not use it for casual requests.",
+    "tags": [
+      "documents",
+      "law",
+      "client-work"
+    ],
+    "family": [
+      "stipulate (verb)",
+      "stipulation (noun)",
+      "stipulated (adjective)"
+    ],
+    "synonyms": [
+      "specify",
+      "require",
+      "lay down",
+      "set out"
+    ]
+  },
+  {
+    "id": "v-w-11-051",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "straightforward",
+    "pos": "adjective",
+    "meaning": "Easy to understand or do; also, honest and direct in the way you speak.",
+    "ipa": "/ˌstreɪtˈfɔrwɚd/",
+    "collocations": [
+      "fairly straightforward",
+      "a straightforward process",
+      "relatively straightforward",
+      "a straightforward answer",
+      "far from straightforward"
+    ],
+    "examples": [
+      "Setting up the payment page should be fairly straightforward.",
+      "I appreciate clients who are straightforward about their budget from the start."
+    ],
+    "cloze": "Moving the website to a new server turned out to be far from ____.",
+    "clozeAnswer": "straightforward",
+    "register": "neutral",
+    "commonMistake": "Learners write 'straight forward' as two words. It is one word: 'straightforward'.",
+    "tags": [
+      "problem-solving",
+      "communication"
+    ],
+    "family": [
+      "straightforward (adjective)",
+      "straightforwardly (adverb)",
+      "straightforwardness (noun)"
+    ],
+    "synonyms": [
+      "simple",
+      "uncomplicated",
+      "clear",
+      "direct"
+    ],
+    "opposites": [
+      "complicated",
+      "complex",
+      "evasive"
+    ]
+  },
+  {
+    "id": "v-w-11-052",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "streamline",
+    "pos": "verb",
+    "meaning": "To make a process or organization simpler and more efficient.",
+    "ipa": "/ˈstrimˌlaɪn/",
+    "collocations": [
+      "streamline the process",
+      "streamline operations",
+      "streamline communication",
+      "a streamlined workflow",
+      "help streamline"
+    ],
+    "examples": [
+      "The new booking system streamlined the whole onboarding process for clients.",
+      "We streamlined our approval steps from five emails to a single shared checklist."
+    ],
+    "cloze": "Automating the invoices helped us ____ our billing and save about ten hours a month.",
+    "clozeAnswer": "streamline",
+    "register": "business",
+    "commonMistake": "Learners write 'streamline' for making something smaller or cheaper. It means simpler and more efficient. To cut costs, say 'reduce costs' or 'cut costs'.",
+    "tags": [
+      "business",
+      "problem-solving"
+    ],
+    "family": [
+      "streamline (verb)",
+      "streamlined (adjective)",
+      "streamlining (noun)"
+    ],
+    "synonyms": [
+      "simplify",
+      "optimize",
+      "rationalize"
+    ],
+    "opposites": [
+      "complicate",
+      "overcomplicate"
+    ]
+  },
+  {
+    "id": "v-w-11-053",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "strengthen",
+    "pos": "verb",
+    "meaning": "To make something stronger, more effective or harder to break.",
+    "ipa": "/ˈstrɛŋkθən/",
+    "collocations": [
+      "strengthen relationships",
+      "strengthen ties",
+      "strengthen your argument",
+      "strengthen security",
+      "strengthen your position"
+    ],
+    "examples": [
+      "Regular video calls helped strengthen our relationship with the client in Germany.",
+      "Adding recent statistics would strengthen your argument in the second paragraph."
+    ],
+    "cloze": "The two countries signed a trade deal to ____ economic ties.",
+    "clozeAnswer": "strengthen",
+    "register": "neutral",
+    "commonMistake": "'Strength' is a noun, not a verb. Not 'We need to strength our team' but 'We need to strengthen our team'.",
+    "tags": [
+      "relationships",
+      "argument"
+    ],
+    "family": [
+      "strong (adjective)",
+      "strength (noun)",
+      "strengthen (verb)",
+      "strongly (adverb)"
+    ],
+    "synonyms": [
+      "reinforce",
+      "boost",
+      "bolster",
+      "consolidate"
+    ],
+    "opposites": [
+      "weaken",
+      "undermine"
+    ]
+  },
+  {
+    "id": "v-w-11-054",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "strict",
+    "pos": "adjective",
+    "meaning": "Demanding that rules are followed exactly, or limited in a firm way.",
+    "ipa": "/strɪkt/",
+    "collocations": [
+      "strict rules",
+      "a strict deadline",
+      "strict about",
+      "strict guidelines",
+      "strictly speaking"
+    ],
+    "examples": [
+      "The bank has strict rules about who can access customer records.",
+      "Strictly speaking, the contract does not cover hosting costs."
+    ],
+    "cloze": "The client is very ____ about brand colors, so check every shade before you send the files.",
+    "clozeAnswer": "strict",
+    "register": "neutral",
+    "commonMistake": "Learners write 'strict with the rules'. Use 'strict about' things and 'strict with' people: 'strict about deadlines', 'strict with her students'.",
+    "tags": [
+      "rules",
+      "work-culture"
+    ],
+    "family": [
+      "strict (adjective)",
+      "strictly (adverb)",
+      "strictness (noun)"
+    ],
+    "synonyms": [
+      "firm",
+      "rigid",
+      "stringent",
+      "tough"
+    ],
+    "opposites": [
+      "lenient",
+      "relaxed",
+      "flexible"
+    ]
+  },
+  {
+    "id": "v-w-11-055",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "stringent",
+    "pos": "adjective",
+    "meaning": "Very strict and demanding, especially about rules or standards.",
+    "ipa": "/ˈstrɪndʒənt/",
+    "collocations": [
+      "stringent requirements",
+      "stringent regulations",
+      "stringent standards",
+      "more stringent",
+      "stringent testing"
+    ],
+    "examples": [
+      "Medical software must pass stringent testing before it can be sold.",
+      "The European Union has some of the most stringent data protection laws in the world."
+    ],
+    "cloze": "Banks face ____ regulations on how they store customer information.",
+    "clozeAnswer": "stringent",
+    "register": "formal",
+    "commonMistake": "Use 'stringent' for rules, standards, tests and controls, not for people. A demanding manager is 'strict', not 'stringent'.",
+    "tags": [
+      "rules",
+      "policy",
+      "law"
+    ],
+    "family": [
+      "stringent (adjective)",
+      "stringently (adverb)",
+      "stringency (noun)"
+    ],
+    "synonyms": [
+      "strict",
+      "rigorous",
+      "tough",
+      "exacting"
+    ],
+    "opposites": [
+      "lax",
+      "lenient",
+      "relaxed"
+    ]
+  },
+  {
+    "id": "v-w-11-056",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "strive",
+    "pos": "verb",
+    "meaning": "To try very hard for a long time to achieve something.",
+    "ipa": "/straɪv/",
+    "collocations": [
+      "strive to improve",
+      "strive for excellence",
+      "constantly strive",
+      "strive to meet",
+      "strive toward"
+    ],
+    "examples": [
+      "We constantly strive to improve response times for our clients.",
+      "Good universities strive for a balance between research and teaching."
+    ],
+    "cloze": "The agency has always ____ to deliver work that goes beyond the brief.",
+    "clozeAnswer": "strived",
+    "register": "formal",
+    "commonMistake": "Learners write 'strive for improve'. Use 'strive to + verb' or 'strive for + noun': 'strive to improve', 'strive for quality'. Past forms: 'strove/striven' or the common American 'strived'.",
+    "tags": [
+      "goals",
+      "work"
+    ],
+    "family": [
+      "strive (verb)",
+      "striving (noun)"
+    ],
+    "synonyms": [
+      "endeavor",
+      "aim",
+      "work hard",
+      "aspire"
+    ],
+    "opposites": [
+      "give up",
+      "neglect"
+    ]
+  },
+  {
+    "id": "v-w-11-057",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "struggle",
+    "pos": "verb, noun",
+    "meaning": "To try very hard to do something that is difficult, or a long and difficult effort.",
+    "ipa": "/ˈstrʌɡəl/",
+    "collocations": [
+      "struggle to cope",
+      "struggle with",
+      "struggle to find",
+      "an ongoing struggle",
+      "financial struggles"
+    ],
+    "examples": [
+      "Many graduates struggle to find jobs that match their qualifications.",
+      "Small businesses often struggle with late payments from large clients."
+    ],
+    "cloze": "Some students ____ to manage their time when they first start university.",
+    "clozeAnswer": "struggle",
+    "register": "neutral",
+    "commonMistake": "Learners write 'struggle for finding a job'. Use 'struggle to + verb' or 'struggle with + noun': 'struggle to find a job', 'struggle with stress'.",
+    "tags": [
+      "challenges",
+      "work"
+    ],
+    "family": [
+      "struggle (verb)",
+      "struggle (noun)",
+      "struggling (adjective)"
+    ],
+    "synonyms": [
+      "have difficulty",
+      "battle",
+      "strive",
+      "wrestle"
+    ],
+    "opposites": [
+      "thrive",
+      "succeed easily"
+    ]
+  },
+  {
+    "id": "v-w-11-058",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "subjective",
+    "pos": "adjective",
+    "meaning": "Based on personal feelings and opinions rather than facts.",
+    "ipa": "/səbˈdʒɛktɪv/",
+    "collocations": [
+      "highly subjective",
+      "a subjective judgment",
+      "purely subjective",
+      "subjective experience",
+      "inherently subjective"
+    ],
+    "examples": [
+      "Design feedback is often subjective, so we test both versions with real users.",
+      "Happiness is a subjective experience, which makes it hard to measure."
+    ],
+    "cloze": "Whether a logo looks 'modern' is a largely ____ question.",
+    "clozeAnswer": "subjective",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'subjective' with 'subject' (a school topic). 'Subjective' means personal, not objective. Use it to soften a claim: 'This is subjective, but I prefer the first version.'",
+    "tags": [
+      "argument",
+      "critical-thinking",
+      "opinions"
+    ],
+    "family": [
+      "subjective (adjective)",
+      "subjectively (adverb)",
+      "subjectivity (noun)"
+    ],
+    "synonyms": [
+      "personal",
+      "individual",
+      "biased"
+    ],
+    "opposites": [
+      "objective",
+      "impartial",
+      "factual"
+    ]
+  },
+  {
+    "id": "v-w-11-059",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "submit",
+    "pos": "verb",
+    "meaning": "To formally give a document, plan or piece of work to someone so they can judge or approve it.",
+    "ipa": "/səbˈmɪt/",
+    "collocations": [
+      "submit a proposal",
+      "submit an application",
+      "submit an invoice",
+      "submit for approval",
+      "submit by the deadline"
+    ],
+    "examples": [
+      "We submitted the proposal two days before the deadline.",
+      "All expense claims must be submitted for approval by the end of the month."
+    ],
+    "cloze": "Please ____ your final designs through the client portal by Friday.",
+    "clozeAnswer": "submit",
+    "register": "formal",
+    "commonMistake": "Double the 't' in the past: 'submitted', 'submitting', not 'submited'. Use 'by' for deadlines: 'submit it by Monday'.",
+    "tags": [
+      "client-work",
+      "documents"
+    ],
+    "family": [
+      "submit (verb)",
+      "submission (noun)",
+      "submissive (adjective)"
+    ],
+    "synonyms": [
+      "hand in",
+      "send in",
+      "file",
+      "present"
+    ],
+    "opposites": [
+      "withdraw",
+      "retract"
+    ]
+  },
+  {
+    "id": "v-w-11-060",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "subscription",
+    "pos": "noun",
+    "meaning": "An amount of money you pay regularly to receive a service or product.",
+    "ipa": "/səbˈskrɪpʃən/",
+    "collocations": [
+      "a monthly subscription",
+      "cancel a subscription",
+      "renew a subscription",
+      "a subscription fee",
+      "a subscription model"
+    ],
+    "examples": [
+      "The software company moved from one-time licenses to a monthly subscription.",
+      "Many users forget to cancel subscriptions they no longer use."
+    ],
+    "cloze": "The client's annual ____ to our hosting service renews on March 1.",
+    "clozeAnswer": "subscription",
+    "register": "business",
+    "commonMistake": "Learners write 'a subscription of Netflix'. Use 'to': 'a subscription to Netflix'. The verb is 'subscribe to'.",
+    "tags": [
+      "business",
+      "money"
+    ],
+    "family": [
+      "subscribe (verb)",
+      "subscription (noun)",
+      "subscriber (noun)",
+      "unsubscribe (verb)"
+    ],
+    "synonyms": [
+      "membership",
+      "plan",
+      "recurring payment"
+    ]
+  },
+  {
+    "id": "v-w-11-061",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "subsequent",
+    "pos": "adjective",
+    "meaning": "Happening or coming after something else.",
+    "ipa": "/ˈsʌbsəkwənt/",
+    "collocations": [
+      "subsequent years",
+      "in subsequent studies",
+      "subsequent to",
+      "the subsequent investigation",
+      "subsequent events"
+    ],
+    "examples": [
+      "The first version sold poorly, but subsequent updates won back many users.",
+      "The data breach and the subsequent investigation damaged the company's reputation."
+    ],
+    "cloze": "Prices rose sharply in 2021 and fell slightly in ____ years.",
+    "clozeAnswer": "subsequent",
+    "register": "academic",
+    "commonMistake": "Learners write 'subsequent of the meeting'. Use 'subsequent to' (formal) or simply 'after': 'subsequent to the meeting' = 'after the meeting'. The adverb is 'subsequently'.",
+    "tags": [
+      "linking",
+      "essay-language"
+    ],
+    "family": [
+      "subsequent (adjective)",
+      "subsequently (adverb)"
+    ],
+    "synonyms": [
+      "following",
+      "later",
+      "succeeding",
+      "ensuing"
+    ],
+    "opposites": [
+      "previous",
+      "prior",
+      "preceding"
+    ]
+  },
+  {
+    "id": "v-w-11-062",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "subsidize",
+    "pos": "verb",
+    "meaning": "To pay part of the cost of something so that it becomes cheaper for people.",
+    "ipa": "/ˈsʌbsəˌdaɪz/",
+    "collocations": [
+      "heavily subsidized",
+      "subsidize public transportation",
+      "government-subsidized",
+      "subsidize the cost of",
+      "subsidize farmers"
+    ],
+    "examples": [
+      "Many cities subsidize public transportation to reduce traffic and pollution.",
+      "The company subsidizes the cost of gym memberships for its employees."
+    ],
+    "cloze": "Some argue that governments should ____ renewable energy until it can compete on price.",
+    "clozeAnswer": "subsidize",
+    "register": "formal",
+    "commonMistake": "Learners write 'subsidize to students'. The verb takes a direct object: 'subsidize students' or 'subsidize student housing'. American spelling uses -ize.",
+    "tags": [
+      "economy",
+      "policy",
+      "government"
+    ],
+    "family": [
+      "subsidize (verb)",
+      "subsidy (noun)",
+      "subsidized (adjective)",
+      "unsubsidized (adjective)"
+    ],
+    "synonyms": [
+      "fund",
+      "finance",
+      "support",
+      "underwrite"
+    ],
+    "opposites": [
+      "tax"
+    ]
+  },
+  {
+    "id": "v-w-11-063",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "substantial",
+    "pos": "adjective",
+    "meaning": "Large in amount, size or importance.",
+    "ipa": "/səbˈstænʃəl/",
+    "collocations": [
+      "a substantial amount of",
+      "substantial evidence",
+      "a substantial increase",
+      "substantial savings",
+      "substantially lower"
+    ],
+    "examples": [
+      "Switching to cloud hosting led to substantial savings for the client.",
+      "There is substantial evidence that regular exercise improves mental health."
+    ],
+    "cloze": "The new feature required a ____ amount of work, so we sent a revised quote.",
+    "clozeAnswer": "substantial",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'substantial' (large) with 'substantive' (dealing with real, important issues). 'A substantial budget' is a big budget; 'a substantive discussion' is a serious discussion.",
+    "tags": [
+      "essay-language",
+      "data"
+    ],
+    "family": [
+      "substance (noun)",
+      "substantial (adjective)",
+      "substantially (adverb)",
+      "substantive (adjective)",
+      "insubstantial (adjective)"
+    ],
+    "synonyms": [
+      "considerable",
+      "significant",
+      "sizable",
+      "large"
+    ],
+    "opposites": [
+      "insignificant",
+      "negligible",
+      "minor"
+    ]
+  },
+  {
+    "id": "v-w-11-064",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "substantiate",
+    "pos": "verb",
+    "meaning": "To provide evidence that proves a claim or statement is true.",
+    "ipa": "/səbˈstænʃiˌeɪt/",
+    "collocations": [
+      "substantiate a claim",
+      "substantiate the allegations",
+      "evidence to substantiate",
+      "fully substantiated",
+      "unsubstantiated rumors"
+    ],
+    "examples": [
+      "The article made serious accusations but offered no data to substantiate them.",
+      "Every claim in your essay should be substantiated with an example or a reason."
+    ],
+    "cloze": "The client asked us to ____ our claim that the new design increased sales.",
+    "clozeAnswer": "substantiate",
+    "register": "academic",
+    "commonMistake": "Learners write 'substantiate with a claim'. You substantiate the claim itself: 'substantiate the claim with evidence'. The negative adjective 'unsubstantiated' is very common: 'unsubstantiated rumors'.",
+    "tags": [
+      "argument",
+      "research"
+    ],
+    "family": [
+      "substantiate (verb)",
+      "substantiation (noun)",
+      "unsubstantiated (adjective)"
+    ],
+    "synonyms": [
+      "prove",
+      "support",
+      "back up",
+      "verify"
+    ],
+    "opposites": [
+      "disprove",
+      "refute",
+      "contradict"
+    ]
+  },
+  {
+    "id": "v-w-11-065",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "substitute",
+    "pos": "noun, verb",
+    "meaning": "A person or thing used instead of another; or to use one thing instead of another.",
+    "ipa": "/ˈsʌbstəˌtut/",
+    "collocations": [
+      "a substitute for",
+      "no substitute for",
+      "substitute A for B",
+      "a poor substitute",
+      "a sugar substitute"
+    ],
+    "examples": [
+      "Video calls are useful, but they are no substitute for meeting a client in person.",
+      "The recipe works if you substitute oat milk for regular milk."
+    ],
+    "cloze": "Online tutorials are a poor ____ for real practice with feedback.",
+    "clozeAnswer": "substitute",
+    "register": "neutral",
+    "commonMistake": "Learners mix up the order. 'Substitute A for B' means use A instead of B. If you want B to go out, say 'replace B with A': 'replace butter with oil' = 'substitute oil for butter'.",
+    "tags": [
+      "choices",
+      "learning"
+    ],
+    "family": [
+      "substitute (noun)",
+      "substitute (verb)",
+      "substitution (noun)"
+    ],
+    "synonyms": [
+      "replacement",
+      "alternative",
+      "stand-in"
+    ],
+    "opposites": [
+      "original"
+    ]
+  },
+  {
+    "id": "v-w-11-066",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "subtle",
+    "pos": "adjective",
+    "meaning": "Small or not obvious, so it is difficult to notice; also clever in an indirect way.",
+    "ipa": "/ˈsʌtəl/",
+    "collocations": [
+      "a subtle difference",
+      "subtle changes",
+      "a subtle hint",
+      "subtle but important",
+      "in subtle ways"
+    ],
+    "examples": [
+      "There is a subtle difference between 'I'll try' and 'I'll do it' in client emails.",
+      "The redesign made subtle changes to the layout that users barely noticed."
+    ],
+    "cloze": "She dropped a ____ hint that the deadline might need to move.",
+    "clozeAnswer": "subtle",
+    "register": "neutral",
+    "commonMistake": "The 'b' is silent: say /ˈsʌtəl/ (SUT-l), not 'sub-tle'. The adverb is 'subtly', not 'subtlely'.",
+    "tags": [
+      "communication",
+      "style"
+    ],
+    "family": [
+      "subtle (adjective)",
+      "subtly (adverb)",
+      "subtlety (noun)"
+    ],
+    "synonyms": [
+      "slight",
+      "understated",
+      "faint",
+      "delicate"
+    ],
+    "opposites": [
+      "obvious",
+      "blatant",
+      "glaring"
+    ]
+  },
+  {
+    "id": "v-w-11-067",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "succinct",
+    "pos": "adjective",
+    "meaning": "Clearly expressed in few words.",
+    "ipa": "/səkˈsɪŋkt/",
+    "collocations": [
+      "a succinct summary",
+      "clear and succinct",
+      "succinct answer",
+      "keep it succinct",
+      "succinctly put"
+    ],
+    "examples": [
+      "Busy clients appreciate a succinct update with the key decisions at the top.",
+      "Her answer was succinct but covered every part of the question."
+    ],
+    "cloze": "Write a ____ subject line so the client knows exactly what the email is about.",
+    "clozeAnswer": "succinct",
+    "register": "formal",
+    "commonMistake": "The double 'c' is pronounced /ks/: say 'suk-SINKT', not 'su-SINKT'. 'Succinct' is positive (clear and short); 'curt' is negative (short and rude).",
+    "tags": [
+      "writing",
+      "email",
+      "communication"
+    ],
+    "family": [
+      "succinct (adjective)",
+      "succinctly (adverb)",
+      "succinctness (noun)"
+    ],
+    "synonyms": [
+      "concise",
+      "brief",
+      "to the point",
+      "pithy"
+    ],
+    "opposites": [
+      "wordy",
+      "verbose",
+      "long-winded",
+      "rambling"
+    ]
+  },
+  {
+    "id": "v-w-11-068",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "succumb",
+    "pos": "verb",
+    "meaning": "To stop resisting something such as pressure, temptation or illness, and let it defeat you.",
+    "ipa": "/səˈkʌm/",
+    "collocations": [
+      "succumb to pressure",
+      "succumb to temptation",
+      "finally succumb",
+      "succumb to the illness",
+      "refuse to succumb"
+    ],
+    "examples": [
+      "Many small shops succumbed to competition from online retailers.",
+      "The board finally succumbed to pressure from investors and replaced the CEO."
+    ],
+    "cloze": "Try not to ____ to the temptation to check email during your vacation.",
+    "clozeAnswer": "succumb",
+    "register": "formal",
+    "commonMistake": "Learners leave out 'to'. Always say 'succumb to something': 'succumb to pressure', not 'succumb pressure'. The final 'b' is silent: /səˈkʌm/.",
+    "tags": [
+      "challenges",
+      "psychology"
+    ],
+    "family": [
+      "succumb (verb)"
+    ],
+    "synonyms": [
+      "give in",
+      "yield",
+      "surrender",
+      "give way"
+    ],
+    "opposites": [
+      "resist",
+      "withstand",
+      "overcome"
+    ]
+  },
+  {
+    "id": "v-w-11-069",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sufficient",
+    "pos": "adjective",
+    "meaning": "As much as is needed for a particular purpose.",
+    "ipa": "/səˈfɪʃənt/",
+    "collocations": [
+      "sufficient evidence",
+      "sufficient time",
+      "sufficient funds",
+      "more than sufficient",
+      "sufficient to cover"
+    ],
+    "examples": [
+      "There is not sufficient evidence to prove that the policy reduced crime.",
+      "Make sure the account has sufficient funds before the payment date."
+    ],
+    "cloze": "Two weeks is not ____ time to build and test a full online store.",
+    "clozeAnswer": "sufficient",
+    "register": "formal",
+    "commonMistake": "Do not write 'sufficient enough'; the idea of 'enough' is already inside 'sufficient'. Write 'sufficient' or 'enough', not both.",
+    "tags": [
+      "essay-language",
+      "resources"
+    ],
+    "family": [
+      "suffice (verb)",
+      "sufficient (adjective)",
+      "sufficiently (adverb)",
+      "sufficiency (noun)",
+      "insufficient (adjective)"
+    ],
+    "synonyms": [
+      "enough",
+      "adequate",
+      "ample"
+    ],
+    "opposites": [
+      "insufficient",
+      "inadequate",
+      "lacking"
+    ]
+  },
+  {
+    "id": "v-w-11-070",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "suitable",
+    "pos": "adjective",
+    "meaning": "Right or acceptable for a particular person, purpose or situation.",
+    "ipa": "/ˈsutəbəl/",
+    "collocations": [
+      "suitable for",
+      "a suitable candidate",
+      "a suitable time",
+      "find a suitable",
+      "entirely suitable"
+    ],
+    "examples": [
+      "We are still looking for a suitable candidate for the project manager role.",
+      "This template is not suitable for a large online store."
+    ],
+    "cloze": "Could you suggest a ____ time for a short call next week?",
+    "clozeAnswer": "suitable",
+    "register": "neutral",
+    "commonMistake": "Learners write 'suitable to children'. Use 'for': 'suitable for children', 'suitable for the job'.",
+    "tags": [
+      "work",
+      "choices"
+    ],
+    "family": [
+      "suit (verb)",
+      "suitable (adjective)",
+      "suitably (adverb)",
+      "suitability (noun)",
+      "unsuitable (adjective)"
+    ],
+    "synonyms": [
+      "appropriate",
+      "fitting",
+      "right",
+      "acceptable"
+    ],
+    "opposites": [
+      "unsuitable",
+      "inappropriate"
+    ]
+  },
+  {
+    "id": "v-w-11-071",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "summarize",
+    "pos": "verb",
+    "meaning": "To give only the main points of something in a short form.",
+    "ipa": "/ˈsʌməˌraɪz/",
+    "collocations": [
+      "summarize the main points",
+      "briefly summarize",
+      "to summarize",
+      "summarize the findings",
+      "summarize the discussion"
+    ],
+    "examples": [
+      "At the end of the call, I summarized the action points in a short email.",
+      "The report summarizes the findings of three years of research."
+    ],
+    "cloze": "In the last paragraph, briefly ____ your argument before giving your final opinion.",
+    "clozeAnswer": "summarize",
+    "register": "neutral",
+    "commonMistake": "Learners write 'summarize about the meeting'. 'Summarize' takes a direct object: 'summarize the meeting'. American spelling uses -ize, not -ise.",
+    "tags": [
+      "writing",
+      "communication"
+    ],
+    "family": [
+      "summarize (verb)",
+      "summary (noun)",
+      "summarization (noun)"
+    ],
+    "synonyms": [
+      "sum up",
+      "outline",
+      "recap"
+    ],
+    "opposites": [
+      "expand on",
+      "elaborate on"
+    ]
+  },
+  {
+    "id": "v-w-11-072",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "superficial",
+    "pos": "adjective",
+    "meaning": "Only on the surface, without deep understanding, real seriousness or careful thought.",
+    "ipa": "/ˌsupɚˈfɪʃəl/",
+    "collocations": [
+      "a superficial understanding",
+      "superficial changes",
+      "at a superficial level",
+      "superficial similarities",
+      "purely superficial"
+    ],
+    "examples": [
+      "The update made only superficial changes; the real performance problems remain.",
+      "A superficial understanding of grammar is not enough for Band 8 writing."
+    ],
+    "cloze": "Despite some ____ similarities, the two business models are very different.",
+    "clozeAnswer": "superficial",
+    "register": "formal",
+    "commonMistake": "Learners use 'superficial' to mean 'super' or 'excellent'. It is negative and means shallow: a 'superficial analysis' is a weak one.",
+    "tags": [
+      "critical-thinking",
+      "quality"
+    ],
+    "family": [
+      "superficial (adjective)",
+      "superficially (adverb)",
+      "superficiality (noun)"
+    ],
+    "synonyms": [
+      "shallow",
+      "surface-level",
+      "cursory",
+      "skin-deep"
+    ],
+    "opposites": [
+      "deep",
+      "thorough",
+      "in-depth",
+      "profound"
+    ]
+  },
+  {
+    "id": "v-w-11-073",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "superfluous",
+    "pos": "adjective",
+    "meaning": "More than is needed, and so not useful.",
+    "ipa": "/suˈpɝfluəs/",
+    "collocations": [
+      "superfluous details",
+      "superfluous words",
+      "seem superfluous",
+      "entirely superfluous",
+      "remove anything superfluous"
+    ],
+    "examples": [
+      "Cut any superfluous details so the client can read the proposal in five minutes.",
+      "With the new dashboard, the weekly status email became superfluous."
+    ],
+    "cloze": "The editor removed every ____ word, and the article was much stronger.",
+    "clozeAnswer": "superfluous",
+    "register": "formal",
+    "commonMistake": "The stress is on the second syllable: su-PER-flu-ous, not SU-per-flu-ous. Learners also confuse it with 'superficial'; 'superfluous' means extra and unnecessary, 'superficial' means shallow.",
+    "tags": [
+      "writing",
+      "style"
+    ],
+    "family": [
+      "superfluous (adjective)",
+      "superfluity (noun)",
+      "superfluously (adverb)"
+    ],
+    "synonyms": [
+      "unnecessary",
+      "redundant",
+      "excess",
+      "surplus"
+    ],
+    "opposites": [
+      "essential",
+      "necessary",
+      "indispensable"
+    ]
+  },
+  {
+    "id": "v-w-11-074",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "superior",
+    "pos": "adjective, noun",
+    "meaning": "Better in quality or ability than something else; also, a person with a higher rank at work.",
+    "ipa": "/səˈpɪriɚ/",
+    "collocations": [
+      "superior to",
+      "superior quality",
+      "far superior",
+      "vastly superior",
+      "your immediate superior"
+    ],
+    "examples": [
+      "The new model offers superior performance at a lower price.",
+      "He reported the problem to his immediate superior before contacting the client."
+    ],
+    "cloze": "Our competitors are cheaper, but our support service is far ____ to theirs.",
+    "clozeAnswer": "superior",
+    "register": "formal",
+    "commonMistake": "Learners write 'superior than' or 'more superior'. Use 'superior to' with no 'more': 'This plan is superior to the old one.'",
+    "tags": [
+      "quality",
+      "competition"
+    ],
+    "family": [
+      "superior (adjective)",
+      "superior (noun)",
+      "superiority (noun)"
+    ],
+    "synonyms": [
+      "better",
+      "higher-quality",
+      "finer",
+      "outstanding"
+    ],
+    "opposites": [
+      "inferior",
+      "subordinate"
+    ]
+  },
+  {
+    "id": "v-w-11-075",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "supersede",
+    "pos": "verb",
+    "meaning": "To take the place of something older or less useful, especially a rule, document or system.",
+    "ipa": "/ˌsupɚˈsid/",
+    "collocations": [
+      "be superseded by",
+      "supersede all previous",
+      "largely superseded",
+      "supersede the old system",
+      "quickly superseded"
+    ],
+    "examples": [
+      "This agreement supersedes all previous agreements between the two parties.",
+      "Paper maps have largely been superseded by navigation apps."
+    ],
+    "cloze": "The 2024 guidelines ____ the version we used in last year's project.",
+    "clozeAnswer": "supersede",
+    "register": "formal",
+    "commonMistake": "The spelling is 'supersede', with an 's' in the middle, not 'supercede'. It is one of the most commonly misspelled words in English.",
+    "tags": [
+      "documents",
+      "change",
+      "technology"
+    ],
+    "family": [
+      "supersede (verb)",
+      "superseded (adjective)",
+      "supersession (noun)"
+    ],
+    "synonyms": [
+      "replace",
+      "take over from",
+      "displace",
+      "succeed"
+    ]
+  },
+  {
+    "id": "v-w-11-076",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "supervise",
+    "pos": "verb",
+    "meaning": "To watch and direct people or work to make sure everything is done correctly.",
+    "ipa": "/ˈsupɚˌvaɪz/",
+    "collocations": [
+      "supervise staff",
+      "closely supervise",
+      "supervise a project",
+      "supervise students",
+      "under supervision"
+    ],
+    "examples": [
+      "She supervises a team of eight developers across three time zones.",
+      "New employees work under close supervision for their first month."
+    ],
+    "cloze": "A senior engineer will ____ the migration to make sure no data is lost.",
+    "clozeAnswer": "supervise",
+    "register": "neutral",
+    "commonMistake": "'Supervise' is always spelled with -ise, even in American English. Do not write 'supervize'.",
+    "tags": [
+      "leadership",
+      "work"
+    ],
+    "family": [
+      "supervise (verb)",
+      "supervisor (noun)",
+      "supervision (noun)",
+      "supervisory (adjective)",
+      "unsupervised (adjective)"
+    ],
+    "synonyms": [
+      "oversee",
+      "manage",
+      "monitor",
+      "direct"
+    ]
+  },
+  {
+    "id": "v-w-11-077",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "supplement",
+    "pos": "verb, noun",
+    "meaning": "To add something to something else to improve it or make it complete; or the thing that is added.",
+    "ipa": "/ˈsʌpləmənt/",
+    "collocations": [
+      "supplement your income",
+      "supplement with",
+      "a dietary supplement",
+      "a useful supplement to",
+      "supplement the data"
+    ],
+    "examples": [
+      "Many teachers supplement their income by tutoring online.",
+      "We supplemented the survey results with ten in-depth interviews."
+    ],
+    "cloze": "The online videos are designed to ____ the textbook, not replace it.",
+    "clozeAnswer": "supplement",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'supplement' and 'complement'. 'Supplement' adds more of something; 'complement' means two things go well together. The verb ends /-mɛnt/; the noun ends /-mənt/.",
+    "tags": [
+      "research",
+      "money"
+    ],
+    "family": [
+      "supplement (verb)",
+      "supplement (noun)",
+      "supplementary (adjective)",
+      "supplemental (adjective)"
+    ],
+    "synonyms": [
+      "add to",
+      "boost",
+      "augment",
+      "top up"
+    ],
+    "opposites": [
+      "reduce",
+      "deplete"
+    ]
+  },
+  {
+    "id": "v-w-11-078",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "supplier",
+    "pos": "noun",
+    "meaning": "A company or person that provides goods or services to another business.",
+    "ipa": "/səˈplaɪɚ/",
+    "collocations": [
+      "a reliable supplier",
+      "switch suppliers",
+      "a leading supplier of",
+      "an approved supplier",
+      "negotiate with suppliers"
+    ],
+    "examples": [
+      "The restaurant switched suppliers after three late deliveries in a row.",
+      "We became an approved supplier for the city council last year."
+    ],
+    "cloze": "A good relationship with a reliable ____ can protect a business when demand suddenly rises.",
+    "clozeAnswer": "supplier",
+    "register": "business",
+    "commonMistake": "Learners write 'a supplier for software'. Use 'a supplier of' for the product and 'a supplier to' for the customer: 'a supplier of software to banks'.",
+    "tags": [
+      "business",
+      "client-work"
+    ],
+    "family": [
+      "supply (verb)",
+      "supply (noun)",
+      "supplier (noun)"
+    ],
+    "synonyms": [
+      "vendor",
+      "provider",
+      "distributor"
+    ],
+    "opposites": [
+      "customer",
+      "buyer"
+    ]
+  },
+  {
+    "id": "v-w-11-079",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "surpass",
+    "pos": "verb",
+    "meaning": "To be better or greater than someone or something, or than an expected level.",
+    "ipa": "/sɚˈpæs/",
+    "collocations": [
+      "surpass expectations",
+      "surpass the previous record",
+      "far surpass",
+      "surpass the target",
+      "be surpassed by"
+    ],
+    "examples": [
+      "Online sales surpassed in-store sales for the first time last year.",
+      "The final product surpassed the client's expectations."
+    ],
+    "cloze": "By 2030, the city's population is expected to ____ ten million.",
+    "clozeAnswer": "surpass",
+    "register": "formal",
+    "commonMistake": "Learners write 'surpass over the target'. 'Surpass' takes a direct object: 'surpass the target'. Do not add 'over' or 'than'.",
+    "tags": [
+      "data",
+      "progress"
+    ],
+    "family": [
+      "surpass (verb)",
+      "unsurpassed (adjective)",
+      "surpassing (adjective)"
+    ],
+    "synonyms": [
+      "exceed",
+      "outperform",
+      "outstrip",
+      "beat"
+    ],
+    "opposites": [
+      "fall short of",
+      "lag behind"
+    ]
+  },
+  {
+    "id": "v-w-11-080",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "survey",
+    "pos": "noun, verb",
+    "meaning": "A set of questions asked to many people to learn what they think or do; or to ask people such questions.",
+    "ipa": "/ˈsɝveɪ/",
+    "collocations": [
+      "conduct a survey",
+      "carry out a survey",
+      "according to a recent survey",
+      "survey respondents",
+      "a customer satisfaction survey"
+    ],
+    "examples": [
+      "According to a recent survey, most employees prefer a hybrid schedule.",
+      "We surveyed two hundred users before redesigning the app."
+    ],
+    "cloze": "A recent ____ of first-year students found that most of them struggle to find affordable housing.",
+    "clozeAnswer": "survey",
+    "register": "neutral",
+    "commonMistake": "Learners say 'make a survey'. Use 'conduct a survey' or 'carry out a survey'. As a noun the stress is on the first syllable (SUR-vey); as a verb it is often on the second (sur-VEY).",
+    "tags": [
+      "research",
+      "data"
+    ],
+    "family": [
+      "survey (noun)",
+      "survey (verb)",
+      "surveyor (noun)"
+    ],
+    "synonyms": [
+      "poll",
+      "questionnaire",
+      "study"
+    ]
+  },
+  {
+    "id": "v-w-11-081",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "susceptible",
+    "pos": "adjective",
+    "meaning": "Easily affected, harmed or influenced by something.",
+    "ipa": "/səˈsɛptəbəl/",
+    "collocations": [
+      "susceptible to",
+      "highly susceptible",
+      "particularly susceptible",
+      "susceptible to attack",
+      "susceptible to change"
+    ],
+    "examples": [
+      "Older software is highly susceptible to security attacks.",
+      "Children are particularly susceptible to advertising on social media."
+    ],
+    "cloze": "Coastal towns are especially ____ to flooding as sea levels rise.",
+    "clozeAnswer": "susceptible",
+    "register": "formal",
+    "commonMistake": "Learners write 'susceptible for' or 'susceptible of'. Use 'to': 'susceptible to infection', 'susceptible to pressure'.",
+    "tags": [
+      "health",
+      "risk",
+      "technology"
+    ],
+    "family": [
+      "susceptible (adjective)",
+      "susceptibility (noun)"
+    ],
+    "synonyms": [
+      "vulnerable",
+      "prone",
+      "open to",
+      "liable"
+    ],
+    "opposites": [
+      "resistant",
+      "immune",
+      "invulnerable"
+    ]
+  },
+  {
+    "id": "v-w-11-082",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "suspend",
+    "pos": "verb",
+    "meaning": "To stop something for a period of time, or to officially stop someone from working or taking part.",
+    "ipa": "/səˈspɛnd/",
+    "collocations": [
+      "temporarily suspend",
+      "suspend operations",
+      "suspend an account",
+      "suspend payment",
+      "be suspended from"
+    ],
+    "examples": [
+      "The airline suspended all flights to the region because of the storm.",
+      "Your account will be suspended if the invoice is not paid within sixty days."
+    ],
+    "cloze": "The factory had to ____ production for a week after the power failure.",
+    "clozeAnswer": "suspend",
+    "register": "formal",
+    "commonMistake": "Learners use 'suspend' to mean 'move to a later date'. 'Suspend' means stop for a while; 'postpone' means move to later. 'We postponed the meeting to Friday', not 'We suspended the meeting to Friday'.",
+    "tags": [
+      "rules",
+      "business"
+    ],
+    "family": [
+      "suspend (verb)",
+      "suspension (noun)",
+      "suspended (adjective)"
+    ],
+    "synonyms": [
+      "halt",
+      "pause",
+      "freeze",
+      "put on hold"
+    ],
+    "opposites": [
+      "resume",
+      "restart",
+      "reinstate"
+    ]
+  },
+  {
+    "id": "v-w-11-083",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sustainable",
+    "pos": "adjective",
+    "meaning": "Able to continue for a long time, especially without harming the environment or using up resources.",
+    "ipa": "/səˈsteɪnəbəl/",
+    "collocations": [
+      "sustainable growth",
+      "environmentally sustainable",
+      "financially sustainable",
+      "a sustainable pace",
+      "sustainable practices"
+    ],
+    "examples": [
+      "Governments need to make food production more environmentally sustainable.",
+      "Working twelve hours a day is not a sustainable pace for any team."
+    ],
+    "cloze": "The startup is growing fast, but its business model is not financially ____ yet.",
+    "clozeAnswer": "sustainable",
+    "register": "neutral",
+    "commonMistake": "Learners use 'sustainable' only about the environment. It also means 'able to continue' and is common about workloads, budgets and growth: 'This pace is not sustainable', 'unsustainable debt'.",
+    "tags": [
+      "environment",
+      "growth"
+    ],
+    "family": [
+      "sustain (verb)",
+      "sustainable (adjective)",
+      "sustainably (adverb)",
+      "sustainability (noun)",
+      "unsustainable (adjective)"
+    ],
+    "synonyms": [
+      "viable",
+      "long-term",
+      "eco-friendly",
+      "renewable"
+    ],
+    "opposites": [
+      "unsustainable",
+      "short-term"
+    ]
+  },
+  {
+    "id": "v-w-11-084",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "synthesize",
+    "pos": "verb",
+    "meaning": "To combine ideas or information from different sources into one clear whole.",
+    "ipa": "/ˈsɪnθəˌsaɪz/",
+    "collocations": [
+      "synthesize information",
+      "synthesize the findings",
+      "synthesize ideas from",
+      "synthesize research",
+      "ability to synthesize"
+    ],
+    "examples": [
+      "A good literature review synthesizes the findings of many studies instead of listing them.",
+      "After the workshops, I synthesized the client's feedback into five clear priorities."
+    ],
+    "cloze": "Strong IELTS answers ____ ideas from both sides into a balanced conclusion.",
+    "clozeAnswer": "synthesize",
+    "register": "academic",
+    "commonMistake": "Learners use 'synthesize' to mean 'summarize'. A summary makes one source shorter; to synthesize is to combine several sources into a new, connected view.",
+    "tags": [
+      "research",
+      "thinking",
+      "writing"
+    ],
+    "family": [
+      "synthesize (verb)",
+      "synthesis (noun)",
+      "synthetic (adjective)",
+      "synthesizer (noun)"
+    ],
+    "synonyms": [
+      "combine",
+      "integrate",
+      "merge",
+      "consolidate"
+    ],
+    "opposites": [
+      "analyze",
+      "break down",
+      "separate"
+    ]
+  },
+  {
+    "id": "v-w-11-085",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "systematic",
+    "pos": "adjective",
+    "meaning": "Done according to a clear plan or method, carefully and in order.",
+    "ipa": "/ˌsɪstəˈmætɪk/",
+    "collocations": [
+      "a systematic approach",
+      "systematic review",
+      "in a systematic way",
+      "systematic analysis",
+      "systematically collect"
+    ],
+    "examples": [
+      "A systematic approach to testing caught most bugs before the launch.",
+      "The researchers carried out a systematic review of forty studies."
+    ],
+    "cloze": "Learning vocabulary in a ____ way, with regular review, works better than random lists.",
+    "clozeAnswer": "systematic",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'systematic' and 'systemic'. 'Systematic' means organized and methodical; 'systemic' means affecting a whole system: 'systemic racism', 'a systemic failure'.",
+    "tags": [
+      "research",
+      "learning"
+    ],
+    "family": [
+      "system (noun)",
+      "systematic (adjective)",
+      "systematically (adverb)",
+      "systematize (verb)",
+      "systemic (adjective)"
+    ],
+    "synonyms": [
+      "methodical",
+      "organized",
+      "orderly",
+      "structured"
+    ],
+    "opposites": [
+      "random",
+      "haphazard",
+      "disorganized"
+    ]
+  }
+]

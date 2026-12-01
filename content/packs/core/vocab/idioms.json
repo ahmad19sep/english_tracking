@@ -1,0 +1,5324 @@
+[
+  {
+    "id": "v-id-001",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "take the plunge",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To finally do something important or risky after thinking about it for a long time.",
+    "ipa": "/ˌteɪk ðə ˈplʌndʒ/",
+    "collocations": [
+      "finally take the plunge",
+      "decide to take the plunge",
+      "take the plunge and start a business",
+      "take the plunge into freelancing"
+    ],
+    "examples": [
+      "After five years at the agency, she finally took the plunge and opened her own design studio.",
+      "Many small firms want to see results from others before they take the plunge and invest in AI tools."
+    ],
+    "cloze": "We talked about moving to a four-day week for months before we decided to ____.",
+    "clozeAnswer": "take the plunge",
+    "register": "neutral",
+    "commonMistake": "Learners say 'take a plunge' or 'do the plunge'. The fixed form is 'take the plunge'. It is fine in conversation and friendly emails, but in IELTS writing use 'make the decision to' or 'commit to'.",
+    "tags": [
+      "decisions",
+      "risk"
+    ],
+    "synonyms": [
+      "take the leap",
+      "go for it",
+      "commit"
+    ],
+    "opposites": [
+      "hold back",
+      "hesitate"
+    ]
+  },
+  {
+    "id": "v-id-002",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "play it safe",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To avoid risks by choosing the careful option.",
+    "ipa": "/ˌpleɪ ɪt ˈseɪf/",
+    "collocations": [
+      "decide to play it safe",
+      "prefer to play it safe",
+      "play it safe and + verb",
+      "play it safe with",
+      "rather than play it safe"
+    ],
+    "examples": [
+      "With a new client, we usually play it safe and quote a slightly longer timeline.",
+      "Some candidates play it safe in the exam and use only simple sentences, which limits their score."
+    ],
+    "cloze": "The central bank ____ and kept interest rates unchanged for another quarter.",
+    "clozeAnswer": "played it safe",
+    "register": "neutral",
+    "commonMistake": "Do not drop 'it': Americans say 'play it safe', not 'play safe'. In IELTS writing, 'adopt a cautious approach' sounds more academic.",
+    "tags": [
+      "risk",
+      "decisions"
+    ],
+    "synonyms": [
+      "err on the side of caution",
+      "be cautious",
+      "take no chances"
+    ],
+    "opposites": [
+      "take a risk",
+      "throw caution to the wind"
+    ]
+  },
+  {
+    "id": "v-id-003",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "a no-brainer",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A decision that is so easy or obvious that you hardly need to think about it.",
+    "ipa": "/ə ˌnoʊ ˈbreɪnɚ/",
+    "collocations": [
+      "a total no-brainer",
+      "be a no-brainer",
+      "seem like a no-brainer",
+      "it's a no-brainer for"
+    ],
+    "examples": [
+      "Moving the files to the cloud was a no-brainer once we saw what the old servers cost.",
+      "For students who live far from campus, the online option is a no-brainer."
+    ],
+    "cloze": "At that price, upgrading the plan is ____ for any team with more than ten users.",
+    "clozeAnswer": "a no-brainer",
+    "register": "informal",
+    "commonMistake": "It is informal. Do not use it in IELTS essays or formal client proposals; write 'an obvious choice' or 'a clear decision' instead. Keep the hyphen: 'no-brainer'.",
+    "tags": [
+      "decisions"
+    ],
+    "synonyms": [
+      "an obvious choice",
+      "an easy decision",
+      "a clear call"
+    ],
+    "opposites": [
+      "a dilemma",
+      "a tough call"
+    ]
+  },
+  {
+    "id": "v-id-004",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "the best of both worlds",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A situation in which you get the advantages of two different things at the same time.",
+    "ipa": "/ðə ˈbɛst əv ˌboʊθ ˈwɝldz/",
+    "collocations": [
+      "get the best of both worlds",
+      "offer the best of both worlds",
+      "enjoy the best of both worlds",
+      "want the best of both worlds"
+    ],
+    "examples": [
+      "Hybrid work gives many employees the best of both worlds: quiet focus at home and team time in the office.",
+      "The new pricing model offers the best of both worlds, with a fixed monthly fee and flexible hours."
+    ],
+    "cloze": "Blended courses try to give learners ____ by mixing live classes with self-paced lessons.",
+    "clozeAnswer": "the best of both worlds",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the best of two worlds'. The fixed phrase is 'the best of both worlds'. It is fine in IELTS speaking but sounds a little informal in an academic essay.",
+    "tags": [
+      "work",
+      "decisions"
+    ],
+    "synonyms": [
+      "the ideal combination",
+      "a win-win"
+    ],
+    "opposites": [
+      "the worst of both worlds"
+    ]
+  },
+  {
+    "id": "v-id-005",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "bite the bullet",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To make yourself do something unpleasant or difficult that you have been avoiding.",
+    "ipa": "/ˌbaɪt ðə ˈbʊlɪt/",
+    "collocations": [
+      "finally bite the bullet",
+      "decide to bite the bullet",
+      "bite the bullet and + verb",
+      "have to bite the bullet"
+    ],
+    "examples": [
+      "We bit the bullet and rebuilt the old code instead of patching it again.",
+      "Eventually I had to bite the bullet and tell the client that the launch would slip."
+    ],
+    "cloze": "If the old software is costing us customers, we need to ____ and replace it.",
+    "clozeAnswer": "bite the bullet",
+    "register": "informal",
+    "commonMistake": "Learners say 'bite a bullet' or 'eat the bullet'. Use 'bite the bullet'. It is too casual for a formal client email or an IELTS essay; write 'accept the cost' or 'make a difficult decision'.",
+    "tags": [
+      "decisions",
+      "difficulty"
+    ],
+    "synonyms": [
+      "face up to it",
+      "grit your teeth"
+    ],
+    "opposites": [
+      "put it off",
+      "avoid it"
+    ]
+  },
+  {
+    "id": "v-id-006",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "have the final say",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be the person who makes the last, official decision.",
+    "ipa": "/ˌhæv ðə ˌfaɪnəl ˈseɪ/",
+    "collocations": [
+      "have the final say on",
+      "have the final say in",
+      "who has the final say",
+      "want the final say over"
+    ],
+    "examples": [
+      "The client has the final say on the design, but we always recommend the option we think works best.",
+      "In many families, parents still have the final say in what their children study."
+    ],
+    "cloze": "Before we sign, can you confirm who will ____ on the budget?",
+    "clozeAnswer": "have the final say",
+    "register": "neutral",
+    "commonMistake": "Learners write 'have the final decision of'. Use 'have the final say on/in' something. It is neutral and safe in client emails.",
+    "tags": [
+      "decisions",
+      "power"
+    ],
+    "synonyms": [
+      "call the shots",
+      "have the last word",
+      "make the final decision"
+    ],
+    "opposites": [
+      "have no say"
+    ]
+  },
+  {
+    "id": "v-id-007",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "put all your eggs in one basket",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To depend completely on one plan, person, or source, so you could lose everything if it fails.",
+    "ipa": "/ˌpʊt ˈɔl jɚ ˈɛɡz ɪn ˌwʌn ˈbæskɪt/",
+    "collocations": [
+      "don't put all your eggs in one basket",
+      "put all our eggs in one basket",
+      "avoid putting all your eggs in one basket",
+      "put too many eggs in one basket"
+    ],
+    "examples": [
+      "Relying on one large client means we have put all our eggs in one basket.",
+      "Financial advisers tell young investors not to put all their eggs in one basket."
+    ],
+    "cloze": "A freelancer who works for only one agency has ____, and that is risky.",
+    "clozeAnswer": "put all their eggs in one basket",
+    "register": "neutral",
+    "commonMistake": "Learners say 'all the eggs in one bag'. Keep 'basket' and change the pronoun: 'put all our/their eggs in one basket'. In IELTS writing, 'rely too heavily on a single source' is more formal.",
+    "tags": [
+      "risk",
+      "money"
+    ],
+    "synonyms": [
+      "rely on one source",
+      "overcommit"
+    ],
+    "opposites": [
+      "diversify",
+      "spread the risk",
+      "hedge your bets"
+    ]
+  },
+  {
+    "id": "v-id-008",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "a done deal",
+    "pos": "idiom (noun phrase)",
+    "meaning": "Something that has been agreed or decided and will not change now.",
+    "ipa": "/ə ˌdʌn ˈdil/",
+    "collocations": [
+      "it's a done deal",
+      "far from a done deal",
+      "not yet a done deal",
+      "treat something as a done deal"
+    ],
+    "examples": [
+      "Until the contract is signed, the project is not a done deal.",
+      "The merger looked like a done deal until regulators raised concerns."
+    ],
+    "cloze": "Don't announce the partnership yet; it is still far from ____.",
+    "clozeAnswer": "a done deal",
+    "register": "informal",
+    "commonMistake": "Learners say 'a made deal' or 'a finished deal'. Use 'a done deal'. It is informal; in a formal client email write 'confirmed' or 'finalized'.",
+    "tags": [
+      "business",
+      "decisions"
+    ],
+    "synonyms": [
+      "settled",
+      "finalized",
+      "a sure thing"
+    ],
+    "opposites": [
+      "up in the air",
+      "still open"
+    ]
+  },
+  {
+    "id": "v-id-009",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "pull the plug on",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To stop a project, plan, or activity, often suddenly and often by stopping its money.",
+    "ipa": "/ˌpʊl ðə ˈplʌɡ ɑn/",
+    "collocations": [
+      "pull the plug on a project",
+      "decide to pull the plug",
+      "threaten to pull the plug",
+      "investors pulled the plug"
+    ],
+    "examples": [
+      "The board pulled the plug on the app after it failed to attract users.",
+      "If the pilot doesn't show results by March, we will pull the plug on it."
+    ],
+    "cloze": "The city ____ the bike-sharing program after just one year.",
+    "clozeAnswer": "pulled the plug on",
+    "register": "informal",
+    "commonMistake": "Learners say 'pull out the plug of'. Use 'pull the plug on' + the project. It is informal; in IELTS writing use 'cancel' or 'withdraw funding from'.",
+    "tags": [
+      "business",
+      "decisions"
+    ],
+    "synonyms": [
+      "cancel",
+      "scrap",
+      "shut down",
+      "axe"
+    ],
+    "opposites": [
+      "launch",
+      "greenlight"
+    ]
+  },
+  {
+    "id": "v-id-010",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "test the waters",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To try something in a small way first, to see how people react before you fully commit.",
+    "ipa": "/ˌtɛst ðə ˈwɔtɚz/",
+    "collocations": [
+      "test the waters with",
+      "test the waters before",
+      "a way to test the waters",
+      "test the waters in a new market"
+    ],
+    "examples": [
+      "We tested the waters with a small pilot before offering the service to every client.",
+      "The company is testing the waters in Latin America with an online-only store."
+    ],
+    "cloze": "Before you raise your rates for everyone, ____ with one or two new clients.",
+    "clozeAnswer": "test the waters",
+    "register": "neutral",
+    "commonMistake": "Americans usually say 'test the waters' (plural), not 'try the waters'. It is fine in a business email; in an academic essay prefer 'run a trial' or 'pilot'.",
+    "tags": [
+      "risk",
+      "business"
+    ],
+    "synonyms": [
+      "dip a toe in the water",
+      "pilot",
+      "try out"
+    ],
+    "opposites": [
+      "dive in",
+      "go all in"
+    ]
+  },
+  {
+    "id": "v-id-011",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "burn the midnight oil",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To work or study until very late at night.",
+    "ipa": "/ˌbɝn ðə ˌmɪdnaɪt ˈɔɪl/",
+    "collocations": [
+      "be burning the midnight oil",
+      "burn the midnight oil to finish",
+      "burn the midnight oil before the exam",
+      "had to burn the midnight oil"
+    ],
+    "examples": [
+      "The whole team burned the midnight oil to fix the bug before launch.",
+      "I've been burning the midnight oil to get ready for my IELTS test."
+    ],
+    "cloze": "With the proposal due at 9 a.m., we'll have to ____ tonight.",
+    "clozeAnswer": "burn the midnight oil",
+    "register": "informal",
+    "commonMistake": "Do not change the words ('burn the night oil'). It is too casual for a formal client update; say 'we are working extended hours to meet the deadline'.",
+    "tags": [
+      "effort",
+      "time"
+    ],
+    "synonyms": [
+      "work late",
+      "pull an all-nighter",
+      "put in long hours"
+    ]
+  },
+  {
+    "id": "v-id-012",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "easier said than done",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Used to say that an idea sounds simple but is hard to do in real life.",
+    "ipa": "/ˌiziɚ ˌsɛd ðən ˈdʌn/",
+    "collocations": [
+      "that's easier said than done",
+      "much easier said than done",
+      "of course, that's easier said than done",
+      "is often easier said than done"
+    ],
+    "examples": [
+      "Cutting costs without cutting quality is easier said than done.",
+      "'Just relax before the speaking test' is good advice, but it's easier said than done."
+    ],
+    "cloze": "Keeping every client happy sounds simple, but it is ____.",
+    "clozeAnswer": "easier said than done",
+    "register": "neutral",
+    "commonMistake": "Learners write 'more easy said than done' or 'easy said than done'. Use the comparative 'easier'. It works in IELTS speaking; in an essay, 'this is far harder in practice' sounds more academic.",
+    "tags": [
+      "difficulty"
+    ],
+    "synonyms": [
+      "harder than it sounds",
+      "not as simple as it seems"
+    ],
+    "opposites": [
+      "a piece of cake"
+    ]
+  },
+  {
+    "id": "v-id-013",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "roll up your sleeves",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To get ready to work hard, especially on a difficult or practical job.",
+    "ipa": "/ˌroʊl ˈʌp jɚ ˈslivz/",
+    "collocations": [
+      "roll up our sleeves and + verb",
+      "be willing to roll up your sleeves",
+      "roll up your sleeves and get to work",
+      "need to roll up our sleeves"
+    ],
+    "examples": [
+      "The new manager is happy to roll up her sleeves and answer support tickets herself.",
+      "If we want the launch to succeed, we all need to roll up our sleeves."
+    ],
+    "cloze": "The founders aren't afraid to ____ and talk to customers themselves.",
+    "clozeAnswer": "roll up their sleeves",
+    "register": "neutral",
+    "commonMistake": "Change the pronoun to match the subject: 'we roll up our sleeves', 'she rolls up her sleeves'. Learners often keep 'your' for everyone.",
+    "tags": [
+      "effort",
+      "work"
+    ],
+    "synonyms": [
+      "dig in",
+      "get to work",
+      "knuckle down"
+    ],
+    "opposites": [
+      "slack off",
+      "sit back"
+    ]
+  },
+  {
+    "id": "v-id-014",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "hit the ground running",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To start a new job or project quickly and effectively, without needing time to get ready.",
+    "ipa": "/ˌhɪt ðə ˌɡraʊnd ˈrʌnɪŋ/",
+    "collocations": [
+      "be ready to hit the ground running",
+      "someone who can hit the ground running",
+      "help new hires hit the ground running",
+      "want to hit the ground running"
+    ],
+    "examples": [
+      "We need a developer who can hit the ground running on Monday.",
+      "A clear brief helps the whole team hit the ground running."
+    ],
+    "cloze": "Please send me the files before the kickoff call so I can ____ on day one.",
+    "clozeAnswer": "hit the ground running",
+    "register": "neutral",
+    "commonMistake": "Learners say 'hit the floor running'. Use 'hit the ground running'. It is common in job ads and client emails, but too informal for an IELTS essay.",
+    "tags": [
+      "work",
+      "time",
+      "effort"
+    ],
+    "synonyms": [
+      "start strong",
+      "get off to a fast start"
+    ],
+    "opposites": [
+      "get off to a slow start"
+    ]
+  },
+  {
+    "id": "v-id-015",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "have your hands full",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be very busy, with no time or energy for anything else.",
+    "ipa": "/ˌhæv jɚ ˌhændz ˈfʊl/",
+    "collocations": [
+      "have my hands full with",
+      "already have our hands full",
+      "have their hands full dealing with",
+      "really have your hands full"
+    ],
+    "examples": [
+      "I have my hands full with the data migration this week, so could we talk on Monday?",
+      "Teachers already have their hands full without extra paperwork."
+    ],
+    "cloze": "The support team will ____ during the launch, so let's add another person.",
+    "clozeAnswer": "have their hands full",
+    "register": "neutral",
+    "commonMistake": "Learners say 'my hands are busy'. Use 'have my hands full (with something)'. In a client email it is acceptable, but 'I am fully booked this week' sounds more professional.",
+    "tags": [
+      "work",
+      "effort"
+    ],
+    "synonyms": [
+      "be swamped",
+      "be snowed under",
+      "be stretched thin"
+    ],
+    "opposites": [
+      "have time on your hands"
+    ]
+  },
+  {
+    "id": "v-id-016",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "run out of steam",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To lose energy, interest, or speed, so you cannot continue as strongly as before.",
+    "ipa": "/ˌrʌn ˌaʊt əv ˈstim/",
+    "collocations": [
+      "begin to run out of steam",
+      "the campaign ran out of steam",
+      "run out of steam by the afternoon",
+      "before we run out of steam"
+    ],
+    "examples": [
+      "The project started well but ran out of steam when its main sponsor left the company.",
+      "I usually run out of steam after two hours of writing practice."
+    ],
+    "cloze": "Sales growth ____ in the second half of the year as demand slowed.",
+    "clozeAnswer": "ran out of steam",
+    "register": "neutral",
+    "commonMistake": "Learners say 'run out of the steam'. Use 'run out of steam' with no article ('lose steam' is also correct). In formal reports, 'lose momentum' is a safer choice.",
+    "tags": [
+      "effort",
+      "failure"
+    ],
+    "synonyms": [
+      "lose momentum",
+      "lose steam",
+      "fizzle out"
+    ],
+    "opposites": [
+      "gain momentum",
+      "pick up speed"
+    ]
+  },
+  {
+    "id": "v-id-017",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "raise the bar",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To set a higher standard that others must now try to reach.",
+    "ipa": "/ˌreɪz ðə ˈbɑr/",
+    "collocations": [
+      "raise the bar for",
+      "raise the bar on quality",
+      "really raise the bar",
+      "keep raising the bar"
+    ],
+    "examples": [
+      "Their new onboarding process has raised the bar for the whole industry.",
+      "Each release raises the bar on speed and reliability."
+    ],
+    "cloze": "The new safety rules ____ for every construction company in the state.",
+    "clozeAnswer": "raise the bar",
+    "register": "neutral",
+    "commonMistake": "Learners say 'raise the level bar' or 'lift up the bar'. Use 'raise the bar for' + a group. The opposite is 'lower the bar'.",
+    "tags": [
+      "success",
+      "quality"
+    ],
+    "synonyms": [
+      "set a higher standard",
+      "up the ante"
+    ],
+    "opposites": [
+      "lower the bar"
+    ]
+  },
+  {
+    "id": "v-id-018",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "cost an arm and a leg",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be very expensive.",
+    "ipa": "/ˌkɔst ən ˈɑrm ənd ə ˈlɛɡ/",
+    "collocations": [
+      "doesn't have to cost an arm and a leg",
+      "charge an arm and a leg",
+      "pay an arm and a leg for",
+      "would cost an arm and a leg"
+    ],
+    "examples": [
+      "Good design doesn't have to cost an arm and a leg.",
+      "Renting an apartment downtown costs an arm and a leg."
+    ],
+    "cloze": "Enterprise licenses can ____, so most startups begin with the free tier.",
+    "clozeAnswer": "cost an arm and a leg",
+    "register": "informal",
+    "commonMistake": "It is informal, so never use it in a client quote or an IELTS essay; write 'be very costly' or 'be prohibitively expensive'. Keep both articles: 'an arm and a leg'.",
+    "tags": [
+      "money"
+    ],
+    "synonyms": [
+      "cost a fortune",
+      "be very expensive"
+    ],
+    "opposites": [
+      "cost next to nothing"
+    ]
+  },
+  {
+    "id": "v-id-019",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "in the red",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Losing money, or owing more money than you have.",
+    "ipa": "/ɪn ðə ˈrɛd/",
+    "collocations": [
+      "be in the red",
+      "go into the red",
+      "stay in the red",
+      "end the year in the red",
+      "deep in the red"
+    ],
+    "examples": [
+      "The startup was in the red for its first three years.",
+      "Many airlines went deep into the red during the pandemic."
+    ],
+    "cloze": "If we lose this contract, the department will end the quarter ____.",
+    "clozeAnswer": "in the red",
+    "register": "business",
+    "commonMistake": "Learners say 'on the red' or 'in red'. Use 'in the red'. The opposite is 'in the black', which means making a profit.",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "synonyms": [
+      "losing money",
+      "unprofitable",
+      "in debt"
+    ],
+    "opposites": [
+      "in the black",
+      "profitable"
+    ]
+  },
+  {
+    "id": "v-id-020",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "make ends meet",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To have just enough money to pay for the things you need.",
+    "ipa": "/ˌmeɪk ˌɛndz ˈmit/",
+    "collocations": [
+      "struggle to make ends meet",
+      "barely make ends meet",
+      "help families make ends meet",
+      "work two jobs to make ends meet"
+    ],
+    "examples": [
+      "Many young workers take freelance jobs on the side to make ends meet.",
+      "Rising rents mean that more families are struggling to make ends meet."
+    ],
+    "cloze": "With food prices rising, many retirees can barely ____.",
+    "clozeAnswer": "make ends meet",
+    "register": "neutral",
+    "commonMistake": "Learners say 'make the ends meet' or 'meet the ends'. Use 'make ends meet' with no article. It is acceptable in IELTS essays about poverty and the cost of living.",
+    "tags": [
+      "money",
+      "society"
+    ],
+    "synonyms": [
+      "get by",
+      "scrape by",
+      "live paycheck to paycheck"
+    ],
+    "opposites": [
+      "live comfortably"
+    ]
+  },
+  {
+    "id": "v-id-021",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "break the bank",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To cost more than you can afford; usually used in the negative.",
+    "ipa": "/ˌbreɪk ðə ˈbæŋk/",
+    "collocations": [
+      "won't break the bank",
+      "without breaking the bank",
+      "doesn't have to break the bank",
+      "upgrade without breaking the bank"
+    ],
+    "examples": [
+      "We found a hosting plan that won't break the bank.",
+      "You can make your website much faster without breaking the bank."
+    ],
+    "cloze": "A short video for the landing page would help a lot, and it won't ____.",
+    "clozeAnswer": "break the bank",
+    "register": "informal",
+    "commonMistake": "It is usually negative: 'it won't break the bank'. It sounds friendly on a client call but too casual in a formal quote; write 'within your budget' instead.",
+    "tags": [
+      "money"
+    ],
+    "synonyms": [
+      "cost a fortune",
+      "be too expensive"
+    ],
+    "opposites": [
+      "be affordable",
+      "be within budget"
+    ]
+  },
+  {
+    "id": "v-id-022",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "get your money's worth",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To receive good value for the money you paid.",
+    "ipa": "/ˌɡɛt jɚ ˌmʌniz ˈwɝθ/",
+    "collocations": [
+      "make sure clients get their money's worth",
+      "really get our money's worth",
+      "feel you got your money's worth",
+      "to get your money's worth"
+    ],
+    "examples": [
+      "We want every client to feel they got their money's worth.",
+      "Use all the features in the plan so you get your money's worth."
+    ],
+    "cloze": "The conference was expensive, but with twenty great sessions I definitely ____.",
+    "clozeAnswer": "got my money's worth",
+    "register": "neutral",
+    "commonMistake": "Learners forget the apostrophe or write 'money worth'. Write 'money's worth' and change the pronoun: 'my/their money's worth'.",
+    "tags": [
+      "money",
+      "value"
+    ],
+    "synonyms": [
+      "get good value",
+      "get value for money"
+    ],
+    "opposites": [
+      "get ripped off"
+    ]
+  },
+  {
+    "id": "v-id-023",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "in the pipeline",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Being planned or developed, and expected to happen soon.",
+    "ipa": "/ɪn ðə ˈpaɪpˌlaɪn/",
+    "collocations": [
+      "have something in the pipeline",
+      "projects in the pipeline",
+      "already in the pipeline",
+      "more features in the pipeline",
+      "deals in the pipeline"
+    ],
+    "examples": [
+      "We have three new features in the pipeline for next quarter.",
+      "Several housing projects are in the pipeline, but none will be ready this year."
+    ],
+    "cloze": "Is there any new work ____ for us after this contract ends?",
+    "clozeAnswer": "in the pipeline",
+    "register": "business",
+    "commonMistake": "Learners say 'on the pipeline'. Use 'in the pipeline'. It is safe in client emails and reports.",
+    "tags": [
+      "business",
+      "time"
+    ],
+    "synonyms": [
+      "in the works",
+      "in development",
+      "coming up"
+    ],
+    "opposites": [
+      "on hold",
+      "shelved"
+    ]
+  },
+  {
+    "id": "v-id-024",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "get off the ground",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To start successfully, or to make a project start successfully.",
+    "ipa": "/ˌɡɛt ˌɔf ðə ˈɡraʊnd/",
+    "collocations": [
+      "get a project off the ground",
+      "never got off the ground",
+      "help get it off the ground",
+      "struggle to get off the ground"
+    ],
+    "examples": [
+      "The idea never got off the ground because nobody took ownership of it.",
+      "A small city grant helped the community garden get off the ground."
+    ],
+    "cloze": "We need the client's approval before the redesign can ____.",
+    "clozeAnswer": "get off the ground",
+    "register": "neutral",
+    "commonMistake": "Learners say 'take off the ground'. Use 'get off the ground', or 'get something off the ground' when someone starts it. It is fine in business emails.",
+    "tags": [
+      "business",
+      "success"
+    ],
+    "synonyms": [
+      "take off",
+      "get going",
+      "launch"
+    ],
+    "opposites": [
+      "stall",
+      "fall through"
+    ]
+  },
+  {
+    "id": "v-id-025",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "in the black",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Making a profit; having more money than you owe.",
+    "ipa": "/ɪn ðə ˈblæk/",
+    "collocations": [
+      "be in the black",
+      "move into the black",
+      "stay in the black",
+      "back in the black",
+      "finish the year in the black"
+    ],
+    "examples": [
+      "After two hard years, the agency is finally in the black.",
+      "The airline returned to the black thanks to strong summer travel."
+    ],
+    "cloze": "The new pricing helped the studio get back ____ within six months.",
+    "clozeAnswer": "in the black",
+    "register": "business",
+    "commonMistake": "Learners say 'on the black' or 'in black'. Use 'in the black'. The opposite is 'in the red'. It is fine in business emails and reports.",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "synonyms": [
+      "profitable",
+      "making a profit",
+      "solvent"
+    ],
+    "opposites": [
+      "in the red",
+      "losing money"
+    ]
+  },
+  {
+    "id": "v-id-026",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "cut to the chase",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To talk about the most important point directly, without wasting time.",
+    "ipa": "/ˌkʌt tə ðə ˈtʃeɪs/",
+    "collocations": [
+      "let's cut to the chase",
+      "cut straight to the chase",
+      "to cut to the chase",
+      "cut to the chase and + verb"
+    ],
+    "examples": [
+      "Let's cut to the chase: can you deliver the first version by the fifteenth?",
+      "The interviewer cut straight to the chase and asked about my salary expectations."
+    ],
+    "cloze": "We only have ten minutes, so I'll ____: the budget needs to come down by twenty percent.",
+    "clozeAnswer": "cut to the chase",
+    "register": "informal",
+    "commonMistake": "Learners say 'cut the chase'. Keep 'to': 'cut to the chase'. It can sound abrupt to a client, so soften it ('To get straight to the point...') and avoid it in IELTS essays.",
+    "tags": [
+      "communication",
+      "meetings"
+    ],
+    "synonyms": [
+      "get to the point",
+      "get down to business"
+    ],
+    "opposites": [
+      "beat around the bush"
+    ]
+  },
+  {
+    "id": "v-id-027",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "in a nutshell",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "Said when you give a very short summary of something.",
+    "ipa": "/ɪn ə ˈnʌtˌʃɛl/",
+    "collocations": [
+      "explain it in a nutshell",
+      "to put it in a nutshell",
+      "sum it up in a nutshell",
+      "that's it in a nutshell"
+    ],
+    "examples": [
+      "In a nutshell, the new plan is cheaper and faster, but it has fewer features.",
+      "Could you explain the problem in a nutshell for the director?"
+    ],
+    "cloze": "____, we need more time, more people, or a smaller scope.",
+    "clozeAnswer": "In a nutshell",
+    "register": "neutral",
+    "commonMistake": "Learners say 'in nutshell' without 'a'. Keep the article. It is fine in speaking and friendly emails, but in an IELTS essay use 'In short' or 'To summarize'.",
+    "tags": [
+      "communication"
+    ],
+    "synonyms": [
+      "in short",
+      "briefly",
+      "to sum up"
+    ],
+    "opposites": [
+      "in detail",
+      "at length"
+    ]
+  },
+  {
+    "id": "v-id-028",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "food for thought",
+    "pos": "idiom (noun phrase)",
+    "meaning": "An idea or piece of information that makes you think carefully.",
+    "ipa": "/ˌfud fɚ ˈθɔt/",
+    "collocations": [
+      "give somebody food for thought",
+      "provide food for thought",
+      "plenty of food for thought",
+      "some food for thought"
+    ],
+    "examples": [
+      "The client's feedback gave us plenty of food for thought about our onboarding process.",
+      "The report offers food for thought for anyone planning a career in tech."
+    ],
+    "cloze": "Your comments on our pricing have given us real ____.",
+    "clozeAnswer": "food for thought",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a food for thought'. It is uncountable: 'some food for thought', 'plenty of food for thought'. It is polite enough for a client email.",
+    "tags": [
+      "communication",
+      "ideas"
+    ],
+    "synonyms": [
+      "something to think about",
+      "much to consider"
+    ]
+  },
+  {
+    "id": "v-id-029",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "think on your feet",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To react and make good decisions quickly, without time to prepare.",
+    "ipa": "/ˌθɪŋk ɑn jɚ ˈfit/",
+    "collocations": [
+      "be able to think on your feet",
+      "learn to think on your feet",
+      "have to think on my feet",
+      "the ability to think on your feet"
+    ],
+    "examples": [
+      "When the demo crashed, she had to think on her feet and explain the feature with slides.",
+      "The IELTS speaking test rewards candidates who can think on their feet."
+    ],
+    "cloze": "Good account managers can ____ when a client asks an unexpected question.",
+    "clozeAnswer": "think on their feet",
+    "register": "neutral",
+    "commonMistake": "Learners say 'think on your legs'. Use 'think on your feet' and change the pronoun to match the subject. It is a positive phrase that works well in job interviews.",
+    "tags": [
+      "communication",
+      "skills"
+    ],
+    "synonyms": [
+      "improvise",
+      "think fast",
+      "react quickly"
+    ]
+  },
+  {
+    "id": "v-id-030",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "keep somebody in the loop",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To keep someone informed about what is happening.",
+    "ipa": "/ˌkip ˌsʌmbɑdi ɪn ðə ˈlup/",
+    "collocations": [
+      "keep me in the loop",
+      "keep everyone in the loop",
+      "be kept in the loop",
+      "keep the client in the loop on"
+    ],
+    "examples": [
+      "Please keep me in the loop if the delivery date changes.",
+      "We send a short weekly update to keep the client in the loop."
+    ],
+    "cloze": "I'll copy Maria on the thread to ____ about the new requirements.",
+    "clozeAnswer": "keep her in the loop",
+    "register": "business",
+    "commonMistake": "Learners say 'keep me on the loop'. Use 'in the loop'. It is fine in client emails; in IELTS writing say 'keep people informed'.",
+    "tags": [
+      "communication",
+      "client"
+    ],
+    "synonyms": [
+      "keep somebody posted",
+      "keep somebody informed",
+      "loop somebody in"
+    ],
+    "opposites": [
+      "keep somebody in the dark",
+      "leave somebody out of the loop"
+    ]
+  },
+  {
+    "id": "v-id-031",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "bounce ideas off somebody",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To share your ideas with someone so you can hear their opinion and improve them.",
+    "ipa": "/ˌbaʊns aɪˈdiəz ˌɔf ˌsʌmbɑdi/",
+    "collocations": [
+      "bounce ideas off each other",
+      "bounce a few ideas off you",
+      "someone to bounce ideas off",
+      "bounce ideas around"
+    ],
+    "examples": [
+      "Could I bounce a few ideas off you before the client call?",
+      "Working alone is hard when you have no one to bounce ideas off."
+    ],
+    "cloze": "Our designers sit together so they can ____ during the day.",
+    "clozeAnswer": "bounce ideas off each other",
+    "register": "neutral",
+    "commonMistake": "Learners say 'bounce ideas to somebody'. Use 'off'. It is friendly and fine in work emails, but in IELTS writing say 'discuss ideas with'.",
+    "tags": [
+      "communication",
+      "ideas"
+    ],
+    "synonyms": [
+      "run ideas by somebody",
+      "brainstorm with",
+      "get feedback on ideas"
+    ]
+  },
+  {
+    "id": "v-id-032",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "pick somebody's brain",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To ask someone who knows a lot about a subject for ideas or advice.",
+    "ipa": "/ˌpɪk ˌsʌmbɑdiz ˈbreɪn/",
+    "collocations": [
+      "can I pick your brain",
+      "pick your brain about",
+      "pick someone's brain on",
+      "would love to pick your brain"
+    ],
+    "examples": [
+      "Could I pick your brain about pricing before I send the proposal?",
+      "She took the senior engineer to lunch to pick his brain on the new architecture."
+    ],
+    "cloze": "Do you have ten minutes? I'd like to ____ about the new tax rules.",
+    "clozeAnswer": "pick your brain",
+    "register": "informal",
+    "commonMistake": "Americans usually say 'pick your brain' (singular); do not say 'take your brain'. It is friendly but informal: with a new client, 'I'd value your advice on...' is safer.",
+    "tags": [
+      "communication",
+      "advice"
+    ],
+    "synonyms": [
+      "ask for advice",
+      "consult",
+      "get input from"
+    ]
+  },
+  {
+    "id": "v-id-033",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "the big picture",
+    "pos": "idiom (noun phrase)",
+    "meaning": "The whole situation and its main points, not the small details.",
+    "ipa": "/ðə ˌbɪɡ ˈpɪktʃɚ/",
+    "collocations": [
+      "look at the big picture",
+      "see the big picture",
+      "keep the big picture in mind",
+      "lose sight of the big picture",
+      "big-picture thinking"
+    ],
+    "examples": [
+      "Before we discuss colors, let's look at the big picture: who is this site for?",
+      "Good managers help their teams see the big picture."
+    ],
+    "cloze": "We spent so long on small bugs that we lost sight of ____.",
+    "clozeAnswer": "the big picture",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the big image' or 'the large picture'. Use 'the big picture'. Before a noun, add a hyphen: 'big-picture thinking'.",
+    "tags": [
+      "communication",
+      "strategy"
+    ],
+    "synonyms": [
+      "the overall view",
+      "the wider context"
+    ],
+    "opposites": [
+      "the fine details",
+      "the nitty-gritty"
+    ]
+  },
+  {
+    "id": "v-id-034",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "the icing on the cake",
+    "pos": "idiom (noun phrase)",
+    "meaning": "Something extra that makes a good situation even better.",
+    "ipa": "/ði ˌaɪsɪŋ ɑn ðə ˈkeɪk/",
+    "collocations": [
+      "the icing on the cake was",
+      "be the icing on the cake",
+      "the real icing on the cake"
+    ],
+    "examples": [
+      "The project went smoothly, and the client's referral was the icing on the cake.",
+      "Getting the job was great; the remote option was the icing on the cake."
+    ],
+    "cloze": "We hit every deadline, and a five-star review from the client was ____.",
+    "clozeAnswer": "the icing on the cake",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the cream on the cake'. Americans say 'the icing on the cake' (or 'the cherry on top'). Use it for good news only; it is too informal for an IELTS essay.",
+    "tags": [
+      "success"
+    ],
+    "synonyms": [
+      "the cherry on top",
+      "a bonus",
+      "an added extra"
+    ]
+  },
+  {
+    "id": "v-id-035",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "a wake-up call",
+    "pos": "idiom (noun phrase)",
+    "meaning": "An event that makes people realize there is a serious problem they must deal with.",
+    "ipa": "/ə ˈweɪk ˌʌp ˌkɔl/",
+    "collocations": [
+      "a wake-up call for",
+      "serve as a wake-up call",
+      "a real wake-up call",
+      "be a wake-up call to"
+    ],
+    "examples": [
+      "The data breach was a wake-up call for the whole company.",
+      "The low practice score served as a wake-up call, and he began studying every day."
+    ],
+    "cloze": "The record heat this summer should be ____ for city planners.",
+    "clozeAnswer": "a wake-up call",
+    "register": "neutral",
+    "commonMistake": "Keep the hyphen in the noun 'wake-up' (the verb is 'wake up' with no hyphen). It is acceptable in IELTS essays: 'This should serve as a wake-up call for governments.'",
+    "tags": [
+      "problems",
+      "change"
+    ],
+    "synonyms": [
+      "a warning",
+      "an alarm bell",
+      "a reality check"
+    ]
+  },
+  {
+    "id": "v-id-036",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "the tip of the iceberg",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A small, visible part of a much larger problem.",
+    "ipa": "/ðə ˈtɪp əv ði ˈaɪsˌbɝɡ/",
+    "collocations": [
+      "only the tip of the iceberg",
+      "just the tip of the iceberg",
+      "merely the tip of the iceberg",
+      "may be the tip of the iceberg"
+    ],
+    "examples": [
+      "The complaints we see online are only the tip of the iceberg.",
+      "Experts warn that reported cases may be just the tip of the iceberg."
+    ],
+    "cloze": "The bugs users reported are just ____; the whole code base needs a review.",
+    "clozeAnswer": "the tip of the iceberg",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the top of the iceberg'. Use 'tip'. It is acceptable in IELTS essays and reports, usually with 'only' or 'just'.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "a small part of a bigger problem"
+    ]
+  },
+  {
+    "id": "v-id-037",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "a game changer",
+    "pos": "idiom (noun phrase)",
+    "meaning": "Something that completely changes the way a situation develops or the way things are done.",
+    "ipa": "/ə ˈɡeɪm ˌtʃeɪndʒɚ/",
+    "collocations": [
+      "a real game changer",
+      "prove to be a game changer",
+      "be a game changer for",
+      "a potential game changer"
+    ],
+    "examples": [
+      "Automated testing was a game changer for our release process.",
+      "Cheap solar power could be a game changer for rural communities."
+    ],
+    "cloze": "For small online shops, one-click payments have been ____.",
+    "clozeAnswer": "a game changer",
+    "register": "informal",
+    "commonMistake": "It is overused in marketing. It is fine in speaking and on client calls, but in an IELTS essay prefer 'transformative' or 'a turning point'. Both 'game changer' and 'game-changer' are correct.",
+    "tags": [
+      "success",
+      "change"
+    ],
+    "synonyms": [
+      "a breakthrough",
+      "a turning point",
+      "a revolution"
+    ]
+  },
+  {
+    "id": "v-id-038",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "a long shot",
+    "pos": "idiom (noun phrase)",
+    "meaning": "Something that has only a small chance of success but may still be worth trying.",
+    "ipa": "/ə ˌlɔŋ ˈʃɑt/",
+    "collocations": [
+      "it's a long shot, but",
+      "a bit of a long shot",
+      "a long shot at best",
+      "be a long shot"
+    ],
+    "examples": [
+      "It's a long shot, but could we move the launch up by a week?",
+      "Winning the government contract was a long shot, but we applied anyway."
+    ],
+    "cloze": "I know it's ____, but is there any chance you could review the draft today?",
+    "clozeAnswer": "a long shot",
+    "register": "informal",
+    "commonMistake": "Do not confuse it with 'not by a long shot', which means 'not at all'. 'It's a long shot, but...' is a polite way to make an unlikely request to a client.",
+    "tags": [
+      "risk"
+    ],
+    "synonyms": [
+      "an outside chance",
+      "a slim chance"
+    ],
+    "opposites": [
+      "a sure thing",
+      "a safe bet"
+    ]
+  },
+  {
+    "id": "v-id-039",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "in the nick of time",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "Just in time, at the last possible moment.",
+    "ipa": "/ɪn ðə ˌnɪk əv ˈtaɪm/",
+    "collocations": [
+      "arrive in the nick of time",
+      "just in the nick of time",
+      "finish in the nick of time",
+      "be saved in the nick of time"
+    ],
+    "examples": [
+      "The final files arrived in the nick of time, an hour before the launch.",
+      "The security patch was released just in the nick of time."
+    ],
+    "cloze": "We submitted the grant application ____, with two minutes to spare.",
+    "clozeAnswer": "in the nick of time",
+    "register": "neutral",
+    "commonMistake": "Learners say 'in the neck of time'. The word is 'nick'. In a formal report, use 'just in time' or 'at the last moment' instead.",
+    "tags": [
+      "time",
+      "deadlines"
+    ],
+    "synonyms": [
+      "just in time",
+      "at the last moment"
+    ],
+    "opposites": [
+      "too late"
+    ]
+  },
+  {
+    "id": "v-id-040",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "around the clock",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "All day and all night, without stopping.",
+    "ipa": "/əˌraʊnd ðə ˈklɑk/",
+    "collocations": [
+      "work around the clock",
+      "available around the clock",
+      "monitor around the clock",
+      "around-the-clock support"
+    ],
+    "examples": [
+      "Our servers are monitored around the clock.",
+      "Engineers worked around the clock to restore the service after the outage."
+    ],
+    "cloze": "During the flu season, the hospital needs nurses who can work ____.",
+    "clozeAnswer": "around the clock",
+    "register": "neutral",
+    "commonMistake": "Before a noun, use hyphens: 'around-the-clock support'. After a verb, no hyphens: 'we work around the clock'. It is fine in client emails and reports.",
+    "tags": [
+      "time",
+      "work"
+    ],
+    "synonyms": [
+      "24/7",
+      "day and night",
+      "nonstop"
+    ]
+  },
+  {
+    "id": "v-id-041",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "buy time",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To delay something so that you have more time to prepare or decide.",
+    "ipa": "/ˌbaɪ ˈtaɪm/",
+    "collocations": [
+      "buy some time",
+      "try to buy time",
+      "buy ourselves more time",
+      "a way to buy time"
+    ],
+    "examples": [
+      "The temporary fix buys us time until the new server is ready.",
+      "He asked a clarifying question to buy time before answering."
+    ],
+    "cloze": "Asking for more data may ____, but the client will still want a decision soon.",
+    "clozeAnswer": "buy time",
+    "register": "neutral",
+    "commonMistake": "Learners say 'win time' or 'buy the time'. Use 'buy time' or 'buy (some) time' with no 'the'. Remember it can sound like stalling, so be careful saying it to a client.",
+    "tags": [
+      "time",
+      "strategy"
+    ],
+    "synonyms": [
+      "play for time",
+      "stall",
+      "delay"
+    ]
+  },
+  {
+    "id": "v-id-042",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "at the last minute",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "At the latest possible time, just before something must happen.",
+    "ipa": "/æt ðə ˌlæst ˈmɪnɪt/",
+    "collocations": [
+      "cancel at the last minute",
+      "change something at the last minute",
+      "leave things until the last minute",
+      "a last-minute change"
+    ],
+    "examples": [
+      "The client changed the logo at the last minute, so we had to update every page.",
+      "I always leave my packing until the last minute."
+    ],
+    "cloze": "The keynote speaker canceled ____, so the host gave the talk herself.",
+    "clozeAnswer": "at the last minute",
+    "register": "neutral",
+    "commonMistake": "Learners say 'in the last minute'. Use 'at the last minute'. Before a noun, use a hyphen and drop 'the': 'a last-minute change'.",
+    "tags": [
+      "time",
+      "deadlines"
+    ],
+    "synonyms": [
+      "at the eleventh hour",
+      "late in the day"
+    ],
+    "opposites": [
+      "well in advance",
+      "ahead of time"
+    ]
+  },
+  {
+    "id": "v-id-043",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "get off on the wrong foot",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To start a relationship badly, often because of a misunderstanding.",
+    "ipa": "/ˌɡɛt ˌɔf ɑn ðə ˌrɔŋ ˈfʊt/",
+    "collocations": [
+      "get off on the wrong foot with",
+      "we got off on the wrong foot",
+      "start off on the wrong foot",
+      "get off on the right foot"
+    ],
+    "examples": [
+      "We got off on the wrong foot with the client because the first invoice had the wrong amount.",
+      "I think we got off on the wrong foot; can we start again?"
+    ],
+    "cloze": "A slow reply to a new client's first email can make you ____.",
+    "clozeAnswer": "get off on the wrong foot",
+    "register": "neutral",
+    "commonMistake": "Learners say 'start on the wrong leg'. Use 'foot'. 'I think we got off on the wrong foot' is a polite way to repair a relationship on a call.",
+    "tags": [
+      "relationships"
+    ],
+    "synonyms": [
+      "make a bad start",
+      "make a poor first impression"
+    ],
+    "opposites": [
+      "get off on the right foot",
+      "hit it off"
+    ]
+  },
+  {
+    "id": "v-id-044",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "have somebody's back",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be ready to support and protect someone, especially when things go wrong.",
+    "ipa": "/ˌhæv ˌsʌmbɑdiz ˈbæk/",
+    "collocations": [
+      "I've got your back",
+      "have each other's back",
+      "know that someone has your back",
+      "always have her back"
+    ],
+    "examples": [
+      "Good managers make sure their team knows they have their back.",
+      "Don't worry about the client meeting; I've got your back."
+    ],
+    "cloze": "In a strong team, people ____ when mistakes happen.",
+    "clozeAnswer": "have each other's back",
+    "register": "informal",
+    "commonMistake": "In speech Americans usually say 'I've got your back'. It is warm but informal: use it with colleagues, not in formal client emails or IELTS essays.",
+    "tags": [
+      "relationships",
+      "trust"
+    ],
+    "synonyms": [
+      "stand by somebody",
+      "support somebody",
+      "stick up for somebody"
+    ],
+    "opposites": [
+      "throw somebody under the bus",
+      "stab somebody in the back"
+    ]
+  },
+  {
+    "id": "v-id-045",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "in the same boat",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "In the same difficult situation as other people.",
+    "ipa": "/ɪn ðə ˌseɪm ˈboʊt/",
+    "collocations": [
+      "be in the same boat",
+      "all in the same boat",
+      "we're in the same boat",
+      "find yourself in the same boat"
+    ],
+    "examples": [
+      "Every agency is in the same boat: clients want more work for less money.",
+      "Don't feel bad about your score; half the class is in the same boat."
+    ],
+    "cloze": "If the payment platform goes down, all our competitors will be ____.",
+    "clozeAnswer": "in the same boat",
+    "register": "informal",
+    "commonMistake": "Learners say 'on the same boat'. Use 'in the same boat'. It shows empathy on a client call but is too informal for IELTS writing.",
+    "tags": [
+      "relationships",
+      "problems"
+    ],
+    "synonyms": [
+      "in the same situation",
+      "facing the same problem"
+    ]
+  },
+  {
+    "id": "v-id-046",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "step on somebody's toes",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To upset someone by getting involved in their area of work or responsibility.",
+    "ipa": "/ˌstɛp ɑn ˌsʌmbɑdiz ˈtoʊz/",
+    "collocations": [
+      "don't want to step on anyone's toes",
+      "without stepping on any toes",
+      "avoid stepping on toes",
+      "step on a few toes"
+    ],
+    "examples": [
+      "I don't want to step on anyone's toes, but I have a suggestion about the design.",
+      "The new director stepped on a few toes when she changed the process without asking."
+    ],
+    "cloze": "Talk to the marketing team before you change the copy, so you don't ____.",
+    "clozeAnswer": "step on their toes",
+    "register": "informal",
+    "commonMistake": "Learners say 'step on somebody's foot', which is only literal. Use 'toes'. 'I don't want to step on anyone's toes, but...' is a polite softener in meetings.",
+    "tags": [
+      "relationships",
+      "work"
+    ],
+    "synonyms": [
+      "overstep",
+      "tread on somebody's toes",
+      "offend somebody"
+    ]
+  },
+  {
+    "id": "v-id-047",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "kill two birds with one stone",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To achieve two things with a single action.",
+    "ipa": "/ˌkɪl ˌtu ˈbɝdz wɪð ˌwʌn ˈstoʊn/",
+    "collocations": [
+      "a way to kill two birds with one stone",
+      "help us kill two birds with one stone",
+      "manage to kill two birds with one stone",
+      "kill two birds with one stone by + -ing"
+    ],
+    "examples": [
+      "By recording the training session, we killed two birds with one stone: onboarding and documentation.",
+      "Cycling to work kills two birds with one stone, because it saves money and keeps me fit."
+    ],
+    "cloze": "If we fix the login bug during the redesign, we can ____.",
+    "clozeAnswer": "kill two birds with one stone",
+    "register": "informal",
+    "commonMistake": "Do not change the numbers or the words. It is informal; in IELTS writing say 'achieve two goals at once'.",
+    "tags": [
+      "solutions",
+      "efficiency"
+    ],
+    "synonyms": [
+      "achieve two goals at once",
+      "do double duty"
+    ]
+  },
+  {
+    "id": "v-id-048",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "get out of hand",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To become difficult or impossible to control.",
+    "ipa": "/ˌɡɛt ˌaʊt əv ˈhænd/",
+    "collocations": [
+      "things got out of hand",
+      "before it gets out of hand",
+      "quickly get out of hand",
+      "let it get out of hand"
+    ],
+    "examples": [
+      "Small extra requests can get out of hand if we don't track them.",
+      "The online discussion got out of hand, so the moderator closed the thread."
+    ],
+    "cloze": "We need clear rules for change requests before the scope ____.",
+    "clozeAnswer": "gets out of hand",
+    "register": "neutral",
+    "commonMistake": "Learners say 'get out of the hand' or 'go out of hand'. Use 'get out of hand' with no article.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "spiral out of control",
+      "get out of control"
+    ],
+    "opposites": [
+      "under control"
+    ]
+  },
+  {
+    "id": "v-id-049",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "hit a snag",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To meet a small, unexpected problem that slows progress.",
+    "ipa": "/ˌhɪt ə ˈsnæɡ/",
+    "collocations": [
+      "we've hit a snag",
+      "hit a snag with",
+      "hit a minor snag",
+      "run into a snag"
+    ],
+    "examples": [
+      "We've hit a snag with the payment integration, but we expect to fix it today.",
+      "The project hit a snag when the supplier changed its prices."
+    ],
+    "cloze": "The migration was going smoothly until we ____ with the old database.",
+    "clozeAnswer": "hit a snag",
+    "register": "neutral",
+    "commonMistake": "Learners use it for serious failures, but a snag is small and can be fixed. Say 'hit a snag' or 'run into a snag', not 'have a snag'. It is a calm, professional way to report a small problem to a client.",
+    "tags": [
+      "problems",
+      "client"
+    ],
+    "synonyms": [
+      "run into a problem",
+      "hit a roadblock",
+      "encounter a setback"
+    ]
+  },
+  {
+    "id": "v-id-050",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "idiom",
+    "phrase": "up in the air",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Not decided or certain yet.",
+    "ipa": "/ˌʌp ɪn ði ˈɛr/",
+    "collocations": [
+      "still up in the air",
+      "everything is up in the air",
+      "leave something up in the air",
+      "plans are up in the air"
+    ],
+    "examples": [
+      "The launch date is still up in the air until legal approves the terms.",
+      "After the merger announcement, everyone's job felt up in the air."
+    ],
+    "cloze": "Our travel plans are ____ until the client confirms the meeting.",
+    "clozeAnswer": "up in the air",
+    "register": "neutral",
+    "commonMistake": "Learners say 'on the air' (which means broadcasting) or just 'in the air'. Use 'up in the air'. It is fine in client emails: 'The date is still up in the air.'",
+    "tags": [
+      "decisions",
+      "uncertainty"
+    ],
+    "synonyms": [
+      "undecided",
+      "uncertain",
+      "unresolved"
+    ],
+    "opposites": [
+      "settled",
+      "a done deal"
+    ]
+  },
+  {
+    "id": "v-id-051",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a calculated risk",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A risk you take after thinking carefully about what could go wrong and deciding it is worth it.",
+    "ipa": "/ə ˌkælkjəˌleɪtɪd ˈrɪsk/",
+    "collocations": [
+      "take a calculated risk",
+      "a calculated risk that paid off",
+      "it was a calculated risk",
+      "a carefully calculated risk"
+    ],
+    "examples": [
+      "Giving the project to a junior developer was a calculated risk, but it paid off.",
+      "The investors took a calculated risk on the startup after studying its numbers."
+    ],
+    "cloze": "Launching just before the holidays is ____, but the potential sales make it worthwhile.",
+    "clozeAnswer": "a calculated risk",
+    "register": "neutral",
+    "commonMistake": "Use 'take a calculated risk', not 'do' or 'make' one. It is neutral and works well in IELTS essays and client proposals.",
+    "tags": [
+      "risk",
+      "decisions"
+    ],
+    "synonyms": [
+      "a considered risk",
+      "a gamble"
+    ],
+    "opposites": [
+      "a reckless gamble"
+    ]
+  },
+  {
+    "id": "v-id-052",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a gray area",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A situation where the rules are not clear, so it is hard to say what is right or allowed.",
+    "ipa": "/ə ˌɡreɪ ˈɛriə/",
+    "collocations": [
+      "a legal gray area",
+      "an ethical gray area",
+      "fall into a gray area",
+      "operate in a gray area",
+      "a bit of a gray area"
+    ],
+    "examples": [
+      "Using customer data to train AI models is still a legal gray area in many countries.",
+      "Whether bug fixes after launch are included is a gray area in the contract."
+    ],
+    "cloze": "Ride-sharing apps operated in ____ until new laws were passed.",
+    "clozeAnswer": "a gray area",
+    "register": "neutral",
+    "commonMistake": "American spelling is 'gray', not 'grey'. It is acceptable in IELTS essays: 'This remains a legal gray area.'",
+    "tags": [
+      "rules",
+      "problems"
+    ],
+    "synonyms": [
+      "an ambiguous area",
+      "a blurred line"
+    ],
+    "opposites": [
+      "black and white",
+      "clear-cut"
+    ]
+  },
+  {
+    "id": "v-id-053",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "go out on a limb",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To say or do something risky that other people may not agree with or support.",
+    "ipa": "/ˌɡoʊ ˌaʊt ɑn ə ˈlɪm/",
+    "collocations": [
+      "go out on a limb and say",
+      "go out on a limb for somebody",
+      "be willing to go out on a limb",
+      "I'll go out on a limb here"
+    ],
+    "examples": [
+      "I'll go out on a limb and say the new design will double sign-ups.",
+      "My manager went out on a limb for me when I asked for a promotion."
+    ],
+    "cloze": "Few analysts were willing to ____ and predict a recovery this year.",
+    "clozeAnswer": "go out on a limb",
+    "register": "informal",
+    "commonMistake": "Learners say 'go on a limb'. Keep 'out': 'go out on a limb'. It is informal; in IELTS writing use 'take a bold position'.",
+    "tags": [
+      "risk",
+      "decisions"
+    ],
+    "synonyms": [
+      "stick your neck out",
+      "take a chance",
+      "take a stand"
+    ],
+    "opposites": [
+      "play it safe"
+    ]
+  },
+  {
+    "id": "v-id-054",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a judgment call",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A decision that depends on your own opinion and experience because there is no clear rule.",
+    "ipa": "/ə ˈdʒʌdʒmənt ˌkɔl/",
+    "collocations": [
+      "make a judgment call",
+      "it's a judgment call",
+      "a tough judgment call",
+      "come down to a judgment call"
+    ],
+    "examples": [
+      "Whether to delay the release is a judgment call for the product owner.",
+      "There's no rule for this situation, so you'll have to make a judgment call."
+    ],
+    "cloze": "Choosing which client to help first was ____, and I think she chose well.",
+    "clozeAnswer": "a judgment call",
+    "register": "neutral",
+    "commonMistake": "American spelling is 'judgment' (no 'e' after the 'g'). Say 'make a judgment call', not 'do' or 'take' one.",
+    "tags": [
+      "decisions"
+    ],
+    "synonyms": [
+      "a matter of judgment",
+      "a subjective decision"
+    ]
+  },
+  {
+    "id": "v-id-055",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "call the shots",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be the person who makes the important decisions and gives the orders.",
+    "ipa": "/ˌkɔl ðə ˈʃɑts/",
+    "collocations": [
+      "who calls the shots",
+      "call the shots on",
+      "be the one calling the shots",
+      "let somebody call the shots"
+    ],
+    "examples": [
+      "Since the funding round, the investors call the shots, not the founders.",
+      "On this project, the client's marketing director calls the shots."
+    ],
+    "cloze": "It's not clear who ____ in this company: the CEO or the board.",
+    "clozeAnswer": "calls the shots",
+    "register": "informal",
+    "commonMistake": "Learners say 'call the shot' (singular) or 'make the shots'. Use 'call the shots'. It is informal; in a client email, say 'who makes the final decisions'.",
+    "tags": [
+      "decisions",
+      "power"
+    ],
+    "synonyms": [
+      "be in charge",
+      "run the show",
+      "have the final say"
+    ],
+    "opposites": [
+      "take orders"
+    ]
+  },
+  {
+    "id": "v-id-056",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "jump the gun",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To do something too soon, before the right time or before you have all the facts.",
+    "ipa": "/ˌdʒʌmp ðə ˈɡʌn/",
+    "collocations": [
+      "don't want to jump the gun",
+      "jump the gun on",
+      "jump the gun by + -ing",
+      "be accused of jumping the gun"
+    ],
+    "examples": [
+      "Let's not jump the gun; we need the test results before we announce anything.",
+      "The newspaper jumped the gun and reported the merger before it was confirmed."
+    ],
+    "cloze": "I don't want to ____, but it looks like we've won the contract.",
+    "clozeAnswer": "jump the gun",
+    "register": "informal",
+    "commonMistake": "Learners say 'jump the shot' or 'run the gun'. Use 'jump the gun'. It is common in meetings, but in an IELTS essay write 'act prematurely'.",
+    "tags": [
+      "decisions",
+      "time"
+    ],
+    "synonyms": [
+      "act prematurely",
+      "get ahead of yourself",
+      "rush into it"
+    ],
+    "opposites": [
+      "wait and see"
+    ]
+  },
+  {
+    "id": "v-id-057",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a shot in the dark",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A guess made with little or no information.",
+    "ipa": "/ə ˌʃɑt ɪn ðə ˈdɑrk/",
+    "collocations": [
+      "a complete shot in the dark",
+      "just a shot in the dark",
+      "take a shot in the dark",
+      "be a shot in the dark"
+    ],
+    "examples": [
+      "Without user data, any price we choose is a shot in the dark.",
+      "It was a shot in the dark, but I emailed the CEO directly, and she replied."
+    ],
+    "cloze": "Estimating the cost before seeing the code would be ____.",
+    "clozeAnswer": "a shot in the dark",
+    "register": "informal",
+    "commonMistake": "Learners say 'a shoot in the dark'. The noun is 'shot'. It is fine in speaking; in an IELTS essay use 'a guess' or 'speculation'.",
+    "tags": [
+      "decisions",
+      "uncertainty"
+    ],
+    "synonyms": [
+      "a wild guess",
+      "a guess",
+      "speculation"
+    ],
+    "opposites": [
+      "an educated guess",
+      "a sure thing"
+    ]
+  },
+  {
+    "id": "v-id-058",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "the point of no return",
+    "pos": "idiom (noun phrase)",
+    "meaning": "The stage at which you can no longer stop or change what you are doing.",
+    "ipa": "/ðə ˌpɔɪnt əv ˌnoʊ rɪˈtɝn/",
+    "collocations": [
+      "reach the point of no return",
+      "past the point of no return",
+      "be at the point of no return",
+      "approach the point of no return"
+    ],
+    "examples": [
+      "Once the data is migrated, we're past the point of no return.",
+      "Scientists warn that some coral reefs may soon reach the point of no return."
+    ],
+    "cloze": "After we signed the five-year lease, we had reached ____.",
+    "clozeAnswer": "the point of no return",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the point of not return'. Use 'no'. It is neutral and works well in IELTS essays about climate or technology.",
+    "tags": [
+      "decisions",
+      "risk"
+    ],
+    "synonyms": [
+      "a tipping point",
+      "a turning point"
+    ]
+  },
+  {
+    "id": "v-id-059",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "burn your bridges",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To damage a relationship so badly that you cannot go back to it later.",
+    "ipa": "/ˌbɝn jɚ ˈbrɪdʒɪz/",
+    "collocations": [
+      "don't burn your bridges",
+      "burn bridges with",
+      "avoid burning bridges",
+      "burn any bridges"
+    ],
+    "examples": [
+      "Even if you leave the company unhappy, try not to burn your bridges.",
+      "He burned his bridges with the agency by posting angry reviews about it."
+    ],
+    "cloze": "Turn the project down politely; there's no reason to ____ with a client who may come back.",
+    "clozeAnswer": "burn your bridges",
+    "register": "neutral",
+    "commonMistake": "Learners say 'break your bridges'. Use 'burn'. You can also say 'burn bridges' without a possessive.",
+    "tags": [
+      "relationships"
+    ],
+    "synonyms": [
+      "ruin a relationship",
+      "cut ties"
+    ],
+    "opposites": [
+      "build bridges",
+      "leave the door open"
+    ]
+  },
+  {
+    "id": "v-id-060",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "pull out all the stops",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To make every possible effort to achieve something.",
+    "ipa": "/ˌpʊl ˌaʊt ˌɔl ðə ˈstɑps/",
+    "collocations": [
+      "pull out all the stops to",
+      "pull out all the stops for",
+      "really pull out all the stops",
+      "have pulled out all the stops"
+    ],
+    "examples": [
+      "We pulled out all the stops to deliver the app before the trade show.",
+      "The city pulled out all the stops for its 200th anniversary."
+    ],
+    "cloze": "The team ____ to recover the lost data before Monday morning.",
+    "clozeAnswer": "pulled out all the stops",
+    "register": "neutral",
+    "commonMistake": "Learners say 'pull all the stops' or 'take out all the stops'. Use 'pull out all the stops'. In an IELTS essay, 'make every effort' is more formal.",
+    "tags": [
+      "effort"
+    ],
+    "synonyms": [
+      "go all out",
+      "do everything possible",
+      "go to great lengths"
+    ],
+    "opposites": [
+      "cut corners"
+    ]
+  },
+  {
+    "id": "v-id-061",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "bend over backwards",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To try very hard to help or please someone, often more than you should.",
+    "ipa": "/ˌbɛnd ˌoʊvɚ ˈbækwɚdz/",
+    "collocations": [
+      "bend over backwards to help",
+      "bend over backwards for clients",
+      "have bent over backwards",
+      "shouldn't have to bend over backwards"
+    ],
+    "examples": [
+      "We bent over backwards to meet their deadline, but they still paid late.",
+      "Hotels in the area bend over backwards to attract business travelers."
+    ],
+    "cloze": "The support team ____ to help her, even rebuilding her account from scratch.",
+    "clozeAnswer": "bent over backwards",
+    "register": "informal",
+    "commonMistake": "Learners say 'bend backwards'. Keep 'over': 'bend over backwards to help'. It can suggest too much effort, so use it to describe others rather than to make promises to a client.",
+    "tags": [
+      "effort",
+      "relationships"
+    ],
+    "synonyms": [
+      "go out of your way",
+      "go above and beyond",
+      "do your utmost"
+    ]
+  },
+  {
+    "id": "v-id-062",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "spread yourself too thin",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To try to do too many things at once, so that you cannot do any of them well.",
+    "ipa": "/ˌsprɛd jɚˌsɛlf tu ˈθɪn/",
+    "collocations": [
+      "be spread too thin",
+      "avoid spreading yourself too thin",
+      "spread our team too thin",
+      "feel spread too thin"
+    ],
+    "examples": [
+      "Taking on a fourth client would spread me too thin.",
+      "Small charities that try to solve every problem often spread themselves too thin."
+    ],
+    "cloze": "Our designers are ____ across five projects, and quality is dropping.",
+    "clozeAnswer": "spread too thin",
+    "register": "neutral",
+    "commonMistake": "Americans say 'too thin', not 'too thinly'. Change the reflexive pronoun: 'spread myself/ourselves too thin'.",
+    "tags": [
+      "effort",
+      "work"
+    ],
+    "synonyms": [
+      "overcommit",
+      "take on too much",
+      "be stretched thin"
+    ],
+    "opposites": [
+      "focus",
+      "prioritize"
+    ]
+  },
+  {
+    "id": "v-id-063",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "leave no stone unturned",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To try every possible way to find something or solve a problem.",
+    "ipa": "/ˌliv ˌnoʊ ˌstoʊn ʌnˈtɝnd/",
+    "collocations": [
+      "leave no stone unturned in",
+      "leave no stone unturned to",
+      "promise to leave no stone unturned",
+      "we will leave no stone unturned"
+    ],
+    "examples": [
+      "The auditors left no stone unturned in their review of the accounts.",
+      "We'll leave no stone unturned until we find the cause of the outage."
+    ],
+    "cloze": "Investigators promised to ____ in their search for the cause of the crash.",
+    "clozeAnswer": "leave no stone unturned",
+    "register": "neutral",
+    "commonMistake": "Learners say 'leave no stones unturned'. Use the singular 'stone'. It is one of the few idioms that sounds fine in a formal email: 'We will leave no stone unturned.'",
+    "tags": [
+      "effort",
+      "solutions"
+    ],
+    "synonyms": [
+      "do everything possible",
+      "explore every avenue",
+      "search thoroughly"
+    ]
+  },
+  {
+    "id": "v-id-064",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "in over your head",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "In a situation that is too difficult for you to deal with.",
+    "ipa": "/ɪn ˌoʊvɚ jɚ ˈhɛd/",
+    "collocations": [
+      "be in over your head",
+      "get in over your head",
+      "feel in over my head",
+      "be way in over our heads"
+    ],
+    "examples": [
+      "I realized I was in over my head when the client asked for a custom payment system.",
+      "Many first-time landlords get in over their heads with repairs."
+    ],
+    "cloze": "He accepted the project without the right skills and was soon ____.",
+    "clozeAnswer": "in over his head",
+    "register": "informal",
+    "commonMistake": "Do not drop 'in': 'over my head' alone means 'too hard to understand'. 'In over my head' means 'in a situation I can't handle'. Both are informal.",
+    "tags": [
+      "difficulty"
+    ],
+    "synonyms": [
+      "out of your depth",
+      "overwhelmed",
+      "beyond your abilities"
+    ],
+    "opposites": [
+      "in your element"
+    ]
+  },
+  {
+    "id": "v-id-065",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "push the envelope",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To go beyond the usual limits by trying new or risky ideas.",
+    "ipa": "/ˌpʊʃ ði ˈɛnvəˌloʊp/",
+    "collocations": [
+      "push the envelope on",
+      "push the envelope in",
+      "keep pushing the envelope",
+      "push the envelope of what's possible"
+    ],
+    "examples": [
+      "The studio is known for pushing the envelope in mobile game design.",
+      "We want a partner who pushes the envelope, not one who copies competitors."
+    ],
+    "cloze": "Startups often ____ on design because they have little to lose.",
+    "clozeAnswer": "push the envelope",
+    "register": "neutral",
+    "commonMistake": "Learners say 'open the envelope' or 'push the limit envelope'. Use 'push the envelope'. In IELTS writing, 'push the boundaries' is a safer choice.",
+    "tags": [
+      "innovation",
+      "effort"
+    ],
+    "synonyms": [
+      "push the boundaries",
+      "break new ground",
+      "innovate"
+    ],
+    "opposites": [
+      "play it safe"
+    ]
+  },
+  {
+    "id": "v-id-066",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "do the heavy lifting",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To do the hardest or most important part of a job.",
+    "ipa": "/ˌdu ðə ˌhɛvi ˈlɪftɪŋ/",
+    "collocations": [
+      "do most of the heavy lifting",
+      "the heavy lifting is done",
+      "let the software do the heavy lifting",
+      "do the heavy lifting on"
+    ],
+    "examples": [
+      "The framework does most of the heavy lifting, so we can build the app quickly.",
+      "Our senior engineer did the heavy lifting on the database migration."
+    ],
+    "cloze": "Now that the research team has ____, we can start writing the report.",
+    "clozeAnswer": "done the heavy lifting",
+    "register": "neutral",
+    "commonMistake": "Learners say 'make the heavy lifting'. Use 'do the heavy lifting'. It is common in business speech but a little informal for an IELTS essay.",
+    "tags": [
+      "effort",
+      "work"
+    ],
+    "synonyms": [
+      "do the hard work",
+      "do the bulk of the work"
+    ]
+  },
+  {
+    "id": "v-id-067",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "keep your head above water",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To just manage to survive a difficult situation, especially with money or work.",
+    "ipa": "/ˌkip jɚ ˌhɛd əˌbʌv ˈwɔtɚ/",
+    "collocations": [
+      "struggle to keep your head above water",
+      "just keeping our heads above water",
+      "barely keep their heads above water",
+      "help businesses keep their heads above water"
+    ],
+    "examples": [
+      "During the slow months, we were just keeping our heads above water.",
+      "Many small restaurants are struggling to keep their heads above water."
+    ],
+    "cloze": "With three deadlines this week, I'm barely ____.",
+    "clozeAnswer": "keeping my head above water",
+    "register": "informal",
+    "commonMistake": "With plural subjects, make 'head' plural: 'they keep their heads above water'. It is informal; in IELTS writing use 'survive financially' or 'stay solvent'.",
+    "tags": [
+      "money",
+      "difficulty"
+    ],
+    "synonyms": [
+      "stay afloat",
+      "get by",
+      "survive"
+    ],
+    "opposites": [
+      "go under",
+      "sink"
+    ]
+  },
+  {
+    "id": "v-id-068",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "jump through hoops",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To do many difficult or annoying things because someone requires them before you can get what you want.",
+    "ipa": "/ˌdʒʌmp θru ˈhups/",
+    "collocations": [
+      "jump through hoops to",
+      "make somebody jump through hoops",
+      "jump through a lot of hoops",
+      "jump through bureaucratic hoops"
+    ],
+    "examples": [
+      "We had to jump through hoops to get the app approved by the store.",
+      "Customers shouldn't have to jump through hoops just to cancel a subscription."
+    ],
+    "cloze": "International students often have to ____ to open a bank account.",
+    "clozeAnswer": "jump through hoops",
+    "register": "informal",
+    "commonMistake": "Learners say 'jump over hoops'. Use 'through'. It is informal; in IELTS writing use 'go through complicated procedures'.",
+    "tags": [
+      "difficulty",
+      "bureaucracy"
+    ],
+    "synonyms": [
+      "deal with red tape",
+      "go through a complicated process"
+    ]
+  },
+  {
+    "id": "v-id-069",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "reinvent the wheel",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To waste time creating something that already exists and works well.",
+    "ipa": "/ˌriɪnˈvɛnt ðə ˈwil/",
+    "collocations": [
+      "no need to reinvent the wheel",
+      "don't reinvent the wheel",
+      "rather than reinvent the wheel",
+      "avoid reinventing the wheel"
+    ],
+    "examples": [
+      "There's no need to reinvent the wheel; we can use an existing payment library.",
+      "Schools could share lesson plans instead of every teacher reinventing the wheel."
+    ],
+    "cloze": "Let's reuse the template from the last project; there's no reason to ____.",
+    "clozeAnswer": "reinvent the wheel",
+    "register": "neutral",
+    "commonMistake": "It is almost always negative: 'there's no need to reinvent the wheel'. It is fine in business emails and in IELTS speaking.",
+    "tags": [
+      "solutions",
+      "efficiency"
+    ],
+    "synonyms": [
+      "duplicate effort",
+      "start from scratch"
+    ],
+    "opposites": [
+      "build on existing work"
+    ]
+  },
+  {
+    "id": "v-id-070",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "tighten your belt",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To spend less money because you have less than before.",
+    "ipa": "/ˌtaɪtən jɚ ˈbɛlt/",
+    "collocations": [
+      "have to tighten our belts",
+      "tighten their belts",
+      "time to tighten our belts",
+      "belt-tightening measures"
+    ],
+    "examples": [
+      "When our biggest client left, we all had to tighten our belts.",
+      "Many households are tightening their belts as prices rise."
+    ],
+    "cloze": "With sales down, the company will need to ____ for the rest of the year.",
+    "clozeAnswer": "tighten its belt",
+    "register": "neutral",
+    "commonMistake": "Change the pronoun, and use the plural for groups: 'families tighten their belts'. The noun is 'belt-tightening'. It is acceptable in IELTS essays about the economy.",
+    "tags": [
+      "money"
+    ],
+    "synonyms": [
+      "cut back",
+      "economize",
+      "cut costs"
+    ],
+    "opposites": [
+      "splurge"
+    ]
+  },
+  {
+    "id": "v-id-071",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "foot the bill",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To pay for something, often something expensive or something you did not choose.",
+    "ipa": "/ˌfʊt ðə ˈbɪl/",
+    "collocations": [
+      "foot the bill for",
+      "be left to foot the bill",
+      "who will foot the bill",
+      "taxpayers foot the bill"
+    ],
+    "examples": [
+      "Who will foot the bill for the extra server costs?",
+      "In the end, taxpayers footed the bill for the failed stadium project."
+    ],
+    "cloze": "If the client asks for changes after sign-off, they will have to ____.",
+    "clozeAnswer": "foot the bill",
+    "register": "neutral",
+    "commonMistake": "Learners say 'pay the foot' or 'foot the check'. Use 'foot the bill (for something)'. It works in IELTS essays: 'The public ends up footing the bill.'",
+    "tags": [
+      "money"
+    ],
+    "synonyms": [
+      "pay for",
+      "cover the cost",
+      "pick up the tab"
+    ]
+  },
+  {
+    "id": "v-id-072",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "cut your losses",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To stop doing something that is failing, so that you do not lose even more.",
+    "ipa": "/ˌkʌt jɚ ˈlɔsɪz/",
+    "collocations": [
+      "cut our losses and + verb",
+      "decide to cut your losses",
+      "time to cut our losses",
+      "know when to cut your losses"
+    ],
+    "examples": [
+      "After six months without sales, we cut our losses and closed the online store.",
+      "Experienced investors know when to cut their losses."
+    ],
+    "cloze": "The pilot is losing money every week; we should ____ and move on.",
+    "clozeAnswer": "cut our losses",
+    "register": "neutral",
+    "commonMistake": "Use the plural 'losses' with a possessive: 'cut our losses', not 'cut the loss'.",
+    "tags": [
+      "money",
+      "decisions"
+    ],
+    "synonyms": [
+      "walk away",
+      "pull out",
+      "drop it"
+    ],
+    "opposites": [
+      "double down"
+    ]
+  },
+  {
+    "id": "v-id-073",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "the going rate",
+    "pos": "idiom (noun phrase)",
+    "meaning": "The usual amount of money that people pay or are paid for something at a particular time.",
+    "ipa": "/ðə ˌɡoʊɪŋ ˈreɪt/",
+    "collocations": [
+      "the going rate for",
+      "pay the going rate",
+      "above the going rate",
+      "below the going rate"
+    ],
+    "examples": [
+      "The going rate for a senior React developer has risen this year.",
+      "We charge slightly above the going rate because ongoing support is included."
+    ],
+    "cloze": "Before you send a quote, check ____ for logo design in the client's country.",
+    "clozeAnswer": "the going rate",
+    "register": "business",
+    "commonMistake": "Learners say 'the going price'. For services and salaries, say 'the going rate for' + the service. It is neutral and fine in client emails.",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "synonyms": [
+      "the market rate",
+      "the standard rate",
+      "the current price"
+    ]
+  },
+  {
+    "id": "v-id-074",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a drop in the bucket",
+    "pos": "idiom (noun phrase)",
+    "meaning": "An amount that is very small compared with what is needed.",
+    "ipa": "/ə ˌdrɑp ɪn ðə ˈbʌkɪt/",
+    "collocations": [
+      "just a drop in the bucket",
+      "only a drop in the bucket",
+      "a drop in the bucket compared to",
+      "a mere drop in the bucket"
+    ],
+    "examples": [
+      "The grant is welcome, but it's a drop in the bucket compared to what the school needs.",
+      "Our ad budget is a drop in the bucket next to our competitors'."
+    ],
+    "cloze": "Ten new users a day is ____ when we need ten thousand.",
+    "clozeAnswer": "a drop in the bucket",
+    "register": "informal",
+    "commonMistake": "Americans say 'a drop in the bucket'; 'a drop in the ocean' is the British form. It is fine in IELTS speaking; in essays write 'a negligible amount'.",
+    "tags": [
+      "money"
+    ],
+    "synonyms": [
+      "a tiny amount",
+      "a negligible amount"
+    ]
+  },
+  {
+    "id": "v-id-075",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "on a shoestring",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "With very little money.",
+    "ipa": "/ɑn ə ˈʃuˌstrɪŋ/",
+    "collocations": [
+      "on a shoestring budget",
+      "run on a shoestring",
+      "start a business on a shoestring",
+      "travel on a shoestring"
+    ],
+    "examples": [
+      "We built the first version on a shoestring budget, using free tools.",
+      "The film festival is run on a shoestring by volunteers."
+    ],
+    "cloze": "Many successful startups began ____, with nothing but their founders' savings.",
+    "clozeAnswer": "on a shoestring",
+    "register": "neutral",
+    "commonMistake": "Learners say 'with a shoestring'. Use 'on a shoestring' or 'on a shoestring budget'.",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "synonyms": [
+      "on a tight budget",
+      "on a low budget",
+      "cheaply"
+    ],
+    "opposites": [
+      "lavishly"
+    ]
+  },
+  {
+    "id": "v-id-076",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a level playing field",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A situation that is fair because everyone has the same chances and follows the same rules.",
+    "ipa": "/ə ˌlɛvəl ˈpleɪɪŋ ˌfild/",
+    "collocations": [
+      "create a level playing field",
+      "ensure a level playing field",
+      "compete on a level playing field",
+      "on a level playing field"
+    ],
+    "examples": [
+      "Clear rules for online platforms create a level playing field for small sellers.",
+      "Free tutoring can help put students from poorer families on a level playing field."
+    ],
+    "cloze": "Small firms want ____ when they bid for government contracts.",
+    "clozeAnswer": "a level playing field",
+    "register": "neutral",
+    "commonMistake": "Learners say 'an equal playing field' or 'a flat field'. Use 'a level playing field'. It is very useful in IELTS essays on fairness and competition.",
+    "tags": [
+      "fairness",
+      "business"
+    ],
+    "synonyms": [
+      "fair competition",
+      "equal opportunities"
+    ],
+    "opposites": [
+      "an uneven playing field",
+      "an unfair advantage"
+    ]
+  },
+  {
+    "id": "v-id-077",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "ahead of the curve",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "More modern or advanced than others; aware of trends before they become common.",
+    "ipa": "/əˌhɛd əv ðə ˈkɝv/",
+    "collocations": [
+      "stay ahead of the curve",
+      "be ahead of the curve on",
+      "keep clients ahead of the curve",
+      "well ahead of the curve"
+    ],
+    "examples": [
+      "We read industry reports every week to stay ahead of the curve.",
+      "The city was ahead of the curve in offering free public Wi-Fi."
+    ],
+    "cloze": "Companies that adopted remote work early were ____ when the pandemic hit.",
+    "clozeAnswer": "ahead of the curve",
+    "register": "business",
+    "commonMistake": "Learners say 'in front of the curve'. Use 'ahead of the curve'. The opposite is 'behind the curve'.",
+    "tags": [
+      "business",
+      "success"
+    ],
+    "synonyms": [
+      "ahead of the game",
+      "cutting-edge",
+      "forward-looking"
+    ],
+    "opposites": [
+      "behind the curve",
+      "behind the times"
+    ]
+  },
+  {
+    "id": "v-id-078",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "the elephant in the room",
+    "pos": "idiom (noun phrase)",
+    "meaning": "An obvious problem that everyone knows about but nobody wants to discuss.",
+    "ipa": "/ði ˈɛləfənt ɪn ðə ˈrum/",
+    "collocations": [
+      "address the elephant in the room",
+      "the elephant in the room is",
+      "ignore the elephant in the room",
+      "talk about the elephant in the room"
+    ],
+    "examples": [
+      "Let's address the elephant in the room: the project is two months behind schedule.",
+      "Rising costs were the elephant in the room at the budget meeting."
+    ],
+    "cloze": "Nobody mentioned the layoffs, but they were clearly ____.",
+    "clozeAnswer": "the elephant in the room",
+    "register": "neutral",
+    "commonMistake": "Learners say 'an elephant in the room'. Use 'the'. 'Let's address the elephant in the room' is a strong way to raise a hard topic in a meeting; avoid it in IELTS essays.",
+    "tags": [
+      "communication",
+      "problems"
+    ],
+    "synonyms": [
+      "an awkward truth",
+      "a taboo subject"
+    ]
+  },
+  {
+    "id": "v-id-079",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "put something on the back burner",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To delay dealing with something because other things are more important right now.",
+    "ipa": "/ˌpʊt ˌsʌmθɪŋ ɑn ðə ˌbæk ˈbɝnɚ/",
+    "collocations": [
+      "put a project on the back burner",
+      "be on the back burner",
+      "move something to the back burner",
+      "keep something on the back burner"
+    ],
+    "examples": [
+      "We've put the mobile app on the back burner until the website is finished.",
+      "My Spanish lessons are on the back burner while I prepare for IELTS."
+    ],
+    "cloze": "The blog redesign has been ____ while we fix the checkout bug.",
+    "clozeAnswer": "put on the back burner",
+    "register": "neutral",
+    "commonMistake": "Learners say 'on the back fire'. Use 'on the back burner'. It is common and acceptable in client emails; the opposite is 'a top priority'.",
+    "tags": [
+      "time",
+      "priorities"
+    ],
+    "synonyms": [
+      "shelve",
+      "put on hold",
+      "postpone"
+    ],
+    "opposites": [
+      "prioritize",
+      "fast-track"
+    ]
+  },
+  {
+    "id": "v-id-080",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "get your wires crossed",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To misunderstand each other, so that two people believe different things.",
+    "ipa": "/ˌɡɛt jɚ ˌwaɪɚz ˈkrɔst/",
+    "collocations": [
+      "we got our wires crossed",
+      "get our wires crossed about",
+      "must have gotten our wires crossed",
+      "somehow got their wires crossed"
+    ],
+    "examples": [
+      "I think we got our wires crossed: I thought the meeting was on Tuesday.",
+      "The client and the designer got their wires crossed about the color scheme."
+    ],
+    "cloze": "Sorry, we must have ____; I expected the files in PNG, not PDF.",
+    "clozeAnswer": "gotten our wires crossed",
+    "register": "informal",
+    "commonMistake": "Use 'our/their wires' (plural). It is a gentle, no-blame way to explain a misunderstanding to a client, but too informal for IELTS writing.",
+    "tags": [
+      "communication"
+    ],
+    "synonyms": [
+      "misunderstand each other",
+      "miscommunicate"
+    ],
+    "opposites": [
+      "be on the same page"
+    ]
+  },
+  {
+    "id": "v-id-081",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "go off on a tangent",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To start talking about something that is not connected with the main subject.",
+    "ipa": "/ˌɡoʊ ˌɔf ɑn ə ˈtændʒənt/",
+    "collocations": [
+      "go off on a tangent about",
+      "sorry, I went off on a tangent",
+      "keep going off on tangents",
+      "tend to go off on tangents"
+    ],
+    "examples": [
+      "Sorry, I went off on a tangent; let's get back to the budget.",
+      "In the speaking test, going off on a tangent can hurt your coherence score."
+    ],
+    "cloze": "The meeting ran long because the director kept ____ about his travel plans.",
+    "clozeAnswer": "going off on tangents",
+    "register": "neutral",
+    "commonMistake": "Learners say 'go out on a tangent' or 'go to a tangent'. Use 'go off on a tangent'.",
+    "tags": [
+      "communication",
+      "meetings"
+    ],
+    "synonyms": [
+      "digress",
+      "get sidetracked",
+      "wander off topic"
+    ],
+    "opposites": [
+      "stay on topic",
+      "stick to the point"
+    ]
+  },
+  {
+    "id": "v-id-082",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a sounding board",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A person you discuss ideas with to find out whether they are good before you act.",
+    "ipa": "/ə ˈsaʊndɪŋ ˌbɔrd/",
+    "collocations": [
+      "use somebody as a sounding board",
+      "act as a sounding board",
+      "a sounding board for ideas",
+      "need a sounding board"
+    ],
+    "examples": [
+      "My former manager is a great sounding board when I'm pricing a big project.",
+      "The client wants us to act as a sounding board for their product ideas."
+    ],
+    "cloze": "Before I send this proposal, could you be ____ and tell me if the price feels right?",
+    "clozeAnswer": "a sounding board",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a sound board'. Use 'sounding board'. It is neutral and fine in professional emails.",
+    "tags": [
+      "communication",
+      "advice"
+    ],
+    "synonyms": [
+      "an adviser",
+      "a confidant"
+    ]
+  },
+  {
+    "id": "v-id-083",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "off the table",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "No longer being considered or offered as a possibility.",
+    "ipa": "/ˌɔf ðə ˈteɪbəl/",
+    "collocations": [
+      "be off the table",
+      "take something off the table",
+      "that option is off the table",
+      "remain on the table"
+    ],
+    "examples": [
+      "A discount is off the table, but we can add an extra month of support.",
+      "After the vote, a tax increase was off the table."
+    ],
+    "cloze": "Once the client signed the fixed-price contract, hourly billing was ____.",
+    "clozeAnswer": "off the table",
+    "register": "business",
+    "commonMistake": "Do not confuse it with 'on the table', which means 'being considered'. 'Take something off the table' is common in negotiations and fine in client emails.",
+    "tags": [
+      "negotiation",
+      "decisions"
+    ],
+    "synonyms": [
+      "ruled out",
+      "not an option"
+    ],
+    "opposites": [
+      "on the table",
+      "under consideration"
+    ]
+  },
+  {
+    "id": "v-id-084",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "read the room",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To understand how the people around you feel, so that you can say or do the right thing.",
+    "ipa": "/ˌrid ðə ˈrum/",
+    "collocations": [
+      "learn to read the room",
+      "be able to read the room",
+      "fail to read the room",
+      "read the room before + -ing"
+    ],
+    "examples": [
+      "Before you pitch the upsell, read the room; the client was clearly stressed about costs.",
+      "His joke fell flat because he didn't read the room."
+    ],
+    "cloze": "A good facilitator can ____ and change the agenda when the energy drops.",
+    "clozeAnswer": "read the room",
+    "register": "informal",
+    "commonMistake": "Do not say 'read the people' or 'read the atmosphere'. The fixed phrase is 'read the room'. It is informal; in IELTS writing use 'judge the mood'.",
+    "tags": [
+      "communication",
+      "meetings"
+    ],
+    "synonyms": [
+      "judge the mood",
+      "sense the atmosphere",
+      "pick up on the mood"
+    ]
+  },
+  {
+    "id": "v-id-085",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "set the record straight",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To correct a wrong idea or false story that people believe.",
+    "ipa": "/ˌsɛt ðə ˌrɛkɚd ˈstreɪt/",
+    "collocations": [
+      "want to set the record straight",
+      "set the record straight on",
+      "a chance to set the record straight",
+      "let me set the record straight"
+    ],
+    "examples": [
+      "Let me set the record straight: we have never shared your data with third parties.",
+      "The CEO gave an interview to set the record straight about the layoffs."
+    ],
+    "cloze": "The company issued a statement to ____ after false rumors spread online.",
+    "clozeAnswer": "set the record straight",
+    "register": "neutral",
+    "commonMistake": "Learners say 'set the record correct'. Americans say 'set the record straight' ('put the record right' is British). It is acceptable in formal emails.",
+    "tags": [
+      "communication"
+    ],
+    "synonyms": [
+      "clarify",
+      "correct the record",
+      "clear up a misunderstanding"
+    ]
+  },
+  {
+    "id": "v-id-086",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "put somebody on the spot",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To ask someone a difficult question in front of others when they are not ready to answer.",
+    "ipa": "/ˌpʊt ˌsʌmbɑdi ɑn ðə ˈspɑt/",
+    "collocations": [
+      "don't want to put you on the spot",
+      "be put on the spot",
+      "put somebody on the spot about",
+      "feel put on the spot"
+    ],
+    "examples": [
+      "I don't want to put you on the spot, but do you know when the invoice will be paid?",
+      "She was put on the spot when the client asked for a price in the middle of the demo."
+    ],
+    "cloze": "The interviewer ____ by asking about my weaknesses in front of the whole panel.",
+    "clozeAnswer": "put me on the spot",
+    "register": "neutral",
+    "commonMistake": "Learners say 'put somebody in the spot'. Use 'on the spot'. 'I don't want to put you on the spot, but...' is a polite softener on client calls.",
+    "tags": [
+      "communication",
+      "meetings"
+    ],
+    "synonyms": [
+      "catch somebody off guard",
+      "put somebody in an awkward position"
+    ]
+  },
+  {
+    "id": "v-id-087",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "beat a dead horse",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To keep talking about something that has already been decided or cannot be changed.",
+    "ipa": "/ˌbit ə ˌdɛd ˈhɔrs/",
+    "collocations": [
+      "I don't want to beat a dead horse",
+      "stop beating a dead horse",
+      "at the risk of beating a dead horse",
+      "be beating a dead horse"
+    ],
+    "examples": [
+      "I don't want to beat a dead horse, but the deadline really is fixed.",
+      "Arguing about last year's budget now is just beating a dead horse."
+    ],
+    "cloze": "The decision is final, so let's not ____ by discussing it again.",
+    "clozeAnswer": "beat a dead horse",
+    "register": "informal",
+    "commonMistake": "This is the American form; British speakers say 'flog a dead horse'. It is informal and a little blunt, so avoid it with clients and in IELTS essays.",
+    "tags": [
+      "communication",
+      "meetings"
+    ],
+    "synonyms": [
+      "go over old ground",
+      "waste your breath"
+    ]
+  },
+  {
+    "id": "v-id-088",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "put a pin in it",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To stop discussing something for now and agree to come back to it later.",
+    "ipa": "/ˌpʊt ə ˈpɪn ɪn ɪt/",
+    "collocations": [
+      "let's put a pin in it",
+      "put a pin in that idea",
+      "put a pin in this for now",
+      "put a pin in it until"
+    ],
+    "examples": [
+      "Good point about pricing; let's put a pin in it and come back to it after the demo.",
+      "We put a pin in the rebrand until the funding round closes."
+    ],
+    "cloze": "We're running out of time, so let's ____ and discuss it next week.",
+    "clozeAnswer": "put a pin in it",
+    "register": "informal",
+    "commonMistake": "It is spoken office language. In a formal email, write 'Let's revisit this later' instead, and never use it in IELTS writing.",
+    "tags": [
+      "meetings",
+      "communication"
+    ],
+    "synonyms": [
+      "park it",
+      "table it",
+      "come back to it"
+    ]
+  },
+  {
+    "id": "v-id-089",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "open a can of worms",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To start dealing with a subject that will cause many new and unexpected problems.",
+    "ipa": "/ˌoʊpən ə ˌkæn əv ˈwɝmz/",
+    "collocations": [
+      "open up a can of worms",
+      "a whole can of worms",
+      "don't want to open a can of worms",
+      "that would open a can of worms"
+    ],
+    "examples": [
+      "Changing the payment system this close to launch would open a can of worms.",
+      "Asking about salaries in the meeting opened a whole can of worms."
+    ],
+    "cloze": "If we touch the old login code now, we might ____ that delays the release.",
+    "clozeAnswer": "open a can of worms",
+    "register": "informal",
+    "commonMistake": "Learners say 'open a box of worms'. Use 'can'. It is informal; in an IELTS essay write 'create a host of new problems'.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "stir up trouble",
+      "create complications"
+    ]
+  },
+  {
+    "id": "v-id-090",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "lay your cards on the table",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be completely honest about your plans, feelings, or position.",
+    "ipa": "/ˌleɪ jɚ ˌkɑrdz ɑn ðə ˈteɪbəl/",
+    "collocations": [
+      "let me lay my cards on the table",
+      "lay our cards on the table",
+      "put your cards on the table",
+      "time to lay our cards on the table"
+    ],
+    "examples": [
+      "Let me lay my cards on the table: we can't go below this price.",
+      "Both sides laid their cards on the table, and the deal came together quickly."
+    ],
+    "cloze": "If we want a real partnership, we need to ____ about our budget.",
+    "clozeAnswer": "lay our cards on the table",
+    "register": "neutral",
+    "commonMistake": "Change the pronoun: 'lay my/our cards on the table'. 'Put your cards on the table' is also correct. It works on a client call; in an IELTS essay say 'be completely open'.",
+    "tags": [
+      "negotiation",
+      "trust"
+    ],
+    "synonyms": [
+      "be upfront",
+      "come clean",
+      "be candid"
+    ],
+    "opposites": [
+      "play your cards close to the vest",
+      "keep something under wraps"
+    ]
+  },
+  {
+    "id": "v-id-091",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "miss the mark",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To fail to achieve the result you wanted, or to fail to be accurate.",
+    "ipa": "/ˌmɪs ðə ˈmɑrk/",
+    "collocations": [
+      "completely miss the mark",
+      "miss the mark with",
+      "miss the mark on",
+      "slightly miss the mark"
+    ],
+    "examples": [
+      "The first draft missed the mark; it was too formal for their young audience.",
+      "Official advice on remote learning often missed the mark."
+    ],
+    "cloze": "The ad campaign ____ because it targeted the wrong age group.",
+    "clozeAnswer": "missed the mark",
+    "register": "neutral",
+    "commonMistake": "Learners say 'lose the mark'. Use 'miss the mark'. It is a soft, polite way to tell a client that a draft did not work.",
+    "tags": [
+      "failure"
+    ],
+    "synonyms": [
+      "fall short",
+      "be off target",
+      "fail"
+    ],
+    "opposites": [
+      "hit the mark",
+      "hit the nail on the head"
+    ]
+  },
+  {
+    "id": "v-id-092",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "fall flat",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To fail to have the effect you intended, such as making people laugh or interested.",
+    "ipa": "/ˌfɔl ˈflæt/",
+    "collocations": [
+      "fall flat with",
+      "the joke fell flat",
+      "completely fall flat",
+      "fall flat on its face"
+    ],
+    "examples": [
+      "The new feature fell flat with users because it was hard to find.",
+      "His opening joke fell flat, and the room went quiet."
+    ],
+    "cloze": "Without a clear benefit, even a beautiful landing page will ____.",
+    "clozeAnswer": "fall flat",
+    "register": "neutral",
+    "commonMistake": "Learners say 'fall down flat' or 'be flat'. Use 'fall flat (with somebody)'.",
+    "tags": [
+      "failure",
+      "communication"
+    ],
+    "synonyms": [
+      "flop",
+      "miss the mark",
+      "fail"
+    ],
+    "opposites": [
+      "go down well",
+      "be a hit"
+    ]
+  },
+  {
+    "id": "v-id-093",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "bear fruit",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To produce good results, usually after a long time or a lot of effort.",
+    "ipa": "/ˌbɛr ˈfrut/",
+    "collocations": [
+      "begin to bear fruit",
+      "finally bear fruit",
+      "efforts bear fruit",
+      "fail to bear fruit"
+    ],
+    "examples": [
+      "Our investment in customer support is finally bearing fruit.",
+      "Years of research began to bear fruit when the vaccine passed its trials."
+    ],
+    "cloze": "The new marketing strategy has started to ____, with sales up ten percent.",
+    "clozeAnswer": "bear fruit",
+    "register": "formal",
+    "commonMistake": "Learners say 'give fruit' or 'bear fruits'. Use the uncountable 'bear fruit'. It is formal enough for IELTS essays and reports.",
+    "tags": [
+      "success"
+    ],
+    "synonyms": [
+      "pay off",
+      "produce results",
+      "succeed"
+    ],
+    "opposites": [
+      "come to nothing"
+    ]
+  },
+  {
+    "id": "v-id-094",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "come up short",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To fail to reach a goal or the amount you needed.",
+    "ipa": "/ˌkʌm ˌʌp ˈʃɔrt/",
+    "collocations": [
+      "come up short on",
+      "come up short of",
+      "come up just short",
+      "come up short again"
+    ],
+    "examples": [
+      "We came up short on our fundraising goal by about ten thousand dollars.",
+      "The team played well but came up short in the final."
+    ],
+    "cloze": "If we lose one more developer, we'll ____ on the deadline.",
+    "clozeAnswer": "come up short",
+    "register": "neutral",
+    "commonMistake": "Learners say 'come short'. Americans say 'come up short'; 'fall short of' is more formal and better for IELTS writing.",
+    "tags": [
+      "failure"
+    ],
+    "synonyms": [
+      "fall short",
+      "miss the target",
+      "not quite make it"
+    ],
+    "opposites": [
+      "exceed expectations"
+    ]
+  },
+  {
+    "id": "v-id-095",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a far cry from",
+    "pos": "idiom (noun phrase)",
+    "meaning": "Very different from something else.",
+    "ipa": "/ə ˌfɑr ˈkraɪ frəm/",
+    "collocations": [
+      "be a far cry from",
+      "still a far cry from",
+      "a far cry from the days when",
+      "a far cry from what"
+    ],
+    "examples": [
+      "Our new office is a far cry from the tiny room where we started.",
+      "The final product was a far cry from what the client had described."
+    ],
+    "cloze": "Today's online learning tools are ____ the slow video lessons of ten years ago.",
+    "clozeAnswer": "a far cry from",
+    "register": "neutral",
+    "commonMistake": "Learners forget 'from' or use 'than'. Say 'a far cry from', never 'a far cry than'. It is acceptable in IELTS essays.",
+    "tags": [
+      "comparison"
+    ],
+    "synonyms": [
+      "very different from",
+      "nothing like"
+    ],
+    "opposites": [
+      "very similar to"
+    ]
+  },
+  {
+    "id": "v-id-096",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "turn the corner",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To pass the worst part of a difficult situation and begin to improve.",
+    "ipa": "/ˌtɝn ðə ˈkɔrnɚ/",
+    "collocations": [
+      "finally turn the corner",
+      "seem to have turned the corner",
+      "the economy has turned the corner",
+      "help the business turn the corner"
+    ],
+    "examples": [
+      "After two difficult years, the company has finally turned the corner.",
+      "Doctors say the patient has turned the corner."
+    ],
+    "cloze": "With three new clients this month, I think the agency has ____.",
+    "clozeAnswer": "turned the corner",
+    "register": "neutral",
+    "commonMistake": "Do not confuse it with 'around the corner', which means 'coming soon'. 'Turn the corner' means 'start to improve'. It is acceptable in IELTS essays and reports.",
+    "tags": [
+      "success",
+      "change"
+    ],
+    "synonyms": [
+      "start to recover",
+      "improve",
+      "bounce back"
+    ],
+    "opposites": [
+      "take a turn for the worse"
+    ]
+  },
+  {
+    "id": "v-id-097",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "down to the wire",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "Until the very last moment before a deadline or a result.",
+    "ipa": "/ˌdaʊn tə ðə ˈwaɪɚ/",
+    "collocations": [
+      "go down to the wire",
+      "come down to the wire",
+      "right down to the wire",
+      "a down-to-the-wire finish"
+    ],
+    "examples": [
+      "The negotiations went down to the wire, but we signed an hour before the deadline.",
+      "The election race came down to the wire."
+    ],
+    "cloze": "The vote on the budget went ____, and the final count came in just before midnight.",
+    "clozeAnswer": "down to the wire",
+    "register": "informal",
+    "commonMistake": "Learners say 'until the wire'. Use 'down to the wire'. It is informal; in a formal email say 'until the final deadline'.",
+    "tags": [
+      "time",
+      "deadlines"
+    ],
+    "synonyms": [
+      "to the last minute",
+      "until the very end"
+    ]
+  },
+  {
+    "id": "v-id-098",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "at the eleventh hour",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "At the last possible moment, just before it is too late.",
+    "ipa": "/æt ði ɪˌlɛvənθ ˈaʊɚ/",
+    "collocations": [
+      "change plans at the eleventh hour",
+      "an eleventh-hour deal",
+      "an eleventh-hour change",
+      "rescued at the eleventh hour"
+    ],
+    "examples": [
+      "The client approved the budget at the eleventh hour.",
+      "An eleventh-hour agreement prevented the strike."
+    ],
+    "cloze": "The deal was nearly dead, but the investors returned ____ with a better offer.",
+    "clozeAnswer": "at the eleventh hour",
+    "register": "neutral",
+    "commonMistake": "Learners say 'in the eleventh hour'. Use 'at the eleventh hour'. Before a noun, use a hyphen: 'an eleventh-hour change'. It is acceptable in formal writing.",
+    "tags": [
+      "time",
+      "deadlines"
+    ],
+    "synonyms": [
+      "at the last minute",
+      "in the nick of time"
+    ],
+    "opposites": [
+      "well in advance"
+    ]
+  },
+  {
+    "id": "v-id-099",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "time is of the essence",
+    "pos": "idiom (sentence)",
+    "meaning": "Used to say that doing something quickly is very important.",
+    "ipa": "/ˈtaɪm ɪz əv ði ˈɛsəns/",
+    "collocations": [
+      "time is of the essence here",
+      "where time is of the essence",
+      "since time is of the essence",
+      "time is of the essence in"
+    ],
+    "examples": [
+      "Time is of the essence, so please approve the design by tomorrow.",
+      "In medical emergencies, time is of the essence."
+    ],
+    "cloze": "Please reply as soon as you can; ____ because the offer expires on Friday.",
+    "clozeAnswer": "time is of the essence",
+    "register": "formal",
+    "commonMistake": "Learners say 'time is the essence'. Keep 'of': 'time is of the essence'. It is formal and safe in client emails and contracts.",
+    "tags": [
+      "time",
+      "deadlines"
+    ],
+    "synonyms": [
+      "it's urgent",
+      "speed is critical"
+    ]
+  },
+  {
+    "id": "v-id-100",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "drag your feet",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To do something slowly because you do not really want to do it.",
+    "ipa": "/ˌdræɡ jɚ ˈfit/",
+    "collocations": [
+      "drag their feet on",
+      "stop dragging your feet",
+      "accuse somebody of dragging their feet",
+      "drag your feet over"
+    ],
+    "examples": [
+      "The client is dragging their feet on signing the contract.",
+      "Some governments have dragged their feet over climate targets."
+    ],
+    "cloze": "If the landlords keep ____ on repairs, the tenants will complain to the city.",
+    "clozeAnswer": "dragging their feet",
+    "register": "informal",
+    "commonMistake": "Change the pronoun: 'drag their feet'. It is critical, so be careful using it about a client; in IELTS writing use 'delay' or 'be reluctant to act'.",
+    "tags": [
+      "time",
+      "effort"
+    ],
+    "synonyms": [
+      "stall",
+      "delay",
+      "procrastinate"
+    ],
+    "opposites": [
+      "act quickly",
+      "get a move on"
+    ]
+  },
+  {
+    "id": "v-id-101",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "in due course",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "At the right time in the future, but not right now.",
+    "ipa": "/ɪn ˌdu ˈkɔrs/",
+    "collocations": [
+      "will be announced in due course",
+      "be informed in due course",
+      "more details in due course",
+      "follow in due course"
+    ],
+    "examples": [
+      "We will send the final invoice in due course.",
+      "Successful applicants will be contacted in due course."
+    ],
+    "cloze": "Thank you for your application; we will contact you ____.",
+    "clozeAnswer": "in due course",
+    "register": "formal",
+    "commonMistake": "Learners say 'in the due course'. Use 'in due course' with no article. It is formal and useful in client emails, but it can sound vague, so give a date when you can.",
+    "tags": [
+      "time",
+      "communication"
+    ],
+    "synonyms": [
+      "eventually",
+      "at the appropriate time",
+      "in time"
+    ],
+    "opposites": [
+      "immediately"
+    ]
+  },
+  {
+    "id": "v-id-102",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a two-way street",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A situation in which both people or groups must give and help equally.",
+    "ipa": "/ə ˌtu ˌweɪ ˈstrit/",
+    "collocations": [
+      "be a two-way street",
+      "trust is a two-way street",
+      "communication is a two-way street",
+      "it's a two-way street"
+    ],
+    "examples": [
+      "Respect is a two-way street; we expect the same from the client.",
+      "Good feedback is a two-way street between teachers and students."
+    ],
+    "cloze": "Remember that loyalty is ____: if you want it, you must offer it too.",
+    "clozeAnswer": "a two-way street",
+    "register": "neutral",
+    "commonMistake": "Keep the hyphen in 'two-way'. It is neutral and works in IELTS essays: 'Integration is a two-way street.'",
+    "tags": [
+      "relationships",
+      "trust"
+    ],
+    "synonyms": [
+      "a mutual effort",
+      "give and take"
+    ],
+    "opposites": [
+      "a one-way street"
+    ]
+  },
+  {
+    "id": "v-id-103",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "in good faith",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "Honestly and with good intentions.",
+    "ipa": "/ɪn ˌɡʊd ˈfeɪθ/",
+    "collocations": [
+      "act in good faith",
+      "negotiate in good faith",
+      "made in good faith",
+      "a good-faith effort"
+    ],
+    "examples": [
+      "We negotiated in good faith, so the sudden price change surprised us.",
+      "The mistake was made in good faith, and we have already corrected it."
+    ],
+    "cloze": "The client paid the deposit ____, trusting that we would start work on Monday.",
+    "clozeAnswer": "in good faith",
+    "register": "formal",
+    "commonMistake": "Learners say 'with good faith'. Use 'in good faith'. Before a noun, use a hyphen: 'a good-faith estimate'. It is formal and common in contracts.",
+    "tags": [
+      "trust",
+      "business"
+    ],
+    "synonyms": [
+      "honestly",
+      "sincerely",
+      "with good intentions"
+    ],
+    "opposites": [
+      "in bad faith"
+    ]
+  },
+  {
+    "id": "v-id-104",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "throw somebody under the bus",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To blame someone else, often a colleague, in order to protect yourself.",
+    "ipa": "/ˌθroʊ ˌsʌmbɑdi ˌʌndɚ ðə ˈbʌs/",
+    "collocations": [
+      "throw the team under the bus",
+      "get thrown under the bus",
+      "feel thrown under the bus",
+      "throw a colleague under the bus"
+    ],
+    "examples": [
+      "When the launch failed, the manager threw the developers under the bus.",
+      "A good leader takes responsibility instead of throwing the team under the bus."
+    ],
+    "cloze": "She felt betrayed when her manager ____ during the client review.",
+    "clozeAnswer": "threw her under the bus",
+    "register": "informal",
+    "commonMistake": "It is informal and very critical. Use it with colleagues to describe unfair blame, but never in a client email or an IELTS essay; 'shift the blame onto' is more neutral.",
+    "tags": [
+      "relationships",
+      "trust"
+    ],
+    "synonyms": [
+      "shift the blame onto",
+      "scapegoat",
+      "betray"
+    ],
+    "opposites": [
+      "have somebody's back"
+    ]
+  },
+  {
+    "id": "v-id-105",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "rock the boat",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To cause problems or disturb a calm situation, often by questioning how things are done.",
+    "ipa": "/ˌrɑk ðə ˈboʊt/",
+    "collocations": [
+      "don't want to rock the boat",
+      "be afraid to rock the boat",
+      "rock the boat by + -ing",
+      "without rocking the boat"
+    ],
+    "examples": [
+      "Junior staff often don't want to rock the boat by questioning their managers.",
+      "The project is going well, so let's not rock the boat with new features."
+    ],
+    "cloze": "She agreed with the plan because she didn't want to ____ so close to the deadline.",
+    "clozeAnswer": "rock the boat",
+    "register": "informal",
+    "commonMistake": "It is usually negative: 'I don't want to rock the boat'. Do not say 'shake the boat'. It is too informal for IELTS writing.",
+    "tags": [
+      "relationships"
+    ],
+    "synonyms": [
+      "make waves",
+      "stir things up",
+      "cause trouble"
+    ],
+    "opposites": [
+      "keep the peace"
+    ]
+  },
+  {
+    "id": "v-id-106",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "pass the buck",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To make someone else responsible for a problem that you should deal with yourself.",
+    "ipa": "/ˌpæs ðə ˈbʌk/",
+    "collocations": [
+      "pass the buck to",
+      "stop passing the buck",
+      "accuse somebody of passing the buck",
+      "a culture of passing the buck"
+    ],
+    "examples": [
+      "Instead of passing the buck to another department, she fixed the issue herself.",
+      "Customers hate it when companies pass the buck."
+    ],
+    "cloze": "When the order went wrong, the store tried to ____ to the delivery company.",
+    "clozeAnswer": "pass the buck",
+    "register": "informal",
+    "commonMistake": "Learners say 'pass the bucket'. The word is 'buck'. In an essay, write 'shift responsibility' instead.",
+    "tags": [
+      "responsibility",
+      "relationships"
+    ],
+    "synonyms": [
+      "shift responsibility",
+      "shift the blame",
+      "dodge responsibility"
+    ],
+    "opposites": [
+      "take responsibility",
+      "own the problem"
+    ]
+  },
+  {
+    "id": "v-id-107",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "give credit where credit is due",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To praise someone fairly for what they have done well, even when you have criticized them or their ideas before.",
+    "ipa": "/ˌɡɪv ˈkrɛdɪt wɛr ˈkrɛdɪt ɪz ˈdu/",
+    "collocations": [
+      "to give credit where credit is due",
+      "I have to give credit where credit is due",
+      "credit where credit is due",
+      "always give credit where credit is due"
+    ],
+    "examples": [
+      "To give credit where credit is due, the client's feedback made the design much better.",
+      "Credit where credit is due: the new manager fixed our hiring process in a month."
+    ],
+    "cloze": "I criticized the plan at first, but I have to ____: it worked.",
+    "clozeAnswer": "give credit where credit is due",
+    "register": "neutral",
+    "commonMistake": "Learners say 'give credit when credit is due'. Use 'where'. The short form 'credit where credit's due' is common in speech.",
+    "tags": [
+      "relationships",
+      "fairness"
+    ],
+    "synonyms": [
+      "acknowledge somebody's contribution",
+      "give somebody their due"
+    ]
+  },
+  {
+    "id": "v-id-108",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a silver bullet",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A simple solution that people hope will solve a difficult problem completely.",
+    "ipa": "/ə ˌsɪlvɚ ˈbʊlɪt/",
+    "collocations": [
+      "there is no silver bullet",
+      "not a silver bullet",
+      "look for a silver bullet",
+      "a silver bullet for"
+    ],
+    "examples": [
+      "AI is useful, but it is not a silver bullet for poor customer service.",
+      "There is no silver bullet for traffic congestion in big cities."
+    ],
+    "cloze": "Raising taxes alone is not ____ for the housing crisis.",
+    "clozeAnswer": "a silver bullet",
+    "register": "neutral",
+    "commonMistake": "It is usually negative: 'there is no silver bullet'. It is acceptable in IELTS essays and helps you avoid overclaiming.",
+    "tags": [
+      "solutions"
+    ],
+    "synonyms": [
+      "a magic solution",
+      "a cure-all",
+      "a quick fix"
+    ]
+  },
+  {
+    "id": "v-id-109",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "the devil is in the details",
+    "pos": "idiom (sentence)",
+    "meaning": "Small details that are easy to miss can cause the biggest problems.",
+    "ipa": "/ðə ˈdɛvəl ɪz ɪn ðə ˈdiˌteɪlz/",
+    "collocations": [
+      "but the devil is in the details",
+      "as always, the devil is in the details",
+      "remember that the devil is in the details",
+      "the devil is in the details when it comes to"
+    ],
+    "examples": [
+      "The plan sounds great, but the devil is in the details: who pays for maintenance?",
+      "With contracts, the devil is in the details, so read every clause."
+    ],
+    "cloze": "The proposal looks simple, but ____, so let's check the integration requirements.",
+    "clozeAnswer": "the devil is in the details",
+    "register": "neutral",
+    "commonMistake": "In American English use the plural 'details', not 'the detail'. It works on client calls as a polite reason to review something carefully.",
+    "tags": [
+      "problems",
+      "communication"
+    ],
+    "synonyms": [
+      "small details matter"
+    ]
+  },
+  {
+    "id": "v-id-110",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "add fuel to the fire",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To make a bad situation, especially an argument, even worse.",
+    "ipa": "/ˌæd ˌfjuəl tə ðə ˈfaɪɚ/",
+    "collocations": [
+      "only add fuel to the fire",
+      "risk adding fuel to the fire",
+      "add more fuel to the fire",
+      "pour fuel on the fire"
+    ],
+    "examples": [
+      "Replying angrily to the review would only add fuel to the fire.",
+      "The CEO's comments added fuel to the fire after the data leak."
+    ],
+    "cloze": "Blaming the client for the delay will only ____.",
+    "clozeAnswer": "add fuel to the fire",
+    "register": "neutral",
+    "commonMistake": "Learners translate 'put oil on the fire'. In English it is 'add fuel to the fire' (or 'pour fuel on the fire'). It is acceptable in IELTS essays.",
+    "tags": [
+      "problems",
+      "communication"
+    ],
+    "synonyms": [
+      "make matters worse",
+      "inflame the situation",
+      "escalate"
+    ],
+    "opposites": [
+      "defuse the situation",
+      "calm things down"
+    ]
+  },
+  {
+    "id": "v-id-111",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "put out fires",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To deal with urgent problems as they appear, instead of working on planned tasks.",
+    "ipa": "/ˌpʊt ˌaʊt ˈfaɪɚz/",
+    "collocations": [
+      "spend all day putting out fires",
+      "be busy putting out fires",
+      "constantly putting out fires",
+      "stop putting out fires and + verb"
+    ],
+    "examples": [
+      "I spent the whole week putting out fires instead of working on the roadmap.",
+      "Good processes mean managers spend less time putting out fires."
+    ],
+    "cloze": "Our support lead is always ____, so she never has time to improve the help center.",
+    "clozeAnswer": "putting out fires",
+    "register": "informal",
+    "commonMistake": "Use the plural 'fires' for this meaning. The noun is 'firefighting' ('too much firefighting'). It is office language, too informal for IELTS writing.",
+    "tags": [
+      "problems",
+      "work"
+    ],
+    "synonyms": [
+      "firefight",
+      "handle emergencies",
+      "deal with crises"
+    ]
+  },
+  {
+    "id": "v-id-112",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "connect the dots",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To understand how separate facts are related and see the whole picture.",
+    "ipa": "/kəˌnɛkt ðə ˈdɑts/",
+    "collocations": [
+      "connect the dots between",
+      "help somebody connect the dots",
+      "fail to connect the dots",
+      "start to connect the dots"
+    ],
+    "examples": [
+      "Once we connected the dots between the slow pages and the drop in sales, the fix was obvious.",
+      "Good data analysts help managers connect the dots."
+    ],
+    "cloze": "Investigators finally ____ and linked the three attacks to one group.",
+    "clozeAnswer": "connected the dots",
+    "register": "neutral",
+    "commonMistake": "Learners say 'join the points'. Americans say 'connect the dots' ('join the dots' is British). In IELTS writing, 'identify the link between' is more formal.",
+    "tags": [
+      "problems",
+      "solutions"
+    ],
+    "synonyms": [
+      "see the connection",
+      "put two and two together",
+      "piece it together"
+    ]
+  },
+  {
+    "id": "v-id-113",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "a stumbling block",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A problem that stops you from making progress.",
+    "ipa": "/ə ˈstʌmblɪŋ ˌblɑk/",
+    "collocations": [
+      "a major stumbling block",
+      "the main stumbling block",
+      "remain a stumbling block",
+      "a stumbling block to progress"
+    ],
+    "examples": [
+      "Price was the main stumbling block in the negotiations.",
+      "Lack of funding remains a major stumbling block to reform."
+    ],
+    "cloze": "The client's old billing system is ____ for the new integration.",
+    "clozeAnswer": "a stumbling block",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a stumble block'. Use 'a stumbling block' (+ 'to' or 'for'). It is formal enough for IELTS essays and reports.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "an obstacle",
+      "a hurdle",
+      "a barrier"
+    ]
+  },
+  {
+    "id": "v-id-114",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "weather the storm",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To get through a difficult period without serious damage.",
+    "ipa": "/ˌwɛðɚ ðə ˈstɔrm/",
+    "collocations": [
+      "manage to weather the storm",
+      "help businesses weather the storm",
+      "weather the economic storm",
+      "be well placed to weather the storm"
+    ],
+    "examples": [
+      "Companies with cash reserves were better able to weather the storm.",
+      "We weathered the storm by keeping our best clients happy."
+    ],
+    "cloze": "Diversified businesses usually ____ better during a recession.",
+    "clozeAnswer": "weather the storm",
+    "register": "neutral",
+    "commonMistake": "Learners spell it 'whether the storm'. The verb is 'weather'. It is acceptable in IELTS essays about the economy.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "ride out the storm",
+      "survive",
+      "get through"
+    ],
+    "opposites": [
+      "go under",
+      "collapse"
+    ]
+  },
+  {
+    "id": "v-id-115",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "idiom",
+    "phrase": "out of the woods",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Free from danger or difficulty; usually used in the negative.",
+    "ipa": "/ˌaʊt əv ðə ˈwʊdz/",
+    "collocations": [
+      "not out of the woods yet",
+      "still not out of the woods",
+      "be out of the woods",
+      "far from out of the woods"
+    ],
+    "examples": [
+      "Sales have improved, but we're not out of the woods yet.",
+      "The patient is stable but not out of the woods."
+    ],
+    "cloze": "The server is back online, but we won't be ____ until we find the root cause.",
+    "clozeAnswer": "out of the woods",
+    "register": "neutral",
+    "commonMistake": "It is usually negative: 'not out of the woods yet'. Learners say 'out of the forest'. Keep 'woods'.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "in the clear",
+      "past the worst",
+      "safe"
+    ],
+    "opposites": [
+      "in trouble"
+    ]
+  },
+  {
+    "id": "v-id-116",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "hang in the balance",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be in a situation where the result is very uncertain and could be good or bad.",
+    "ipa": "/ˌhæŋ ɪn ðə ˈbæləns/",
+    "collocations": [
+      "the future hangs in the balance",
+      "with jobs hanging in the balance",
+      "leave something hanging in the balance",
+      "still hang in the balance"
+    ],
+    "examples": [
+      "With the funding vote next week, the whole project hangs in the balance.",
+      "Thousands of jobs hang in the balance as the factory waits for a buyer."
+    ],
+    "cloze": "The company's future ____ until the court makes its decision.",
+    "clozeAnswer": "hangs in the balance",
+    "register": "neutral",
+    "commonMistake": "Learners say 'hang on the balance'. Use 'in the balance'. It is suitable for IELTS essays and formal reports.",
+    "tags": [
+      "uncertainty",
+      "risk"
+    ],
+    "synonyms": [
+      "be at stake",
+      "be uncertain",
+      "be undecided"
+    ],
+    "opposites": [
+      "be settled"
+    ]
+  },
+  {
+    "id": "v-id-117",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "tip the scales",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be the factor that decides a result when two sides are almost equal.",
+    "ipa": "/ˌtɪp ðə ˈskeɪlz/",
+    "collocations": [
+      "tip the scales in favor of",
+      "tip the scales against",
+      "help tip the scales",
+      "enough to tip the scales"
+    ],
+    "examples": [
+      "Our fast support tipped the scales in our favor when the client chose a vendor.",
+      "A single vote could tip the scales against the proposal."
+    ],
+    "cloze": "Their strong portfolio ____ in their favor, even though another agency was cheaper.",
+    "clozeAnswer": "tipped the scales",
+    "register": "neutral",
+    "commonMistake": "Learners say 'turn the scales'. Use 'tip the scales' ('tip the balance' is also correct), and spell 'in favor of' the American way. It is good for IELTS essays.",
+    "tags": [
+      "decisions"
+    ],
+    "synonyms": [
+      "tip the balance",
+      "be the deciding factor",
+      "swing it"
+    ]
+  },
+  {
+    "id": "v-id-118",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "throw caution to the wind",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To stop being careful and take a big risk.",
+    "ipa": "/ˌθroʊ ˌkɔʃən tə ðə ˈwɪnd/",
+    "collocations": [
+      "throw caution to the wind and + verb",
+      "decide to throw caution to the wind",
+      "throw all caution to the wind",
+      "be willing to throw caution to the wind"
+    ],
+    "examples": [
+      "We threw caution to the wind and hired three people before the contract was signed.",
+      "Some investors throw caution to the wind when prices are rising fast."
+    ],
+    "cloze": "Instead of testing the idea first, the founders ____ and spent their whole budget on ads.",
+    "clozeAnswer": "threw caution to the wind",
+    "register": "neutral",
+    "commonMistake": "Americans usually say 'to the wind'; 'to the winds' is also heard. It often sounds critical, so do not use it to describe a client's decision.",
+    "tags": [
+      "risk",
+      "decisions"
+    ],
+    "synonyms": [
+      "take a big risk",
+      "go for broke",
+      "act recklessly"
+    ],
+    "opposites": [
+      "play it safe",
+      "err on the side of caution"
+    ]
+  },
+  {
+    "id": "v-id-119",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "bark up the wrong tree",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To be wrong about the cause of something, or about how to get what you want.",
+    "ipa": "/ˌbɑrk ˌʌp ðə ˌrɔŋ ˈtri/",
+    "collocations": [
+      "be barking up the wrong tree",
+      "you're barking up the wrong tree",
+      "realize we were barking up the wrong tree",
+      "bark up the wrong tree with"
+    ],
+    "examples": [
+      "We blamed the server, but we were barking up the wrong tree; the problem was in the browser cache.",
+      "If you expect me to lower the price again, you're barking up the wrong tree."
+    ],
+    "cloze": "The team spent a week on the database, but they were ____; the slowdown came from a third-party script.",
+    "clozeAnswer": "barking up the wrong tree",
+    "register": "informal",
+    "commonMistake": "It is almost always progressive: 'you're barking up the wrong tree'. It can sound rude to a client; in IELTS writing say 'be mistaken'.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "be on the wrong track",
+      "look in the wrong place",
+      "be mistaken"
+    ],
+    "opposites": [
+      "be on the right track"
+    ]
+  },
+  {
+    "id": "v-id-120",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "cut your teeth on",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To get your first experience of something, which teaches you the basic skills.",
+    "ipa": "/ˌkʌt jɚ ˈtiθ ɑn/",
+    "collocations": [
+      "cut my teeth on",
+      "cut her teeth in",
+      "cut their teeth as",
+      "where I cut my teeth"
+    ],
+    "examples": [
+      "I cut my teeth on small WordPress sites before moving to large web apps.",
+      "Many reporters cut their teeth at local newspapers."
+    ],
+    "cloze": "She ____ freelance translation before joining the agency.",
+    "clozeAnswer": "cut her teeth on",
+    "register": "neutral",
+    "commonMistake": "Learners say 'cut my teeth with'. Use 'on' + a task, or 'in/at' + a place. The past form is also 'cut'. It works well in job interviews and cover letters.",
+    "tags": [
+      "work",
+      "experience"
+    ],
+    "synonyms": [
+      "gain early experience",
+      "learn the ropes",
+      "get your start"
+    ]
+  },
+  {
+    "id": "v-id-121",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "go belly up",
+    "pos": "idiom (verb phrase)",
+    "meaning": "(of a company) To fail completely and stop doing business.",
+    "ipa": "/ˌɡoʊ ˌbɛli ˈʌp/",
+    "collocations": [
+      "the startup went belly up",
+      "be about to go belly up",
+      "watch competitors go belly up",
+      "could go belly up"
+    ],
+    "examples": [
+      "Our hosting provider went belly up, so we had to move every site in one weekend.",
+      "Hundreds of dot-com companies went belly up in 2001."
+    ],
+    "cloze": "If the main investor pulls out, the firm could ____ within months.",
+    "clozeAnswer": "go belly up",
+    "register": "informal",
+    "commonMistake": "It is informal; in an IELTS essay or a formal report use 'go bankrupt' or 'collapse'. Do not say 'go belly down'.",
+    "tags": [
+      "business",
+      "failure"
+    ],
+    "synonyms": [
+      "go bankrupt",
+      "go under",
+      "fold",
+      "collapse"
+    ],
+    "opposites": [
+      "thrive"
+    ]
+  },
+  {
+    "id": "v-id-122",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a race to the bottom",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A situation in which competitors keep lowering prices, wages, or standards to win, which harms everyone.",
+    "ipa": "/ə ˌreɪs tə ðə ˈbɑtəm/",
+    "collocations": [
+      "a race to the bottom on price",
+      "trigger a race to the bottom",
+      "avoid a race to the bottom",
+      "a global race to the bottom"
+    ],
+    "examples": [
+      "Competing only on price is a race to the bottom for freelancers.",
+      "Critics say low corporate taxes have started a race to the bottom between countries."
+    ],
+    "cloze": "Cutting our rates to match the cheapest agencies would start ____ that nobody wins.",
+    "clozeAnswer": "a race to the bottom",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a race to the down'. Use 'a race to the bottom'. It is excellent for IELTS essays on globalization and workers' rights.",
+    "tags": [
+      "business",
+      "money"
+    ],
+    "synonyms": [
+      "a downward spiral",
+      "a price war"
+    ]
+  },
+  {
+    "id": "v-id-123",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "corner the market",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To gain control of most of the trade in a product or service.",
+    "ipa": "/ˌkɔrnɚ ðə ˈmɑrkɪt/",
+    "collocations": [
+      "corner the market in",
+      "corner the market on",
+      "try to corner the market",
+      "have cornered the market"
+    ],
+    "examples": [
+      "One company has cornered the market in ride-hailing in the city.",
+      "No single agency has cornered the market on AI consulting yet."
+    ],
+    "cloze": "By buying its smaller rivals, the firm managed to ____ in cloud storage.",
+    "clozeAnswer": "corner the market",
+    "register": "business",
+    "commonMistake": "Learners say 'take the corner of the market'. Use 'corner the market in/on' + product. It is neutral and fine in IELTS essays about business.",
+    "tags": [
+      "business"
+    ],
+    "synonyms": [
+      "dominate the market",
+      "monopolize"
+    ]
+  },
+  {
+    "id": "v-id-124",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "price yourself out of the market",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To charge so much that people stop buying from you.",
+    "ipa": "/ˌpraɪs jɚˌsɛlf ˌaʊt əv ðə ˈmɑrkɪt/",
+    "collocations": [
+      "price ourselves out of the market",
+      "risk pricing yourself out of the market",
+      "price itself out of the market",
+      "be in danger of pricing yourself out of the market"
+    ],
+    "examples": [
+      "If we raise our rates again, we may price ourselves out of the market.",
+      "The hotel priced itself out of the market when cheaper rentals appeared."
+    ],
+    "cloze": "Freelancers who double their rates overnight can ____.",
+    "clozeAnswer": "price themselves out of the market",
+    "register": "business",
+    "commonMistake": "Do not mix it up with 'be priced out of' something, which means you cannot afford it. Here you are the seller who charges too much. Change the reflexive: 'ourselves', 'itself'.",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "synonyms": [
+      "overcharge",
+      "become uncompetitive"
+    ]
+  },
+  {
+    "id": "v-id-125",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "skin in the game",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A personal risk, usually money, in a project, which makes you care about its success.",
+    "ipa": "/ˌskɪn ɪn ðə ˈɡeɪm/",
+    "collocations": [
+      "have skin in the game",
+      "put skin in the game",
+      "no skin in the game",
+      "partners with skin in the game"
+    ],
+    "examples": [
+      "The founders have real skin in the game: they invested their own savings.",
+      "Investors prefer managers who have skin in the game."
+    ],
+    "cloze": "Offering the agency a share of the profits gives them ____ too.",
+    "clozeAnswer": "skin in the game",
+    "register": "informal",
+    "commonMistake": "Learners say 'skin on the game'. Use 'in'. It is common in business talk but too informal for IELTS essays; write 'a personal stake'.",
+    "tags": [
+      "business",
+      "risk"
+    ],
+    "synonyms": [
+      "a stake",
+      "a vested interest",
+      "a personal stake"
+    ]
+  },
+  {
+    "id": "v-id-126",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a back-of-the-envelope calculation",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A quick, rough calculation made to get a general idea.",
+    "ipa": "/ə ˌbæk əv ði ˈɛnvəˌloʊp ˌkælkjəˈleɪʃən/",
+    "collocations": [
+      "a quick back-of-the-envelope calculation",
+      "do a back-of-the-envelope calculation",
+      "back-of-the-envelope estimates",
+      "back-of-the-envelope math"
+    ],
+    "examples": [
+      "A back-of-the-envelope calculation shows the new server would pay for itself in a year.",
+      "These are back-of-the-envelope numbers, so please don't quote them to the client yet."
+    ],
+    "cloze": "Before we build a full model, let's do ____ to see if the idea is worth it.",
+    "clozeAnswer": "a back-of-the-envelope calculation",
+    "register": "neutral",
+    "commonMistake": "Keep the hyphens before a noun: 'a back-of-the-envelope estimate'. Tell a client clearly that it is only rough; in formal writing say 'a rough estimate'.",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "synonyms": [
+      "a rough estimate",
+      "a ballpark figure"
+    ],
+    "opposites": [
+      "a detailed estimate"
+    ]
+  },
+  {
+    "id": "v-id-127",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "nickel-and-dime",
+    "pos": "idiom (verb)",
+    "meaning": "To charge many small extra fees, or to argue about very small amounts of money, in a way that annoys people.",
+    "ipa": "/ˌnɪkəl ən ˈdaɪm/",
+    "collocations": [
+      "nickel-and-dime customers",
+      "feel nickel-and-dimed",
+      "nickel-and-dime somebody on",
+      "nickel-and-dime fees"
+    ],
+    "examples": [
+      "We don't want clients to feel nickel-and-dimed, so small changes are included in the price.",
+      "Budget airlines nickel-and-dime passengers with fees for bags and seats."
+    ],
+    "cloze": "If you ____ a long-term client over a ten-dollar expense, you may lose much more.",
+    "clozeAnswer": "nickel-and-dime",
+    "register": "informal",
+    "commonMistake": "It is American and informal. Keep the hyphens. Do not use it in a formal quote; write 'charge additional fees' instead.",
+    "tags": [
+      "money",
+      "client"
+    ],
+    "synonyms": [
+      "penny-pinch",
+      "charge hidden fees",
+      "haggle over small amounts"
+    ]
+  },
+  {
+    "id": "v-id-128",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "in the weeds",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Too deep in small details, or very busy with a lot of detailed work.",
+    "ipa": "/ɪn ðə ˈwidz/",
+    "collocations": [
+      "get into the weeds",
+      "too far in the weeds",
+      "get lost in the weeds",
+      "be deep in the weeds"
+    ],
+    "examples": [
+      "I don't want to get too far into the weeds, but the issue is a time zone bug.",
+      "The meeting got lost in the weeds, and we never decided on the budget."
+    ],
+    "cloze": "The CEO doesn't need every detail, so don't get too far ____ in your update.",
+    "clozeAnswer": "in the weeds",
+    "register": "informal",
+    "commonMistake": "It is American office language and informal. After verbs of movement, use 'into': 'get into the weeds'. Avoid it in IELTS writing.",
+    "tags": [
+      "communication",
+      "meetings"
+    ],
+    "synonyms": [
+      "bogged down in details",
+      "in the nitty-gritty"
+    ],
+    "opposites": [
+      "the big picture"
+    ]
+  },
+  {
+    "id": "v-id-129",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "go down in flames",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To fail suddenly, completely, and very publicly.",
+    "ipa": "/ˌɡoʊ ˌdaʊn ɪn ˈfleɪmz/",
+    "collocations": [
+      "the deal went down in flames",
+      "watch a project go down in flames",
+      "could go down in flames",
+      "rather than go down in flames"
+    ],
+    "examples": [
+      "The merger went down in flames after the audit revealed hidden debts.",
+      "Without proper testing, a big launch can go down in flames in a single day."
+    ],
+    "cloze": "His campaign ____ after the scandal broke.",
+    "clozeAnswer": "went down in flames",
+    "register": "informal",
+    "commonMistake": "It is dramatic and informal. Do not use it about a client's project in writing; say 'failed badly'. In IELTS essays use 'collapse'.",
+    "tags": [
+      "failure"
+    ],
+    "synonyms": [
+      "crash and burn",
+      "collapse",
+      "fail spectacularly"
+    ],
+    "opposites": [
+      "be a resounding success"
+    ]
+  },
+  {
+    "id": "v-id-130",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a flash in the pan",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A sudden success that does not last.",
+    "ipa": "/ə ˌflæʃ ɪn ðə ˈpæn/",
+    "collocations": [
+      "just a flash in the pan",
+      "prove to be a flash in the pan",
+      "more than a flash in the pan",
+      "dismiss something as a flash in the pan"
+    ],
+    "examples": [
+      "Critics called the app a flash in the pan, but its user numbers are still growing.",
+      "Was last quarter's growth a flash in the pan or the start of a real trend?"
+    ],
+    "cloze": "The band's first hit turned out to be ____; their next album sold poorly.",
+    "clozeAnswer": "a flash in the pan",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a flash in the pot'. Use 'pan'. It is acceptable in IELTS essays about trends and fame.",
+    "tags": [
+      "success",
+      "failure"
+    ],
+    "synonyms": [
+      "a passing fad",
+      "a one-hit wonder",
+      "a fluke"
+    ],
+    "opposites": [
+      "a lasting success"
+    ]
+  },
+  {
+    "id": "v-id-131",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a feather in your cap",
+    "pos": "idiom (noun phrase)",
+    "meaning": "An achievement that you can be proud of and that helps your reputation.",
+    "ipa": "/ə ˌfɛðɚ ɪn jɚ ˈkæp/",
+    "collocations": [
+      "a real feather in our cap",
+      "another feather in her cap",
+      "be a feather in your cap",
+      "add a feather to your cap"
+    ],
+    "examples": [
+      "Winning a contract with a global brand was a real feather in our cap.",
+      "Speaking at the conference was another feather in her cap."
+    ],
+    "cloze": "A band 8 in writing would be ____ when you apply for jobs abroad.",
+    "clozeAnswer": "a feather in your cap",
+    "register": "neutral",
+    "commonMistake": "Change the pronoun: 'a feather in my/our cap'. Learners say 'a feather on your hat'. It is a little old in tone but still common in business.",
+    "tags": [
+      "success"
+    ],
+    "synonyms": [
+      "an achievement",
+      "a point of pride",
+      "a credit to you"
+    ]
+  },
+  {
+    "id": "v-id-132",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "have a lot riding on",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To have a lot that depends on the result of something.",
+    "ipa": "/ˌhæv ə ˌlɑt ˈraɪdɪŋ ɑn/",
+    "collocations": [
+      "there's a lot riding on",
+      "with so much riding on",
+      "everything is riding on",
+      "have a great deal riding on"
+    ],
+    "examples": [
+      "We have a lot riding on this pitch; it could double our revenue.",
+      "There's a lot riding on the election for small businesses."
+    ],
+    "cloze": "The team ____ the product launch, so everyone is nervous.",
+    "clozeAnswer": "has a lot riding on",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a lot is riding at'. Use 'riding on' + the event. It is fine in spoken business English; in an IELTS essay say 'a great deal depends on'.",
+    "tags": [
+      "risk"
+    ],
+    "synonyms": [
+      "a lot at stake",
+      "depend heavily on"
+    ]
+  },
+  {
+    "id": "v-id-133",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a bone of contention",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A subject that people keep arguing about.",
+    "ipa": "/ə ˌboʊn əv kənˈtɛnʃən/",
+    "collocations": [
+      "a major bone of contention",
+      "the main bone of contention",
+      "remain a bone of contention",
+      "a bone of contention between"
+    ],
+    "examples": [
+      "Payment terms have been a bone of contention between us and the client.",
+      "The new airport remains a major bone of contention in the city."
+    ],
+    "cloze": "Remote work has become ____ between staff and management.",
+    "clozeAnswer": "a bone of contention",
+    "register": "formal",
+    "commonMistake": "Learners say 'a bone of discussion'. The word is 'contention'. It is formal and works well in IELTS essays and reports.",
+    "tags": [
+      "relationships",
+      "problems"
+    ],
+    "synonyms": [
+      "a point of disagreement",
+      "a sticking point",
+      "a sore point"
+    ],
+    "opposites": [
+      "common ground"
+    ]
+  },
+  {
+    "id": "v-id-134",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "mend fences",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To improve a relationship after a disagreement.",
+    "ipa": "/ˌmɛnd ˈfɛnsɪz/",
+    "collocations": [
+      "mend fences with",
+      "try to mend fences",
+      "an attempt to mend fences",
+      "time to mend fences"
+    ],
+    "examples": [
+      "After the billing dispute, I called the client to mend fences.",
+      "The two countries are trying to mend fences after years of tension."
+    ],
+    "cloze": "The new manager took the design team to lunch to ____ after the conflict.",
+    "clozeAnswer": "mend fences",
+    "register": "neutral",
+    "commonMistake": "Learners say 'repair the fence'. Use the plural 'fences' and 'with' + person. It is acceptable in formal writing about diplomacy.",
+    "tags": [
+      "relationships",
+      "trust"
+    ],
+    "synonyms": [
+      "repair the relationship",
+      "make peace",
+      "make amends"
+    ],
+    "opposites": [
+      "burn your bridges"
+    ]
+  },
+  {
+    "id": "v-id-135",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "bite the hand that feeds you",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To harm or criticize someone who helps you or pays you.",
+    "ipa": "/ˌbaɪt ðə ˌhænd ðət ˈfidz ju/",
+    "collocations": [
+      "don't bite the hand that feeds you",
+      "accused of biting the hand that feeds it",
+      "never bite the hand that feeds you",
+      "like biting the hand that feeds you"
+    ],
+    "examples": [
+      "Publicly criticizing your biggest client is biting the hand that feeds you.",
+      "The newspaper was accused of biting the hand that feeds it when it attacked its advertisers."
+    ],
+    "cloze": "Complaining online about the platform that sends you most of your work is like ____.",
+    "clozeAnswer": "biting the hand that feeds you",
+    "register": "neutral",
+    "commonMistake": "Change the pronoun at the end: 'bite the hand that feeds them/it'. It is a strong warning, too critical for a client email.",
+    "tags": [
+      "relationships"
+    ],
+    "synonyms": [
+      "be ungrateful"
+    ]
+  },
+  {
+    "id": "v-id-136",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "take the high road",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To act in an honest, calm, and fair way, even when others are behaving badly.",
+    "ipa": "/ˌteɪk ðə ˌhaɪ ˈroʊd/",
+    "collocations": [
+      "decide to take the high road",
+      "take the high road and + verb",
+      "always take the high road",
+      "choose to take the high road"
+    ],
+    "examples": [
+      "When a competitor copied our design, we took the high road and focused on our clients.",
+      "She took the high road and didn't respond to the angry review."
+    ],
+    "cloze": "The client was rude, but our manager ____ and calmly offered to solve the problem.",
+    "clozeAnswer": "took the high road",
+    "register": "neutral",
+    "commonMistake": "Learners say 'take the high way'. Use 'take the high road'; the opposite is 'take the low road' or 'stoop to their level'. It is fine in professional conversation and in IELTS speaking, but in an essay write 'act with integrity'.",
+    "tags": [
+      "relationships",
+      "ethics"
+    ],
+    "synonyms": [
+      "rise above it",
+      "act with integrity"
+    ],
+    "opposites": [
+      "stoop to their level"
+    ]
+  },
+  {
+    "id": "v-id-137",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "go to bat for somebody",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To support or defend someone strongly, especially in front of people with power.",
+    "ipa": "/ˌɡoʊ tə ˈbæt fɚ ˌsʌmbɑdi/",
+    "collocations": [
+      "go to bat for",
+      "be willing to go to bat for",
+      "go to bat for the team",
+      "went to bat for me"
+    ],
+    "examples": [
+      "My manager went to bat for me when I asked for a higher rate.",
+      "Good account managers go to bat for their clients inside the company."
+    ],
+    "cloze": "He's the kind of leader who will ____ when the budget is cut.",
+    "clozeAnswer": "go to bat for his team",
+    "register": "informal",
+    "commonMistake": "It is American (from baseball) and informal. Use 'for' + person. In formal writing say 'advocate for' or 'strongly support'.",
+    "tags": [
+      "relationships",
+      "trust"
+    ],
+    "synonyms": [
+      "stand up for",
+      "advocate for",
+      "have somebody's back"
+    ],
+    "opposites": [
+      "throw somebody under the bus"
+    ]
+  },
+  {
+    "id": "v-id-138",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a perfect storm",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A very bad situation caused by several problems happening at the same time.",
+    "ipa": "/ə ˌpɝfɪkt ˈstɔrm/",
+    "collocations": [
+      "a perfect storm of",
+      "create a perfect storm",
+      "face a perfect storm",
+      "the perfect storm for"
+    ],
+    "examples": [
+      "Rising costs, a strong dollar, and a lost client created a perfect storm for the agency.",
+      "Experts describe the housing shortage as a perfect storm of low supply and high demand."
+    ],
+    "cloze": "A server outage on the day of our biggest sale was ____.",
+    "clozeAnswer": "a perfect storm",
+    "register": "neutral",
+    "commonMistake": "Learners read 'perfect' as positive. In this idiom, 'a perfect storm' is always bad. It is acceptable in IELTS essays.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "a crisis",
+      "a combination of problems"
+    ]
+  },
+  {
+    "id": "v-id-139",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a red herring",
+    "pos": "idiom (noun phrase)",
+    "meaning": "Something that takes attention away from the real issue, often to mislead people.",
+    "ipa": "/ə ˌrɛd ˈhɛrɪŋ/",
+    "collocations": [
+      "turn out to be a red herring",
+      "be a red herring",
+      "a complete red herring",
+      "throw in a red herring"
+    ],
+    "examples": [
+      "The error message was a red herring; the real problem was a missing file.",
+      "The debate about school uniforms is a red herring that distracts from funding cuts."
+    ],
+    "cloze": "We spent hours on the login bug, but it turned out to be ____.",
+    "clozeAnswer": "a red herring",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a red fish'. Use 'a red herring'. It is excellent in IELTS essays for rejecting a weak argument.",
+    "tags": [
+      "problems",
+      "communication"
+    ],
+    "synonyms": [
+      "a distraction",
+      "a false lead",
+      "a diversion"
+    ]
+  },
+  {
+    "id": "v-id-140",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "grasp at straws",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To try any idea, however unlikely, because you are desperate.",
+    "ipa": "/ˌɡræsp æt ˈstrɔz/",
+    "collocations": [
+      "be grasping at straws",
+      "start grasping at straws",
+      "just grasping at straws",
+      "clutch at straws"
+    ],
+    "examples": [
+      "By the end of the meeting, the vendor was grasping at straws to keep the contract.",
+      "Without data, we're just grasping at straws."
+    ],
+    "cloze": "The team was ____, trying random fixes because nobody understood the bug.",
+    "clozeAnswer": "grasping at straws",
+    "register": "informal",
+    "commonMistake": "It is usually progressive: 'grasping at straws'. Use the plural 'straws'. 'Clutch at straws' is more common in British English.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "clutch at straws",
+      "be desperate"
+    ]
+  },
+  {
+    "id": "v-id-141",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "touch and go",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Very uncertain; it is not clear whether something will succeed or fail.",
+    "ipa": "/ˌtʌtʃ ən ˈɡoʊ/",
+    "collocations": [
+      "it was touch and go",
+      "touch and go for a while",
+      "touch and go whether",
+      "a touch-and-go situation"
+    ],
+    "examples": [
+      "It was touch and go whether we'd finish on time, but we made it.",
+      "For a few hours, the server migration was touch and go."
+    ],
+    "cloze": "With the supplier late, it was ____ until the last day whether the event would happen.",
+    "clozeAnswer": "touch and go",
+    "register": "informal",
+    "commonMistake": "Learners say 'touch or go'. Use 'and'. Before a noun, use hyphens: 'a touch-and-go situation'. It is too informal for IELTS essays.",
+    "tags": [
+      "uncertainty",
+      "risk"
+    ],
+    "synonyms": [
+      "uncertain",
+      "in doubt",
+      "risky"
+    ],
+    "opposites": [
+      "certain"
+    ]
+  },
+  {
+    "id": "v-id-142",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a fly in the ointment",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A small problem that spoils something that is otherwise good.",
+    "ipa": "/ə ˌflaɪ ɪn ði ˈɔɪntmənt/",
+    "collocations": [
+      "the only fly in the ointment",
+      "one fly in the ointment",
+      "there is one fly in the ointment",
+      "the fly in the ointment is"
+    ],
+    "examples": [
+      "The new office is great; the only fly in the ointment is the long commute.",
+      "The plan was nearly perfect, but the cost was the fly in the ointment."
+    ],
+    "cloze": "The launch went well; the only ____ was a small bug on older phones.",
+    "clozeAnswer": "fly in the ointment",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a fly in the soup'. Use 'ointment'. It often appears as 'the only fly in the ointment' and is acceptable in formal writing.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "a drawback",
+      "a snag",
+      "a downside"
+    ]
+  },
+  {
+    "id": "v-id-143",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "a game of whack-a-mole",
+    "pos": "idiom (noun phrase)",
+    "meaning": "A situation where you solve a problem in one place and it keeps appearing somewhere else.",
+    "ipa": "/ə ˌɡeɪm əv ˈwæk ə ˌmoʊl/",
+    "collocations": [
+      "play whack-a-mole with",
+      "a constant game of whack-a-mole",
+      "an endless game of whack-a-mole",
+      "turn into a game of whack-a-mole"
+    ],
+    "examples": [
+      "Removing spam accounts one by one is a game of whack-a-mole.",
+      "Without a root-cause fix, bug reports become an endless game of whack-a-mole."
+    ],
+    "cloze": "Blocking each fake website separately is ____; new ones appear every day.",
+    "clozeAnswer": "a game of whack-a-mole",
+    "register": "informal",
+    "commonMistake": "Keep the hyphens: 'whack-a-mole'. It is informal; in an IELTS essay write 'a problem that keeps recurring'.",
+    "tags": [
+      "problems",
+      "solutions"
+    ],
+    "synonyms": [
+      "a never-ending battle",
+      "a recurring problem"
+    ]
+  },
+  {
+    "id": "v-id-144",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "on the hook for",
+    "pos": "idiom (adjective phrase)",
+    "meaning": "Legally or morally responsible for paying for or doing something.",
+    "ipa": "/ɑn ðə ˈhʊk fɚ/",
+    "collocations": [
+      "be on the hook for",
+      "leave somebody on the hook for",
+      "on the hook for the costs",
+      "still on the hook for"
+    ],
+    "examples": [
+      "If the client cancels late, they are still on the hook for the first milestone.",
+      "Taxpayers could be on the hook for billions if the bank fails."
+    ],
+    "cloze": "Read the contract carefully, or you may be ____ any extra hosting fees.",
+    "clozeAnswer": "on the hook for",
+    "register": "informal",
+    "commonMistake": "Do not confuse it with 'off the hook', which means free from responsibility. It is informal; in a contract or formal email write 'liable for'.",
+    "tags": [
+      "money",
+      "responsibility"
+    ],
+    "synonyms": [
+      "liable for",
+      "responsible for",
+      "obligated to pay"
+    ],
+    "opposites": [
+      "off the hook"
+    ]
+  },
+  {
+    "id": "v-id-145",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "boil the ocean",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To try to do something far too big, such as solving every problem at once.",
+    "ipa": "/ˌbɔɪl ði ˈoʊʃən/",
+    "collocations": [
+      "don't try to boil the ocean",
+      "no need to boil the ocean",
+      "trying to boil the ocean",
+      "rather than boil the ocean"
+    ],
+    "examples": [
+      "Let's not boil the ocean; we'll fix the checkout first and the rest later.",
+      "The first plan tried to boil the ocean, so we cut it down to three features."
+    ],
+    "cloze": "For the first release, we shouldn't try to ____; one core feature is enough.",
+    "clozeAnswer": "boil the ocean",
+    "register": "informal",
+    "commonMistake": "It is US business slang and almost always negative ('don't boil the ocean'). Use it in meetings, not in IELTS writing or formal proposals.",
+    "tags": [
+      "problems",
+      "work"
+    ],
+    "synonyms": [
+      "take on too much",
+      "overreach"
+    ],
+    "opposites": [
+      "start small",
+      "focus"
+    ]
+  },
+  {
+    "id": "v-id-146",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "drink from a fire hose",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To receive too much information too quickly to understand it all.",
+    "ipa": "/ˌdrɪŋk frəm ə ˈfaɪɚ ˌhoʊz/",
+    "collocations": [
+      "like drinking from a fire hose",
+      "feel like drinking from a fire hose",
+      "be drinking from a fire hose",
+      "the first week is drinking from a fire hose"
+    ],
+    "examples": [
+      "The first week at a new job can feel like drinking from a fire hose.",
+      "The onboarding course was like drinking from a fire hose: twenty tools in two days."
+    ],
+    "cloze": "Learning a new framework in one weekend was like ____.",
+    "clozeAnswer": "drinking from a fire hose",
+    "register": "informal",
+    "commonMistake": "It usually appears as 'like drinking from a fire hose'. Write 'fire hose' (or 'firehose'), not 'fire hoze'. It is informal and not suitable for IELTS writing.",
+    "tags": [
+      "difficulty",
+      "work"
+    ],
+    "synonyms": [
+      "information overload",
+      "be overwhelmed"
+    ]
+  },
+  {
+    "id": "v-id-147",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "out of left field",
+    "pos": "idiom (adverb phrase)",
+    "meaning": "Completely unexpected or strange.",
+    "ipa": "/ˌaʊt əv ˌlɛft ˈfild/",
+    "collocations": [
+      "come out of left field",
+      "a question out of left field",
+      "totally out of left field",
+      "an idea out of left field"
+    ],
+    "examples": [
+      "The client's request for a mobile app came out of left field.",
+      "Her question was out of left field, but it made us rethink the plan."
+    ],
+    "cloze": "The price increase came ____; nobody had warned us.",
+    "clozeAnswer": "out of left field",
+    "register": "informal",
+    "commonMistake": "It is American (from baseball) and informal. Learners say 'from the left field'. Use 'out of left field' with no article.",
+    "tags": [
+      "communication",
+      "surprise"
+    ],
+    "synonyms": [
+      "out of the blue",
+      "out of nowhere",
+      "unexpected"
+    ],
+    "opposites": [
+      "predictable"
+    ]
+  },
+  {
+    "id": "v-id-148",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "the buck stops here",
+    "pos": "idiom (sentence)",
+    "meaning": "Said by a person who accepts final responsibility and will not blame others.",
+    "ipa": "/ðə ˈbʌk ˌstɑps ˈhɪr/",
+    "collocations": [
+      "the buck stops at the top",
+      "the buck stops with me",
+      "the buck stops with the CEO",
+      "know where the buck stops"
+    ],
+    "examples": [
+      "I'm the project lead, so the buck stops with me.",
+      "In a well-run company, everyone knows where the buck stops."
+    ],
+    "cloze": "As the account manager, I take full responsibility for the delay: ____.",
+    "clozeAnswer": "the buck stops here",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the bucket stops here'. The word is 'buck'. 'The buck stops with me' is a strong, professional way to accept responsibility with a client.",
+    "tags": [
+      "responsibility"
+    ],
+    "synonyms": [
+      "I take full responsibility"
+    ],
+    "opposites": [
+      "pass the buck"
+    ]
+  },
+  {
+    "id": "v-id-149",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "come out of the woodwork",
+    "pos": "idiom (verb phrase)",
+    "meaning": "To appear suddenly, often in large numbers, after being hidden or quiet.",
+    "ipa": "/ˌkʌm ˌaʊt əv ðə ˈwʊdˌwɝk/",
+    "collocations": [
+      "suddenly come out of the woodwork",
+      "crawl out of the woodwork",
+      "critics came out of the woodwork",
+      "start coming out of the woodwork"
+    ],
+    "examples": [
+      "As soon as the app went viral, copycat competitors came out of the woodwork.",
+      "When the job was advertised as fully remote, applicants came out of the woodwork."
+    ],
+    "cloze": "Once we announced a fifty percent discount, bargain hunters started to ____.",
+    "clozeAnswer": "come out of the woodwork",
+    "register": "informal",
+    "commonMistake": "It often has a negative tone (unwanted people appear). Use 'come out of' or 'crawl out of', not 'go out of'. It is too informal for IELTS writing.",
+    "tags": [
+      "surprise"
+    ],
+    "synonyms": [
+      "appear suddenly",
+      "pop up",
+      "emerge"
+    ]
+  },
+  {
+    "id": "v-id-150",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "idiom",
+    "phrase": "the proof is in the pudding",
+    "pos": "idiom (sentence)",
+    "meaning": "You can only judge something by trying it or by seeing its results.",
+    "ipa": "/ðə ˈpruf ɪz ɪn ðə ˈpʊdɪŋ/",
+    "collocations": [
+      "but the proof is in the pudding",
+      "as always, the proof is in the pudding",
+      "the proof will be in the pudding",
+      "the proof of the pudding is in the eating"
+    ],
+    "examples": [
+      "The new process sounds good, but the proof is in the pudding: let's see next month's numbers.",
+      "We can promise faster support, but the proof will be in the pudding."
+    ],
+    "cloze": "The vendor claims the tool saves hours every week; ____, so let's run a trial.",
+    "clozeAnswer": "the proof is in the pudding",
+    "register": "informal",
+    "commonMistake": "The full saying is 'the proof of the pudding is in the eating', but Americans usually use the short form. It is informal; in IELTS writing say 'results are what matter'.",
+    "tags": [
+      "success"
+    ],
+    "synonyms": [
+      "results speak for themselves",
+      "judge by results"
+    ]
+  }
+]

@@ -1,0 +1,4055 @@
+[
+  {
+    "id": "v-t-3-001",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "legislation",
+    "pos": "noun (uncountable)",
+    "meaning": "Laws, or a group of laws, that a government or parliament makes.",
+    "ipa": "/ˌlɛdʒɪˈsleɪʃən/",
+    "collocations": [
+      "introduce legislation",
+      "new legislation on",
+      "under current legislation",
+      "draft legislation",
+      "a piece of legislation"
+    ],
+    "examples": [
+      "The government has promised new legislation on data privacy before the end of the year.",
+      "Under current legislation, employers must give workers at least two weeks of paid leave."
+    ],
+    "cloze": "Campaigners hope the new ____ will make it harder for companies to hide their emissions.",
+    "clozeAnswer": "legislation",
+    "register": "formal",
+    "commonMistake": "Learners write 'a legislation' or 'legislations'. The word is uncountable: say 'legislation', 'a law' or 'a piece of legislation'.",
+    "tags": [
+      "society",
+      "government",
+      "law"
+    ],
+    "family": [
+      "legislate (verb)",
+      "legislation (noun)",
+      "legislative (adjective)",
+      "legislator (noun)",
+      "legislature (noun)"
+    ],
+    "synonyms": [
+      "laws",
+      "statutes",
+      "regulations"
+    ]
+  },
+  {
+    "id": "v-t-3-002",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "authoritarian",
+    "pos": "adjective",
+    "meaning": "Demanding strict obedience to those in power and giving people little personal or political freedom.",
+    "ipa": "/əˌθɔrəˈtɛriən/",
+    "collocations": [
+      "an authoritarian regime",
+      "authoritarian rule",
+      "an authoritarian government",
+      "increasingly authoritarian",
+      "authoritarian leaders"
+    ],
+    "examples": [
+      "Under authoritarian rule, newspapers were closed and opposition leaders were jailed.",
+      "Some observers worry that the government is becoming increasingly authoritarian."
+    ],
+    "cloze": "Social media helped protesters organize against the ____ regime.",
+    "clozeAnswer": "authoritarian",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'authoritarian' with 'authoritative'. 'Authoritarian' means controlling and undemocratic; 'authoritative' means reliable and respected, as in 'an authoritative report'.",
+    "tags": [
+      "society",
+      "politics",
+      "government"
+    ],
+    "family": [
+      "authority (noun)",
+      "authoritarian (adjective)",
+      "authoritarian (noun)",
+      "authoritarianism (noun)"
+    ],
+    "synonyms": [
+      "autocratic",
+      "dictatorial",
+      "repressive"
+    ],
+    "opposites": [
+      "democratic",
+      "liberal"
+    ]
+  },
+  {
+    "id": "v-t-3-003",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "referendum",
+    "pos": "noun",
+    "meaning": "A vote in which all the citizens of a country or region decide one important question directly.",
+    "ipa": "/ˌrɛfəˈrɛndəm/",
+    "collocations": [
+      "hold a referendum",
+      "a referendum on",
+      "call a referendum",
+      "vote in a referendum",
+      "the referendum result"
+    ],
+    "examples": [
+      "The region will hold a referendum on independence next spring.",
+      "Turnout was unusually high because voters felt the referendum would shape their future."
+    ],
+    "cloze": "Instead of letting parliament decide, the prime minister put the question to a national ____.",
+    "clozeAnswer": "referendum",
+    "register": "formal",
+    "commonMistake": "Learners write 'a referendum about' or 'make a referendum'. Use 'hold a referendum on' something. In American English the usual plural is 'referendums'.",
+    "tags": [
+      "society",
+      "politics",
+      "government"
+    ],
+    "family": [
+      "referendum (noun)",
+      "referendums (plural noun)",
+      "referenda (formal plural noun)"
+    ],
+    "synonyms": [
+      "popular vote",
+      "plebiscite",
+      "ballot"
+    ]
+  },
+  {
+    "id": "v-t-3-004",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "sovereignty",
+    "pos": "noun (uncountable)",
+    "meaning": "The full right and power of a country to govern itself without outside control.",
+    "ipa": "/ˈsɑvrənti/",
+    "collocations": [
+      "national sovereignty",
+      "sovereignty over",
+      "threaten sovereignty",
+      "economic sovereignty",
+      "respect the sovereignty of"
+    ],
+    "examples": [
+      "Some voters fear that trade agreements reduce national sovereignty.",
+      "The two countries have argued for decades over sovereignty over the islands."
+    ],
+    "cloze": "Joining the alliance meant giving up some ____ in exchange for military protection.",
+    "clozeAnswer": "sovereignty",
+    "register": "formal",
+    "commonMistake": "Learners spell it 'sovereignity' and pronounce the 'g'. The 'g' is silent: /ˈsɑvrənti/. A country has sovereignty 'over' a territory.",
+    "tags": [
+      "society",
+      "politics",
+      "government"
+    ],
+    "family": [
+      "sovereign (adjective)",
+      "sovereign (noun)",
+      "sovereignty (noun)"
+    ],
+    "synonyms": [
+      "independence",
+      "self-government",
+      "autonomy"
+    ],
+    "opposites": [
+      "dependence",
+      "foreign rule"
+    ]
+  },
+  {
+    "id": "v-t-3-005",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "lobbying",
+    "pos": "noun (uncountable)",
+    "meaning": "Trying to influence politicians or officials so that they make decisions that help a particular group.",
+    "ipa": "/ˈlɑbiɪŋ/",
+    "collocations": [
+      "corporate lobbying",
+      "intense lobbying",
+      "lobbying by",
+      "lobbying groups",
+      "spend millions on lobbying"
+    ],
+    "examples": [
+      "After months of intense lobbying, the tech companies won changes to the privacy bill.",
+      "Some countries publish a register so the public can see who pays for lobbying."
+    ],
+    "cloze": "The oil industry spent heavily on ____ to delay the new emissions rules.",
+    "clozeAnswer": "lobbying",
+    "register": "formal",
+    "commonMistake": "Learners write 'lobby to the government'. The verb takes a direct object or 'for/against': 'lobby the government', 'lobby for lower taxes'.",
+    "tags": [
+      "society",
+      "politics",
+      "business"
+    ],
+    "family": [
+      "lobby (verb)",
+      "lobby (noun)",
+      "lobbyist (noun)",
+      "lobbying (noun)"
+    ],
+    "synonyms": [
+      "campaigning",
+      "pressure",
+      "advocacy"
+    ]
+  },
+  {
+    "id": "v-t-3-006",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "corruption",
+    "pos": "noun (uncountable)",
+    "meaning": "Dishonest or illegal behavior by people in power, especially taking money in return for favors.",
+    "ipa": "/kəˈrʌpʃən/",
+    "collocations": [
+      "widespread corruption",
+      "tackle corruption",
+      "allegations of corruption",
+      "corruption scandal",
+      "accused of corruption"
+    ],
+    "examples": [
+      "Widespread corruption makes foreign investors nervous about entering the market.",
+      "The mayor resigned after a newspaper published allegations of corruption."
+    ],
+    "cloze": "Voters chose the new president mainly because she promised to fight ____ in the police and courts.",
+    "clozeAnswer": "corruption",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a corruption' or 'corruptions'. Use it as uncountable, or say 'a corruption case' or 'a corruption scandal'.",
+    "tags": [
+      "society",
+      "government",
+      "crime"
+    ],
+    "family": [
+      "corrupt (adjective)",
+      "corrupt (verb)",
+      "corruption (noun)",
+      "corruptly (adverb)",
+      "incorruptible (adjective)"
+    ],
+    "synonyms": [
+      "bribery",
+      "dishonesty",
+      "graft"
+    ],
+    "opposites": [
+      "integrity",
+      "honesty"
+    ]
+  },
+  {
+    "id": "v-t-3-007",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "ideology",
+    "pos": "noun",
+    "meaning": "A set of beliefs and ideas, especially about politics and society, that a group of people shares.",
+    "ipa": "/ˌaɪdiˈɑlədʒi/",
+    "collocations": [
+      "political ideology",
+      "the dominant ideology",
+      "driven by ideology",
+      "free-market ideology",
+      "reject an ideology"
+    ],
+    "examples": [
+      "Voters are increasingly choosing parties based on identity rather than ideology.",
+      "The policy seems driven more by ideology than by evidence."
+    ],
+    "cloze": "Despite their different political ____, the two leaders agreed on climate funding.",
+    "clozeAnswer": "ideologies",
+    "register": "academic",
+    "commonMistake": "Learners use 'ideology' to mean one single idea. It is a whole system of beliefs. For one idea, say 'view' or 'belief'. It begins with the sound /aɪ/, like 'idea'.",
+    "tags": [
+      "society",
+      "politics",
+      "argument"
+    ],
+    "family": [
+      "ideology (noun)",
+      "ideological (adjective)",
+      "ideologically (adverb)",
+      "ideologue (noun)"
+    ],
+    "synonyms": [
+      "belief system",
+      "doctrine",
+      "worldview"
+    ]
+  },
+  {
+    "id": "v-t-3-008",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "populism",
+    "pos": "noun (uncountable)",
+    "meaning": "A political style that claims to represent ordinary people against a powerful elite, often with simple answers to complex problems.",
+    "ipa": "/ˈpɑpjəˌlɪzəm/",
+    "collocations": [
+      "the rise of populism",
+      "right-wing populism",
+      "left-wing populism",
+      "a wave of populism",
+      "fuel populism"
+    ],
+    "examples": [
+      "Economic insecurity is often cited as a major cause of the rise of populism.",
+      "The election showed that populism can appeal to voters on both the left and the right."
+    ],
+    "cloze": "Slow wage growth and distrust of experts helped feed a new wave of ____ across the region.",
+    "clozeAnswer": "populism",
+    "register": "academic",
+    "commonMistake": "Learners think 'populism' means 'popularity'. A popular leader is liked; a populist leader uses 'the people versus the elite' messages.",
+    "tags": [
+      "society",
+      "politics"
+    ],
+    "family": [
+      "popular (adjective)",
+      "populist (noun)",
+      "populist (adjective)",
+      "populism (noun)"
+    ],
+    "synonyms": [
+      "anti-elitism",
+      "demagoguery"
+    ]
+  },
+  {
+    "id": "v-t-3-009",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "petition",
+    "pos": "noun, verb",
+    "meaning": "A written request signed by many people asking a government or organization to do something; as a verb, to make such a request.",
+    "ipa": "/pəˈtɪʃən/",
+    "collocations": [
+      "sign a petition",
+      "start a petition",
+      "a petition against",
+      "a petition calling for",
+      "petition the government"
+    ],
+    "examples": [
+      "More than ten thousand residents signed a petition against the new parking fees.",
+      "Parents petitioned the school board to bring back music classes."
+    ],
+    "cloze": "She started an online ____ calling for safer bike routes, and it went viral overnight.",
+    "clozeAnswer": "petition",
+    "register": "neutral",
+    "commonMistake": "Learners write 'make a petition' or 'sign on a petition'. Say 'start a petition' and 'sign a petition' (no 'on').",
+    "tags": [
+      "society",
+      "politics",
+      "community"
+    ],
+    "family": [
+      "petition (noun)",
+      "petition (verb)",
+      "petitioner (noun)"
+    ],
+    "synonyms": [
+      "appeal",
+      "formal request",
+      "campaign"
+    ]
+  },
+  {
+    "id": "v-t-3-010",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "redistribution",
+    "pos": "noun (uncountable)",
+    "meaning": "Moving wealth or income from richer people to poorer people, usually through taxes and benefits.",
+    "ipa": "/ˌridɪstrəˈbjuʃən/",
+    "collocations": [
+      "wealth redistribution",
+      "income redistribution",
+      "redistribution of wealth",
+      "progressive redistribution",
+      "redistribution through taxation"
+    ],
+    "examples": [
+      "Supporters of higher inheritance taxes see them as a fair form of wealth redistribution.",
+      "Economists disagree about how much redistribution a healthy economy needs."
+    ],
+    "cloze": "The party's plan relies on the ____ of income through higher taxes on large corporations.",
+    "clozeAnswer": "redistribution",
+    "register": "academic",
+    "commonMistake": "Learners write 'redistribution for wealth'. The pattern is 'the redistribution of wealth/income' or 'wealth redistribution'.",
+    "tags": [
+      "society",
+      "economy",
+      "money"
+    ],
+    "family": [
+      "distribute (verb)",
+      "redistribute (verb)",
+      "distribution (noun)",
+      "redistribution (noun)",
+      "redistributive (adjective)"
+    ],
+    "synonyms": [
+      "reallocation of wealth",
+      "income transfers"
+    ]
+  },
+  {
+    "id": "v-t-3-011",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "taxation",
+    "pos": "noun (uncountable)",
+    "meaning": "The system by which a government collects money from people and businesses to pay for public services.",
+    "ipa": "/tækˈseɪʃən/",
+    "collocations": [
+      "progressive taxation",
+      "high levels of taxation",
+      "taxation of",
+      "fair taxation",
+      "funded through taxation"
+    ],
+    "examples": [
+      "Many economists argue that progressive taxation reduces inequality.",
+      "Free healthcare in the country is funded mainly through general taxation."
+    ],
+    "cloze": "The debate is not about whether to tax digital companies, but how to make ____ of their profits fair.",
+    "clozeAnswer": "taxation",
+    "register": "formal",
+    "commonMistake": "Learners write 'pay taxation'. 'Taxation' is the system; the money you pay is 'taxes': 'pay taxes', 'high taxation'.",
+    "tags": [
+      "society",
+      "economy",
+      "government"
+    ],
+    "family": [
+      "tax (noun)",
+      "tax (verb)",
+      "taxation (noun)",
+      "taxable (adjective)",
+      "taxpayer (noun)"
+    ],
+    "synonyms": [
+      "taxes",
+      "the tax system"
+    ]
+  },
+  {
+    "id": "v-t-3-012",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "electorate",
+    "pos": "noun",
+    "meaning": "All the people in a country or area who have the right to vote.",
+    "ipa": "/ɪˈlɛktərət/",
+    "collocations": [
+      "a divided electorate",
+      "appeal to the electorate",
+      "a large part of the electorate",
+      "younger members of the electorate",
+      "win over the electorate"
+    ],
+    "examples": [
+      "The party struggled to appeal to an electorate that cared mostly about housing costs.",
+      "Almost a third of the electorate is now over the age of sixty."
+    ],
+    "cloze": "Polls suggest that the ____ is tired of promises and wants practical results.",
+    "clozeAnswer": "electorate",
+    "register": "formal",
+    "commonMistake": "Learners write 'the electorates of the country' to mean the voters. It is one group noun: 'the electorate is divided', not 'the electorates are'.",
+    "tags": [
+      "society",
+      "politics",
+      "government"
+    ],
+    "family": [
+      "elect (verb)",
+      "election (noun)",
+      "elector (noun)",
+      "electoral (adjective)",
+      "electorate (noun)"
+    ],
+    "synonyms": [
+      "voters",
+      "the voting public",
+      "constituents"
+    ]
+  },
+  {
+    "id": "v-t-3-013",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "partisan",
+    "pos": "adjective",
+    "meaning": "Strongly supporting one political party or side and unwilling to consider other views.",
+    "ipa": "/ˈpɑrtəzən/",
+    "collocations": [
+      "partisan politics",
+      "deeply partisan",
+      "partisan divide",
+      "along partisan lines",
+      "partisan media"
+    ],
+    "examples": [
+      "The vote split along partisan lines, with no senator voting against their own party.",
+      "Many people say partisan media makes it harder to agree on basic facts."
+    ],
+    "cloze": "Reforming healthcare has become a deeply ____ issue, so neither side wants to compromise.",
+    "clozeAnswer": "partisan",
+    "register": "formal",
+    "commonMistake": "Learners use 'partisan' only as a noun for a fighter. In modern politics it is usually an adjective: 'partisan politics', 'a partisan vote'. The opposite is 'bipartisan' (supported by both parties).",
+    "tags": [
+      "society",
+      "politics"
+    ],
+    "family": [
+      "partisan (adjective)",
+      "partisan (noun)",
+      "partisanship (noun)",
+      "nonpartisan (adjective)",
+      "bipartisan (adjective)"
+    ],
+    "synonyms": [
+      "one-sided",
+      "biased",
+      "factional"
+    ],
+    "opposites": [
+      "nonpartisan",
+      "bipartisan",
+      "neutral"
+    ]
+  },
+  {
+    "id": "v-t-3-014",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "mandate",
+    "pos": "noun",
+    "meaning": "The authority to carry out a policy, given to a government or leader by the people who voted for them.",
+    "ipa": "/ˈmændeɪt/",
+    "collocations": [
+      "a clear mandate",
+      "a mandate to",
+      "a strong mandate",
+      "an electoral mandate",
+      "a mandate for change"
+    ],
+    "examples": [
+      "After winning by a large margin, the government claimed a clear mandate to reform taxes.",
+      "The new board has a mandate to cut costs without closing any offices."
+    ],
+    "cloze": "With such a narrow victory, the president has no real ____ for radical change.",
+    "clozeAnswer": "mandate",
+    "register": "formal",
+    "commonMistake": "Learners write 'a mandate for do something'. Use 'a mandate to do something' or 'a mandate for something': 'a mandate to cut taxes', 'a mandate for change'.",
+    "tags": [
+      "society",
+      "politics",
+      "government"
+    ],
+    "family": [
+      "mandate (noun)",
+      "mandate (verb)",
+      "mandated (adjective)",
+      "mandatory (adjective)"
+    ],
+    "synonyms": [
+      "authority",
+      "authorization",
+      "approval"
+    ]
+  },
+  {
+    "id": "v-t-3-015",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "disenfranchised",
+    "pos": "adjective",
+    "meaning": "Without the right to vote, or feeling that you have no power or voice in society.",
+    "ipa": "/ˌdɪsɪnˈfræntʃaɪzd/",
+    "collocations": [
+      "disenfranchised voters",
+      "feel disenfranchised",
+      "disenfranchised communities",
+      "politically disenfranchised",
+      "the disenfranchised"
+    ],
+    "examples": [
+      "Many young people feel disenfranchised because no party talks about their housing problems.",
+      "Strict ID laws could leave thousands of elderly voters disenfranchised."
+    ],
+    "cloze": "The charity works with ____ communities that rarely see their concerns reflected in local policy.",
+    "clozeAnswer": "disenfranchised",
+    "register": "formal",
+    "commonMistake": "Learners use 'disenfranchised' to mean simply 'unhappy'. It means losing the right to vote or having no voice in the system. Note the spelling with 's': 'disenfranchise'.",
+    "tags": [
+      "society",
+      "politics",
+      "inequality"
+    ],
+    "family": [
+      "enfranchise (verb)",
+      "disenfranchise (verb)",
+      "disenfranchised (adjective)",
+      "disenfranchisement (noun)"
+    ],
+    "synonyms": [
+      "marginalized",
+      "excluded",
+      "powerless"
+    ],
+    "opposites": [
+      "enfranchised",
+      "empowered"
+    ]
+  },
+  {
+    "id": "v-t-3-016",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "public spending",
+    "pos": "adjective + noun",
+    "meaning": "The money a government spends on services such as schools, hospitals, roads and welfare.",
+    "ipa": "/ˈpʌblɪk ˈspɛndɪŋ/",
+    "collocations": [
+      "cut public spending",
+      "increase public spending",
+      "public spending on",
+      "levels of public spending",
+      "a rise in public spending"
+    ],
+    "examples": [
+      "The government plans to cut public spending to reduce the national debt.",
+      "Public spending on mental health is still far lower than on physical health."
+    ],
+    "cloze": "Economists warned that sharp cuts in ____ could slow the recovery.",
+    "clozeAnswer": "public spending",
+    "register": "formal",
+    "commonMistake": "Learners write 'public spendings'. It is uncountable: 'public spending is rising', 'cuts in public spending'.",
+    "tags": [
+      "society",
+      "economy",
+      "government"
+    ],
+    "synonyms": [
+      "government spending",
+      "public expenditure"
+    ]
+  },
+  {
+    "id": "v-t-3-017",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "welfare state",
+    "pos": "noun + noun",
+    "meaning": "A system in which the government takes responsibility for people's basic needs, such as healthcare, pensions and unemployment support.",
+    "ipa": "/ˈwɛlfɛr ˈsteɪt/",
+    "collocations": [
+      "the modern welfare state",
+      "expand the welfare state",
+      "dismantle the welfare state",
+      "a generous welfare state",
+      "fund the welfare state"
+    ],
+    "examples": [
+      "An aging population is putting heavy pressure on the welfare state.",
+      "Scandinavian countries are often cited as examples of a generous welfare state."
+    ],
+    "cloze": "Critics claim that a large ____ discourages work, but the evidence is mixed.",
+    "clozeAnswer": "welfare state",
+    "register": "academic",
+    "commonMistake": "Learners write 'welfare country' or 'social state'. The fixed term is 'the welfare state', usually with 'the'.",
+    "tags": [
+      "society",
+      "government",
+      "economy"
+    ],
+    "synonyms": [
+      "social safety net",
+      "social security system"
+    ]
+  },
+  {
+    "id": "v-t-3-018",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "income inequality",
+    "pos": "noun + noun",
+    "meaning": "A large and unfair difference between the money that rich people and poor people earn.",
+    "ipa": "/ˈɪnˌkʌm ˌɪnɪˈkwɑləti/",
+    "collocations": [
+      "rising income inequality",
+      "reduce income inequality",
+      "high levels of income inequality",
+      "widening income inequality",
+      "address income inequality"
+    ],
+    "examples": [
+      "Rising income inequality can weaken trust in public institutions.",
+      "A higher minimum wage is one tool for reducing income inequality."
+    ],
+    "cloze": "The report links widening ____ to poorer health in low-wage neighborhoods.",
+    "clozeAnswer": "income inequality",
+    "register": "academic",
+    "commonMistake": "Learners write 'income unequality' or 'income unequal'. The noun is 'inequality'; the adjective is 'unequal'.",
+    "tags": [
+      "society",
+      "economy",
+      "inequality"
+    ],
+    "synonyms": [
+      "income gap",
+      "wealth gap",
+      "pay gap"
+    ],
+    "opposites": [
+      "income equality"
+    ]
+  },
+  {
+    "id": "v-t-3-019",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "civil liberties",
+    "pos": "adjective + noun (plural)",
+    "meaning": "The basic freedoms that the law protects, such as freedom of speech, privacy and the right to a fair trial.",
+    "ipa": "/ˈsɪvəl ˈlɪbɚtiz/",
+    "collocations": [
+      "protect civil liberties",
+      "restrict civil liberties",
+      "a threat to civil liberties",
+      "the erosion of civil liberties",
+      "civil liberties groups"
+    ],
+    "examples": [
+      "Civil liberties groups warned that facial recognition cameras threaten privacy.",
+      "During emergencies, governments must balance public safety and civil liberties."
+    ],
+    "cloze": "The new surveillance law was criticized as a serious threat to ____.",
+    "clozeAnswer": "civil liberties",
+    "register": "formal",
+    "commonMistake": "Learners write 'civil liberty' in the singular. The term is almost always plural: 'civil liberties'.",
+    "tags": [
+      "society",
+      "law",
+      "politics"
+    ],
+    "synonyms": [
+      "civil rights",
+      "basic freedoms",
+      "individual rights"
+    ]
+  },
+  {
+    "id": "v-t-3-020",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "voter turnout",
+    "pos": "noun + noun",
+    "meaning": "The percentage of people who have the right to vote who actually vote in an election.",
+    "ipa": "/ˈvoʊtɚ ˈtɝnˌaʊt/",
+    "collocations": [
+      "low voter turnout",
+      "boost voter turnout",
+      "record voter turnout",
+      "voter turnout among",
+      "a drop in voter turnout"
+    ],
+    "examples": [
+      "Voter turnout among people under 25 was below forty percent.",
+      "Some cities allow early voting to boost voter turnout."
+    ],
+    "cloze": "Bad weather on election day led to a sharp drop in ____.",
+    "clozeAnswer": "voter turnout",
+    "register": "neutral",
+    "commonMistake": "Learners write 'voters turnout' or 'big turnout'. Say 'voter turnout' and describe it as 'high' or 'low'.",
+    "tags": [
+      "society",
+      "politics",
+      "data"
+    ],
+    "synonyms": [
+      "turnout",
+      "participation rate"
+    ]
+  },
+  {
+    "id": "v-t-3-021",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "the poverty line",
+    "pos": "noun phrase",
+    "meaning": "The minimum level of income a person or family needs to pay for basic necessities.",
+    "ipa": "/ðə ˈpɑvɚti ˌlaɪn/",
+    "collocations": [
+      "live below the poverty line",
+      "fall below the poverty line",
+      "above the poverty line",
+      "lift people above the poverty line",
+      "just above the poverty line"
+    ],
+    "examples": [
+      "Around one in eight families in the city live below the poverty line.",
+      "Rising rent pushed many working households just below the poverty line."
+    ],
+    "cloze": "The tax credit lifted nearly two million children above ____ last year.",
+    "clozeAnswer": "the poverty line",
+    "register": "neutral",
+    "commonMistake": "Learners write 'under poverty line'. Keep the article and use 'below': 'below the poverty line'.",
+    "tags": [
+      "society",
+      "economy",
+      "inequality"
+    ],
+    "synonyms": [
+      "poverty threshold",
+      "breadline"
+    ]
+  },
+  {
+    "id": "v-t-3-022",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "tax revenue",
+    "pos": "noun + noun",
+    "meaning": "The money a government receives from taxes.",
+    "ipa": "/ˈtæks ˌrɛvənu/",
+    "collocations": [
+      "generate tax revenue",
+      "a loss of tax revenue",
+      "tax revenue from",
+      "boost tax revenue",
+      "rely on tax revenue"
+    ],
+    "examples": [
+      "Tourism generates millions of dollars in tax revenue for the island every year.",
+      "The city lost tax revenue when several large employers moved away."
+    ],
+    "cloze": "Legalizing the industry would bring in new ____ that could fund schools.",
+    "clozeAnswer": "tax revenue",
+    "register": "formal",
+    "commonMistake": "Learners write 'tax income' for governments. The usual term is 'tax revenue' (or 'tax revenues'). 'Revenue' is pronounced /ˈrɛvənu/.",
+    "tags": [
+      "society",
+      "economy",
+      "money"
+    ],
+    "synonyms": [
+      "tax receipts",
+      "public revenue"
+    ]
+  },
+  {
+    "id": "v-t-3-023",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "grassroots movement",
+    "pos": "noun + noun",
+    "meaning": "A campaign started and led by ordinary people in local communities, not by political leaders or large organizations.",
+    "ipa": "/ˈɡræsˌruts ˈmuvmənt/",
+    "collocations": [
+      "a grassroots movement for",
+      "build a grassroots movement",
+      "a growing grassroots movement",
+      "a grassroots movement against",
+      "start a grassroots movement"
+    ],
+    "examples": [
+      "What began as a few parents complaining grew into a grassroots movement for safer streets.",
+      "The campaign succeeded because it was a genuine grassroots movement, not a party project."
+    ],
+    "cloze": "A small ____ against the new highway collected fifty thousand signatures in a month.",
+    "clozeAnswer": "grassroots movement",
+    "register": "neutral",
+    "commonMistake": "Learners write 'grassroot movement' or 'grass-root movement'. The word is always 'grassroots', with an 's', even before a noun.",
+    "tags": [
+      "society",
+      "politics",
+      "community"
+    ],
+    "synonyms": [
+      "popular movement",
+      "community campaign",
+      "bottom-up campaign"
+    ]
+  },
+  {
+    "id": "v-t-3-024",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "civil society",
+    "pos": "adjective + noun",
+    "meaning": "All the groups outside government and business, such as charities, unions and community organizations, that work for public interests.",
+    "ipa": "/ˈsɪvəl səˈsaɪəti/",
+    "collocations": [
+      "civil society organizations",
+      "a strong civil society",
+      "civil society groups",
+      "the role of civil society",
+      "engage civil society"
+    ],
+    "examples": [
+      "A strong civil society can hold governments accountable between elections.",
+      "The new law makes it harder for civil society organizations to receive foreign funding."
+    ],
+    "cloze": "Leaders from business, government and ____ met to discuss the refugee crisis.",
+    "clozeAnswer": "civil society",
+    "register": "academic",
+    "commonMistake": "Learners think 'civil society' means 'polite society' or 'citizens in general'. It refers to organized non-government groups such as NGOs, charities and unions.",
+    "tags": [
+      "society",
+      "government",
+      "community"
+    ],
+    "synonyms": [
+      "the voluntary sector",
+      "the nonprofit sector"
+    ]
+  },
+  {
+    "id": "v-t-3-025",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "vested interests",
+    "pos": "adjective + noun (plural)",
+    "meaning": "Powerful groups that benefit from the current situation and therefore try to stop change.",
+    "ipa": "/ˈvɛstɪd ˈɪntrəsts/",
+    "collocations": [
+      "powerful vested interests",
+      "challenge vested interests",
+      "protect vested interests",
+      "vested interests in",
+      "resistance from vested interests"
+    ],
+    "examples": [
+      "Reforming the energy market is hard because of powerful vested interests.",
+      "The report accused vested interests in the food industry of blocking a sugar tax."
+    ],
+    "cloze": "Any serious reform of the system will face fierce resistance from ____.",
+    "clozeAnswer": "vested interests",
+    "register": "formal",
+    "commonMistake": "Learners write 'invested interest'. The correct form is 'vested interest': 'She has a vested interest in the project's success.'",
+    "tags": [
+      "society",
+      "politics",
+      "power"
+    ],
+    "synonyms": [
+      "special interests",
+      "entrenched interests",
+      "lobbies"
+    ]
+  },
+  {
+    "id": "v-t-3-026",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "indigenous",
+    "pos": "adjective",
+    "meaning": "Belonging to the people, plants or culture that existed in a place first, before others arrived.",
+    "ipa": "/ɪnˈdɪdʒənəs/",
+    "collocations": [
+      "indigenous peoples",
+      "indigenous communities",
+      "indigenous languages",
+      "indigenous to",
+      "indigenous culture"
+    ],
+    "examples": [
+      "Many indigenous languages are at risk because children no longer learn them at home.",
+      "The museum returned the objects to the indigenous community they were taken from."
+    ],
+    "cloze": "This species of tree is ____ to the mountains of the north and grows nowhere else.",
+    "clozeAnswer": "indigenous",
+    "register": "formal",
+    "commonMistake": "Learners write 'indigenous of a place'. The preposition is 'to': 'indigenous to the region'. When you talk about the groups, write 'Indigenous peoples' (many style guides capitalize it).",
+    "tags": [
+      "culture",
+      "identity",
+      "society"
+    ],
+    "family": [
+      "indigenous (adjective)",
+      "indigenously (adverb)",
+      "indigeneity (noun)"
+    ],
+    "synonyms": [
+      "native",
+      "original",
+      "aboriginal"
+    ],
+    "opposites": [
+      "non-native",
+      "introduced",
+      "foreign"
+    ]
+  },
+  {
+    "id": "v-t-3-027",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sculpture",
+    "pos": "noun",
+    "meaning": "A work of art made by shaping stone, metal, wood or other materials, or the art of making such works.",
+    "ipa": "/ˈskʌlptʃɚ/",
+    "collocations": [
+      "a bronze sculpture",
+      "a public sculpture",
+      "a sculpture garden",
+      "modern sculpture",
+      "unveil a sculpture"
+    ],
+    "examples": [
+      "The city unveiled a huge steel sculpture in front of the new library.",
+      "She studied painting first but soon switched to sculpture."
+    ],
+    "cloze": "Children are allowed to climb on the giant ____ in the middle of the park.",
+    "clozeAnswer": "sculpture",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'sculpture' (the work), 'sculptor' (the artist) and 'sculpt' (the verb): 'The sculptor sculpted a sculpture.'",
+    "tags": [
+      "culture",
+      "arts"
+    ],
+    "family": [
+      "sculpt (verb)",
+      "sculptor (noun)",
+      "sculpture (noun)",
+      "sculptural (adjective)",
+      "sculpted (adjective)"
+    ],
+    "synonyms": [
+      "statue",
+      "carving",
+      "figure"
+    ]
+  },
+  {
+    "id": "v-t-3-028",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "patronage",
+    "pos": "noun (uncountable)",
+    "meaning": "Financial support that a rich person or organization gives to artists, writers or cultural institutions.",
+    "ipa": "/ˈpætrənɪdʒ/",
+    "collocations": [
+      "patronage of the arts",
+      "private patronage",
+      "royal patronage",
+      "under the patronage of",
+      "corporate patronage"
+    ],
+    "examples": [
+      "Renaissance painters depended on the patronage of wealthy families.",
+      "Without private patronage, many small theaters in the city would close."
+    ],
+    "cloze": "The orchestra survived the funding cuts thanks to the ____ of a local tech entrepreneur.",
+    "clozeAnswer": "patronage",
+    "register": "formal",
+    "commonMistake": "Learners mix up 'patronize' and 'patronizing'. To 'patronize' a business or artist is to support it; 'patronizing' means talking to someone as if they were less intelligent.",
+    "tags": [
+      "culture",
+      "arts",
+      "money"
+    ],
+    "family": [
+      "patron (noun)",
+      "patronage (noun)",
+      "patronize (verb)",
+      "patronizing (adjective)"
+    ],
+    "synonyms": [
+      "sponsorship",
+      "backing",
+      "funding"
+    ]
+  },
+  {
+    "id": "v-t-3-029",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "curator",
+    "pos": "noun",
+    "meaning": "A person who is responsible for choosing, caring for and presenting the objects in a museum or gallery.",
+    "ipa": "/ˈkjʊreɪtɚ/",
+    "collocations": [
+      "museum curator",
+      "chief curator",
+      "guest curator",
+      "curator of",
+      "work as a curator"
+    ],
+    "examples": [
+      "The curator chose the paintings to show how the city changed over a century.",
+      "She works as a curator of contemporary photography at a small gallery."
+    ],
+    "cloze": "The exhibition's ____ spent two years tracking down letters written by the artist.",
+    "clozeAnswer": "curator",
+    "register": "neutral",
+    "commonMistake": "Learners use 'curator' for any museum worker or tour guide. A curator selects and manages a collection; a guide shows visitors around.",
+    "tags": [
+      "culture",
+      "arts",
+      "work"
+    ],
+    "family": [
+      "curate (verb)",
+      "curator (noun)",
+      "curation (noun)",
+      "curatorial (adjective)"
+    ],
+    "synonyms": [
+      "collections manager",
+      "exhibition organizer"
+    ]
+  },
+  {
+    "id": "v-t-3-030",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "masterpiece",
+    "pos": "noun",
+    "meaning": "A work of art, writing or music that is of the highest quality or is the best work of its creator.",
+    "ipa": "/ˈmæstɚˌpis/",
+    "collocations": [
+      "a true masterpiece",
+      "a literary masterpiece",
+      "an architectural masterpiece",
+      "a masterpiece of",
+      "widely regarded as a masterpiece"
+    ],
+    "examples": [
+      "The novel was rejected by five publishers but is now widely regarded as a masterpiece.",
+      "The old train station is an architectural masterpiece that the city decided to restore."
+    ],
+    "cloze": "Critics called the film a ____ of quiet storytelling.",
+    "clozeAnswer": "masterpiece",
+    "register": "neutral",
+    "commonMistake": "Learners write 'master piece' as two words. It is one word: 'masterpiece'. Do not overuse it for things that are only good.",
+    "tags": [
+      "culture",
+      "arts"
+    ],
+    "family": [
+      "master (noun)",
+      "master (verb)",
+      "masterful (adjective)",
+      "masterly (adjective)",
+      "masterpiece (noun)"
+    ],
+    "synonyms": [
+      "masterwork",
+      "classic",
+      "gem"
+    ]
+  },
+  {
+    "id": "v-t-3-031",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "multiculturalism",
+    "pos": "noun (uncountable)",
+    "meaning": "The idea or policy that people of different cultures can live together in one society while keeping their own traditions.",
+    "ipa": "/ˌmʌltiˈkʌltʃərəˌlɪzəm/",
+    "collocations": [
+      "a policy of multiculturalism",
+      "embrace multiculturalism",
+      "the success of multiculturalism",
+      "a debate about multiculturalism",
+      "a commitment to multiculturalism"
+    ],
+    "examples": [
+      "Canada adopted multiculturalism as an official policy in the 1970s.",
+      "Supporters of multiculturalism argue that diversity makes cities more creative."
+    ],
+    "cloze": "The essay asks whether ____ strengthens or weakens a shared national identity.",
+    "clozeAnswer": "multiculturalism",
+    "register": "academic",
+    "commonMistake": "Learners write 'a multiculturalism city'. 'Multiculturalism' is the idea; for a place or group use the adjective: 'a multicultural city'.",
+    "tags": [
+      "culture",
+      "society",
+      "identity"
+    ],
+    "family": [
+      "culture (noun)",
+      "cultural (adjective)",
+      "multicultural (adjective)",
+      "multiculturalism (noun)",
+      "multiculturalist (noun)"
+    ],
+    "synonyms": [
+      "cultural pluralism",
+      "diversity"
+    ]
+  },
+  {
+    "id": "v-t-3-032",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "assimilation",
+    "pos": "noun (uncountable)",
+    "meaning": "The process by which people from another culture become part of a new society and adopt its customs and language.",
+    "ipa": "/əˌsɪməˈleɪʃən/",
+    "collocations": [
+      "cultural assimilation",
+      "assimilation into",
+      "forced assimilation",
+      "pressure for assimilation",
+      "successful assimilation"
+    ],
+    "examples": [
+      "Earlier policies of forced assimilation made many children lose their family language.",
+      "Learning the local language is often the first step toward assimilation into a new country."
+    ],
+    "cloze": "Some immigrants resist full ____ because they want to keep their own traditions.",
+    "clozeAnswer": "assimilation",
+    "register": "academic",
+    "commonMistake": "Learners write 'assimilate to a culture'. Use 'into': 'assimilate into a society', 'assimilation into the community'.",
+    "tags": [
+      "culture",
+      "society",
+      "identity"
+    ],
+    "family": [
+      "assimilate (verb)",
+      "assimilation (noun)",
+      "assimilated (adjective)"
+    ],
+    "synonyms": [
+      "integration",
+      "absorption",
+      "adaptation"
+    ],
+    "opposites": [
+      "segregation",
+      "separation"
+    ]
+  },
+  {
+    "id": "v-t-3-033",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "folklore",
+    "pos": "noun (uncountable)",
+    "meaning": "The traditional stories, beliefs and customs of a community, passed from one generation to the next.",
+    "ipa": "/ˈfoʊkˌlɔr/",
+    "collocations": [
+      "local folklore",
+      "rich folklore",
+      "according to folklore",
+      "steeped in folklore",
+      "part of folklore"
+    ],
+    "examples": [
+      "The festival brings local folklore to life with music, masks and storytelling.",
+      "According to folklore, the lake was formed by the tears of a giant."
+    ],
+    "cloze": "The village is steeped in ____, and every old building has a ghost story.",
+    "clozeAnswer": "folklore",
+    "register": "neutral",
+    "commonMistake": "Learners write 'folklores' or 'a folklore'. It is uncountable: 'rich folklore', 'a piece of folklore'. The 'l' in 'folk' is silent.",
+    "tags": [
+      "culture",
+      "tradition"
+    ],
+    "family": [
+      "folk (noun)",
+      "folk (adjective)",
+      "folklore (noun)",
+      "folkloric (adjective)",
+      "folklorist (noun)"
+    ],
+    "synonyms": [
+      "legends",
+      "myths",
+      "oral tradition"
+    ]
+  },
+  {
+    "id": "v-t-3-034",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "artisan",
+    "pos": "noun",
+    "meaning": "A skilled worker who makes things by hand, often using traditional methods.",
+    "ipa": "/ˈɑrtəzən/",
+    "collocations": [
+      "local artisans",
+      "skilled artisans",
+      "traditional artisans",
+      "artisan products",
+      "artisan workshops"
+    ],
+    "examples": [
+      "The market sells pottery and textiles made by local artisans.",
+      "Online stores have helped small artisans reach buyers in other countries."
+    ],
+    "cloze": "Every chair in the hotel lobby was made by an ____ using wood from local forests.",
+    "clozeAnswer": "artisan",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'artisan' with 'artist'. An artisan makes useful objects by hand (pottery, furniture, bread); an artist creates works of art.",
+    "tags": [
+      "culture",
+      "tradition",
+      "work"
+    ],
+    "family": [
+      "art (noun)",
+      "artisan (noun)",
+      "artisanal (adjective)"
+    ],
+    "synonyms": [
+      "craftsperson",
+      "craftsman",
+      "maker"
+    ]
+  },
+  {
+    "id": "v-t-3-035",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "craftsmanship",
+    "pos": "noun (uncountable)",
+    "meaning": "The skill and care used to make something well by hand, or the quality that results from it.",
+    "ipa": "/ˈkræftsmənˌʃɪp/",
+    "collocations": [
+      "fine craftsmanship",
+      "the quality of craftsmanship",
+      "traditional craftsmanship",
+      "skilled craftsmanship",
+      "a fine example of craftsmanship"
+    ],
+    "examples": [
+      "The old wooden doors are a fine example of traditional craftsmanship.",
+      "Customers pay more for the watches because of their craftsmanship, not their brand."
+    ],
+    "cloze": "Mass production is cheaper, but it cannot match the ____ of a handmade guitar.",
+    "clozeAnswer": "craftsmanship",
+    "register": "neutral",
+    "commonMistake": "Learners write 'craftmanship' and miss the 's'. The word is 'craftsmanship', from 'craftsman'.",
+    "tags": [
+      "culture",
+      "tradition",
+      "quality"
+    ],
+    "family": [
+      "craft (noun)",
+      "craft (verb)",
+      "craftsman (noun)",
+      "craftsperson (noun)",
+      "craftsmanship (noun)"
+    ],
+    "synonyms": [
+      "workmanship",
+      "artistry",
+      "skill"
+    ]
+  },
+  {
+    "id": "v-t-3-036",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "eclectic",
+    "pos": "adjective",
+    "meaning": "Made up of a wide and interesting mix of styles, ideas or sources rather than following one.",
+    "ipa": "/ɪˈklɛktɪk/",
+    "collocations": [
+      "an eclectic mix of",
+      "an eclectic collection",
+      "eclectic taste",
+      "an eclectic range of",
+      "highly eclectic"
+    ],
+    "examples": [
+      "The festival offers an eclectic mix of jazz, folk and electronic music.",
+      "Her eclectic taste in books ranges from philosophy to graphic novels."
+    ],
+    "cloze": "The neighborhood's architecture is wonderfully ____, with Art Deco hotels next to glass towers.",
+    "clozeAnswer": "eclectic",
+    "register": "formal",
+    "commonMistake": "Learners use 'eclectic' to mean 'strange' or 'unusual'. It means varied and drawn from many different sources: 'an eclectic mix of styles', 'eclectic taste in music'.",
+    "tags": [
+      "culture",
+      "arts",
+      "description"
+    ],
+    "family": [
+      "eclectic (adjective)",
+      "eclectically (adverb)",
+      "eclecticism (noun)"
+    ],
+    "synonyms": [
+      "diverse",
+      "varied",
+      "wide-ranging"
+    ],
+    "opposites": [
+      "uniform",
+      "narrow",
+      "homogeneous"
+    ]
+  },
+  {
+    "id": "v-t-3-037",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "subculture",
+    "pos": "noun",
+    "meaning": "A smaller group within a society whose members share interests, styles or values that are different from the majority.",
+    "ipa": "/ˈsʌbˌkʌltʃɚ/",
+    "collocations": [
+      "youth subculture",
+      "a distinct subculture",
+      "an online subculture",
+      "part of a subculture",
+      "the skateboarding subculture"
+    ],
+    "examples": [
+      "Hip-hop started as a youth subculture in New York before it became global.",
+      "Online gaming has created a subculture with its own language and humor."
+    ],
+    "cloze": "The fashion brand borrowed its look from a small punk ____ in the 1980s.",
+    "clozeAnswer": "subculture",
+    "register": "academic",
+    "commonMistake": "Learners write 'sub-culture'. The standard spelling is one word: 'subculture'.",
+    "tags": [
+      "culture",
+      "society",
+      "identity"
+    ],
+    "family": [
+      "culture (noun)",
+      "subculture (noun)",
+      "subcultural (adjective)",
+      "counterculture (noun)"
+    ],
+    "synonyms": [
+      "scene",
+      "niche community"
+    ],
+    "opposites": [
+      "mainstream culture"
+    ]
+  },
+  {
+    "id": "v-t-3-038",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "avant-garde",
+    "pos": "adjective, noun",
+    "meaning": "Very new and experimental in style, especially in art, music or fashion; also the artists who create such work.",
+    "ipa": "/ˌɑvɑntˈɡɑrd/",
+    "collocations": [
+      "avant-garde art",
+      "the avant-garde",
+      "avant-garde artists",
+      "an avant-garde movement",
+      "avant-garde fashion"
+    ],
+    "examples": [
+      "The gallery is known for avant-garde installations that confuse some visitors.",
+      "Ideas that the avant-garde introduced fifty years ago now appear in mainstream advertising."
+    ],
+    "cloze": "Her early films were too ____ for most audiences, but critics now study them closely.",
+    "clozeAnswer": "avant-garde",
+    "register": "formal",
+    "commonMistake": "Learners write 'avant guard' or 'avangarde'. Keep the French spelling with a hyphen: 'avant-garde'.",
+    "tags": [
+      "culture",
+      "arts"
+    ],
+    "family": [
+      "avant-garde (adjective)",
+      "avant-garde (noun)",
+      "avant-gardism (noun)"
+    ],
+    "synonyms": [
+      "experimental",
+      "innovative",
+      "cutting-edge"
+    ],
+    "opposites": [
+      "conventional",
+      "traditional"
+    ]
+  },
+  {
+    "id": "v-t-3-039",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "preservation",
+    "pos": "noun (uncountable)",
+    "meaning": "The act of keeping something, such as a building, tradition or language, safe from damage or loss.",
+    "ipa": "/ˌprɛzɚˈveɪʃən/",
+    "collocations": [
+      "the preservation of",
+      "historic preservation",
+      "preservation efforts",
+      "in a good state of preservation",
+      "a preservation society"
+    ],
+    "examples": [
+      "The city spends part of its tourism tax on the preservation of historic buildings.",
+      "Recording elderly speakers is vital for the preservation of endangered languages."
+    ],
+    "cloze": "Local volunteers lead ____ efforts to keep the old mill from collapsing.",
+    "clozeAnswer": "preservation",
+    "register": "formal",
+    "commonMistake": "Learners write 'preservation for old buildings'. Use 'of': 'the preservation of old buildings'.",
+    "tags": [
+      "culture",
+      "tradition",
+      "heritage"
+    ],
+    "family": [
+      "preserve (verb)",
+      "preservation (noun)",
+      "preservative (noun)",
+      "preserved (adjective)",
+      "preservationist (noun)"
+    ],
+    "synonyms": [
+      "protection",
+      "conservation",
+      "safeguarding"
+    ],
+    "opposites": [
+      "destruction",
+      "neglect"
+    ]
+  },
+  {
+    "id": "v-t-3-040",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "iconic",
+    "pos": "adjective",
+    "meaning": "Very well known and seen as a symbol of a particular place, time or idea.",
+    "ipa": "/aɪˈkɑnɪk/",
+    "collocations": [
+      "an iconic building",
+      "an iconic image",
+      "iconic status",
+      "an iconic brand",
+      "achieve iconic status"
+    ],
+    "examples": [
+      "The bridge has become the most iconic image of the city.",
+      "The sneaker achieved iconic status after it appeared in a famous film."
+    ],
+    "cloze": "Tourists line up for hours to take a photo in front of the tower, the city's most ____ landmark.",
+    "clozeAnswer": "iconic",
+    "register": "neutral",
+    "commonMistake": "Learners use 'iconic' for anything good or popular. Keep it for things that are widely recognized as symbols: 'an iconic building', not 'an iconic lunch'.",
+    "tags": [
+      "culture",
+      "arts",
+      "media"
+    ],
+    "family": [
+      "icon (noun)",
+      "iconic (adjective)",
+      "iconography (noun)"
+    ],
+    "synonyms": [
+      "emblematic",
+      "legendary",
+      "symbolic"
+    ],
+    "opposites": [
+      "obscure",
+      "forgettable"
+    ]
+  },
+  {
+    "id": "v-t-3-041",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "performing arts",
+    "pos": "adjective + noun (plural)",
+    "meaning": "Forms of art that people perform in front of an audience, such as theater, dance and music.",
+    "ipa": "/pɚˈfɔrmɪŋ ˈɑrts/",
+    "collocations": [
+      "the performing arts",
+      "a performing arts center",
+      "funding for the performing arts",
+      "careers in the performing arts",
+      "a performing arts school"
+    ],
+    "examples": [
+      "The city opened a new performing arts center with a concert hall and two theaters.",
+      "Careers in the performing arts are exciting but rarely pay well at the start."
+    ],
+    "cloze": "Schools that cut music and drama classes leave students with little exposure to the ____.",
+    "clozeAnswer": "performing arts",
+    "register": "neutral",
+    "commonMistake": "Learners write 'performance arts'. The general term is 'the performing arts'. 'Performance art' is one specific type of live, experimental art.",
+    "tags": [
+      "culture",
+      "arts",
+      "education"
+    ],
+    "synonyms": [
+      "live arts",
+      "stage arts"
+    ],
+    "opposites": [
+      "visual arts"
+    ]
+  },
+  {
+    "id": "v-t-3-042",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "popular culture",
+    "pos": "adjective + noun",
+    "meaning": "The music, films, TV shows, fashion and online trends that most ordinary people enjoy at a particular time.",
+    "ipa": "/ˈpɑpjəlɚ ˈkʌltʃɚ/",
+    "collocations": [
+      "in popular culture",
+      "American popular culture",
+      "an icon of popular culture",
+      "references to popular culture",
+      "the influence of popular culture"
+    ],
+    "examples": [
+      "Streaming services have changed how quickly ideas spread through popular culture.",
+      "The novel is full of references to popular culture from the 1990s."
+    ],
+    "cloze": "Video games, once seen as a hobby for teenagers, are now a central part of ____.",
+    "clozeAnswer": "popular culture",
+    "register": "academic",
+    "commonMistake": "Learners write 'the popular culture'. Usually no article: 'in popular culture'. 'Pop culture' is the informal short form.",
+    "tags": [
+      "culture",
+      "media",
+      "society"
+    ],
+    "synonyms": [
+      "pop culture",
+      "mass culture"
+    ],
+    "opposites": [
+      "high culture"
+    ]
+  },
+  {
+    "id": "v-t-3-043",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "cultural exchange",
+    "pos": "adjective + noun",
+    "meaning": "The sharing of ideas, art, language and traditions between people from different countries or cultures.",
+    "ipa": "/ˈkʌltʃərəl ɪksˈtʃeɪndʒ/",
+    "collocations": [
+      "a cultural exchange program",
+      "promote cultural exchange",
+      "cultural exchange between",
+      "foster cultural exchange",
+      "a platform for cultural exchange"
+    ],
+    "examples": [
+      "The university runs a cultural exchange program with partner schools in Asia.",
+      "International film festivals encourage cultural exchange between filmmakers."
+    ],
+    "cloze": "Hosting a foreign student for a year was the best ____ our family ever had.",
+    "clozeAnswer": "cultural exchange",
+    "register": "neutral",
+    "commonMistake": "Learners write 'culture exchange'. Use the adjective: 'cultural exchange'.",
+    "tags": [
+      "culture",
+      "education",
+      "travel"
+    ],
+    "synonyms": [
+      "intercultural exchange",
+      "cross-cultural contact"
+    ]
+  },
+  {
+    "id": "v-t-3-044",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "creative industries",
+    "pos": "adjective + noun (plural)",
+    "meaning": "The parts of the economy based on creative work, such as film, design, music, publishing, advertising and games.",
+    "ipa": "/kriˈeɪtɪv ˈɪndəstriz/",
+    "collocations": [
+      "work in the creative industries",
+      "the growth of the creative industries",
+      "jobs in the creative industries",
+      "invest in the creative industries",
+      "support the creative industries"
+    ],
+    "examples": [
+      "The creative industries now employ more people in the city than manufacturing.",
+      "Many graduates in the creative industries work freelance for international clients."
+    ],
+    "cloze": "The government hopes tax breaks will attract film studios and grow the ____.",
+    "clozeAnswer": "creative industries",
+    "register": "formal",
+    "commonMistake": "Learners write 'creative industry' in the singular for the whole sector. The fixed term is plural: 'the creative industries'.",
+    "tags": [
+      "culture",
+      "economy",
+      "work"
+    ],
+    "synonyms": [
+      "the creative sector",
+      "the creative economy"
+    ]
+  },
+  {
+    "id": "v-t-3-045",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "intangible cultural heritage",
+    "pos": "adjective + adjective + noun",
+    "meaning": "Traditions that cannot be touched, such as music, festivals, craft skills and oral stories, which a community passes down.",
+    "ipa": "/ɪnˈtændʒəbəl ˈkʌltʃərəl ˈhɛrətɪdʒ/",
+    "collocations": [
+      "protect intangible cultural heritage",
+      "a form of intangible cultural heritage",
+      "safeguard intangible cultural heritage",
+      "recognized as intangible cultural heritage",
+      "elements of intangible cultural heritage"
+    ],
+    "examples": [
+      "Traditional bread-making in the region has been recognized as intangible cultural heritage.",
+      "Governments often fund buildings but forget to safeguard intangible cultural heritage."
+    ],
+    "cloze": "Folk songs, dances and cooking methods are all examples of ____.",
+    "clozeAnswer": "intangible cultural heritage",
+    "register": "academic",
+    "commonMistake": "Learners write 'untouchable heritage' or use the term for old buildings. 'Intangible' means it cannot be touched: skills, rituals and stories, not monuments.",
+    "tags": [
+      "culture",
+      "heritage",
+      "tradition"
+    ],
+    "synonyms": [
+      "living heritage",
+      "living traditions"
+    ],
+    "opposites": [
+      "tangible heritage",
+      "built heritage"
+    ]
+  },
+  {
+    "id": "v-t-3-046",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "cultural norms",
+    "pos": "adjective + noun (plural)",
+    "meaning": "The unwritten rules of behavior that most people in a particular culture accept and follow.",
+    "ipa": "/ˈkʌltʃərəl ˈnɔrmz/",
+    "collocations": [
+      "challenge cultural norms",
+      "conform to cultural norms",
+      "shifting cultural norms",
+      "cultural norms around",
+      "deeply rooted cultural norms"
+    ],
+    "examples": [
+      "Cultural norms around eye contact can confuse people in international meetings.",
+      "Shifting cultural norms mean more fathers now take long parental leave."
+    ],
+    "cloze": "Before calling a client in Japan, he read about local ____ for business meetings.",
+    "clozeAnswer": "cultural norms",
+    "register": "academic",
+    "commonMistake": "Learners write 'culture norms' or 'cultural norm' for the general idea. Use the plural with the adjective: 'cultural norms'.",
+    "tags": [
+      "culture",
+      "society",
+      "communication"
+    ],
+    "synonyms": [
+      "social norms",
+      "conventions",
+      "customs"
+    ]
+  },
+  {
+    "id": "v-t-3-047",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "fine art",
+    "pos": "adjective + noun",
+    "meaning": "Art such as painting, drawing and sculpture that is made mainly to be beautiful or meaningful rather than useful.",
+    "ipa": "/ˈfaɪn ˈɑrt/",
+    "collocations": [
+      "a degree in fine art",
+      "fine art photography",
+      "the fine arts",
+      "a fine art collection",
+      "study fine art"
+    ],
+    "examples": [
+      "She studied fine art before moving into user interface design.",
+      "The auction house deals mainly in fine art and rare books."
+    ],
+    "cloze": "He has a master's degree in ____ but now designs logos for tech startups.",
+    "clozeAnswer": "fine art",
+    "register": "neutral",
+    "commonMistake": "Learners think 'fine art' means 'good art'. It is a category (painting, sculpture) as opposed to applied art or design. In American degree names it is often plural: 'Bachelor of Fine Arts'.",
+    "tags": [
+      "culture",
+      "arts",
+      "education"
+    ],
+    "synonyms": [
+      "the fine arts",
+      "visual art"
+    ],
+    "opposites": [
+      "applied art",
+      "commercial art"
+    ]
+  },
+  {
+    "id": "v-t-3-048",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "cultural capital",
+    "pos": "adjective + noun",
+    "meaning": "The knowledge, tastes, manners and education that help a person move up in society.",
+    "ipa": "/ˈkʌltʃərəl ˈkæpɪtəl/",
+    "collocations": [
+      "accumulate cultural capital",
+      "a lack of cultural capital",
+      "cultural capital and social class",
+      "pass on cultural capital",
+      "gain cultural capital"
+    ],
+    "examples": [
+      "Children who visit museums with their parents often gain cultural capital that helps them at school.",
+      "Some sociologists argue that unpaid internships reward cultural capital more than talent."
+    ],
+    "cloze": "Students from poorer families may have the talent but lack the ____ that elite universities quietly expect.",
+    "clozeAnswer": "cultural capital",
+    "register": "academic",
+    "commonMistake": "Learners confuse it with 'the capital of culture' (a city). 'Cultural capital' is a sociology term for the knowledge and habits that give social advantage.",
+    "tags": [
+      "culture",
+      "society",
+      "education"
+    ],
+    "synonyms": [
+      "social advantage",
+      "cultural knowledge"
+    ]
+  },
+  {
+    "id": "v-t-3-049",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "artistic merit",
+    "pos": "adjective + noun",
+    "meaning": "The value or quality of a work as art, judged by its skill, originality and meaning.",
+    "ipa": "/ɑrˈtɪstɪk ˈmɛrɪt/",
+    "collocations": [
+      "a work of artistic merit",
+      "judge artistic merit",
+      "little artistic merit",
+      "considerable artistic merit",
+      "on artistic merit"
+    ],
+    "examples": [
+      "The committee funds projects on artistic merit, not on expected ticket sales.",
+      "Critics argued that the controversial sculpture had little artistic merit."
+    ],
+    "cloze": "Whether street graffiti has any ____ is a common question in IELTS speaking tests.",
+    "clozeAnswer": "artistic merit",
+    "register": "formal",
+    "commonMistake": "Learners write 'artistical merit' or 'art merit'. The adjective is 'artistic': 'artistic merit', 'artistic value'.",
+    "tags": [
+      "culture",
+      "arts",
+      "argument"
+    ],
+    "synonyms": [
+      "artistic value",
+      "artistic quality",
+      "aesthetic value"
+    ]
+  },
+  {
+    "id": "v-t-3-050",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "artistic expression",
+    "pos": "adjective + noun",
+    "meaning": "The way people communicate ideas and feelings through art, such as painting, music, dance or writing.",
+    "ipa": "/ɑrˈtɪstɪk ɪkˈsprɛʃən/",
+    "collocations": [
+      "a form of artistic expression",
+      "freedom of artistic expression",
+      "an outlet for artistic expression",
+      "limit artistic expression",
+      "encourage artistic expression"
+    ],
+    "examples": [
+      "Many teenagers find an outlet for artistic expression in short online videos.",
+      "The court ruled that the mural was protected as a form of artistic expression."
+    ],
+    "cloze": "Strict rules about what can be shown in public galleries limit freedom of ____.",
+    "clozeAnswer": "artistic expression",
+    "register": "formal",
+    "commonMistake": "Learners write 'art expression' or 'artist expression'. Use the adjective: 'artistic expression'.",
+    "tags": [
+      "culture",
+      "arts",
+      "society"
+    ],
+    "synonyms": [
+      "creative expression",
+      "self-expression"
+    ]
+  },
+  {
+    "id": "v-t-3-051",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "urbanization",
+    "pos": "noun (uncountable)",
+    "meaning": "The process by which more and more people move from the countryside to live in towns and cities.",
+    "ipa": "/ˌɝbənəˈzeɪʃən/",
+    "collocations": [
+      "rapid urbanization",
+      "the process of urbanization",
+      "levels of urbanization",
+      "the effects of urbanization",
+      "driven by urbanization"
+    ],
+    "examples": [
+      "Rapid urbanization has left many cities without enough affordable homes.",
+      "The chart shows that levels of urbanization rose fastest in Africa and Asia."
+    ],
+    "cloze": "As young people leave farming villages for factory jobs, ____ is changing the whole country.",
+    "clozeAnswer": "urbanization",
+    "register": "academic",
+    "commonMistake": "Learners write 'urbanisation' (British) or 'urbanism'. In American English write 'urbanization'. 'Urbanism' means the study or style of city life and design.",
+    "tags": [
+      "travel",
+      "cities",
+      "trends"
+    ],
+    "family": [
+      "urban (adjective)",
+      "urbanize (verb)",
+      "urbanized (adjective)",
+      "urbanization (noun)"
+    ],
+    "synonyms": [
+      "city growth",
+      "urban growth"
+    ],
+    "opposites": [
+      "counterurbanization",
+      "deurbanization"
+    ]
+  },
+  {
+    "id": "v-t-3-052",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "gentrification",
+    "pos": "noun (uncountable)",
+    "meaning": "The process by which wealthier people move into a poorer area, improving it but pushing up prices so that original residents often have to leave.",
+    "ipa": "/ˌdʒɛntrəfəˈkeɪʃən/",
+    "collocations": [
+      "the gentrification of",
+      "rapid gentrification",
+      "resist gentrification",
+      "driven by gentrification",
+      "a wave of gentrification"
+    ],
+    "examples": [
+      "The gentrification of the old port area brought new cafes but doubled the rents.",
+      "Local artists who made the neighborhood popular were the first to be priced out by gentrification."
+    ],
+    "cloze": "Community groups are campaigning for rent controls to slow the ____ of their district.",
+    "clozeAnswer": "gentrification",
+    "register": "academic",
+    "commonMistake": "Learners use 'gentrification' to mean simply 'improvement'. It always includes the idea that poorer residents are pushed out by rising costs.",
+    "tags": [
+      "travel",
+      "cities",
+      "inequality"
+    ],
+    "family": [
+      "gentrify (verb)",
+      "gentrified (adjective)",
+      "gentrification (noun)",
+      "gentrifier (noun)"
+    ]
+  },
+  {
+    "id": "v-t-3-053",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "itinerary",
+    "pos": "noun",
+    "meaning": "A detailed plan of a journey, showing the places you will visit and when.",
+    "ipa": "/aɪˈtɪnəˌrɛri/",
+    "collocations": [
+      "a detailed itinerary",
+      "plan an itinerary",
+      "a packed itinerary",
+      "on the itinerary",
+      "a tight itinerary"
+    ],
+    "examples": [
+      "The travel agent sent us a detailed itinerary with flight times and hotel addresses.",
+      "Our itinerary was so packed that we never had a free afternoon."
+    ],
+    "cloze": "A visit to the old market is always on the ____ when clients come to the city.",
+    "clozeAnswer": "itinerary",
+    "register": "neutral",
+    "commonMistake": "Learners spell and say it 'itenary'. Keep the full form: i-tin-er-ar-y, /aɪˈtɪnəˌrɛri/.",
+    "tags": [
+      "travel",
+      "tourism",
+      "planning"
+    ],
+    "family": [
+      "itinerary (noun)",
+      "itinerant (adjective)"
+    ],
+    "synonyms": [
+      "travel plan",
+      "schedule",
+      "route"
+    ]
+  },
+  {
+    "id": "v-t-3-054",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "ecotourism",
+    "pos": "noun (uncountable)",
+    "meaning": "Travel to natural areas that tries to protect the environment and benefit local people.",
+    "ipa": "/ˈikoʊˌtʊrɪzəm/",
+    "collocations": [
+      "promote ecotourism",
+      "the ecotourism industry",
+      "a boom in ecotourism",
+      "responsible ecotourism",
+      "an ecotourism project"
+    ],
+    "examples": [
+      "Ecotourism gives villagers a reason to protect the forest instead of cutting it down.",
+      "Critics say some hotels use the word 'ecotourism' only as a marketing label."
+    ],
+    "cloze": "The island now earns more from ____ than from fishing, thanks to its coral reefs.",
+    "clozeAnswer": "ecotourism",
+    "register": "neutral",
+    "commonMistake": "Learners write 'eco tourism' as two words or use it for any trip to the countryside. It is one word, and it means travel that protects nature and supports local people.",
+    "tags": [
+      "travel",
+      "tourism",
+      "environment"
+    ],
+    "family": [
+      "tourism (noun)",
+      "tourist (noun)",
+      "ecotourism (noun)",
+      "ecotourist (noun)"
+    ],
+    "synonyms": [
+      "sustainable tourism",
+      "green tourism",
+      "responsible travel"
+    ],
+    "opposites": [
+      "mass tourism"
+    ]
+  },
+  {
+    "id": "v-t-3-055",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "overtourism",
+    "pos": "noun (uncountable)",
+    "meaning": "A situation in which a place receives so many tourists that life gets worse for local people and the environment is damaged.",
+    "ipa": "/ˌoʊvɚˈtʊrɪzəm/",
+    "collocations": [
+      "tackle overtourism",
+      "the problem of overtourism",
+      "suffer from overtourism",
+      "the effects of overtourism",
+      "combat overtourism"
+    ],
+    "examples": [
+      "Several European cities have introduced visitor taxes to tackle overtourism.",
+      "Residents say overtourism has turned their quiet streets into crowded shopping areas."
+    ],
+    "cloze": "Limiting cruise ships in the harbor was the city's first serious step against ____.",
+    "clozeAnswer": "overtourism",
+    "register": "academic",
+    "commonMistake": "Learners write 'too much tourists'. Use 'too many tourists' for the number, or the noun 'overtourism' for the problem.",
+    "tags": [
+      "travel",
+      "tourism",
+      "problems"
+    ],
+    "family": [
+      "tour (noun)",
+      "tourist (noun)",
+      "tourism (noun)",
+      "overtourism (noun)",
+      "touristy (adjective)"
+    ],
+    "synonyms": [
+      "tourist overcrowding",
+      "excessive tourism"
+    ],
+    "opposites": [
+      "sustainable tourism"
+    ]
+  },
+  {
+    "id": "v-t-3-056",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "metropolis",
+    "pos": "noun",
+    "meaning": "A very large and busy city, often the most important city in a country or region.",
+    "ipa": "/məˈtrɑpəlɪs/",
+    "collocations": [
+      "a bustling metropolis",
+      "a sprawling metropolis",
+      "a major metropolis",
+      "a global metropolis",
+      "a modern metropolis"
+    ],
+    "examples": [
+      "In forty years, the fishing town grew into a sprawling metropolis of ten million people.",
+      "Living in a bustling metropolis offers great jobs but little quiet."
+    ],
+    "cloze": "The startup moved its office from a small town to the nearest ____ to attract talent.",
+    "clozeAnswer": "metropolis",
+    "register": "formal",
+    "commonMistake": "Learners write the plural as 'metropoli'. The plural is 'metropolises'. The adjective is 'metropolitan', as in 'the metropolitan area'.",
+    "tags": [
+      "travel",
+      "cities"
+    ],
+    "family": [
+      "metropolis (noun)",
+      "metropolitan (adjective)",
+      "metro (noun)"
+    ],
+    "synonyms": [
+      "megacity",
+      "major city",
+      "urban center"
+    ],
+    "opposites": [
+      "village",
+      "small town"
+    ]
+  },
+  {
+    "id": "v-t-3-057",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "suburban",
+    "pos": "adjective",
+    "meaning": "Related to the areas where people live on the edge of a city, usually with houses, yards and less traffic.",
+    "ipa": "/səˈbɝbən/",
+    "collocations": [
+      "suburban areas",
+      "suburban life",
+      "suburban neighborhoods",
+      "suburban homes",
+      "suburban sprawl"
+    ],
+    "examples": [
+      "Many families move to suburban neighborhoods for bigger homes and better schools.",
+      "Without a car, suburban life can feel isolating."
+    ],
+    "cloze": "Remote work has made ____ towns more attractive to young professionals.",
+    "clozeAnswer": "suburban",
+    "register": "neutral",
+    "commonMistake": "Learners write 'suburb areas' or 'live in suburb'. Use the adjective 'suburban' before a noun, and 'the suburbs' for the place: 'They live in the suburbs.'",
+    "tags": [
+      "travel",
+      "cities",
+      "housing"
+    ],
+    "family": [
+      "suburb (noun)",
+      "suburban (adjective)",
+      "suburbia (noun)",
+      "suburbanite (noun)"
+    ],
+    "synonyms": [
+      "residential",
+      "outlying"
+    ],
+    "opposites": [
+      "urban",
+      "rural",
+      "downtown"
+    ]
+  },
+  {
+    "id": "v-t-3-058",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "amenity",
+    "pos": "noun (usually plural)",
+    "meaning": "A useful service or facility, such as a park, shop, gym or public transportation, that makes a place pleasant to live in or stay at.",
+    "ipa": "/əˈmɛnəti/",
+    "collocations": [
+      "local amenities",
+      "basic amenities",
+      "modern amenities",
+      "public amenities",
+      "close to amenities"
+    ],
+    "examples": [
+      "The apartment is small, but it is close to all the local amenities.",
+      "Some rural villages still lack basic amenities such as a pharmacy or a bank."
+    ],
+    "cloze": "The hotel's ____ include a rooftop pool, a fitness center and free coworking space.",
+    "clozeAnswer": "amenities",
+    "register": "formal",
+    "commonMistake": "Learners use 'amenity' in the singular for a general idea. It is usually plural: 'local amenities', 'the amenities of the hotel'.",
+    "tags": [
+      "travel",
+      "cities",
+      "housing"
+    ],
+    "family": [
+      "amenity (noun)",
+      "amenities (plural noun)"
+    ],
+    "synonyms": [
+      "facilities",
+      "services",
+      "conveniences"
+    ]
+  },
+  {
+    "id": "v-t-3-059",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "cosmopolitan",
+    "pos": "adjective",
+    "meaning": "Full of people, ideas and influences from many different countries and cultures.",
+    "ipa": "/ˌkɑzməˈpɑlətən/",
+    "collocations": [
+      "a cosmopolitan city",
+      "a cosmopolitan atmosphere",
+      "a cosmopolitan outlook",
+      "truly cosmopolitan",
+      "a cosmopolitan population"
+    ],
+    "examples": [
+      "The city's cosmopolitan atmosphere attracts tech workers from all over the world.",
+      "Working with international clients has given him a more cosmopolitan outlook."
+    ],
+    "cloze": "Within a single street you can eat food from twelve countries, which shows how ____ the district has become.",
+    "clozeAnswer": "cosmopolitan",
+    "register": "neutral",
+    "commonMistake": "Learners use 'cosmopolitan' to mean simply 'big'. A big city can still be very local; 'cosmopolitan' means it has many international influences.",
+    "tags": [
+      "travel",
+      "cities",
+      "culture"
+    ],
+    "family": [
+      "cosmopolitan (adjective)",
+      "cosmopolitan (noun)",
+      "cosmopolitanism (noun)"
+    ],
+    "synonyms": [
+      "international",
+      "multicultural",
+      "worldly"
+    ],
+    "opposites": [
+      "provincial",
+      "parochial",
+      "insular"
+    ]
+  },
+  {
+    "id": "v-t-3-060",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "overcrowding",
+    "pos": "noun (uncountable)",
+    "meaning": "A situation in which too many people are in one place, such as a home, train, city or prison.",
+    "ipa": "/ˌoʊvɚˈkraʊdɪŋ/",
+    "collocations": [
+      "severe overcrowding",
+      "overcrowding in",
+      "reduce overcrowding",
+      "overcrowding on public transportation",
+      "chronic overcrowding"
+    ],
+    "examples": [
+      "Severe overcrowding on the subway is one reason the city is building a new line.",
+      "Overcrowding in cheap rental housing can spread disease quickly."
+    ],
+    "cloze": "The museum now sells timed tickets to prevent ____ in the main gallery.",
+    "clozeAnswer": "overcrowding",
+    "register": "neutral",
+    "commonMistake": "Learners write 'overcrowdness' or 'overcrowd' as a noun. The noun is 'overcrowding'; the adjective is 'overcrowded'.",
+    "tags": [
+      "travel",
+      "cities",
+      "problems"
+    ],
+    "family": [
+      "crowd (noun)",
+      "crowded (adjective)",
+      "overcrowded (adjective)",
+      "overcrowding (noun)"
+    ],
+    "synonyms": [
+      "congestion",
+      "crowding",
+      "overpopulation"
+    ]
+  },
+  {
+    "id": "v-t-3-061",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "zoning",
+    "pos": "noun (uncountable)",
+    "meaning": "The system of local rules that decides what kind of buildings and activities are allowed in each area of a city.",
+    "ipa": "/ˈzoʊnɪŋ/",
+    "collocations": [
+      "zoning laws",
+      "zoning regulations",
+      "zoning restrictions",
+      "residential zoning",
+      "change the zoning"
+    ],
+    "examples": [
+      "Strict zoning laws allow only single-family houses in most of the city.",
+      "Developers asked the council to change the zoning so they could build apartments."
+    ],
+    "cloze": "Experts say relaxing ____ rules is one of the fastest ways to build more affordable housing.",
+    "clozeAnswer": "zoning",
+    "register": "formal",
+    "commonMistake": "Learners write 'zone laws'. The fixed terms are 'zoning laws' and 'zoning regulations'. To change an area's permitted use is to 'rezone' it.",
+    "tags": [
+      "travel",
+      "cities",
+      "housing"
+    ],
+    "family": [
+      "zone (noun)",
+      "zone (verb)",
+      "zoning (noun)",
+      "rezone (verb)",
+      "rezoning (noun)"
+    ],
+    "synonyms": [
+      "land-use planning",
+      "land-use rules"
+    ]
+  },
+  {
+    "id": "v-t-3-062",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "regeneration",
+    "pos": "noun (uncountable)",
+    "meaning": "The improvement of a run-down area through new buildings, businesses and public spaces.",
+    "ipa": "/rɪˌdʒɛnəˈreɪʃən/",
+    "collocations": [
+      "urban regeneration",
+      "a regeneration project",
+      "economic regeneration",
+      "the regeneration of",
+      "drive regeneration"
+    ],
+    "examples": [
+      "The regeneration of the old docks created thousands of jobs and a new park.",
+      "Critics say the regeneration project helped investors more than local families."
+    ],
+    "cloze": "The new university campus is expected to drive the economic ____ of the whole district.",
+    "clozeAnswer": "regeneration",
+    "register": "formal",
+    "commonMistake": "Learners write 'regeneration for the area'. Use 'of': 'the regeneration of the area'. In American English 'revitalization' and 'urban renewal' are also common.",
+    "tags": [
+      "travel",
+      "cities",
+      "economy"
+    ],
+    "family": [
+      "regenerate (verb)",
+      "regeneration (noun)",
+      "regenerative (adjective)"
+    ],
+    "synonyms": [
+      "revitalization",
+      "renewal",
+      "redevelopment"
+    ],
+    "opposites": [
+      "decline",
+      "decay"
+    ]
+  },
+  {
+    "id": "v-t-3-063",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "commuter",
+    "pos": "noun",
+    "meaning": "A person who travels regularly between home and work, especially over a long distance.",
+    "ipa": "/kəˈmjutɚ/",
+    "collocations": [
+      "daily commuters",
+      "commuter traffic",
+      "a commuter train",
+      "rush-hour commuters",
+      "a commuter town"
+    ],
+    "examples": [
+      "Thousands of daily commuters were delayed when the bridge closed.",
+      "The town has become a commuter town for people who work in the capital."
+    ],
+    "cloze": "Remote work has cut the number of ____ on the morning trains by almost a third.",
+    "clozeAnswer": "commuters",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'commuter' (the person) and 'commute' (the trip): 'My commute is long', 'I am a commuter'.",
+    "tags": [
+      "travel",
+      "cities",
+      "work"
+    ],
+    "family": [
+      "commute (verb)",
+      "commute (noun)",
+      "commuter (noun)",
+      "commuting (noun)"
+    ],
+    "synonyms": [
+      "daily traveler",
+      "passenger"
+    ]
+  },
+  {
+    "id": "v-t-3-064",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "livability",
+    "pos": "noun (uncountable)",
+    "meaning": "How pleasant and practical a place is to live in, based on things such as safety, transportation, housing and green space.",
+    "ipa": "/ˌlɪvəˈbɪləti/",
+    "collocations": [
+      "improve livability",
+      "livability rankings",
+      "urban livability",
+      "the livability of",
+      "rank high for livability"
+    ],
+    "examples": [
+      "The city ranks high for livability because of its parks and reliable transit.",
+      "Planners argue that wider sidewalks do more for livability than new highways."
+    ],
+    "cloze": "Rising rents are now the biggest threat to the ____ of the neighborhood.",
+    "clozeAnswer": "livability",
+    "register": "academic",
+    "commonMistake": "Learners write 'liveability' (British) or 'living ability'. The American spelling is 'livability'; the adjective is 'livable'.",
+    "tags": [
+      "travel",
+      "cities",
+      "quality"
+    ],
+    "family": [
+      "live (verb)",
+      "livable (adjective)",
+      "livability (noun)",
+      "unlivable (adjective)"
+    ],
+    "synonyms": [
+      "quality of life",
+      "habitability"
+    ]
+  },
+  {
+    "id": "v-t-3-065",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "congested",
+    "pos": "adjective",
+    "meaning": "So full of traffic or people that movement is slow or difficult.",
+    "ipa": "/kənˈdʒɛstɪd/",
+    "collocations": [
+      "congested roads",
+      "heavily congested",
+      "a congested city center",
+      "congested with traffic",
+      "become congested"
+    ],
+    "examples": [
+      "The downtown roads are heavily congested from seven to ten every morning.",
+      "Airports become congested during holiday weekends."
+    ],
+    "cloze": "The highway is so ____ at rush hour that the bus is faster than driving.",
+    "clozeAnswer": "congested",
+    "register": "neutral",
+    "commonMistake": "Learners write 'congested of cars'. Use 'with': 'congested with traffic'. The noun is 'congestion'.",
+    "tags": [
+      "travel",
+      "cities",
+      "transportation"
+    ],
+    "family": [
+      "congest (verb)",
+      "congested (adjective)",
+      "congestion (noun)",
+      "decongest (verb)"
+    ],
+    "synonyms": [
+      "crowded",
+      "jammed",
+      "gridlocked"
+    ],
+    "opposites": [
+      "clear",
+      "free-flowing"
+    ]
+  },
+  {
+    "id": "v-t-3-066",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "urban planning",
+    "pos": "adjective + noun",
+    "meaning": "The work of designing how a city grows, including where to put homes, roads, parks and services.",
+    "ipa": "/ˈɝbən ˈplænɪŋ/",
+    "collocations": [
+      "good urban planning",
+      "poor urban planning",
+      "a degree in urban planning",
+      "urban planning policy",
+      "urban planning decisions"
+    ],
+    "examples": [
+      "Poor urban planning left the new suburbs with no schools or shops within walking distance.",
+      "Good urban planning can reduce traffic by putting jobs near homes."
+    ],
+    "cloze": "Flooding in the new districts was blamed on short-term ____ that ignored rivers.",
+    "clozeAnswer": "urban planning",
+    "register": "academic",
+    "commonMistake": "Learners write 'city planification' or 'urban plan' for the field. The term is 'urban planning' or 'city planning'.",
+    "tags": [
+      "travel",
+      "cities",
+      "planning"
+    ],
+    "synonyms": [
+      "city planning",
+      "land-use planning"
+    ]
+  },
+  {
+    "id": "v-t-3-067",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "green space",
+    "pos": "adjective + noun",
+    "meaning": "An area of grass, trees or plants in a town or city, such as a park, that the public can use.",
+    "ipa": "/ˈɡrin ˈspeɪs/",
+    "collocations": [
+      "public green space",
+      "access to green space",
+      "protect green spaces",
+      "a lack of green space",
+      "create more green space"
+    ],
+    "examples": [
+      "Studies show that access to green space improves mental health.",
+      "The developer agreed to include a public green space between the towers."
+    ],
+    "cloze": "Neighborhoods with little ____ tend to be hotter in summer.",
+    "clozeAnswer": "green space",
+    "register": "neutral",
+    "commonMistake": "Learners write 'green place' or 'green area'. The usual term in planning and IELTS essays is 'green space' (or the plural 'green spaces').",
+    "tags": [
+      "travel",
+      "cities",
+      "environment"
+    ],
+    "synonyms": [
+      "parkland",
+      "open space",
+      "parks"
+    ]
+  },
+  {
+    "id": "v-t-3-068",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "heritage site",
+    "pos": "noun + noun",
+    "meaning": "A place, such as a historic building or natural area, that is officially protected because of its cultural or natural value.",
+    "ipa": "/ˈhɛrətɪdʒ ˌsaɪt/",
+    "collocations": [
+      "a World Heritage Site",
+      "a protected heritage site",
+      "visit a heritage site",
+      "damage to heritage sites",
+      "be listed as a heritage site"
+    ],
+    "examples": [
+      "The old town was named a World Heritage Site, and visitor numbers tripled.",
+      "Strict rules limit how many tourists can enter the heritage site each day."
+    ],
+    "cloze": "After the temple was listed as a ____, the government banned new hotels nearby.",
+    "clozeAnswer": "heritage site",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a heritage place' or 'world heritage'. Use 'a heritage site', or the official name 'a World Heritage Site' with capitals.",
+    "tags": [
+      "travel",
+      "tourism",
+      "heritage"
+    ],
+    "synonyms": [
+      "historic site",
+      "landmark",
+      "protected site"
+    ]
+  },
+  {
+    "id": "v-t-3-069",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "peak season",
+    "pos": "noun + noun",
+    "meaning": "The busiest time of year for travel and tourism, when prices are highest.",
+    "ipa": "/ˈpik ˈsizən/",
+    "collocations": [
+      "during peak season",
+      "in peak season",
+      "peak season prices",
+      "outside peak season",
+      "the peak tourist season"
+    ],
+    "examples": [
+      "Hotel prices on the coast double during peak season.",
+      "We visited outside peak season and had the beaches almost to ourselves."
+    ],
+    "cloze": "Book your flights early, because seats sell out fast in ____.",
+    "clozeAnswer": "peak season",
+    "register": "neutral",
+    "commonMistake": "Learners write 'high time' or 'top season'. Use 'peak season' or 'high season'; the quiet time is 'the off-season' or 'low season'.",
+    "tags": [
+      "travel",
+      "tourism",
+      "time"
+    ],
+    "synonyms": [
+      "high season",
+      "busy season"
+    ],
+    "opposites": [
+      "off-season",
+      "low season"
+    ]
+  },
+  {
+    "id": "v-t-3-070",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "inner city",
+    "pos": "adjective + noun",
+    "meaning": "The central part of a large city, especially when it is poor, crowded and has social problems.",
+    "ipa": "/ˈɪnɚ ˈsɪti/",
+    "collocations": [
+      "inner-city neighborhoods",
+      "inner-city schools",
+      "the inner city",
+      "inner-city poverty",
+      "inner-city youth"
+    ],
+    "examples": [
+      "The program offers free coding classes to students in inner-city schools.",
+      "Many inner-city neighborhoods lost residents when jobs moved to the suburbs."
+    ],
+    "cloze": "The mayor promised to invest in housing and transit to revive the ____.",
+    "clozeAnswer": "inner city",
+    "register": "neutral",
+    "commonMistake": "Learners use 'inner city' to mean 'downtown' or 'the city center'. In American English it usually suggests a poor central area. Before a noun add a hyphen: 'inner-city schools'.",
+    "tags": [
+      "travel",
+      "cities",
+      "inequality"
+    ],
+    "synonyms": [
+      "urban core",
+      "central city"
+    ],
+    "opposites": [
+      "suburbs",
+      "outskirts"
+    ]
+  },
+  {
+    "id": "v-t-3-071",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "carrying capacity",
+    "pos": "adjective + noun",
+    "meaning": "The largest number of people or visitors a place can support without serious damage to its environment or quality of life.",
+    "ipa": "/ˈkɛriɪŋ kəˈpæsəti/",
+    "collocations": [
+      "exceed the carrying capacity",
+      "the carrying capacity of",
+      "tourism carrying capacity",
+      "reach carrying capacity",
+      "assess carrying capacity"
+    ],
+    "examples": [
+      "In summer the small island far exceeds its carrying capacity, and the water supply fails.",
+      "Planners assessed the carrying capacity of the national park before approving new trails."
+    ],
+    "cloze": "With forty thousand cruise passengers a day, the old town has clearly passed its ____.",
+    "clozeAnswer": "carrying capacity",
+    "register": "academic",
+    "commonMistake": "Learners write 'carry capacity'. The fixed term is 'carrying capacity', usually with 'exceed' or 'reach'.",
+    "tags": [
+      "travel",
+      "tourism",
+      "environment"
+    ],
+    "synonyms": [
+      "visitor capacity",
+      "sustainable limit"
+    ]
+  },
+  {
+    "id": "v-t-3-072",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "cultural tourism",
+    "pos": "adjective + noun",
+    "meaning": "Travel whose main aim is to experience a place's history, arts, food and traditions.",
+    "ipa": "/ˈkʌltʃərəl ˈtʊrɪzəm/",
+    "collocations": [
+      "promote cultural tourism",
+      "a center for cultural tourism",
+      "a cultural tourism destination",
+      "the growth of cultural tourism",
+      "revenue from cultural tourism"
+    ],
+    "examples": [
+      "The city hopes its new museum district will promote cultural tourism.",
+      "Cultural tourism can fund local traditions, but it can also turn them into shows for visitors."
+    ],
+    "cloze": "Visitors who come for festivals, galleries and cooking classes are part of the boom in ____.",
+    "clozeAnswer": "cultural tourism",
+    "register": "academic",
+    "commonMistake": "Learners write 'culture tourism'. Use the adjective: 'cultural tourism'.",
+    "tags": [
+      "travel",
+      "tourism",
+      "culture"
+    ],
+    "synonyms": [
+      "heritage tourism",
+      "arts tourism"
+    ]
+  },
+  {
+    "id": "v-t-3-073",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "low-cost carrier",
+    "pos": "adjective + noun",
+    "meaning": "An airline that offers cheap tickets by cutting extra services and charging for things like bags and seat choice.",
+    "ipa": "/ˌloʊˈkɔst ˈkɛriɚ/",
+    "collocations": [
+      "fly with a low-cost carrier",
+      "the rise of low-cost carriers",
+      "compete with low-cost carriers",
+      "a European low-cost carrier",
+      "low-cost carrier fares"
+    ],
+    "examples": [
+      "The rise of low-cost carriers made weekend trips abroad affordable for students.",
+      "Traditional airlines cut prices to compete with low-cost carriers on short routes."
+    ],
+    "cloze": "The ticket was only forty dollars because we flew with a ____, but the bag cost extra.",
+    "clozeAnswer": "low-cost carrier",
+    "register": "neutral",
+    "commonMistake": "Learners write 'low-cost career'. A 'carrier' (/ˈkɛriɚ/) is a company that carries passengers; a 'career' (/kəˈrɪr/) is your working life.",
+    "tags": [
+      "travel",
+      "tourism",
+      "business"
+    ],
+    "synonyms": [
+      "budget airline",
+      "discount airline",
+      "no-frills airline"
+    ],
+    "opposites": [
+      "full-service airline",
+      "legacy carrier"
+    ]
+  },
+  {
+    "id": "v-t-3-074",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "smart city",
+    "pos": "adjective + noun",
+    "meaning": "A city that uses digital technology and data to manage services such as transportation, energy and waste more efficiently.",
+    "ipa": "/ˈsmɑrt ˈsɪti/",
+    "collocations": [
+      "smart city projects",
+      "smart city technology",
+      "a smart city initiative",
+      "build a smart city",
+      "smart city solutions"
+    ],
+    "examples": [
+      "Sensors in smart city projects can change traffic lights based on real-time demand.",
+      "Privacy groups warn that smart city technology can collect too much personal data."
+    ],
+    "cloze": "The council signed a contract with a software company to turn the port into a ____.",
+    "clozeAnswer": "smart city",
+    "register": "neutral",
+    "commonMistake": "Learners write 'intelligent city' or 'smart town'. The fixed term is 'smart city', and it is often used before a noun: 'smart city projects'.",
+    "tags": [
+      "travel",
+      "cities",
+      "technology"
+    ],
+    "synonyms": [
+      "connected city",
+      "digital city"
+    ]
+  },
+  {
+    "id": "v-t-3-075",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "mixed-use development",
+    "pos": "adjective + noun",
+    "meaning": "A building project that combines homes, offices, shops and public space in one area.",
+    "ipa": "/ˈmɪkst ˌjus dɪˈvɛləpmənt/",
+    "collocations": [
+      "a new mixed-use development",
+      "plans for a mixed-use development",
+      "a large-scale mixed-use development",
+      "encourage mixed-use development",
+      "a mixed-use development with"
+    ],
+    "examples": [
+      "The old factory site will become a mixed-use development with apartments, offices and a market.",
+      "Planners favor mixed-use development because people can walk to work and shops."
+    ],
+    "cloze": "Instead of a single shopping mall, the city approved a ____ with homes above the stores.",
+    "clozeAnswer": "mixed-use development",
+    "register": "formal",
+    "commonMistake": "Learners write 'mixed development' or 'mix-use'. The planning term is 'mixed-use development', with a hyphen and '-ed'.",
+    "tags": [
+      "travel",
+      "cities",
+      "housing"
+    ],
+    "synonyms": [
+      "mixed-use project",
+      "multi-use development"
+    ],
+    "opposites": [
+      "single-use zoning"
+    ]
+  },
+  {
+    "id": "v-t-3-076",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "parole",
+    "pos": "noun",
+    "meaning": "Permission for a prisoner to leave prison before the end of the sentence, on condition that they follow certain rules.",
+    "ipa": "/pəˈroʊl/",
+    "collocations": [
+      "on parole",
+      "be released on parole",
+      "eligible for parole",
+      "a parole board",
+      "violate parole"
+    ],
+    "examples": [
+      "He was released on parole after serving six years of a ten-year sentence.",
+      "The parole board decided she was not yet ready to return to the community."
+    ],
+    "cloze": "With good behavior, she will be eligible for ____ in three years.",
+    "clozeAnswer": "parole",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'parole' with 'probation'. Parole is early release from prison; probation is supervision instead of prison. Say 'on parole', not 'in parole'.",
+    "tags": [
+      "crime",
+      "law"
+    ],
+    "family": [
+      "parole (noun)",
+      "parole (verb)",
+      "parolee (noun)"
+    ],
+    "synonyms": [
+      "conditional release",
+      "early release"
+    ]
+  },
+  {
+    "id": "v-t-3-077",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "offender",
+    "pos": "noun",
+    "meaning": "A person who has broken the law.",
+    "ipa": "/əˈfɛndɚ/",
+    "collocations": [
+      "young offenders",
+      "first-time offenders",
+      "violent offenders",
+      "repeat offenders",
+      "convicted offenders"
+    ],
+    "examples": [
+      "First-time offenders are often given community service instead of prison.",
+      "The program pairs young offenders with mentors from local businesses."
+    ],
+    "cloze": "Police say a small number of repeat ____ commit most of the burglaries in the area.",
+    "clozeAnswer": "offenders",
+    "register": "formal",
+    "commonMistake": "Learners call a lawbreaker an 'offenser' or 'an offensive person'. The person is an 'offender'; the crime is an 'offense' (American spelling with 's'); 'offensive' means rude or insulting.",
+    "tags": [
+      "crime",
+      "law"
+    ],
+    "family": [
+      "offend (verb)",
+      "offense (noun)",
+      "offender (noun)",
+      "offensive (adjective)",
+      "reoffend (verb)"
+    ],
+    "synonyms": [
+      "criminal",
+      "lawbreaker",
+      "wrongdoer"
+    ],
+    "opposites": [
+      "victim"
+    ]
+  },
+  {
+    "id": "v-t-3-078",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "recidivism",
+    "pos": "noun (uncountable)",
+    "meaning": "The tendency of people who have been punished for a crime to commit crimes again.",
+    "ipa": "/rɪˈsɪdəˌvɪzəm/",
+    "collocations": [
+      "reduce recidivism",
+      "recidivism rates",
+      "high rates of recidivism",
+      "the risk of recidivism",
+      "lower recidivism"
+    ],
+    "examples": [
+      "Countries that focus on education in prison often report lower recidivism rates.",
+      "Without stable housing after release, the risk of recidivism rises sharply."
+    ],
+    "cloze": "The study found that job training cut ____ among former prisoners by almost half.",
+    "clozeAnswer": "recidivism",
+    "register": "academic",
+    "commonMistake": "Learners use 'recidivism' for a single repeated act. It is the general tendency or rate; in everyday English you can say 'reoffending'.",
+    "tags": [
+      "crime",
+      "law",
+      "data"
+    ],
+    "family": [
+      "recidivism (noun)",
+      "recidivist (noun)",
+      "recidivist (adjective)"
+    ],
+    "synonyms": [
+      "reoffending",
+      "repeat offending",
+      "relapse into crime"
+    ]
+  },
+  {
+    "id": "v-t-3-079",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "incarceration",
+    "pos": "noun (uncountable)",
+    "meaning": "The state of being kept in prison or jail.",
+    "ipa": "/ɪnˌkɑrsəˈreɪʃən/",
+    "collocations": [
+      "mass incarceration",
+      "rates of incarceration",
+      "alternatives to incarceration",
+      "the cost of incarceration",
+      "long-term incarceration"
+    ],
+    "examples": [
+      "The United States has one of the highest rates of incarceration in the world.",
+      "Electronic monitoring with ankle bracelets is sometimes used as an alternative to incarceration."
+    ],
+    "cloze": "Critics argue that the ____ of people for minor drug offenses wastes public money.",
+    "clozeAnswer": "incarceration",
+    "register": "formal",
+    "commonMistake": "Learners use 'incarceration' in casual speech. It is formal; in conversation 'prison' or 'jail' sounds more natural: 'He spent two years in prison.'",
+    "tags": [
+      "crime",
+      "law",
+      "society"
+    ],
+    "family": [
+      "incarcerate (verb)",
+      "incarcerated (adjective)",
+      "incarceration (noun)"
+    ],
+    "synonyms": [
+      "imprisonment",
+      "detention",
+      "confinement"
+    ],
+    "opposites": [
+      "release",
+      "freedom"
+    ]
+  },
+  {
+    "id": "v-t-3-080",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "punitive",
+    "pos": "adjective",
+    "meaning": "Intended to punish, often in a way that seems very harsh.",
+    "ipa": "/ˈpjunətɪv/",
+    "collocations": [
+      "punitive measures",
+      "punitive damages",
+      "a punitive approach",
+      "punitive sentences",
+      "overly punitive"
+    ],
+    "examples": [
+      "A purely punitive approach to drug use has not reduced addiction rates.",
+      "The jury awarded punitive damages to show that the company's behavior was unacceptable."
+    ],
+    "cloze": "Some argue that long sentences for petty theft are unfairly ____ and do not prevent crime.",
+    "clozeAnswer": "punitive",
+    "register": "formal",
+    "commonMistake": "Learners write 'punishing measures' in formal essays. In academic writing 'punitive measures' is the standard term. Stress the first syllable: /ˈpjunətɪv/.",
+    "tags": [
+      "crime",
+      "law",
+      "argument"
+    ],
+    "family": [
+      "punish (verb)",
+      "punishment (noun)",
+      "punitive (adjective)",
+      "punitively (adverb)",
+      "punishing (adjective)"
+    ],
+    "synonyms": [
+      "harsh",
+      "severe",
+      "disciplinary"
+    ],
+    "opposites": [
+      "lenient",
+      "rehabilitative"
+    ]
+  },
+  {
+    "id": "v-t-3-081",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "cybercrime",
+    "pos": "noun (uncountable)",
+    "meaning": "Crime that is committed using computers or the internet, such as hacking, online fraud and identity theft.",
+    "ipa": "/ˈsaɪbɚˌkraɪm/",
+    "collocations": [
+      "a rise in cybercrime",
+      "fight cybercrime",
+      "victims of cybercrime",
+      "a cybercrime unit",
+      "the threat of cybercrime"
+    ],
+    "examples": [
+      "Small businesses are often victims of cybercrime because their security is weak.",
+      "The police have set up a special unit to fight cybercrime."
+    ],
+    "cloze": "Phishing emails that steal passwords are the most common form of ____ that our clients report.",
+    "clozeAnswer": "cybercrime",
+    "register": "neutral",
+    "commonMistake": "Learners write 'cyber crime' or 'a cybercrime' for the general problem. It is usually one word and uncountable: 'Cybercrime is rising.'",
+    "tags": [
+      "crime",
+      "technology",
+      "security"
+    ],
+    "family": [
+      "crime (noun)",
+      "criminal (noun)",
+      "criminal (adjective)",
+      "cybercrime (noun)",
+      "cybercriminal (noun)"
+    ],
+    "synonyms": [
+      "computer crime",
+      "online crime",
+      "internet crime"
+    ]
+  },
+  {
+    "id": "v-t-3-082",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "prosecute",
+    "pos": "verb",
+    "meaning": "To officially accuse someone of a crime and try to prove it in a court of law.",
+    "ipa": "/ˈprɑsəˌkjut/",
+    "collocations": [
+      "prosecute someone for",
+      "be prosecuted for",
+      "decide to prosecute",
+      "prosecute offenders",
+      "successfully prosecute"
+    ],
+    "examples": [
+      "The company directors were prosecuted for hiding losses from investors.",
+      "Police said there was not enough evidence to prosecute the driver."
+    ],
+    "cloze": "Shops that sell alcohol to minors will be ____, the city warned.",
+    "clozeAnswer": "prosecuted",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'prosecute' and 'persecute'. To 'prosecute' is to take legal action; to 'persecute' is to treat people cruelly because of their race, religion or beliefs.",
+    "tags": [
+      "crime",
+      "law"
+    ],
+    "family": [
+      "prosecute (verb)",
+      "prosecution (noun)",
+      "prosecutor (noun)",
+      "prosecutorial (adjective)"
+    ],
+    "synonyms": [
+      "charge",
+      "take to court",
+      "indict"
+    ],
+    "opposites": [
+      "defend"
+    ]
+  },
+  {
+    "id": "v-t-3-083",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "burglary",
+    "pos": "noun",
+    "meaning": "The crime of entering a building illegally in order to steal things.",
+    "ipa": "/ˈbɝɡləri/",
+    "collocations": [
+      "a rise in burglaries",
+      "commit a burglary",
+      "a burglary at",
+      "be arrested for burglary",
+      "prevent burglary"
+    ],
+    "examples": [
+      "Burglaries in the area dropped after residents installed doorbell cameras.",
+      "The man was arrested for burglary after police found stolen laptops in his car."
+    ],
+    "cloze": "Most home ____ happen during the day, when people are at work.",
+    "clozeAnswer": "burglaries",
+    "register": "neutral",
+    "commonMistake": "Learners use 'robbery' and 'burglary' as the same thing. A burglary is breaking into a building; a robbery is stealing from a person using force or threats. In American English the verb is 'burglarize'.",
+    "tags": [
+      "crime",
+      "cities"
+    ],
+    "family": [
+      "burglar (noun)",
+      "burglary (noun)",
+      "burglarize (verb)",
+      "burgle (verb, British)"
+    ],
+    "synonyms": [
+      "break-in",
+      "housebreaking",
+      "theft"
+    ]
+  },
+  {
+    "id": "v-t-3-084",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "fraud",
+    "pos": "noun",
+    "meaning": "The crime of deceiving people to get money or goods illegally.",
+    "ipa": "/frɔd/",
+    "collocations": [
+      "commit fraud",
+      "tax fraud",
+      "online fraud",
+      "credit card fraud",
+      "victims of fraud"
+    ],
+    "examples": [
+      "The accountant was arrested for tax fraud after an audit found missing funds.",
+      "Banks now use AI to detect credit card fraud within seconds."
+    ],
+    "cloze": "The founder was jailed for ____ after investors discovered the sales figures were fake.",
+    "clozeAnswer": "fraud",
+    "register": "neutral",
+    "commonMistake": "Learners write 'make a fraud' or 'do fraud'. The verb partner is 'commit': 'commit fraud'. A person who does it is a 'fraudster'.",
+    "tags": [
+      "crime",
+      "money",
+      "business"
+    ],
+    "family": [
+      "fraud (noun)",
+      "fraudster (noun)",
+      "fraudulent (adjective)",
+      "fraudulently (adverb)",
+      "defraud (verb)"
+    ],
+    "synonyms": [
+      "deception",
+      "scam",
+      "swindle"
+    ],
+    "opposites": [
+      "honesty",
+      "integrity"
+    ]
+  },
+  {
+    "id": "v-t-3-085",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "vandalism",
+    "pos": "noun (uncountable)",
+    "meaning": "The crime of deliberately damaging public or private property.",
+    "ipa": "/ˈvændəˌlɪzəm/",
+    "collocations": [
+      "acts of vandalism",
+      "an increase in vandalism",
+      "reports of vandalism",
+      "prevent vandalism",
+      "a target for vandalism"
+    ],
+    "examples": [
+      "The new streetlights have reduced vandalism in the park at night.",
+      "Several bus shelters were destroyed in acts of vandalism last weekend."
+    ],
+    "cloze": "Local teenagers repainted the wall after it was covered in graffiti and other ____.",
+    "clozeAnswer": "vandalism",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a vandalism' or 'vandalisms'. It is uncountable: say 'vandalism' or 'an act of vandalism'. The American verb is 'vandalize' (not British 'vandalise'), and the person is a 'vandal'.",
+    "tags": [
+      "crime",
+      "cities"
+    ],
+    "family": [
+      "vandal (noun)",
+      "vandalize (verb)",
+      "vandalism (noun)"
+    ],
+    "synonyms": [
+      "property damage",
+      "defacement",
+      "destruction"
+    ]
+  },
+  {
+    "id": "v-t-3-086",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "perpetrator",
+    "pos": "noun",
+    "meaning": "A person who commits a crime or does something harmful.",
+    "ipa": "/ˈpɝpəˌtreɪtɚ/",
+    "collocations": [
+      "the perpetrators of",
+      "bring perpetrators to justice",
+      "identify the perpetrator",
+      "the alleged perpetrator",
+      "perpetrators and victims"
+    ],
+    "examples": [
+      "The authorities promised to bring the perpetrators of the attack to justice.",
+      "Online anonymity makes it difficult to identify the perpetrators of harassment."
+    ],
+    "cloze": "Police released a photo of the suspected ____ in the hope that someone would recognize him.",
+    "clozeAnswer": "perpetrator",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'perpetrate' (commit a crime) with 'perpetuate' (make something continue). 'The perpetrators were caught' vs. 'Stereotypes perpetuate inequality.'",
+    "tags": [
+      "crime",
+      "law"
+    ],
+    "family": [
+      "perpetrate (verb)",
+      "perpetrator (noun)",
+      "perpetration (noun)"
+    ],
+    "synonyms": [
+      "offender",
+      "culprit",
+      "wrongdoer"
+    ],
+    "opposites": [
+      "victim"
+    ]
+  },
+  {
+    "id": "v-t-3-087",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "lenient",
+    "pos": "adjective",
+    "meaning": "Less strict in punishing or controlling people than you could be.",
+    "ipa": "/ˈliniənt/",
+    "collocations": [
+      "a lenient sentence",
+      "too lenient",
+      "lenient with",
+      "lenient toward",
+      "a more lenient approach"
+    ],
+    "examples": [
+      "Many people felt the two-month sentence was far too lenient for such a serious crime.",
+      "Some judges are more lenient with first-time offenders who show remorse."
+    ],
+    "cloze": "Critics say the court is too ____ toward wealthy defendants.",
+    "clozeAnswer": "lenient",
+    "register": "formal",
+    "commonMistake": "Learners write 'lenient about people'. Use 'lenient with' or 'lenient toward' a person, and 'a lenient sentence' for the punishment.",
+    "tags": [
+      "crime",
+      "law",
+      "argument"
+    ],
+    "family": [
+      "lenient (adjective)",
+      "leniently (adverb)",
+      "leniency (noun)"
+    ],
+    "synonyms": [
+      "soft",
+      "mild",
+      "tolerant"
+    ],
+    "opposites": [
+      "harsh",
+      "strict",
+      "severe"
+    ]
+  },
+  {
+    "id": "v-t-3-088",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "deterrence",
+    "pos": "noun (uncountable)",
+    "meaning": "The idea of preventing crime or other actions by making people afraid of the punishment.",
+    "ipa": "/dɪˈtɝəns/",
+    "collocations": [
+      "effective deterrence",
+      "a form of deterrence",
+      "crime deterrence",
+      "the principle of deterrence",
+      "rely on deterrence"
+    ],
+    "examples": [
+      "Supporters of long sentences say deterrence keeps would-be criminals from acting.",
+      "Research suggests the chance of being caught matters more for deterrence than the length of the sentence."
+    ],
+    "cloze": "The government's policy relies mainly on ____, with heavy fines for anyone caught.",
+    "clozeAnswer": "deterrence",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'deterrence' (the idea or policy) and 'a deterrent' (the thing that deters). Say 'act as a deterrent', but 'the principle of deterrence'.",
+    "tags": [
+      "crime",
+      "law",
+      "argument"
+    ],
+    "family": [
+      "deter (verb)",
+      "deterrent (noun)",
+      "deterrent (adjective)",
+      "deterrence (noun)"
+    ],
+    "synonyms": [
+      "prevention",
+      "discouragement"
+    ],
+    "opposites": [
+      "encouragement",
+      "incentive"
+    ]
+  },
+  {
+    "id": "v-t-3-089",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "conviction",
+    "pos": "noun",
+    "meaning": "An official decision in court that someone is guilty of a crime; also a strong belief.",
+    "ipa": "/kənˈvɪkʃən/",
+    "collocations": [
+      "a previous conviction",
+      "secure a conviction",
+      "a conviction for",
+      "overturn a conviction",
+      "a criminal conviction"
+    ],
+    "examples": [
+      "The man had two previous convictions for theft.",
+      "New DNA evidence led the court to overturn his conviction after fifteen years."
+    ],
+    "cloze": "Prosecutors needed stronger evidence to secure a ____ for fraud.",
+    "clozeAnswer": "conviction",
+    "register": "formal",
+    "commonMistake": "Learners forget the second meaning. 'A conviction for robbery' is legal; 'She spoke with conviction' means with strong belief. Use 'for' with the crime.",
+    "tags": [
+      "crime",
+      "law"
+    ],
+    "family": [
+      "convict (verb)",
+      "convict (noun)",
+      "convicted (adjective)",
+      "conviction (noun)"
+    ],
+    "synonyms": [
+      "guilty verdict",
+      "finding of guilt"
+    ],
+    "opposites": [
+      "acquittal"
+    ]
+  },
+  {
+    "id": "v-t-3-090",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "acquittal",
+    "pos": "noun",
+    "meaning": "An official decision in court that a person is not guilty of the crime they were accused of.",
+    "ipa": "/əˈkwɪtəl/",
+    "collocations": [
+      "win an acquittal",
+      "secure an acquittal",
+      "lead to an acquittal",
+      "an acquittal on all charges",
+      "a surprise acquittal"
+    ],
+    "examples": [
+      "The defense lawyer won an acquittal by showing that the main witness had lied.",
+      "His acquittal on all charges caused protests outside the courthouse."
+    ],
+    "cloze": "The lack of forensic evidence led to her ____ after a three-week trial.",
+    "clozeAnswer": "acquittal",
+    "register": "formal",
+    "commonMistake": "Learners write 'acquitted from a crime'. Use 'of': 'She was acquitted of fraud.' The noun has a double 't': 'acquittal'.",
+    "tags": [
+      "crime",
+      "law"
+    ],
+    "family": [
+      "acquit (verb)",
+      "acquittal (noun)",
+      "acquitted (adjective)"
+    ],
+    "synonyms": [
+      "not-guilty verdict",
+      "exoneration",
+      "clearance"
+    ],
+    "opposites": [
+      "conviction"
+    ]
+  },
+  {
+    "id": "v-t-3-091",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "law enforcement",
+    "pos": "noun + noun",
+    "meaning": "The work of making sure people obey the law, or the police and other organizations that do this.",
+    "ipa": "/ˈlɔ ɪnˌfɔrsmənt/",
+    "collocations": [
+      "law enforcement agencies",
+      "law enforcement officers",
+      "local law enforcement",
+      "work in law enforcement",
+      "law enforcement officials"
+    ],
+    "examples": [
+      "Local law enforcement asked residents to share any doorbell camera footage.",
+      "Law enforcement agencies are struggling to keep up with crypto fraud."
+    ],
+    "cloze": "After college she joined the FBI because she had always wanted a career in ____.",
+    "clozeAnswer": "law enforcement",
+    "register": "formal",
+    "commonMistake": "Learners write 'law enforcements' or 'the law enforcement' as a plural group. It is uncountable: 'Law enforcement is investigating.'",
+    "tags": [
+      "crime",
+      "law",
+      "government"
+    ],
+    "synonyms": [
+      "the police",
+      "policing"
+    ]
+  },
+  {
+    "id": "v-t-3-092",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "capital punishment",
+    "pos": "adjective + noun",
+    "meaning": "The legal killing of a person as punishment for a very serious crime.",
+    "ipa": "/ˈkæpɪtəl ˈpʌnɪʃmənt/",
+    "collocations": [
+      "abolish capital punishment",
+      "support capital punishment",
+      "the use of capital punishment",
+      "opponents of capital punishment",
+      "reinstate capital punishment"
+    ],
+    "examples": [
+      "More than two-thirds of the world's countries have abolished capital punishment.",
+      "Opponents of capital punishment point out that innocent people have been executed."
+    ],
+    "cloze": "There is little evidence that ____ deters murder more than life imprisonment.",
+    "clozeAnswer": "capital punishment",
+    "register": "formal",
+    "commonMistake": "Learners write 'capital penalty' or 'dead penalty'. Use 'capital punishment' or 'the death penalty'.",
+    "tags": [
+      "crime",
+      "law",
+      "argument"
+    ],
+    "synonyms": [
+      "the death penalty",
+      "execution"
+    ]
+  },
+  {
+    "id": "v-t-3-093",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "community service",
+    "pos": "noun + noun",
+    "meaning": "Unpaid work that helps the public, often given by a court as punishment instead of prison.",
+    "ipa": "/kəˈmjunəti ˈsɝvɪs/",
+    "collocations": [
+      "do community service",
+      "hours of community service",
+      "be sentenced to community service",
+      "perform community service",
+      "a community service order"
+    ],
+    "examples": [
+      "The teenagers were sentenced to 100 hours of community service for damaging the school.",
+      "Some American high schools require students to do community service before graduating."
+    ],
+    "cloze": "Instead of jail, the judge gave him six months of ____ cleaning public parks.",
+    "clozeAnswer": "community service",
+    "register": "neutral",
+    "commonMistake": "Learners write 'social service' for this punishment. 'Social services' are government help for families; the court punishment is 'community service'.",
+    "tags": [
+      "crime",
+      "law",
+      "community"
+    ],
+    "synonyms": [
+      "unpaid community work",
+      "public service"
+    ]
+  },
+  {
+    "id": "v-t-3-094",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "white-collar crime",
+    "pos": "adjective + noun",
+    "meaning": "Nonviolent crime committed by people in business or professional jobs, such as fraud, bribery or insider trading.",
+    "ipa": "/ˌwaɪtˈkɑlɚ ˈkraɪm/",
+    "collocations": [
+      "prosecute white-collar crime",
+      "investigate white-collar crime",
+      "victims of white-collar crime",
+      "penalties for white-collar crime",
+      "a rise in white-collar crime"
+    ],
+    "examples": [
+      "Critics say penalties for white-collar crime are too light compared with street crime.",
+      "White-collar crime can cost the public more than burglary, even though no one is hurt."
+    ],
+    "cloze": "The former bank manager was jailed for ____ after moving client money into his own account.",
+    "clozeAnswer": "white-collar crime",
+    "register": "neutral",
+    "commonMistake": "Learners write 'white collar crime' without a hyphen or think it means minor crime. It means crime by office professionals, and the hyphen joins 'white-collar' before the noun.",
+    "tags": [
+      "crime",
+      "business",
+      "money"
+    ],
+    "synonyms": [
+      "corporate crime",
+      "financial crime"
+    ],
+    "opposites": [
+      "street crime",
+      "violent crime"
+    ]
+  },
+  {
+    "id": "v-t-3-095",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "petty crime",
+    "pos": "adjective + noun",
+    "meaning": "Crime that is not very serious, such as shoplifting, pickpocketing or small acts of vandalism.",
+    "ipa": "/ˈpɛti ˈkraɪm/",
+    "collocations": [
+      "commit petty crime",
+      "a rise in petty crime",
+      "petty crime such as",
+      "tackle petty crime",
+      "involved in petty crime"
+    ],
+    "examples": [
+      "Pickpocketing and other petty crime are common near the main train station.",
+      "Youth clubs give teenagers something to do and can reduce petty crime."
+    ],
+    "cloze": "Most of the cases in the local court involve ____ like shoplifting.",
+    "clozeAnswer": "petty crime",
+    "register": "neutral",
+    "commonMistake": "Learners write 'small crime' or 'little crime'. The natural term is 'petty crime' (or 'minor crime').",
+    "tags": [
+      "crime",
+      "cities"
+    ],
+    "synonyms": [
+      "minor crime",
+      "misdemeanors",
+      "low-level crime"
+    ],
+    "opposites": [
+      "serious crime",
+      "violent crime"
+    ]
+  },
+  {
+    "id": "v-t-3-096",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "organized crime",
+    "pos": "adjective + noun",
+    "meaning": "Serious crime planned and carried out by powerful groups, such as drug trafficking or money laundering.",
+    "ipa": "/ˈɔrɡəˌnaɪzd ˈkraɪm/",
+    "collocations": [
+      "fight organized crime",
+      "links to organized crime",
+      "organized crime groups",
+      "a crackdown on organized crime",
+      "involved in organized crime"
+    ],
+    "examples": [
+      "Police believe the stolen cars were shipped abroad by organized crime groups.",
+      "The new task force will lead a crackdown on organized crime at the port."
+    ],
+    "cloze": "Investigators found that the fake medicine trade had clear links to ____.",
+    "clozeAnswer": "organized crime",
+    "register": "neutral",
+    "commonMistake": "Learners write 'an organized crime' for the general problem or spell it with an 's' (the British form). In American English write 'organized crime' with a 'z', usually without 'an'.",
+    "tags": [
+      "crime",
+      "law"
+    ],
+    "synonyms": [
+      "criminal networks",
+      "gang crime",
+      "the mob"
+    ]
+  },
+  {
+    "id": "v-t-3-097",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "criminal record",
+    "pos": "adjective + noun",
+    "meaning": "An official list of the crimes that a person has been found guilty of.",
+    "ipa": "/ˈkrɪmənəl ˈrɛkɚd/",
+    "collocations": [
+      "have a criminal record",
+      "a clean criminal record",
+      "no criminal record",
+      "a criminal record check",
+      "people with criminal records"
+    ],
+    "examples": [
+      "Many employers will not hire people with criminal records, even for minor offenses.",
+      "Teachers must pass a criminal record check before they can work with children."
+    ],
+    "cloze": "Because he had no ____, the court gave him a fine instead of a prison sentence.",
+    "clozeAnswer": "criminal record",
+    "register": "neutral",
+    "commonMistake": "Learners write 'crime record' or 'criminal records' for one person. The usual term is 'a criminal record'; to have none is to have 'a clean record'.",
+    "tags": [
+      "crime",
+      "law",
+      "work"
+    ],
+    "synonyms": [
+      "police record",
+      "rap sheet"
+    ],
+    "opposites": [
+      "clean record"
+    ]
+  },
+  {
+    "id": "v-t-3-098",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "criminal justice system",
+    "pos": "adjective + noun + noun",
+    "meaning": "All the institutions, such as the police, courts and prisons, that deal with crime and punishment.",
+    "ipa": "/ˈkrɪmənəl ˈdʒʌstɪs ˌsɪstəm/",
+    "collocations": [
+      "reform the criminal justice system",
+      "within the criminal justice system",
+      "trust in the criminal justice system",
+      "failures of the criminal justice system",
+      "go through the criminal justice system"
+    ],
+    "examples": [
+      "Campaigners say the criminal justice system treats poor defendants more harshly.",
+      "Young people who go through the criminal justice system often struggle to find work later."
+    ],
+    "cloze": "Public trust in the ____ fell after several wrongful convictions came to light.",
+    "clozeAnswer": "criminal justice system",
+    "register": "formal",
+    "commonMistake": "Learners write 'the crime justice system' or 'the justice system of crime'. The fixed term is 'the criminal justice system'.",
+    "tags": [
+      "crime",
+      "law",
+      "government"
+    ],
+    "synonyms": [
+      "the justice system",
+      "the legal system"
+    ]
+  },
+  {
+    "id": "v-t-3-099",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "mandatory minimum sentence",
+    "pos": "adjective + adjective + noun",
+    "meaning": "The shortest prison sentence that the law requires a judge to give for a particular crime, with no room to give less.",
+    "ipa": "/ˈmændəˌtɔri ˈmɪnəməm ˈsɛntəns/",
+    "collocations": [
+      "face a mandatory minimum sentence",
+      "impose a mandatory minimum sentence",
+      "mandatory minimum sentences for",
+      "abolish mandatory minimum sentences",
+      "mandatory minimum sentencing laws"
+    ],
+    "examples": [
+      "Mandatory minimum sentences for drug offenses filled American prisons in the 1990s.",
+      "Judges complain that mandatory minimum sentences stop them from considering each case fairly."
+    ],
+    "cloze": "Because the crime involved a weapon, he faced a ____ of five years.",
+    "clozeAnswer": "mandatory minimum sentence",
+    "register": "formal",
+    "commonMistake": "Learners write 'obligatory minimum punishment'. The legal term is 'mandatory minimum sentence', and the policy is 'mandatory minimum sentencing'.",
+    "tags": [
+      "crime",
+      "law",
+      "government"
+    ],
+    "synonyms": [
+      "fixed minimum sentence",
+      "minimum term"
+    ],
+    "opposites": [
+      "judicial discretion"
+    ]
+  },
+  {
+    "id": "v-t-3-100",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "juvenile delinquency",
+    "pos": "adjective + noun",
+    "meaning": "Crime and antisocial behavior committed by young people under the legal adult age.",
+    "ipa": "/ˈdʒuvənəl dɪˈlɪŋkwənsi/",
+    "collocations": [
+      "prevent juvenile delinquency",
+      "rates of juvenile delinquency",
+      "the causes of juvenile delinquency",
+      "a rise in juvenile delinquency",
+      "juvenile delinquency programs"
+    ],
+    "examples": [
+      "Researchers link juvenile delinquency to poverty, school dropout and lack of supervision.",
+      "After-school sports programs are a low-cost way to prevent juvenile delinquency."
+    ],
+    "cloze": "The essay asks whether parents or schools are more responsible for ____.",
+    "clozeAnswer": "juvenile delinquency",
+    "register": "academic",
+    "commonMistake": "Learners write 'young delinquency' or 'juvenile crime delinquency'. The fixed term is 'juvenile delinquency'; a young offender is a 'juvenile delinquent'.",
+    "tags": [
+      "crime",
+      "society",
+      "youth"
+    ],
+    "synonyms": [
+      "youth crime",
+      "youth offending"
+    ]
+  }
+]

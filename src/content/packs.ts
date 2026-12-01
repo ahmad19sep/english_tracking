@@ -23,6 +23,26 @@ import writingCore2 from "../../content/packs/core/writing/stage-2.json";
 import writingCore3 from "../../content/packs/core/writing/stage-3.json";
 import writingCore4 from "../../content/packs/core/writing/stage-4.json";
 
+// Learner-dictionary vocabulary (core words, phrasal verbs, idioms, topic words)
+import vocab_idioms from "../../content/packs/core/vocab/idioms.json";
+import vocab_phrasal_1 from "../../content/packs/core/vocab/phrasal-1.json";
+import vocab_phrasal_2 from "../../content/packs/core/vocab/phrasal-2.json";
+import vocab_topics_1 from "../../content/packs/core/vocab/topics-1.json";
+import vocab_topics_2 from "../../content/packs/core/vocab/topics-2.json";
+import vocab_topics_3 from "../../content/packs/core/vocab/topics-3.json";
+import vocab_words_01 from "../../content/packs/core/vocab/words-01.json";
+import vocab_words_02 from "../../content/packs/core/vocab/words-02.json";
+import vocab_words_03 from "../../content/packs/core/vocab/words-03.json";
+import vocab_words_04 from "../../content/packs/core/vocab/words-04.json";
+import vocab_words_05 from "../../content/packs/core/vocab/words-05.json";
+import vocab_words_06 from "../../content/packs/core/vocab/words-06.json";
+import vocab_words_07 from "../../content/packs/core/vocab/words-07.json";
+import vocab_words_08 from "../../content/packs/core/vocab/words-08.json";
+import vocab_words_09 from "../../content/packs/core/vocab/words-09.json";
+import vocab_words_10 from "../../content/packs/core/vocab/words-10.json";
+import vocab_words_11 from "../../content/packs/core/vocab/words-11.json";
+import vocab_words_12 from "../../content/packs/core/vocab/words-12.json";
+
 // In-app library
 import reading_s1_science_health_environment_education from "../../content/packs/core/reading/s1-science-health-environment-education.json";
 import reading_s1_society_and_culture from "../../content/packs/core/reading/s1-society-and-culture.json";
@@ -62,7 +82,7 @@ import models_stage_4 from "../../content/packs/core/models/stage-4.json";
 export const RAW_PACKS = {
   writing: [writingCore1, writingCore2, writingCore3, writingCore4],
   speaking: [speakingCore1, speakingCore2, speakingCore3, speakingCore4],
-  vocab: [vocabGeneral1, vocabGeneral2, vocabAcademic, vocabClient],
+  vocab: [vocabGeneral1, vocabGeneral2, vocabAcademic, vocabClient, vocab_idioms, vocab_phrasal_1, vocab_phrasal_2, vocab_topics_1, vocab_topics_2, vocab_topics_3, vocab_words_01, vocab_words_02, vocab_words_03, vocab_words_04, vocab_words_05, vocab_words_06, vocab_words_07, vocab_words_08, vocab_words_09, vocab_words_10, vocab_words_11, vocab_words_12],
   grammar: [grammarCore1, grammarCore2],
   accent: [accentCore],
   phrases: [phrasesCore],

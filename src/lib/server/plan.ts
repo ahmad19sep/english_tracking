@@ -146,9 +146,28 @@ export async function buildPlan(supabase: DB, userId: string, profile: Profile, 
  * Returns the plan for `date`, creating and saving it the first time the day is opened.
  * A saved plan never changes.
  */
-export async function ensurePlan(supabase: DB, userId: string, profile: Profile, date: LocalDate) {
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/** Waits briefly for a plan that another request is still saving (plan row first, then its tasks). */
+async function loadSettled(supabase: DB, userId: string, date: LocalDate) {
+  let last: Awaited<ReturnType<typeof loadPlan>> = null;
+  for (let i = 0; i < 8; i++) {
+    last = await loadPlan(supabase, userId, date);
+    if (last && last.tasks.length > 0) return last;
+    await sleep(200);
+  }
+  return last;
+}
+
+export async function ensurePlan(supabase: DB, userId: string, profile: Profile, date: LocalDate, attempt = 0): Promise<{ plan: PlanRow; tasks: TaskRow[] }> {
   const existing = await loadPlan(supabase, userId, date);
-  if (existing) return existing;
+  if (existing && existing.tasks.length > 0) return existing;
+  if (existing) {
+    // A plan row without tasks: another tab is saving it right now, or an earlier save failed halfway.
+    const settled = await loadSettled(supabase, userId, date);
+    if (settled && settled.tasks.length > 0) return settled;
+    await supabase.from("daily_plans").delete().eq("id", existing.plan.id);
+  }
 
   const { output, dayNum, meta } = await buildPlan(supabase, userId, profile, date);
   const { data: plan, error } = await supabase
@@ -164,9 +183,10 @@ export async function ensurePlan(supabase: DB, userId: string, profile: Profile,
     .select("*")
     .single();
   if (error || !plan) {
-    // Another request created it first (two tabs). Use that one.
-    const again = await loadPlan(supabase, userId, date);
-    if (again) return again;
+    // Another request created it first (two tabs). Use that one once its tasks are saved.
+    const again = await loadSettled(supabase, userId, date);
+    if (again && again.tasks.length > 0) return again;
+    if (attempt < 2) return ensurePlan(supabase, userId, profile, date, attempt + 1);
     throw new Error(`Could not create today's plan: ${error?.message}`);
   }
   const rows = output.tasks.map((t) => ({

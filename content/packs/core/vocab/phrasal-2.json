@@ -1,0 +1,4920 @@
+[
+  {
+    "id": "v-pv-2-001",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "take off",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To suddenly become successful or popular.",
+    "ipa": "/ˌteɪk ˈɔf/",
+    "collocations": [
+      "sales take off",
+      "a career takes off",
+      "really take off",
+      "the idea never took off",
+      "take off overnight"
+    ],
+    "examples": [
+      "Remote work tools took off during the pandemic and never really slowed down.",
+      "Her consulting business took off once two large clients recommended her."
+    ],
+    "cloze": "The app only started to ____ after the team added a free plan.",
+    "clozeAnswer": "take off",
+    "register": "neutral",
+    "commonMistake": "Learners say 'sales took up'. For sudden success, use 'take off': 'Sales took off in March.'",
+    "tags": [
+      "business",
+      "success"
+    ],
+    "synonyms": [
+      "boom",
+      "catch on",
+      "succeed"
+    ],
+    "opposites": [
+      "flop",
+      "fail",
+      "stall"
+    ]
+  },
+  {
+    "id": "v-pv-2-002",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "call off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To cancel an event or activity that was planned.",
+    "ipa": "/ˌkɔl ˈɔf/",
+    "collocations": [
+      "call off a meeting",
+      "call off the deal",
+      "call off a strike",
+      "call off the search",
+      "call the whole thing off"
+    ],
+    "examples": [
+      "The vendor called off the demo because their lead engineer was sick.",
+      "The union called off the strike after the company improved its offer."
+    ],
+    "cloze": "If the client doesn't confirm by Friday, we'll have to ____ the workshop.",
+    "clozeAnswer": "call off",
+    "register": "neutral",
+    "commonMistake": "Learners say 'call out the meeting'. 'Call out' means criticize in public; to cancel, say 'call off the meeting'.",
+    "tags": [
+      "work",
+      "plans"
+    ],
+    "synonyms": [
+      "cancel",
+      "scrap",
+      "drop"
+    ],
+    "opposites": [
+      "go ahead with",
+      "schedule",
+      "arrange"
+    ]
+  },
+  {
+    "id": "v-pv-2-003",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "lay off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To end workers' jobs because the company does not have enough work or money.",
+    "ipa": "/ˌleɪ ˈɔf/",
+    "collocations": [
+      "lay off staff",
+      "lay off workers",
+      "be laid off",
+      "lay off 10 percent of the workforce",
+      "mass layoffs"
+    ],
+    "examples": [
+      "The agency laid off a third of its designers when two big contracts ended.",
+      "He was laid off in March and started freelancing a month later."
+    ],
+    "cloze": "Many factories had to ____ workers when demand fell during the recession.",
+    "clozeAnswer": "lay off",
+    "register": "neutral",
+    "commonMistake": "Learners say 'he was fired' for job cuts. 'Fired' suggests the worker did something wrong; 'laid off' means the company cut the job. The noun is 'layoff'.",
+    "tags": [
+      "employment",
+      "economy"
+    ],
+    "synonyms": [
+      "let go",
+      "cut",
+      "dismiss"
+    ],
+    "opposites": [
+      "hire",
+      "take on",
+      "recruit"
+    ]
+  },
+  {
+    "id": "v-pv-2-004",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "kick off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To start a meeting, project or event.",
+    "ipa": "/ˌkɪk ˈɔf/",
+    "collocations": [
+      "kick off a meeting",
+      "kick off the project",
+      "kickoff call",
+      "kick things off",
+      "kick off with an introduction"
+    ],
+    "examples": [
+      "Let's kick off the call with a quick update from the design team.",
+      "The campaign kicks off next Monday with a webinar for existing customers."
+    ],
+    "cloze": "We'll ____ the project with a two-hour discovery session.",
+    "clozeAnswer": "kick off",
+    "register": "business",
+    "commonMistake": "Learners write 'kick on the meeting' or 'kick out the project'. Say 'kick off the meeting'; the noun is 'kickoff', as in 'a kickoff call'.",
+    "tags": [
+      "meetings",
+      "projects"
+    ],
+    "synonyms": [
+      "start",
+      "launch",
+      "begin",
+      "open"
+    ],
+    "opposites": [
+      "wrap up",
+      "close",
+      "end"
+    ]
+  },
+  {
+    "id": "v-pv-2-005",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "hold off",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To wait before doing something, or delay it until later.",
+    "ipa": "/ˌhoʊld ˈɔf/",
+    "collocations": [
+      "hold off on a decision",
+      "hold off on hiring",
+      "hold off until next week",
+      "hold off for now",
+      "hold off making changes"
+    ],
+    "examples": [
+      "I'd suggest we hold off on the redesign until we have the survey results.",
+      "Many buyers are holding off until interest rates fall."
+    ],
+    "cloze": "Could you ____ on sending the invoice until the final changes are approved?",
+    "clozeAnswer": "hold off",
+    "register": "business",
+    "commonMistake": "Learners write 'hold on the decision'. 'Hold on' means wait a moment. To delay a decision, say 'hold off on the decision'.",
+    "tags": [
+      "planning",
+      "decisions"
+    ],
+    "synonyms": [
+      "delay",
+      "postpone",
+      "put on hold",
+      "wait"
+    ],
+    "opposites": [
+      "go ahead with",
+      "proceed with"
+    ]
+  },
+  {
+    "id": "v-pv-2-006",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "back off",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To stop pushing for something, or to move away from a position or demand.",
+    "ipa": "/ˌbæk ˈɔf/",
+    "collocations": [
+      "back off from a demand",
+      "back off a little",
+      "back off from the plan",
+      "be forced to back off",
+      "back off when challenged"
+    ],
+    "examples": [
+      "When the client saw the full cost, they backed off from the idea of a custom platform.",
+      "The manager backed off once he understood the team was already at full capacity."
+    ],
+    "cloze": "The government had to ____ from its plan after strong public criticism.",
+    "clozeAnswer": "back off",
+    "register": "neutral",
+    "commonMistake": "Learners use 'Back off!' without knowing it is a rude command that means 'leave me alone'. In professional English, use it to describe a change of position: 'The client backed off from its demand.'",
+    "tags": [
+      "negotiation",
+      "conflict"
+    ],
+    "synonyms": [
+      "retreat",
+      "withdraw",
+      "back down",
+      "step back"
+    ],
+    "opposites": [
+      "insist",
+      "press",
+      "push"
+    ]
+  },
+  {
+    "id": "v-pv-2-007",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "wear off",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To slowly disappear or stop having an effect.",
+    "ipa": "/ˌwɛr ˈɔf/",
+    "collocations": [
+      "the novelty wears off",
+      "the effect wears off",
+      "the excitement wore off",
+      "wear off quickly",
+      "the medication wears off"
+    ],
+    "examples": [
+      "Once the novelty of the new office wore off, people started working from home again.",
+      "The effect of the price cut wore off after two months."
+    ],
+    "cloze": "The excitement of a new job usually ____ after the first few weeks.",
+    "clozeAnswer": "wears off",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the novelty wore out'. Things that are used too much 'wear out'; feelings and effects 'wear off'.",
+    "tags": [
+      "change",
+      "psychology"
+    ],
+    "synonyms": [
+      "fade",
+      "subside",
+      "diminish",
+      "disappear"
+    ],
+    "opposites": [
+      "intensify",
+      "build up"
+    ]
+  },
+  {
+    "id": "v-pv-2-008",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "write off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To accept that money, a debt or a plan is lost, or to decide that someone or something will fail.",
+    "ipa": "/ˌraɪt ˈɔf/",
+    "collocations": [
+      "write off a debt",
+      "write off an investment",
+      "write off as a loss",
+      "write somebody off",
+      "be written off as a failure"
+    ],
+    "examples": [
+      "The company wrote off two million dollars after the product failed to sell.",
+      "Critics wrote him off too early; his second book became a bestseller."
+    ],
+    "cloze": "After a year of unpaid invoices, we decided to ____ the debt and move on.",
+    "clozeAnswer": "write off",
+    "register": "business",
+    "commonMistake": "Learners use 'write off' to mean 'write quickly'. That is 'jot down'. 'Write off' means accept a loss or decide that something has no chance.",
+    "tags": [
+      "finance",
+      "business"
+    ],
+    "synonyms": [
+      "cancel",
+      "dismiss",
+      "discount",
+      "give up on"
+    ],
+    "opposites": [
+      "recover",
+      "bet on"
+    ]
+  },
+  {
+    "id": "v-pv-2-009",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "fend off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To defend yourself successfully against an attack, a competitor or unwanted questions.",
+    "ipa": "/ˌfɛnd ˈɔf/",
+    "collocations": [
+      "fend off competition",
+      "fend off criticism",
+      "fend off questions",
+      "fend off a takeover",
+      "fend off rivals"
+    ],
+    "examples": [
+      "The small agency fended off larger rivals by offering faster support.",
+      "The CEO spent most of the interview fending off questions about layoffs."
+    ],
+    "cloze": "Local shops are struggling to ____ competition from online retailers.",
+    "clozeAnswer": "fend off",
+    "register": "neutral",
+    "commonMistake": "Learners write 'fend from competition' or 'defend off'. The pattern is 'fend off + noun': 'fend off rivals'.",
+    "tags": [
+      "business",
+      "competition"
+    ],
+    "synonyms": [
+      "ward off",
+      "repel",
+      "resist",
+      "deflect"
+    ],
+    "opposites": [
+      "give in to",
+      "surrender to"
+    ]
+  },
+  {
+    "id": "v-pv-2-010",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "round off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To finish something in a pleasant or suitable way.",
+    "ipa": "/ˌraʊnd ˈɔf/",
+    "collocations": [
+      "round off the presentation",
+      "round off the meeting",
+      "round off with a summary",
+      "round off the year",
+      "round off a successful week"
+    ],
+    "examples": [
+      "She rounded off the presentation with a short case study.",
+      "The quarter was rounded off by our biggest contract to date."
+    ],
+    "cloze": "Let's ____ the call with a quick look at next week's priorities.",
+    "clozeAnswer": "round off",
+    "register": "neutral",
+    "commonMistake": "Learners write 'round up the meeting'. To finish a meeting, say 'wrap up' or 'round off'; 'round up' usually means gather people or raise a number to the next whole one.",
+    "tags": [
+      "presentations",
+      "meetings"
+    ],
+    "synonyms": [
+      "finish",
+      "conclude",
+      "wrap up",
+      "complete"
+    ],
+    "opposites": [
+      "open",
+      "kick off",
+      "begin"
+    ]
+  },
+  {
+    "id": "v-pv-2-011",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "pull off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To succeed in doing something difficult or unexpected.",
+    "ipa": "/ˌpʊl ˈɔf/",
+    "collocations": [
+      "pull off a deal",
+      "pull it off",
+      "manage to pull off",
+      "pull off a win",
+      "pull off the launch"
+    ],
+    "examples": [
+      "Nobody thought we could launch in six weeks, but the team pulled it off.",
+      "Pulling off a merger of that size requires months of planning."
+    ],
+    "cloze": "It was risky, but we somehow managed to ____ the migration without any downtime.",
+    "clozeAnswer": "pull off",
+    "register": "neutral",
+    "commonMistake": "Learners write 'pull out the project' for success. 'Pull out' means withdraw. To succeed with something hard, say 'pull it off'; a pronoun goes in the middle.",
+    "tags": [
+      "achievement",
+      "work"
+    ],
+    "synonyms": [
+      "achieve",
+      "accomplish",
+      "manage",
+      "carry off"
+    ],
+    "opposites": [
+      "fail",
+      "botch",
+      "fall short"
+    ]
+  },
+  {
+    "id": "v-pv-2-012",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "shrug off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To treat a problem, criticism or injury as if it is not important.",
+    "ipa": "/ˌʃrʌɡ ˈɔf/",
+    "collocations": [
+      "shrug off criticism",
+      "shrug off concerns",
+      "shrug off a setback",
+      "shrug off an injury",
+      "shrug it off"
+    ],
+    "examples": [
+      "The minister shrugged off concerns about rising housing costs.",
+      "Good freelancers learn to shrug off the occasional rude message."
+    ],
+    "cloze": "Investors ____ the bad news, and the stock rose again by the afternoon.",
+    "clozeAnswer": "shrugged off",
+    "register": "neutral",
+    "commonMistake": "Learners write 'shrug off from criticism'. There is no preposition: 'shrug off criticism', or 'shrug it off' with a pronoun.",
+    "tags": [
+      "emotions",
+      "criticism"
+    ],
+    "synonyms": [
+      "dismiss",
+      "brush off",
+      "disregard",
+      "play down"
+    ],
+    "opposites": [
+      "take seriously",
+      "dwell on"
+    ]
+  },
+  {
+    "id": "v-pv-2-013",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "set off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To cause something to start, often suddenly, such as a reaction, an alarm or a series of events.",
+    "ipa": "/ˌsɛt ˈɔf/",
+    "collocations": [
+      "set off an alarm",
+      "set off a chain reaction",
+      "set off a debate",
+      "set off protests",
+      "set off a price war"
+    ],
+    "examples": [
+      "The announcement set off a heated debate about data privacy.",
+      "One faulty update set off a chain of errors across the whole system."
+    ],
+    "cloze": "The new fuel tax ____ protests in several major cities.",
+    "clozeAnswer": "set off",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'set off' and 'set up'. 'Set off' starts a reaction (or a journey); 'set up' means organize or establish something.",
+    "tags": [
+      "cause and effect",
+      "society"
+    ],
+    "synonyms": [
+      "trigger",
+      "spark",
+      "provoke",
+      "cause"
+    ],
+    "opposites": [
+      "prevent",
+      "head off",
+      "calm"
+    ]
+  },
+  {
+    "id": "v-pv-2-014",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "hand off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To pass a task, project or responsibility to another person or team.",
+    "ipa": "/ˌhænd ˈɔf/",
+    "collocations": [
+      "hand off a project",
+      "hand off to the support team",
+      "a smooth handoff",
+      "hand off responsibility",
+      "hand off an account"
+    ],
+    "examples": [
+      "Before my vacation, I'll hand off the account to Maria and brief her on open issues.",
+      "Many errors happen when work is handed off between teams without clear notes."
+    ],
+    "cloze": "Once the site is live, we'll ____ the maintenance to your in-house team.",
+    "clozeAnswer": "hand off",
+    "register": "business",
+    "commonMistake": "Learners say 'hand out the project to a colleague'. 'Hand out' means give to many people. To pass work to one person or team, use 'hand off' or 'hand over'.",
+    "tags": [
+      "projects",
+      "teamwork"
+    ],
+    "synonyms": [
+      "hand over",
+      "pass on",
+      "delegate",
+      "transfer"
+    ],
+    "opposites": [
+      "take on",
+      "take over",
+      "keep"
+    ]
+  },
+  {
+    "id": "v-pv-2-015",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "tail off",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To slowly become smaller, weaker or quieter.",
+    "ipa": "/ˌteɪl ˈɔf/",
+    "collocations": [
+      "sales tail off",
+      "demand tails off",
+      "interest tails off",
+      "tail off sharply",
+      "tail off toward the end"
+    ],
+    "examples": [
+      "Bookings were strong in spring but tailed off in the second half of the year.",
+      "Her voice tailed off as she realized nobody was listening."
+    ],
+    "cloze": "According to the graph, visitor numbers ____ after 2019.",
+    "clozeAnswer": "tailed off",
+    "register": "neutral",
+    "commonMistake": "Learners write 'tail down'. The phrase is 'tail off'. In IELTS Task 1, it describes a gradual fall, often at the end of a period.",
+    "tags": [
+      "trends",
+      "data"
+    ],
+    "synonyms": [
+      "decline",
+      "dwindle",
+      "taper off",
+      "fall away"
+    ],
+    "opposites": [
+      "pick up",
+      "rise",
+      "grow"
+    ]
+  },
+  {
+    "id": "v-pv-2-016",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "head off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To stop a problem from happening by acting early.",
+    "ipa": "/ˌhɛd ˈɔf/",
+    "collocations": [
+      "head off a crisis",
+      "head off trouble",
+      "head off complaints",
+      "head off a conflict",
+      "head off criticism"
+    ],
+    "examples": [
+      "A quick call to the client headed off what could have been a serious complaint.",
+      "The central bank raised rates to head off rising inflation."
+    ],
+    "cloze": "Clear contracts can ____ most payment disputes before they start.",
+    "clozeAnswer": "head off",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'head off' (prevent) with 'head out' (leave). Use 'head off a problem', and 'head out' for leaving a place.",
+    "tags": [
+      "problem solving",
+      "risk"
+    ],
+    "synonyms": [
+      "prevent",
+      "avert",
+      "forestall",
+      "stave off"
+    ],
+    "opposites": [
+      "provoke",
+      "trigger",
+      "set off"
+    ]
+  },
+  {
+    "id": "v-pv-2-017",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "stave off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To keep something bad from happening, usually for a limited time.",
+    "ipa": "/ˌsteɪv ˈɔf/",
+    "collocations": [
+      "stave off bankruptcy",
+      "stave off a recession",
+      "stave off defeat",
+      "stave off hunger",
+      "stave off boredom"
+    ],
+    "examples": [
+      "The startup took a bridge loan to stave off bankruptcy until the next funding round.",
+      "Regular breaks help stave off fatigue during long coding sessions."
+    ],
+    "cloze": "Governments cut interest rates in an attempt to ____ a recession.",
+    "clozeAnswer": "stave off",
+    "register": "formal",
+    "commonMistake": "Learners write 'stave off from bankruptcy'. There is no preposition: 'stave off bankruptcy'. It usually means delaying something bad, not stopping it forever.",
+    "tags": [
+      "economy",
+      "risk"
+    ],
+    "synonyms": [
+      "ward off",
+      "avert",
+      "fend off",
+      "delay"
+    ],
+    "opposites": [
+      "invite",
+      "bring on"
+    ]
+  },
+  {
+    "id": "v-pv-2-018",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "spin off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To create a new, separate company or product from part of an existing one.",
+    "ipa": "/ˌspɪn ˈɔf/",
+    "collocations": [
+      "spin off a division",
+      "spin off into a separate company",
+      "a spinoff company",
+      "spin off a unit",
+      "a TV spinoff"
+    ],
+    "examples": [
+      "The bank spun off its payments unit into an independent fintech company.",
+      "Several successful startups were spun off from university research labs."
+    ],
+    "cloze": "The company plans to ____ its cloud division as a separate business next year.",
+    "clozeAnswer": "spin off",
+    "register": "business",
+    "commonMistake": "Learners write 'spin out a company' for this meaning. In business, you 'spin off' a division or unit; the noun is 'spinoff' (also 'spin-off').",
+    "tags": [
+      "business",
+      "corporate"
+    ],
+    "synonyms": [
+      "separate",
+      "divest",
+      "split off"
+    ],
+    "opposites": [
+      "merge",
+      "absorb",
+      "acquire"
+    ]
+  },
+  {
+    "id": "v-pv-2-019",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "rattle off",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To say a list of names, facts or numbers quickly and from memory.",
+    "ipa": "/ˌrætəl ˈɔf/",
+    "collocations": [
+      "rattle off a list",
+      "rattle off figures",
+      "rattle off names",
+      "rattle off statistics",
+      "rattle off the answers"
+    ],
+    "examples": [
+      "She rattled off the quarterly figures without looking at her notes.",
+      "He could rattle off every feature, but he couldn't explain why a client should care."
+    ],
+    "cloze": "In the interview, he ____ a long list of software tools he had used.",
+    "clozeAnswer": "rattled off",
+    "register": "informal",
+    "commonMistake": "Learners use 'rattle off' as praise for careful speech. It suggests speed and memory, sometimes too fast or without thought. For a careful list, say 'list' or 'go through'.",
+    "tags": [
+      "speaking",
+      "communication"
+    ],
+    "synonyms": [
+      "reel off",
+      "recite",
+      "list"
+    ],
+    "opposites": [
+      "stumble over"
+    ]
+  },
+  {
+    "id": "v-pv-2-020",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "take on",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To accept work or responsibility, or to start employing someone.",
+    "ipa": "/ˌteɪk ˈɑn/",
+    "collocations": [
+      "take on a project",
+      "take on new clients",
+      "take on responsibility",
+      "take on extra work",
+      "take on staff"
+    ],
+    "examples": [
+      "We can't take on any new clients until the current projects are finished.",
+      "She took on the role of team lead after only a year with the company."
+    ],
+    "cloze": "I'm already at full capacity, so I can't ____ another website this month.",
+    "clozeAnswer": "take on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'take in a project' or 'take up a project'. Use 'take on' for accepting work or responsibility; 'take up' is for starting a hobby or using time or space.",
+    "tags": [
+      "workload",
+      "clients"
+    ],
+    "synonyms": [
+      "accept",
+      "undertake",
+      "assume",
+      "hire"
+    ],
+    "opposites": [
+      "turn down",
+      "decline"
+    ]
+  },
+  {
+    "id": "v-pv-2-021",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "carry on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To continue doing something.",
+    "ipa": "/ˌkæri ˈɑn/",
+    "collocations": [
+      "carry on working",
+      "carry on with the plan",
+      "carry on as normal",
+      "carry on regardless",
+      "carry on the tradition"
+    ],
+    "examples": [
+      "Despite the power cut, the team carried on working from their laptops.",
+      "If we carry on with the current approach, we'll miss the deadline."
+    ],
+    "cloze": "The update has finished, so you can ____ with your work now.",
+    "clozeAnswer": "carry on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'carry on to work'. Use 'carry on + -ing' or 'carry on with + noun': 'carry on working', 'carry on with the project'.",
+    "tags": [
+      "work",
+      "persistence"
+    ],
+    "synonyms": [
+      "continue",
+      "keep going",
+      "proceed",
+      "persist"
+    ],
+    "opposites": [
+      "stop",
+      "quit",
+      "give up"
+    ]
+  },
+  {
+    "id": "v-pv-2-022",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "build on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To use an earlier success, idea or piece of work as a base for more progress.",
+    "ipa": "/ˈbɪld ɑn/",
+    "collocations": [
+      "build on success",
+      "build on the momentum",
+      "build on existing research",
+      "build on your strengths",
+      "build on previous work"
+    ],
+    "examples": [
+      "The new version builds on the feedback we received from early users.",
+      "Good essays build on one clear idea instead of jumping between many."
+    ],
+    "cloze": "We want to ____ last year's success by entering two new markets.",
+    "clozeAnswer": "build on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'build up the success'. 'Build up' means increase slowly. To use something as a base, say 'build on': 'build on this success'.",
+    "tags": [
+      "progress",
+      "research"
+    ],
+    "synonyms": [
+      "develop",
+      "expand on",
+      "extend",
+      "capitalize on"
+    ],
+    "opposites": [
+      "undermine",
+      "abandon"
+    ]
+  },
+  {
+    "id": "v-pv-2-023",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "count on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To trust someone to help you, or to expect something to happen with confidence.",
+    "ipa": "/ˈkaʊnt ɑn/",
+    "collocations": [
+      "count on someone",
+      "count on their support",
+      "you can count on me",
+      "count on someone to deliver",
+      "can't count on"
+    ],
+    "examples": [
+      "You can count on us to deliver the first draft by Thursday.",
+      "We can't count on the client approving the budget increase."
+    ],
+    "cloze": "Our best clients know they can ____ us when something goes wrong.",
+    "clozeAnswer": "count on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'count with me' (a direct translation). Use 'count on': 'You can count on me.'",
+    "tags": [
+      "trust",
+      "reliability"
+    ],
+    "synonyms": [
+      "rely on",
+      "depend on",
+      "bank on",
+      "trust"
+    ],
+    "opposites": [
+      "doubt",
+      "distrust"
+    ]
+  },
+  {
+    "id": "v-pv-2-024",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "catch on",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To become popular; also, to begin to understand something.",
+    "ipa": "/ˌkætʃ ˈɑn/",
+    "collocations": [
+      "the idea caught on",
+      "slow to catch on",
+      "catch on quickly",
+      "catch on with consumers",
+      "never really caught on"
+    ],
+    "examples": [
+      "Video calls caught on quickly once people saw how much travel time they saved.",
+      "Smart glasses have never really caught on with ordinary consumers."
+    ],
+    "cloze": "It took a few years for online banking to ____ among older customers.",
+    "clozeAnswer": "catch on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the product caught up'. 'Catch up' means reach the same level as others. For becoming popular, use 'catch on'.",
+    "tags": [
+      "trends",
+      "technology"
+    ],
+    "synonyms": [
+      "take off",
+      "become popular",
+      "spread"
+    ],
+    "opposites": [
+      "flop",
+      "fade",
+      "die out"
+    ]
+  },
+  {
+    "id": "v-pv-2-025",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "move on",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To stop discussing or dealing with one thing and start the next.",
+    "ipa": "/ˌmuv ˈɑn/",
+    "collocations": [
+      "move on to the next item",
+      "let's move on",
+      "time to move on",
+      "move on from a mistake",
+      "move on to a new job"
+    ],
+    "examples": [
+      "If there are no more questions on pricing, let's move on to the timeline.",
+      "It's important to learn from a failed project and then move on."
+    ],
+    "cloze": "Before we ____ to the next point, could someone summarize the decision?",
+    "clozeAnswer": "move on",
+    "register": "neutral",
+    "commonMistake": "Learners say 'let's pass to the next topic' in meetings. The natural phrase is 'Let's move on to the next item.'",
+    "tags": [
+      "meetings"
+    ],
+    "synonyms": [
+      "proceed",
+      "go on",
+      "continue",
+      "turn to"
+    ],
+    "opposites": [
+      "dwell on",
+      "go back to"
+    ]
+  },
+  {
+    "id": "v-pv-2-026",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "pass on",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To give a message, information or a cost to another person.",
+    "ipa": "/ˌpæs ˈɑn/",
+    "collocations": [
+      "pass on a message",
+      "pass on feedback",
+      "pass on the information",
+      "pass on costs to customers",
+      "pass on knowledge"
+    ],
+    "examples": [
+      "I'll pass on your comments to the design team this afternoon.",
+      "Many suppliers passed on the higher costs to their customers."
+    ],
+    "cloze": "Could you ____ my thanks to everyone who worked on the launch?",
+    "clozeAnswer": "pass on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'pass my message for him'. Say 'pass on a message to someone' or 'pass it on to him'.",
+    "tags": [
+      "communication",
+      "feedback"
+    ],
+    "synonyms": [
+      "relay",
+      "convey",
+      "forward",
+      "share"
+    ],
+    "opposites": [
+      "keep",
+      "withhold"
+    ]
+  },
+  {
+    "id": "v-pv-2-027",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "touch on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To mention a subject briefly without discussing it in detail.",
+    "ipa": "/ˈtʌtʃ ɑn/",
+    "collocations": [
+      "touch on a topic",
+      "touch on the issue of",
+      "briefly touch on",
+      "only touch on",
+      "touch on several points"
+    ],
+    "examples": [
+      "The report only touches on data security, which is a serious weakness.",
+      "In my talk, I'll briefly touch on the costs before focusing on results."
+    ],
+    "cloze": "The lecturer only ____ climate policy and spent most of the hour on energy prices.",
+    "clozeAnswer": "touched on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'touch the topic'. You 'touch on' a topic (mention it briefly); 'touch the topic' sounds physical.",
+    "tags": [
+      "discussion",
+      "writing"
+    ],
+    "synonyms": [
+      "mention",
+      "refer to",
+      "raise",
+      "allude to"
+    ],
+    "opposites": [
+      "explore",
+      "elaborate on",
+      "dwell on"
+    ]
+  },
+  {
+    "id": "v-pv-2-028",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "dwell on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To keep thinking or talking about something, especially something unpleasant.",
+    "ipa": "/ˈdwɛl ɑn/",
+    "collocations": [
+      "dwell on the past",
+      "dwell on mistakes",
+      "dwell on the negative",
+      "don't dwell on it",
+      "dwell on the details"
+    ],
+    "examples": [
+      "Instead of dwelling on the lost contract, the team analyzed what went wrong.",
+      "A good report doesn't dwell on problems; it proposes solutions."
+    ],
+    "cloze": "There's no point ____ last quarter's numbers; we need a plan for this one.",
+    "clozeAnswer": "dwelling on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'dwell in the past' when they mean think about it. 'Dwell in' means live somewhere; to keep thinking about something, use 'dwell on'.",
+    "tags": [
+      "emotions",
+      "mindset"
+    ],
+    "synonyms": [
+      "brood over",
+      "fixate on",
+      "linger on",
+      "obsess over"
+    ],
+    "opposites": [
+      "move on",
+      "let go of",
+      "shrug off"
+    ]
+  },
+  {
+    "id": "v-pv-2-029",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "capitalize on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To use a situation or advantage to get something good for yourself.",
+    "ipa": "/ˈkæpətəˌlaɪz ɑn/",
+    "collocations": [
+      "capitalize on an opportunity",
+      "capitalize on a trend",
+      "capitalize on success",
+      "capitalize on your strengths",
+      "fail to capitalize on"
+    ],
+    "examples": [
+      "Smaller brands capitalized on the trend by launching eco-friendly versions quickly.",
+      "We should capitalize on the positive press while people are still talking about us."
+    ],
+    "cloze": "The company failed to ____ its early lead and lost the market to competitors.",
+    "clozeAnswer": "capitalize on",
+    "register": "business",
+    "commonMistake": "Learners write 'capitalize from the situation'. The preposition is 'on': 'capitalize on the opportunity'. Use the American spelling with 'z'.",
+    "tags": [
+      "business",
+      "opportunity"
+    ],
+    "synonyms": [
+      "take advantage of",
+      "exploit",
+      "make the most of",
+      "cash in on"
+    ],
+    "opposites": [
+      "miss",
+      "waste",
+      "squander"
+    ]
+  },
+  {
+    "id": "v-pv-2-030",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "draw on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To use your knowledge, experience or resources to help you do something.",
+    "ipa": "/ˈdrɔ ɑn/",
+    "collocations": [
+      "draw on experience",
+      "draw on research",
+      "draw on resources",
+      "draw on data from",
+      "draw heavily on"
+    ],
+    "examples": [
+      "The proposal draws on our experience with three similar healthcare clients.",
+      "Strong IELTS essays draw on specific examples rather than vague claims."
+    ],
+    "cloze": "In the interview, she ____ her years in customer support to answer every question.",
+    "clozeAnswer": "drew on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'draw out my experience'. To use experience as a resource, say 'draw on my experience' (or 'draw from').",
+    "tags": [
+      "research",
+      "experience"
+    ],
+    "synonyms": [
+      "use",
+      "rely on",
+      "make use of",
+      "tap into"
+    ],
+    "opposites": [
+      "ignore",
+      "disregard"
+    ]
+  },
+  {
+    "id": "v-pv-2-031",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "bank on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To depend on something happening, often with too much confidence.",
+    "ipa": "/ˈbæŋk ɑn/",
+    "collocations": [
+      "bank on success",
+      "can't bank on",
+      "bank on the client agreeing",
+      "bank on getting the contract",
+      "I wouldn't bank on it"
+    ],
+    "examples": [
+      "We can't bank on the investor's money arriving before the end of the month.",
+      "The whole plan banks on strong holiday sales."
+    ],
+    "cloze": "I wouldn't ____ a quick approval; their legal team is very slow.",
+    "clozeAnswer": "bank on",
+    "register": "informal",
+    "commonMistake": "Learners write 'bank in something'. Use 'bank on + noun/-ing': 'Don't bank on getting the contract.'",
+    "tags": [
+      "planning",
+      "risk"
+    ],
+    "synonyms": [
+      "count on",
+      "rely on",
+      "depend on"
+    ],
+    "opposites": [
+      "doubt"
+    ]
+  },
+  {
+    "id": "v-pv-2-032",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "weigh on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To make someone worried or unhappy, or to put pressure on something.",
+    "ipa": "/ˈweɪ ɑn/",
+    "collocations": [
+      "weigh on someone's mind",
+      "weigh heavily on",
+      "weigh on the economy",
+      "weigh on profits",
+      "weigh on investors"
+    ],
+    "examples": [
+      "The unpaid invoice had been weighing on her mind for weeks.",
+      "High interest rates continue to weigh on the housing market."
+    ],
+    "cloze": "The decision to cut staff ____ the director for months.",
+    "clozeAnswer": "weighed on",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'weigh on' with 'weigh in on'. 'Weigh on' means cause worry or pressure; 'weigh in on' means give your opinion.",
+    "tags": [
+      "stress",
+      "economy"
+    ],
+    "synonyms": [
+      "trouble",
+      "burden",
+      "worry",
+      "depress"
+    ],
+    "opposites": [
+      "relieve",
+      "ease"
+    ]
+  },
+  {
+    "id": "v-pv-2-033",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "lean on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To depend on someone for help or support.",
+    "ipa": "/ˈlin ɑn/",
+    "collocations": [
+      "lean on colleagues",
+      "lean on friends for support",
+      "lean on experience",
+      "lean on a mentor",
+      "lean on someone for advice"
+    ],
+    "examples": [
+      "During launch week, I leaned on our senior developer for every technical decision.",
+      "New managers often lean on more experienced peers for advice."
+    ],
+    "cloze": "When the workload got heavy, she ____ her team instead of working every weekend alone.",
+    "clozeAnswer": "leaned on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'lean to my friends'. Use 'lean on someone' for support.",
+    "tags": [
+      "support",
+      "teamwork"
+    ],
+    "synonyms": [
+      "rely on",
+      "depend on",
+      "turn to",
+      "count on"
+    ]
+  },
+  {
+    "id": "v-pv-2-034",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "hinge on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To depend completely on one thing or factor.",
+    "ipa": "/ˈhɪndʒ ɑn/",
+    "collocations": [
+      "hinge on a decision",
+      "hinge on the outcome",
+      "everything hinges on",
+      "hinge on whether",
+      "the argument hinges on"
+    ],
+    "examples": [
+      "The whole deal hinges on whether the client's legal team accepts our terms.",
+      "Her argument hinges on the idea that technology always creates more jobs than it destroys."
+    ],
+    "cloze": "The success of the campaign will ____ how quickly we respond to comments.",
+    "clozeAnswer": "hinge on",
+    "register": "formal",
+    "commonMistake": "Learners write 'hinge in' or 'hinge from'. The verb is always 'hinge on' (or 'hinge upon'): 'Everything hinges on the budget.'",
+    "tags": [
+      "argument",
+      "decisions"
+    ],
+    "synonyms": [
+      "depend on",
+      "rest on",
+      "turn on",
+      "be contingent on"
+    ]
+  },
+  {
+    "id": "v-pv-2-035",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "seize on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To quickly use an idea, mistake or chance, often to gain an advantage.",
+    "ipa": "/ˈsiz ɑn/",
+    "collocations": [
+      "seize on a mistake",
+      "seize on an idea",
+      "seize on a remark",
+      "be quick to seize on",
+      "seize on an opportunity"
+    ],
+    "examples": [
+      "Opposition politicians seized on the error as proof that the minister was careless.",
+      "The marketing team seized on a customer's viral post and turned it into a campaign."
+    ],
+    "cloze": "Journalists ____ a single line from the report and ignored the rest.",
+    "clozeAnswer": "seized on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'seize the mistake' when they mean use it as evidence. Use 'seize on' (or 'seize upon') for eagerly using something.",
+    "tags": [
+      "media",
+      "politics"
+    ],
+    "synonyms": [
+      "pounce on",
+      "latch onto",
+      "exploit",
+      "jump on"
+    ],
+    "opposites": [
+      "overlook",
+      "ignore"
+    ]
+  },
+  {
+    "id": "v-pv-2-036",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "frown on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To disapprove of something, especially a practice or type of behavior.",
+    "ipa": "/ˈfraʊn ɑn/",
+    "collocations": [
+      "frown on the practice",
+      "be frowned on",
+      "widely frowned on",
+      "frown on late payments",
+      "frown upon"
+    ],
+    "examples": [
+      "Many companies frown on employees using personal email for client work.",
+      "Discussing salaries was frowned on in my first job."
+    ],
+    "cloze": "Copying another writer's work without credit is ____ in most workplaces.",
+    "clozeAnswer": "frowned on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'frown at the practice'. 'Frown at' means make an unhappy face at someone; 'frown on' means disapprove of something.",
+    "tags": [
+      "workplace culture"
+    ],
+    "synonyms": [
+      "disapprove of",
+      "discourage",
+      "object to",
+      "look down on"
+    ],
+    "opposites": [
+      "approve of",
+      "encourage",
+      "welcome"
+    ]
+  },
+  {
+    "id": "v-pv-2-037",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "fill in",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To do someone's job for a short time (fill in for), or to give someone information they missed (fill someone in).",
+    "ipa": "/ˌfɪl ˈɪn/",
+    "collocations": [
+      "fill in for a colleague",
+      "fill someone in on",
+      "fill in the details",
+      "fill in the gaps",
+      "fill in temporarily"
+    ],
+    "examples": [
+      "Can you fill me in on what the client said while I was away?",
+      "Jack is filling in for our project manager while she's on leave."
+    ],
+    "cloze": "Ana will ____ for me during my two weeks off.",
+    "clozeAnswer": "fill in",
+    "register": "neutral",
+    "commonMistake": "Learners write 'fill me about the meeting'. Say 'fill me in on the meeting'. For forms, Americans usually say 'fill out a form'.",
+    "tags": [
+      "communication",
+      "teamwork"
+    ],
+    "synonyms": [
+      "update",
+      "brief",
+      "stand in",
+      "cover for"
+    ]
+  },
+  {
+    "id": "v-pv-2-038",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "chip in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To give a small amount of money or help as part of a group; also, to add a comment.",
+    "ipa": "/ˌtʃɪp ˈɪn/",
+    "collocations": [
+      "chip in for a gift",
+      "chip in with ideas",
+      "everyone chipped in",
+      "chip in twenty dollars",
+      "chip in with a comment"
+    ],
+    "examples": [
+      "Everyone chipped in to buy a farewell gift for our team lead.",
+      "Feel free to chip in if you have anything to add during the demo."
+    ],
+    "cloze": "If we all ____ ten dollars, we can order lunch for the whole team.",
+    "clozeAnswer": "chip in",
+    "register": "informal",
+    "commonMistake": "Learners write 'chip in the money'. It usually has no object, or an amount: 'Everyone chipped in $10.' For comments, say 'chip in with a suggestion'.",
+    "tags": [
+      "teamwork",
+      "money"
+    ],
+    "synonyms": [
+      "contribute",
+      "pitch in",
+      "help out",
+      "pay"
+    ]
+  },
+  {
+    "id": "v-pv-2-039",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "step in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To become involved in a situation in order to help or to stop a problem.",
+    "ipa": "/ˌstɛp ˈɪn/",
+    "collocations": [
+      "step in to help",
+      "step in and resolve",
+      "step in as interim CEO",
+      "the government stepped in",
+      "be forced to step in"
+    ],
+    "examples": [
+      "When the two teams couldn't agree, the director stepped in and made the final call.",
+      "The government stepped in to protect workers' savings."
+    ],
+    "cloze": "If the supplier misses another deadline, we'll have to ____ and find a backup.",
+    "clozeAnswer": "step in",
+    "register": "neutral",
+    "commonMistake": "Learners write 'step into to help'. 'Step into' needs a place or role ('step into the role'); to get involved and help, say 'step in'.",
+    "tags": [
+      "leadership",
+      "problem solving"
+    ],
+    "synonyms": [
+      "intervene",
+      "get involved",
+      "take action",
+      "take over"
+    ],
+    "opposites": [
+      "stay out",
+      "step back"
+    ]
+  },
+  {
+    "id": "v-pv-2-040",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "settle in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To become comfortable in a new home, job or situation.",
+    "ipa": "/ˌsɛtəl ˈɪn/",
+    "collocations": [
+      "settle in quickly",
+      "help new hires settle in",
+      "time to settle in",
+      "settle in well",
+      "settle in at a new company"
+    ],
+    "examples": [
+      "It took me about a month to settle in at the new company.",
+      "A good onboarding plan helps new hires settle in faster."
+    ],
+    "cloze": "Give the new developer a few weeks to ____ before you judge her speed.",
+    "clozeAnswer": "settle in",
+    "register": "neutral",
+    "commonMistake": "Learners write 'settle in the new job'. Say 'settle in' with no object, or 'settle into a new job'.",
+    "tags": [
+      "work",
+      "change"
+    ],
+    "synonyms": [
+      "adjust",
+      "adapt",
+      "get used to",
+      "acclimate"
+    ]
+  },
+  {
+    "id": "v-pv-2-041",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "kick in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To start working or to start having an effect.",
+    "ipa": "/ˌkɪk ˈɪn/",
+    "collocations": [
+      "the effect kicks in",
+      "the new rules kick in",
+      "the discount kicks in",
+      "kick in automatically",
+      "the medication kicks in"
+    ],
+    "examples": [
+      "The new privacy rules kick in on January 1.",
+      "The backup server kicks in automatically if the main one fails."
+    ],
+    "cloze": "The price increase will ____ at the start of the next billing cycle.",
+    "clozeAnswer": "kick in",
+    "register": "informal",
+    "commonMistake": "Learners write 'the law kicks off in January'. 'Kick off' starts an event; for something that starts to work or take effect, use 'kick in'.",
+    "tags": [
+      "change",
+      "rules"
+    ],
+    "synonyms": [
+      "take effect",
+      "start",
+      "come into force",
+      "activate"
+    ],
+    "opposites": [
+      "wear off",
+      "stop"
+    ]
+  },
+  {
+    "id": "v-pv-2-042",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "check in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To contact someone briefly to see how things are going or to give an update.",
+    "ipa": "/ˌtʃɛk ˈɪn/",
+    "collocations": [
+      "check in with the client",
+      "check in on progress",
+      "a quick check-in",
+      "check in regularly",
+      "a weekly check-in"
+    ],
+    "examples": [
+      "I'm just checking in to see if you had a chance to review the proposal.",
+      "Let's check in every Friday so small problems don't grow."
+    ],
+    "cloze": "I'll ____ with you on Monday to confirm the final details.",
+    "clozeAnswer": "check in",
+    "register": "business",
+    "commonMistake": "Learners write 'I check with you about it' without 'in'. In client emails, 'check in with you' is a friendly follow-up; the noun is 'check-in'.",
+    "tags": [
+      "email",
+      "follow-up"
+    ],
+    "synonyms": [
+      "touch base",
+      "follow up",
+      "catch up",
+      "get in touch"
+    ]
+  },
+  {
+    "id": "v-pv-2-043",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "factor in",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To include something when you calculate, plan or decide.",
+    "ipa": "/ˌfæktɚ ˈɪn/",
+    "collocations": [
+      "factor in the cost",
+      "factor in delays",
+      "factor in inflation",
+      "factor in time for testing",
+      "factor in the risk"
+    ],
+    "examples": [
+      "Our estimate factors in two rounds of revisions.",
+      "When you compare salaries, factor in the cost of living."
+    ],
+    "cloze": "Did you ____ the travel costs when you calculated the price?",
+    "clozeAnswer": "factor in",
+    "register": "business",
+    "commonMistake": "Learners write 'factor the cost'. Say 'factor in the cost' or 'factor the cost in'; 'factor into' is used with the result: 'Costs factor into the decision.'",
+    "tags": [
+      "estimates",
+      "planning"
+    ],
+    "synonyms": [
+      "include",
+      "take into account",
+      "allow for",
+      "account for"
+    ],
+    "opposites": [
+      "leave out",
+      "exclude",
+      "overlook"
+    ]
+  },
+  {
+    "id": "v-pv-2-044",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "phase in",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To introduce something slowly, in stages.",
+    "ipa": "/ˌfeɪz ˈɪn/",
+    "collocations": [
+      "phase in new rules",
+      "phase in over two years",
+      "phase in a system",
+      "be phased in gradually",
+      "phase in changes"
+    ],
+    "examples": [
+      "The new pricing will be phased in over six months so existing clients can adjust.",
+      "The ban on single-use plastics was phased in gradually."
+    ],
+    "cloze": "Rather than switching everything at once, we plan to ____ the new software one department at a time.",
+    "clozeAnswer": "phase in",
+    "register": "formal",
+    "commonMistake": "Learners write 'phase into' or spell it 'face in'. It is 'phase in'; the opposite is 'phase out'.",
+    "tags": [
+      "policy",
+      "change"
+    ],
+    "synonyms": [
+      "introduce gradually",
+      "roll out",
+      "bring in"
+    ],
+    "opposites": [
+      "phase out",
+      "withdraw",
+      "scrap"
+    ]
+  },
+  {
+    "id": "v-pv-2-045",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "sink in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "(Of news or a fact) to be fully understood or accepted, often slowly.",
+    "ipa": "/ˌsɪŋk ˈɪn/",
+    "collocations": [
+      "the news sinks in",
+      "let it sink in",
+      "the reality sinks in",
+      "begin to sink in",
+      "take time to sink in"
+    ],
+    "examples": [
+      "It took a few days for the size of the contract to really sink in.",
+      "Let the feedback sink in before you reply to the client."
+    ],
+    "cloze": "When the reality of the budget cuts finally ____, the team went very quiet.",
+    "clozeAnswer": "sank in",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the news sank into me'. Use 'sink in' with no object: 'The news finally sank in.'",
+    "tags": [
+      "emotions",
+      "understanding"
+    ],
+    "synonyms": [
+      "register",
+      "hit home",
+      "dawn on",
+      "become clear"
+    ]
+  },
+  {
+    "id": "v-pv-2-046",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "pitch in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To join others and help with a job.",
+    "ipa": "/ˌpɪtʃ ˈɪn/",
+    "collocations": [
+      "everyone pitched in",
+      "pitch in to help",
+      "pitch in with the work",
+      "pitch in on a project",
+      "willing to pitch in"
+    ],
+    "examples": [
+      "When the deadline moved, the whole team pitched in to finish the testing.",
+      "Even the CEO pitched in with customer support during the outage."
+    ],
+    "cloze": "Two designers offered to ____ so we could deliver the mockups on time.",
+    "clozeAnswer": "pitch in",
+    "register": "informal",
+    "commonMistake": "Learners confuse 'pitch in' (help) with 'pitch' (present an idea to a client). 'We pitched the idea' is sales; 'we pitched in' means we helped.",
+    "tags": [
+      "teamwork"
+    ],
+    "synonyms": [
+      "help out",
+      "chip in",
+      "lend a hand",
+      "contribute"
+    ]
+  },
+  {
+    "id": "v-pv-2-047",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "build in",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To include something as a fixed part of a plan, system or agreement.",
+    "ipa": "/ˌbɪld ˈɪn/",
+    "collocations": [
+      "build in time for",
+      "build in a buffer",
+      "build in flexibility",
+      "build in safeguards",
+      "built-in features"
+    ],
+    "examples": [
+      "We always build in a one-week buffer for unexpected client feedback.",
+      "The contract builds in a review after three months."
+    ],
+    "cloze": "To avoid stress, ____ extra time for testing in the project plan.",
+    "clozeAnswer": "build in",
+    "register": "neutral",
+    "commonMistake": "Learners write 'build on extra time'. 'Build on' means use as a base. To include something in a plan, use 'build in': 'build in a buffer'.",
+    "tags": [
+      "planning",
+      "estimates"
+    ],
+    "synonyms": [
+      "include",
+      "incorporate",
+      "allow for",
+      "factor in"
+    ],
+    "opposites": [
+      "leave out",
+      "omit"
+    ]
+  },
+  {
+    "id": "v-pv-2-048",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "cave in",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To finally agree to something after being pressured.",
+    "ipa": "/ˌkeɪv ˈɪn/",
+    "collocations": [
+      "cave in to pressure",
+      "cave in to demands",
+      "refuse to cave in",
+      "finally cave in",
+      "cave in on price"
+    ],
+    "examples": [
+      "The client kept pushing for a discount, but we didn't cave in.",
+      "The government caved in to pressure from farmers and dropped the tax."
+    ],
+    "cloze": "If you ____ to every request for free extras, the project will never end.",
+    "clozeAnswer": "cave in",
+    "register": "neutral",
+    "commonMistake": "Learners write 'cave in the pressure'. Use 'cave in to': 'cave in to pressure', 'cave in to their demands'.",
+    "tags": [
+      "negotiation"
+    ],
+    "synonyms": [
+      "give in",
+      "yield",
+      "back down",
+      "surrender"
+    ],
+    "opposites": [
+      "stand firm",
+      "hold out",
+      "resist"
+    ]
+  },
+  {
+    "id": "v-pv-2-049",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "pencil in",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To arrange a meeting or date that may change later.",
+    "ipa": "/ˌpɛnsəl ˈɪn/",
+    "collocations": [
+      "pencil in a meeting",
+      "pencil in a date",
+      "pencil someone in for",
+      "pencil in Tuesday",
+      "tentatively pencil in"
+    ],
+    "examples": [
+      "Let's pencil in Thursday at 3 p.m. and confirm once you've checked with your team.",
+      "I've penciled you in for a call next Monday."
+    ],
+    "cloze": "Shall we ____ a review meeting for the end of the month?",
+    "clozeAnswer": "pencil in",
+    "register": "business",
+    "commonMistake": "Learners use 'pencil in' for a fixed booking. It means a date that may still change. Use the American spelling 'penciled', not 'pencilled'.",
+    "tags": [
+      "scheduling"
+    ],
+    "synonyms": [
+      "tentatively schedule",
+      "provisionally book"
+    ],
+    "opposites": [
+      "confirm",
+      "cancel"
+    ]
+  },
+  {
+    "id": "v-pv-2-050",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "cash in on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To make money or gain an advantage from a situation, sometimes in an unfair way.",
+    "ipa": "/ˌkæʃ ˈɪn ɑn/",
+    "collocations": [
+      "cash in on a trend",
+      "cash in on the boom",
+      "cash in on success",
+      "cash in on demand",
+      "try to cash in on"
+    ],
+    "examples": [
+      "Many apps tried to cash in on the fitness trend during the pandemic.",
+      "Critics accused the company of cashing in on public fear."
+    ],
+    "cloze": "Hotels near the stadium ____ the tournament by tripling their prices.",
+    "clozeAnswer": "cashed in on",
+    "register": "informal",
+    "commonMistake": "Learners write 'cash on the trend'. The full form is 'cash in on'. It can sound negative, as if someone is taking unfair advantage.",
+    "tags": [
+      "business",
+      "money"
+    ],
+    "synonyms": [
+      "capitalize on",
+      "profit from",
+      "exploit",
+      "take advantage of"
+    ],
+    "opposites": [
+      "miss out on"
+    ]
+  },
+  {
+    "id": "v-pv-2-051",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "zero in on",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To focus all your attention on one particular thing.",
+    "ipa": "/ˌzɪroʊ ˈɪn ɑn/",
+    "collocations": [
+      "zero in on the problem",
+      "zero in on the cause",
+      "zero in on a target",
+      "zero in on key issues",
+      "quickly zero in on"
+    ],
+    "examples": [
+      "After an hour of testing, we zeroed in on the cause of the bug.",
+      "Good essay plans zero in on one clear argument."
+    ],
+    "cloze": "The audit helped us ____ the three pages where most users leave the site.",
+    "clozeAnswer": "zero in on",
+    "register": "neutral",
+    "commonMistake": "Learners write 'zero on the problem'. It needs both particles: 'zero in on the problem'.",
+    "tags": [
+      "problem solving",
+      "focus"
+    ],
+    "synonyms": [
+      "focus on",
+      "pinpoint",
+      "home in on",
+      "concentrate on"
+    ],
+    "opposites": [
+      "lose sight of",
+      "overlook"
+    ]
+  },
+  {
+    "id": "v-pv-2-052",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "rein in",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To control or limit something that is growing too much or too fast.",
+    "ipa": "/ˌreɪn ˈɪn/",
+    "collocations": [
+      "rein in spending",
+      "rein in costs",
+      "rein in inflation",
+      "rein in big tech",
+      "rein in expectations"
+    ],
+    "examples": [
+      "The new finance director's first task was to rein in spending on software subscriptions.",
+      "Regulators are trying to rein in the power of large tech platforms."
+    ],
+    "cloze": "If we don't ____ the scope, this project will run months over schedule.",
+    "clozeAnswer": "rein in",
+    "register": "formal",
+    "commonMistake": "Learners write 'reign in' because it sounds the same. The correct spelling is 'rein in', like the straps used to control a horse.",
+    "tags": [
+      "economy",
+      "regulation"
+    ],
+    "synonyms": [
+      "curb",
+      "restrain",
+      "control",
+      "limit"
+    ],
+    "opposites": [
+      "loosen",
+      "increase",
+      "let loose"
+    ]
+  },
+  {
+    "id": "v-pv-2-053",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "usher in",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To be the start of a new period, system or important change.",
+    "ipa": "/ˌʌʃɚ ˈɪn/",
+    "collocations": [
+      "usher in a new era",
+      "usher in change",
+      "usher in reforms",
+      "usher in a period of growth",
+      "help usher in"
+    ],
+    "examples": [
+      "The smartphone ushered in a new era of mobile banking.",
+      "The election ushered in a period of major economic reform."
+    ],
+    "cloze": "Many experts believe AI will ____ a new age of personalized education.",
+    "clozeAnswer": "usher in",
+    "register": "formal",
+    "commonMistake": "Learners write 'usher a new era' without 'in'. Use 'usher in a new era'. It is formal and best for big social or historical changes, not small updates.",
+    "tags": [
+      "history",
+      "technology"
+    ],
+    "synonyms": [
+      "introduce",
+      "herald",
+      "bring in",
+      "launch"
+    ],
+    "opposites": [
+      "end",
+      "mark the end of"
+    ]
+  },
+  {
+    "id": "v-pv-2-054",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "run into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To experience a problem or difficulty; also, to meet someone by chance.",
+    "ipa": "/ˌrʌn ˈɪntu/",
+    "collocations": [
+      "run into problems",
+      "run into difficulties",
+      "run into trouble",
+      "run into delays",
+      "run into an old colleague"
+    ],
+    "examples": [
+      "We ran into a few problems with the payment integration, but they're fixed now.",
+      "I ran into a former client at a conference in Berlin."
+    ],
+    "cloze": "If you ____ any issues during installation, send me a screenshot.",
+    "clozeAnswer": "run into",
+    "register": "neutral",
+    "commonMistake": "Learners write 'run in problems' or 'face with problems'. Say 'run into problems' or 'face problems'.",
+    "tags": [
+      "problems"
+    ],
+    "synonyms": [
+      "encounter",
+      "come up against",
+      "hit",
+      "bump into"
+    ],
+    "opposites": [
+      "avoid",
+      "steer clear of"
+    ]
+  },
+  {
+    "id": "v-pv-2-055",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "dig into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To examine something carefully to find out more about it.",
+    "ipa": "/ˌdɪɡ ˈɪntu/",
+    "collocations": [
+      "dig into the data",
+      "dig into the details",
+      "dig into the problem",
+      "dig deeper into",
+      "dig into the numbers"
+    ],
+    "examples": [
+      "Let me dig into the analytics and see why conversions dropped.",
+      "Before the meeting, I dug into the client's last three annual reports."
+    ],
+    "cloze": "I'll ____ the logs tonight and let you know what caused the crash.",
+    "clozeAnswer": "dig into",
+    "register": "neutral",
+    "commonMistake": "Learners write 'dig the data'. Add 'into': 'dig into the data'. In formal writing, prefer 'examine' or 'investigate'.",
+    "tags": [
+      "analysis",
+      "research"
+    ],
+    "synonyms": [
+      "investigate",
+      "examine",
+      "look into",
+      "explore"
+    ],
+    "opposites": [
+      "skim",
+      "gloss over"
+    ]
+  },
+  {
+    "id": "v-pv-2-056",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "talk into",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To persuade someone to do something.",
+    "ipa": "/ˌtɔk ˈɪntu/",
+    "collocations": [
+      "talk someone into doing something",
+      "talk the client into",
+      "be talked into",
+      "talk yourself into",
+      "try to talk someone into"
+    ],
+    "examples": [
+      "We talked the client into testing the new design with real users first.",
+      "I let myself be talked into a contract I didn't really want."
+    ],
+    "cloze": "He was ____ signing a three-year contract without reading it carefully.",
+    "clozeAnswer": "talked into",
+    "register": "neutral",
+    "commonMistake": "Learners write 'talk him to do it'. Use 'talk someone into + -ing': 'She talked me into joining.' The opposite is 'talk someone out of'.",
+    "tags": [
+      "persuasion"
+    ],
+    "synonyms": [
+      "persuade",
+      "convince",
+      "coax",
+      "win over"
+    ],
+    "opposites": [
+      "talk out of",
+      "dissuade",
+      "discourage"
+    ]
+  },
+  {
+    "id": "v-pv-2-057",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "buy into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To believe in an idea or plan and support it fully.",
+    "ipa": "/ˌbaɪ ˈɪntu/",
+    "collocations": [
+      "buy into the idea",
+      "buy into the vision",
+      "buy into the hype",
+      "fully buy into",
+      "get the team to buy into"
+    ],
+    "examples": [
+      "The project only worked because the whole team bought into the new process.",
+      "I don't buy into the claim that remote workers are less productive."
+    ],
+    "cloze": "It's hard to sell a strategy to clients if your own staff don't ____ it.",
+    "clozeAnswer": "buy into",
+    "register": "informal",
+    "commonMistake": "Learners write 'buy the idea in'. Say 'buy into the idea'; the noun is 'buy-in', as in 'We need buy-in from the board.'",
+    "tags": [
+      "persuasion",
+      "change"
+    ],
+    "synonyms": [
+      "accept",
+      "believe in",
+      "support",
+      "embrace"
+    ],
+    "opposites": [
+      "reject",
+      "doubt",
+      "question"
+    ]
+  },
+  {
+    "id": "v-pv-2-058",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "tap into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To get access to something valuable, such as a market, resource or feeling, and use it.",
+    "ipa": "/ˌtæp ˈɪntu/",
+    "collocations": [
+      "tap into a market",
+      "tap into talent",
+      "tap into resources",
+      "tap into demand",
+      "tap into the potential of"
+    ],
+    "examples": [
+      "Offering Spanish support helped us tap into the Latin American market.",
+      "Good teachers tap into students' natural curiosity."
+    ],
+    "cloze": "Remote hiring lets small firms ____ a global pool of talent.",
+    "clozeAnswer": "tap into",
+    "register": "neutral",
+    "commonMistake": "Learners write 'tap in the market'. Use 'tap into' + noun: 'tap into a new market'.",
+    "tags": [
+      "business",
+      "markets"
+    ],
+    "synonyms": [
+      "access",
+      "draw on",
+      "exploit",
+      "harness"
+    ],
+    "opposites": [
+      "miss out on",
+      "ignore"
+    ]
+  },
+  {
+    "id": "v-pv-2-059",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "delve into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To examine a subject in detail.",
+    "ipa": "/ˌdɛlv ˈɪntu/",
+    "collocations": [
+      "delve into the details",
+      "delve into the history of",
+      "delve deeper into",
+      "delve into the causes",
+      "delve into the data"
+    ],
+    "examples": [
+      "The second chapter delves into the causes of rising inequality.",
+      "Before we delve into the technical details, let me explain the business goal."
+    ],
+    "cloze": "This essay will ____ the reasons why young people are leaving rural areas.",
+    "clozeAnswer": "delve into",
+    "register": "academic",
+    "commonMistake": "Learners overuse 'delve into' in essays and emails. Keep it for a deep, detailed look, and vary it with 'examine' or 'explore'.",
+    "tags": [
+      "research",
+      "writing"
+    ],
+    "synonyms": [
+      "explore",
+      "examine",
+      "investigate",
+      "probe"
+    ],
+    "opposites": [
+      "skim over",
+      "gloss over",
+      "touch on"
+    ]
+  },
+  {
+    "id": "v-pv-2-060",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "feed into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To add to or influence something larger, such as a decision, plan or feeling.",
+    "ipa": "/ˌfid ˈɪntu/",
+    "collocations": [
+      "feed into the decision",
+      "feed into the report",
+      "feed into the roadmap",
+      "feed into fears",
+      "feed into the next phase"
+    ],
+    "examples": [
+      "Your feedback from the pilot will feed into the final design.",
+      "Negative headlines feed into public fears about crime."
+    ],
+    "cloze": "Results from the user survey will ____ next year's product roadmap.",
+    "clozeAnswer": "feed into",
+    "register": "business",
+    "commonMistake": "Learners write 'feed in the decision'. Use 'feed into' (become part of): 'This data feeds into the forecast.'",
+    "tags": [
+      "process",
+      "decisions"
+    ],
+    "synonyms": [
+      "contribute to",
+      "inform",
+      "shape",
+      "influence"
+    ]
+  },
+  {
+    "id": "v-pv-2-061",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "break into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To succeed in entering a new market, profession or area of activity.",
+    "ipa": "/ˌbreɪk ˈɪntu/",
+    "collocations": [
+      "break into a market",
+      "break into the industry",
+      "break into management",
+      "hard to break into",
+      "break into the top ten"
+    ],
+    "examples": [
+      "Breaking into the Japanese market took us almost three years.",
+      "Many graduates find it difficult to break into journalism without contacts."
+    ],
+    "cloze": "Our goal for next year is to ____ the healthcare sector.",
+    "clozeAnswer": "break into",
+    "register": "neutral",
+    "commonMistake": "Learners write 'break in the market'. 'Break in' means enter a building by force. For a market or career, say 'break into'.",
+    "tags": [
+      "career",
+      "markets"
+    ],
+    "synonyms": [
+      "enter",
+      "penetrate",
+      "get into",
+      "make inroads into"
+    ],
+    "opposites": [
+      "withdraw from",
+      "pull out of",
+      "exit"
+    ]
+  },
+  {
+    "id": "v-pv-2-062",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "read into",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To find a meaning in words or actions that may not really be there.",
+    "ipa": "/ˌrid ˈɪntu/",
+    "collocations": [
+      "read too much into",
+      "don't read anything into",
+      "read meaning into",
+      "read something into a comment",
+      "read into the silence"
+    ],
+    "examples": [
+      "Don't read too much into the client's short reply; he writes that way to everyone.",
+      "Analysts read a lot into the CEO's choice of words."
+    ],
+    "cloze": "What should investors ____ the CEO's sudden silence on the merger?",
+    "clozeAnswer": "read into",
+    "register": "neutral",
+    "commonMistake": "Learners write 'read in his comment'. Say 'read something into his comment', often 'read too much into it'.",
+    "tags": [
+      "communication",
+      "interpretation"
+    ],
+    "synonyms": [
+      "interpret",
+      "infer from",
+      "overinterpret"
+    ],
+    "opposites": [
+      "take at face value"
+    ]
+  },
+  {
+    "id": "v-pv-2-063",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "launch into",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To start doing something with energy, often suddenly and at great length.",
+    "ipa": "/ˌlɔntʃ ˈɪntu/",
+    "collocations": [
+      "launch into a speech",
+      "launch into an explanation",
+      "launch into an attack on",
+      "launch straight into",
+      "launch into a story"
+    ],
+    "examples": [
+      "Without any introduction, he launched into a 20-minute explanation of the code.",
+      "The minister launched into an attack on the opposition's tax plans."
+    ],
+    "cloze": "Before you ____ your pitch, ask the client a few questions about their goals.",
+    "clozeAnswer": "launch into",
+    "register": "neutral",
+    "commonMistake": "Learners write 'launch to a speech'. Use 'launch into'. It often suggests starting suddenly and talking for a long time.",
+    "tags": [
+      "speaking",
+      "communication"
+    ],
+    "synonyms": [
+      "embark on",
+      "plunge into",
+      "begin",
+      "start"
+    ],
+    "opposites": [
+      "wrap up",
+      "finish"
+    ]
+  },
+  {
+    "id": "v-pv-2-064",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "go over",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To check or examine something carefully; also, to explain or repeat it.",
+    "ipa": "/ˌɡoʊ ˈoʊvɚ/",
+    "collocations": [
+      "go over the details",
+      "go over the contract",
+      "go over the figures",
+      "go over it again",
+      "go over the plan"
+    ],
+    "examples": [
+      "Let's go over the timeline once more before we send it to the client.",
+      "My lawyer went over the contract line by line."
+    ],
+    "cloze": "Before the presentation, can we ____ the main numbers together?",
+    "clozeAnswer": "go over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'go over on the contract'. There is no extra preposition: 'go over the contract'.",
+    "tags": [
+      "meetings",
+      "review"
+    ],
+    "synonyms": [
+      "review",
+      "check",
+      "examine",
+      "run through"
+    ],
+    "opposites": [
+      "skim",
+      "skip"
+    ]
+  },
+  {
+    "id": "v-pv-2-065",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "take over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To take control of something, or to take responsibility for a job from someone else.",
+    "ipa": "/ˌteɪk ˈoʊvɚ/",
+    "collocations": [
+      "take over a company",
+      "take over the project",
+      "take over from someone",
+      "take over responsibility for",
+      "a hostile takeover"
+    ],
+    "examples": [
+      "Sara will take over the account while I'm on parental leave.",
+      "A larger competitor took over the startup last year."
+    ],
+    "cloze": "Who will ____ from you when you move to the new team?",
+    "clozeAnswer": "take over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'take over him' to mean replace him. Say 'take over from him'. The noun is 'takeover'.",
+    "tags": [
+      "business",
+      "roles"
+    ],
+    "synonyms": [
+      "assume control",
+      "acquire",
+      "replace",
+      "succeed"
+    ],
+    "opposites": [
+      "hand over",
+      "give up",
+      "relinquish"
+    ]
+  },
+  {
+    "id": "v-pv-2-066",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "hand over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To give something, or responsibility for something, to another person.",
+    "ipa": "/ˌhænd ˈoʊvɚ/",
+    "collocations": [
+      "hand over the files",
+      "hand over control",
+      "hand over to a colleague",
+      "hand over power",
+      "a smooth handover"
+    ],
+    "examples": [
+      "We'll hand over all source files and passwords once the final payment arrives.",
+      "The founder handed over day-to-day control to a new CEO."
+    ],
+    "cloze": "Once testing is complete, we'll ____ the project to your IT team.",
+    "clozeAnswer": "hand over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'hand over to him the files'. Put the object first: 'hand the files over to him' or 'hand over the files to him'.",
+    "tags": [
+      "projects",
+      "delivery"
+    ],
+    "synonyms": [
+      "give",
+      "transfer",
+      "pass on",
+      "hand off"
+    ],
+    "opposites": [
+      "take over",
+      "keep",
+      "retain"
+    ]
+  },
+  {
+    "id": "v-pv-2-067",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "think over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To consider something carefully before you make a decision.",
+    "ipa": "/ˌθɪŋk ˈoʊvɚ/",
+    "collocations": [
+      "think it over",
+      "think over the offer",
+      "think over the proposal",
+      "need time to think it over",
+      "think things over"
+    ],
+    "examples": [
+      "Thanks for the offer; I'd like a few days to think it over.",
+      "Take the weekend to think over our proposal and let us know."
+    ],
+    "cloze": "The client said she needs to ____ the quote with her partner before signing.",
+    "clozeAnswer": "think over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'think over about it'. Drop 'about': 'think it over' or 'think about it'. With 'it', the pronoun goes in the middle.",
+    "tags": [
+      "decisions"
+    ],
+    "synonyms": [
+      "consider",
+      "mull over",
+      "reflect on",
+      "weigh"
+    ],
+    "opposites": [
+      "rush into"
+    ]
+  },
+  {
+    "id": "v-pv-2-068",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "get over",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To recover from something bad, or to deal successfully with a problem.",
+    "ipa": "/ˌɡɛt ˈoʊvɚ/",
+    "collocations": [
+      "get over a setback",
+      "get over an illness",
+      "get over the shock",
+      "get over a fear of",
+      "can't get over"
+    ],
+    "examples": [
+      "It took the team a while to get over losing our biggest client.",
+      "Practicing in small meetings helped me get over my fear of public speaking."
+    ],
+    "cloze": "Once we ____ this technical hurdle, the rest of the project should be simple.",
+    "clozeAnswer": "get over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'get over from the illness'. There is no 'from': 'get over the illness'. 'I can't get over how fast it was' means 'I'm very surprised'.",
+    "tags": [
+      "resilience"
+    ],
+    "synonyms": [
+      "recover from",
+      "overcome",
+      "bounce back from"
+    ],
+    "opposites": [
+      "dwell on",
+      "succumb to"
+    ]
+  },
+  {
+    "id": "v-pv-2-069",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "run over",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To go beyond the planned time or budget.",
+    "ipa": "/ˌrʌn ˈoʊvɚ/",
+    "collocations": [
+      "run over time",
+      "run over budget",
+      "the meeting ran over",
+      "run over by ten minutes",
+      "run over schedule"
+    ],
+    "examples": [
+      "Sorry, my last call ran over, so I'll join you in five minutes.",
+      "The project ran over budget because of late changes to the design."
+    ],
+    "cloze": "Let's keep it short today; the last meeting ____ by forty minutes.",
+    "clozeAnswer": "ran over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the meeting was over the time'. Say 'the meeting ran over' or 'ran long'. 'Run over' can also mean hit with a car, so keep the context clear.",
+    "tags": [
+      "meetings",
+      "time"
+    ],
+    "synonyms": [
+      "overrun",
+      "run long",
+      "exceed"
+    ],
+    "opposites": [
+      "finish early",
+      "end on time"
+    ]
+  },
+  {
+    "id": "v-pv-2-070",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "win over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To persuade someone to support you or agree with you.",
+    "ipa": "/ˌwɪn ˈoʊvɚ/",
+    "collocations": [
+      "win over the client",
+      "win over critics",
+      "win over voters",
+      "win someone over",
+      "be won over by"
+    ],
+    "examples": [
+      "Our honest timeline won over a client who had been burned by other agencies.",
+      "The candidate's clear plan won over many undecided voters."
+    ],
+    "cloze": "A short live demo was enough to ____ the skeptical board members.",
+    "clozeAnswer": "win over",
+    "register": "neutral",
+    "commonMistake": "Learners say 'win the client' when they mean gain the client's support. 'Win a client' means get a new client; 'win the client over' means persuade them.",
+    "tags": [
+      "persuasion",
+      "sales"
+    ],
+    "synonyms": [
+      "persuade",
+      "convince",
+      "bring around",
+      "sway"
+    ],
+    "opposites": [
+      "alienate",
+      "put off",
+      "lose"
+    ]
+  },
+  {
+    "id": "v-pv-2-071",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "smooth over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To make a problem or disagreement seem less serious and easier to deal with.",
+    "ipa": "/ˌsmuð ˈoʊvɚ/",
+    "collocations": [
+      "smooth things over",
+      "smooth over differences",
+      "smooth over a disagreement",
+      "smooth over the tension",
+      "try to smooth over"
+    ],
+    "examples": [
+      "The account manager called the client to smooth things over after the outage.",
+      "A short apology can smooth over most small misunderstandings."
+    ],
+    "cloze": "She offered a free month of service to ____ the billing mistake.",
+    "clozeAnswer": "smooth over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'smooth out things' for a conflict. 'Smooth out' is for problems in a process; for relationships, say 'smooth things over'.",
+    "tags": [
+      "conflict",
+      "client care"
+    ],
+    "synonyms": [
+      "patch up",
+      "settle",
+      "resolve",
+      "calm"
+    ],
+    "opposites": [
+      "inflame",
+      "escalate",
+      "stir up"
+    ]
+  },
+  {
+    "id": "v-pv-2-072",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "blow over",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "(Of a problem, argument or scandal) to end and be forgotten.",
+    "ipa": "/ˌbloʊ ˈoʊvɚ/",
+    "collocations": [
+      "the scandal blew over",
+      "wait for it to blow over",
+      "it'll blow over",
+      "blow over quickly",
+      "the controversy blew over"
+    ],
+    "examples": [
+      "The controversy about the ad blew over within a week.",
+      "Don't panic about one bad review; these things usually blow over."
+    ],
+    "cloze": "The PR team advised the company to stay quiet until the criticism ____.",
+    "clozeAnswer": "blew over",
+    "register": "informal",
+    "commonMistake": "Learners write 'the problem blew away'. 'Blow away' is for wind or for impressing someone. For a problem that passes, use 'blow over'.",
+    "tags": [
+      "media",
+      "conflict"
+    ],
+    "synonyms": [
+      "pass",
+      "die down",
+      "subside",
+      "settle"
+    ],
+    "opposites": [
+      "escalate",
+      "flare up",
+      "intensify"
+    ]
+  },
+  {
+    "id": "v-pv-2-073",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "carry over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To move something to a later time, or to use something in a new situation.",
+    "ipa": "/ˌkæri ˈoʊvɚ/",
+    "collocations": [
+      "carry over unused hours",
+      "carry over to next year",
+      "carry over vacation days",
+      "carry over into",
+      "carry over skills"
+    ],
+    "examples": [
+      "Unused support hours can be carried over to the next month.",
+      "Skills from teaching carry over well into client work."
+    ],
+    "cloze": "Any tasks we don't finish this sprint will ____ to the next one.",
+    "clozeAnswer": "carry over",
+    "register": "business",
+    "commonMistake": "Learners write 'carry on the hours to next month'. 'Carry on' means continue. To move something to a later period, use 'carry over'.",
+    "tags": [
+      "planning",
+      "contracts"
+    ],
+    "synonyms": [
+      "transfer",
+      "roll over",
+      "carry forward",
+      "extend"
+    ],
+    "opposites": [
+      "expire",
+      "lapse"
+    ]
+  },
+  {
+    "id": "v-pv-2-074",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "mull over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To think carefully about something for a period of time.",
+    "ipa": "/ˌmʌl ˈoʊvɚ/",
+    "collocations": [
+      "mull over the offer",
+      "mull over a decision",
+      "mull it over",
+      "mull over the options",
+      "spend time mulling over"
+    ],
+    "examples": [
+      "The board is still mulling over whether to expand into Asia.",
+      "I mulled over the client's feedback all weekend before replying."
+    ],
+    "cloze": "Let me ____ your suggestions, and I'll send you a revised plan tomorrow.",
+    "clozeAnswer": "mull over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'mull about the offer'. Say 'mull over the offer' or 'mull it over'.",
+    "tags": [
+      "decisions",
+      "thinking"
+    ],
+    "synonyms": [
+      "consider",
+      "ponder",
+      "think over",
+      "reflect on"
+    ],
+    "opposites": [
+      "rush into",
+      "dismiss"
+    ]
+  },
+  {
+    "id": "v-pv-2-075",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "gloss over",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To avoid talking about a problem, or deal with it so quickly that it seems unimportant.",
+    "ipa": "/ˌɡlɑs ˈoʊvɚ/",
+    "collocations": [
+      "gloss over the problems",
+      "gloss over the details",
+      "gloss over the risks",
+      "gloss over differences",
+      "tend to gloss over"
+    ],
+    "examples": [
+      "The sales deck glossed over the product's security weaknesses.",
+      "Good reports don't gloss over failures; they explain what was learned."
+    ],
+    "cloze": "A weak essay will ____ the counterargument instead of answering it.",
+    "clozeAnswer": "gloss over",
+    "register": "neutral",
+    "commonMistake": "Learners use 'gloss over' to mean 'read quickly'. That is 'skim'. 'Gloss over' means hide a problem or treat it as small.",
+    "tags": [
+      "honesty",
+      "writing"
+    ],
+    "synonyms": [
+      "skate over",
+      "play down",
+      "brush aside",
+      "whitewash"
+    ],
+    "opposites": [
+      "address",
+      "highlight",
+      "confront"
+    ]
+  },
+  {
+    "id": "v-pv-2-076",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "paper over",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To hide a problem or disagreement instead of really fixing it.",
+    "ipa": "/ˌpeɪpɚ ˈoʊvɚ/",
+    "collocations": [
+      "paper over the cracks",
+      "paper over problems",
+      "paper over differences",
+      "paper over deep divisions",
+      "try to paper over"
+    ],
+    "examples": [
+      "A quick software patch only papered over the deeper design problem.",
+      "The joint statement papered over serious disagreements between the two governments."
+    ],
+    "cloze": "Giving discounts to unhappy clients just ____ the real issue of poor support.",
+    "clozeAnswer": "papers over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'paper the cracks'. The fixed phrase is 'paper over the cracks', and it always suggests the fix is only temporary.",
+    "tags": [
+      "problems",
+      "politics"
+    ],
+    "synonyms": [
+      "cover up",
+      "gloss over",
+      "conceal",
+      "mask"
+    ],
+    "opposites": [
+      "fix",
+      "address",
+      "resolve"
+    ]
+  },
+  {
+    "id": "v-pv-2-077",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "pore over",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To read or study something very carefully for a long time.",
+    "ipa": "/ˌpɔr ˈoʊvɚ/",
+    "collocations": [
+      "pore over the data",
+      "pore over documents",
+      "pore over the contract",
+      "pore over the details",
+      "spend hours poring over"
+    ],
+    "examples": [
+      "The lawyers spent two days poring over the contract.",
+      "She pored over customer reviews to understand why sales had fallen."
+    ],
+    "cloze": "Investors ____ every line of the annual report looking for warning signs.",
+    "clozeAnswer": "pored over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'pour over the documents' because the words sound the same. The correct spelling is 'pore over'.",
+    "tags": [
+      "research",
+      "reading"
+    ],
+    "synonyms": [
+      "scrutinize",
+      "examine",
+      "study",
+      "peruse"
+    ],
+    "opposites": [
+      "skim",
+      "glance at",
+      "flip through"
+    ]
+  },
+  {
+    "id": "v-pv-2-078",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "tide over",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To help someone through a short difficult period, usually by giving them money.",
+    "ipa": "/ˌtaɪd ˈoʊvɚ/",
+    "collocations": [
+      "tide someone over",
+      "tide us over until",
+      "enough to tide them over",
+      "a loan to tide the business over",
+      "tide over a difficult period"
+    ],
+    "examples": [
+      "A small loan tided the business over until the client paid the invoice.",
+      "The emergency fund should tide us over for three months."
+    ],
+    "cloze": "A short-term loan will ____ until the client's payment clears.",
+    "clozeAnswer": "tide us over",
+    "register": "neutral",
+    "commonMistake": "Learners write 'tide over the difficult period'. The usual pattern is 'tide someone over (until...)': 'This will tide us over until March.'",
+    "tags": [
+      "money",
+      "business"
+    ],
+    "synonyms": [
+      "sustain",
+      "keep going",
+      "support",
+      "see through"
+    ]
+  },
+  {
+    "id": "v-pv-2-079",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "talk through",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To discuss something in detail so that it is fully understood.",
+    "ipa": "/ˌtɔk ˈθru/",
+    "collocations": [
+      "talk through the options",
+      "talk someone through the process",
+      "talk through a problem",
+      "talk it through",
+      "talk through the plan"
+    ],
+    "examples": [
+      "Let's talk through the options before you make a decision.",
+      "Our engineer will talk your team through the new dashboard."
+    ],
+    "cloze": "Can we jump on a call and ____ the changes you'd like?",
+    "clozeAnswer": "talk through",
+    "register": "neutral",
+    "commonMistake": "Learners write 'talk about through'. Use 'talk through + noun' or 'talk someone through + noun'. It is close to 'walk through', which focuses on steps.",
+    "tags": [
+      "meetings",
+      "explaining"
+    ],
+    "synonyms": [
+      "discuss",
+      "go over",
+      "explain",
+      "walk through"
+    ]
+  },
+  {
+    "id": "v-pv-2-080",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "go through",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To experience something difficult; also, to examine something carefully from start to end.",
+    "ipa": "/ˌɡoʊ ˈθru/",
+    "collocations": [
+      "go through a difficult time",
+      "go through the document",
+      "go through the process",
+      "go through each step",
+      "go through major changes"
+    ],
+    "examples": [
+      "The company is going through a major restructuring.",
+      "I'll go through your comments and update the draft today."
+    ],
+    "cloze": "Every new client has to ____ a short onboarding process.",
+    "clozeAnswer": "go through",
+    "register": "neutral",
+    "commonMistake": "Learners write 'pass through a difficult time'. For experiences, say 'go through a difficult time'. 'Pass through' means travel across a place.",
+    "tags": [
+      "experience",
+      "review"
+    ],
+    "synonyms": [
+      "experience",
+      "undergo",
+      "review",
+      "examine"
+    ]
+  },
+  {
+    "id": "v-pv-2-081",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "get through",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To finish a large amount of work or survive a difficult period; also, to reach someone by phone.",
+    "ipa": "/ˌɡɛt ˈθru/",
+    "collocations": [
+      "get through the workload",
+      "get through a crisis",
+      "get through to someone",
+      "get through the day",
+      "get through the agenda"
+    ],
+    "examples": [
+      "We have a lot to get through today, so let's keep each update short.",
+      "I tried calling the bank all morning, but I couldn't get through."
+    ],
+    "cloze": "Strong teamwork helped us ____ the busiest month of the year.",
+    "clozeAnswer": "get through",
+    "register": "neutral",
+    "commonMistake": "Learners write 'I couldn't reach to him'. Say 'I couldn't get through to him' or 'I couldn't reach him'.",
+    "tags": [
+      "workload",
+      "resilience"
+    ],
+    "synonyms": [
+      "survive",
+      "finish",
+      "complete",
+      "cope with"
+    ],
+    "opposites": [
+      "give up",
+      "fail"
+    ]
+  },
+  {
+    "id": "v-pv-2-082",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "think through",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To consider all the possible effects and steps of a plan or decision.",
+    "ipa": "/ˌθɪŋk ˈθru/",
+    "collocations": [
+      "think through the consequences",
+      "think through the details",
+      "think it through",
+      "a well-thought-through plan",
+      "think through the risks"
+    ],
+    "examples": [
+      "The policy wasn't thought through, and it hurt the people it was meant to help.",
+      "Before you reply to an angry client, think through how your words might be read."
+    ],
+    "cloze": "We need to ____ the legal risks before launching in Europe.",
+    "clozeAnswer": "think through",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'think through' with 'think over'. 'Think over' means consider before deciding; 'think through' means work out all the effects and steps.",
+    "tags": [
+      "planning",
+      "decisions"
+    ],
+    "synonyms": [
+      "consider",
+      "work out",
+      "plan",
+      "analyze"
+    ],
+    "opposites": [
+      "rush",
+      "improvise"
+    ]
+  },
+  {
+    "id": "v-pv-2-083",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "run through",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To explain, check or practice something quickly from beginning to end.",
+    "ipa": "/ˌrʌn ˈθru/",
+    "collocations": [
+      "run through the agenda",
+      "run through the presentation",
+      "run through the main points",
+      "a quick run-through",
+      "run through the steps"
+    ],
+    "examples": [
+      "Let me quickly run through the agenda before we start.",
+      "We ran through the presentation twice before meeting the investors."
+    ],
+    "cloze": "I'll ____ the key changes in the new version, and then we can take questions.",
+    "clozeAnswer": "run through",
+    "register": "neutral",
+    "commonMistake": "Learners write 'run over the agenda' for a quick review. 'Run through' is far more common here. The noun is 'run-through': 'a quick run-through'.",
+    "tags": [
+      "meetings",
+      "presentations"
+    ],
+    "synonyms": [
+      "go over",
+      "review",
+      "rehearse",
+      "summarize"
+    ]
+  },
+  {
+    "id": "v-pv-2-084",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "follow through",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To finish an action you started or do what you promised.",
+    "ipa": "/ˌfɑloʊ ˈθru/",
+    "collocations": [
+      "follow through on a promise",
+      "follow through on commitments",
+      "follow through with a plan",
+      "fail to follow through",
+      "strong follow-through"
+    ],
+    "examples": [
+      "Clients trust us because we follow through on what we promise.",
+      "Many people make big New Year's plans but never follow through."
+    ],
+    "cloze": "If you announce a deadline to the client, make sure you ____ on it.",
+    "clozeAnswer": "follow through",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'follow through' and 'follow up'. 'Follow up' means contact someone again later; 'follow through' means complete what you promised.",
+    "tags": [
+      "reliability"
+    ],
+    "synonyms": [
+      "carry out",
+      "complete",
+      "deliver on",
+      "see through"
+    ],
+    "opposites": [
+      "drop",
+      "abandon",
+      "back out"
+    ]
+  },
+  {
+    "id": "v-pv-2-085",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "see through",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To continue something until it is finished; also (inseparable), to recognize that something is a trick or a lie.",
+    "ipa": "/ˌsi ˈθru/",
+    "collocations": [
+      "see the project through",
+      "see it through to the end",
+      "see through a lie",
+      "see through the excuses",
+      "see through the marketing"
+    ],
+    "examples": [
+      "Once I accept a project, I see it through, even when it gets difficult.",
+      "Customers quickly saw through the company's green marketing."
+    ],
+    "cloze": "Most voters ____ the minister's excuses.",
+    "clozeAnswer": "saw through",
+    "register": "neutral",
+    "commonMistake": "Learners use 'see through' only for glass. It also means recognize a lie ('see through the excuse') and finish something ('see it through').",
+    "tags": [
+      "honesty",
+      "persistence"
+    ],
+    "synonyms": [
+      "complete",
+      "persist with",
+      "detect",
+      "recognize"
+    ],
+    "opposites": [
+      "abandon",
+      "fall for",
+      "give up on"
+    ]
+  },
+  {
+    "id": "v-pv-2-086",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "push through",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To make a plan, law or deal be accepted quickly, even though people oppose it.",
+    "ipa": "/ˌpʊʃ ˈθru/",
+    "collocations": [
+      "push through reforms",
+      "push through a deal",
+      "push through changes",
+      "push through legislation",
+      "push a proposal through"
+    ],
+    "examples": [
+      "The government pushed through tax reforms despite strong protests.",
+      "The manager pushed the new tool through without asking the team."
+    ],
+    "cloze": "The CEO tried to ____ the merger before the board could object.",
+    "clozeAnswer": "push through",
+    "register": "neutral",
+    "commonMistake": "Learners write 'push forward the law' for approval. To force a law or decision to be accepted, use 'push through'.",
+    "tags": [
+      "politics",
+      "change"
+    ],
+    "synonyms": [
+      "force through",
+      "railroad",
+      "drive through"
+    ],
+    "opposites": [
+      "block",
+      "delay",
+      "shelve"
+    ]
+  },
+  {
+    "id": "v-pv-2-087",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "pull through",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To survive a serious illness or a very difficult situation.",
+    "ipa": "/ˌpʊl ˈθru/",
+    "collocations": [
+      "pull through a crisis",
+      "pull through the recession",
+      "the company pulled through",
+      "help someone pull through",
+      "pull through somehow"
+    ],
+    "examples": [
+      "Many small restaurants did not pull through the pandemic.",
+      "The company pulled through thanks to two loyal clients."
+    ],
+    "cloze": "With a new investor on board, the startup should ____.",
+    "clozeAnswer": "pull through",
+    "register": "neutral",
+    "commonMistake": "Learners use 'pull through' for finishing normal work. It is mainly for surviving danger; for difficult work, 'get through' is more natural.",
+    "tags": [
+      "resilience",
+      "business"
+    ],
+    "synonyms": [
+      "survive",
+      "recover",
+      "come through",
+      "get through"
+    ],
+    "opposites": [
+      "collapse",
+      "fail",
+      "go under"
+    ]
+  },
+  {
+    "id": "v-pv-2-088",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "come through",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To do what was needed or promised, especially at an important moment; also, (of an approval or result) to arrive.",
+    "ipa": "/ˌkʌm ˈθru/",
+    "collocations": [
+      "come through for someone",
+      "come through in the end",
+      "the funding came through",
+      "the approval came through",
+      "come through with the money"
+    ],
+    "examples": [
+      "Our designer really came through for us when the client moved the deadline.",
+      "The visa finally came through two days before my flight."
+    ],
+    "cloze": "We were worried about the loan, but the bank ____ just in time.",
+    "clozeAnswer": "came through",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the visa came' or 'the visa passed'. For an official approval that arrives, say 'the visa came through'.",
+    "tags": [
+      "reliability"
+    ],
+    "synonyms": [
+      "deliver",
+      "succeed",
+      "arrive",
+      "be approved"
+    ],
+    "opposites": [
+      "let down",
+      "fail"
+    ]
+  },
+  {
+    "id": "v-pv-2-089",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "muddle through",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To manage to do something without a clear plan or the right skills.",
+    "ipa": "/ˌmʌdəl ˈθru/",
+    "collocations": [
+      "muddle through somehow",
+      "manage to muddle through",
+      "muddle through without a plan",
+      "muddle through the crisis",
+      "muddle through the day"
+    ],
+    "examples": [
+      "Without a project manager, the team muddled through for months.",
+      "I muddled through my first client call, but I learned a lot from it."
+    ],
+    "cloze": "We can't just ____ again next year; we need a proper strategy.",
+    "clozeAnswer": "muddle through",
+    "register": "informal",
+    "commonMistake": "Learners use 'muddle through' as praise. It suggests a messy, unplanned success, not real skill.",
+    "tags": [
+      "work",
+      "planning"
+    ],
+    "synonyms": [
+      "get by",
+      "scrape by",
+      "manage",
+      "cope"
+    ],
+    "opposites": [
+      "excel",
+      "thrive"
+    ]
+  },
+  {
+    "id": "v-pv-2-090",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "get around",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To find a way to avoid a problem, rule or limit.",
+    "ipa": "/ˌɡɛt əˈraʊnd/",
+    "collocations": [
+      "get around a problem",
+      "get around the rules",
+      "get around a restriction",
+      "a way to get around",
+      "get around the limitation"
+    ],
+    "examples": [
+      "We got around the file size limit by splitting the upload into parts.",
+      "Some companies use loopholes to get around tax laws."
+    ],
+    "cloze": "Is there any way to ____ the platform's daily email limit?",
+    "clozeAnswer": "get around",
+    "register": "neutral",
+    "commonMistake": "Learners write 'get around of the problem'. Drop 'of': 'get around the problem'. Note that 'get around to' means finally find time to do something.",
+    "tags": [
+      "problem solving"
+    ],
+    "synonyms": [
+      "circumvent",
+      "bypass",
+      "work around",
+      "avoid"
+    ],
+    "opposites": [
+      "comply with",
+      "face"
+    ]
+  },
+  {
+    "id": "v-pv-2-091",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "shop around",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To compare prices or offers from different sellers before you choose one.",
+    "ipa": "/ˌʃɑp əˈraʊnd/",
+    "collocations": [
+      "shop around for a better deal",
+      "shop around for quotes",
+      "worth shopping around",
+      "shop around for insurance",
+      "clients shop around"
+    ],
+    "examples": [
+      "The client is shopping around, so our quote needs to be clear about value.",
+      "It's worth shopping around before you choose a web hosting provider."
+    ],
+    "cloze": "Before signing a loan, always ____ for the lowest interest rate.",
+    "clozeAnswer": "shop around",
+    "register": "neutral",
+    "commonMistake": "Learners write 'shop around the best price'. Use 'shop around for': 'shop around for the best price'.",
+    "tags": [
+      "sales",
+      "money"
+    ],
+    "synonyms": [
+      "compare prices",
+      "look around",
+      "compare offers"
+    ]
+  },
+  {
+    "id": "v-pv-2-092",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "ask around",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To ask several people for information, advice or help.",
+    "ipa": "/ˌæsk əˈraʊnd/",
+    "collocations": [
+      "ask around for recommendations",
+      "I'll ask around",
+      "ask around the office",
+      "ask around about",
+      "ask around for a contact"
+    ],
+    "examples": [
+      "I'll ask around and see if anyone knows a good translator.",
+      "She asked around the office before choosing a new accounting tool."
+    ],
+    "cloze": "If you need a reliable designer, I can ____ in my network.",
+    "clozeAnswer": "ask around",
+    "register": "informal",
+    "commonMistake": "Learners write 'ask around people'. It has no direct object: 'I'll ask around' or 'ask around for a recommendation'.",
+    "tags": [
+      "networking"
+    ],
+    "synonyms": [
+      "inquire",
+      "make inquiries",
+      "ask people"
+    ]
+  },
+  {
+    "id": "v-pv-2-093",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "come around",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To change your opinion and agree with something you did not like before.",
+    "ipa": "/ˌkʌm əˈraʊnd/",
+    "collocations": [
+      "come around to the idea",
+      "come around to our view",
+      "eventually come around",
+      "come around in the end",
+      "slowly come around"
+    ],
+    "examples": [
+      "The client didn't like the minimal design at first, but she came around to it.",
+      "Most of the team eventually came around to the new workflow."
+    ],
+    "cloze": "Give him time; he'll ____ once he sees the test results.",
+    "clozeAnswer": "come around",
+    "register": "neutral",
+    "commonMistake": "Learners write 'come around the idea'. Use 'come around to the idea'. British English says 'come round'; American English says 'come around'.",
+    "tags": [
+      "persuasion"
+    ],
+    "synonyms": [
+      "change your mind",
+      "be persuaded",
+      "agree",
+      "accept"
+    ],
+    "opposites": [
+      "resist",
+      "dig in"
+    ]
+  },
+  {
+    "id": "v-pv-2-094",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "turn around",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To make a failing business or situation successful; in business, also to complete work and send it back.",
+    "ipa": "/ˌtɝn əˈraʊnd/",
+    "collocations": [
+      "turn around a business",
+      "turn the company around",
+      "turn around edits quickly",
+      "turn things around",
+      "turnaround time"
+    ],
+    "examples": [
+      "The new CEO turned the company around in just two years.",
+      "We can usually turn around small changes within 24 hours."
+    ],
+    "cloze": "How fast can you ____ the edits if we send them tonight?",
+    "clozeAnswer": "turn around",
+    "register": "business",
+    "commonMistake": "Learners write 'return the edits in 24 hours'. In American business, you 'turn around' work (do it and send it back); the noun is 'turnaround time'.",
+    "tags": [
+      "business",
+      "deadlines"
+    ],
+    "synonyms": [
+      "revive",
+      "transform",
+      "complete",
+      "deliver"
+    ],
+    "opposites": [
+      "run down",
+      "ruin"
+    ]
+  },
+  {
+    "id": "v-pv-2-095",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "work around",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To find a way to deal with a problem or limit without solving it directly.",
+    "ipa": "/ˌwɝk əˈraʊnd/",
+    "collocations": [
+      "work around a problem",
+      "work around the schedule",
+      "work around a limitation",
+      "work around the client's availability",
+      "a temporary workaround"
+    ],
+    "examples": [
+      "Until the bug is fixed, we can work around it by exporting the data manually.",
+      "We'll work around your schedule and book the training for the evening."
+    ],
+    "cloze": "The API doesn't support bulk updates, but we found a way to ____ it.",
+    "clozeAnswer": "work around",
+    "register": "neutral",
+    "commonMistake": "Learners write 'make a work around'. The verb is 'work around' (two words); the noun is 'workaround' (one word).",
+    "tags": [
+      "problem solving",
+      "technology"
+    ],
+    "synonyms": [
+      "get around",
+      "bypass",
+      "circumvent",
+      "accommodate"
+    ],
+    "opposites": [
+      "fix",
+      "resolve"
+    ]
+  },
+  {
+    "id": "v-pv-2-096",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "revolve around",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To have something as the main subject, focus or interest.",
+    "ipa": "/rɪˈvɑlv əˈraʊnd/",
+    "collocations": [
+      "revolve around a central idea",
+      "revolve around money",
+      "the debate revolves around",
+      "revolve around the customer",
+      "life revolves around work"
+    ],
+    "examples": [
+      "The debate revolves around whether social media should be regulated like newspapers.",
+      "His whole life seemed to revolve around his job."
+    ],
+    "cloze": "Most of the client's questions ____ data security and privacy.",
+    "clozeAnswer": "revolved around",
+    "register": "neutral",
+    "commonMistake": "Learners write 'revolve on' or 'revolve about'. Use 'revolve around': 'The story revolves around a young doctor.'",
+    "tags": [
+      "discussion",
+      "writing"
+    ],
+    "synonyms": [
+      "center on",
+      "focus on",
+      "concern",
+      "be about"
+    ]
+  },
+  {
+    "id": "v-pv-2-097",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "kick around",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To discuss an idea in an informal way.",
+    "ipa": "/ˌkɪk əˈraʊnd/",
+    "collocations": [
+      "kick around ideas",
+      "kick an idea around",
+      "kick around some options",
+      "kick around names",
+      "be kicking around for years"
+    ],
+    "examples": [
+      "We kicked around a few names for the app before choosing one.",
+      "The idea of a four-day week has been kicking around the company for years."
+    ],
+    "cloze": "Let's meet tomorrow and ____ some ideas for the campaign.",
+    "clozeAnswer": "kick around",
+    "register": "informal",
+    "commonMistake": "Learners use 'kick around' in formal writing. It is informal; in an essay, use 'discuss' or 'consider'.",
+    "tags": [
+      "brainstorming"
+    ],
+    "synonyms": [
+      "discuss",
+      "toss around",
+      "brainstorm",
+      "explore"
+    ],
+    "opposites": [
+      "dismiss"
+    ]
+  },
+  {
+    "id": "v-pv-2-098",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "run across",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To find something or meet someone by chance.",
+    "ipa": "/ˌrʌn əˈkrɔs/",
+    "collocations": [
+      "run across an article",
+      "run across a problem",
+      "run across an old friend",
+      "run across a useful tool",
+      "happen to run across"
+    ],
+    "examples": [
+      "I ran across an interesting study on remote work while preparing the proposal.",
+      "If you run across any good examples of landing pages, send them to me."
+    ],
+    "cloze": "While checking the code, I ____ a function nobody had used in years.",
+    "clozeAnswer": "ran across",
+    "register": "neutral",
+    "commonMistake": "Learners write 'I found by chance an article'. More natural: 'I ran across an article' or 'I came across an article'.",
+    "tags": [
+      "research"
+    ],
+    "synonyms": [
+      "come across",
+      "stumble on",
+      "find",
+      "encounter"
+    ],
+    "opposites": [
+      "look for",
+      "seek"
+    ]
+  },
+  {
+    "id": "v-pv-2-099",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "get across",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To make an idea or message clearly understood.",
+    "ipa": "/ˌɡɛt əˈkrɔs/",
+    "collocations": [
+      "get your message across",
+      "get a point across",
+      "get the idea across",
+      "get across to an audience",
+      "hard to get across"
+    ],
+    "examples": [
+      "Short sentences help you get your message across in client emails.",
+      "The chart got the point across better than any paragraph could."
+    ],
+    "cloze": "She used a simple example to ____ a complex technical idea.",
+    "clozeAnswer": "get across",
+    "register": "neutral",
+    "commonMistake": "Learners write 'get across my message to them'. The usual order is 'get my message across (to them)'.",
+    "tags": [
+      "communication"
+    ],
+    "synonyms": [
+      "communicate",
+      "convey",
+      "put across",
+      "explain"
+    ],
+    "opposites": [
+      "confuse",
+      "obscure"
+    ]
+  },
+  {
+    "id": "v-pv-2-100",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "go along with",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To accept or agree with a plan or idea, often without arguing.",
+    "ipa": "/ˌɡoʊ əˈlɔŋ wɪð/",
+    "collocations": [
+      "go along with a plan",
+      "go along with the decision",
+      "go along with the majority",
+      "reluctantly go along with",
+      "go along with it"
+    ],
+    "examples": [
+      "I didn't love the new logo, but I went along with the client's choice.",
+      "Most of the board went along with the CEO's proposal."
+    ],
+    "cloze": "If you ____ every request without question, clients will expect it every time.",
+    "clozeAnswer": "go along with",
+    "register": "neutral",
+    "commonMistake": "Learners write 'go with along the plan'. The order is 'go along with the plan'.",
+    "tags": [
+      "decisions",
+      "agreement"
+    ],
+    "synonyms": [
+      "accept",
+      "agree to",
+      "comply with",
+      "support"
+    ],
+    "opposites": [
+      "oppose",
+      "object to",
+      "resist"
+    ]
+  },
+  {
+    "id": "v-pv-2-101",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "come along",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To make progress or develop; also, to appear or become available.",
+    "ipa": "/ˌkʌm əˈlɔŋ/",
+    "collocations": [
+      "come along nicely",
+      "how is it coming along?",
+      "come along well",
+      "when the right opportunity comes along",
+      "come along slowly"
+    ],
+    "examples": [
+      "How's the new website coming along?",
+      "The redesign is coming along nicely; we'll share a preview on Friday."
+    ],
+    "cloze": "Don't accept the first job offer; a better one may ____ next month.",
+    "clozeAnswer": "come along",
+    "register": "neutral",
+    "commonMistake": "Learners write 'How is the project going on?'. More natural: 'How is the project coming along?' or 'How is the project going?'",
+    "tags": [
+      "progress reports"
+    ],
+    "synonyms": [
+      "progress",
+      "develop",
+      "arrive",
+      "appear"
+    ],
+    "opposites": [
+      "stall"
+    ]
+  },
+  {
+    "id": "v-pv-2-102",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "play along",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To pretend to agree or cooperate with someone, often to avoid trouble.",
+    "ipa": "/ˌpleɪ əˈlɔŋ/",
+    "collocations": [
+      "play along with the idea",
+      "play along for now",
+      "decide to play along",
+      "play along with the joke",
+      "refuse to play along"
+    ],
+    "examples": [
+      "I knew the deadline was unrealistic, but I played along to avoid an argument.",
+      "When the client joked about our slow coffee machine, the team played along."
+    ],
+    "cloze": "She didn't believe the story, but she decided to ____ to keep the meeting friendly.",
+    "clozeAnswer": "play along",
+    "register": "informal",
+    "commonMistake": "Learners confuse 'play along' with 'go along with'. 'Play along' suggests pretending; 'go along with' means you really accept something.",
+    "tags": [
+      "social skills"
+    ],
+    "synonyms": [
+      "go along with",
+      "cooperate",
+      "humor"
+    ],
+    "opposites": [
+      "refuse",
+      "resist"
+    ]
+  },
+  {
+    "id": "v-pv-2-103",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "string along",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To keep someone waiting or hoping by making promises you do not keep.",
+    "ipa": "/ˌstrɪŋ əˈlɔŋ/",
+    "collocations": [
+      "string someone along",
+      "string a client along",
+      "be strung along",
+      "string along for months",
+      "string someone along with promises"
+    ],
+    "examples": [
+      "The investor strung us along for months and then said no.",
+      "Don't string clients along; if you can't do the work, say so early."
+    ],
+    "cloze": "For months we were ____ by a vendor that kept promising a new version.",
+    "clozeAnswer": "strung along",
+    "register": "informal",
+    "commonMistake": "Learners write 'string along with someone' for this meaning. Put the person in the middle: 'string someone along'.",
+    "tags": [
+      "trust",
+      "negotiation"
+    ],
+    "synonyms": [
+      "mislead",
+      "lead on",
+      "deceive",
+      "keep someone hanging"
+    ],
+    "opposites": [
+      "be upfront with",
+      "level with"
+    ]
+  },
+  {
+    "id": "v-pv-2-104",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "go about",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To start working on a task, or the way you deal with it.",
+    "ipa": "/ˌɡoʊ əˈbaʊt/",
+    "collocations": [
+      "go about solving a problem",
+      "how to go about it",
+      "go about the task",
+      "the best way to go about",
+      "go about your business"
+    ],
+    "examples": [
+      "What's the best way to go about asking a client for a testimonial?",
+      "I'm not sure how to go about changing our payment terms."
+    ],
+    "cloze": "If you wanted to switch careers, how would you ____ it?",
+    "clozeAnswer": "go about",
+    "register": "neutral",
+    "commonMistake": "Learners write 'how to go about to solve it'. Use '-ing' after it: 'how to go about solving it'.",
+    "tags": [
+      "problem solving"
+    ],
+    "synonyms": [
+      "approach",
+      "tackle",
+      "handle",
+      "deal with"
+    ]
+  },
+  {
+    "id": "v-pv-2-105",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "come about",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To happen, especially in a way that needs to be explained.",
+    "ipa": "/ˌkʌm əˈbaʊt/",
+    "collocations": [
+      "how did this come about?",
+      "the change came about",
+      "come about as a result of",
+      "come about through",
+      "come about by chance"
+    ],
+    "examples": [
+      "The partnership came about through a chance meeting at a conference.",
+      "Historians disagree about how the revolution came about."
+    ],
+    "cloze": "Can you explain how this billing error ____?",
+    "clozeAnswer": "came about",
+    "register": "neutral",
+    "commonMistake": "Learners use it in the passive: 'The change was come about by new laws.' It has no object and no passive: 'The change came about because of new laws.' To name the cause as the subject, use 'bring about': 'New laws brought about the change.'",
+    "tags": [
+      "cause and effect"
+    ],
+    "synonyms": [
+      "happen",
+      "occur",
+      "arise",
+      "result"
+    ]
+  },
+  {
+    "id": "v-pv-2-106",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "set about",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To start doing something in a determined way.",
+    "ipa": "/ˌsɛt əˈbaʊt/",
+    "collocations": [
+      "set about the task",
+      "set about fixing",
+      "set about rebuilding",
+      "set about doing something",
+      "immediately set about"
+    ],
+    "examples": [
+      "The new manager immediately set about reducing costs.",
+      "After the feedback, we set about rewriting the onboarding emails."
+    ],
+    "cloze": "After the merger, the IT team ____ combining two very different systems.",
+    "clozeAnswer": "set about",
+    "register": "neutral",
+    "commonMistake": "Learners write 'set about to fix it'. Use '-ing' or a noun: 'set about fixing it', 'set about the task'.",
+    "tags": [
+      "work",
+      "action"
+    ],
+    "synonyms": [
+      "begin",
+      "start",
+      "tackle",
+      "embark on"
+    ],
+    "opposites": [
+      "delay",
+      "postpone"
+    ]
+  },
+  {
+    "id": "v-pv-2-107",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "go ahead",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To start or continue with something that was planned; also, to give permission.",
+    "ipa": "/ˌɡoʊ əˈhɛd/",
+    "collocations": [
+      "go ahead with the plan",
+      "get the go-ahead",
+      "go ahead as planned",
+      "the meeting will go ahead",
+      "go ahead and send it"
+    ],
+    "examples": [
+      "If you're happy with the quote, we'll go ahead with the design phase.",
+      "Despite the rain, the event went ahead as planned."
+    ],
+    "cloze": "Once the client approves the budget, we can ____ with development.",
+    "clozeAnswer": "go ahead",
+    "register": "neutral",
+    "commonMistake": "Learners write 'go ahead the project'. Use 'go ahead with the project'. The noun is 'the go-ahead': 'We got the go-ahead.'",
+    "tags": [
+      "approval",
+      "projects"
+    ],
+    "synonyms": [
+      "proceed",
+      "continue",
+      "start",
+      "begin"
+    ],
+    "opposites": [
+      "call off",
+      "hold off",
+      "cancel"
+    ]
+  },
+  {
+    "id": "v-pv-2-108",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "plan ahead",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To prepare carefully for the future before it happens.",
+    "ipa": "/ˌplæn əˈhɛd/",
+    "collocations": [
+      "plan ahead for",
+      "plan ahead carefully",
+      "it pays to plan ahead",
+      "plan ahead for busy periods",
+      "plan ahead financially"
+    ],
+    "examples": [
+      "Freelancers need to plan ahead for months when work is slow.",
+      "If we plan ahead, the holiday season won't be so stressful."
+    ],
+    "cloze": "Smart students ____ and start revising weeks before the exam.",
+    "clozeAnswer": "plan ahead",
+    "register": "neutral",
+    "commonMistake": "Learners write 'plan before' or 'pre-plan'. The natural phrase is 'plan ahead'.",
+    "tags": [
+      "planning"
+    ],
+    "synonyms": [
+      "prepare",
+      "plan in advance",
+      "think ahead",
+      "anticipate"
+    ],
+    "opposites": [
+      "improvise",
+      "wing it"
+    ]
+  },
+  {
+    "id": "v-pv-2-109",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "get ahead",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To be successful and make progress, especially in your career.",
+    "ipa": "/ˌɡɛt əˈhɛd/",
+    "collocations": [
+      "get ahead in your career",
+      "get ahead of the competition",
+      "get ahead of the problem",
+      "get ahead in life",
+      "the skills to get ahead"
+    ],
+    "examples": [
+      "Strong English is one of the fastest ways to get ahead in international business.",
+      "We want to get ahead of the issue before customers notice it."
+    ],
+    "cloze": "Many young professionals believe they must work long hours to ____.",
+    "clozeAnswer": "get ahead",
+    "register": "neutral",
+    "commonMistake": "Learners write 'go ahead in my career'. 'Go ahead' means proceed. For career success, say 'get ahead'.",
+    "tags": [
+      "career"
+    ],
+    "synonyms": [
+      "succeed",
+      "advance",
+      "progress",
+      "prosper"
+    ],
+    "opposites": [
+      "fall behind",
+      "lag behind"
+    ]
+  },
+  {
+    "id": "v-pv-2-110",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "press ahead",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To continue with something in a determined way, even when there are problems.",
+    "ipa": "/ˌprɛs əˈhɛd/",
+    "collocations": [
+      "press ahead with plans",
+      "press ahead with reforms",
+      "press ahead regardless",
+      "decide to press ahead",
+      "press ahead despite opposition"
+    ],
+    "examples": [
+      "The company pressed ahead with the launch despite the negative reviews.",
+      "We'll press ahead with phase two while the lawyers review the contract."
+    ],
+    "cloze": "The government plans to ____ with the new tax despite strong opposition.",
+    "clozeAnswer": "press ahead",
+    "register": "formal",
+    "commonMistake": "Learners write 'press forward the plan'. Say 'press ahead with the plan'. It suggests determination despite problems.",
+    "tags": [
+      "determination",
+      "policy"
+    ],
+    "synonyms": [
+      "push ahead",
+      "proceed",
+      "forge ahead",
+      "persevere"
+    ],
+    "opposites": [
+      "back down",
+      "hold off",
+      "abandon"
+    ]
+  },
+  {
+    "id": "v-pv-2-111",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "forge ahead",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To make strong progress, or to continue firmly despite difficulties.",
+    "ipa": "/ˌfɔrdʒ əˈhɛd/",
+    "collocations": [
+      "forge ahead with plans",
+      "forge ahead despite",
+      "forge ahead in the market",
+      "continue to forge ahead",
+      "forge ahead regardless"
+    ],
+    "examples": [
+      "While competitors cut back, the company forged ahead with its expansion in Asia.",
+      "The team forged ahead despite losing two senior engineers."
+    ],
+    "cloze": "Some countries are ____ with renewable energy while others are still debating it.",
+    "clozeAnswer": "forging ahead",
+    "register": "formal",
+    "commonMistake": "Learners link 'forge ahead' with 'forge' (to make an illegal copy). In 'forge ahead', it means move forward strongly; it has nothing to do with fake documents.",
+    "tags": [
+      "progress",
+      "determination"
+    ],
+    "synonyms": [
+      "press ahead",
+      "push on",
+      "advance",
+      "make headway"
+    ],
+    "opposites": [
+      "stall",
+      "fall behind",
+      "retreat"
+    ]
+  },
+  {
+    "id": "v-pv-2-112",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "move forward",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To make progress, or to continue to the next stage of a plan.",
+    "ipa": "/ˌmuv ˈfɔrwɚd/",
+    "collocations": [
+      "move forward with the project",
+      "the best way to move forward",
+      "move forward on the deal",
+      "ready to move forward",
+      "going forward"
+    ],
+    "examples": [
+      "Are you happy for us to move forward with the second option?",
+      "To move forward, we need a decision on the budget."
+    ],
+    "cloze": "Once we have your signed contract, we can ____ with the design work.",
+    "clozeAnswer": "move forward",
+    "register": "business",
+    "commonMistake": "Learners write 'move forward the project'. Add 'with': 'move forward with the project'. 'Going forward' (from now on) is common in business but easy to overuse.",
+    "tags": [
+      "projects",
+      "decisions"
+    ],
+    "synonyms": [
+      "proceed",
+      "progress",
+      "advance",
+      "go ahead"
+    ],
+    "opposites": [
+      "stall",
+      "hold off"
+    ]
+  },
+  {
+    "id": "v-pv-2-113",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "bring forward",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To move an event to an earlier date or time; also, to suggest an idea for discussion.",
+    "ipa": "/ˌbrɪŋ ˈfɔrwɚd/",
+    "collocations": [
+      "bring forward the deadline",
+      "bring forward a meeting",
+      "bring forward the launch",
+      "bring forward proposals",
+      "be brought forward to"
+    ],
+    "examples": [
+      "The client wants to bring forward the launch by two weeks.",
+      "Can we bring the meeting forward to 10 a.m.?"
+    ],
+    "cloze": "Because of the trade show, we had to ____ the delivery date.",
+    "clozeAnswer": "bring forward",
+    "register": "business",
+    "commonMistake": "Learners mix up 'bring forward' (earlier) and 'push back' (later). In American English, 'move up' is also very common for an earlier date.",
+    "tags": [
+      "scheduling",
+      "deadlines"
+    ],
+    "synonyms": [
+      "move up",
+      "advance",
+      "reschedule earlier"
+    ],
+    "opposites": [
+      "postpone",
+      "push back",
+      "delay"
+    ]
+  },
+  {
+    "id": "v-pv-2-114",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "put forward",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To suggest an idea, plan or person for other people to consider.",
+    "ipa": "/ˌpʊt ˈfɔrwɚd/",
+    "collocations": [
+      "put forward a proposal",
+      "put forward an argument",
+      "put forward a theory",
+      "put forward a candidate",
+      "put forward a plan"
+    ],
+    "examples": [
+      "Several solutions were put forward at the meeting, but none was chosen.",
+      "In the essay, the writer puts forward a strong argument for a carbon tax."
+    ],
+    "cloze": "The committee ____ three proposals for reducing traffic in the city center.",
+    "clozeAnswer": "put forward",
+    "register": "formal",
+    "commonMistake": "Learners write 'put on a proposal'. Use 'put forward a proposal' (formal) or simply 'propose'.",
+    "tags": [
+      "argument",
+      "ideas"
+    ],
+    "synonyms": [
+      "propose",
+      "suggest",
+      "present",
+      "advance"
+    ],
+    "opposites": [
+      "withdraw",
+      "reject"
+    ]
+  },
+  {
+    "id": "v-pv-2-115",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "carry forward",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To move an amount, task or lesson to a later period and use it there.",
+    "ipa": "/ˌkæri ˈfɔrwɚd/",
+    "collocations": [
+      "carry forward losses",
+      "carry forward the balance",
+      "carry forward to next year",
+      "carry forward lessons",
+      "carry the work forward"
+    ],
+    "examples": [
+      "The company can carry forward its losses to reduce taxes in future years.",
+      "We want to carry forward what we learned from the pilot into the full rollout."
+    ],
+    "cloze": "Any unused budget will be ____ to the next financial year.",
+    "clozeAnswer": "carried forward",
+    "register": "business",
+    "commonMistake": "Learners confuse 'carry forward' and 'carry on'. 'Carry forward' moves something to a later period; 'carry on' means continue.",
+    "tags": [
+      "finance",
+      "planning"
+    ],
+    "synonyms": [
+      "carry over",
+      "transfer",
+      "roll over"
+    ],
+    "opposites": [
+      "write off"
+    ]
+  },
+  {
+    "id": "v-pv-2-116",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "fall apart",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To fail completely, stop working, or break into pieces.",
+    "ipa": "/ˌfɔl əˈpɑrt/",
+    "collocations": [
+      "the deal fell apart",
+      "plans fall apart",
+      "the team fell apart",
+      "start to fall apart",
+      "fall apart at the last minute"
+    ],
+    "examples": [
+      "The deal fell apart when the investor asked for more control.",
+      "Without regular communication, remote teams can fall apart quickly."
+    ],
+    "cloze": "The merger talks ____ after the two sides disagreed on price.",
+    "clozeAnswer": "fell apart",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the project fell down'. For plans, deals or relationships that fail, use 'fall apart' or 'fall through'.",
+    "tags": [
+      "failure",
+      "business"
+    ],
+    "synonyms": [
+      "collapse",
+      "break down",
+      "fail",
+      "crumble"
+    ],
+    "opposites": [
+      "come together",
+      "hold together"
+    ]
+  },
+  {
+    "id": "v-pv-2-117",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "tell apart",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To see the difference between two people or things that look very similar.",
+    "ipa": "/ˌtɛl əˈpɑrt/",
+    "collocations": [
+      "tell them apart",
+      "hard to tell apart",
+      "tell the two versions apart",
+      "can't tell apart",
+      "easy to tell apart"
+    ],
+    "examples": [
+      "The two designs are so similar that the client couldn't tell them apart.",
+      "Many learners can't tell 'affect' and 'effect' apart."
+    ],
+    "cloze": "The two versions of the logo are almost impossible to ____.",
+    "clozeAnswer": "tell apart",
+    "register": "neutral",
+    "commonMistake": "Learners write 'tell the difference of them'. Say 'tell them apart' or 'tell the difference between them'.",
+    "tags": [
+      "language",
+      "comparison"
+    ],
+    "synonyms": [
+      "distinguish",
+      "differentiate",
+      "discriminate between"
+    ],
+    "opposites": [
+      "confuse",
+      "mix up"
+    ]
+  },
+  {
+    "id": "v-pv-2-118",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "take apart",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To separate something into its parts; also, to criticize an argument or piece of work thoroughly.",
+    "ipa": "/ˌteɪk əˈpɑrt/",
+    "collocations": [
+      "take apart an argument",
+      "take apart a machine",
+      "take apart the code",
+      "take the plan apart",
+      "take apart piece by piece"
+    ],
+    "examples": [
+      "The reviewer took apart every claim in the report.",
+      "Engineers took the device apart to find the fault."
+    ],
+    "cloze": "In the debate, she calmly ____ her opponent's argument, point by point.",
+    "clozeAnswer": "took apart",
+    "register": "neutral",
+    "commonMistake": "Learners use 'take apart' only for machines. It is also used for arguments and work: 'She took his argument apart.'",
+    "tags": [
+      "argument",
+      "analysis"
+    ],
+    "synonyms": [
+      "dismantle",
+      "disassemble",
+      "demolish",
+      "pick apart"
+    ],
+    "opposites": [
+      "assemble",
+      "put together",
+      "build"
+    ]
+  },
+  {
+    "id": "v-pv-2-119",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "phrasal-verb",
+    "phrase": "pick apart",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To examine something very critically in order to find every weakness.",
+    "ipa": "/ˌpɪk əˈpɑrt/",
+    "collocations": [
+      "pick apart an argument",
+      "pick apart a proposal",
+      "pick apart the details",
+      "pick apart every word",
+      "be picked apart by critics"
+    ],
+    "examples": [
+      "The client picked apart every line of our first proposal.",
+      "Examiners will pick apart an essay that makes claims without evidence."
+    ],
+    "cloze": "Critics ____ the government's figures within hours of their release.",
+    "clozeAnswer": "picked apart",
+    "register": "neutral",
+    "commonMistake": "Learners write 'pick apart from the report'. There is no 'from': 'pick apart the report' or 'pick it apart'. It sounds more negative than 'review'.",
+    "tags": [
+      "criticism",
+      "feedback"
+    ],
+    "synonyms": [
+      "criticize",
+      "dissect",
+      "take apart",
+      "find fault with"
+    ],
+    "opposites": [
+      "praise",
+      "endorse"
+    ]
+  },
+  {
+    "id": "v-pv-2-120",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "get by",
+    "pos": "phrasal verb (intransitive)",
+    "meaning": "To manage to live or work with only just enough money, knowledge or resources.",
+    "ipa": "/ˌɡɛt ˈbaɪ/",
+    "collocations": [
+      "get by on a small salary",
+      "get by with basic English",
+      "barely get by",
+      "get by without help",
+      "struggle to get by"
+    ],
+    "examples": [
+      "Many students get by on part-time jobs and loans.",
+      "You can get by with basic English, but clients notice the difference at C1."
+    ],
+    "cloze": "During our first year of freelancing, we barely ____ on two small contracts.",
+    "clozeAnswer": "got by",
+    "register": "neutral",
+    "commonMistake": "Learners mix up the prepositions. Use 'get by on' an amount of money ('get by on $2,000 a month') and 'get by with' skills or tools.",
+    "tags": [
+      "money",
+      "skills"
+    ],
+    "synonyms": [
+      "manage",
+      "cope",
+      "survive",
+      "make ends meet"
+    ],
+    "opposites": [
+      "thrive",
+      "prosper"
+    ]
+  },
+  {
+    "id": "v-pv-2-121",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "go by",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To use information or rules to help you decide or judge; also, (of time) to pass.",
+    "ipa": "/ˌɡoʊ ˈbaɪ/",
+    "collocations": [
+      "go by the book",
+      "go by the data",
+      "go by what the client says",
+      "as time goes by",
+      "going by the figures"
+    ],
+    "examples": [
+      "Going by last year's numbers, we should expect a busy December.",
+      "Don't just go by the first review you read."
+    ],
+    "cloze": "If we ____ the contract, the client must pay within 30 days.",
+    "clozeAnswer": "go by",
+    "register": "neutral",
+    "commonMistake": "Learners say 'time goes past'. Say 'time goes by'. For decisions, 'going by the numbers' is the natural spoken way to say 'according to the numbers'.",
+    "tags": [
+      "decisions",
+      "rules"
+    ],
+    "synonyms": [
+      "follow",
+      "rely on",
+      "be guided by",
+      "pass"
+    ],
+    "opposites": [
+      "ignore",
+      "disregard"
+    ]
+  },
+  {
+    "id": "v-pv-2-122",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "phrasal-verb",
+    "phrase": "run by",
+    "pos": "phrasal verb (separable)",
+    "meaning": "To tell someone about an idea or plan to get their opinion or approval.",
+    "ipa": "/ˌrʌn ˈbaɪ/",
+    "collocations": [
+      "run something by someone",
+      "run it by my manager",
+      "run the idea by the team",
+      "run a few options by you",
+      "worth running by legal"
+    ],
+    "examples": [
+      "Let me run this by my manager before I confirm the price.",
+      "Can I run a few ideas by you before tomorrow's call?"
+    ],
+    "cloze": "Before we publish the article, it needs to be ____ the legal team.",
+    "clozeAnswer": "run by",
+    "register": "neutral",
+    "commonMistake": "Learners write 'run by my manager this idea'. The object goes in the middle: 'run this idea by my manager'.",
+    "tags": [
+      "approval",
+      "communication"
+    ],
+    "synonyms": [
+      "check with",
+      "consult",
+      "ask",
+      "float"
+    ]
+  },
+  {
+    "id": "v-pv-2-123",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "stand by",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To continue to support a person, decision or statement; also, to be ready to act.",
+    "ipa": "/ˌstænd ˈbaɪ/",
+    "collocations": [
+      "stand by a decision",
+      "stand by your word",
+      "stand by a colleague",
+      "stand by for updates",
+      "stand by the statement"
+    ],
+    "examples": [
+      "We stand by our estimate, but we can reduce the scope if the budget is tight.",
+      "Good leaders stand by their team when things go wrong."
+    ],
+    "cloze": "The newspaper ____ its story even after the minister threatened to sue.",
+    "clozeAnswer": "stood by",
+    "register": "neutral",
+    "commonMistake": "Learners write 'stand with my decision'. Say 'stand by my decision'. 'Stand by' alone can also mean wait and be ready: 'Please stand by.'",
+    "tags": [
+      "loyalty",
+      "decisions"
+    ],
+    "synonyms": [
+      "support",
+      "stick by",
+      "uphold",
+      "defend"
+    ],
+    "opposites": [
+      "back down from",
+      "abandon",
+      "betray"
+    ]
+  },
+  {
+    "id": "v-pv-2-124",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "abide by",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To accept and follow a rule, law, agreement or decision.",
+    "ipa": "/əˈbaɪd baɪ/",
+    "collocations": [
+      "abide by the rules",
+      "abide by the terms",
+      "abide by the law",
+      "abide by the decision",
+      "agree to abide by"
+    ],
+    "examples": [
+      "Both parties agree to abide by the terms of this contract.",
+      "Companies operating in the EU must abide by strict data protection rules."
+    ],
+    "cloze": "All contractors must ____ our security policy when handling client data.",
+    "clozeAnswer": "abide by",
+    "register": "formal",
+    "commonMistake": "Learners write 'abide the rules' or 'abide to the rules'. Always use 'abide by the rules'.",
+    "tags": [
+      "contracts",
+      "law"
+    ],
+    "synonyms": [
+      "comply with",
+      "follow",
+      "obey",
+      "adhere to"
+    ],
+    "opposites": [
+      "break",
+      "violate",
+      "breach"
+    ]
+  },
+  {
+    "id": "v-pv-2-125",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "phrasal-verb",
+    "phrase": "come by",
+    "pos": "phrasal verb (inseparable)",
+    "meaning": "To get or find something, especially something that is rare or difficult to get.",
+    "ipa": "/ˌkʌm ˈbaɪ/",
+    "collocations": [
+      "hard to come by",
+      "difficult to come by",
+      "come by information",
+      "jobs are hard to come by",
+      "how did you come by"
+    ],
+    "examples": [
+      "Reliable data on small businesses is hard to come by.",
+      "Good senior developers are difficult to come by in this market."
+    ],
+    "cloze": "In a recession, well-paid jobs are hard to ____.",
+    "clozeAnswer": "come by",
+    "register": "neutral",
+    "commonMistake": "Learners write 'hard to find out' for something rare. The natural phrase is 'hard to come by': 'Good data is hard to come by.'",
+    "tags": [
+      "resources",
+      "work"
+    ],
+    "synonyms": [
+      "obtain",
+      "get",
+      "find",
+      "acquire"
+    ],
+    "opposites": [
+      "lose"
+    ]
+  }
+]

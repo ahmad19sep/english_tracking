@@ -1,0 +1,3859 @@
+[
+  {
+    "id": "v-w-01-001",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "abandon",
+    "pos": "verb",
+    "meaning": "To stop doing or supporting something before it is finished, usually because it no longer seems possible or useful.",
+    "ipa": "/əˈbændən/",
+    "collocations": [
+      "abandon a plan",
+      "abandon a project",
+      "abandon an idea",
+      "be forced to abandon",
+      "abandon hope of"
+    ],
+    "examples": [
+      "The startup abandoned its mobile app after two years of weak sales.",
+      "Many students abandon online courses within the first few weeks."
+    ],
+    "cloze": "After the client cut the budget, we had to ____ the redesign and focus on bug fixes.",
+    "clozeAnswer": "abandon",
+    "register": "neutral",
+    "commonMistake": "Learners write 'abandon from a plan'. 'Abandon' takes a direct object: 'abandon the plan', not 'abandon from the plan'.",
+    "tags": [
+      "work",
+      "change"
+    ],
+    "family": [
+      "abandon (verb)",
+      "abandonment (noun)",
+      "abandoned (adjective)"
+    ],
+    "synonyms": [
+      "give up",
+      "drop",
+      "scrap",
+      "discontinue"
+    ],
+    "opposites": [
+      "continue",
+      "pursue",
+      "persist with"
+    ]
+  },
+  {
+    "id": "v-w-01-002",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "abolish",
+    "pos": "verb",
+    "meaning": "To officially end a law, system or practice.",
+    "ipa": "/əˈbɑlɪʃ/",
+    "collocations": [
+      "abolish a law",
+      "abolish a tax",
+      "abolish the death penalty",
+      "calls to abolish",
+      "abolish a requirement"
+    ],
+    "examples": [
+      "Several countries have abolished the death penalty in the last fifty years.",
+      "The company abolished its strict dress code to attract younger staff."
+    ],
+    "cloze": "Some economists argue that governments should ____ sales taxes on basic food items.",
+    "clozeAnswer": "abolish",
+    "register": "formal",
+    "commonMistake": "Do not use 'abolish' for small personal actions: not 'I abolished my gym membership' but 'I canceled my gym membership'. 'Abolish' is for laws, systems and official practices.",
+    "tags": [
+      "society",
+      "law"
+    ],
+    "family": [
+      "abolish (verb)",
+      "abolition (noun)",
+      "abolitionist (noun)"
+    ],
+    "synonyms": [
+      "eliminate",
+      "do away with",
+      "scrap",
+      "repeal"
+    ],
+    "opposites": [
+      "introduce",
+      "establish",
+      "retain"
+    ]
+  },
+  {
+    "id": "v-w-01-003",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "abrasive",
+    "pos": "adjective",
+    "meaning": "Rude and unkind in a way that upsets or annoys people, often without meaning to.",
+    "ipa": "/əˈbreɪsɪv/",
+    "collocations": [
+      "an abrasive manner",
+      "an abrasive personality",
+      "come across as abrasive",
+      "an abrasive tone",
+      "blunt and abrasive"
+    ],
+    "examples": [
+      "Her feedback was accurate, but her abrasive manner made the team defensive.",
+      "Short replies written in capital letters can come across as abrasive to clients."
+    ],
+    "cloze": "He is a brilliant engineer, but his ____ style in meetings has cost us two clients.",
+    "clozeAnswer": "abrasive",
+    "register": "neutral",
+    "commonMistake": "Learners mix up 'abrasive' and 'aggressive'. 'Abrasive' describes a rough, irritating manner; 'aggressive' suggests anger or a wish to attack or win. Say 'an abrasive tone', not 'an abrasive attack'.",
+    "tags": [
+      "personality",
+      "communication"
+    ],
+    "family": [
+      "abrasive (adjective)",
+      "abrasively (adverb)",
+      "abrasiveness (noun)",
+      "abrasion (noun)"
+    ],
+    "synonyms": [
+      "harsh",
+      "brusque",
+      "caustic",
+      "grating"
+    ],
+    "opposites": [
+      "tactful",
+      "gentle",
+      "diplomatic"
+    ]
+  },
+  {
+    "id": "v-w-01-004",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "absorb",
+    "pos": "verb",
+    "meaning": "To take in and understand information, or to accept a cost or impact yourself.",
+    "ipa": "/əbˈzɔrb/",
+    "collocations": [
+      "absorb information",
+      "absorb the cost",
+      "absorb the impact",
+      "be absorbed in",
+      "absorb new ideas"
+    ],
+    "examples": [
+      "It took me a week to absorb all the details of the new contract.",
+      "The agency agreed to absorb the extra hosting costs for the first month."
+    ],
+    "cloze": "Young children ____ new languages much faster than most adults do.",
+    "clozeAnswer": "absorb",
+    "register": "neutral",
+    "commonMistake": "For deep attention, say 'absorbed IN my work', not 'absorbed by my work'. Use 'by' for the thing that takes something in: 'The water was absorbed by the soil.'",
+    "tags": [
+      "learning",
+      "business"
+    ],
+    "family": [
+      "absorb (verb)",
+      "absorption (noun)",
+      "absorbed (adjective)",
+      "absorbing (adjective)",
+      "absorbent (adjective)"
+    ],
+    "synonyms": [
+      "take in",
+      "digest",
+      "soak up",
+      "assimilate"
+    ],
+    "opposites": []
+  },
+  {
+    "id": "v-w-01-005",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "absurd",
+    "pos": "adjective",
+    "meaning": "Completely unreasonable or silly, in a way that is hard to take seriously.",
+    "ipa": "/əbˈsɝd/",
+    "collocations": [
+      "an absurd idea",
+      "an absurd situation",
+      "patently absurd",
+      "it is absurd to suggest",
+      "an absurd amount of"
+    ],
+    "examples": [
+      "It is absurd to expect a full website redesign in three days.",
+      "The meeting reached an absurd point where nobody knew who had made the decision."
+    ],
+    "cloze": "Paying twice as much for the same software license seemed ____ to the finance team.",
+    "clozeAnswer": "absurd",
+    "register": "neutral",
+    "commonMistake": "Avoid 'very absurd'. 'Absurd' is already strong, so use 'completely absurd', 'utterly absurd' or 'patently absurd' instead.",
+    "tags": [
+      "opinion",
+      "argument"
+    ],
+    "family": [
+      "absurd (adjective)",
+      "absurdity (noun)",
+      "absurdly (adverb)"
+    ],
+    "synonyms": [
+      "ridiculous",
+      "ludicrous",
+      "preposterous",
+      "irrational"
+    ],
+    "opposites": [
+      "reasonable",
+      "sensible",
+      "logical"
+    ]
+  },
+  {
+    "id": "v-w-01-006",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "abundant",
+    "pos": "adjective",
+    "meaning": "Existing in large amounts; more than enough.",
+    "ipa": "/əˈbʌndənt/",
+    "collocations": [
+      "abundant evidence",
+      "abundant natural resources",
+      "an abundant supply of",
+      "in abundant supply",
+      "abundant opportunities"
+    ],
+    "examples": [
+      "The region has abundant natural resources but little investment in roads and schools.",
+      "There is abundant evidence that regular exercise improves concentration."
+    ],
+    "cloze": "Cheap labor was once ____ in the region, which attracted many factories.",
+    "clozeAnswer": "abundant",
+    "register": "formal",
+    "commonMistake": "Not 'abundant of water'. The adjective goes before the noun ('abundant water'); only the noun takes 'of' ('an abundance of water').",
+    "tags": [
+      "environment",
+      "economy"
+    ],
+    "family": [
+      "abound (verb)",
+      "abundance (noun)",
+      "abundant (adjective)",
+      "abundantly (adverb)"
+    ],
+    "synonyms": [
+      "plentiful",
+      "ample",
+      "copious",
+      "rich"
+    ],
+    "opposites": [
+      "scarce",
+      "sparse",
+      "limited"
+    ]
+  },
+  {
+    "id": "v-w-01-007",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "accelerate",
+    "pos": "verb",
+    "meaning": "To make something happen faster or earlier, or to start happening faster.",
+    "ipa": "/əkˈsɛləˌreɪt/",
+    "collocations": [
+      "accelerate growth",
+      "accelerate the process",
+      "accelerate the pace of",
+      "accelerate development",
+      "rapidly accelerate"
+    ],
+    "examples": [
+      "The pandemic accelerated the shift to remote work in many industries.",
+      "Automated testing helped us accelerate the release cycle from monthly to weekly."
+    ],
+    "cloze": "The government introduced tax breaks to ____ the adoption of electric cars.",
+    "clozeAnswer": "accelerate",
+    "register": "neutral",
+    "commonMistake": "Learners write 'accelerate the speed'. 'Accelerate' already means 'make faster', so say 'accelerate the process' or 'increase the speed'.",
+    "tags": [
+      "change",
+      "technology"
+    ],
+    "family": [
+      "accelerate (verb)",
+      "acceleration (noun)",
+      "accelerator (noun)",
+      "accelerated (adjective)"
+    ],
+    "synonyms": [
+      "speed up",
+      "fast-track",
+      "hasten",
+      "expedite"
+    ],
+    "opposites": [
+      "slow down",
+      "decelerate",
+      "delay"
+    ]
+  },
+  {
+    "id": "v-w-01-008",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "accessible",
+    "pos": "adjective",
+    "meaning": "Easy to reach, enter, use or understand, including for people with disabilities.",
+    "ipa": "/əkˈsɛsəbəl/",
+    "collocations": [
+      "easily accessible",
+      "accessible to all",
+      "accessible design",
+      "make something more accessible",
+      "wheelchair accessible"
+    ],
+    "examples": [
+      "The new portal makes our reports accessible to clients at any time.",
+      "Good teachers make difficult ideas accessible to beginners."
+    ],
+    "cloze": "The museum installed ramps and elevators so that every floor is ____ to wheelchair users.",
+    "clozeAnswer": "accessible",
+    "register": "neutral",
+    "commonMistake": "'Accessible' describes the thing, not the person: not 'I am accessible to the file' but 'I have access to the file' or 'The file is accessible to me'.",
+    "tags": [
+      "technology",
+      "society"
+    ],
+    "family": [
+      "access (noun)",
+      "access (verb)",
+      "accessible (adjective)",
+      "accessibility (noun)",
+      "inaccessible (adjective)"
+    ],
+    "synonyms": [
+      "reachable",
+      "available",
+      "user-friendly",
+      "understandable"
+    ],
+    "opposites": [
+      "inaccessible",
+      "out of reach",
+      "obscure"
+    ]
+  },
+  {
+    "id": "v-w-01-009",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "accommodate",
+    "pos": "verb",
+    "meaning": "To have enough space for people or things, or to change your plans to meet someone's needs.",
+    "ipa": "/əˈkɑməˌdeɪt/",
+    "collocations": [
+      "accommodate a request",
+      "accommodate changes",
+      "accommodate the needs of",
+      "be able to accommodate",
+      "accommodate up to"
+    ],
+    "examples": [
+      "We can accommodate small changes, but a new feature will need a new estimate.",
+      "The conference room can accommodate up to forty people."
+    ],
+    "cloze": "We moved the call to 8 a.m. to ____ the client's time zone.",
+    "clozeAnswer": "accommodate",
+    "register": "neutral",
+    "commonMistake": "Spelling: 'accommodate' has a double c AND a double m. Not 'accomodate'.",
+    "tags": [
+      "client work",
+      "flexibility"
+    ],
+    "family": [
+      "accommodate (verb)",
+      "accommodation (noun)",
+      "accommodating (adjective)"
+    ],
+    "synonyms": [
+      "meet",
+      "cater to",
+      "make room for",
+      "fit in"
+    ],
+    "opposites": [
+      "refuse",
+      "reject"
+    ]
+  },
+  {
+    "id": "v-w-01-010",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "accomplish",
+    "pos": "verb",
+    "meaning": "To succeed in doing something, especially after effort.",
+    "ipa": "/əˈkɑmplɪʃ/",
+    "collocations": [
+      "accomplish a goal",
+      "accomplish a task",
+      "accomplish a lot",
+      "what we set out to accomplish",
+      "difficult to accomplish"
+    ],
+    "examples": [
+      "We accomplished more in two focused days than in the previous two weeks.",
+      "It is hard to accomplish anything when meetings fill the whole day."
+    ],
+    "cloze": "By the end of the sprint, the team had ____ every goal on the list.",
+    "clozeAnswer": "accomplished",
+    "register": "neutral",
+    "commonMistake": "You accomplish tasks, goals and aims, not people: not 'accomplish a client' but 'satisfy a client'.",
+    "tags": [
+      "work",
+      "goals"
+    ],
+    "family": [
+      "accomplish (verb)",
+      "accomplishment (noun)",
+      "accomplished (adjective)"
+    ],
+    "synonyms": [
+      "achieve",
+      "complete",
+      "fulfill",
+      "carry out"
+    ],
+    "opposites": [
+      "fail",
+      "abandon"
+    ]
+  },
+  {
+    "id": "v-w-01-011",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "accordingly",
+    "pos": "adverb",
+    "meaning": "In a way that fits what has just been said; or, as a result of it.",
+    "ipa": "/əˈkɔrdɪŋli/",
+    "collocations": [
+      "act accordingly",
+      "adjust accordingly",
+      "plan accordingly",
+      "update something accordingly",
+      "be treated accordingly"
+    ],
+    "examples": [
+      "The client moved the launch date, so we adjusted the schedule accordingly.",
+      "Demand fell in the second quarter. Accordingly, the company reduced production."
+    ],
+    "cloze": "Traffic is expected to double next month, so please scale the servers ____.",
+    "clozeAnswer": "accordingly",
+    "register": "formal",
+    "commonMistake": "Don't confuse 'accordingly' with 'according to'. 'According to' is followed by a source ('according to the report'); 'accordingly' ends a clause or starts a sentence, with nothing after it.",
+    "tags": [
+      "linking",
+      "writing"
+    ],
+    "family": [
+      "accord (noun)",
+      "accordance (noun)",
+      "according to (preposition)",
+      "accordingly (adverb)"
+    ],
+    "synonyms": [
+      "appropriately",
+      "consequently",
+      "therefore",
+      "as a result"
+    ]
+  },
+  {
+    "id": "v-w-01-012",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "accountable",
+    "pos": "adjective",
+    "meaning": "Responsible for your decisions and actions and expected to explain them.",
+    "ipa": "/əˈkaʊntəbəl/",
+    "collocations": [
+      "hold someone accountable",
+      "be accountable for",
+      "be accountable to",
+      "fully accountable",
+      "publicly accountable"
+    ],
+    "examples": [
+      "Each team lead is accountable for the quality of their team's work.",
+      "Voters want to hold politicians accountable for broken promises."
+    ],
+    "cloze": "As the project manager, I am ____ to the client for every deadline we miss.",
+    "clozeAnswer": "accountable",
+    "register": "business",
+    "commonMistake": "Use 'accountable FOR' the thing and 'accountable TO' the person: 'accountable for the budget, accountable to the board'. Not 'accountable of'.",
+    "tags": [
+      "responsibility",
+      "management"
+    ],
+    "family": [
+      "account (noun)",
+      "accountable (adjective)",
+      "accountability (noun)",
+      "unaccountable (adjective)"
+    ],
+    "synonyms": [
+      "responsible",
+      "answerable",
+      "liable"
+    ],
+    "opposites": [
+      "unaccountable",
+      "exempt"
+    ]
+  },
+  {
+    "id": "v-w-01-013",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "accumulate",
+    "pos": "verb",
+    "meaning": "To gradually collect or increase over time.",
+    "ipa": "/əˈkjumjəˌleɪt/",
+    "collocations": [
+      "accumulate wealth",
+      "accumulate data",
+      "accumulate debt",
+      "accumulate experience",
+      "gradually accumulate"
+    ],
+    "examples": [
+      "Over ten years, the company accumulated a huge amount of customer data.",
+      "Small technical shortcuts accumulate until the code becomes hard to change."
+    ],
+    "cloze": "Many graduates ____ large debts before they earn their first salary.",
+    "clozeAnswer": "accumulate",
+    "register": "formal",
+    "commonMistake": "Spelling: double c and one m: 'accumulate', not 'acummulate' or 'accummulate'.",
+    "tags": [
+      "economy",
+      "data"
+    ],
+    "family": [
+      "accumulate (verb)",
+      "accumulation (noun)",
+      "accumulated (adjective)",
+      "accumulative (adjective)"
+    ],
+    "synonyms": [
+      "build up",
+      "gather",
+      "amass",
+      "collect"
+    ],
+    "opposites": [
+      "disperse",
+      "spend",
+      "use up"
+    ]
+  },
+  {
+    "id": "v-w-01-014",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "accurate",
+    "pos": "adjective",
+    "meaning": "Correct and exact in every detail.",
+    "ipa": "/ˈækjɚət/",
+    "collocations": [
+      "accurate information",
+      "an accurate estimate",
+      "highly accurate",
+      "accurate to within",
+      "an accurate picture of"
+    ],
+    "examples": [
+      "We need accurate figures before we send the proposal.",
+      "The survey gives an accurate picture of how users feel about the app."
+    ],
+    "cloze": "Please check that the invoice is ____ before you send it to the client.",
+    "clozeAnswer": "accurate",
+    "register": "neutral",
+    "commonMistake": "Don't use 'accurate' for being on time: not 'He is always accurate' but 'He is always punctual'. 'Accurate' is about correct facts, numbers and descriptions.",
+    "tags": [
+      "data",
+      "quality"
+    ],
+    "family": [
+      "accurate (adjective)",
+      "accuracy (noun)",
+      "accurately (adverb)",
+      "inaccurate (adjective)",
+      "inaccuracy (noun)"
+    ],
+    "synonyms": [
+      "correct",
+      "exact",
+      "precise",
+      "reliable"
+    ],
+    "opposites": [
+      "inaccurate",
+      "wrong",
+      "imprecise"
+    ]
+  },
+  {
+    "id": "v-w-01-015",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "acknowledge",
+    "pos": "verb",
+    "meaning": "To accept that something is true, or to tell someone that you have received their message.",
+    "ipa": "/əkˈnɑlɪdʒ/",
+    "collocations": [
+      "acknowledge receipt of",
+      "acknowledge a mistake",
+      "acknowledge the problem",
+      "widely acknowledged",
+      "acknowledge someone's contribution"
+    ],
+    "examples": [
+      "Please acknowledge receipt of this email so I know the files arrived.",
+      "The manager acknowledged that the deadline had been unrealistic."
+    ],
+    "cloze": "Good leaders ____ their mistakes instead of blaming their teams.",
+    "clozeAnswer": "acknowledge",
+    "register": "formal",
+    "commonMistake": "Not 'acknowledge about the problem'. 'Acknowledge' takes a direct object or a that-clause: 'acknowledge the problem', 'acknowledge that there is a problem'.",
+    "tags": [
+      "client email",
+      "communication"
+    ],
+    "family": [
+      "acknowledge (verb)",
+      "acknowledgment (noun)",
+      "acknowledged (adjective)",
+      "unacknowledged (adjective)"
+    ],
+    "synonyms": [
+      "admit",
+      "accept",
+      "recognize",
+      "confirm"
+    ],
+    "opposites": [
+      "deny",
+      "ignore",
+      "dismiss"
+    ]
+  },
+  {
+    "id": "v-w-01-016",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "acquiesce",
+    "pos": "verb",
+    "meaning": "To accept or agree to something, often without really wanting to.",
+    "ipa": "/ˌækwiˈɛs/",
+    "collocations": [
+      "acquiesce to a demand",
+      "acquiesce in a decision",
+      "reluctantly acquiesce",
+      "eventually acquiesce",
+      "acquiesce without protest"
+    ],
+    "examples": [
+      "The board eventually acquiesced to the shareholders' demand for a new CEO.",
+      "She did not support the plan, but she acquiesced to keep the peace."
+    ],
+    "cloze": "After weeks of pressure, the landlord finally ____ to the tenants' request for repairs.",
+    "clozeAnswer": "acquiesced",
+    "register": "formal",
+    "commonMistake": "Spelling: 'acquiesce' has 'cq' and 'sc', not 'aquiesce' or 'acquiese'. It needs 'to' or 'in': 'acquiesce to a demand', not 'acquiesce a demand'.",
+    "tags": [
+      "negotiation",
+      "decisions"
+    ],
+    "family": [
+      "acquiesce (verb)",
+      "acquiescence (noun)",
+      "acquiescent (adjective)"
+    ],
+    "synonyms": [
+      "comply",
+      "consent",
+      "give in",
+      "yield"
+    ],
+    "opposites": [
+      "resist",
+      "refuse",
+      "object"
+    ]
+  },
+  {
+    "id": "v-w-01-017",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "acquire",
+    "pos": "verb",
+    "meaning": "To get or gain something, such as a skill, knowledge, property or a company.",
+    "ipa": "/əˈkwaɪɚ/",
+    "collocations": [
+      "acquire skills",
+      "acquire knowledge",
+      "acquire a company",
+      "acquire new customers",
+      "newly acquired"
+    ],
+    "examples": [
+      "Most adults acquire new skills faster when they use them at work.",
+      "The tech giant acquired a small startup mainly to gain its design team."
+    ],
+    "cloze": "Living abroad for five years helped her ____ a near-native accent.",
+    "clozeAnswer": "acquire",
+    "register": "formal",
+    "commonMistake": "'Acquire' is formal. In everyday speech, 'get' or 'pick up' sounds more natural: 'I picked up some Spanish on vacation', not 'I acquired some Spanish on vacation'.",
+    "tags": [
+      "learning",
+      "business"
+    ],
+    "family": [
+      "acquire (verb)",
+      "acquisition (noun)",
+      "acquired (adjective)",
+      "acquisitive (adjective)"
+    ],
+    "synonyms": [
+      "obtain",
+      "gain",
+      "pick up",
+      "purchase"
+    ],
+    "opposites": [
+      "lose",
+      "sell",
+      "give up"
+    ]
+  },
+  {
+    "id": "v-w-01-018",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "acrimonious",
+    "pos": "adjective",
+    "meaning": "Full of angry and bitter feelings or words.",
+    "ipa": "/ˌækrəˈmoʊniəs/",
+    "collocations": [
+      "an acrimonious dispute",
+      "an acrimonious divorce",
+      "an acrimonious debate",
+      "end on an acrimonious note",
+      "increasingly acrimonious"
+    ],
+    "examples": [
+      "The partnership ended in an acrimonious dispute over unpaid invoices.",
+      "The debate became increasingly acrimonious as both sides refused to listen."
+    ],
+    "cloze": "We kept the conversation polite to avoid another ____ exchange with the vendor.",
+    "clozeAnswer": "acrimonious",
+    "register": "formal",
+    "commonMistake": "Use 'acrimonious' for disputes, debates and relationships, not for one person's mood: not 'He was acrimonious this morning' but 'He was bitter' or 'He was angry'.",
+    "tags": [
+      "conflict",
+      "relationships"
+    ],
+    "family": [
+      "acrimony (noun)",
+      "acrimonious (adjective)",
+      "acrimoniously (adverb)"
+    ],
+    "synonyms": [
+      "bitter",
+      "hostile",
+      "rancorous",
+      "heated"
+    ],
+    "opposites": [
+      "amicable",
+      "friendly",
+      "cordial"
+    ]
+  },
+  {
+    "id": "v-w-01-019",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "acumen",
+    "pos": "noun",
+    "meaning": "The ability to make good, quick judgments, especially about business or money.",
+    "ipa": "/əˈkjumən/",
+    "collocations": [
+      "business acumen",
+      "commercial acumen",
+      "financial acumen",
+      "political acumen",
+      "show acumen"
+    ],
+    "examples": [
+      "Her business acumen helped the agency grow from three people to forty.",
+      "Technical skill is not enough; senior roles also demand commercial acumen."
+    ],
+    "cloze": "Investors were impressed by the young founder's financial ____.",
+    "clozeAnswer": "acumen",
+    "register": "formal",
+    "commonMistake": "'Acumen' is uncountable and usually follows a type word: 'business acumen'. Not 'an acumen' or 'acumens'.",
+    "tags": [
+      "business",
+      "skills"
+    ],
+    "family": [
+      "acumen (noun)"
+    ],
+    "synonyms": [
+      "judgment",
+      "shrewdness",
+      "insight",
+      "savvy"
+    ],
+    "opposites": [
+      "naivety",
+      "ineptitude"
+    ]
+  },
+  {
+    "id": "v-w-01-020",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "acute",
+    "pos": "adjective",
+    "meaning": "Very serious or severe; or, for the senses and the mind, very sharp and sensitive.",
+    "ipa": "/əˈkjut/",
+    "collocations": [
+      "an acute shortage of",
+      "acute pain",
+      "acutely aware of",
+      "an acute sense of",
+      "become more acute"
+    ],
+    "examples": [
+      "Many rural hospitals face an acute shortage of nurses.",
+      "Dogs have an acute sense of smell."
+    ],
+    "cloze": "The housing crisis is most ____ in large coastal cities, where rents have doubled.",
+    "clozeAnswer": "acute",
+    "register": "neutral",
+    "commonMistake": "'Acute' means severe or sharp, not simply 'big'. Say 'an acute shortage' or 'an acute problem', but not 'an acute amount of money'.",
+    "tags": [
+      "health",
+      "society"
+    ],
+    "family": [
+      "acute (adjective)",
+      "acutely (adverb)",
+      "acuteness (noun)"
+    ],
+    "synonyms": [
+      "severe",
+      "serious",
+      "intense",
+      "keen"
+    ],
+    "opposites": [
+      "mild",
+      "chronic",
+      "dull"
+    ]
+  },
+  {
+    "id": "v-w-01-021",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "adamant",
+    "pos": "adjective",
+    "meaning": "Completely sure about something and refusing to change your mind.",
+    "ipa": "/ˈædəmənt/",
+    "collocations": [
+      "adamant that",
+      "remain adamant",
+      "be adamant about",
+      "adamant in their refusal",
+      "equally adamant"
+    ],
+    "examples": [
+      "The client was adamant that the logo should stay blue.",
+      "Despite the evidence, the minister remained adamant about the policy."
+    ],
+    "cloze": "My manager is ____ that we should not start work without a signed contract.",
+    "clozeAnswer": "adamant",
+    "register": "neutral",
+    "commonMistake": "'Adamant' usually follows 'be' or 'remain' ('She was adamant that the price was fair') and is followed by 'that' or 'about'. Not 'adamant for' or 'adamant on': say 'adamant about the deadline'.",
+    "tags": [
+      "opinion",
+      "negotiation"
+    ],
+    "family": [
+      "adamant (adjective)",
+      "adamantly (adverb)"
+    ],
+    "synonyms": [
+      "insistent",
+      "firm",
+      "resolute",
+      "unyielding"
+    ],
+    "opposites": [
+      "flexible",
+      "open-minded",
+      "uncertain"
+    ]
+  },
+  {
+    "id": "v-w-01-022",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "adapt",
+    "pos": "verb",
+    "meaning": "To change your behavior, or change something, so that it fits a new situation.",
+    "ipa": "/əˈdæpt/",
+    "collocations": [
+      "adapt to change",
+      "adapt quickly",
+      "adapt something for",
+      "adapt to a new environment",
+      "be adapted from"
+    ],
+    "examples": [
+      "Small businesses had to adapt quickly when customers moved online.",
+      "We adapted the training materials for clients in different time zones."
+    ],
+    "cloze": "It took me a few months to ____ to working with a team on another continent.",
+    "clozeAnswer": "adapt",
+    "register": "neutral",
+    "commonMistake": "Don't confuse 'adapt' (change to fit) with 'adopt' (take and use as your own). You adapt TO a new culture; you adopt a new policy.",
+    "tags": [
+      "change",
+      "work"
+    ],
+    "family": [
+      "adapt (verb)",
+      "adaptation (noun)",
+      "adaptable (adjective)",
+      "adaptability (noun)",
+      "adaptive (adjective)"
+    ],
+    "synonyms": [
+      "adjust",
+      "modify",
+      "acclimate",
+      "tailor"
+    ],
+    "opposites": [
+      "resist"
+    ]
+  },
+  {
+    "id": "v-w-01-023",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "additional",
+    "pos": "adjective",
+    "meaning": "Added to what already exists; extra.",
+    "ipa": "/əˈdɪʃənəl/",
+    "collocations": [
+      "additional costs",
+      "additional information",
+      "at no additional cost",
+      "an additional fee",
+      "require additional time"
+    ],
+    "examples": [
+      "Any additional features will be billed at our hourly rate.",
+      "Please contact me if you need additional information about the proposal."
+    ],
+    "cloze": "The hotel charges an ____ fee for late checkout.",
+    "clozeAnswer": "additional",
+    "register": "neutral",
+    "commonMistake": "Not 'an additional' before a plural noun. Say 'additional costs' or 'an additional cost', not 'an additional costs'. Also avoid 'more additional', which repeats the idea.",
+    "tags": [
+      "client email",
+      "money"
+    ],
+    "family": [
+      "add (verb)",
+      "addition (noun)",
+      "additional (adjective)",
+      "additionally (adverb)"
+    ],
+    "synonyms": [
+      "extra",
+      "further",
+      "supplementary",
+      "added"
+    ],
+    "opposites": []
+  },
+  {
+    "id": "v-w-01-024",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "adequate",
+    "pos": "adjective",
+    "meaning": "Good enough or large enough for a particular need, but not more.",
+    "ipa": "/ˈædɪkwət/",
+    "collocations": [
+      "adequate funding",
+      "adequate time",
+      "adequate resources",
+      "an adequate supply of",
+      "barely adequate"
+    ],
+    "examples": [
+      "Many schools lack adequate funding for science equipment.",
+      "The report was adequate, but it did not answer the client's main question."
+    ],
+    "cloze": "Without ____ sleep, it is difficult to concentrate during long exams.",
+    "clozeAnswer": "adequate",
+    "register": "formal",
+    "commonMistake": "'Adequate' means 'just enough', so it is not real praise. Saying a colleague's work is 'adequate' can sound cold. Use 'good' or 'solid' if you want to praise it.",
+    "tags": [
+      "society",
+      "resources"
+    ],
+    "family": [
+      "adequate (adjective)",
+      "adequately (adverb)",
+      "adequacy (noun)",
+      "inadequate (adjective)",
+      "inadequacy (noun)"
+    ],
+    "synonyms": [
+      "sufficient",
+      "enough",
+      "acceptable",
+      "satisfactory"
+    ],
+    "opposites": [
+      "inadequate",
+      "insufficient",
+      "lacking"
+    ]
+  },
+  {
+    "id": "v-w-01-025",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "adhere",
+    "pos": "verb",
+    "meaning": "To follow a rule, plan or belief exactly.",
+    "ipa": "/ədˈhɪr/",
+    "collocations": [
+      "adhere to the guidelines",
+      "adhere to a schedule",
+      "strictly adhere to",
+      "adhere to standards",
+      "fail to adhere to"
+    ],
+    "examples": [
+      "All contractors must adhere to our data protection guidelines.",
+      "The team adhered strictly to the schedule and delivered on time."
+    ],
+    "cloze": "Restaurants that fail to ____ to safety rules can lose their licenses.",
+    "clozeAnswer": "adhere",
+    "register": "formal",
+    "commonMistake": "'Adhere' always needs 'to': 'adhere to the rules', not 'adhere the rules'.",
+    "tags": [
+      "rules",
+      "work"
+    ],
+    "family": [
+      "adhere (verb)",
+      "adherence (noun)",
+      "adherent (noun)",
+      "adhesive (noun)",
+      "adhesive (adjective)"
+    ],
+    "synonyms": [
+      "follow",
+      "comply with",
+      "stick to",
+      "observe"
+    ],
+    "opposites": [
+      "break",
+      "violate",
+      "ignore"
+    ]
+  },
+  {
+    "id": "v-w-01-026",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "adjust",
+    "pos": "verb",
+    "meaning": "To change something slightly so that it works better, or to get used to a new situation.",
+    "ipa": "/əˈdʒʌst/",
+    "collocations": [
+      "adjust the settings",
+      "adjust to a new situation",
+      "make adjustments to",
+      "adjust prices",
+      "slightly adjust"
+    ],
+    "examples": [
+      "We adjusted the timeline after the client added two new pages.",
+      "It took the students a few weeks to adjust to university life."
+    ],
+    "cloze": "You can ____ the brightness of the screen in the display menu.",
+    "clozeAnswer": "adjust",
+    "register": "neutral",
+    "commonMistake": "When you get used to something, say 'adjust TO': 'adjust to the new system', not 'adjust with the new system'.",
+    "tags": [
+      "change",
+      "work"
+    ],
+    "family": [
+      "adjust (verb)",
+      "adjustment (noun)",
+      "adjustable (adjective)",
+      "adjusted (adjective)",
+      "maladjusted (adjective)"
+    ],
+    "synonyms": [
+      "adapt",
+      "modify",
+      "alter",
+      "fine-tune"
+    ],
+    "opposites": []
+  },
+  {
+    "id": "v-w-01-027",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "adverse",
+    "pos": "adjective",
+    "meaning": "Harmful or negative; likely to cause problems.",
+    "ipa": "/ædˈvɝs/",
+    "collocations": [
+      "adverse effects",
+      "adverse weather conditions",
+      "an adverse impact on",
+      "adverse side effects",
+      "adverse reaction"
+    ],
+    "examples": [
+      "The study found no adverse effects from the new medicine.",
+      "Adverse weather conditions delayed the shipment by a week."
+    ],
+    "cloze": "Rising interest rates could have an ____ impact on small businesses.",
+    "clozeAnswer": "adverse",
+    "register": "formal",
+    "commonMistake": "Don't confuse 'adverse' (harmful: 'adverse effects') with 'averse' (unwilling: 'risk-averse', 'averse to change'). Not 'adverse to risk'.",
+    "tags": [
+      "health",
+      "economy"
+    ],
+    "family": [
+      "adverse (adjective)",
+      "adversely (adverb)",
+      "adversity (noun)",
+      "adversary (noun)"
+    ],
+    "synonyms": [
+      "harmful",
+      "negative",
+      "unfavorable",
+      "damaging"
+    ],
+    "opposites": [
+      "favorable",
+      "beneficial",
+      "positive"
+    ]
+  },
+  {
+    "id": "v-w-01-028",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "advocate",
+    "pos": "verb",
+    "meaning": "To publicly support a particular idea, plan or way of doing things.",
+    "ipa": "/ˈædvəˌkeɪt/",
+    "collocations": [
+      "advocate a policy",
+      "strongly advocate",
+      "advocate for change",
+      "advocate the use of",
+      "publicly advocate"
+    ],
+    "examples": [
+      "Many doctors advocate a shorter working week to reduce stress.",
+      "She has long advocated for better access to mental health care."
+    ],
+    "cloze": "The report ____ the use of open-source software in public schools.",
+    "clozeAnswer": "advocates",
+    "register": "formal",
+    "commonMistake": "The verb takes a direct object: 'advocate a policy'. 'Advocate for' is common in American English, but not 'advocate about'. Stress also changes: the noun ends in /-kət/, the verb in /-keɪt/.",
+    "tags": [
+      "argument",
+      "society"
+    ],
+    "family": [
+      "advocate (verb)",
+      "advocate (noun)",
+      "advocacy (noun)"
+    ],
+    "synonyms": [
+      "support",
+      "champion",
+      "promote",
+      "argue for"
+    ],
+    "opposites": [
+      "oppose",
+      "criticize",
+      "reject"
+    ]
+  },
+  {
+    "id": "v-w-01-029",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "aesthetic",
+    "pos": "adjective",
+    "meaning": "Connected with beauty and how something looks, rather than how it works.",
+    "ipa": "/ɛsˈθɛtɪk/",
+    "collocations": [
+      "aesthetic appeal",
+      "for aesthetic reasons",
+      "aesthetic value",
+      "an aesthetic choice",
+      "purely aesthetic"
+    ],
+    "examples": [
+      "The client chose the darker theme for purely aesthetic reasons.",
+      "Old buildings have historical and aesthetic value that new ones often lack."
+    ],
+    "cloze": "Good design balances function with ____ appeal.",
+    "clozeAnswer": "aesthetic",
+    "register": "neutral",
+    "commonMistake": "American spelling usually keeps 'ae': 'aesthetic'. The noun 'aesthetic' (a style) is countable: 'a minimalist aesthetic'. The study of beauty is 'aesthetics', with an s.",
+    "tags": [
+      "design",
+      "culture"
+    ],
+    "family": [
+      "aesthetic (adjective)",
+      "aesthetic (noun)",
+      "aesthetics (noun)",
+      "aesthetically (adverb)"
+    ],
+    "synonyms": [
+      "visual",
+      "artistic",
+      "decorative",
+      "stylistic"
+    ],
+    "opposites": [
+      "functional",
+      "practical"
+    ]
+  },
+  {
+    "id": "v-w-01-030",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "affluent",
+    "pos": "adjective",
+    "meaning": "Having a lot of money and a comfortable way of life.",
+    "ipa": "/ˈæfluənt/",
+    "collocations": [
+      "affluent neighborhoods",
+      "affluent families",
+      "an affluent society",
+      "increasingly affluent",
+      "affluent consumers"
+    ],
+    "examples": [
+      "Affluent consumers are willing to pay more for sustainable products.",
+      "Schools in affluent neighborhoods often receive more private donations."
+    ],
+    "cloze": "As the country became more ____, demand for international travel grew rapidly.",
+    "clozeAnswer": "affluent",
+    "register": "formal",
+    "commonMistake": "'Affluent' describes people, areas and societies, not objects: not 'an affluent car' but 'an expensive car' or 'a luxury car'.",
+    "tags": [
+      "society",
+      "economy"
+    ],
+    "family": [
+      "affluent (adjective)",
+      "affluence (noun)"
+    ],
+    "synonyms": [
+      "wealthy",
+      "prosperous",
+      "well-off",
+      "rich"
+    ],
+    "opposites": [
+      "poor",
+      "deprived",
+      "impoverished"
+    ]
+  },
+  {
+    "id": "v-w-01-031",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "affordable",
+    "pos": "adjective",
+    "meaning": "Cheap enough for most people to be able to pay for.",
+    "ipa": "/əˈfɔrdəbəl/",
+    "collocations": [
+      "affordable housing",
+      "affordable prices",
+      "affordable health care",
+      "more affordable",
+      "an affordable option"
+    ],
+    "examples": [
+      "Many young workers cannot find affordable housing near their offices.",
+      "We offer an affordable option for small businesses with simple needs."
+    ],
+    "cloze": "Online courses have made higher education more ____ for working adults.",
+    "clozeAnswer": "affordable",
+    "register": "neutral",
+    "commonMistake": "Not 'affordable for buy'. Say 'affordable for most families' or 'affordable to buy'. In casual speech the verb sounds more natural: 'I can't afford it' rather than 'It is not affordable for me'.",
+    "tags": [
+      "money",
+      "society"
+    ],
+    "family": [
+      "afford (verb)",
+      "affordable (adjective)",
+      "affordability (noun)",
+      "unaffordable (adjective)"
+    ],
+    "synonyms": [
+      "inexpensive",
+      "reasonably priced",
+      "budget",
+      "economical"
+    ],
+    "opposites": [
+      "unaffordable",
+      "expensive",
+      "overpriced"
+    ]
+  },
+  {
+    "id": "v-w-01-032",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "agenda",
+    "pos": "noun",
+    "meaning": "A list of things to discuss at a meeting, or the plans and aims a person or group has.",
+    "ipa": "/əˈdʒɛndə/",
+    "collocations": [
+      "on the agenda",
+      "set the agenda",
+      "a meeting agenda",
+      "top of the agenda",
+      "a hidden agenda"
+    ],
+    "examples": [
+      "I'll send the agenda before Monday's call so everyone can prepare.",
+      "Data privacy is now at the top of the agenda for most tech companies."
+    ],
+    "cloze": "Budget approval is the first item on the ____ for tomorrow's meeting.",
+    "clozeAnswer": "agenda",
+    "register": "business",
+    "commonMistake": "Something is 'ON the agenda', not 'in the agenda'. Also, 'agenda' is singular in modern English: 'The agenda is ready', not 'The agenda are ready'.",
+    "tags": [
+      "meetings",
+      "client work"
+    ],
+    "family": [
+      "agenda (noun)"
+    ],
+    "synonyms": [
+      "schedule",
+      "program",
+      "plan",
+      "list of topics"
+    ]
+  },
+  {
+    "id": "v-w-01-033",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "aggressive",
+    "pos": "adjective",
+    "meaning": "Behaving in an angry or threatening way, or (in business) very determined to win or succeed fast.",
+    "ipa": "/əˈɡrɛsɪv/",
+    "collocations": [
+      "aggressive behavior",
+      "an aggressive marketing campaign",
+      "an aggressive timeline",
+      "aggressive tactics",
+      "increasingly aggressive"
+    ],
+    "examples": [
+      "The competitor launched an aggressive marketing campaign to win our customers.",
+      "Three weeks is an aggressive timeline for a full redesign."
+    ],
+    "cloze": "The driver became ____ and started shouting at the other drivers.",
+    "clozeAnswer": "aggressive",
+    "register": "neutral",
+    "commonMistake": "In business, 'aggressive' can be neutral or even positive ('aggressive growth targets'), but for people it is usually negative. To praise someone, say 'assertive' or 'ambitious', not 'aggressive'.",
+    "tags": [
+      "behavior",
+      "business"
+    ],
+    "family": [
+      "aggression (noun)",
+      "aggressive (adjective)",
+      "aggressively (adverb)",
+      "aggressor (noun)",
+      "aggressiveness (noun)"
+    ],
+    "synonyms": [
+      "hostile",
+      "forceful",
+      "combative",
+      "bold"
+    ],
+    "opposites": [
+      "passive",
+      "gentle",
+      "peaceful"
+    ]
+  },
+  {
+    "id": "v-w-01-034",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "alienate",
+    "pos": "verb",
+    "meaning": "To make someone feel unfriendly toward you or feel that they do not belong.",
+    "ipa": "/ˈeɪliəˌneɪt/",
+    "collocations": [
+      "alienate customers",
+      "alienate voters",
+      "risk alienating",
+      "feel alienated from",
+      "alienate potential allies"
+    ],
+    "examples": [
+      "A sudden price increase could alienate our most loyal customers.",
+      "Many young people feel alienated from traditional politics."
+    ],
+    "cloze": "The new manager's harsh comments ____ half of the team within a month.",
+    "clozeAnswer": "alienated",
+    "register": "formal",
+    "commonMistake": "Use 'alienated FROM' for feelings: 'I felt alienated from my colleagues', not 'alienated with my colleagues'.",
+    "tags": [
+      "relationships",
+      "society"
+    ],
+    "family": [
+      "alien (noun)",
+      "alienate (verb)",
+      "alienation (noun)",
+      "alienated (adjective)"
+    ],
+    "synonyms": [
+      "estrange",
+      "antagonize",
+      "isolate",
+      "turn away"
+    ],
+    "opposites": [
+      "win over",
+      "unite",
+      "engage"
+    ]
+  },
+  {
+    "id": "v-w-01-035",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "align",
+    "pos": "verb",
+    "meaning": "To bring plans, ideas or people into agreement, or to arrange things in a straight line.",
+    "ipa": "/əˈlaɪn/",
+    "collocations": [
+      "align with",
+      "align expectations",
+      "closely aligned with",
+      "align our goals",
+      "get aligned on"
+    ],
+    "examples": [
+      "Before we start, let's align expectations on scope and budget.",
+      "The new strategy is closely aligned with the client's long-term goals."
+    ],
+    "cloze": "We need to ____ the product roadmap with what the sales team is promising.",
+    "clozeAnswer": "align",
+    "register": "business",
+    "commonMistake": "Use 'align WITH' to show agreement: 'Our goals align with yours', not 'Our goals align yours'. For a shared decision, say 'get aligned ON the scope', not 'aligned about the scope'. Spelling: one l and a silent g: 'align', 'alignment', not 'allign'.",
+    "tags": [
+      "client work",
+      "planning"
+    ],
+    "family": [
+      "align (verb)",
+      "alignment (noun)",
+      "aligned (adjective)",
+      "misaligned (adjective)",
+      "realign (verb)"
+    ],
+    "synonyms": [
+      "coordinate",
+      "match",
+      "agree",
+      "bring into line"
+    ],
+    "opposites": [
+      "diverge",
+      "conflict",
+      "misalign"
+    ]
+  },
+  {
+    "id": "v-w-01-036",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "alleviate",
+    "pos": "verb",
+    "meaning": "To make pain, a problem or a bad situation less severe.",
+    "ipa": "/əˈliviˌeɪt/",
+    "collocations": [
+      "alleviate poverty",
+      "alleviate pain",
+      "alleviate the pressure on",
+      "alleviate concerns",
+      "help alleviate"
+    ],
+    "examples": [
+      "Flexible hours can help alleviate stress for working parents.",
+      "The new train line should alleviate traffic congestion in the city center."
+    ],
+    "cloze": "We added daily updates to ____ the client's concerns about progress.",
+    "clozeAnswer": "alleviate",
+    "register": "formal",
+    "commonMistake": "'Alleviate' makes a problem smaller; it does not remove it completely. To remove a problem, use 'eliminate' or 'solve'.",
+    "tags": [
+      "society",
+      "health"
+    ],
+    "family": [
+      "alleviate (verb)",
+      "alleviation (noun)"
+    ],
+    "synonyms": [
+      "ease",
+      "relieve",
+      "reduce",
+      "mitigate"
+    ],
+    "opposites": [
+      "aggravate",
+      "worsen",
+      "intensify"
+    ]
+  },
+  {
+    "id": "v-w-01-037",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "allocate",
+    "pos": "verb",
+    "meaning": "To give an amount of money, time or resources to someone or something for a particular purpose.",
+    "ipa": "/ˈæləˌkeɪt/",
+    "collocations": [
+      "allocate funds",
+      "allocate time",
+      "allocate a budget",
+      "be allocated to",
+      "efficiently allocate"
+    ],
+    "examples": [
+      "The city allocated twenty percent of its budget to public transport.",
+      "I allocate the first hour of each day to client emails."
+    ],
+    "cloze": "Each team was ____ two developers for the duration of the project.",
+    "clozeAnswer": "allocated",
+    "register": "formal",
+    "commonMistake": "Don't leave out the thing you give: not 'We allocated to marketing' but 'We allocated $5,000 to marketing'. Use 'to' for who or what receives it and 'for' for the purpose: 'allocate funds for repairs'.",
+    "tags": [
+      "resources",
+      "management"
+    ],
+    "family": [
+      "allocate (verb)",
+      "allocation (noun)",
+      "reallocate (verb)",
+      "unallocated (adjective)"
+    ],
+    "synonyms": [
+      "assign",
+      "distribute",
+      "allot",
+      "set aside"
+    ],
+    "opposites": [
+      "withhold",
+      "withdraw"
+    ]
+  },
+  {
+    "id": "v-w-01-038",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "alternative",
+    "pos": "noun",
+    "meaning": "Another thing you can choose or use instead of something else.",
+    "ipa": "/ɔlˈtɝnətɪv/",
+    "collocations": [
+      "a viable alternative",
+      "the only alternative",
+      "an alternative to",
+      "have no alternative but to",
+      "a cheaper alternative"
+    ],
+    "examples": [
+      "Remote meetings are a cheaper alternative to flying across the world.",
+      "We had no alternative but to postpone the launch."
+    ],
+    "cloze": "If the client rejects this design, we should have an ____ ready.",
+    "clozeAnswer": "alternative",
+    "register": "neutral",
+    "commonMistake": "Use 'an alternative TO', not 'an alternative of': 'an alternative to coffee'. Also, it can be an adjective: 'an alternative solution'.",
+    "tags": [
+      "decisions",
+      "options"
+    ],
+    "family": [
+      "alternate (verb)",
+      "alternative (noun)",
+      "alternative (adjective)",
+      "alternatively (adverb)"
+    ],
+    "synonyms": [
+      "option",
+      "choice",
+      "substitute",
+      "replacement"
+    ]
+  },
+  {
+    "id": "v-w-01-039",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "ambiguous",
+    "pos": "adjective",
+    "meaning": "Having more than one possible meaning, so it is not clear.",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "collocations": [
+      "deliberately ambiguous",
+      "an ambiguous statement",
+      "highly ambiguous",
+      "ambiguous wording",
+      "remain ambiguous"
+    ],
+    "examples": [
+      "The contract's ambiguous wording led to a dispute about payment terms.",
+      "Her reply was deliberately ambiguous, so nobody knew if she agreed."
+    ],
+    "cloze": "The brief was so ____ that each designer understood it differently.",
+    "clozeAnswer": "ambiguous",
+    "register": "formal",
+    "commonMistake": "Don't confuse 'ambiguous' (unclear, with two meanings) with 'ambivalent' (having mixed feelings). A sentence is ambiguous; a person is ambivalent.",
+    "tags": [
+      "communication",
+      "writing"
+    ],
+    "family": [
+      "ambiguous (adjective)",
+      "ambiguity (noun)",
+      "ambiguously (adverb)",
+      "unambiguous (adjective)"
+    ],
+    "synonyms": [
+      "unclear",
+      "vague",
+      "equivocal",
+      "open to interpretation"
+    ],
+    "opposites": [
+      "clear",
+      "unambiguous",
+      "explicit"
+    ]
+  },
+  {
+    "id": "v-w-01-040",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "ambitious",
+    "pos": "adjective",
+    "meaning": "Having a strong wish to succeed, or (of a plan) needing a lot of effort and skill.",
+    "ipa": "/æmˈbɪʃəs/",
+    "collocations": [
+      "an ambitious plan",
+      "an ambitious target",
+      "highly ambitious",
+      "overly ambitious",
+      "ambitious goals"
+    ],
+    "examples": [
+      "The government has set an ambitious target to cut emissions by half.",
+      "She is ambitious and wants to run her own agency within five years."
+    ],
+    "cloze": "Finishing the whole app in one month was too ____ for a team of two.",
+    "clozeAnswer": "ambitious",
+    "register": "neutral",
+    "commonMistake": "Learners use 'ambitious' only as praise. For plans, targets and deadlines it often warns of risk: 'That is an ambitious timeline' politely means 'it may be too short'. For people, say 'ambitious to succeed', not 'ambitious of success'.",
+    "tags": [
+      "goals",
+      "personality"
+    ],
+    "family": [
+      "ambition (noun)",
+      "ambitious (adjective)",
+      "ambitiously (adverb)",
+      "unambitious (adjective)"
+    ],
+    "synonyms": [
+      "driven",
+      "determined",
+      "bold",
+      "challenging"
+    ],
+    "opposites": [
+      "unambitious",
+      "modest",
+      "realistic"
+    ]
+  },
+  {
+    "id": "v-w-01-041",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "ambivalent",
+    "pos": "adjective",
+    "meaning": "Having mixed feelings about something, so you are not sure what you think.",
+    "ipa": "/æmˈbɪvələnt/",
+    "collocations": [
+      "ambivalent about",
+      "ambivalent attitude",
+      "deeply ambivalent",
+      "remain ambivalent",
+      "ambivalent feelings toward"
+    ],
+    "examples": [
+      "Many voters remain ambivalent about the new trade agreement.",
+      "I am ambivalent about remote work: I love the freedom but miss my colleagues."
+    ],
+    "cloze": "The public is still ____ about the use of facial recognition in schools.",
+    "clozeAnswer": "ambivalent",
+    "register": "formal",
+    "commonMistake": "'Ambivalent' does not mean 'indifferent' (not caring). An ambivalent person cares, but feels two ways at once. Use 'about' or 'toward', not 'with'.",
+    "tags": [
+      "opinion",
+      "feelings"
+    ],
+    "family": [
+      "ambivalent (adjective)",
+      "ambivalence (noun)",
+      "ambivalently (adverb)"
+    ],
+    "synonyms": [
+      "uncertain",
+      "torn",
+      "undecided",
+      "conflicted"
+    ],
+    "opposites": [
+      "certain",
+      "decisive",
+      "wholehearted"
+    ]
+  },
+  {
+    "id": "v-w-01-042",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "ameliorate",
+    "pos": "verb",
+    "meaning": "To make a bad or difficult situation better.",
+    "ipa": "/əˈmiljəˌreɪt/",
+    "collocations": [
+      "ameliorate the effects of",
+      "ameliorate conditions",
+      "ameliorate poverty",
+      "measures to ameliorate",
+      "partially ameliorate"
+    ],
+    "examples": [
+      "Some governments introduced cash payments to ameliorate the effects of inflation.",
+      "Better lighting helped ameliorate working conditions in the old factory."
+    ],
+    "cloze": "The charity aims to ____ living conditions in the poorest districts.",
+    "clozeAnswer": "ameliorate",
+    "register": "academic",
+    "commonMistake": "'Ameliorate' is very formal. In client emails, 'improve' or 'ease' sounds more natural. Not 'ameliorate my English' in speech; say 'improve my English'.",
+    "tags": [
+      "society",
+      "writing"
+    ],
+    "family": [
+      "ameliorate (verb)",
+      "amelioration (noun)",
+      "ameliorative (adjective)"
+    ],
+    "synonyms": [
+      "improve",
+      "alleviate",
+      "ease",
+      "mitigate"
+    ],
+    "opposites": [
+      "worsen",
+      "aggravate",
+      "exacerbate"
+    ]
+  },
+  {
+    "id": "v-w-01-043",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "amenable",
+    "pos": "adjective",
+    "meaning": "Willing to accept or be influenced by a suggestion or plan.",
+    "ipa": "/əˈminəbəl/",
+    "collocations": [
+      "amenable to",
+      "amenable to change",
+      "amenable to compromise",
+      "more amenable",
+      "amenable to a discussion"
+    ],
+    "examples": [
+      "The client seemed amenable to a phased launch instead of one big release.",
+      "Most staff were amenable to the new schedule once they saw the benefits."
+    ],
+    "cloze": "If you are ____ to the idea, we could extend the deadline by one week.",
+    "clozeAnswer": "amenable",
+    "register": "formal",
+    "commonMistake": "'Amenable' needs 'to': 'amenable to the proposal', not 'amenable with the proposal'. Don't confuse it with 'amiable' (friendly).",
+    "tags": [
+      "negotiation",
+      "client work"
+    ],
+    "family": [
+      "amenable (adjective)",
+      "amenability (noun)"
+    ],
+    "synonyms": [
+      "willing",
+      "receptive",
+      "open",
+      "agreeable"
+    ],
+    "opposites": [
+      "resistant",
+      "unwilling",
+      "stubborn"
+    ]
+  },
+  {
+    "id": "v-w-01-044",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "amend",
+    "pos": "verb",
+    "meaning": "To make small changes to a document, law or plan to correct or improve it.",
+    "ipa": "/əˈmɛnd/",
+    "collocations": [
+      "amend the contract",
+      "amend a proposal",
+      "amend the constitution",
+      "amended version",
+      "propose to amend"
+    ],
+    "examples": [
+      "I have amended the proposal to include the extra landing page.",
+      "Lawmakers voted to amend the privacy law after the data scandal."
+    ],
+    "cloze": "Please find attached the ____ invoice with the correct tax rate.",
+    "clozeAnswer": "amended",
+    "register": "formal",
+    "commonMistake": "Don't confuse 'amend' (change a text) with 'make amends' (do something to show you are sorry). Also, 'amend' is not used for fixing objects: not 'amend the laptop' but 'repair the laptop'.",
+    "tags": [
+      "client email",
+      "documents"
+    ],
+    "family": [
+      "amend (verb)",
+      "amendment (noun)",
+      "amended (adjective)",
+      "amends (noun)"
+    ],
+    "synonyms": [
+      "revise",
+      "modify",
+      "change",
+      "correct"
+    ],
+    "opposites": [
+      "keep",
+      "preserve"
+    ]
+  },
+  {
+    "id": "v-w-01-045",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "ample",
+    "pos": "adjective",
+    "meaning": "Enough, or more than enough, of something.",
+    "ipa": "/ˈæmpəl/",
+    "collocations": [
+      "ample time",
+      "ample opportunity",
+      "ample evidence",
+      "ample space",
+      "more than ample"
+    ],
+    "examples": [
+      "Please give us ample time to test the changes before launch.",
+      "There is ample evidence that sleep affects memory."
+    ],
+    "cloze": "There will be ____ opportunity to ask questions at the end of the presentation.",
+    "clozeAnswer": "ample",
+    "register": "formal",
+    "commonMistake": "Not 'ample of time'. 'Ample' goes straight before the noun: 'ample time', 'ample parking'.",
+    "tags": [
+      "resources",
+      "planning"
+    ],
+    "family": [
+      "ample (adjective)",
+      "amply (adverb)"
+    ],
+    "synonyms": [
+      "plenty of",
+      "sufficient",
+      "abundant",
+      "generous"
+    ],
+    "opposites": [
+      "insufficient",
+      "scarce",
+      "limited"
+    ]
+  },
+  {
+    "id": "v-w-01-046",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "analogy",
+    "pos": "noun",
+    "meaning": "A comparison between two things that shows how they are similar, often used to explain an idea.",
+    "ipa": "/əˈnælədʒi/",
+    "collocations": [
+      "draw an analogy between",
+      "a useful analogy",
+      "by analogy",
+      "a close analogy",
+      "an analogy with"
+    ],
+    "examples": [
+      "The lecturer drew an analogy between the immune system and an army.",
+      "To explain cloud storage to the client, I used the analogy of renting a storage unit."
+    ],
+    "cloze": "The author makes an ____ between social media and a busy marketplace.",
+    "clozeAnswer": "analogy",
+    "register": "academic",
+    "commonMistake": "You 'draw' or 'make' an analogy, not 'do an analogy'. Use 'between' with two things or 'with' with one: 'an analogy with sports'.",
+    "tags": [
+      "argument",
+      "writing"
+    ],
+    "family": [
+      "analogy (noun)",
+      "analogous (adjective)",
+      "analog (noun)",
+      "analogical (adjective)"
+    ],
+    "synonyms": [
+      "comparison",
+      "parallel",
+      "similarity",
+      "metaphor"
+    ]
+  },
+  {
+    "id": "v-w-01-047",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "analyze",
+    "pos": "verb",
+    "meaning": "To examine something carefully in order to understand it.",
+    "ipa": "/ˈænəˌlaɪz/",
+    "collocations": [
+      "analyze data",
+      "analyze the results",
+      "carefully analyze",
+      "analyze the impact of",
+      "analyze in detail"
+    ],
+    "examples": [
+      "Researchers analyzed the results of more than two thousand surveys.",
+      "We need to analyze why so many users leave the checkout page."
+    ],
+    "cloze": "Before the redesign, we ____ six months of user behavior on the site.",
+    "clozeAnswer": "analyzed",
+    "register": "academic",
+    "commonMistake": "Not 'analyze about the data': the verb takes a direct object. American spelling uses z: 'analyze', 'analyzed'. The noun is 'analysis', not 'analyzation'.",
+    "tags": [
+      "data",
+      "research"
+    ],
+    "family": [
+      "analyze (verb)",
+      "analysis (noun)",
+      "analyst (noun)",
+      "analytical (adjective)",
+      "analytically (adverb)"
+    ],
+    "synonyms": [
+      "examine",
+      "study",
+      "evaluate",
+      "break down"
+    ]
+  },
+  {
+    "id": "v-w-01-048",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "annual",
+    "pos": "adjective",
+    "meaning": "Happening once every year, or calculated over a period of one year.",
+    "ipa": "/ˈænjuəl/",
+    "collocations": [
+      "annual report",
+      "annual revenue",
+      "annual review",
+      "annual subscription",
+      "annual growth rate"
+    ],
+    "examples": [
+      "Our annual subscription is cheaper than paying month by month.",
+      "The company's annual revenue rose by twelve percent."
+    ],
+    "cloze": "During my ____ performance review, my manager suggested I lead more client calls.",
+    "clozeAnswer": "annual",
+    "register": "business",
+    "commonMistake": "'Annual' goes before a noun: 'an annual meeting'. For the adverb, use 'annually' or 'every year': not 'The meeting happens annual'.",
+    "tags": [
+      "business",
+      "money"
+    ],
+    "family": [
+      "annual (adjective)",
+      "annually (adverb)",
+      "biannual (adjective)"
+    ],
+    "synonyms": [
+      "yearly",
+      "once a year"
+    ]
+  },
+  {
+    "id": "v-w-01-049",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "anonymous",
+    "pos": "adjective",
+    "meaning": "Having a name that is not known or not made public.",
+    "ipa": "/əˈnɑnəməs/",
+    "collocations": [
+      "remain anonymous",
+      "an anonymous survey",
+      "an anonymous source",
+      "an anonymous donor",
+      "completely anonymous"
+    ],
+    "examples": [
+      "Employees answered an anonymous survey about workplace culture.",
+      "The journalist relied on an anonymous source inside the ministry."
+    ],
+    "cloze": "The donor, who wished to remain ____, gave the hospital two million dollars.",
+    "clozeAnswer": "anonymous",
+    "register": "neutral",
+    "commonMistake": "Stress is on the second syllable: a-NON-y-mous. The noun is 'anonymity', not 'anonymousness'.",
+    "tags": [
+      "society",
+      "privacy"
+    ],
+    "family": [
+      "anonymous (adjective)",
+      "anonymously (adverb)",
+      "anonymity (noun)",
+      "anonymize (verb)"
+    ],
+    "synonyms": [
+      "unnamed",
+      "unidentified",
+      "nameless",
+      "incognito"
+    ],
+    "opposites": [
+      "named",
+      "identified",
+      "known"
+    ]
+  },
+  {
+    "id": "v-w-01-050",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "anticipate",
+    "pos": "verb",
+    "meaning": "To expect something to happen and often to prepare for it.",
+    "ipa": "/ænˈtɪsəˌpeɪt/",
+    "collocations": [
+      "anticipate problems",
+      "anticipate demand",
+      "anticipate the needs of",
+      "than anticipated",
+      "widely anticipated"
+    ],
+    "examples": [
+      "Good account managers anticipate client questions before they are asked.",
+      "The project took longer than anticipated because of API changes."
+    ],
+    "cloze": "We ____ a short delay because the client's payment system is being updated.",
+    "clozeAnswer": "anticipate",
+    "register": "formal",
+    "commonMistake": "Not 'anticipate to do'. Use a noun or an -ing form: 'We anticipate finishing on Friday', not 'We anticipate to finish on Friday'.",
+    "tags": [
+      "planning",
+      "client work"
+    ],
+    "family": [
+      "anticipate (verb)",
+      "anticipation (noun)",
+      "anticipated (adjective)",
+      "unanticipated (adjective)",
+      "anticipatory (adjective)"
+    ],
+    "synonyms": [
+      "expect",
+      "foresee",
+      "predict",
+      "prepare for"
+    ]
+  },
+  {
+    "id": "v-w-01-051",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "antithesis",
+    "pos": "noun",
+    "meaning": "The exact opposite of something.",
+    "ipa": "/ænˈtɪθəsɪs/",
+    "collocations": [
+      "the antithesis of",
+      "the very antithesis of",
+      "thesis and antithesis",
+      "represent the antithesis of",
+      "the complete antithesis of"
+    ],
+    "examples": [
+      "Endless approval meetings are the antithesis of agile development.",
+      "His calm, careful style is the very antithesis of his predecessor's."
+    ],
+    "cloze": "For many critics, fast fashion is the ____ of sustainable living.",
+    "clozeAnswer": "antithesis",
+    "register": "formal",
+    "commonMistake": "It is almost always 'THE antithesis OF': 'the antithesis of good design'. Stress is on the second syllable: an-TITH-e-sis. The plural is 'antitheses'.",
+    "tags": [
+      "argument",
+      "writing"
+    ],
+    "family": [
+      "antithesis (noun)",
+      "antithetical (adjective)"
+    ],
+    "synonyms": [
+      "opposite",
+      "reverse",
+      "contrary",
+      "converse"
+    ]
+  },
+  {
+    "id": "v-w-01-052",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "apparent",
+    "pos": "adjective",
+    "meaning": "Easy to see or understand; or seeming to be true, although it may not be.",
+    "ipa": "/əˈpɛrənt/",
+    "collocations": [
+      "it became apparent that",
+      "for no apparent reason",
+      "an apparent lack of",
+      "readily apparent",
+      "immediately apparent"
+    ],
+    "examples": [
+      "It soon became apparent that the client had not read the proposal.",
+      "The server crashed twice for no apparent reason."
+    ],
+    "cloze": "The benefits of the new system were not immediately ____ to the staff.",
+    "clozeAnswer": "apparent",
+    "register": "neutral",
+    "commonMistake": "Spelling: double p and '-ent': 'apparent', not 'aparent' or 'apparant'. Remember it has two meanings: 'clear' ('It is apparent that...') and 'seeming' ('his apparent calm').",
+    "tags": [
+      "writing",
+      "observation"
+    ],
+    "family": [
+      "appear (verb)",
+      "apparent (adjective)",
+      "apparently (adverb)",
+      "appearance (noun)"
+    ],
+    "synonyms": [
+      "obvious",
+      "evident",
+      "clear",
+      "seeming"
+    ],
+    "opposites": [
+      "hidden",
+      "unclear",
+      "obscure"
+    ]
+  },
+  {
+    "id": "v-w-01-053",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "appeal",
+    "pos": "verb, noun",
+    "meaning": "To attract or interest someone; or a serious request for help, or a formal request to change a decision.",
+    "ipa": "/əˈpil/",
+    "collocations": [
+      "appeal to",
+      "broad appeal",
+      "an appeal for help",
+      "lose its appeal",
+      "appeal a decision"
+    ],
+    "examples": [
+      "The new design should appeal to younger users.",
+      "The charity launched an appeal for donations after the flood."
+    ],
+    "cloze": "Long podcasts do not ____ to everyone, but they have a loyal audience.",
+    "clozeAnswer": "appeal",
+    "register": "neutral",
+    "commonMistake": "Something appeals TO you: 'The idea appeals to me', not 'The idea appeals me' or 'I appeal the idea'.",
+    "tags": [
+      "marketing",
+      "society"
+    ],
+    "family": [
+      "appeal (verb)",
+      "appeal (noun)",
+      "appealing (adjective)",
+      "unappealing (adjective)"
+    ],
+    "synonyms": [
+      "attract",
+      "interest",
+      "request",
+      "plea"
+    ],
+    "opposites": [
+      "repel",
+      "put off"
+    ]
+  },
+  {
+    "id": "v-w-01-054",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "appreciate",
+    "pos": "verb",
+    "meaning": "To be grateful for something, or to understand how important or serious something is.",
+    "ipa": "/əˈpriʃiˌeɪt/",
+    "collocations": [
+      "really appreciate",
+      "appreciate your help",
+      "I would appreciate it if",
+      "fully appreciate",
+      "appreciate the importance of"
+    ],
+    "examples": [
+      "I really appreciate your patience while we fixed the issue.",
+      "Few people appreciate how much work goes into a simple-looking website."
+    ],
+    "cloze": "I would ____ it if you could send the files by Thursday.",
+    "clozeAnswer": "appreciate",
+    "register": "neutral",
+    "commonMistake": "Not 'I would appreciate if you could...'. You need 'it': 'I would appreciate IT if you could send the files.'",
+    "tags": [
+      "client email",
+      "politeness"
+    ],
+    "family": [
+      "appreciate (verb)",
+      "appreciation (noun)",
+      "appreciative (adjective)",
+      "appreciable (adjective)",
+      "unappreciated (adjective)"
+    ],
+    "synonyms": [
+      "value",
+      "be grateful for",
+      "recognize",
+      "understand"
+    ],
+    "opposites": [
+      "overlook",
+      "underestimate",
+      "take for granted"
+    ]
+  },
+  {
+    "id": "v-w-01-055",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "apprehensive",
+    "pos": "adjective",
+    "meaning": "Worried or nervous that something bad might happen.",
+    "ipa": "/ˌæprɪˈhɛnsɪv/",
+    "collocations": [
+      "apprehensive about",
+      "feel apprehensive",
+      "slightly apprehensive",
+      "apprehensive that",
+      "understandably apprehensive"
+    ],
+    "examples": [
+      "Many staff felt apprehensive about the move to a new software system.",
+      "The client was understandably apprehensive after the last agency missed its deadlines."
+    ],
+    "cloze": "I was a little ____ before my first video call with a client in New York.",
+    "clozeAnswer": "apprehensive",
+    "register": "neutral",
+    "commonMistake": "Use 'apprehensive ABOUT' something, not 'apprehensive from' or 'apprehensive for'.",
+    "tags": [
+      "feelings",
+      "work"
+    ],
+    "family": [
+      "apprehend (verb)",
+      "apprehension (noun)",
+      "apprehensive (adjective)",
+      "apprehensively (adverb)"
+    ],
+    "synonyms": [
+      "anxious",
+      "nervous",
+      "uneasy",
+      "worried"
+    ],
+    "opposites": [
+      "confident",
+      "calm",
+      "relaxed"
+    ]
+  },
+  {
+    "id": "v-w-01-056",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "approach",
+    "pos": "noun, verb",
+    "meaning": "A way of dealing with a situation or problem; or to come near to something or begin to deal with it.",
+    "ipa": "/əˈproʊtʃ/",
+    "collocations": [
+      "take an approach",
+      "a fresh approach to",
+      "a hands-on approach",
+      "adopt an approach",
+      "approach a problem"
+    ],
+    "examples": [
+      "We took a step-by-step approach to the migration to avoid downtime.",
+      "The teacher approaches grammar through real conversations."
+    ],
+    "cloze": "Our new ____ to client onboarding has cut support tickets by half.",
+    "clozeAnswer": "approach",
+    "register": "neutral",
+    "commonMistake": "The noun takes 'to': 'an approach TO the problem', not 'an approach for' or 'of'. The verb has no preposition: 'approach the problem', not 'approach to the problem'.",
+    "tags": [
+      "problem solving",
+      "writing"
+    ],
+    "family": [
+      "approach (noun)",
+      "approach (verb)",
+      "approachable (adjective)",
+      "unapproachable (adjective)"
+    ],
+    "synonyms": [
+      "method",
+      "strategy",
+      "way",
+      "tactic"
+    ]
+  },
+  {
+    "id": "v-w-01-057",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "appropriate",
+    "pos": "adjective",
+    "meaning": "Suitable or right for a particular situation.",
+    "ipa": "/əˈproʊpriət/",
+    "collocations": [
+      "appropriate for",
+      "take appropriate action",
+      "where appropriate",
+      "entirely appropriate",
+      "an appropriate response"
+    ],
+    "examples": [
+      "Jeans are not appropriate for tomorrow's meeting with the board.",
+      "Please take appropriate action if you receive a suspicious email."
+    ],
+    "cloze": "Is it ____ to use first names when writing to a new client?",
+    "clozeAnswer": "appropriate",
+    "register": "neutral",
+    "commonMistake": "The opposite is 'inappropriate', not 'unappropriate'. Use 'appropriate for' a person or situation: 'appropriate for children', not 'appropriate with children'.",
+    "tags": [
+      "communication",
+      "work"
+    ],
+    "family": [
+      "appropriate (adjective)",
+      "appropriately (adverb)",
+      "inappropriate (adjective)",
+      "appropriateness (noun)"
+    ],
+    "synonyms": [
+      "suitable",
+      "fitting",
+      "proper",
+      "relevant"
+    ],
+    "opposites": [
+      "inappropriate",
+      "unsuitable",
+      "improper"
+    ]
+  },
+  {
+    "id": "v-w-01-058",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "approve",
+    "pos": "verb",
+    "meaning": "To officially accept a plan or request, or to think that something is good or right.",
+    "ipa": "/əˈpruv/",
+    "collocations": [
+      "approve the budget",
+      "approve the final design",
+      "approve of",
+      "formally approve",
+      "get something approved"
+    ],
+    "examples": [
+      "Once you approve the final design, we will start development.",
+      "My parents did not approve of my decision to leave my job."
+    ],
+    "cloze": "The client ____ the budget, so we can start on Monday.",
+    "clozeAnswer": "approved",
+    "register": "business",
+    "commonMistake": "'Approve' (accept officially) has no preposition: 'approve the plan'. 'Approve OF' means 'think something is good': 'I don't approve of lying.' Not 'approve on the plan'.",
+    "tags": [
+      "client work",
+      "decisions"
+    ],
+    "family": [
+      "approve (verb)",
+      "approval (noun)",
+      "approved (adjective)",
+      "disapprove (verb)",
+      "disapproval (noun)"
+    ],
+    "synonyms": [
+      "accept",
+      "authorize",
+      "sign off on",
+      "endorse"
+    ],
+    "opposites": [
+      "reject",
+      "disapprove",
+      "veto"
+    ]
+  },
+  {
+    "id": "v-w-01-059",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "approximately",
+    "pos": "adverb",
+    "meaning": "A little more or less than an exact number or amount.",
+    "ipa": "/əˈprɑksəmətli/",
+    "collocations": [
+      "approximately half",
+      "approximately 20 percent",
+      "take approximately",
+      "approximately equal",
+      "cost approximately"
+    ],
+    "examples": [
+      "The migration will take approximately three working days.",
+      "Approximately half of the respondents said they work from home."
+    ],
+    "cloze": "The redesign will cost ____ $4,000, depending on the number of pages.",
+    "clozeAnswer": "approximately",
+    "register": "formal",
+    "commonMistake": "Don't put 'approximately' and 'about' together: not 'approximately about 50 people'. Choose one. In speech, 'about' or 'around' sounds more natural.",
+    "tags": [
+      "numbers",
+      "task1"
+    ],
+    "family": [
+      "approximate (adjective)",
+      "approximate (verb)",
+      "approximately (adverb)",
+      "approximation (noun)"
+    ],
+    "synonyms": [
+      "about",
+      "around",
+      "roughly",
+      "nearly"
+    ],
+    "opposites": [
+      "exactly",
+      "precisely"
+    ]
+  },
+  {
+    "id": "v-w-01-060",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "arbitrary",
+    "pos": "adjective",
+    "meaning": "Based on chance or personal choice rather than on a reason or a system.",
+    "ipa": "/ˈɑrbəˌtrɛri/",
+    "collocations": [
+      "an arbitrary decision",
+      "seemingly arbitrary",
+      "an arbitrary deadline",
+      "arbitrary rules",
+      "purely arbitrary"
+    ],
+    "examples": [
+      "Staff complained that bonuses were based on arbitrary decisions.",
+      "The Friday deadline felt arbitrary, since nobody needed the report until next month."
+    ],
+    "cloze": "The order in which the applications were reviewed seemed completely ____.",
+    "clozeAnswer": "arbitrary",
+    "register": "formal",
+    "commonMistake": "Say all four syllables: AR-bi-trer-ee, not 'ar-bi-tree'. When used about decisions, 'arbitrary' is negative: it suggests they were unfair or had no good reason.",
+    "tags": [
+      "decisions",
+      "fairness"
+    ],
+    "family": [
+      "arbitrary (adjective)",
+      "arbitrarily (adverb)",
+      "arbitrariness (noun)"
+    ],
+    "synonyms": [
+      "random",
+      "unreasoned",
+      "capricious",
+      "unjustified"
+    ],
+    "opposites": [
+      "reasoned",
+      "systematic",
+      "principled"
+    ]
+  },
+  {
+    "id": "v-w-01-061",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "arduous",
+    "pos": "adjective",
+    "meaning": "Very difficult and tiring, and needing a lot of effort over a long time.",
+    "ipa": "/ˈɑrdʒuəs/",
+    "collocations": [
+      "an arduous task",
+      "an arduous journey",
+      "an arduous process",
+      "long and arduous",
+      "arduous negotiations"
+    ],
+    "examples": [
+      "Getting a work visa can be a long and arduous process.",
+      "After months of arduous negotiations, the two companies signed the deal."
+    ],
+    "cloze": "Cleaning up ten years of messy customer data was an ____ task.",
+    "clozeAnswer": "arduous",
+    "register": "formal",
+    "commonMistake": "'Arduous' describes tasks, journeys and processes, not people: not 'an arduous employee' but 'a hard-working employee'.",
+    "tags": [
+      "work",
+      "effort"
+    ],
+    "family": [
+      "arduous (adjective)",
+      "arduously (adverb)",
+      "arduousness (noun)"
+    ],
+    "synonyms": [
+      "grueling",
+      "demanding",
+      "laborious",
+      "strenuous"
+    ],
+    "opposites": [
+      "easy",
+      "effortless",
+      "simple"
+    ]
+  },
+  {
+    "id": "v-w-01-062",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "arrange",
+    "pos": "verb",
+    "meaning": "To plan or organize something, such as a meeting, a trip or a delivery.",
+    "ipa": "/əˈreɪndʒ/",
+    "collocations": [
+      "arrange a meeting",
+      "arrange a call",
+      "arrange for someone to",
+      "arrange delivery",
+      "as arranged"
+    ],
+    "examples": [
+      "Could we arrange a call for Thursday to discuss the next phase?",
+      "The company arranged for a translator to join the meeting."
+    ],
+    "cloze": "I have ____ for the documents to be sent by courier tomorrow.",
+    "clozeAnswer": "arranged",
+    "register": "neutral",
+    "commonMistake": "Use 'arrange FOR someone to do something', not 'arrange someone to do something': 'I arranged for a driver to meet you.'",
+    "tags": [
+      "meetings",
+      "client email"
+    ],
+    "family": [
+      "arrange (verb)",
+      "arrangement (noun)",
+      "prearranged (adjective)",
+      "rearrange (verb)"
+    ],
+    "synonyms": [
+      "organize",
+      "set up",
+      "schedule",
+      "plan"
+    ],
+    "opposites": [
+      "cancel"
+    ]
+  },
+  {
+    "id": "v-w-01-063",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "articulate",
+    "pos": "verb, adjective",
+    "meaning": "To express ideas or feelings clearly in words; or (adjective) able to speak clearly and well.",
+    "ipa": "/ɑrˈtɪkjəˌleɪt/",
+    "collocations": [
+      "articulate a vision",
+      "clearly articulate",
+      "articulate your thoughts",
+      "highly articulate",
+      "struggle to articulate"
+    ],
+    "examples": [
+      "A good proposal articulates the client's problem before offering a solution.",
+      "She is highly articulate and handles difficult questions calmly."
+    ],
+    "cloze": "Many candidates struggle to ____ their strengths in job interviews.",
+    "clozeAnswer": "articulate",
+    "register": "formal",
+    "commonMistake": "Pronunciation changes with the part of speech: the verb ends in /-leɪt/ ('to articulate an idea'), the adjective ends in /-lət/ ('an articulate speaker').",
+    "tags": [
+      "communication",
+      "speaking"
+    ],
+    "family": [
+      "articulate (verb)",
+      "articulate (adjective)",
+      "articulation (noun)",
+      "articulately (adverb)",
+      "inarticulate (adjective)"
+    ],
+    "synonyms": [
+      "express",
+      "communicate",
+      "put into words",
+      "voice"
+    ],
+    "opposites": [
+      "inarticulate"
+    ]
+  },
+  {
+    "id": "v-w-01-064",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "ascertain",
+    "pos": "verb",
+    "meaning": "To find out the true facts about something, usually by checking carefully.",
+    "ipa": "/ˌæsɚˈteɪn/",
+    "collocations": [
+      "ascertain whether",
+      "ascertain the cause of",
+      "ascertain the facts",
+      "difficult to ascertain",
+      "attempt to ascertain"
+    ],
+    "examples": [
+      "The audit tried to ascertain whether customer data had been exposed.",
+      "It was difficult to ascertain the exact cause of the outage."
+    ],
+    "cloze": "Before quoting, we need to ____ how many users the platform must support.",
+    "clozeAnswer": "ascertain",
+    "register": "formal",
+    "commonMistake": "'Ascertain' is very formal; on client calls, 'find out' or 'check' sounds more natural. Stress is on the last syllable: as-er-TAIN.",
+    "tags": [
+      "research",
+      "investigation"
+    ],
+    "family": [
+      "ascertain (verb)",
+      "ascertainable (adjective)"
+    ],
+    "synonyms": [
+      "determine",
+      "establish",
+      "find out",
+      "verify"
+    ]
+  },
+  {
+    "id": "v-w-01-065",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "aspiration",
+    "pos": "noun",
+    "meaning": "A strong wish to achieve something important.",
+    "ipa": "/ˌæspəˈreɪʃən/",
+    "collocations": [
+      "career aspirations",
+      "high aspirations",
+      "aspirations for the future",
+      "fulfill your aspirations",
+      "a lack of aspiration"
+    ],
+    "examples": [
+      "Her long-term aspiration is to open her own agency in Toronto.",
+      "The program aims to raise the aspirations of students from low-income families."
+    ],
+    "cloze": "Many young professionals have ____ to work abroad for a few years.",
+    "clozeAnswer": "aspirations",
+    "register": "formal",
+    "commonMistake": "It is often plural: 'career aspirations'. With the verb, use 'aspire TO': 'She aspires to become a director' or 'aspires to a senior role', not 'aspires for a senior role'.",
+    "tags": [
+      "goals",
+      "careers"
+    ],
+    "family": [
+      "aspire (verb)",
+      "aspiration (noun)",
+      "aspiring (adjective)",
+      "aspirational (adjective)"
+    ],
+    "synonyms": [
+      "ambition",
+      "goal",
+      "aim",
+      "dream"
+    ]
+  },
+  {
+    "id": "v-w-01-066",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "assert",
+    "pos": "verb",
+    "meaning": "To say firmly that something is true; or to act so that people recognize your rights or authority.",
+    "ipa": "/əˈsɝt/",
+    "collocations": [
+      "assert that",
+      "assert your authority",
+      "assert your rights",
+      "firmly assert",
+      "assert yourself"
+    ],
+    "examples": [
+      "The author asserts that remote work increases productivity, but offers little evidence.",
+      "New managers sometimes struggle to assert their authority."
+    ],
+    "cloze": "The company ____ that no customer data was lost in the attack.",
+    "clozeAnswer": "asserted",
+    "register": "formal",
+    "commonMistake": "'Assert' is stronger than 'say'. In academic writing, use it only when the writer is very confident; for weaker claims, use 'suggest' or 'argue'.",
+    "tags": [
+      "argument",
+      "academic writing"
+    ],
+    "family": [
+      "assert (verb)",
+      "assertion (noun)",
+      "assertive (adjective)",
+      "assertiveness (noun)",
+      "assertively (adverb)"
+    ],
+    "synonyms": [
+      "claim",
+      "maintain",
+      "declare",
+      "insist"
+    ],
+    "opposites": [
+      "deny",
+      "retract"
+    ]
+  },
+  {
+    "id": "v-w-01-067",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "assertive",
+    "pos": "adjective",
+    "meaning": "Confident and direct in saying what you want or think, without being rude.",
+    "ipa": "/əˈsɝtɪv/",
+    "collocations": [
+      "be more assertive",
+      "assertive but polite",
+      "an assertive tone",
+      "assertive communication",
+      "learn to be assertive"
+    ],
+    "examples": [
+      "You need to be more assertive when a client keeps adding work without paying for it.",
+      "Her assertive but polite email got the overdue invoice paid within a day."
+    ],
+    "cloze": "Being ____ in negotiations does not mean being rude.",
+    "clozeAnswer": "assertive",
+    "register": "neutral",
+    "commonMistake": "'Assertive' is positive; 'aggressive' is usually negative. Don't call a confident colleague 'aggressive' when you mean 'assertive'.",
+    "tags": [
+      "negotiation",
+      "communication"
+    ],
+    "family": [
+      "assert (verb)",
+      "assertive (adjective)",
+      "assertiveness (noun)",
+      "assertively (adverb)",
+      "unassertive (adjective)"
+    ],
+    "synonyms": [
+      "confident",
+      "self-assured",
+      "forthright",
+      "firm"
+    ],
+    "opposites": [
+      "passive",
+      "timid",
+      "submissive"
+    ]
+  },
+  {
+    "id": "v-w-01-068",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "assess",
+    "pos": "verb",
+    "meaning": "To judge the quality, size, value or importance of something after thinking about it carefully.",
+    "ipa": "/əˈsɛs/",
+    "collocations": [
+      "assess the risk",
+      "assess the impact of",
+      "assess the damage",
+      "carefully assess",
+      "assess whether"
+    ],
+    "examples": [
+      "Before we give a quote, we need to assess the current state of the code.",
+      "Students are assessed on both coursework and final exams."
+    ],
+    "cloze": "The insurance company sent an expert to ____ the damage after the storm.",
+    "clozeAnswer": "assess",
+    "register": "formal",
+    "commonMistake": "Spelling: two double s's: 'assess', 'assessment'. Not 'asses' or 'assesment'.",
+    "tags": [
+      "evaluation",
+      "research"
+    ],
+    "family": [
+      "assess (verb)",
+      "assessment (noun)",
+      "assessor (noun)",
+      "reassess (verb)"
+    ],
+    "synonyms": [
+      "evaluate",
+      "judge",
+      "appraise",
+      "measure"
+    ]
+  },
+  {
+    "id": "v-w-01-069",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "asset",
+    "pos": "noun",
+    "meaning": "Something valuable that a company or person owns; or a person or quality that is very useful.",
+    "ipa": "/ˈæsɛt/",
+    "collocations": [
+      "a valuable asset",
+      "a great asset to the team",
+      "assets and liabilities",
+      "digital assets",
+      "an asset to the company"
+    ],
+    "examples": [
+      "Her experience with international clients makes her a real asset to the team.",
+      "The company sold some of its assets to pay off its debts."
+    ],
+    "cloze": "Our biggest ____ is a group of loyal clients who keep coming back.",
+    "clozeAnswer": "asset",
+    "register": "business",
+    "commonMistake": "A person is 'an asset TO' a team or company, not 'an asset for' or 'an asset of' it.",
+    "tags": [
+      "business",
+      "teamwork"
+    ],
+    "family": [
+      "asset (noun)"
+    ],
+    "synonyms": [
+      "advantage",
+      "resource",
+      "strength",
+      "benefit"
+    ],
+    "opposites": [
+      "liability",
+      "burden",
+      "drawback"
+    ]
+  },
+  {
+    "id": "v-w-01-070",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "assign",
+    "pos": "verb",
+    "meaning": "To give someone a job or task, or to send someone to work in a particular team or place.",
+    "ipa": "/əˈsaɪn/",
+    "collocations": [
+      "assign a task",
+      "assign responsibility",
+      "be assigned to",
+      "assign a ticket to",
+      "assign priority to"
+    ],
+    "examples": [
+      "I have assigned the bug to our senior developer.",
+      "Each new client is assigned a dedicated account manager."
+    ],
+    "cloze": "The manager ____ two designers to the new project.",
+    "clozeAnswer": "assigned",
+    "register": "business",
+    "commonMistake": "Use 'assign something TO someone' or 'assign someone something', not 'assign someone with something'. The g is silent: /əˈsaɪn/.",
+    "tags": [
+      "management",
+      "client work"
+    ],
+    "family": [
+      "assign (verb)",
+      "assignment (noun)",
+      "assigned (adjective)",
+      "reassign (verb)",
+      "unassigned (adjective)"
+    ],
+    "synonyms": [
+      "allocate",
+      "give",
+      "delegate",
+      "appoint"
+    ]
+  },
+  {
+    "id": "v-w-01-071",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "assuage",
+    "pos": "verb",
+    "meaning": "To make an unpleasant feeling, such as fear, guilt or worry, less strong.",
+    "ipa": "/əˈsweɪdʒ/",
+    "collocations": [
+      "assuage fears",
+      "assuage concerns",
+      "assuage guilt",
+      "assuage doubts",
+      "do little to assuage"
+    ],
+    "examples": [
+      "The CEO's statement did little to assuage investors' fears.",
+      "We shared a detailed test plan to assuage the client's concerns about quality."
+    ],
+    "cloze": "He donated to an environmental charity to ____ his guilt about flying so often.",
+    "clozeAnswer": "assuage",
+    "register": "formal",
+    "commonMistake": "It is pronounced /əˈsweɪdʒ/ (rhymes with 'wage'). Use it for feelings such as fears, guilt and doubts, not for physical pain, where 'relieve' or 'ease' is better.",
+    "tags": [
+      "feelings",
+      "persuasion"
+    ],
+    "family": [
+      "assuage (verb)",
+      "assuagement (noun)"
+    ],
+    "synonyms": [
+      "ease",
+      "calm",
+      "soothe",
+      "allay"
+    ],
+    "opposites": [
+      "intensify",
+      "aggravate",
+      "inflame"
+    ]
+  },
+  {
+    "id": "v-w-01-072",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "assume",
+    "pos": "verb",
+    "meaning": "To think that something is true without having proof; or to take on a role or responsibility.",
+    "ipa": "/əˈsum/",
+    "collocations": [
+      "it is safe to assume",
+      "assume that",
+      "assume responsibility for",
+      "assume a role",
+      "wrongly assume"
+    ],
+    "examples": [
+      "Don't assume the client has read the whole email.",
+      "She assumed responsibility for the project when her manager left."
+    ],
+    "cloze": "I ____ the invoice had been paid, but it was still pending.",
+    "clozeAnswer": "assumed",
+    "register": "neutral",
+    "commonMistake": "Don't confuse 'assume' (believe without proof) with 'resume' (start again). Also, in client emails, 'I assumed you knew' can sound like blame; 'I may not have made this clear' is softer.",
+    "tags": [
+      "thinking",
+      "communication"
+    ],
+    "family": [
+      "assume (verb)",
+      "assumption (noun)",
+      "assumed (adjective)",
+      "unassuming (adjective)"
+    ],
+    "synonyms": [
+      "suppose",
+      "presume",
+      "take for granted",
+      "believe"
+    ],
+    "opposites": [
+      "know",
+      "verify",
+      "prove"
+    ]
+  },
+  {
+    "id": "v-w-01-073",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "assumption",
+    "pos": "noun",
+    "meaning": "Something you accept as true without proof.",
+    "ipa": "/əˈsʌmpʃən/",
+    "collocations": [
+      "make an assumption",
+      "on the assumption that",
+      "a common assumption",
+      "challenge assumptions",
+      "an underlying assumption"
+    ],
+    "examples": [
+      "The budget is based on the assumption that the client provides all the content.",
+      "Good research often starts by challenging common assumptions."
+    ],
+    "cloze": "The plan failed because of one wrong ____ about how users would behave.",
+    "clozeAnswer": "assumption",
+    "register": "academic",
+    "commonMistake": "You 'make' an assumption, not 'do' or 'take' one. Use 'the assumption THAT': 'on the assumption that prices will rise'.",
+    "tags": [
+      "argument",
+      "research"
+    ],
+    "family": [
+      "assume (verb)",
+      "assumption (noun)",
+      "assumed (adjective)"
+    ],
+    "synonyms": [
+      "premise",
+      "presumption",
+      "supposition",
+      "belief"
+    ],
+    "opposites": [
+      "fact",
+      "certainty",
+      "proof"
+    ]
+  },
+  {
+    "id": "v-w-01-074",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "astute",
+    "pos": "adjective",
+    "meaning": "Clever at understanding situations and people quickly, and using this to make good decisions.",
+    "ipa": "/əˈstut/",
+    "collocations": [
+      "an astute observer",
+      "an astute businessman",
+      "an astute observation",
+      "politically astute",
+      "an astute move"
+    ],
+    "examples": [
+      "It was an astute move to sign the contract before prices rose.",
+      "An astute observer would have noticed the falling profits long before the news broke."
+    ],
+    "cloze": "Her ____ questions during the call showed she understood our business better than we expected.",
+    "clozeAnswer": "astute",
+    "register": "formal",
+    "commonMistake": "'Astute' praises practical judgment, not book learning. A professor is 'knowledgeable' or 'learned'; an investor who chooses well is 'astute'.",
+    "tags": [
+      "business",
+      "judgment"
+    ],
+    "family": [
+      "astute (adjective)",
+      "astutely (adverb)",
+      "astuteness (noun)"
+    ],
+    "synonyms": [
+      "shrewd",
+      "perceptive",
+      "sharp",
+      "savvy"
+    ],
+    "opposites": [
+      "naive",
+      "foolish",
+      "obtuse"
+    ]
+  },
+  {
+    "id": "v-w-01-075",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "attain",
+    "pos": "verb",
+    "meaning": "To achieve or reach something, usually after a lot of effort.",
+    "ipa": "/əˈteɪn/",
+    "collocations": [
+      "attain a goal",
+      "attain a level of",
+      "attain a degree",
+      "difficult to attain",
+      "attain success"
+    ],
+    "examples": [
+      "Only a small number of candidates attain a band 9 in IELTS writing.",
+      "The country attained independence in 1960."
+    ],
+    "cloze": "Few employees ____ fluency in a new language without daily practice.",
+    "clozeAnswer": "attain",
+    "register": "formal",
+    "commonMistake": "'Attain' takes a direct object: 'attain a goal', not 'attain to a goal'. In everyday speech, 'reach' or 'achieve' sounds more natural.",
+    "tags": [
+      "goals",
+      "education"
+    ],
+    "family": [
+      "attain (verb)",
+      "attainment (noun)",
+      "attainable (adjective)",
+      "unattainable (adjective)"
+    ],
+    "synonyms": [
+      "achieve",
+      "reach",
+      "gain",
+      "accomplish"
+    ],
+    "opposites": [
+      "fail",
+      "miss",
+      "lose"
+    ]
+  },
+  {
+    "id": "v-w-01-076",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "attempt",
+    "pos": "noun, verb",
+    "meaning": "An act of trying to do something, especially something difficult; or to try to do it.",
+    "ipa": "/əˈtɛmpt/",
+    "collocations": [
+      "make an attempt to",
+      "a failed attempt",
+      "in an attempt to",
+      "a first attempt",
+      "attempt to solve"
+    ],
+    "examples": [
+      "In an attempt to cut costs, the company closed two offices.",
+      "I passed the driving test on my second attempt."
+    ],
+    "cloze": "The startup made a bold ____ to enter the European market.",
+    "clozeAnswer": "attempt",
+    "register": "neutral",
+    "commonMistake": "Use 'attempt TO do' or 'an attempt AT something': 'They attempted to fix it', 'an attempt at a joke'. Not 'an attempt of fixing it'.",
+    "tags": [
+      "effort",
+      "work"
+    ],
+    "family": [
+      "attempt (verb)",
+      "attempt (noun)",
+      "attempted (adjective)"
+    ],
+    "synonyms": [
+      "try",
+      "effort",
+      "endeavor",
+      "go"
+    ],
+    "opposites": [
+      "give up",
+      "abandon"
+    ]
+  },
+  {
+    "id": "v-w-01-077",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "attribute",
+    "pos": "verb",
+    "meaning": "To say or believe that something is caused by, or belongs to, a particular thing or person.",
+    "ipa": "/əˈtrɪbjut/",
+    "collocations": [
+      "attribute something to",
+      "be attributed to",
+      "largely attributed to",
+      "attribute success to",
+      "attribute the blame to"
+    ],
+    "examples": [
+      "The researchers attribute the drop in sales to rising prices.",
+      "The quote is often attributed to Einstein, but there is no proof he said it."
+    ],
+    "cloze": "Most experts ____ the rise in obesity to poor diet and a lack of exercise.",
+    "clozeAnswer": "attribute",
+    "register": "academic",
+    "commonMistake": "Use 'attribute X TO Y': 'attribute the delay to bad weather', not 'attribute the delay with bad weather'. The verb is stressed at-TRIB-ute; the noun is AT-tri-bute.",
+    "tags": [
+      "cause and effect",
+      "academic writing"
+    ],
+    "family": [
+      "attribute (verb)",
+      "attribute (noun)",
+      "attribution (noun)",
+      "attributable (adjective)"
+    ],
+    "synonyms": [
+      "ascribe",
+      "credit",
+      "put down to",
+      "link to"
+    ]
+  },
+  {
+    "id": "v-w-01-078",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "attrition",
+    "pos": "noun",
+    "meaning": "The gradual loss of people, such as staff or customers, over time; or slowly weakening an opponent.",
+    "ipa": "/əˈtrɪʃən/",
+    "collocations": [
+      "customer attrition",
+      "staff attrition",
+      "attrition rate",
+      "high attrition",
+      "a war of attrition"
+    ],
+    "examples": [
+      "The agency's attrition rate fell after it introduced flexible hours.",
+      "Poor onboarding is a major cause of customer attrition in software companies."
+    ],
+    "cloze": "We are losing about five percent of our subscribers each month through ____.",
+    "clozeAnswer": "attrition",
+    "register": "business",
+    "commonMistake": "'Attrition' is uncountable: not 'an attrition' or 'attritions'. Say 'the attrition rate' or 'high attrition'.",
+    "tags": [
+      "business",
+      "metrics"
+    ],
+    "family": [
+      "attrition (noun)"
+    ],
+    "synonyms": [
+      "churn",
+      "turnover",
+      "erosion",
+      "loss"
+    ],
+    "opposites": [
+      "retention",
+      "growth"
+    ]
+  },
+  {
+    "id": "v-w-01-079",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "augment",
+    "pos": "verb",
+    "meaning": "To make something larger, stronger or better by adding to it.",
+    "ipa": "/ɔɡˈmɛnt/",
+    "collocations": [
+      "augment your income",
+      "augment the team",
+      "augment existing resources",
+      "augmented reality",
+      "significantly augment"
+    ],
+    "examples": [
+      "Many teachers augment their income by tutoring online.",
+      "We augmented the core team with two freelance designers."
+    ],
+    "cloze": "The company plans to ____ its customer support with an AI chatbot.",
+    "clozeAnswer": "augment",
+    "register": "formal",
+    "commonMistake": "'Augment' needs an object and means adding to something that already exists. Not 'Prices augmented last year'; say 'Prices increased last year'.",
+    "tags": [
+      "growth",
+      "technology"
+    ],
+    "family": [
+      "augment (verb)",
+      "augmentation (noun)",
+      "augmented (adjective)"
+    ],
+    "synonyms": [
+      "supplement",
+      "boost",
+      "enhance",
+      "expand"
+    ],
+    "opposites": [
+      "reduce",
+      "diminish",
+      "decrease"
+    ]
+  },
+  {
+    "id": "v-w-01-080",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "authentic",
+    "pos": "adjective",
+    "meaning": "Real and not false or copied; or true to its origins.",
+    "ipa": "/ɔˈθɛntɪk/",
+    "collocations": [
+      "authentic materials",
+      "an authentic experience",
+      "an authentic voice",
+      "genuinely authentic",
+      "authentic cuisine"
+    ],
+    "examples": [
+      "Listening to authentic podcasts helps learners understand real speech.",
+      "Customers trust brands that sound authentic rather than overly polished."
+    ],
+    "cloze": "Experts confirmed that the painting is ____ and not a copy.",
+    "clozeAnswer": "authentic",
+    "register": "neutral",
+    "commonMistake": "The noun is 'authenticity', not 'authenticness'. To prove something is real, use the verb 'authenticate': 'The documents were authenticated'.",
+    "tags": [
+      "culture",
+      "marketing"
+    ],
+    "family": [
+      "authentic (adjective)",
+      "authenticity (noun)",
+      "authenticate (verb)",
+      "authentically (adverb)",
+      "inauthentic (adjective)"
+    ],
+    "synonyms": [
+      "genuine",
+      "real",
+      "original",
+      "true"
+    ],
+    "opposites": [
+      "fake",
+      "counterfeit",
+      "artificial"
+    ]
+  },
+  {
+    "id": "v-w-01-081",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "authority",
+    "pos": "noun",
+    "meaning": "The power to make decisions or give orders; an official organization; or an expert on a subject.",
+    "ipa": "/əˈθɔrəti/",
+    "collocations": [
+      "have the authority to",
+      "local authorities",
+      "an authority on",
+      "in a position of authority",
+      "challenge authority"
+    ],
+    "examples": [
+      "Only the finance director has the authority to approve refunds.",
+      "She is a leading authority on data privacy law."
+    ],
+    "cloze": "Health ____ have warned people to stay indoors during the heat wave.",
+    "clozeAnswer": "authorities",
+    "register": "neutral",
+    "commonMistake": "An expert is an authority ON a subject: 'an authority on AI', not 'an authority in AI' or 'an authority of AI'.",
+    "tags": [
+      "society",
+      "power"
+    ],
+    "family": [
+      "authority (noun)",
+      "authorize (verb)",
+      "authorization (noun)",
+      "authoritative (adjective)",
+      "authoritarian (adjective)"
+    ],
+    "synonyms": [
+      "power",
+      "control",
+      "expert",
+      "official body"
+    ]
+  },
+  {
+    "id": "v-w-01-082",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "automatically",
+    "pos": "adverb",
+    "meaning": "Without a person needing to do anything; or without thinking about it.",
+    "ipa": "/ˌɔtəˈmætɪkli/",
+    "collocations": [
+      "automatically generated",
+      "renew automatically",
+      "happen automatically",
+      "update automatically",
+      "almost automatically"
+    ],
+    "examples": [
+      "Your subscription will renew automatically unless you cancel it.",
+      "After years of practice, he now uses the right tense almost automatically."
+    ],
+    "cloze": "Invoices are ____ sent to clients on the first day of each month.",
+    "clozeAnswer": "automatically",
+    "register": "neutral",
+    "commonMistake": "Spelling: the ending is '-ically', not '-icly'. Write 'automatically', not 'automaticly'.",
+    "tags": [
+      "technology",
+      "habits"
+    ],
+    "family": [
+      "automate (verb)",
+      "automatic (adjective)",
+      "automatically (adverb)",
+      "automation (noun)"
+    ],
+    "synonyms": [
+      "by itself",
+      "mechanically",
+      "instinctively",
+      "without thinking"
+    ],
+    "opposites": [
+      "manually",
+      "deliberately",
+      "consciously"
+    ]
+  },
+  {
+    "id": "v-w-01-083",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "autonomy",
+    "pos": "noun",
+    "meaning": "The freedom to make your own decisions without being controlled by others.",
+    "ipa": "/ɔˈtɑnəmi/",
+    "collocations": [
+      "a high degree of autonomy",
+      "give someone autonomy",
+      "financial autonomy",
+      "personal autonomy",
+      "regional autonomy"
+    ],
+    "examples": [
+      "Remote teams usually need more autonomy than office-based teams.",
+      "Many employees value autonomy more than a higher salary."
+    ],
+    "cloze": "Freelancers enjoy greater ____ over when and how they work.",
+    "clozeAnswer": "autonomy",
+    "register": "academic",
+    "commonMistake": "In this meaning 'autonomy' is uncountable: 'more autonomy', not 'more autonomies'. The adjective is 'autonomous', not 'autonomic'.",
+    "tags": [
+      "work",
+      "society"
+    ],
+    "family": [
+      "autonomy (noun)",
+      "autonomous (adjective)",
+      "autonomously (adverb)"
+    ],
+    "synonyms": [
+      "independence",
+      "self-government",
+      "freedom",
+      "self-determination"
+    ],
+    "opposites": [
+      "dependence",
+      "control",
+      "subordination"
+    ]
+  },
+  {
+    "id": "v-w-01-084",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "awareness",
+    "pos": "noun",
+    "meaning": "Knowledge or understanding that something exists or is important.",
+    "ipa": "/əˈwɛrnəs/",
+    "collocations": [
+      "raise awareness of",
+      "public awareness",
+      "growing awareness",
+      "brand awareness",
+      "a lack of awareness"
+    ],
+    "examples": [
+      "The campaign aims to raise awareness of mental health at work.",
+      "There is growing awareness that screen time affects children's sleep."
+    ],
+    "cloze": "Our social media ads helped increase brand ____ in the US market.",
+    "clozeAnswer": "awareness",
+    "register": "neutral",
+    "commonMistake": "Say 'raise awareness OF' or 'ABOUT' something, not 'raise awareness on'. 'Awareness' has no plural: not 'awarenesses'. 'A' is fine only with an adjective or 'of': 'a growing awareness of the risks'.",
+    "tags": [
+      "society",
+      "marketing"
+    ],
+    "family": [
+      "aware (adjective)",
+      "awareness (noun)",
+      "unaware (adjective)",
+      "self-aware (adjective)"
+    ],
+    "synonyms": [
+      "knowledge",
+      "understanding",
+      "consciousness",
+      "recognition"
+    ],
+    "opposites": [
+      "ignorance",
+      "unawareness"
+    ]
+  },
+  {
+    "id": "v-w-01-085",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "awkward",
+    "pos": "adjective",
+    "meaning": "Causing embarrassment or difficulty; or not relaxed and comfortable.",
+    "ipa": "/ˈɔkwɚd/",
+    "collocations": [
+      "an awkward silence",
+      "an awkward situation",
+      "feel awkward",
+      "an awkward question",
+      "put someone in an awkward position"
+    ],
+    "examples": [
+      "There was an awkward silence when the client asked about the missed deadline.",
+      "Asking a client for late payment can feel awkward, but it is part of the job."
+    ],
+    "cloze": "I hope I haven't put you in an ____ position by asking for a discount.",
+    "clozeAnswer": "awkward",
+    "register": "neutral",
+    "commonMistake": "Spelling: 'awkward' has two w's: a-w-k-w-a-r-d. Not 'akward'.",
+    "tags": [
+      "feelings",
+      "client work"
+    ],
+    "family": [
+      "awkward (adjective)",
+      "awkwardly (adverb)",
+      "awkwardness (noun)"
+    ],
+    "synonyms": [
+      "uncomfortable",
+      "embarrassing",
+      "clumsy",
+      "tricky"
+    ],
+    "opposites": [
+      "comfortable",
+      "relaxed",
+      "graceful"
+    ]
+  }
+]

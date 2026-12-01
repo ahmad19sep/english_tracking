@@ -1,0 +1,3747 @@
+[
+  {
+    "id": "v-w-09-001",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "participate",
+    "pos": "verb",
+    "meaning": "To take part in an activity or event together with other people.",
+    "ipa": "/pɑrˈtɪsəˌpeɪt/",
+    "collocations": [
+      "participate in a discussion",
+      "participate actively",
+      "participate fully",
+      "be invited to participate",
+      "participate in a study"
+    ],
+    "examples": [
+      "More than 400 employees participated in the survey on remote work.",
+      "Students who participate actively in seminars usually remember more of the material."
+    ],
+    "cloze": "Every team member is expected to ____ in the weekly planning call.",
+    "clozeAnswer": "participate",
+    "register": "neutral",
+    "commonMistake": "Learners say 'participate to a meeting' or 'participate a meeting'. The verb takes 'in': 'participate in a meeting'.",
+    "tags": [
+      "work",
+      "education"
+    ],
+    "family": [
+      "participate (verb)",
+      "participation (noun)",
+      "participant (noun)",
+      "participatory (adjective)"
+    ],
+    "synonyms": [
+      "take part",
+      "join in",
+      "engage"
+    ],
+    "opposites": [
+      "abstain",
+      "sit out"
+    ]
+  },
+  {
+    "id": "v-w-09-002",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "partially",
+    "pos": "adverb",
+    "meaning": "Not completely; only to some degree.",
+    "ipa": "/ˈpɑrʃəli/",
+    "collocations": [
+      "partially responsible",
+      "partially completed",
+      "partially funded",
+      "partially agree",
+      "only partially"
+    ],
+    "examples": [
+      "The new bridge was partially funded by a private investor.",
+      "I partially agree with the report, but its conclusions go too far."
+    ],
+    "cloze": "The outage was only ____ caused by the server update; a network fault also played a part.",
+    "clozeAnswer": "partially",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'partially' (not fully) with 'particularly' (especially). Say 'I particularly liked the design', not 'I partially liked the design' when you mean you liked it a lot.",
+    "tags": [
+      "degree",
+      "description"
+    ],
+    "family": [
+      "part (noun)",
+      "partial (adjective)",
+      "partially (adverb)",
+      "partiality (noun)"
+    ],
+    "synonyms": [
+      "partly",
+      "in part",
+      "to some extent"
+    ],
+    "opposites": [
+      "completely",
+      "fully",
+      "entirely"
+    ]
+  },
+  {
+    "id": "v-w-09-003",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "permanent",
+    "pos": "adjective",
+    "meaning": "Lasting for a very long time or forever, and not expected to change.",
+    "ipa": "/ˈpɝmənənt/",
+    "collocations": [
+      "a permanent position",
+      "permanent damage",
+      "a permanent solution",
+      "permanent residence",
+      "on a permanent basis"
+    ],
+    "examples": [
+      "After a six-month trial, she was offered a permanent position with the agency.",
+      "Doctors warn that long exposure to loud noise can cause permanent hearing loss."
+    ],
+    "cloze": "We need a ____ fix for this bug, not another quick patch.",
+    "clozeAnswer": "permanent",
+    "register": "neutral",
+    "commonMistake": "Learners write 'permanant'. The ending is '-ent': 'permanent'. After a verb, use the adverb: 'She moved there permanently', not 'moved there permanent'.",
+    "tags": [
+      "work",
+      "time"
+    ],
+    "family": [
+      "permanent (adjective)",
+      "permanently (adverb)",
+      "permanence (noun)",
+      "impermanent (adjective)"
+    ],
+    "synonyms": [
+      "lasting",
+      "long-term",
+      "enduring",
+      "fixed"
+    ],
+    "opposites": [
+      "temporary",
+      "short-term",
+      "provisional"
+    ]
+  },
+  {
+    "id": "v-w-09-004",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "persuade",
+    "pos": "verb",
+    "meaning": "To make someone agree to do or believe something by giving them good reasons.",
+    "ipa": "/pɚˈsweɪd/",
+    "collocations": [
+      "persuade sb to do sth",
+      "persuade sb that",
+      "try to persuade",
+      "be easily persuaded",
+      "manage to persuade"
+    ],
+    "examples": [
+      "It took two meetings to persuade the client to extend the deadline.",
+      "The study persuaded many policymakers that early education pays for itself."
+    ],
+    "cloze": "No amount of data could ____ him that the old system was failing.",
+    "clozeAnswer": "persuade",
+    "register": "neutral",
+    "commonMistake": "Learners write 'persuade him for doing it'. Use 'persuade sb to do sth' or 'persuade sb that...': 'We persuaded him to stay'.",
+    "tags": [
+      "argument",
+      "client communication"
+    ],
+    "family": [
+      "persuade (verb)",
+      "persuasion (noun)",
+      "persuasive (adjective)",
+      "persuasively (adverb)",
+      "unpersuaded (adjective)"
+    ],
+    "synonyms": [
+      "convince",
+      "win over",
+      "talk into",
+      "coax"
+    ],
+    "opposites": [
+      "dissuade",
+      "discourage",
+      "deter"
+    ]
+  },
+  {
+    "id": "v-w-09-005",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "potential",
+    "pos": "noun, adjective",
+    "meaning": "An ability or quality that could develop and lead to success; as an adjective, possible but not yet real.",
+    "ipa": "/pəˈtɛnʃəl/",
+    "collocations": [
+      "huge potential",
+      "reach your full potential",
+      "the potential to grow",
+      "potential risks",
+      "potential clients"
+    ],
+    "examples": [
+      "The market for online tutoring has enormous potential in rural areas.",
+      "Before we sign, let's list the potential risks of moving to a new platform."
+    ],
+    "cloze": "With the right training, she could reach her full ____ as a team lead.",
+    "clozeAnswer": "potential",
+    "register": "neutral",
+    "commonMistake": "Learners say 'The idea has a big potential'. As a noun it is usually uncountable: 'The idea has great potential', with no 'a'.",
+    "tags": [
+      "business",
+      "career"
+    ],
+    "family": [
+      "potential (noun)",
+      "potential (adjective)",
+      "potentially (adverb)"
+    ],
+    "synonyms": [
+      "promise",
+      "capability",
+      "possibility"
+    ]
+  },
+  {
+    "id": "v-w-09-006",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "practical",
+    "pos": "adjective",
+    "meaning": "Connected with real situations rather than ideas, and likely to work or be useful.",
+    "ipa": "/ˈpræktɪkəl/",
+    "collocations": [
+      "practical experience",
+      "a practical solution",
+      "practical advice",
+      "practical skills",
+      "for all practical purposes"
+    ],
+    "examples": [
+      "The course gives students practical experience through real client projects.",
+      "Building a new app from scratch is not practical with our budget."
+    ],
+    "cloze": "Her advice was simple and ____: send the invoice on the day the work is delivered.",
+    "clozeAnswer": "practical",
+    "register": "neutral",
+    "commonMistake": "Learners think 'practically' only means 'in a practical way'. In everyday English it often means 'almost': 'The project is practically finished' means it is almost finished.",
+    "tags": [
+      "work",
+      "problem solving"
+    ],
+    "family": [
+      "practice (noun)",
+      "practice (verb)",
+      "practical (adjective)",
+      "practically (adverb)",
+      "practicality (noun)",
+      "impractical (adjective)"
+    ],
+    "synonyms": [
+      "realistic",
+      "workable",
+      "sensible",
+      "hands-on"
+    ],
+    "opposites": [
+      "impractical",
+      "theoretical",
+      "unrealistic"
+    ]
+  },
+  {
+    "id": "v-w-09-007",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "precise",
+    "pos": "adjective",
+    "meaning": "Exact and accurate in every detail.",
+    "ipa": "/prɪˈsaɪs/",
+    "collocations": [
+      "precise instructions",
+      "a precise figure",
+      "to be precise",
+      "precise measurements",
+      "precise wording"
+    ],
+    "examples": [
+      "The client wanted a precise date, not 'sometime next month'.",
+      "Scientists need precise measurements to compare results across labs."
+    ],
+    "cloze": "The contract uses very ____ language so that there is no room for argument.",
+    "clozeAnswer": "precise",
+    "register": "neutral",
+    "commonMistake": "Learners say 'at 3 p.m. precise'. After a time, use the adverb: 'at 3 p.m. precisely'. Use 'precise' before a noun: 'a precise time'.",
+    "tags": [
+      "accuracy",
+      "client communication"
+    ],
+    "family": [
+      "precise (adjective)",
+      "precisely (adverb)",
+      "precision (noun)",
+      "imprecise (adjective)"
+    ],
+    "synonyms": [
+      "exact",
+      "accurate",
+      "specific"
+    ],
+    "opposites": [
+      "vague",
+      "approximate",
+      "imprecise"
+    ]
+  },
+  {
+    "id": "v-w-09-008",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "predictable",
+    "pos": "adjective",
+    "meaning": "Happening or behaving in a way that you can know in advance.",
+    "ipa": "/prɪˈdɪktəbəl/",
+    "collocations": [
+      "a predictable pattern",
+      "entirely predictable",
+      "predictable results",
+      "a predictable income",
+      "fairly predictable"
+    ],
+    "examples": [
+      "Freelancers often struggle because their income is not predictable from month to month.",
+      "The ending of the film was so predictable that half the audience left early."
+    ],
+    "cloze": "Clients like ____ pricing, so we moved them to a fixed monthly fee.",
+    "clozeAnswer": "predictable",
+    "register": "neutral",
+    "commonMistake": "Learners think 'predictable' is always negative. For stories and people it often means boring, but in business it is usually positive: 'predictable costs' are good news.",
+    "tags": [
+      "business",
+      "planning"
+    ],
+    "family": [
+      "predict (verb)",
+      "prediction (noun)",
+      "predictable (adjective)",
+      "predictably (adverb)",
+      "predictability (noun)",
+      "unpredictable (adjective)"
+    ],
+    "synonyms": [
+      "foreseeable",
+      "expected",
+      "reliable"
+    ],
+    "opposites": [
+      "unpredictable",
+      "erratic",
+      "volatile"
+    ]
+  },
+  {
+    "id": "v-w-09-009",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "priority",
+    "pos": "noun",
+    "meaning": "Something that is more important than other things and must be dealt with first.",
+    "ipa": "/praɪˈɔrəti/",
+    "collocations": [
+      "a top priority",
+      "give priority to",
+      "set priorities",
+      "take priority over",
+      "a high priority"
+    ],
+    "examples": [
+      "Fixing the payment bug is our top priority this week.",
+      "The government says it will give priority to rural hospitals."
+    ],
+    "cloze": "Security updates should take ____ over new features.",
+    "clozeAnswer": "priority",
+    "register": "business",
+    "commonMistake": "Learners write 'Our first priority is make sure the data is safe'. After 'priority is', use 'to + verb': 'Our first priority is to make sure the data is safe'.",
+    "tags": [
+      "project management",
+      "work"
+    ],
+    "family": [
+      "prior (adjective)",
+      "priority (noun)",
+      "prioritize (verb)",
+      "prioritization (noun)"
+    ],
+    "synonyms": [
+      "main concern",
+      "precedence",
+      "focus"
+    ]
+  },
+  {
+    "id": "v-w-09-010",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "procedure",
+    "pos": "noun",
+    "meaning": "An official or accepted way of doing something, usually with steps in a fixed order.",
+    "ipa": "/prəˈsidʒɚ/",
+    "collocations": [
+      "follow the procedure",
+      "standard procedure",
+      "a simple procedure",
+      "safety procedures",
+      "a complaints procedure"
+    ],
+    "examples": [
+      "New staff must learn the procedure for reporting a data breach.",
+      "Removing the device is a simple procedure that takes about twenty minutes."
+    ],
+    "cloze": "It is standard ____ to back up the database before any update.",
+    "clozeAnswer": "procedure",
+    "register": "formal",
+    "commonMistake": "Learners use 'procedure' and 'process' as the same word. A 'procedure' is a set of official steps you follow; a 'process' is a series of actions or changes: 'follow the safety procedure', 'the hiring process'.",
+    "tags": [
+      "work",
+      "rules"
+    ],
+    "family": [
+      "procedure (noun)",
+      "procedural (adjective)",
+      "procedurally (adverb)"
+    ],
+    "synonyms": [
+      "process",
+      "method",
+      "protocol",
+      "routine"
+    ]
+  },
+  {
+    "id": "v-w-09-011",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "proceed",
+    "pos": "verb",
+    "meaning": "To continue, or to start doing something after a pause or a decision.",
+    "ipa": "/prəˈsid/",
+    "collocations": [
+      "proceed with",
+      "proceed to do sth",
+      "proceed with caution",
+      "proceed as planned",
+      "before we proceed"
+    ],
+    "examples": [
+      "Once the client approves the design, we will proceed with development.",
+      "The conference proceeded as planned despite the power cut."
+    ],
+    "cloze": "If there are no further questions, let's ____ to the next item on the agenda.",
+    "clozeAnswer": "proceed",
+    "register": "formal",
+    "commonMistake": "Learners say 'proceed the order'. Before a noun, 'proceed' needs 'with': 'proceed with the order'. Do not confuse it with 'precede', which means 'come before'.",
+    "tags": [
+      "meetings",
+      "project management"
+    ],
+    "family": [
+      "proceed (verb)",
+      "proceedings (noun)",
+      "proceeds (noun)",
+      "procedure (noun)"
+    ],
+    "synonyms": [
+      "continue",
+      "go ahead",
+      "carry on",
+      "move forward"
+    ],
+    "opposites": [
+      "halt",
+      "stop",
+      "pause"
+    ]
+  },
+  {
+    "id": "v-w-09-012",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "productive",
+    "pos": "adjective",
+    "meaning": "Producing or achieving a lot, or giving useful results.",
+    "ipa": "/prəˈdʌktɪv/",
+    "collocations": [
+      "a productive meeting",
+      "highly productive",
+      "a productive discussion",
+      "productive use of time",
+      "more productive"
+    ],
+    "examples": [
+      "Thanks for a productive call; I'll send the summary within an hour.",
+      "Many workers say they are more productive at home with fewer interruptions."
+    ],
+    "cloze": "The workshop was surprisingly ____: we agreed on the full scope in two hours.",
+    "clozeAnswer": "productive",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a productivity meeting' when they mean 'a productive meeting'. 'Productive' is the adjective; 'productivity' is the noun: 'improve productivity'.",
+    "tags": [
+      "work",
+      "meetings"
+    ],
+    "family": [
+      "produce (verb)",
+      "product (noun)",
+      "production (noun)",
+      "productive (adjective)",
+      "productivity (noun)",
+      "unproductive (adjective)",
+      "counterproductive (adjective)"
+    ],
+    "synonyms": [
+      "fruitful",
+      "efficient",
+      "constructive"
+    ],
+    "opposites": [
+      "unproductive",
+      "fruitless",
+      "counterproductive"
+    ]
+  },
+  {
+    "id": "v-w-09-013",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "profitable",
+    "pos": "adjective",
+    "meaning": "Making money, or bringing a useful advantage.",
+    "ipa": "/ˈprɑfətəbəl/",
+    "collocations": [
+      "highly profitable",
+      "a profitable business",
+      "remain profitable",
+      "become profitable",
+      "mutually profitable"
+    ],
+    "examples": [
+      "The startup became profitable in its third year.",
+      "Small, regular clients are often more profitable than one large, demanding account."
+    ],
+    "cloze": "We need to know which services are ____ before we change our prices.",
+    "clozeAnswer": "profitable",
+    "register": "business",
+    "commonMistake": "Learners write 'profitful'. The adjective is 'profitable'. For an advantage that is not money, 'beneficial' or 'worthwhile' is often better.",
+    "tags": [
+      "business",
+      "finance"
+    ],
+    "family": [
+      "profit (noun)",
+      "profit (verb)",
+      "profitable (adjective)",
+      "profitably (adverb)",
+      "profitability (noun)",
+      "unprofitable (adjective)"
+    ],
+    "synonyms": [
+      "lucrative",
+      "money-making",
+      "rewarding"
+    ],
+    "opposites": [
+      "unprofitable",
+      "loss-making"
+    ]
+  },
+  {
+    "id": "v-w-09-014",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "promote",
+    "pos": "verb",
+    "meaning": "To help something grow or succeed; also, to give someone a higher job, or to advertise a product.",
+    "ipa": "/prəˈmoʊt/",
+    "collocations": [
+      "promote growth",
+      "be promoted to",
+      "promote a product",
+      "promote awareness",
+      "actively promote"
+    ],
+    "examples": [
+      "She was promoted to project manager after only eighteen months.",
+      "The city is using cheaper bus fares to promote greener travel."
+    ],
+    "cloze": "Regular breaks can ____ better concentration during long work sessions.",
+    "clozeAnswer": "promote",
+    "register": "neutral",
+    "commonMistake": "Learners say 'He was promoted as manager'. Use 'to': 'He was promoted to manager'.",
+    "tags": [
+      "career",
+      "marketing"
+    ],
+    "family": [
+      "promote (verb)",
+      "promotion (noun)",
+      "promoter (noun)",
+      "promotional (adjective)"
+    ],
+    "synonyms": [
+      "encourage",
+      "foster",
+      "advance",
+      "advertise"
+    ],
+    "opposites": [
+      "hinder",
+      "obstruct",
+      "demote"
+    ]
+  },
+  {
+    "id": "v-w-09-015",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "proportion",
+    "pos": "noun",
+    "meaning": "A part of a whole, or the relationship in size or amount between two things.",
+    "ipa": "/prəˈpɔrʃən/",
+    "collocations": [
+      "a large proportion of",
+      "in proportion to",
+      "out of proportion",
+      "the proportion of",
+      "a sense of proportion"
+    ],
+    "examples": [
+      "A growing proportion of graduates now work for small companies.",
+      "Fees should be in proportion to the amount of work involved."
+    ],
+    "cloze": "The media blew a small error completely out of ____.",
+    "clozeAnswer": "proportion",
+    "register": "academic",
+    "commonMistake": "In IELTS Task 1, learners write 'The proportion of women in tech have risen'. The subject is 'proportion', so the verb is singular: 'The proportion of women in tech has risen'.",
+    "tags": [
+      "IELTS Task 1",
+      "data"
+    ],
+    "family": [
+      "proportion (noun)",
+      "proportional (adjective)",
+      "proportionate (adjective)",
+      "proportionally (adverb)",
+      "disproportionate (adjective)"
+    ],
+    "synonyms": [
+      "share",
+      "percentage",
+      "ratio",
+      "fraction"
+    ]
+  },
+  {
+    "id": "v-w-09-016",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "propose",
+    "pos": "verb",
+    "meaning": "To suggest a plan or idea for other people to consider.",
+    "ipa": "/prəˈpoʊz/",
+    "collocations": [
+      "propose a solution",
+      "propose that",
+      "propose changes",
+      "the proposed plan",
+      "formally propose"
+    ],
+    "examples": [
+      "I'd like to propose a two-phase approach to keep costs under control.",
+      "The committee proposed that the rule should be reviewed every two years."
+    ],
+    "cloze": "The council has ____ a new tax on empty office buildings.",
+    "clozeAnswer": "proposed",
+    "register": "neutral",
+    "commonMistake": "Learners write 'I propose you to start next week'. Use 'propose + -ing' or 'propose that...': 'I propose starting next week' or 'I propose that we start next week'.",
+    "tags": [
+      "client communication",
+      "meetings"
+    ],
+    "family": [
+      "propose (verb)",
+      "proposal (noun)",
+      "proposition (noun)",
+      "proposed (adjective)"
+    ],
+    "synonyms": [
+      "suggest",
+      "put forward",
+      "recommend"
+    ],
+    "opposites": [
+      "reject",
+      "oppose"
+    ]
+  },
+  {
+    "id": "v-w-09-017",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "prospect",
+    "pos": "noun",
+    "meaning": "The possibility that something will happen in the future; also, a possible future customer.",
+    "ipa": "/ˈprɑˌspɛkt/",
+    "collocations": [
+      "the prospect of",
+      "job prospects",
+      "career prospects",
+      "a bleak prospect",
+      "a sales prospect"
+    ],
+    "examples": [
+      "The prospect of working with a global brand excited the whole team.",
+      "Graduates with data skills have excellent job prospects."
+    ],
+    "cloze": "Many workers dislike the ____ of moving to a new city for a job.",
+    "clozeAnswer": "prospect",
+    "register": "neutral",
+    "commonMistake": "Learners use 'prospect' to mean 'point of view'. 'Prospect' is about the future: 'the prospect of promotion'. For a point of view, use 'perspective': 'from my perspective'.",
+    "tags": [
+      "career",
+      "future"
+    ],
+    "family": [
+      "prospect (noun)",
+      "prospective (adjective)",
+      "prospectus (noun)"
+    ],
+    "synonyms": [
+      "possibility",
+      "likelihood",
+      "outlook",
+      "chance"
+    ]
+  },
+  {
+    "id": "v-w-09-018",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "publicity",
+    "pos": "noun",
+    "meaning": "Attention from newspapers, TV and the internet, or the work of getting this attention.",
+    "ipa": "/pəˈblɪsəti/",
+    "collocations": [
+      "bad publicity",
+      "negative publicity",
+      "attract publicity",
+      "a publicity campaign",
+      "free publicity"
+    ],
+    "examples": [
+      "The data leak brought the company a lot of negative publicity.",
+      "A viral video gave the small bakery free publicity overnight."
+    ],
+    "cloze": "The charity used the celebrity visit to attract more ____ for its cause.",
+    "clozeAnswer": "publicity",
+    "register": "neutral",
+    "commonMistake": "Learners use 'a publicity' to mean an advertisement. 'Publicity' is uncountable public attention. One ad is 'an advertisement' or 'an ad': 'We ran an ad', not 'We ran a publicity'.",
+    "tags": [
+      "marketing",
+      "media"
+    ],
+    "family": [
+      "public (adjective)",
+      "publicize (verb)",
+      "publicity (noun)",
+      "publicist (noun)"
+    ],
+    "synonyms": [
+      "attention",
+      "exposure",
+      "coverage",
+      "promotion"
+    ]
+  },
+  {
+    "id": "v-w-09-019",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "punctual",
+    "pos": "adjective",
+    "meaning": "Arriving or doing something at the agreed time, not late.",
+    "ipa": "/ˈpʌŋktʃuəl/",
+    "collocations": [
+      "be punctual",
+      "punctual payment",
+      "always punctual",
+      "remarkably punctual"
+    ],
+    "examples": [
+      "Our German clients are very punctual, so join their calls a few minutes early.",
+      "Punctual payment of invoices helps small agencies plan their cash flow."
+    ],
+    "cloze": "Trains in Japan are famously ____, often arriving within seconds of the timetable.",
+    "clozeAnswer": "punctual",
+    "register": "neutral",
+    "commonMistake": "Learners use 'punctual' to mean careful or exact. It only means 'on time'. For careful work, use 'meticulous' or 'thorough'.",
+    "tags": [
+      "work culture",
+      "time"
+    ],
+    "family": [
+      "punctual (adjective)",
+      "punctually (adverb)",
+      "punctuality (noun)",
+      "unpunctual (adjective)"
+    ],
+    "synonyms": [
+      "on time",
+      "prompt",
+      "timely"
+    ],
+    "opposites": [
+      "late",
+      "unpunctual"
+    ]
+  },
+  {
+    "id": "v-w-09-020",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "purchase",
+    "pos": "verb, noun",
+    "meaning": "To buy something, especially something expensive or for a business; as a noun, the thing you buy.",
+    "ipa": "/ˈpɝtʃəs/",
+    "collocations": [
+      "make a purchase",
+      "a purchase order",
+      "proof of purchase",
+      "purchase a license",
+      "online purchases"
+    ],
+    "examples": [
+      "Every purchase over $500 needs approval from the finance team.",
+      "You can purchase additional storage directly from the dashboard."
+    ],
+    "cloze": "Please keep your receipt as proof of ____.",
+    "clozeAnswer": "purchase",
+    "register": "business",
+    "commonMistake": "Learners pronounce it 'pur-CHASE', like the verb 'chase'. The stress is on the first syllable and the end is a weak 'chuss': /ˈpɝtʃəs/.",
+    "tags": [
+      "business",
+      "finance"
+    ],
+    "family": [
+      "purchase (verb)",
+      "purchase (noun)",
+      "purchaser (noun)",
+      "purchasing (noun)"
+    ],
+    "synonyms": [
+      "buy",
+      "acquire",
+      "procure"
+    ],
+    "opposites": [
+      "sell"
+    ]
+  },
+  {
+    "id": "v-w-09-021",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "pursue",
+    "pos": "verb",
+    "meaning": "To try to achieve something over a period of time, or to continue with a plan or activity.",
+    "ipa": "/pɚˈsu/",
+    "collocations": [
+      "pursue a career",
+      "pursue a goal",
+      "pursue a degree",
+      "pursue the matter",
+      "actively pursue"
+    ],
+    "examples": [
+      "After five years in sales, he decided to pursue a career in software design.",
+      "If the client does not pay, we may have to pursue the matter legally."
+    ],
+    "cloze": "She moved to Canada to ____ a master's degree in public health.",
+    "clozeAnswer": "pursue",
+    "register": "neutral",
+    "commonMistake": "Learners write 'pursue for a goal'. 'Pursue' takes a direct object: 'pursue a goal', not 'pursue for a goal'.",
+    "tags": [
+      "career",
+      "goals"
+    ],
+    "family": [
+      "pursue (verb)",
+      "pursuit (noun)",
+      "pursuer (noun)"
+    ],
+    "synonyms": [
+      "seek",
+      "strive for",
+      "follow",
+      "chase"
+    ],
+    "opposites": [
+      "abandon",
+      "give up"
+    ]
+  },
+  {
+    "id": "v-w-09-022",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "qualify",
+    "pos": "verb",
+    "meaning": "To have the right skills, exams or conditions to do a job or to receive something.",
+    "ipa": "/ˈkwɑləˌfaɪ/",
+    "collocations": [
+      "qualify for a discount",
+      "qualify as an engineer",
+      "qualify for a loan",
+      "fully qualified",
+      "highly qualified"
+    ],
+    "examples": [
+      "Clients who sign a twelve-month contract qualify for a 10% discount.",
+      "She qualified as an accountant before moving into consulting."
+    ],
+    "cloze": "Students from low-income families may ____ for free tuition.",
+    "clozeAnswer": "qualify",
+    "register": "neutral",
+    "commonMistake": "Learners say 'qualify to a discount'. Use 'qualify for' something and 'qualify as' a job: 'qualify for a grant', 'qualify as a nurse'.",
+    "tags": [
+      "career",
+      "education"
+    ],
+    "family": [
+      "qualify (verb)",
+      "qualification (noun)",
+      "qualified (adjective)",
+      "unqualified (adjective)",
+      "disqualify (verb)"
+    ],
+    "synonyms": [
+      "be eligible",
+      "be entitled",
+      "meet the requirements"
+    ]
+  },
+  {
+    "id": "v-w-09-023",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "quote",
+    "pos": "noun, verb",
+    "meaning": "A price that someone gives for a job before doing it; as a verb, to give that price, or to repeat someone's exact words.",
+    "ipa": "/kwoʊt/",
+    "collocations": [
+      "send a quote",
+      "get a quote",
+      "a written quote",
+      "quote a price",
+      "quote sb on sth"
+    ],
+    "examples": [
+      "Could you send me a quote for redesigning the checkout page?",
+      "The article quoted the CEO as saying the company would hire 200 people."
+    ],
+    "cloze": "We asked three agencies for a ____ and chose the one with the clearest breakdown.",
+    "clozeAnswer": "quote",
+    "register": "business",
+    "commonMistake": "Learners use 'quote' and 'estimate' as the same thing. A 'quote' is usually a fixed price; an 'estimate' is a rough price that can change. Be careful which one you send a client.",
+    "tags": [
+      "pricing",
+      "proposals"
+    ],
+    "family": [
+      "quote (noun)",
+      "quote (verb)",
+      "quotation (noun)",
+      "quotable (adjective)"
+    ],
+    "synonyms": [
+      "quotation",
+      "price",
+      "estimate"
+    ]
+  },
+  {
+    "id": "v-w-09-024",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "query",
+    "pos": "noun, verb",
+    "meaning": "A question, especially one that asks for information or checks a doubt; as a verb, to ask such a question.",
+    "ipa": "/ˈkwɪri/",
+    "collocations": [
+      "a quick query",
+      "answer a query",
+      "raise a query",
+      "customer queries",
+      "query an invoice"
+    ],
+    "examples": [
+      "If you have any queries about the invoice, just reply to this email.",
+      "The support team handles over 300 customer queries a day."
+    ],
+    "cloze": "The client ____ the extra hours on the bill, so we sent a detailed breakdown.",
+    "clozeAnswer": "queried",
+    "register": "business",
+    "commonMistake": "Learners say 'I have a query to you'. Use 'a query about' something: 'I have a quick query about the timeline'. The plural is 'queries', not 'querys'.",
+    "tags": [
+      "email",
+      "customer support"
+    ],
+    "family": [
+      "query (noun)",
+      "query (verb)"
+    ],
+    "synonyms": [
+      "question",
+      "inquiry",
+      "doubt"
+    ]
+  },
+  {
+    "id": "v-w-09-025",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "questionnaire",
+    "pos": "noun",
+    "meaning": "A set of written questions that many people answer, used to collect information.",
+    "ipa": "/ˌkwɛstʃəˈnɛr/",
+    "collocations": [
+      "fill out a questionnaire",
+      "complete a questionnaire",
+      "an online questionnaire",
+      "design a questionnaire",
+      "questionnaire responses"
+    ],
+    "examples": [
+      "Participants completed a short questionnaire about their sleep habits.",
+      "We sent a questionnaire to past clients to learn why some did not return."
+    ],
+    "cloze": "Please fill out the ____ before your first session so we can plan the course.",
+    "clozeAnswer": "questionnaire",
+    "register": "neutral",
+    "commonMistake": "Learners spell it 'questionaire' with one 'n'. It has two: 'questionnaire'. In American English, people 'fill out' a questionnaire.",
+    "tags": [
+      "research",
+      "feedback"
+    ],
+    "family": [
+      "question (noun)",
+      "question (verb)",
+      "questionnaire (noun)",
+      "questionable (adjective)"
+    ],
+    "synonyms": [
+      "survey",
+      "form",
+      "poll"
+    ]
+  },
+  {
+    "id": "v-w-09-026",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "postpone",
+    "pos": "verb",
+    "meaning": "To move an event or action to a later time.",
+    "ipa": "/poʊstˈpoʊn/",
+    "collocations": [
+      "postpone a meeting",
+      "postpone until",
+      "postpone the launch",
+      "postpone a decision",
+      "postponed indefinitely"
+    ],
+    "examples": [
+      "We had to postpone the launch because the payment system failed its final test.",
+      "The conference has been postponed until next spring."
+    ],
+    "cloze": "Would it be possible to ____ our call to Thursday at the same time?",
+    "clozeAnswer": "postpone",
+    "register": "neutral",
+    "commonMistake": "Learners say 'postpone to make a decision'. Use a noun or '-ing': 'postpone the decision', 'postpone making a decision'. To move something earlier, say 'bring it forward', not 'postpone it before'.",
+    "tags": [
+      "meetings",
+      "scheduling"
+    ],
+    "family": [
+      "postpone (verb)",
+      "postponement (noun)"
+    ],
+    "synonyms": [
+      "delay",
+      "put off",
+      "defer",
+      "push back"
+    ],
+    "opposites": [
+      "bring forward",
+      "advance"
+    ]
+  },
+  {
+    "id": "v-w-09-027",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "preference",
+    "pos": "noun",
+    "meaning": "A feeling that you like one thing more than another, or the thing you choose over others.",
+    "ipa": "/ˈprɛfɚəns/",
+    "collocations": [
+      "a strong preference for",
+      "personal preference",
+      "express a preference",
+      "in preference to",
+      "user preferences"
+    ],
+    "examples": [
+      "Many clients have a strong preference for video calls over long emails.",
+      "You can change your notification preferences in the settings menu."
+    ],
+    "cloze": "Do you have a ____ for the color scheme, or should we propose a few options?",
+    "clozeAnswer": "preference",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a preference to coffee'. Use 'a preference for': 'a preference for remote work'.",
+    "tags": [
+      "choices",
+      "client communication"
+    ],
+    "family": [
+      "prefer (verb)",
+      "preference (noun)",
+      "preferable (adjective)",
+      "preferably (adverb)",
+      "preferential (adjective)"
+    ],
+    "synonyms": [
+      "liking",
+      "choice",
+      "inclination",
+      "taste"
+    ],
+    "opposites": [
+      "dislike",
+      "aversion"
+    ]
+  },
+  {
+    "id": "v-w-09-028",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "principle",
+    "pos": "noun",
+    "meaning": "A basic rule or belief that guides how something works or how a person behaves.",
+    "ipa": "/ˈprɪnsəpəl/",
+    "collocations": [
+      "in principle",
+      "on principle",
+      "a matter of principle",
+      "basic principles",
+      "a guiding principle"
+    ],
+    "examples": [
+      "The board agreed in principle, but the details still need work.",
+      "Transparency is a guiding principle of our pricing."
+    ],
+    "cloze": "She refused the gift on ____, even though accepting it was perfectly legal.",
+    "clozeAnswer": "principle",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'principle' and 'principal'. 'Principle' is a rule or belief; 'principal' means 'main' or the head of a school: 'a basic principle', 'the principal reason'.",
+    "tags": [
+      "ethics",
+      "argument"
+    ],
+    "family": [
+      "principle (noun)",
+      "principled (adjective)",
+      "unprincipled (adjective)"
+    ],
+    "synonyms": [
+      "rule",
+      "value",
+      "belief",
+      "standard"
+    ]
+  },
+  {
+    "id": "v-w-09-029",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "privacy",
+    "pos": "noun",
+    "meaning": "The state of being free from other people's attention, or the right to keep your personal information to yourself.",
+    "ipa": "/ˈpraɪvəsi/",
+    "collocations": [
+      "data privacy",
+      "invade sb's privacy",
+      "respect sb's privacy",
+      "privacy concerns",
+      "a privacy policy"
+    ],
+    "examples": [
+      "Users have serious privacy concerns about apps that track their location.",
+      "Please read our privacy policy before you create an account."
+    ],
+    "cloze": "Smart speakers raise new questions about ____ in the home.",
+    "clozeAnswer": "privacy",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a privacy' or 'privacies'. 'Privacy' is uncountable: 'They have no privacy at work', not 'They have no privacies'.",
+    "tags": [
+      "technology",
+      "society"
+    ],
+    "family": [
+      "private (adjective)",
+      "privately (adverb)",
+      "privacy (noun)",
+      "privatize (verb)"
+    ],
+    "synonyms": [
+      "confidentiality",
+      "seclusion",
+      "solitude"
+    ],
+    "opposites": [
+      "publicity",
+      "exposure"
+    ]
+  },
+  {
+    "id": "v-w-09-030",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "perspective",
+    "pos": "noun",
+    "meaning": "A particular way of thinking about something, often shaped by your own experience.",
+    "ipa": "/pɚˈspɛktɪv/",
+    "collocations": [
+      "from my perspective",
+      "a fresh perspective",
+      "a different perspective",
+      "a global perspective",
+      "keep things in perspective"
+    ],
+    "examples": [
+      "An outside consultant can bring a fresh perspective to an old problem.",
+      "From the client's perspective, the delay looks like a lack of planning."
+    ],
+    "cloze": "Talking to users in other countries gave us a completely different ____ on the design.",
+    "clozeAnswer": "perspective",
+    "register": "neutral",
+    "commonMistake": "Learners say 'in my perspective'. The natural form is 'from my perspective'. Do not confuse it with 'prospect', which is a future possibility.",
+    "tags": [
+      "opinion",
+      "IELTS speaking"
+    ],
+    "family": [
+      "perspective (noun)",
+      "perspectival (adjective)"
+    ],
+    "synonyms": [
+      "point of view",
+      "viewpoint",
+      "standpoint",
+      "outlook"
+    ]
+  },
+  {
+    "id": "v-w-09-031",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "possess",
+    "pos": "verb",
+    "meaning": "To have or own something, such as a quality, a skill or property.",
+    "ipa": "/pəˈzɛs/",
+    "collocations": [
+      "possess the skills",
+      "possess the ability to",
+      "possess knowledge",
+      "possess a quality",
+      "be in possession of"
+    ],
+    "examples": [
+      "Few candidates possess both strong technical skills and good client manners.",
+      "The museum possesses one of the largest collections of maps in the world."
+    ],
+    "cloze": "To succeed in this role, you must ____ excellent written English.",
+    "clozeAnswer": "possess",
+    "register": "formal",
+    "commonMistake": "Learners use it in the continuous: 'I am possessing a car'. It is a state verb, so use simple forms: 'She possesses great patience'. In everyday speech, 'have' is usually more natural.",
+    "tags": [
+      "skills",
+      "formal writing"
+    ],
+    "family": [
+      "possess (verb)",
+      "possession (noun)",
+      "possessive (adjective)",
+      "possessor (noun)"
+    ],
+    "synonyms": [
+      "have",
+      "own",
+      "hold"
+    ],
+    "opposites": [
+      "lack"
+    ]
+  },
+  {
+    "id": "v-w-09-032",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "prompt",
+    "pos": "adjective, verb",
+    "meaning": "Done quickly and without delay; as a verb, to cause someone to do something.",
+    "ipa": "/prɑmpt/",
+    "collocations": [
+      "a prompt reply",
+      "prompt payment",
+      "prompt action",
+      "prompt sb to do sth",
+      "prompted by"
+    ],
+    "examples": [
+      "Thank you for your prompt reply; it helped us meet the deadline.",
+      "The rise in complaints prompted the company to review its refund policy."
+    ],
+    "cloze": "We offer a small discount for ____ payment within seven days.",
+    "clozeAnswer": "prompt",
+    "register": "business",
+    "commonMistake": "Learners write 'Please reply prompt'. After a verb, use the adverb: 'Please reply promptly'. 'The call starts promptly at 9' means exactly at 9.",
+    "tags": [
+      "email",
+      "payment"
+    ],
+    "family": [
+      "prompt (adjective)",
+      "prompt (verb)",
+      "prompt (noun)",
+      "promptly (adverb)",
+      "promptness (noun)"
+    ],
+    "synonyms": [
+      "quick",
+      "swift",
+      "timely",
+      "immediate"
+    ],
+    "opposites": [
+      "late",
+      "delayed",
+      "slow"
+    ]
+  },
+  {
+    "id": "v-w-09-033",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "pace",
+    "pos": "noun",
+    "meaning": "The speed at which something happens or someone does something.",
+    "ipa": "/peɪs/",
+    "collocations": [
+      "at a steady pace",
+      "keep pace with",
+      "the pace of change",
+      "pick up the pace",
+      "at your own pace"
+    ],
+    "examples": [
+      "The pace of technological change makes it hard for schools to keep up.",
+      "The online course lets you study at your own pace."
+    ],
+    "cloze": "Small agencies struggle to keep ____ with the latest design tools.",
+    "clozeAnswer": "pace",
+    "register": "neutral",
+    "commonMistake": "Learners say 'in a fast pace'. The preposition is 'at': 'at a fast pace', 'at your own pace'.",
+    "tags": [
+      "change",
+      "work"
+    ],
+    "family": [
+      "pace (noun)",
+      "pace (verb)",
+      "pacing (noun)",
+      "fast-paced (adjective)"
+    ],
+    "synonyms": [
+      "speed",
+      "rate",
+      "tempo"
+    ]
+  },
+  {
+    "id": "v-w-09-034",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "permit",
+    "pos": "verb",
+    "meaning": "To allow something, especially officially or by the rules.",
+    "ipa": "/pɚˈmɪt/",
+    "collocations": [
+      "permit sb to do sth",
+      "be permitted",
+      "not permitted",
+      "time permitting",
+      "weather permitting"
+    ],
+    "examples": [
+      "Visitors are not permitted to take photos inside the lab.",
+      "Time permitting, we will also review the mobile layout on Friday's call."
+    ],
+    "cloze": "The contract does not ____ us to share the source code with third parties.",
+    "clozeAnswer": "permit",
+    "register": "formal",
+    "commonMistake": "Learners say 'The rules permit to work part-time'. In the active, name the person: 'The rules permit students to work part-time'. As a noun ('a work permit'), the stress moves to the first syllable: /ˈpɝmɪt/.",
+    "tags": [
+      "rules",
+      "contracts"
+    ],
+    "family": [
+      "permit (verb)",
+      "permit (noun)",
+      "permission (noun)",
+      "permissible (adjective)",
+      "permissive (adjective)"
+    ],
+    "synonyms": [
+      "allow",
+      "authorize",
+      "let",
+      "enable"
+    ],
+    "opposites": [
+      "forbid",
+      "prohibit",
+      "ban"
+    ]
+  },
+  {
+    "id": "v-w-09-035",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "primary",
+    "pos": "adjective",
+    "meaning": "Most important or main; also, happening or coming first.",
+    "ipa": "/ˈpraɪˌmɛri/",
+    "collocations": [
+      "the primary reason",
+      "a primary concern",
+      "a primary goal",
+      "a primary source",
+      "of primary importance"
+    ],
+    "examples": [
+      "The primary reason for the delay was a change in the client's requirements.",
+      "Historians prefer primary sources, such as letters and diaries."
+    ],
+    "cloze": "Our ____ goal this quarter is to reduce customer churn.",
+    "clozeAnswer": "primary",
+    "register": "academic",
+    "commonMistake": "Learners write 'the most primary reason'. 'Primary' already means 'main', so do not add 'most'.",
+    "tags": [
+      "argument",
+      "academic writing"
+    ],
+    "family": [
+      "prime (adjective)",
+      "primary (adjective)",
+      "primarily (adverb)",
+      "primacy (noun)"
+    ],
+    "synonyms": [
+      "main",
+      "chief",
+      "principal",
+      "key"
+    ],
+    "opposites": [
+      "secondary",
+      "minor"
+    ]
+  },
+  {
+    "id": "v-w-09-036",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "parameter",
+    "pos": "noun",
+    "meaning": "A limit, rule or setting that decides how something can be done.",
+    "ipa": "/pəˈræmətɚ/",
+    "collocations": [
+      "within the parameters of",
+      "set the parameters",
+      "define the parameters",
+      "key parameters",
+      "budget parameters"
+    ],
+    "examples": [
+      "We can add the feature, but only within the parameters of the current budget.",
+      "Before the study began, researchers defined clear parameters for selecting participants."
+    ],
+    "cloze": "The software lets you adjust each ____ to suit your own data.",
+    "clozeAnswer": "parameter",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'parameter' with 'perimeter'. A 'parameter' is a limit or a setting; a 'perimeter' is the outside edge of an area.",
+    "tags": [
+      "project management",
+      "research"
+    ],
+    "family": [
+      "parameter (noun)",
+      "parametric (adjective)"
+    ],
+    "synonyms": [
+      "limit",
+      "boundary",
+      "guideline",
+      "criterion"
+    ]
+  },
+  {
+    "id": "v-w-09-037",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "perceive",
+    "pos": "verb",
+    "meaning": "To notice something, or to understand or think of something in a particular way.",
+    "ipa": "/pɚˈsiv/",
+    "collocations": [
+      "perceive sth as",
+      "widely perceived",
+      "be perceived to be",
+      "perceived value",
+      "perceive a change"
+    ],
+    "examples": [
+      "Many clients perceive cheaper agencies as less reliable.",
+      "Remote workers are sometimes perceived as less committed, even when they produce more."
+    ],
+    "cloze": "How customers ____ a brand often matters more than the product itself.",
+    "clozeAnswer": "perceive",
+    "register": "formal",
+    "commonMistake": "Learners say 'perceive it like a risk'. Use 'as': 'perceive it as a risk'. Spell it with 'ei' after 'c': 'perceive', not 'percieve'.",
+    "tags": [
+      "opinion",
+      "marketing"
+    ],
+    "family": [
+      "perceive (verb)",
+      "perception (noun)",
+      "perceptive (adjective)",
+      "perceptible (adjective)",
+      "perceived (adjective)"
+    ],
+    "synonyms": [
+      "view",
+      "regard",
+      "see",
+      "recognize"
+    ],
+    "opposites": [
+      "overlook",
+      "miss"
+    ]
+  },
+  {
+    "id": "v-w-09-038",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "peripheral",
+    "pos": "adjective",
+    "meaning": "Not central or most important; at the edge of something.",
+    "ipa": "/pəˈrɪfɚəl/",
+    "collocations": [
+      "peripheral issues",
+      "a peripheral role",
+      "of peripheral importance",
+      "peripheral vision",
+      "peripheral devices"
+    ],
+    "examples": [
+      "Let's focus on the main deliverables and leave the peripheral issues for later.",
+      "The city's peripheral neighborhoods still lack reliable bus services."
+    ],
+    "cloze": "His role in the project was only ____, so he was not invited to the final review.",
+    "clozeAnswer": "peripheral",
+    "register": "formal",
+    "commonMistake": "Learners spell it 'periferal'. It is 'peripheral', with 'ph'. As a noun, 'a peripheral' is a device such as a printer or keyboard.",
+    "tags": [
+      "priorities",
+      "project management"
+    ],
+    "family": [
+      "periphery (noun)",
+      "peripheral (adjective)",
+      "peripheral (noun)",
+      "peripherally (adverb)"
+    ],
+    "synonyms": [
+      "marginal",
+      "secondary",
+      "minor",
+      "incidental"
+    ],
+    "opposites": [
+      "central",
+      "core",
+      "essential"
+    ]
+  },
+  {
+    "id": "v-w-09-039",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "persistent",
+    "pos": "adjective",
+    "meaning": "Continuing for a long time, or continuing to try even when it is difficult.",
+    "ipa": "/pɚˈsɪstənt/",
+    "collocations": [
+      "persistent problems",
+      "persistent efforts",
+      "persistent rumors",
+      "a persistent cough",
+      "remarkably persistent"
+    ],
+    "examples": [
+      "Persistent bugs in the old system finally convinced the client to rebuild it.",
+      "She was persistent in following up and eventually won the contract."
+    ],
+    "cloze": "Despite ____ warnings from scientists, emissions continued to rise.",
+    "clozeAnswer": "persistent",
+    "register": "neutral",
+    "commonMistake": "Learners write 'persistant'. The ending is '-ent': 'persistent', 'persistence'. For a person it is positive (determined); for a problem it is negative (it will not go away).",
+    "tags": [
+      "character",
+      "problems"
+    ],
+    "family": [
+      "persist (verb)",
+      "persistent (adjective)",
+      "persistently (adverb)",
+      "persistence (noun)"
+    ],
+    "synonyms": [
+      "continuous",
+      "ongoing",
+      "determined",
+      "tenacious"
+    ],
+    "opposites": [
+      "temporary",
+      "occasional",
+      "intermittent"
+    ]
+  },
+  {
+    "id": "v-w-09-040",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pertinent",
+    "pos": "adjective",
+    "meaning": "Directly connected with the subject being discussed.",
+    "ipa": "/ˈpɝtənənt/",
+    "collocations": [
+      "pertinent questions",
+      "pertinent information",
+      "pertinent to",
+      "a pertinent point",
+      "highly pertinent"
+    ],
+    "examples": [
+      "She asked several pertinent questions about data security during the call.",
+      "Please include only information that is pertinent to the claim."
+    ],
+    "cloze": "That's a very ____ point; we haven't considered how the change affects existing users.",
+    "clozeAnswer": "pertinent",
+    "register": "formal",
+    "commonMistake": "Learners say 'pertinent with the topic'. Use 'pertinent to': 'pertinent to the topic'. Do not confuse it with 'impertinent', which means rude.",
+    "tags": [
+      "meetings",
+      "academic writing"
+    ],
+    "family": [
+      "pertain (verb)",
+      "pertinent (adjective)",
+      "pertinence (noun)",
+      "impertinent (adjective)"
+    ],
+    "synonyms": [
+      "relevant",
+      "applicable",
+      "apposite",
+      "germane"
+    ],
+    "opposites": [
+      "irrelevant",
+      "unrelated",
+      "extraneous"
+    ]
+  },
+  {
+    "id": "v-w-09-041",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pinpoint",
+    "pos": "verb",
+    "meaning": "To find or describe the exact cause, place or detail of something.",
+    "ipa": "/ˈpɪnˌpɔɪnt/",
+    "collocations": [
+      "pinpoint the cause",
+      "pinpoint the problem",
+      "pinpoint exactly",
+      "difficult to pinpoint",
+      "with pinpoint accuracy"
+    ],
+    "examples": [
+      "Our logs helped us pinpoint the cause of the slowdown within an hour.",
+      "It is hard to pinpoint exactly when customer satisfaction began to fall."
+    ],
+    "cloze": "Could you ____ the step where the payment form stops working?",
+    "clozeAnswer": "pinpoint",
+    "register": "neutral",
+    "commonMistake": "Learners use 'pinpoint' to mean 'mention'. It means 'find exactly': 'pinpoint the error'. To mention something, use 'point out': 'She pointed out a mistake'.",
+    "tags": [
+      "problem solving",
+      "technical support"
+    ],
+    "family": [
+      "pinpoint (verb)",
+      "pinpoint (noun)",
+      "pinpoint (adjective)"
+    ],
+    "synonyms": [
+      "identify",
+      "locate",
+      "isolate",
+      "determine"
+    ]
+  },
+  {
+    "id": "v-w-09-042",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pivotal",
+    "pos": "adjective",
+    "meaning": "Extremely important, because other things depend on it.",
+    "ipa": "/ˈpɪvətəl/",
+    "collocations": [
+      "a pivotal role",
+      "a pivotal moment",
+      "a pivotal decision",
+      "pivotal in",
+      "prove pivotal"
+    ],
+    "examples": [
+      "Online reviews played a pivotal role in the agency's early growth.",
+      "Winning that first international client was a pivotal moment in her career."
+    ],
+    "cloze": "Teachers are ____ in shaping how children view science.",
+    "clozeAnswer": "pivotal",
+    "register": "formal",
+    "commonMistake": "Learners write 'very pivotal' or use it for anything useful. 'Pivotal' is already strong; keep it for things that really change the result.",
+    "tags": [
+      "IELTS writing",
+      "importance"
+    ],
+    "family": [
+      "pivot (noun)",
+      "pivot (verb)",
+      "pivotal (adjective)"
+    ],
+    "synonyms": [
+      "crucial",
+      "critical",
+      "central",
+      "decisive"
+    ],
+    "opposites": [
+      "minor",
+      "insignificant",
+      "peripheral"
+    ]
+  },
+  {
+    "id": "v-w-09-043",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "plausible",
+    "pos": "adjective",
+    "meaning": "Seeming reasonable and likely to be true.",
+    "ipa": "/ˈplɔzəbəl/",
+    "collocations": [
+      "a plausible explanation",
+      "a plausible reason",
+      "perfectly plausible",
+      "highly plausible",
+      "seem plausible"
+    ],
+    "examples": [
+      "The most plausible explanation is that the email was caught by a spam filter.",
+      "His story sounded plausible, but the dates did not match."
+    ],
+    "cloze": "Is it ____ that prices will fall next year, or is that wishful thinking?",
+    "clozeAnswer": "plausible",
+    "register": "academic",
+    "commonMistake": "Learners use 'plausible' and 'possible' as the same word. 'Possible' means it can happen; 'plausible' means it is believable and makes sense: 'a plausible excuse'.",
+    "tags": [
+      "argument",
+      "reasoning"
+    ],
+    "family": [
+      "plausible (adjective)",
+      "plausibly (adverb)",
+      "plausibility (noun)",
+      "implausible (adjective)"
+    ],
+    "synonyms": [
+      "credible",
+      "believable",
+      "reasonable",
+      "convincing"
+    ],
+    "opposites": [
+      "implausible",
+      "unlikely",
+      "far-fetched"
+    ]
+  },
+  {
+    "id": "v-w-09-044",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pledge",
+    "pos": "verb, noun",
+    "meaning": "To make a serious public promise; as a noun, the promise itself.",
+    "ipa": "/plɛdʒ/",
+    "collocations": [
+      "pledge to do sth",
+      "make a pledge",
+      "pledge support",
+      "pledge money to",
+      "honor a pledge"
+    ],
+    "examples": [
+      "The company has pledged to cut its carbon emissions in half by 2030.",
+      "World leaders made a pledge to fund vaccine research in poorer countries."
+    ],
+    "cloze": "Several donors ____ more than a million dollars to the new library.",
+    "clozeAnswer": "pledged",
+    "register": "formal",
+    "commonMistake": "Learners say 'pledge for reducing waste'. Use 'pledge to do sth' or 'pledge sth to sb': 'They pledged to reduce waste', 'They pledged $5 million to the project'.",
+    "tags": [
+      "politics",
+      "environment"
+    ],
+    "family": [
+      "pledge (verb)",
+      "pledge (noun)"
+    ],
+    "synonyms": [
+      "promise",
+      "commitment",
+      "vow",
+      "undertaking"
+    ]
+  },
+  {
+    "id": "v-w-09-045",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "plight",
+    "pos": "noun",
+    "meaning": "A difficult or unfortunate situation that someone is in.",
+    "ipa": "/plaɪt/",
+    "collocations": [
+      "the plight of",
+      "highlight the plight",
+      "draw attention to the plight",
+      "a desperate plight",
+      "economic plight"
+    ],
+    "examples": [
+      "The documentary highlighted the plight of delivery drivers who work without sick pay.",
+      "Few politicians paid attention to the plight of rural farmers during the drought."
+    ],
+    "cloze": "Charities are trying to raise awareness of the ____ of refugees in temporary camps.",
+    "clozeAnswer": "plight",
+    "register": "formal",
+    "commonMistake": "Learners use 'plight' for small everyday problems. It is a serious and usually sad situation: 'the plight of the homeless', not 'my plight with the printer'.",
+    "tags": [
+      "society",
+      "social issues"
+    ],
+    "family": [
+      "plight (noun)"
+    ],
+    "synonyms": [
+      "predicament",
+      "hardship",
+      "difficulty",
+      "trouble"
+    ]
+  },
+  {
+    "id": "v-w-09-046",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "polarize",
+    "pos": "verb",
+    "meaning": "To divide people into two groups with strongly opposite opinions.",
+    "ipa": "/ˈpoʊləˌraɪz/",
+    "collocations": [
+      "polarize opinion",
+      "a polarized debate",
+      "deeply polarized",
+      "increasingly polarized",
+      "politically polarized"
+    ],
+    "examples": [
+      "Social media can polarize opinion by showing people only views they already hold.",
+      "The question of remote work has polarized managers and employees."
+    ],
+    "cloze": "The country has become deeply ____ over immigration.",
+    "clozeAnswer": "polarized",
+    "register": "formal",
+    "commonMistake": "Learners use 'polarized' for any disagreement. It means opinion has split into two strongly opposed sides with very few people in the middle.",
+    "tags": [
+      "politics",
+      "media"
+    ],
+    "family": [
+      "polar (adjective)",
+      "polarize (verb)",
+      "polarization (noun)",
+      "polarized (adjective)",
+      "polarizing (adjective)"
+    ],
+    "synonyms": [
+      "divide",
+      "split",
+      "alienate"
+    ],
+    "opposites": [
+      "unite",
+      "unify"
+    ]
+  },
+  {
+    "id": "v-w-09-047",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "ponder",
+    "pos": "verb",
+    "meaning": "To think carefully about something for some time.",
+    "ipa": "/ˈpɑndɚ/",
+    "collocations": [
+      "ponder the question",
+      "ponder whether",
+      "ponder the implications",
+      "pause to ponder",
+      "ponder over"
+    ],
+    "examples": [
+      "Before accepting the offer, she spent a week pondering whether to leave her stable job.",
+      "Researchers are still pondering the long-term effects of screen time on children."
+    ],
+    "cloze": "The proposal gives us a lot to ____ before next week's meeting.",
+    "clozeAnswer": "ponder",
+    "register": "formal",
+    "commonMistake": "Learners use 'ponder' for quick thinking. It means slow, serious thought. It usually takes a direct object ('ponder the question') or 'over' or 'on', and 'ponder about' sounds less natural.",
+    "tags": [
+      "thinking",
+      "decisions"
+    ],
+    "family": [
+      "ponder (verb)",
+      "pondering (noun)"
+    ],
+    "synonyms": [
+      "consider",
+      "contemplate",
+      "reflect on",
+      "mull over"
+    ]
+  },
+  {
+    "id": "v-w-09-048",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pragmatic",
+    "pos": "adjective",
+    "meaning": "Dealing with problems in a sensible, practical way instead of following ideals or theory.",
+    "ipa": "/prægˈmætɪk/",
+    "collocations": [
+      "a pragmatic approach",
+      "a pragmatic solution",
+      "take a pragmatic view",
+      "for pragmatic reasons",
+      "purely pragmatic"
+    ],
+    "examples": [
+      "We took a pragmatic approach and launched with three features instead of ten.",
+      "For pragmatic reasons, the workshop was moved online."
+    ],
+    "cloze": "Rather than waiting for the perfect tool, the team made a ____ decision to use what they had.",
+    "clozeAnswer": "pragmatic",
+    "register": "formal",
+    "commonMistake": "Learners use 'pragmatic' and 'practical' as the same word. 'Pragmatic' usually describes an attitude or decision ('a pragmatic manager'); 'practical' often describes objects and skills ('practical shoes', 'practical skills').",
+    "tags": [
+      "decisions",
+      "project management"
+    ],
+    "family": [
+      "pragmatic (adjective)",
+      "pragmatically (adverb)",
+      "pragmatism (noun)",
+      "pragmatist (noun)"
+    ],
+    "synonyms": [
+      "practical",
+      "realistic",
+      "sensible",
+      "hard-headed"
+    ],
+    "opposites": [
+      "idealistic",
+      "impractical",
+      "dogmatic"
+    ]
+  },
+  {
+    "id": "v-w-09-049",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "precedent",
+    "pos": "noun",
+    "meaning": "An earlier action or decision that is used as an example or a rule for later ones.",
+    "ipa": "/ˈprɛsədənt/",
+    "collocations": [
+      "set a precedent",
+      "a dangerous precedent",
+      "without precedent",
+      "follow a precedent",
+      "a legal precedent"
+    ],
+    "examples": [
+      "If we give one client free revisions, we set a precedent for all the others.",
+      "The court's ruling created an important legal precedent for online privacy."
+    ],
+    "cloze": "There is no ____ for a crisis on this scale in the company's history.",
+    "clozeAnswer": "precedent",
+    "register": "formal",
+    "commonMistake": "Learners say 'make a precedent'. The collocation is 'set a precedent'. Also, 'precedent' has an /s/ sound in the middle, while 'president' has a /z/.",
+    "tags": [
+      "law",
+      "client boundaries"
+    ],
+    "family": [
+      "precede (verb)",
+      "precedent (noun)",
+      "precedence (noun)",
+      "preceding (adjective)",
+      "unprecedented (adjective)"
+    ],
+    "synonyms": [
+      "model",
+      "example",
+      "standard",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "v-w-09-050",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "predominantly",
+    "pos": "adverb",
+    "meaning": "Mostly or mainly.",
+    "ipa": "/prɪˈdɑmənəntli/",
+    "collocations": [
+      "predominantly female",
+      "predominantly rural",
+      "predominantly urban",
+      "predominantly online",
+      "predominantly used"
+    ],
+    "examples": [
+      "Our users are predominantly small business owners in North America.",
+      "The region is predominantly rural, with few large employers."
+    ],
+    "cloze": "Sales in the first quarter came ____ from returning customers.",
+    "clozeAnswer": "predominantly",
+    "register": "academic",
+    "commonMistake": "Learners use the adjective where the adverb is needed: 'The workforce is predominant young'. Say 'predominantly young'. Use 'predominant' before a noun: 'the predominant view'.",
+    "tags": [
+      "IELTS Task 1",
+      "data"
+    ],
+    "family": [
+      "predominate (verb)",
+      "predominance (noun)",
+      "predominant (adjective)",
+      "predominantly (adverb)"
+    ],
+    "synonyms": [
+      "mainly",
+      "mostly",
+      "largely",
+      "chiefly"
+    ]
+  },
+  {
+    "id": "v-w-09-051",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "premise",
+    "pos": "noun",
+    "meaning": "An idea that you accept as true and use as the base for an argument or plan.",
+    "ipa": "/ˈprɛmɪs/",
+    "collocations": [
+      "the basic premise",
+      "the central premise",
+      "on the premise that",
+      "a false premise",
+      "start from the premise"
+    ],
+    "examples": [
+      "The whole business plan rests on the premise that customers will pay monthly.",
+      "Her essay starts from the premise that technology should serve people, not replace them."
+    ],
+    "cloze": "If the ____ of an argument is wrong, the conclusion cannot be trusted.",
+    "clozeAnswer": "premise",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'premise' with 'premises'. 'Premises' (always plural) means a building and its land: 'No smoking on the premises'. A 'premise' is an idea.",
+    "tags": [
+      "argument",
+      "academic writing"
+    ],
+    "family": [
+      "premise (noun)",
+      "premise (verb)",
+      "premises (plural noun)"
+    ],
+    "synonyms": [
+      "assumption",
+      "basis",
+      "hypothesis",
+      "proposition"
+    ]
+  },
+  {
+    "id": "v-w-09-052",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "prerequisite",
+    "pos": "noun",
+    "meaning": "Something that must exist or happen before something else is possible.",
+    "ipa": "/priˈrɛkwəzɪt/",
+    "collocations": [
+      "a prerequisite for",
+      "an essential prerequisite",
+      "a basic prerequisite",
+      "a course prerequisite",
+      "a prerequisite to"
+    ],
+    "examples": [
+      "Clear requirements are a prerequisite for an accurate quote.",
+      "Introductory statistics is a prerequisite for the advanced research course."
+    ],
+    "cloze": "Trust is a basic ____ for any long-term client relationship.",
+    "clozeAnswer": "prerequisite",
+    "register": "formal",
+    "commonMistake": "Learners write 'a prerequisite of success'. The usual pattern is 'a prerequisite for' sth. Avoid 'necessary prerequisite' in tight writing, because 'prerequisite' already means necessary.",
+    "tags": [
+      "education",
+      "planning"
+    ],
+    "family": [
+      "prerequisite (noun)",
+      "prerequisite (adjective)",
+      "requisite (adjective)"
+    ],
+    "synonyms": [
+      "requirement",
+      "precondition",
+      "condition",
+      "necessity"
+    ]
+  },
+  {
+    "id": "v-w-09-053",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "prevail",
+    "pos": "verb",
+    "meaning": "To be common or usual at a particular time or place; also, to win in the end.",
+    "ipa": "/prɪˈveɪl/",
+    "collocations": [
+      "common sense prevailed",
+      "prevail over",
+      "the prevailing view",
+      "prevailing conditions",
+      "justice prevailed"
+    ],
+    "examples": [
+      "After a long debate, common sense prevailed and the plan was simplified.",
+      "The prevailing view among economists is that interest rates will stay high."
+    ],
+    "cloze": "In the end, the smaller company ____ in the legal battle.",
+    "clozeAnswer": "prevailed",
+    "register": "formal",
+    "commonMistake": "Learners say 'prevail on' when they mean 'win against'. Use 'prevail over': 'Reason prevailed over fear'. 'Prevail on sb' is formal and means 'persuade sb'.",
+    "tags": [
+      "argument",
+      "law"
+    ],
+    "family": [
+      "prevail (verb)",
+      "prevailing (adjective)",
+      "prevalent (adjective)",
+      "prevalence (noun)"
+    ],
+    "synonyms": [
+      "win",
+      "triumph",
+      "predominate",
+      "persist"
+    ],
+    "opposites": [
+      "lose",
+      "fail"
+    ]
+  },
+  {
+    "id": "v-w-09-054",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "prevalent",
+    "pos": "adjective",
+    "meaning": "Common or widespread in a particular place or group at a particular time.",
+    "ipa": "/ˈprɛvələnt/",
+    "collocations": [
+      "prevalent among",
+      "prevalent in",
+      "widely prevalent",
+      "increasingly prevalent",
+      "most prevalent"
+    ],
+    "examples": [
+      "Back pain is especially prevalent among people who sit at a desk all day.",
+      "Fake online reviews are more prevalent than many consumers realize."
+    ],
+    "cloze": "Diabetes has become more ____ in cities where fast food is cheap.",
+    "clozeAnswer": "prevalent",
+    "register": "academic",
+    "commonMistake": "Learners use 'prevalent' for a single event. It describes how common something is across a group: 'Obesity is prevalent among teenagers', not 'The accident was prevalent'.",
+    "tags": [
+      "health",
+      "society"
+    ],
+    "family": [
+      "prevail (verb)",
+      "prevalent (adjective)",
+      "prevalence (noun)"
+    ],
+    "synonyms": [
+      "widespread",
+      "common",
+      "pervasive",
+      "rife"
+    ],
+    "opposites": [
+      "rare",
+      "uncommon",
+      "scarce"
+    ]
+  },
+  {
+    "id": "v-w-09-055",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "proactive",
+    "pos": "adjective",
+    "meaning": "Acting early to prepare for or prevent problems, instead of waiting for them to happen.",
+    "ipa": "/proʊˈæktɪv/",
+    "collocations": [
+      "take a proactive approach",
+      "be proactive",
+      "proactive steps",
+      "proactive communication",
+      "highly proactive"
+    ],
+    "examples": [
+      "Clients value a developer who is proactive about reporting risks before they become problems.",
+      "The hospital took proactive steps to reduce infections before winter."
+    ],
+    "cloze": "Instead of waiting for complaints, the team became more ____ and called each customer after delivery.",
+    "clozeAnswer": "proactive",
+    "register": "business",
+    "commonMistake": "Learners use 'active' when they mean 'proactive'. 'Active' means busy or involved; 'proactive' means acting in advance to prevent problems.",
+    "tags": [
+      "client relationships",
+      "work habits"
+    ],
+    "family": [
+      "proactive (adjective)",
+      "proactively (adverb)",
+      "proactivity (noun)"
+    ],
+    "synonyms": [
+      "forward-looking",
+      "preemptive",
+      "enterprising",
+      "anticipatory"
+    ],
+    "opposites": [
+      "reactive",
+      "passive"
+    ]
+  },
+  {
+    "id": "v-w-09-056",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "proficient",
+    "pos": "adjective",
+    "meaning": "Having a high level of skill in something through training or practice.",
+    "ipa": "/prəˈfɪʃənt/",
+    "collocations": [
+      "proficient in",
+      "proficient at",
+      "highly proficient",
+      "become proficient",
+      "technically proficient"
+    ],
+    "examples": [
+      "Applicants must be proficient in English and at least one other language.",
+      "After six months of daily practice, he became proficient at writing technical proposals."
+    ],
+    "cloze": "She is fully ____ in both Python and SQL.",
+    "clozeAnswer": "proficient",
+    "register": "formal",
+    "commonMistake": "Learners say 'proficient on' or 'proficient with English'. Use 'proficient in' a language or subject and 'proficient at' an activity: 'proficient in Spanish', 'proficient at negotiating'.",
+    "tags": [
+      "skills",
+      "career"
+    ],
+    "family": [
+      "proficient (adjective)",
+      "proficiently (adverb)",
+      "proficiency (noun)"
+    ],
+    "synonyms": [
+      "skilled",
+      "competent",
+      "accomplished",
+      "adept"
+    ],
+    "opposites": [
+      "incompetent",
+      "inexperienced",
+      "unskilled"
+    ]
+  },
+  {
+    "id": "v-w-09-057",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "profound",
+    "pos": "adjective",
+    "meaning": "Very great or strong; also, showing deep knowledge or understanding.",
+    "ipa": "/prəˈfaʊnd/",
+    "collocations": [
+      "a profound effect",
+      "a profound impact",
+      "profound changes",
+      "profound implications",
+      "a profound understanding"
+    ],
+    "examples": [
+      "Artificial intelligence will have a profound effect on how lawyers work.",
+      "The book offers a profound insight into the lives of migrant workers."
+    ],
+    "cloze": "The pandemic brought ____ changes to the way people shop.",
+    "clozeAnswer": "profound",
+    "register": "formal",
+    "commonMistake": "Learners use 'profound' for physical depth: 'a profound river'. Use 'deep' for physical depth; 'profound' is for effects, feelings and ideas.",
+    "tags": [
+      "IELTS writing",
+      "change"
+    ],
+    "family": [
+      "profound (adjective)",
+      "profoundly (adverb)",
+      "profundity (noun)"
+    ],
+    "synonyms": [
+      "deep",
+      "far-reaching",
+      "significant",
+      "intense"
+    ],
+    "opposites": [
+      "superficial",
+      "shallow",
+      "trivial"
+    ]
+  },
+  {
+    "id": "v-w-09-058",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "proliferate",
+    "pos": "verb",
+    "meaning": "To increase quickly in number or amount.",
+    "ipa": "/prəˈlɪfəˌreɪt/",
+    "collocations": [
+      "continue to proliferate",
+      "begin to proliferate",
+      "rapidly proliferate",
+      "the proliferation of"
+    ],
+    "examples": [
+      "Food delivery apps have proliferated in big cities over the past decade.",
+      "As online courses proliferate, employers find it harder to judge certificates."
+    ],
+    "cloze": "False stories tend to ____ on social media during elections.",
+    "clozeAnswer": "proliferate",
+    "register": "academic",
+    "commonMistake": "Learners give it an object: 'Companies proliferate apps'. It usually has no object: 'Apps proliferate'. For the idea, use the noun: 'the proliferation of apps'.",
+    "tags": [
+      "technology",
+      "trends"
+    ],
+    "family": [
+      "proliferate (verb)",
+      "proliferation (noun)"
+    ],
+    "synonyms": [
+      "multiply",
+      "spread",
+      "mushroom",
+      "increase rapidly"
+    ],
+    "opposites": [
+      "decline",
+      "dwindle",
+      "shrink"
+    ]
+  },
+  {
+    "id": "v-w-09-059",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "prominent",
+    "pos": "adjective",
+    "meaning": "Important and well known; also, easy to see because it stands out.",
+    "ipa": "/ˈprɑmənənt/",
+    "collocations": [
+      "a prominent figure",
+      "a prominent role",
+      "a prominent position",
+      "prominent economists",
+      "increasingly prominent"
+    ],
+    "examples": [
+      "Several prominent economists signed the letter against the new tariff.",
+      "Put the 'Book a call' button in a more prominent position on the homepage."
+    ],
+    "cloze": "She became a ____ voice in the debate on digital privacy.",
+    "clozeAnswer": "prominent",
+    "register": "neutral",
+    "commonMistake": "Learners write 'prominant'. The spelling is '-ent': 'prominent', 'prominence'.",
+    "tags": [
+      "media",
+      "design"
+    ],
+    "family": [
+      "prominent (adjective)",
+      "prominently (adverb)",
+      "prominence (noun)"
+    ],
+    "synonyms": [
+      "leading",
+      "eminent",
+      "notable",
+      "conspicuous"
+    ],
+    "opposites": [
+      "obscure",
+      "minor",
+      "inconspicuous"
+    ]
+  },
+  {
+    "id": "v-w-09-060",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "proponent",
+    "pos": "noun",
+    "meaning": "A person who supports an idea or plan and argues for it.",
+    "ipa": "/prəˈpoʊnənt/",
+    "collocations": [
+      "a leading proponent",
+      "a strong proponent of",
+      "proponents argue that",
+      "a vocal proponent",
+      "an early proponent"
+    ],
+    "examples": [
+      "Proponents of a four-day week argue that it improves focus and lowers stress.",
+      "She was an early proponent of remote-first teams."
+    ],
+    "cloze": "As a strong ____ of open data, the minister published all the survey results.",
+    "clozeAnswer": "proponent",
+    "register": "academic",
+    "commonMistake": "Learners say 'a proponent for free trade'. Use 'proponent of': 'a proponent of free trade'.",
+    "tags": [
+      "argument",
+      "IELTS writing"
+    ],
+    "family": [
+      "proponent (noun)",
+      "propound (verb)"
+    ],
+    "synonyms": [
+      "advocate",
+      "supporter",
+      "champion",
+      "backer"
+    ],
+    "opposites": [
+      "opponent",
+      "critic"
+    ]
+  },
+  {
+    "id": "v-w-09-061",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "phenomenon",
+    "pos": "noun",
+    "meaning": "Something that happens or exists and can be observed, especially something unusual or hard to explain.",
+    "ipa": "/fəˈnɑməˌnɑn/",
+    "collocations": [
+      "a global phenomenon",
+      "a recent phenomenon",
+      "a social phenomenon",
+      "a natural phenomenon",
+      "explain the phenomenon"
+    ],
+    "examples": [
+      "Working from cafes is a relatively recent phenomenon in many cities.",
+      "Scientists still cannot fully explain the phenomenon."
+    ],
+    "cloze": "Short-form video has become a global ____ within just a few years.",
+    "clozeAnswer": "phenomenon",
+    "register": "academic",
+    "commonMistake": "Learners write 'phenomenons' or 'a phenomena'. The singular is 'phenomenon' and the plural is 'phenomena': 'This phenomenon is...', 'These phenomena are...'.",
+    "tags": [
+      "society",
+      "academic writing"
+    ],
+    "family": [
+      "phenomenon (noun)",
+      "phenomena (noun, plural)",
+      "phenomenal (adjective)",
+      "phenomenally (adverb)"
+    ],
+    "synonyms": [
+      "occurrence",
+      "event",
+      "trend",
+      "development"
+    ]
+  },
+  {
+    "id": "v-w-09-062",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "provision",
+    "pos": "noun",
+    "meaning": "The act of supplying something that people need; also, a condition in a legal agreement.",
+    "ipa": "/prəˈvɪʒən/",
+    "collocations": [
+      "the provision of services",
+      "make provision for",
+      "a provision in the contract",
+      "healthcare provision",
+      "include a provision"
+    ],
+    "examples": [
+      "The contract includes a provision for extra fees if the scope changes.",
+      "The report criticized the poor provision of mental health services for students."
+    ],
+    "cloze": "Governments must make ____ for an aging population.",
+    "clozeAnswer": "provision",
+    "register": "formal",
+    "commonMistake": "Learners write 'the provision for clean water' when they mean supplying it. 'The provision of clean water' means supplying it; 'make provision for' means preparing for a future need.",
+    "tags": [
+      "contracts",
+      "public services"
+    ],
+    "family": [
+      "provide (verb)",
+      "provider (noun)",
+      "provision (noun)",
+      "provisions (noun, = food supplies)",
+      "provisional (adjective)"
+    ],
+    "synonyms": [
+      "supply",
+      "delivery",
+      "clause",
+      "stipulation"
+    ]
+  },
+  {
+    "id": "v-w-09-063",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "provisional",
+    "pos": "adjective",
+    "meaning": "Arranged for now but likely to change later; not yet final.",
+    "ipa": "/prəˈvɪʒənəl/",
+    "collocations": [
+      "a provisional date",
+      "provisional results",
+      "provisional approval",
+      "a provisional booking",
+      "on a provisional basis"
+    ],
+    "examples": [
+      "Let's set a provisional date of March 12 and confirm it after the budget meeting.",
+      "The figures are provisional and may be revised next month."
+    ],
+    "cloze": "The client gave ____ approval, but their legal team still needs to review the terms.",
+    "clozeAnswer": "provisional",
+    "register": "business",
+    "commonMistake": "Learners use 'provisional' and 'temporary' as the same word. 'Temporary' means it will end; 'provisional' means it is not final and may change: 'a provisional schedule'.",
+    "tags": [
+      "scheduling",
+      "contracts"
+    ],
+    "family": [
+      "provision (noun)",
+      "provisional (adjective)",
+      "provisionally (adverb)"
+    ],
+    "synonyms": [
+      "tentative",
+      "interim",
+      "conditional",
+      "temporary"
+    ],
+    "opposites": [
+      "final",
+      "confirmed",
+      "definitive"
+    ]
+  },
+  {
+    "id": "v-w-09-064",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "proximity",
+    "pos": "noun",
+    "meaning": "Being near to something in distance or time.",
+    "ipa": "/prɑkˈsɪməti/",
+    "collocations": [
+      "in close proximity to",
+      "proximity to",
+      "geographical proximity",
+      "physical proximity"
+    ],
+    "examples": [
+      "Many startups choose offices in close proximity to universities.",
+      "The hotel's main selling point is its proximity to the airport."
+    ],
+    "cloze": "House prices are higher because of the area's ____ to good schools.",
+    "clozeAnswer": "proximity",
+    "register": "formal",
+    "commonMistake": "Learners write 'its proximity of the station'. Use 'proximity to': 'its proximity to the station'.",
+    "tags": [
+      "cities",
+      "location"
+    ],
+    "family": [
+      "proximity (noun)",
+      "proximate (adjective)"
+    ],
+    "synonyms": [
+      "nearness",
+      "closeness"
+    ],
+    "opposites": [
+      "distance",
+      "remoteness"
+    ]
+  },
+  {
+    "id": "v-w-09-065",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "quantify",
+    "pos": "verb",
+    "meaning": "To measure something or express it as a number or amount.",
+    "ipa": "/ˈkwɑntəˌfaɪ/",
+    "collocations": [
+      "difficult to quantify",
+      "quantify the impact",
+      "quantify the benefits",
+      "quantify the risk",
+      "precisely quantify"
+    ],
+    "examples": [
+      "It is difficult to quantify the value of a good client relationship.",
+      "The study tried to quantify the economic cost of traffic congestion."
+    ],
+    "cloze": "Before you ask for a bigger budget, try to ____ how much time the new tool will save.",
+    "clozeAnswer": "quantify",
+    "register": "academic",
+    "commonMistake": "Learners use 'quantity' as a verb: 'We need to quantity the results'. The verb is 'quantify'.",
+    "tags": [
+      "data",
+      "research"
+    ],
+    "family": [
+      "quantity (noun)",
+      "quantify (verb)",
+      "quantifiable (adjective)",
+      "quantification (noun)",
+      "quantitative (adjective)"
+    ],
+    "synonyms": [
+      "measure",
+      "calculate",
+      "gauge",
+      "assess"
+    ]
+  },
+  {
+    "id": "v-w-09-066",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "qualitative",
+    "pos": "adjective",
+    "meaning": "Connected with how good something is or with its nature, rather than with numbers.",
+    "ipa": "/ˈkwɑləˌteɪtɪv/",
+    "collocations": [
+      "qualitative research",
+      "qualitative data",
+      "qualitative analysis",
+      "qualitative feedback",
+      "a qualitative difference"
+    ],
+    "examples": [
+      "We combined survey numbers with qualitative feedback from ten client interviews.",
+      "Qualitative research helps explain why users behave the way they do."
+    ],
+    "cloze": "Interviews and open-ended questions produce ____ data that is rich but hard to compare.",
+    "clozeAnswer": "qualitative",
+    "register": "academic",
+    "commonMistake": "Learners write 'qualitive' or mix it up with 'quantitative'. 'Qualitative' is about quality and meaning (words, opinions); 'quantitative' is about numbers.",
+    "tags": [
+      "research",
+      "data"
+    ],
+    "family": [
+      "quality (noun)",
+      "qualitative (adjective)",
+      "qualitatively (adverb)"
+    ],
+    "synonyms": [
+      "descriptive",
+      "interpretive",
+      "non-numerical"
+    ],
+    "opposites": [
+      "quantitative",
+      "numerical",
+      "statistical"
+    ]
+  },
+  {
+    "id": "v-w-09-067",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "pitfall",
+    "pos": "noun",
+    "meaning": "A hidden danger or a common problem that you might not expect.",
+    "ipa": "/ˈpɪtˌfɔl/",
+    "collocations": [
+      "avoid the pitfalls",
+      "a common pitfall",
+      "potential pitfalls",
+      "the pitfalls of",
+      "a major pitfall"
+    ],
+    "examples": [
+      "The guide explains the common pitfalls of fixed-price contracts.",
+      "One major pitfall of remote teams is unclear ownership of tasks."
+    ],
+    "cloze": "Underestimating testing time is a classic ____ for new freelancers.",
+    "clozeAnswer": "pitfall",
+    "register": "neutral",
+    "commonMistake": "Learners use 'pitfall' as a verb: 'We pitfalled'. It is only a noun and is often plural: 'avoid the pitfalls of...'.",
+    "tags": [
+      "project management",
+      "risk"
+    ],
+    "family": [
+      "pitfall (noun)"
+    ],
+    "synonyms": [
+      "trap",
+      "hazard",
+      "snag",
+      "danger"
+    ]
+  },
+  {
+    "id": "v-w-09-068",
+    "category": "general",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "predicament",
+    "pos": "noun",
+    "meaning": "A difficult or unpleasant situation in which it is hard to know what to do.",
+    "ipa": "/prɪˈdɪkəmənt/",
+    "collocations": [
+      "in a predicament",
+      "a difficult predicament",
+      "an awkward predicament",
+      "find yourself in a predicament",
+      "the predicament of"
+    ],
+    "examples": [
+      "We were in a real predicament when two clients needed urgent fixes on the same day.",
+      "The new tax left small shop owners in a difficult predicament."
+    ],
+    "cloze": "Losing his main client left the freelancer in a serious financial ____.",
+    "clozeAnswer": "predicament",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'predicament' with 'prediction'. A 'predicament' is a difficult situation, not a forecast.",
+    "tags": [
+      "problems",
+      "decisions"
+    ],
+    "family": [
+      "predicament (noun)"
+    ],
+    "synonyms": [
+      "dilemma",
+      "plight",
+      "quandary",
+      "difficulty"
+    ]
+  },
+  {
+    "id": "v-w-09-069",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "presumably",
+    "pos": "adverb",
+    "meaning": "Used to say that you think something is probably true, although you are not certain.",
+    "ipa": "/prɪˈzuməbli/",
+    "collocations": [
+      "presumably because",
+      "which presumably means",
+      "presumably not",
+      "will presumably"
+    ],
+    "examples": [
+      "The client hasn't replied, presumably because they are still on vacation.",
+      "The new rules will presumably apply to contractors as well."
+    ],
+    "cloze": "The invoice was paid late, ____ because of the national holiday.",
+    "clozeAnswer": "presumably",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'presumably' with 'presumptuous'. 'Presumably' means 'probably'; 'presumptuous' means too confident in a way that seems rude.",
+    "tags": [
+      "speculation",
+      "email"
+    ],
+    "family": [
+      "presume (verb)",
+      "presumption (noun)",
+      "presumably (adverb)",
+      "presumptuous (adjective)"
+    ],
+    "synonyms": [
+      "probably",
+      "apparently",
+      "in all likelihood",
+      "supposedly"
+    ],
+    "opposites": [
+      "certainly",
+      "definitely"
+    ]
+  },
+  {
+    "id": "v-w-09-070",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "preliminary",
+    "pos": "adjective",
+    "meaning": "Coming before the main part of an activity and preparing for it.",
+    "ipa": "/prɪˈlɪməˌnɛri/",
+    "collocations": [
+      "a preliminary estimate",
+      "preliminary results",
+      "preliminary findings",
+      "a preliminary meeting",
+      "preliminary research"
+    ],
+    "examples": [
+      "Here is a preliminary estimate; I'll send a fixed quote after the discovery call.",
+      "Preliminary findings suggest the drug reduces symptoms in most patients."
+    ],
+    "cloze": "We held a short ____ meeting to agree on goals before the full workshop.",
+    "clozeAnswer": "preliminary",
+    "register": "formal",
+    "commonMistake": "Learners use 'preliminary' after the noun: 'results preliminary'. It goes before the noun: 'preliminary results'. As a noun, 'the preliminaries' (plural) are the first steps.",
+    "tags": [
+      "proposals",
+      "research"
+    ],
+    "family": [
+      "preliminary (adjective)",
+      "preliminaries (noun, plural)"
+    ],
+    "synonyms": [
+      "initial",
+      "early",
+      "introductory",
+      "exploratory"
+    ],
+    "opposites": [
+      "final",
+      "concluding"
+    ]
+  },
+  {
+    "id": "v-w-09-071",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "paradigm",
+    "pos": "noun",
+    "meaning": "A typical model, or a set of ideas that shapes how people think about something.",
+    "ipa": "/ˈpærəˌdaɪm/",
+    "collocations": [
+      "a paradigm shift",
+      "a new paradigm",
+      "the dominant paradigm",
+      "a research paradigm",
+      "challenge the paradigm"
+    ],
+    "examples": [
+      "Remote hiring represents a paradigm shift in how companies find talent.",
+      "The study challenges the dominant paradigm in nutrition research."
+    ],
+    "cloze": "Cloud computing created a new ____ for how software is sold.",
+    "clozeAnswer": "paradigm",
+    "register": "academic",
+    "commonMistake": "Learners pronounce the 'g'. It is silent: /ˈpærəˌdaɪm/, ending like 'dime'. Also avoid 'paradigm shift' for small changes; it means a deep change in thinking.",
+    "tags": [
+      "academic writing",
+      "change"
+    ],
+    "family": [
+      "paradigm (noun)",
+      "paradigmatic (adjective)"
+    ],
+    "synonyms": [
+      "model",
+      "framework",
+      "pattern",
+      "archetype"
+    ]
+  },
+  {
+    "id": "v-w-09-072",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "paramount",
+    "pos": "adjective",
+    "meaning": "More important than anything else.",
+    "ipa": "/ˈpærəˌmaʊnt/",
+    "collocations": [
+      "of paramount importance",
+      "a paramount concern",
+      "safety is paramount",
+      "absolutely paramount"
+    ],
+    "examples": [
+      "In healthcare software, data security is paramount.",
+      "Client trust is of paramount importance in a small agency."
+    ],
+    "cloze": "During the office move, the safety of the staff remained ____.",
+    "clozeAnswer": "paramount",
+    "register": "formal",
+    "commonMistake": "Learners say 'very paramount' or 'more paramount'. 'Paramount' already means the most important, so do not add 'very' or 'more'.",
+    "tags": [
+      "priorities",
+      "formal writing"
+    ],
+    "family": [
+      "paramount (adjective)",
+      "paramountcy (noun)"
+    ],
+    "synonyms": [
+      "supreme",
+      "foremost",
+      "overriding",
+      "chief"
+    ],
+    "opposites": [
+      "secondary",
+      "minor",
+      "negligible"
+    ]
+  },
+  {
+    "id": "v-w-09-073",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "postulate",
+    "pos": "verb",
+    "meaning": "To suggest that something is true and use it as the base of a theory, without full proof.",
+    "ipa": "/ˈpɑstʃəˌleɪt/",
+    "collocations": [
+      "postulate that",
+      "postulate the existence of",
+      "postulate a link",
+      "first postulated by",
+      "researchers postulate"
+    ],
+    "examples": [
+      "Some economists postulate that a basic income would encourage more people to start businesses.",
+      "The model postulates a direct link between sleep and memory."
+    ],
+    "cloze": "Early researchers ____ that the disease was spread through dirty water.",
+    "clozeAnswer": "postulated",
+    "register": "academic",
+    "commonMistake": "Learners use 'postulate' for everyday suggestions: 'I postulate we order pizza'. It is very formal and belongs in academic writing about theories.",
+    "tags": [
+      "research",
+      "science"
+    ],
+    "family": [
+      "postulate (verb)",
+      "postulate (noun)",
+      "postulation (noun)"
+    ],
+    "synonyms": [
+      "hypothesize",
+      "posit",
+      "theorize",
+      "propose"
+    ],
+    "opposites": [
+      "disprove",
+      "refute"
+    ]
+  },
+  {
+    "id": "v-w-09-074",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "preclude",
+    "pos": "verb",
+    "meaning": "To make something impossible, or to prevent someone from doing something.",
+    "ipa": "/prɪˈklud/",
+    "collocations": [
+      "preclude sb from doing",
+      "preclude the possibility of",
+      "does not preclude",
+      "effectively preclude",
+      "preclude further discussion"
+    ],
+    "examples": [
+      "The non-compete clause precludes her from working with direct competitors for a year.",
+      "A tight budget does not preclude good design."
+    ],
+    "cloze": "Time constraints ____ a full review of every document.",
+    "clozeAnswer": "preclude",
+    "register": "formal",
+    "commonMistake": "Learners write 'preclude sb to do'. Use 'preclude sb from doing': 'The contract precludes us from sharing the data'.",
+    "tags": [
+      "contracts",
+      "formal writing"
+    ],
+    "family": [
+      "preclude (verb)",
+      "preclusion (noun)",
+      "preclusive (adjective)"
+    ],
+    "synonyms": [
+      "prevent",
+      "rule out",
+      "prohibit",
+      "exclude"
+    ],
+    "opposites": [
+      "allow",
+      "permit",
+      "enable"
+    ]
+  },
+  {
+    "id": "v-w-09-075",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "propensity",
+    "pos": "noun",
+    "meaning": "A natural tendency to behave in a particular way.",
+    "ipa": "/prəˈpɛnsəti/",
+    "collocations": [
+      "a propensity for",
+      "a propensity to do sth",
+      "a strong propensity",
+      "a natural propensity",
+      "the propensity to save"
+    ],
+    "examples": [
+      "Younger consumers have a greater propensity to switch brands.",
+      "His propensity for overpromising made clients nervous."
+    ],
+    "cloze": "Economists study the ____ of households to save rather than spend.",
+    "clozeAnswer": "propensity",
+    "register": "academic",
+    "commonMistake": "Learners write 'a propensity of risk'. Use 'propensity for' + noun or 'propensity to do': 'a propensity for risk', 'a propensity to exaggerate'.",
+    "tags": [
+      "behavior",
+      "economics"
+    ],
+    "family": [
+      "propensity (noun)"
+    ],
+    "synonyms": [
+      "tendency",
+      "inclination",
+      "proclivity",
+      "disposition"
+    ],
+    "opposites": [
+      "aversion",
+      "disinclination"
+    ]
+  },
+  {
+    "id": "v-w-09-076",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "paucity",
+    "pos": "noun",
+    "meaning": "A shortage of something; too little of it.",
+    "ipa": "/ˈpɔsəti/",
+    "collocations": [
+      "a paucity of data",
+      "a paucity of evidence",
+      "the paucity of research",
+      "given the paucity of"
+    ],
+    "examples": [
+      "There is a paucity of research on the long-term mental health effects of remote work.",
+      "The paucity of affordable housing is pushing young workers out of the city."
+    ],
+    "cloze": "Given the ____ of reliable data, the findings should be treated with caution.",
+    "clozeAnswer": "paucity",
+    "register": "academic",
+    "commonMistake": "Learners leave out 'of' or use it like a plural: 'There are paucity evidence'. It is singular and takes 'of': 'There is a paucity of evidence'.",
+    "tags": [
+      "research",
+      "academic writing"
+    ],
+    "family": [
+      "paucity (noun)"
+    ],
+    "synonyms": [
+      "scarcity",
+      "shortage",
+      "lack",
+      "dearth"
+    ],
+    "opposites": [
+      "abundance",
+      "wealth",
+      "surplus"
+    ]
+  },
+  {
+    "id": "v-w-09-077",
+    "category": "client",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "placate",
+    "pos": "verb",
+    "meaning": "To make an angry or upset person calmer, often by giving them something or agreeing with them.",
+    "ipa": "/ˈpleɪˌkeɪt/",
+    "collocations": [
+      "placate an angry client",
+      "try to placate",
+      "an attempt to placate",
+      "placate critics",
+      "fail to placate"
+    ],
+    "examples": [
+      "The agency offered a free month of support to placate the frustrated client.",
+      "The minister's speech did little to placate the protesters."
+    ],
+    "cloze": "A vague apology will not ____ customers who lost their data.",
+    "clozeAnswer": "placate",
+    "register": "formal",
+    "commonMistake": "Learners use 'placate' as a neutral word for 'calm'. It often suggests you only want to stop the anger, not solve the real problem. 'Reassure' is more positive.",
+    "tags": [
+      "complaints",
+      "client relationships"
+    ],
+    "family": [
+      "placate (verb)",
+      "placation (noun)",
+      "placatory (adjective)",
+      "implacable (adjective)"
+    ],
+    "synonyms": [
+      "appease",
+      "pacify",
+      "mollify",
+      "soothe"
+    ],
+    "opposites": [
+      "provoke",
+      "antagonize",
+      "anger"
+    ]
+  },
+  {
+    "id": "v-w-09-078",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "palpable",
+    "pos": "adjective",
+    "meaning": "So strong or obvious that you can almost feel it.",
+    "ipa": "/ˈpælpəbəl/",
+    "collocations": [
+      "palpable tension",
+      "palpable excitement",
+      "palpable relief",
+      "a palpable sense of",
+      "almost palpable"
+    ],
+    "examples": [
+      "The tension in the room was palpable when the budget cuts were announced.",
+      "There was palpable relief when the client signed the renewal."
+    ],
+    "cloze": "The excitement among the students was ____ on results day.",
+    "clozeAnswer": "palpable",
+    "register": "formal",
+    "commonMistake": "Learners use 'palpable' for physical objects. It describes feelings and atmospheres: 'palpable anger', 'a palpable sense of relief'.",
+    "tags": [
+      "emotions",
+      "descriptive writing"
+    ],
+    "family": [
+      "palpable (adjective)",
+      "palpably (adverb)",
+      "impalpable (adjective)"
+    ],
+    "synonyms": [
+      "tangible",
+      "obvious",
+      "evident",
+      "unmistakable"
+    ],
+    "opposites": [
+      "imperceptible",
+      "intangible",
+      "subtle"
+    ]
+  },
+  {
+    "id": "v-w-09-079",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "perfunctory",
+    "pos": "adjective",
+    "meaning": "Done quickly and without real care or interest, only because it has to be done.",
+    "ipa": "/pɚˈfʌŋktɚi/",
+    "collocations": [
+      "a perfunctory glance",
+      "a perfunctory apology",
+      "perfunctory checks",
+      "a perfunctory nod",
+      "rather perfunctory"
+    ],
+    "examples": [
+      "The manager gave the report a perfunctory glance and signed it.",
+      "Clients notice when a follow-up email feels perfunctory."
+    ],
+    "cloze": "The airline's ____ apology only made the passengers angrier.",
+    "clozeAnswer": "perfunctory",
+    "register": "formal",
+    "commonMistake": "Learners think 'perfunctory' is connected with 'perfect' or 'functional'. It is negative: minimal effort with no real interest.",
+    "tags": [
+      "work habits",
+      "customer service"
+    ],
+    "family": [
+      "perfunctory (adjective)",
+      "perfunctorily (adverb)"
+    ],
+    "synonyms": [
+      "cursory",
+      "superficial",
+      "half-hearted",
+      "token"
+    ],
+    "opposites": [
+      "thorough",
+      "careful",
+      "meticulous"
+    ]
+  },
+  {
+    "id": "v-w-09-080",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "prudent",
+    "pos": "adjective",
+    "meaning": "Sensible and careful, especially about avoiding risks in the future.",
+    "ipa": "/ˈprudənt/",
+    "collocations": [
+      "it would be prudent to",
+      "a prudent decision",
+      "financially prudent",
+      "prudent management",
+      "a prudent step"
+    ],
+    "examples": [
+      "It would be prudent to get the client's approval in writing before we start.",
+      "Prudent investors keep part of their savings in cash."
+    ],
+    "cloze": "Given the uncertain market, the board took the ____ step of delaying expansion.",
+    "clozeAnswer": "prudent",
+    "register": "formal",
+    "commonMistake": "Learners confuse 'prudent' with 'prude' (a person who is easily shocked). In client emails, 'It would be prudent to...' is a polite, formal way to give advice.",
+    "tags": [
+      "finance",
+      "risk"
+    ],
+    "family": [
+      "prudent (adjective)",
+      "prudently (adverb)",
+      "prudence (noun)",
+      "imprudent (adjective)"
+    ],
+    "synonyms": [
+      "wise",
+      "sensible",
+      "cautious",
+      "judicious"
+    ],
+    "opposites": [
+      "reckless",
+      "imprudent",
+      "rash"
+    ]
+  },
+  {
+    "id": "v-w-09-081",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "prolific",
+    "pos": "adjective",
+    "meaning": "Producing a large amount of work or results.",
+    "ipa": "/prəˈlɪfɪk/",
+    "collocations": [
+      "a prolific writer",
+      "highly prolific",
+      "a prolific contributor",
+      "a prolific period",
+      "prolific output"
+    ],
+    "examples": [
+      "She is a prolific writer who publishes a new article every week.",
+      "The open-source project has several prolific contributors in Asia."
+    ],
+    "cloze": "He was a ____ inventor, with more than forty patents to his name.",
+    "clozeAnswer": "prolific",
+    "register": "formal",
+    "commonMistake": "Learners use 'prolific' to mean 'very good'. It is about quantity: a prolific author writes a lot, but not necessarily well.",
+    "tags": [
+      "work",
+      "creativity"
+    ],
+    "family": [
+      "prolific (adjective)",
+      "prolifically (adverb)"
+    ],
+    "synonyms": [
+      "productive",
+      "fruitful",
+      "fertile"
+    ],
+    "opposites": [
+      "unproductive"
+    ]
+  },
+  {
+    "id": "v-w-09-082",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "pernicious",
+    "pos": "adjective",
+    "meaning": "Having a harmful effect, especially slowly and in a way that is hard to notice.",
+    "ipa": "/pɚˈnɪʃəs/",
+    "collocations": [
+      "a pernicious influence",
+      "pernicious effects",
+      "a pernicious myth",
+      "particularly pernicious",
+      "pernicious consequences"
+    ],
+    "examples": [
+      "The pernicious effects of chronic stress often appear only after years.",
+      "Critics say the app has a pernicious influence on teenagers' self-esteem."
+    ],
+    "cloze": "The idea that talent is fixed is a ____ myth in education.",
+    "clozeAnswer": "pernicious",
+    "register": "formal",
+    "commonMistake": "Learners use 'pernicious' for sudden, obvious harm. It suggests hidden, gradual damage: 'a pernicious habit', not 'a pernicious car crash'.",
+    "tags": [
+      "society",
+      "health"
+    ],
+    "family": [
+      "pernicious (adjective)",
+      "perniciously (adverb)",
+      "perniciousness (noun)"
+    ],
+    "synonyms": [
+      "harmful",
+      "insidious",
+      "damaging",
+      "destructive"
+    ],
+    "opposites": [
+      "harmless",
+      "benign",
+      "beneficial"
+    ]
+  },
+  {
+    "id": "v-w-09-083",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "quintessential",
+    "pos": "adjective",
+    "meaning": "Being the most typical or perfect example of something.",
+    "ipa": "/ˌkwɪntəˈsɛnʃəl/",
+    "collocations": [
+      "the quintessential example",
+      "a quintessential part of",
+      "a quintessential American town",
+      "quintessentially British"
+    ],
+    "examples": [
+      "The garage startup has become the quintessential Silicon Valley story.",
+      "She is the quintessential consultant: calm, prepared and always on time."
+    ],
+    "cloze": "With its long hours and free snacks, the office felt like the ____ tech company.",
+    "clozeAnswer": "quintessential",
+    "register": "formal",
+    "commonMistake": "Learners use 'quintessential' to mean 'essential' or 'necessary'. It means 'the most typical example': 'the quintessential New York diner', not 'Water is quintessential for life'.",
+    "tags": [
+      "culture",
+      "descriptive writing"
+    ],
+    "family": [
+      "quintessence (noun)",
+      "quintessential (adjective)",
+      "quintessentially (adverb)"
+    ],
+    "synonyms": [
+      "typical",
+      "classic",
+      "archetypal",
+      "definitive"
+    ],
+    "opposites": [
+      "atypical",
+      "unusual",
+      "unrepresentative"
+    ]
+  },
+  {
+    "id": "v-w-09-084",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "quandary",
+    "pos": "noun",
+    "meaning": "A state of not knowing what to decide, because the choice is difficult.",
+    "ipa": "/ˈkwɑndɚi/",
+    "collocations": [
+      "in a quandary",
+      "a moral quandary",
+      "an ethical quandary",
+      "face a quandary",
+      "in a quandary over"
+    ],
+    "examples": [
+      "The board is in a quandary over whether to raise prices or cut staff.",
+      "Self-driving cars raise an ethical quandary about who is responsible in a crash."
+    ],
+    "cloze": "Offered two good jobs on the same day, she was in a real ____.",
+    "clozeAnswer": "quandary",
+    "register": "formal",
+    "commonMistake": "Learners use 'quandary' for any problem. It means being unsure what to choose: 'in a quandary about whether to accept the offer'.",
+    "tags": [
+      "decisions",
+      "ethics"
+    ],
+    "family": [
+      "quandary (noun)"
+    ],
+    "synonyms": [
+      "dilemma",
+      "predicament",
+      "uncertainty",
+      "bind"
+    ]
+  },
+  {
+    "id": "v-w-09-085",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "quell",
+    "pos": "verb",
+    "meaning": "To stop an unpleasant feeling or situation, such as fear, doubt or violence, usually with strong action.",
+    "ipa": "/kwɛl/",
+    "collocations": [
+      "quell fears",
+      "quell concerns",
+      "quell speculation",
+      "quell doubts",
+      "quell unrest"
+    ],
+    "examples": [
+      "The CEO's email was meant to quell fears of further layoffs.",
+      "A detailed project plan helped quell the client's concerns about the timeline."
+    ],
+    "cloze": "Extra police were sent to ____ the unrest after the election.",
+    "clozeAnswer": "quell",
+    "register": "formal",
+    "commonMistake": "Learners use 'quell' as a general word for 'stop'. It is mostly used with feelings, rumors and unrest: 'quell fears', 'quell speculation'. For an ordinary fire, say 'put out'; for a problem, say 'solve' or 'fix'.",
+    "tags": [
+      "crisis communication",
+      "media"
+    ],
+    "family": [
+      "quell (verb)"
+    ],
+    "synonyms": [
+      "calm",
+      "allay",
+      "suppress",
+      "put down"
+    ],
+    "opposites": [
+      "provoke",
+      "stir up",
+      "inflame"
+    ]
+  }
+]

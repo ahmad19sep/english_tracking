@@ -1,0 +1,4098 @@
+[
+  {
+    "id": "v-t-1-001",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "unemployment",
+    "pos": "noun",
+    "meaning": "The situation in which people who want to work cannot find a job, or the number of people in that situation.",
+    "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+    "collocations": [
+      "high unemployment",
+      "youth unemployment",
+      "long-term unemployment",
+      "the unemployment rate",
+      "unemployment benefits"
+    ],
+    "examples": [
+      "Youth unemployment remains stubbornly high in many southern European countries.",
+      "When the factory closed, unemployment in the town almost doubled within a year."
+    ],
+    "cloze": "Some economists argue that automation will cause mass ____ unless workers are retrained.",
+    "clozeAnswer": "unemployment",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the unemployment are increasing'. 'Unemployment' is uncountable and singular: 'unemployment is increasing'. For people, say 'unemployed people' or 'the unemployed'.",
+    "tags": [
+      "work",
+      "economy",
+      "society"
+    ],
+    "family": [
+      "employ (verb)",
+      "employment (noun)",
+      "unemployed (adjective)",
+      "employer (noun)",
+      "employee (noun)"
+    ],
+    "synonyms": [
+      "joblessness",
+      "worklessness"
+    ],
+    "opposites": [
+      "employment",
+      "full employment"
+    ]
+  },
+  {
+    "id": "v-t-1-002",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "promotion",
+    "pos": "noun",
+    "meaning": "A move to a higher position or rank at work, usually with more responsibility and pay.",
+    "ipa": "/prəˈmoʊʃən/",
+    "collocations": [
+      "get a promotion",
+      "be up for promotion",
+      "be passed over for promotion",
+      "a well-deserved promotion",
+      "promotion to senior manager"
+    ],
+    "examples": [
+      "She was passed over for promotion twice before she finally decided to change companies.",
+      "In many firms, promotion depends more on visibility than on the quality of your work."
+    ],
+    "cloze": "After three years of strong results, he finally got the ____ he had been hoping for.",
+    "clozeAnswer": "promotion",
+    "register": "neutral",
+    "commonMistake": "Learners say 'I took a promotion' or 'I was promotioned'. Say 'I got a promotion' or 'I was promoted (to team lead)'.",
+    "tags": [
+      "work",
+      "careers"
+    ],
+    "family": [
+      "promote (verb)",
+      "promotion (noun)",
+      "promoted (adjective)",
+      "promotional (adjective)"
+    ],
+    "synonyms": [
+      "advancement",
+      "step up",
+      "elevation"
+    ],
+    "opposites": [
+      "demotion"
+    ]
+  },
+  {
+    "id": "v-t-1-003",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "layoff",
+    "pos": "noun",
+    "meaning": "The act of ending a worker's job because the company needs to cut costs or has less work, not because the worker did something wrong.",
+    "ipa": "/ˈleɪˌɔf/",
+    "collocations": [
+      "mass layoffs",
+      "a round of layoffs",
+      "announce layoffs",
+      "avoid layoffs",
+      "layoffs hit"
+    ],
+    "examples": [
+      "The tech giant announced a second round of layoffs, cutting about six percent of its staff.",
+      "Many workers who survived the layoffs reported lower morale and higher stress."
+    ],
+    "cloze": "To avoid ____, the company asked everyone to accept a four-day week for six months.",
+    "clozeAnswer": "layoffs",
+    "register": "neutral",
+    "commonMistake": "Learners confuse the noun and the verb. The noun is one word, 'a layoff'; the verb is two words, 'lay off': 'They laid off 200 people', not 'They layoffed 200 people'.",
+    "tags": [
+      "work",
+      "business"
+    ],
+    "family": [
+      "lay off (phrasal verb)",
+      "layoff (noun)",
+      "laid-off (adjective)"
+    ],
+    "synonyms": [
+      "job cut",
+      "dismissal",
+      "termination"
+    ],
+    "opposites": [
+      "hiring",
+      "recruitment"
+    ]
+  },
+  {
+    "id": "v-t-1-004",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "qualification",
+    "pos": "noun",
+    "meaning": "An official record, such as a degree or certificate, that shows you have finished a course or have a certain skill.",
+    "ipa": "/ˌkwɑləfəˈkeɪʃən/",
+    "collocations": [
+      "a professional qualification",
+      "formal qualifications",
+      "gain a qualification",
+      "the necessary qualifications",
+      "academic qualifications"
+    ],
+    "examples": [
+      "Employers increasingly value practical experience as much as formal qualifications.",
+      "The job ad asks for formal qualifications in accounting, but strong experience can make up for them."
+    ],
+    "cloze": "Many skilled migrants find that their foreign ____ are not recognized in their new country.",
+    "clozeAnswer": "qualifications",
+    "register": "neutral",
+    "commonMistake": "Learners say 'I have a qualification of engineering'. Use 'in': 'a qualification in engineering'. Also, 'qualified for' means suitable for a job: 'She is qualified for the role'.",
+    "tags": [
+      "work",
+      "education"
+    ],
+    "family": [
+      "qualify (verb)",
+      "qualification (noun)",
+      "qualified (adjective)",
+      "unqualified (adjective)"
+    ],
+    "synonyms": [
+      "credential",
+      "certificate",
+      "degree"
+    ]
+  },
+  {
+    "id": "v-t-1-005",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "apprenticeship",
+    "pos": "noun",
+    "meaning": "A period of training in which a person learns a job by working for an employer, often while also studying.",
+    "ipa": "/əˈprɛntɪsˌʃɪp/",
+    "collocations": [
+      "do an apprenticeship",
+      "serve an apprenticeship",
+      "complete an apprenticeship",
+      "a paid apprenticeship",
+      "apprenticeship programs"
+    ],
+    "examples": [
+      "Germany's apprenticeship system is often praised for keeping youth unemployment low.",
+      "Instead of going to college, she did a three-year apprenticeship with an engineering firm."
+    ],
+    "cloze": "The government plans to fund 50,000 new ____ in construction and green energy.",
+    "clozeAnswer": "apprenticeships",
+    "register": "neutral",
+    "commonMistake": "Learners write 'make an apprenticeship'. Say 'do', 'complete' or 'serve an apprenticeship'. The person is an 'apprentice', not an 'apprenticeship'.",
+    "tags": [
+      "work",
+      "education",
+      "careers"
+    ],
+    "family": [
+      "apprentice (noun)",
+      "apprentice (verb)",
+      "apprenticeship (noun)"
+    ],
+    "synonyms": [
+      "traineeship",
+      "internship",
+      "on-the-job training"
+    ]
+  },
+  {
+    "id": "v-t-1-006",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "casualization",
+    "pos": "noun",
+    "meaning": "The process of replacing permanent, secure jobs with temporary, part-time or on-call work that gives workers fewer rights.",
+    "ipa": "/ˌkæʒuələˈzeɪʃən/",
+    "collocations": [
+      "the casualization of labor",
+      "growing casualization",
+      "casualization of the workforce",
+      "resist casualization",
+      "casualization and job insecurity"
+    ],
+    "examples": [
+      "The casualization of labor has left many young workers without sick pay or pension contributions.",
+      "Unions blame the casualization of university teaching for the rise in short-term contracts for lecturers."
+    ],
+    "cloze": "Delivery apps have accelerated the ____ of work, turning full-time drivers into self-employed contractors.",
+    "clozeAnswer": "casualization",
+    "register": "academic",
+    "commonMistake": "Learners think 'casualization' is about casual clothes or a relaxed office culture. In economics it means jobs becoming less secure and more temporary.",
+    "tags": [
+      "work",
+      "economy",
+      "society"
+    ],
+    "family": [
+      "casual (adjective)",
+      "casually (adverb)",
+      "casualize (verb)",
+      "casualization (noun)"
+    ],
+    "synonyms": [
+      "precarious employment",
+      "job insecurity"
+    ],
+    "opposites": [
+      "permanent employment",
+      "job security"
+    ]
+  },
+  {
+    "id": "v-t-1-007",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "productivity",
+    "pos": "noun",
+    "meaning": "How much useful work a person, team or country produces compared with the time, money or effort it takes.",
+    "ipa": "/ˌproʊdʌkˈtɪvəti/",
+    "collocations": [
+      "boost productivity",
+      "labor productivity",
+      "a drop in productivity",
+      "productivity gains",
+      "improve productivity"
+    ],
+    "examples": [
+      "Some studies suggest that a four-day week can raise productivity rather than reduce it.",
+      "Constant meetings are one of the biggest drains on productivity in modern offices."
+    ],
+    "cloze": "Despite huge investment in software, ____ growth in many rich economies has been slow.",
+    "clozeAnswer": "productivity",
+    "register": "neutral",
+    "commonMistake": "Learners use 'productivity' to mean 'products' or 'production': 'The factory's productivity was 10,000 cars'. That is 'output' or 'production'. 'Productivity' is output per hour or per worker.",
+    "tags": [
+      "work",
+      "business",
+      "economy"
+    ],
+    "family": [
+      "produce (verb)",
+      "productive (adjective)",
+      "productively (adverb)",
+      "productivity (noun)",
+      "unproductive (adjective)"
+    ],
+    "synonyms": [
+      "efficiency",
+      "output per worker"
+    ],
+    "opposites": [
+      "inefficiency",
+      "unproductiveness"
+    ]
+  },
+  {
+    "id": "v-t-1-008",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "absenteeism",
+    "pos": "noun",
+    "meaning": "The habit of often staying away from work or school without a good reason.",
+    "ipa": "/ˌæbsənˈtiˌɪzəm/",
+    "collocations": [
+      "high rates of absenteeism",
+      "reduce absenteeism",
+      "chronic absenteeism",
+      "absenteeism and turnover",
+      "the cost of absenteeism"
+    ],
+    "examples": [
+      "Poor management is one of the main causes of absenteeism in large organizations.",
+      "Chronic absenteeism among students is often linked to problems at home."
+    ],
+    "cloze": "After the company introduced flexible hours, ____ fell by almost a third.",
+    "clozeAnswer": "absenteeism",
+    "register": "formal",
+    "commonMistake": "Learners use 'absenteeism' for a single day off: 'I had an absenteeism yesterday'. It describes a pattern across a group. For one day, say 'I was absent' or 'I took a sick day'.",
+    "tags": [
+      "work",
+      "health"
+    ],
+    "family": [
+      "absent (adjective)",
+      "absence (noun)",
+      "absentee (noun)",
+      "absenteeism (noun)"
+    ],
+    "synonyms": [
+      "non-attendance",
+      "truancy"
+    ],
+    "opposites": [
+      "attendance",
+      "presenteeism"
+    ]
+  },
+  {
+    "id": "v-t-1-009",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "presenteeism",
+    "pos": "noun",
+    "meaning": "The practice of going to work when you are sick or staying at work longer than needed, often to look committed, which lowers real productivity.",
+    "ipa": "/ˌprɛzənˈtiˌɪzəm/",
+    "collocations": [
+      "a culture of presenteeism",
+      "the hidden cost of presenteeism",
+      "digital presenteeism",
+      "tackle presenteeism",
+      "presenteeism and burnout"
+    ],
+    "examples": [
+      "Researchers estimate that presenteeism costs employers more than sickness absence does.",
+      "Remote work created a new kind of digital presenteeism, with staff answering messages late at night to prove they were busy."
+    ],
+    "cloze": "In a culture of ____, nobody wants to be the first to leave the office in the evening.",
+    "clozeAnswer": "presenteeism",
+    "register": "academic",
+    "commonMistake": "Learners think 'presenteeism' is a good thing because the person is present. It is a criticism: being at work but not working well, usually because of illness or pressure.",
+    "tags": [
+      "work",
+      "health"
+    ],
+    "family": [
+      "present (adjective)",
+      "presence (noun)",
+      "presenteeism (noun)"
+    ],
+    "synonyms": [
+      "working while sick"
+    ],
+    "opposites": [
+      "absenteeism"
+    ]
+  },
+  {
+    "id": "v-t-1-010",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "meritocracy",
+    "pos": "noun",
+    "meaning": "A system in which people succeed and get power because of their ability and effort, not because of their family, money or connections.",
+    "ipa": "/ˌmɛrɪˈtɑkrəsi/",
+    "collocations": [
+      "a true meritocracy",
+      "the myth of meritocracy",
+      "the ideal of meritocracy",
+      "a meritocracy based on",
+      "meritocratic principles"
+    ],
+    "examples": [
+      "Critics argue that the tech industry is less of a meritocracy than it claims to be.",
+      "In a genuine meritocracy, a child's future would not depend on their parents' income."
+    ],
+    "cloze": "If unpaid internships are the only way into the industry, it can hardly be called a ____.",
+    "clozeAnswer": "meritocracy",
+    "register": "academic",
+    "commonMistake": "Learners write 'meritocratic' as a noun: 'Our company is a meritocratic'. The noun is 'meritocracy'; the adjective is 'meritocratic': 'a meritocratic system'.",
+    "tags": [
+      "work",
+      "society",
+      "equality"
+    ],
+    "family": [
+      "merit (noun)",
+      "merit (verb)",
+      "meritocracy (noun)",
+      "meritocratic (adjective)"
+    ],
+    "synonyms": [
+      "merit-based system"
+    ],
+    "opposites": [
+      "nepotism",
+      "aristocracy",
+      "cronyism"
+    ]
+  },
+  {
+    "id": "v-t-1-011",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "mentorship",
+    "pos": "noun",
+    "meaning": "The help and advice that an experienced person gives to a less experienced person over a period of time.",
+    "ipa": "/ˈmɛntɔrˌʃɪp/",
+    "collocations": [
+      "a mentorship program",
+      "under the mentorship of",
+      "provide mentorship",
+      "formal mentorship",
+      "seek mentorship"
+    ],
+    "examples": [
+      "Under the mentorship of a senior partner, she learned how to handle difficult clients.",
+      "Women in engineering often say that a lack of mentorship held back their careers."
+    ],
+    "cloze": "The startup pairs every new developer with a senior engineer as part of its ____ program.",
+    "clozeAnswer": "mentorship",
+    "register": "neutral",
+    "commonMistake": "Learners mix up the people: the experienced person is the 'mentor' and the learner is the 'mentee'. Do not say 'my mentorship told me'; say 'my mentor told me'.",
+    "tags": [
+      "work",
+      "careers",
+      "learning"
+    ],
+    "family": [
+      "mentor (noun)",
+      "mentor (verb)",
+      "mentee (noun)",
+      "mentoring (noun)",
+      "mentorship (noun)"
+    ],
+    "synonyms": [
+      "guidance",
+      "coaching",
+      "tutelage"
+    ]
+  },
+  {
+    "id": "v-t-1-012",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "workforce",
+    "pos": "noun",
+    "meaning": "All the people who work for a company or in a country or industry.",
+    "ipa": "/ˈwɝkˌfɔrs/",
+    "collocations": [
+      "a skilled workforce",
+      "an aging workforce",
+      "a diverse workforce",
+      "enter the workforce",
+      "half of the workforce"
+    ],
+    "examples": [
+      "An aging workforce means that many firms will lose key skills over the next decade.",
+      "Women now make up nearly half of the country's workforce."
+    ],
+    "cloze": "Many graduates enter the ____ without the practical skills employers say they need.",
+    "clozeAnswer": "workforce",
+    "register": "neutral",
+    "commonMistake": "Learners write 'workforces' for people: 'The workforces are unhappy'. 'Workforce' is a group noun; say 'The workforce is unhappy' or 'The workers are unhappy'.",
+    "tags": [
+      "work",
+      "economy"
+    ],
+    "family": [
+      "work (verb)",
+      "worker (noun)",
+      "workforce (noun)"
+    ],
+    "synonyms": [
+      "staff",
+      "labor force",
+      "personnel",
+      "employees"
+    ]
+  },
+  {
+    "id": "v-t-1-013",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "employability",
+    "pos": "noun",
+    "meaning": "The skills and qualities that make a person likely to get and keep a job.",
+    "ipa": "/ɪmˌplɔɪəˈbɪləti/",
+    "collocations": [
+      "improve employability",
+      "graduate employability",
+      "employability skills",
+      "boost your employability",
+      "enhance employability"
+    ],
+    "examples": [
+      "Universities are under pressure to show that their degrees improve graduate employability.",
+      "Learning a second language can significantly boost your employability in a global market."
+    ],
+    "cloze": "The course focuses on ____ skills such as teamwork, presentation and project management.",
+    "clozeAnswer": "employability",
+    "register": "academic",
+    "commonMistake": "Learners use 'employability' to mean the number of jobs available: 'The employability in my city is low'. For that, say 'job opportunities' or 'employment'. 'Employability' describes a person.",
+    "tags": [
+      "work",
+      "education",
+      "careers"
+    ],
+    "family": [
+      "employ (verb)",
+      "employable (adjective)",
+      "employability (noun)",
+      "employment (noun)",
+      "unemployable (adjective)"
+    ],
+    "synonyms": [
+      "job readiness",
+      "marketability"
+    ]
+  },
+  {
+    "id": "v-t-1-014",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "upskilling",
+    "pos": "noun",
+    "meaning": "The process of learning new or better skills, especially so that workers can keep up with changes in their job.",
+    "ipa": "/ˈʌpˌskɪlɪŋ/",
+    "collocations": [
+      "invest in upskilling",
+      "upskilling programs",
+      "upskilling and reskilling",
+      "continuous upskilling",
+      "upskilling the workforce"
+    ],
+    "examples": [
+      "Companies that invest in upskilling tend to keep their best people for longer.",
+      "As AI tools spread, upskilling has become a priority for office workers in every sector."
+    ],
+    "cloze": "Rather than hiring new data analysts, the bank invested in ____ its existing staff.",
+    "clozeAnswer": "upskilling",
+    "register": "business",
+    "commonMistake": "Learners confuse 'upskilling' and 'reskilling'. 'Upskilling' means getting better at your current job; 'reskilling' means learning skills for a different job.",
+    "tags": [
+      "work",
+      "learning",
+      "technology"
+    ],
+    "family": [
+      "upskill (verb)",
+      "upskilling (noun)",
+      "reskill (verb)",
+      "skilled (adjective)"
+    ],
+    "synonyms": [
+      "professional development",
+      "training",
+      "skills development"
+    ]
+  },
+  {
+    "id": "v-t-1-015",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "telecommuting",
+    "pos": "noun",
+    "meaning": "Working from home or another place away from the office and staying in contact with colleagues by internet and phone.",
+    "ipa": "/ˈtɛləkəˌmjutɪŋ/",
+    "collocations": [
+      "the rise of telecommuting",
+      "allow telecommuting",
+      "full-time telecommuting",
+      "telecommuting policies",
+      "the benefits of telecommuting"
+    ],
+    "examples": [
+      "Telecommuting saves workers hours of travel time each week, but it can blur the line between home and office.",
+      "Some managers still distrust telecommuting because they cannot see their staff working."
+    ],
+    "cloze": "The rise of ____ has emptied city-center offices and changed how people choose where to live.",
+    "clozeAnswer": "telecommuting",
+    "register": "formal",
+    "commonMistake": "Learners write 'telecommunicating'. The word is 'telecommuting', from 'commute' (travel to work). The person is a 'telecommuter'.",
+    "tags": [
+      "work",
+      "technology",
+      "lifestyle"
+    ],
+    "family": [
+      "commute (verb)",
+      "telecommute (verb)",
+      "telecommuter (noun)",
+      "telecommuting (noun)"
+    ],
+    "synonyms": [
+      "remote work",
+      "teleworking",
+      "working from home"
+    ],
+    "opposites": [
+      "office-based work",
+      "commuting"
+    ]
+  },
+  {
+    "id": "v-t-1-016",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "career prospects",
+    "pos": "noun + noun",
+    "meaning": "The chances of getting a good job or moving up to better positions in the future.",
+    "ipa": "/kəˈrɪr ˈprɑˌspɛkts/",
+    "collocations": [
+      "improve your career prospects",
+      "poor career prospects",
+      "career prospects are limited",
+      "damage your career prospects",
+      "excellent career prospects"
+    ],
+    "examples": [
+      "A master's degree does not always improve your career prospects in creative industries.",
+      "Many young doctors leave the country because career prospects at home are limited."
+    ],
+    "cloze": "He worried that turning down the overseas assignment would damage his ____.",
+    "clozeAnswer": "career prospects",
+    "register": "neutral",
+    "commonMistake": "Learners use the singular: 'good career prospect'. In this meaning it is almost always plural: 'career prospects', 'job prospects'.",
+    "tags": [
+      "work",
+      "careers",
+      "education"
+    ],
+    "synonyms": [
+      "job prospects",
+      "career opportunities",
+      "promotion chances"
+    ]
+  },
+  {
+    "id": "v-t-1-017",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "the labor market",
+    "pos": "noun phrase",
+    "meaning": "The supply of workers and the jobs available for them, and how the two affect each other, including pay.",
+    "ipa": "/ðə ˈleɪbɚ ˈmɑrkɪt/",
+    "collocations": [
+      "a tight labor market",
+      "enter the labor market",
+      "changes in the labor market",
+      "labor market conditions",
+      "the graduate labor market"
+    ],
+    "examples": [
+      "In a tight labor market, employers have to raise wages to attract good candidates.",
+      "Women who take long career breaks often find it hard to re-enter the labor market."
+    ],
+    "cloze": "Automation is reshaping ____, especially for workers in routine office jobs.",
+    "clozeAnswer": "the labor market",
+    "register": "academic",
+    "commonMistake": "Learners use the British spelling 'labour market' in American texts. In American English it is 'labor'. Also, a 'tight' labor market means few workers are available, not that there are few jobs.",
+    "tags": [
+      "work",
+      "economy"
+    ],
+    "synonyms": [
+      "the job market",
+      "the employment market"
+    ]
+  },
+  {
+    "id": "v-t-1-018",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "skills gap",
+    "pos": "noun + noun",
+    "meaning": "The difference between the skills that employers need and the skills that workers or job seekers actually have.",
+    "ipa": "/ˈskɪlz ˌɡæp/",
+    "collocations": [
+      "close the skills gap",
+      "a growing skills gap",
+      "address the skills gap",
+      "a digital skills gap",
+      "the skills gap in"
+    ],
+    "examples": [
+      "Industry leaders warn that a growing skills gap in cybersecurity is leaving companies exposed.",
+      "Short coding bootcamps were created partly to close the skills gap in software development."
+    ],
+    "cloze": "Unless schools teach more data literacy, the ____ between graduates and employers' needs will widen.",
+    "clozeAnswer": "skills gap",
+    "register": "neutral",
+    "commonMistake": "Learners write 'skill gap' or 'gap of skills'. The common fixed form is 'skills gap', with plural 'skills'.",
+    "tags": [
+      "work",
+      "education",
+      "economy"
+    ],
+    "synonyms": [
+      "skills shortage",
+      "skills mismatch"
+    ]
+  },
+  {
+    "id": "v-t-1-019",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "collective bargaining",
+    "pos": "adjective + noun",
+    "meaning": "The process in which a labor union talks with an employer on behalf of all its members to agree on pay and working conditions.",
+    "ipa": "/kəˈlɛktɪv ˈbɑrɡənɪŋ/",
+    "collocations": [
+      "collective bargaining agreements",
+      "the right to collective bargaining",
+      "through collective bargaining",
+      "collective bargaining power",
+      "sectoral collective bargaining"
+    ],
+    "examples": [
+      "Through collective bargaining, the union secured a six percent raise for all its members.",
+      "The decline of collective bargaining is often linked to slower wage growth for ordinary workers."
+    ],
+    "cloze": "Gig workers are usually classed as contractors, so they have no right to ____.",
+    "clozeAnswer": "collective bargaining",
+    "register": "formal",
+    "commonMistake": "Learners think 'bargaining' here means haggling over a price in a shop. In this term it means formal negotiation between unions and employers.",
+    "tags": [
+      "work",
+      "society",
+      "law"
+    ],
+    "synonyms": [
+      "union negotiations",
+      "wage bargaining"
+    ]
+  },
+  {
+    "id": "v-t-1-020",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "fringe benefits",
+    "pos": "noun + noun",
+    "meaning": "Extra things a worker gets from an employer in addition to their salary, such as health insurance, a company car or free meals.",
+    "ipa": "/ˈfrɪndʒ ˌbɛnəfɪts/",
+    "collocations": [
+      "generous fringe benefits",
+      "offer fringe benefits",
+      "fringe benefits such as",
+      "a package of fringe benefits",
+      "taxable fringe benefits"
+    ],
+    "examples": [
+      "Tech companies once competed for talent with fringe benefits like free gyms and catered lunches.",
+      "Many freelancers miss the fringe benefits that come with a permanent job, especially paid leave."
+    ],
+    "cloze": "The salary was modest, but the ____, including health insurance and a retirement plan, made up for it.",
+    "clozeAnswer": "fringe benefits",
+    "register": "business",
+    "commonMistake": "Learners use 'fringe benefits' for the main pay. It means extras on top of salary. In everyday speech people often say 'perks' or just 'benefits'.",
+    "tags": [
+      "work",
+      "business",
+      "money"
+    ],
+    "synonyms": [
+      "perks",
+      "benefits",
+      "employee benefits"
+    ]
+  },
+  {
+    "id": "v-t-1-021",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "glass ceiling",
+    "pos": "noun + noun",
+    "meaning": "An unofficial barrier that stops women or minority groups from reaching the most senior jobs, even though no rule says so.",
+    "ipa": "/ˌɡlæs ˈsilɪŋ/",
+    "collocations": [
+      "break the glass ceiling",
+      "hit the glass ceiling",
+      "shatter the glass ceiling",
+      "a glass ceiling for women",
+      "the glass ceiling in"
+    ],
+    "examples": [
+      "She became the first woman to break the glass ceiling at the bank, rising to chief executive.",
+      "Many talented employees from ethnic minorities say they hit a glass ceiling at middle management."
+    ],
+    "cloze": "Despite equal numbers of male and female graduates, a ____ still keeps most boardrooms male.",
+    "clozeAnswer": "glass ceiling",
+    "register": "neutral",
+    "commonMistake": "Learners use 'glass ceiling' for any limit, such as a low budget. It specifically means an invisible barrier to promotion caused by discrimination.",
+    "tags": [
+      "work",
+      "equality",
+      "society"
+    ],
+    "synonyms": [
+      "invisible barrier",
+      "career barrier"
+    ]
+  },
+  {
+    "id": "v-t-1-022",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "occupational hazard",
+    "pos": "adjective + noun",
+    "meaning": "A risk or problem that comes naturally with a particular job; often used humorously for small, expected downsides.",
+    "ipa": "/ˌɑkjəˈpeɪʃənəl ˈhæzɚd/",
+    "collocations": [
+      "an occupational hazard of",
+      "a well-known occupational hazard",
+      "just an occupational hazard",
+      "occupational hazards and safety",
+      "regard something as an occupational hazard"
+    ],
+    "examples": [
+      "Back pain is an occupational hazard for anyone who sits at a desk all day.",
+      "For journalists in conflict zones, the danger of kidnapping is a serious occupational hazard."
+    ],
+    "cloze": "Late-night calls with clients in other time zones are an ____ for freelancers like me.",
+    "clozeAnswer": "occupational hazard",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a occupational hazard' or 'occupation hazard'. Use 'an' before the vowel sound and the adjective 'occupational': 'an occupational hazard'.",
+    "tags": [
+      "work",
+      "health",
+      "careers"
+    ],
+    "synonyms": [
+      "workplace risk",
+      "part of the job",
+      "an unavoidable downside"
+    ]
+  },
+  {
+    "id": "v-t-1-023",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "performance review",
+    "pos": "noun + noun",
+    "meaning": "A regular meeting in which a manager discusses how well an employee has worked and sets goals for the future.",
+    "ipa": "/pɚˈfɔrməns rɪˌvju/",
+    "collocations": [
+      "an annual performance review",
+      "a positive performance review",
+      "prepare for your performance review",
+      "conduct performance reviews",
+      "a mid-year performance review"
+    ],
+    "examples": [
+      "Before her annual performance review, she listed every project she had delivered on time.",
+      "Some firms have replaced yearly performance reviews with short monthly check-ins."
+    ],
+    "cloze": "I plan to ask for a raise at my next ____, since my workload has doubled.",
+    "clozeAnswer": "performance review",
+    "register": "business",
+    "commonMistake": "Learners say 'make a performance review' or 'have an evaluation meeting of performance'. Say 'have', 'conduct' or 'give a performance review'.",
+    "tags": [
+      "work",
+      "careers"
+    ],
+    "synonyms": [
+      "appraisal",
+      "performance evaluation",
+      "annual review"
+    ]
+  },
+  {
+    "id": "v-t-1-024",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "the gender pay gap",
+    "pos": "noun phrase",
+    "meaning": "The difference between the average pay of men and women, usually shown as a percentage of men's pay.",
+    "ipa": "/ðə ˈdʒɛndɚ ˈpeɪ ˌɡæp/",
+    "collocations": [
+      "close the gender pay gap",
+      "narrow the gender pay gap",
+      "the gender pay gap stands at",
+      "report on the gender pay gap",
+      "a persistent gender pay gap"
+    ],
+    "examples": [
+      "In many countries the gender pay gap widens sharply after women have children.",
+      "Large employers are now required to publish data on the gender pay gap in their organization."
+    ],
+    "cloze": "Pay transparency laws are one of the most effective tools for narrowing ____.",
+    "clozeAnswer": "the gender pay gap",
+    "register": "academic",
+    "commonMistake": "Learners think the gender pay gap only means unequal pay for the same job. It is the overall average difference, which also reflects who does which jobs and who gets promoted.",
+    "tags": [
+      "work",
+      "equality",
+      "society"
+    ],
+    "synonyms": [
+      "the gender wage gap",
+      "pay inequality between men and women"
+    ],
+    "opposites": [
+      "pay equity",
+      "equal pay"
+    ]
+  },
+  {
+    "id": "v-t-1-025",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "white-collar worker",
+    "pos": "adjective + noun",
+    "meaning": "A person who works in an office or does professional or managerial work, rather than physical work.",
+    "ipa": "/ˌwaɪtˈkɑlɚ ˈwɝkɚ/",
+    "collocations": [
+      "white-collar workers in",
+      "a typical white-collar worker",
+      "millions of white-collar workers",
+      "laid-off white-collar workers",
+      "white-collar workers and professionals"
+    ],
+    "examples": [
+      "Generative AI may affect white-collar workers more than earlier waves of automation did.",
+      "As a white-collar worker, he had never worried much about his job being replaced by a machine."
+    ],
+    "cloze": "Unlike factory staff, a typical ____ can often do their job from a laptop at home.",
+    "clozeAnswer": "white-collar worker",
+    "register": "neutral",
+    "commonMistake": "Learners write 'white collar worker' without the hyphen before a noun. Before a noun it is hyphenated: 'white-collar worker'. The opposite is 'blue-collar worker' (manual work).",
+    "tags": [
+      "work",
+      "society",
+      "economy"
+    ],
+    "synonyms": [
+      "office worker",
+      "professional",
+      "knowledge worker"
+    ],
+    "opposites": [
+      "blue-collar worker",
+      "manual worker"
+    ]
+  },
+  {
+    "id": "v-t-1-026",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "inflation",
+    "pos": "noun",
+    "meaning": "A general rise in prices over time, which means the same amount of money buys less than before.",
+    "ipa": "/ɪnˈfleɪʃən/",
+    "collocations": [
+      "high inflation",
+      "the inflation rate",
+      "inflation rises",
+      "bring inflation down",
+      "keep pace with inflation"
+    ],
+    "examples": [
+      "When inflation is high, people on fixed incomes see their living standards fall quickly.",
+      "The central bank raised interest rates several times to bring inflation under control."
+    ],
+    "cloze": "If your salary does not keep pace with ____, you are effectively taking a pay cut.",
+    "clozeAnswer": "inflation",
+    "register": "neutral",
+    "commonMistake": "Learners write 'the inflation is increasing' or 'an inflation'. 'Inflation' is uncountable and usually has no article: 'inflation is rising'. Prices rise; inflation does not 'make prices expensive'.",
+    "tags": [
+      "business",
+      "economy",
+      "money"
+    ],
+    "family": [
+      "inflate (verb)",
+      "inflation (noun)",
+      "inflationary (adjective)",
+      "deflation (noun)"
+    ],
+    "synonyms": [
+      "rising prices",
+      "price increases"
+    ],
+    "opposites": [
+      "deflation"
+    ]
+  },
+  {
+    "id": "v-t-1-027",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "recession",
+    "pos": "noun",
+    "meaning": "A period when a country's economy shrinks, businesses sell less and unemployment usually rises.",
+    "ipa": "/rɪˈsɛʃən/",
+    "collocations": [
+      "a deep recession",
+      "slide into a recession",
+      "a global recession",
+      "emerge from a recession",
+      "fears of a recession"
+    ],
+    "examples": [
+      "Many small businesses did not survive the recession that followed the financial crisis.",
+      "Economists disagree about whether higher interest rates will push the country into a recession."
+    ],
+    "cloze": "During the last ____, clients cut their marketing budgets and our agency lost a third of its revenue.",
+    "clozeAnswer": "recession",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the economy fell in recession'. Use 'go into', 'slide into' or 'enter a recession'; to recover is to 'come out of' or 'emerge from a recession'. In American English the article 'a' is usual.",
+    "tags": [
+      "business",
+      "economy"
+    ],
+    "family": [
+      "recede (verb)",
+      "recession (noun)",
+      "recessionary (adjective)"
+    ],
+    "synonyms": [
+      "downturn",
+      "slump",
+      "economic decline"
+    ],
+    "opposites": [
+      "boom",
+      "expansion",
+      "recovery"
+    ]
+  },
+  {
+    "id": "v-t-1-028",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "globalization",
+    "pos": "noun",
+    "meaning": "The process by which businesses, trade, cultures and ideas around the world become more connected and dependent on each other.",
+    "ipa": "/ˌɡloʊbələˈzeɪʃən/",
+    "collocations": [
+      "the effects of globalization",
+      "economic globalization",
+      "globalization has led to",
+      "critics of globalization",
+      "the backlash against globalization"
+    ],
+    "examples": [
+      "Globalization has lifted millions out of poverty, but it has also moved factory jobs away from rich countries.",
+      "Critics of globalization argue that it gives large corporations too much power over national governments."
+    ],
+    "cloze": "Thanks to ____, a small software studio can now serve clients on four continents.",
+    "clozeAnswer": "globalization",
+    "register": "academic",
+    "commonMistake": "Learners use British spelling 'globalisation' in American texts. In American English it is 'globalization' with a z. Also avoid 'the globalization' in general statements: 'Globalization has...'.",
+    "tags": [
+      "business",
+      "economy",
+      "culture"
+    ],
+    "family": [
+      "global (adjective)",
+      "globalize (verb)",
+      "globalization (noun)",
+      "globalized (adjective)",
+      "globally (adverb)"
+    ],
+    "synonyms": [
+      "internationalization",
+      "global integration"
+    ],
+    "opposites": [
+      "deglobalization",
+      "protectionism",
+      "localization"
+    ]
+  },
+  {
+    "id": "v-t-1-029",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "prosperity",
+    "pos": "noun",
+    "meaning": "The state of being successful and having plenty of money and a good standard of living.",
+    "ipa": "/prɑˈspɛrəti/",
+    "collocations": [
+      "economic prosperity",
+      "a period of prosperity",
+      "bring prosperity to",
+      "shared prosperity",
+      "long-term prosperity"
+    ],
+    "examples": [
+      "The discovery of oil brought decades of prosperity to the region, but little diversity in its economy.",
+      "Governments often claim that free trade leads to shared prosperity, yet the gains are rarely spread evenly."
+    ],
+    "cloze": "Many economists believe that education is the surest path to long-term national ____.",
+    "clozeAnswer": "prosperity",
+    "register": "formal",
+    "commonMistake": "Learners use 'prosperity' for a single rich person: 'He has a lot of prosperity'. Say 'He is wealthy'. 'Prosperity' usually describes a country, region or period.",
+    "tags": [
+      "business",
+      "economy",
+      "society"
+    ],
+    "family": [
+      "prosper (verb)",
+      "prosperity (noun)",
+      "prosperous (adjective)"
+    ],
+    "synonyms": [
+      "wealth",
+      "affluence",
+      "economic success"
+    ],
+    "opposites": [
+      "poverty",
+      "hardship",
+      "decline"
+    ]
+  },
+  {
+    "id": "v-t-1-030",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "startup",
+    "pos": "noun",
+    "meaning": "A new, usually small company, often in technology, that is trying to grow quickly with a new product or idea.",
+    "ipa": "/ˈstɑrˌtʌp/",
+    "collocations": [
+      "a tech startup",
+      "launch a startup",
+      "startup founders",
+      "a startup culture",
+      "early-stage startups"
+    ],
+    "examples": [
+      "Most startups fail within five years, usually because they run out of money before finding customers.",
+      "Our agency builds websites mainly for early-stage startups that need to look credible to investors."
+    ],
+    "cloze": "After leaving the bank, she co-founded a fintech ____ that now employs forty people.",
+    "clozeAnswer": "startup",
+    "register": "business",
+    "commonMistake": "Learners write the company as two words: 'a start up'. The noun is one word, 'startup' (also 'start-up'); the verb is two words: 'start up a business'.",
+    "tags": [
+      "business",
+      "technology",
+      "careers"
+    ],
+    "family": [
+      "start up (phrasal verb)",
+      "startup (noun)",
+      "startup (adjective)"
+    ],
+    "synonyms": [
+      "new venture",
+      "young company",
+      "new business"
+    ],
+    "opposites": [
+      "established company",
+      "incumbent"
+    ]
+  },
+  {
+    "id": "v-t-1-031",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "austerity",
+    "pos": "noun",
+    "meaning": "A government policy of cutting public spending sharply, usually to reduce debt.",
+    "ipa": "/ɔˈstɛrəti/",
+    "collocations": [
+      "austerity measures",
+      "a decade of austerity",
+      "impose austerity",
+      "years of austerity",
+      "an end to austerity"
+    ],
+    "examples": [
+      "Austerity measures led to cuts in libraries, youth services and public health programs.",
+      "Some economists argue that austerity during a recession only makes the downturn longer."
+    ],
+    "cloze": "After years of ____, many public hospitals were short of both staff and equipment.",
+    "clozeAnswer": "austerity",
+    "register": "formal",
+    "commonMistake": "Learners use 'austerity' to describe a person who saves money: 'My father lives in austerity'. In economics it means government spending cuts. For a person, say 'frugal' or 'lives simply'.",
+    "tags": [
+      "business",
+      "economy",
+      "politics"
+    ],
+    "family": [
+      "austere (adjective)",
+      "austerity (noun)",
+      "austerely (adverb)"
+    ],
+    "synonyms": [
+      "spending cuts",
+      "belt-tightening",
+      "fiscal restraint"
+    ],
+    "opposites": [
+      "stimulus",
+      "public investment"
+    ]
+  },
+  {
+    "id": "v-t-1-032",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "monopoly",
+    "pos": "noun",
+    "meaning": "Complete control of a market or service by one company, so that customers have no real choice.",
+    "ipa": "/məˈnɑpəli/",
+    "collocations": [
+      "have a monopoly on",
+      "a virtual monopoly",
+      "break up a monopoly",
+      "a state monopoly",
+      "monopoly power"
+    ],
+    "examples": [
+      "Regulators accused the company of abusing its monopoly on online search advertising.",
+      "When a utility has a monopoly, there is little pressure to improve service or cut prices."
+    ],
+    "cloze": "For decades the national airline had a virtual ____ on domestic flights.",
+    "clozeAnswer": "monopoly",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a monopoly of the market' in every case. 'Monopoly on' is more common in American English: 'a monopoly on search'. Also, 'monopolize' is the verb, not 'make monopoly'.",
+    "tags": [
+      "business",
+      "economy",
+      "law"
+    ],
+    "family": [
+      "monopoly (noun)",
+      "monopolize (verb)",
+      "monopolistic (adjective)",
+      "monopolist (noun)"
+    ],
+    "synonyms": [
+      "market dominance",
+      "exclusive control"
+    ],
+    "opposites": [
+      "competition",
+      "free market"
+    ]
+  },
+  {
+    "id": "v-t-1-033",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "profitability",
+    "pos": "noun",
+    "meaning": "How much profit a business makes, or whether an activity makes money at all.",
+    "ipa": "/ˌprɑfɪtəˈbɪləti/",
+    "collocations": [
+      "improve profitability",
+      "return to profitability",
+      "long-term profitability",
+      "a path to profitability",
+      "profitability and growth"
+    ],
+    "examples": [
+      "The delivery app grew fast for years but still has no clear path to profitability.",
+      "Raising our hourly rate improved profitability without losing a single client."
+    ],
+    "cloze": "Investors are now asking startups to show ____ rather than just rapid user growth.",
+    "clozeAnswer": "profitability",
+    "register": "business",
+    "commonMistake": "Learners confuse 'profit' and 'profitability'. 'Profit' is an amount of money ('a profit of $2 million'); 'profitability' is the degree to which something makes money ('low profitability').",
+    "tags": [
+      "business",
+      "money"
+    ],
+    "family": [
+      "profit (noun)",
+      "profit (verb)",
+      "profitable (adjective)",
+      "profitably (adverb)",
+      "profitability (noun)",
+      "unprofitable (adjective)"
+    ],
+    "synonyms": [
+      "commercial viability",
+      "earning power"
+    ],
+    "opposites": [
+      "unprofitability",
+      "loss"
+    ]
+  },
+  {
+    "id": "v-t-1-034",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "procurement",
+    "pos": "noun",
+    "meaning": "The process of finding, choosing and buying goods or services for a company or government.",
+    "ipa": "/proʊˈkjʊrmənt/",
+    "collocations": [
+      "the procurement process",
+      "public procurement",
+      "the procurement team",
+      "procurement rules",
+      "go through procurement"
+    ],
+    "examples": [
+      "Large clients often take months to sign because every new supplier must go through procurement.",
+      "Public procurement rules are meant to stop officials from giving contracts to their friends."
+    ],
+    "cloze": "Our proposal was approved by the marketing director, but it still needs sign-off from ____.",
+    "clozeAnswer": "procurement",
+    "register": "business",
+    "commonMistake": "Learners use 'procurement' for a single purchase: 'I made a procurement of a laptop'. It names the process or the department. For one item, say 'purchase' or 'buy'.",
+    "tags": [
+      "business",
+      "client work"
+    ],
+    "family": [
+      "procure (verb)",
+      "procurement (noun)",
+      "procurer (noun)"
+    ],
+    "synonyms": [
+      "purchasing",
+      "sourcing",
+      "acquisition"
+    ]
+  },
+  {
+    "id": "v-t-1-035",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "privatization",
+    "pos": "noun",
+    "meaning": "The sale of a company or service owned by the government to private owners.",
+    "ipa": "/ˌpraɪvətəˈzeɪʃən/",
+    "collocations": [
+      "the privatization of",
+      "oppose privatization",
+      "a wave of privatization",
+      "partial privatization",
+      "privatization of public services"
+    ],
+    "examples": [
+      "The privatization of the national rail service was supposed to cut costs, but ticket prices rose sharply.",
+      "Supporters of privatization claim that private owners run services more efficiently."
+    ],
+    "cloze": "Unions organized protests against the planned ____ of the national water company.",
+    "clozeAnswer": "privatization",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'privatization' with 'privacy'. 'Privatization' is about ownership moving from the state to private companies; it has nothing to do with personal privacy.",
+    "tags": [
+      "business",
+      "economy",
+      "politics"
+    ],
+    "family": [
+      "private (adjective)",
+      "privatize (verb)",
+      "privatization (noun)",
+      "privately (adverb)"
+    ],
+    "synonyms": [
+      "denationalization",
+      "sell-off"
+    ],
+    "opposites": [
+      "nationalization"
+    ]
+  },
+  {
+    "id": "v-t-1-036",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "deregulation",
+    "pos": "noun",
+    "meaning": "The removal of government rules and controls from an industry, usually to increase competition.",
+    "ipa": "/diˌrɛɡjəˈleɪʃən/",
+    "collocations": [
+      "financial deregulation",
+      "deregulation of the market",
+      "a push for deregulation",
+      "the effects of deregulation",
+      "airline deregulation"
+    ],
+    "examples": [
+      "Many economists blame financial deregulation for the risky lending that led to the 2008 crisis.",
+      "Airline deregulation made flying cheaper but also led to crowded planes and fewer routes to small cities."
+    ],
+    "cloze": "Supporters claim that ____ of the energy market will lower bills by forcing suppliers to compete.",
+    "clozeAnswer": "deregulation",
+    "register": "academic",
+    "commonMistake": "Learners write 'unregulation'. The noun is 'deregulation' (the act of removing rules); 'unregulated' is the adjective for something that has no rules: 'an unregulated market'.",
+    "tags": [
+      "business",
+      "economy",
+      "law"
+    ],
+    "family": [
+      "regulate (verb)",
+      "regulation (noun)",
+      "regulatory (adjective)",
+      "deregulate (verb)",
+      "deregulation (noun)",
+      "unregulated (adjective)"
+    ],
+    "synonyms": [
+      "liberalization",
+      "removal of controls"
+    ],
+    "opposites": [
+      "regulation",
+      "reregulation"
+    ]
+  },
+  {
+    "id": "v-t-1-037",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "stagnation",
+    "pos": "noun",
+    "meaning": "A situation in which something, such as an economy or wages, stops growing or developing for a long time.",
+    "ipa": "/stæɡˈneɪʃən/",
+    "collocations": [
+      "economic stagnation",
+      "wage stagnation",
+      "a period of stagnation",
+      "secular stagnation",
+      "years of stagnation"
+    ],
+    "examples": [
+      "Decades of wage stagnation have left many middle-class families feeling poorer than their parents.",
+      "Japan's long period of economic stagnation is often studied as a warning for other aging societies."
+    ],
+    "cloze": "After two decades of ____, the town's economy finally began to grow when a tech campus opened nearby.",
+    "clozeAnswer": "stagnation",
+    "register": "academic",
+    "commonMistake": "Learners use 'stagnation' for a sudden fall. Stagnation means no movement or growth, not a drop. A sharp fall is a 'collapse' or 'slump'.",
+    "tags": [
+      "business",
+      "economy"
+    ],
+    "family": [
+      "stagnate (verb)",
+      "stagnation (noun)",
+      "stagnant (adjective)"
+    ],
+    "synonyms": [
+      "standstill",
+      "inactivity",
+      "flatlining"
+    ],
+    "opposites": [
+      "growth",
+      "expansion",
+      "dynamism"
+    ]
+  },
+  {
+    "id": "v-t-1-038",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "liquidity",
+    "pos": "noun",
+    "meaning": "The amount of cash a business or bank has available, or how easily its assets can be turned into cash.",
+    "ipa": "/lɪˈkwɪdəti/",
+    "collocations": [
+      "a liquidity crisis",
+      "a lack of liquidity",
+      "inject liquidity",
+      "liquidity problems",
+      "maintain liquidity"
+    ],
+    "examples": [
+      "The firm was profitable on paper but collapsed because of a sudden liquidity crisis.",
+      "During the panic, central banks injected liquidity into the financial system to keep banks lending."
+    ],
+    "cloze": "Late payments from two large clients created serious ____ problems for the small agency.",
+    "clozeAnswer": "liquidity",
+    "register": "formal",
+    "commonMistake": "Learners treat 'liquidity' and 'profitability' as the same. A company can be profitable but still fail because it lacks liquidity, meaning it has no cash to pay its bills right now.",
+    "tags": [
+      "business",
+      "finance",
+      "money"
+    ],
+    "family": [
+      "liquid (adjective)",
+      "liquidity (noun)",
+      "liquidate (verb)",
+      "liquidation (noun)"
+    ],
+    "synonyms": [
+      "cash flow",
+      "available cash",
+      "cash reserves"
+    ],
+    "opposites": [
+      "illiquidity"
+    ]
+  },
+  {
+    "id": "v-t-1-039",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "solvency",
+    "pos": "noun",
+    "meaning": "The state of having enough money and assets to pay all your debts.",
+    "ipa": "/ˈsɑlvənsi/",
+    "collocations": [
+      "financial solvency",
+      "threaten the solvency of",
+      "maintain solvency",
+      "concerns about solvency",
+      "the long-term solvency of"
+    ],
+    "examples": [
+      "An aging population raises serious questions about the long-term solvency of the pension system.",
+      "Auditors expressed concerns about the retailer's solvency after three years of heavy losses."
+    ],
+    "cloze": "Rising claims from extreme weather are threatening the ____ of several smaller insurers.",
+    "clozeAnswer": "solvency",
+    "register": "formal",
+    "commonMistake": "Learners use 'solvency' to mean solving a problem: 'the solvency of the issue'. It is about debts and money. For problems, use 'solution' or 'resolution'.",
+    "tags": [
+      "business",
+      "finance"
+    ],
+    "family": [
+      "solvent (adjective)",
+      "solvency (noun)",
+      "insolvent (adjective)",
+      "insolvency (noun)"
+    ],
+    "synonyms": [
+      "financial health",
+      "creditworthiness"
+    ],
+    "opposites": [
+      "insolvency",
+      "bankruptcy"
+    ]
+  },
+  {
+    "id": "v-t-1-040",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "protectionism",
+    "pos": "noun",
+    "meaning": "A government policy of protecting home industries from foreign competition, for example with taxes on imports.",
+    "ipa": "/prəˈtɛkʃəˌnɪzəm/",
+    "collocations": [
+      "a rise in protectionism",
+      "economic protectionism",
+      "a return to protectionism",
+      "resist protectionism",
+      "trade protectionism"
+    ],
+    "examples": [
+      "A return to protectionism could raise prices for consumers and slow global growth.",
+      "Supporters of protectionism argue that tariffs save local jobs, while critics say they make industries less competitive."
+    ],
+    "cloze": "Rising ____ has made it harder for small exporters to sell their goods abroad.",
+    "clozeAnswer": "protectionism",
+    "register": "academic",
+    "commonMistake": "Learners use 'protectionism' for protecting people or nature: 'environmental protectionism'. It is a trade policy. For nature, say 'environmental protection' or 'conservation'.",
+    "tags": [
+      "business",
+      "economy",
+      "politics"
+    ],
+    "family": [
+      "protect (verb)",
+      "protection (noun)",
+      "protectionist (adjective)",
+      "protectionist (noun)",
+      "protectionism (noun)"
+    ],
+    "synonyms": [
+      "trade barriers",
+      "economic nationalism"
+    ],
+    "opposites": [
+      "free trade",
+      "trade liberalization"
+    ]
+  },
+  {
+    "id": "v-t-1-041",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "economic growth",
+    "pos": "adjective + noun",
+    "meaning": "An increase in the amount of goods and services a country produces, usually measured by GDP.",
+    "ipa": "/ˌɛkəˈnɑmɪk ˈɡroʊθ/",
+    "collocations": [
+      "sustained economic growth",
+      "drive economic growth",
+      "slow economic growth",
+      "a rate of economic growth",
+      "economic growth at the expense of"
+    ],
+    "examples": [
+      "Rapid economic growth in China lifted hundreds of millions of people out of poverty.",
+      "Some argue that economic growth at the expense of the environment is not real progress."
+    ],
+    "cloze": "Investment in education and infrastructure is widely seen as the key to long-term ____.",
+    "clozeAnswer": "economic growth",
+    "register": "academic",
+    "commonMistake": "Learners write 'economical growth'. 'Economic' relates to the economy; 'economical' means saving money ('an economical car'). Always 'economic growth'.",
+    "tags": [
+      "business",
+      "economy"
+    ],
+    "synonyms": [
+      "economic expansion",
+      "GDP growth"
+    ],
+    "opposites": [
+      "economic decline",
+      "contraction",
+      "recession"
+    ]
+  },
+  {
+    "id": "v-t-1-042",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "venture capital",
+    "pos": "noun + noun",
+    "meaning": "Money that investors put into new, risky companies in exchange for part ownership, hoping for a large return later.",
+    "ipa": "/ˈvɛntʃɚ ˈkæpɪtəl/",
+    "collocations": [
+      "raise venture capital",
+      "venture capital firms",
+      "venture capital funding",
+      "backed by venture capital",
+      "a venture capital investor"
+    ],
+    "examples": [
+      "The company raised $20 million in venture capital before it had made a single sale.",
+      "Critics say venture capital pushes startups to grow too fast instead of building sustainable businesses."
+    ],
+    "cloze": "Most of our clients are early-stage companies funded by ____, so their budgets can change quickly.",
+    "clozeAnswer": "venture capital",
+    "register": "business",
+    "commonMistake": "Learners say 'a venture capital' for an investor. 'Venture capital' is the money (uncountable). The person is a 'venture capitalist' and the company is a 'venture capital firm'.",
+    "tags": [
+      "business",
+      "finance",
+      "technology"
+    ],
+    "synonyms": [
+      "VC funding",
+      "risk capital",
+      "startup funding"
+    ]
+  },
+  {
+    "id": "v-t-1-043",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "market share",
+    "pos": "noun + noun",
+    "meaning": "The part of all sales in a market that one company or product has, usually given as a percentage.",
+    "ipa": "/ˈmɑrkɪt ˌʃɛr/",
+    "collocations": [
+      "gain market share",
+      "lose market share",
+      "a 30 percent market share",
+      "increase market share",
+      "market share in"
+    ],
+    "examples": [
+      "The company lost market share to cheaper rivals after it raised its prices.",
+      "Electric vehicles still have a small market share, but it is growing every year."
+    ],
+    "cloze": "Our client's goal for the redesign is to win ____ from the two big competitors in the region.",
+    "clozeAnswer": "market share",
+    "register": "business",
+    "commonMistake": "Learners say 'market shares' when they mean one company's portion. In this meaning it is usually singular and uncountable: 'gain market share'. 'Shares' alone means parts of ownership in a company.",
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "synonyms": [
+      "share of the market",
+      "market position"
+    ]
+  },
+  {
+    "id": "v-t-1-044",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "supply chain",
+    "pos": "noun + noun",
+    "meaning": "The full series of companies and steps involved in making a product and getting it to the customer.",
+    "ipa": "/səˈplaɪ ˌtʃeɪn/",
+    "collocations": [
+      "supply chain disruptions",
+      "a global supply chain",
+      "supply chain issues",
+      "along the supply chain",
+      "a resilient supply chain"
+    ],
+    "examples": [
+      "The pandemic exposed how fragile global supply chains had become.",
+      "Many brands now audit their supply chain to make sure no factory uses child labor."
+    ],
+    "cloze": "Delays at a single port can cause problems all along the ____.",
+    "clozeAnswer": "supply chain",
+    "register": "neutral",
+    "commonMistake": "Learners say 'supplying chain' or 'supply line'. The fixed term is 'supply chain', and problems in it are 'supply chain disruptions' or 'supply chain issues', not 'supply chain mistakes'.",
+    "tags": [
+      "business",
+      "economy",
+      "trade"
+    ],
+    "synonyms": [
+      "logistics network",
+      "value chain"
+    ]
+  },
+  {
+    "id": "v-t-1-045",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "interest rates",
+    "pos": "noun + noun",
+    "meaning": "The percentage that a bank charges for lending money or pays on savings, often set or guided by the central bank.",
+    "ipa": "/ˈɪntrəst ˌreɪts/",
+    "collocations": [
+      "raise interest rates",
+      "cut interest rates",
+      "low interest rates",
+      "interest rates rise",
+      "hold interest rates steady"
+    ],
+    "examples": [
+      "When interest rates rise, mortgages become more expensive and house prices often fall.",
+      "Years of low interest rates encouraged companies to borrow heavily."
+    ],
+    "cloze": "The central bank decided to cut ____ to encourage spending during the slowdown.",
+    "clozeAnswer": "interest rates",
+    "register": "neutral",
+    "commonMistake": "Learners say 'interest rates go higher and lower' or 'make interest rates bigger'. Use 'rise/fall', 'go up/down', or 'raise/cut/lower interest rates'.",
+    "tags": [
+      "business",
+      "economy",
+      "finance"
+    ],
+    "synonyms": [
+      "borrowing costs",
+      "the cost of borrowing"
+    ]
+  },
+  {
+    "id": "v-t-1-046",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "trade deficit",
+    "pos": "noun + noun",
+    "meaning": "The amount by which the value of a country's imports is larger than the value of its exports.",
+    "ipa": "/ˈtreɪd ˌdɛfəsɪt/",
+    "collocations": [
+      "a widening trade deficit",
+      "run a trade deficit",
+      "the trade deficit with",
+      "reduce the trade deficit",
+      "a record trade deficit"
+    ],
+    "examples": [
+      "The country has run a trade deficit for decades because it imports most of its manufactured goods.",
+      "Politicians often blame the trade deficit for job losses, although economists disagree about the link."
+    ],
+    "cloze": "A weaker currency can help reduce a ____ by making exports cheaper abroad.",
+    "clozeAnswer": "trade deficit",
+    "register": "academic",
+    "commonMistake": "Learners confuse 'trade deficit' with 'budget deficit'. A trade deficit is about imports and exports; a budget deficit is when a government spends more than it collects in taxes.",
+    "tags": [
+      "business",
+      "economy",
+      "trade"
+    ],
+    "synonyms": [
+      "trade gap",
+      "trade imbalance"
+    ],
+    "opposites": [
+      "trade surplus"
+    ]
+  },
+  {
+    "id": "v-t-1-047",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "economies of scale",
+    "pos": "noun phrase",
+    "meaning": "The cost savings a business gets when it produces more, because the cost of each unit falls as output grows.",
+    "ipa": "/ɪˈkɑnəmiz əv ˈskeɪl/",
+    "collocations": [
+      "benefit from economies of scale",
+      "achieve economies of scale",
+      "take advantage of economies of scale",
+      "economies of scale in production",
+      "lack the economies of scale"
+    ],
+    "examples": [
+      "Large supermarkets can offer lower prices because they benefit from economies of scale.",
+      "Small local farms often struggle to compete because they lack the economies of scale of industrial producers."
+    ],
+    "cloze": "By merging, the two cloud providers hope to achieve ____ and cut their prices.",
+    "clozeAnswer": "economies of scale",
+    "register": "academic",
+    "commonMistake": "Learners write 'economy of scale' in the singular or 'economics of scale'. The fixed term is plural: 'economies of scale'.",
+    "tags": [
+      "business",
+      "economy"
+    ],
+    "synonyms": [
+      "scale advantages",
+      "cost advantages of size"
+    ],
+    "opposites": [
+      "diseconomies of scale"
+    ]
+  },
+  {
+    "id": "v-t-1-048",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "profit margin",
+    "pos": "noun + noun",
+    "meaning": "The part of the money from a sale that a business keeps as profit after paying its costs, usually shown as a percentage.",
+    "ipa": "/ˈprɑfɪt ˌmɑrdʒɪn/",
+    "collocations": [
+      "a healthy profit margin",
+      "thin profit margins",
+      "squeeze profit margins",
+      "improve profit margins",
+      "a profit margin of 20 percent"
+    ],
+    "examples": [
+      "Grocery stores operate on thin profit margins, so a small rise in costs can wipe out their profit.",
+      "Rising software license fees have squeezed our profit margins on fixed-price projects."
+    ],
+    "cloze": "We raised our rates by ten percent to protect our ____ after salaries went up.",
+    "clozeAnswer": "profit margin",
+    "register": "business",
+    "commonMistake": "Learners say 'big profit margin' or 'the margin of profit is high'. Say 'a high', 'healthy' or 'wide profit margin', and 'thin' or 'narrow' for a small one. Margins are 'squeezed', not 'decreased by pressure'.",
+    "tags": [
+      "business",
+      "money",
+      "client work"
+    ],
+    "synonyms": [
+      "margin",
+      "markup",
+      "profitability"
+    ],
+    "opposites": [
+      "loss"
+    ]
+  },
+  {
+    "id": "v-t-1-049",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "corporate social responsibility",
+    "pos": "adjective + adjective + noun",
+    "meaning": "A company's efforts to act in ways that help society and the environment, not only to make profit.",
+    "ipa": "/ˈkɔrpərət ˈsoʊʃəl rɪˌspɑnsəˈbɪləti/",
+    "collocations": [
+      "a commitment to corporate social responsibility",
+      "corporate social responsibility programs",
+      "a corporate social responsibility report",
+      "take corporate social responsibility seriously",
+      "corporate social responsibility initiatives"
+    ],
+    "examples": [
+      "Critics say some corporate social responsibility programs are little more than public relations.",
+      "The firm's corporate social responsibility report highlights its work with local schools and its carbon targets."
+    ],
+    "cloze": "Many young job seekers now check a company's record on ____ before accepting an offer.",
+    "clozeAnswer": "corporate social responsibility",
+    "register": "business",
+    "commonMistake": "Learners write 'corporation social responsibility'. The adjective is 'corporate'. In business writing it is often shortened to 'CSR' after the first full mention.",
+    "tags": [
+      "business",
+      "ethics",
+      "society"
+    ],
+    "synonyms": [
+      "CSR",
+      "corporate citizenship",
+      "responsible business"
+    ]
+  },
+  {
+    "id": "v-t-1-050",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "quantitative easing",
+    "pos": "adjective + noun",
+    "meaning": "A policy in which a central bank creates new money to buy bonds and other assets, so that more money flows into the economy.",
+    "ipa": "/ˈkwɑntəˌteɪtɪv ˈizɪŋ/",
+    "collocations": [
+      "a program of quantitative easing",
+      "launch quantitative easing",
+      "end quantitative easing",
+      "rounds of quantitative easing",
+      "the effects of quantitative easing"
+    ],
+    "examples": [
+      "After the financial crisis, several central banks launched quantitative easing to support lending.",
+      "Critics argue that quantitative easing pushed up home and stock prices, mainly helping the wealthy."
+    ],
+    "cloze": "When interest rates were already near zero, the central bank turned to ____ to stimulate the economy.",
+    "clozeAnswer": "quantitative easing",
+    "register": "academic",
+    "commonMistake": "Learners say 'quantity easing' or think it means printing banknotes. The term is 'quantitative easing' (often 'QE'), and the new money is created electronically to buy assets.",
+    "tags": [
+      "business",
+      "economy",
+      "finance"
+    ],
+    "synonyms": [
+      "QE",
+      "monetary stimulus",
+      "asset purchases"
+    ],
+    "opposites": [
+      "quantitative tightening"
+    ]
+  },
+  {
+    "id": "v-t-1-051",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "automation",
+    "pos": "noun",
+    "meaning": "The use of machines, computers or software to do work that people used to do by hand.",
+    "ipa": "/ˌɔtəˈmeɪʃən/",
+    "collocations": [
+      "increased automation",
+      "the impact of automation",
+      "jobs at risk from automation",
+      "workplace automation",
+      "automation of routine tasks"
+    ],
+    "examples": [
+      "Automation has already replaced many jobs in factories and warehouses.",
+      "The automation of routine tasks lets our team spend more time on creative client work."
+    ],
+    "cloze": "Economists disagree about whether ____ will create more jobs than it destroys.",
+    "clozeAnswer": "automation",
+    "register": "neutral",
+    "commonMistake": "Learners write 'automatization'. In American English the normal word is 'automation'; the verb is 'automate' ('We automated the invoicing'), not 'automatize'.",
+    "tags": [
+      "technology",
+      "work",
+      "economy"
+    ],
+    "family": [
+      "automate (verb)",
+      "automation (noun)",
+      "automated (adjective)",
+      "automatic (adjective)",
+      "automatically (adverb)"
+    ],
+    "synonyms": [
+      "mechanization",
+      "computerization"
+    ],
+    "opposites": [
+      "manual work",
+      "manual labor"
+    ]
+  },
+  {
+    "id": "v-t-1-052",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "connectivity",
+    "pos": "noun",
+    "meaning": "The ability of devices or people to connect to the internet or to each other, and how good that connection is.",
+    "ipa": "/ˌkɑnɛkˈtɪvəti/",
+    "collocations": [
+      "internet connectivity",
+      "poor connectivity",
+      "improve connectivity",
+      "high-speed connectivity",
+      "rural connectivity"
+    ],
+    "examples": [
+      "Poor connectivity in rural areas makes remote learning almost impossible for many students.",
+      "The new satellite network promises high-speed connectivity even in remote mountain villages."
+    ],
+    "cloze": "We moved the client call to audio only because ____ at the hotel was so unreliable.",
+    "clozeAnswer": "connectivity",
+    "register": "neutral",
+    "commonMistake": "Learners use 'connectivity' for a single link: 'I lost the connectivity'. In everyday speech say 'I lost my connection'. 'Connectivity' is the general level of access.",
+    "tags": [
+      "technology",
+      "internet",
+      "society"
+    ],
+    "family": [
+      "connect (verb)",
+      "connection (noun)",
+      "connected (adjective)",
+      "connectivity (noun)",
+      "disconnect (verb)"
+    ],
+    "synonyms": [
+      "internet access",
+      "network coverage"
+    ]
+  },
+  {
+    "id": "v-t-1-053",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "hacker",
+    "pos": "noun",
+    "meaning": "A person who secretly gets into other people's computer systems, often to steal data or cause damage.",
+    "ipa": "/ˈhækɚ/",
+    "collocations": [
+      "hackers gained access to",
+      "a state-sponsored hacker",
+      "targeted by hackers",
+      "protect against hackers",
+      "an ethical hacker"
+    ],
+    "examples": [
+      "Hackers gained access to the hospital's records and demanded a ransom to unlock them.",
+      "Some banks hire ethical hackers to find weaknesses in their systems before criminals do."
+    ],
+    "cloze": "The site was attacked by a ____ who stole thousands of customer passwords.",
+    "clozeAnswer": "hacker",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the hackers hacked into the data'. You hack into a system, network or account, not into data: 'They hacked into the server and stole the data'.",
+    "tags": [
+      "technology",
+      "internet",
+      "crime"
+    ],
+    "family": [
+      "hack (verb)",
+      "hack (noun)",
+      "hacker (noun)",
+      "hacking (noun)"
+    ],
+    "synonyms": [
+      "cybercriminal",
+      "intruder",
+      "attacker"
+    ]
+  },
+  {
+    "id": "v-t-1-054",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "algorithm",
+    "pos": "noun",
+    "meaning": "A set of steps or rules that a computer follows to solve a problem or make a decision, such as what to show a user next.",
+    "ipa": "/ˈælɡəˌrɪðəm/",
+    "collocations": [
+      "a recommendation algorithm",
+      "the algorithm decides",
+      "social media algorithms",
+      "train an algorithm",
+      "a search algorithm"
+    ],
+    "examples": [
+      "Social media algorithms tend to show users content that makes them angry, because it keeps them scrolling.",
+      "The bank's lending algorithm was criticized for rejecting more applicants from poorer neighborhoods."
+    ],
+    "cloze": "Small businesses complain that every change to the search engine's ____ can wipe out their traffic overnight.",
+    "clozeAnswer": "algorithm",
+    "register": "neutral",
+    "commonMistake": "Learners spell it 'algorythm' or 'algorhythm'. The correct spelling is 'algorithm'. The adjective is 'algorithmic' ('algorithmic decisions').",
+    "tags": [
+      "technology",
+      "internet",
+      "media"
+    ],
+    "family": [
+      "algorithm (noun)",
+      "algorithmic (adjective)",
+      "algorithmically (adverb)"
+    ],
+    "synonyms": [
+      "procedure",
+      "formula",
+      "set of rules"
+    ]
+  },
+  {
+    "id": "v-t-1-055",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "cybersecurity",
+    "pos": "noun",
+    "meaning": "The protection of computer systems, networks and data from attacks, theft and damage.",
+    "ipa": "/ˌsaɪbɚsɪˈkjʊrəti/",
+    "collocations": [
+      "invest in cybersecurity",
+      "cybersecurity threats",
+      "a cybersecurity breach",
+      "strengthen cybersecurity",
+      "cybersecurity experts"
+    ],
+    "examples": [
+      "Many small companies spend almost nothing on cybersecurity until they are attacked.",
+      "Cybersecurity experts warn that hospitals and schools are now common targets for ransomware."
+    ],
+    "cloze": "The client asked us to explain our ____ measures before they would share any customer data.",
+    "clozeAnswer": "cybersecurity",
+    "register": "neutral",
+    "commonMistake": "Learners write 'cyber security' as two words in American texts. American English usually writes it as one word, 'cybersecurity'. It is uncountable: no 'a cybersecurity'.",
+    "tags": [
+      "technology",
+      "internet",
+      "crime"
+    ],
+    "family": [
+      "secure (adjective)",
+      "secure (verb)",
+      "security (noun)",
+      "cybersecurity (noun)",
+      "cyberattack (noun)"
+    ],
+    "synonyms": [
+      "information security",
+      "IT security",
+      "online security"
+    ]
+  },
+  {
+    "id": "v-t-1-056",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "encryption",
+    "pos": "noun",
+    "meaning": "The process of changing information into a secret code so that only people with the right key can read it.",
+    "ipa": "/ɪnˈkrɪpʃən/",
+    "collocations": [
+      "end-to-end encryption",
+      "strong encryption",
+      "data encryption",
+      "break the encryption",
+      "encryption keys"
+    ],
+    "examples": [
+      "End-to-end encryption means that not even the messaging company can read your messages.",
+      "Governments argue that strong encryption makes it harder for police to investigate serious crimes."
+    ],
+    "cloze": "All files are protected by ____, so a stolen laptop does not mean stolen client data.",
+    "clozeAnswer": "encryption",
+    "register": "neutral",
+    "commonMistake": "Learners write 'encription' or 'encryptation'. The correct form is 'encryption'; the verb is 'encrypt' and the opposite is 'decrypt'.",
+    "tags": [
+      "technology",
+      "internet",
+      "privacy"
+    ],
+    "family": [
+      "encrypt (verb)",
+      "encryption (noun)",
+      "encrypted (adjective)",
+      "decrypt (verb)",
+      "decryption (noun)"
+    ],
+    "synonyms": [
+      "encoding",
+      "ciphering"
+    ],
+    "opposites": [
+      "decryption"
+    ]
+  },
+  {
+    "id": "v-t-1-057",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "surveillance",
+    "pos": "noun",
+    "meaning": "The careful watching of people or places, often by governments, police or companies, sometimes without people knowing.",
+    "ipa": "/sɚˈveɪləns/",
+    "collocations": [
+      "mass surveillance",
+      "under surveillance",
+      "surveillance cameras",
+      "government surveillance",
+      "workplace surveillance"
+    ],
+    "examples": [
+      "Civil liberties groups warn that facial recognition could lead to mass surveillance of ordinary citizens.",
+      "Some remote workers object to software that tracks every click as a form of workplace surveillance."
+    ],
+    "cloze": "The suspect had been under ____ for months before the police finally arrested him.",
+    "clozeAnswer": "surveillance",
+    "register": "formal",
+    "commonMistake": "Learners spell it 'surveilance' or 'survaillance'. The correct spelling has double l and 'ance': 'surveillance'. It is uncountable: 'a lot of surveillance', not 'many surveillances'.",
+    "tags": [
+      "technology",
+      "privacy",
+      "society"
+    ],
+    "family": [
+      "surveil (verb)",
+      "surveillance (noun)"
+    ],
+    "synonyms": [
+      "monitoring",
+      "observation",
+      "tracking"
+    ]
+  },
+  {
+    "id": "v-t-1-058",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "digitization",
+    "pos": "noun",
+    "meaning": "The process of changing information, documents or services into a digital form that computers can use.",
+    "ipa": "/ˌdɪdʒɪtəˈzeɪʃən/",
+    "collocations": [
+      "the digitization of records",
+      "rapid digitization",
+      "digitization of public services",
+      "a digitization project",
+      "accelerate digitization"
+    ],
+    "examples": [
+      "The digitization of medical records has made it easier for doctors to share information.",
+      "The pandemic accelerated the digitization of banking, shopping and education."
+    ],
+    "cloze": "The library received a grant for the ____ of its rare manuscripts.",
+    "clozeAnswer": "digitization",
+    "register": "academic",
+    "commonMistake": "Learners use 'digitalization' and 'digitization' as if they always mean the same. 'Digitization' usually means converting things into digital form; 'digitalization' often means changing a whole business process around digital tools.",
+    "tags": [
+      "technology",
+      "business",
+      "society"
+    ],
+    "family": [
+      "digit (noun)",
+      "digital (adjective)",
+      "digitize (verb)",
+      "digitization (noun)",
+      "digitally (adverb)"
+    ],
+    "synonyms": [
+      "computerization",
+      "digital conversion"
+    ]
+  },
+  {
+    "id": "v-t-1-059",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "disruption",
+    "pos": "noun",
+    "meaning": "A situation in which something is stopped or changed suddenly; in business, a new technology that changes a whole industry.",
+    "ipa": "/dɪsˈrʌpʃən/",
+    "collocations": [
+      "minimal disruption",
+      "cause disruption",
+      "technological disruption",
+      "disruption to services",
+      "digital disruption"
+    ],
+    "examples": [
+      "Streaming services caused huge disruption in the music and film industries.",
+      "We will deploy the update overnight to keep disruption to your customers to a minimum."
+    ],
+    "cloze": "The migration to the new server should cause minimal ____ to your online store.",
+    "clozeAnswer": "disruption",
+    "register": "neutral",
+    "commonMistake": "Learners write 'disruption of the service' for every case. Use 'disruption to' for something affected ('disruption to flights') and 'cause disruption', not 'make disruption'.",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "family": [
+      "disrupt (verb)",
+      "disruption (noun)",
+      "disruptive (adjective)",
+      "disruptor (noun)"
+    ],
+    "synonyms": [
+      "interruption",
+      "upheaval",
+      "disturbance"
+    ],
+    "opposites": [
+      "continuity",
+      "stability"
+    ]
+  },
+  {
+    "id": "v-t-1-060",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "anonymity",
+    "pos": "noun",
+    "meaning": "The situation of not being known by name, so that others cannot identify you.",
+    "ipa": "/ˌænəˈnɪməti/",
+    "collocations": [
+      "online anonymity",
+      "on condition of anonymity",
+      "protect the anonymity of",
+      "the anonymity of the internet",
+      "hide behind anonymity"
+    ],
+    "examples": [
+      "The anonymity of the internet makes some people say things they would never say face to face.",
+      "The official spoke to reporters on condition of anonymity because she was not allowed to comment."
+    ],
+    "cloze": "Many online trolls hide behind ____ to attack people they disagree with.",
+    "clozeAnswer": "anonymity",
+    "register": "formal",
+    "commonMistake": "Learners write 'anonymousness' or 'anonymacy'. The noun is 'anonymity' (stress on 'NYM'); the adjective is 'anonymous'.",
+    "tags": [
+      "technology",
+      "internet",
+      "privacy"
+    ],
+    "family": [
+      "anonymous (adjective)",
+      "anonymously (adverb)",
+      "anonymity (noun)",
+      "anonymize (verb)"
+    ],
+    "synonyms": [
+      "namelessness",
+      "secrecy"
+    ],
+    "opposites": [
+      "identifiability",
+      "transparency"
+    ]
+  },
+  {
+    "id": "v-t-1-061",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "biometrics",
+    "pos": "noun",
+    "meaning": "The use of unique body features, such as fingerprints, faces or voices, to check who a person is.",
+    "ipa": "/ˌbaɪoʊˈmɛtrɪks/",
+    "collocations": [
+      "the use of biometrics",
+      "biometric data",
+      "biometric authentication",
+      "rely on biometrics",
+      "collect biometrics"
+    ],
+    "examples": [
+      "Many airports now use biometrics instead of paper boarding passes.",
+      "Privacy groups worry that biometric data, unlike a password, cannot be changed if it is stolen."
+    ],
+    "cloze": "The bank replaced passwords with ____ such as face and fingerprint scans.",
+    "clozeAnswer": "biometrics",
+    "register": "formal",
+    "commonMistake": "Learners use 'biometrics' as a plural countable noun: 'many biometrics'. It is usually treated as an uncountable field ('biometrics is...'); before a noun use the adjective 'biometric data'.",
+    "tags": [
+      "technology",
+      "privacy",
+      "security"
+    ],
+    "family": [
+      "biometric (adjective)",
+      "biometrics (noun)",
+      "biometrically (adverb)"
+    ],
+    "synonyms": [
+      "biometric identification",
+      "biometric authentication"
+    ]
+  },
+  {
+    "id": "v-t-1-062",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "obsolescence",
+    "pos": "noun",
+    "meaning": "The state of becoming old-fashioned and no longer useful, often because something newer has replaced it.",
+    "ipa": "/ˌɑbsəˈlɛsəns/",
+    "collocations": [
+      "planned obsolescence",
+      "built-in obsolescence",
+      "technological obsolescence",
+      "rapid obsolescence",
+      "fall into obsolescence"
+    ],
+    "examples": [
+      "Critics accuse phone makers of planned obsolescence, designing devices that slow down after a few years.",
+      "Rapid obsolescence means that a laptop bought today may not run the latest software in five years."
+    ],
+    "cloze": "Right-to-repair laws aim to fight planned ____ by making spare parts available to consumers.",
+    "clozeAnswer": "obsolescence",
+    "register": "academic",
+    "commonMistake": "Learners write 'obsoletion' or 'obsoleteness'. The noun is 'obsolescence'; the adjective is 'obsolete' ('an obsolete system').",
+    "tags": [
+      "technology",
+      "environment",
+      "business"
+    ],
+    "family": [
+      "obsolete (adjective)",
+      "obsolescent (adjective)",
+      "obsolescence (noun)"
+    ],
+    "synonyms": [
+      "outdatedness",
+      "becoming outdated"
+    ],
+    "opposites": [
+      "durability",
+      "longevity"
+    ]
+  },
+  {
+    "id": "v-t-1-063",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "interoperability",
+    "pos": "noun",
+    "meaning": "The ability of different computer systems, devices or programs to work together and share data.",
+    "ipa": "/ˌɪntɚˌɑpərəˈbɪləti/",
+    "collocations": [
+      "interoperability between systems",
+      "ensure interoperability",
+      "lack of interoperability",
+      "interoperability standards",
+      "improve interoperability"
+    ],
+    "examples": [
+      "A lack of interoperability between hospital systems means patient records often have to be faxed.",
+      "The new law requires large messaging apps to improve interoperability with smaller rivals."
+    ],
+    "cloze": "Before choosing a platform, check its ____ with the tools your team already uses.",
+    "clozeAnswer": "interoperability",
+    "register": "formal",
+    "commonMistake": "Learners use 'compatibility' and 'interoperability' as if they were always equal. 'Compatibility' means things can work together; 'interoperability' stresses that different systems actively exchange and use each other's data.",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "family": [
+      "operate (verb)",
+      "interoperable (adjective)",
+      "interoperability (noun)"
+    ],
+    "synonyms": [
+      "compatibility",
+      "integration"
+    ],
+    "opposites": [
+      "incompatibility",
+      "lock-in"
+    ]
+  },
+  {
+    "id": "v-t-1-064",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "Luddite",
+    "pos": "noun",
+    "meaning": "A person who dislikes or refuses to use new technology; often used as a mild insult or as a joke about yourself.",
+    "ipa": "/ˈlʌˌdaɪt/",
+    "collocations": [
+      "a bit of a Luddite",
+      "dismissed as a Luddite",
+      "Luddite attitudes",
+      "a self-confessed Luddite",
+      "modern-day Luddites"
+    ],
+    "examples": [
+      "My uncle is a self-confessed Luddite who still refuses to use online banking.",
+      "Workers who question AI tools are often unfairly dismissed as Luddites."
+    ],
+    "cloze": "I'm a bit of a ____ when it comes to smart home devices; I don't trust them.",
+    "clozeAnswer": "Luddite",
+    "register": "informal",
+    "commonMistake": "Learners write it with a small letter or think it means someone who cannot use technology. It has a capital L and means someone who chooses to resist new technology.",
+    "tags": [
+      "technology",
+      "society",
+      "history"
+    ],
+    "family": [
+      "Luddite (noun)",
+      "Luddite (adjective)",
+      "Luddism (noun)"
+    ],
+    "synonyms": [
+      "technophobe",
+      "traditionalist"
+    ],
+    "opposites": [
+      "early adopter",
+      "technophile"
+    ]
+  },
+  {
+    "id": "v-t-1-065",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "proliferation",
+    "pos": "noun",
+    "meaning": "A rapid increase in the number or amount of something, often one that is hard to control.",
+    "ipa": "/prəˌlɪfəˈreɪʃən/",
+    "collocations": [
+      "the proliferation of smartphones",
+      "nuclear proliferation",
+      "a rapid proliferation",
+      "the proliferation of fake accounts",
+      "lead to a proliferation of"
+    ],
+    "examples": [
+      "The proliferation of smartphones has changed how teenagers socialize and sleep.",
+      "Cheap AI tools have led to a proliferation of fake reviews on shopping sites."
+    ],
+    "cloze": "The ____ of streaming services means many households now pay for five or six subscriptions.",
+    "clozeAnswer": "proliferation",
+    "register": "academic",
+    "commonMistake": "Learners use 'proliferation' for any small increase. It suggests fast, widespread and often unwanted growth. It is followed by 'of': 'the proliferation of apps', not 'the apps' proliferation'.",
+    "tags": [
+      "technology",
+      "society"
+    ],
+    "family": [
+      "proliferate (verb)",
+      "proliferation (noun)"
+    ],
+    "synonyms": [
+      "spread",
+      "rapid increase",
+      "explosion",
+      "mushrooming"
+    ],
+    "opposites": [
+      "decline",
+      "reduction"
+    ]
+  },
+  {
+    "id": "v-t-1-066",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "cloud computing",
+    "pos": "noun + noun",
+    "meaning": "The use of remote servers on the internet to store data and run programs, instead of a local computer.",
+    "ipa": "/ˈklaʊd kəmˌpjutɪŋ/",
+    "collocations": [
+      "the rise of cloud computing",
+      "cloud computing services",
+      "move to cloud computing",
+      "cloud computing costs",
+      "adopt cloud computing"
+    ],
+    "examples": [
+      "Cloud computing allows a small startup to use the same infrastructure as a global corporation.",
+      "Rising cloud computing costs have forced some companies to move data back to their own servers."
+    ],
+    "cloze": "Thanks to ____, our team can work on the same files from three different countries.",
+    "clozeAnswer": "cloud computing",
+    "register": "neutral",
+    "commonMistake": "Learners say 'the cloud computing'. In general statements it takes no article: 'Cloud computing has changed IT'. But 'store files in the cloud' does use 'the'.",
+    "tags": [
+      "technology",
+      "internet",
+      "business"
+    ],
+    "synonyms": [
+      "the cloud",
+      "cloud services"
+    ],
+    "opposites": [
+      "on-premises computing",
+      "local storage"
+    ]
+  },
+  {
+    "id": "v-t-1-067",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "machine learning",
+    "pos": "noun + noun",
+    "meaning": "A type of artificial intelligence in which computers learn patterns from large amounts of data instead of following fixed instructions.",
+    "ipa": "/məˈʃin ˌlɝnɪŋ/",
+    "collocations": [
+      "machine learning models",
+      "use machine learning to",
+      "advances in machine learning",
+      "machine learning algorithms",
+      "train a machine learning model"
+    ],
+    "examples": [
+      "Banks use machine learning to spot unusual transactions that may be fraud.",
+      "Advances in machine learning have made translation apps far more accurate than they were ten years ago."
+    ],
+    "cloze": "The app uses ____ to suggest products based on what similar customers bought.",
+    "clozeAnswer": "machine learning",
+    "register": "neutral",
+    "commonMistake": "Learners say 'a machine learning' or 'machines learning'. It is an uncountable field: 'machine learning is'. For one system, say 'a machine learning model'.",
+    "tags": [
+      "technology",
+      "science"
+    ],
+    "synonyms": [
+      "ML",
+      "statistical learning"
+    ]
+  },
+  {
+    "id": "v-t-1-068",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "identity theft",
+    "pos": "noun + noun",
+    "meaning": "A crime in which someone steals your personal details and uses them to pretend to be you, usually to get money.",
+    "ipa": "/aɪˈdɛntəti ˌθɛft/",
+    "collocations": [
+      "a victim of identity theft",
+      "protect yourself from identity theft",
+      "the risk of identity theft",
+      "a rise in identity theft",
+      "report identity theft"
+    ],
+    "examples": [
+      "After the data breach, thousands of customers became victims of identity theft.",
+      "Sharing your date of birth and address online increases the risk of identity theft."
+    ],
+    "cloze": "She discovered she was a victim of ____ when a bank called about a loan she had never taken out.",
+    "clozeAnswer": "identity theft",
+    "register": "neutral",
+    "commonMistake": "Learners say 'identity stealing' or 'steal of identity'. The fixed term is 'identity theft', and the person is 'a victim of identity theft'.",
+    "tags": [
+      "technology",
+      "crime",
+      "privacy"
+    ],
+    "synonyms": [
+      "identity fraud",
+      "impersonation"
+    ]
+  },
+  {
+    "id": "v-t-1-069",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "online harassment",
+    "pos": "adjective + noun",
+    "meaning": "Repeated abuse, threats or insults that someone receives on the internet, for example on social media.",
+    "ipa": "/ˌɑnˈlaɪn həˈræsmənt/",
+    "collocations": [
+      "face online harassment",
+      "a target of online harassment",
+      "tackle online harassment",
+      "report online harassment",
+      "the scale of online harassment"
+    ],
+    "examples": [
+      "Many female journalists say online harassment has made them think about leaving the profession.",
+      "Platforms are under pressure to act faster when users report online harassment."
+    ],
+    "cloze": "After her video went viral, she faced weeks of ____ from strangers.",
+    "clozeAnswer": "online harassment",
+    "register": "neutral",
+    "commonMistake": "Learners say 'an online harassment' or 'harassments'. 'Harassment' is uncountable. For single cases, say 'an incident of online harassment' or 'abusive messages'.",
+    "tags": [
+      "technology",
+      "internet",
+      "society"
+    ],
+    "synonyms": [
+      "cyberbullying",
+      "online abuse",
+      "trolling"
+    ]
+  },
+  {
+    "id": "v-t-1-070",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "big data",
+    "pos": "adjective + noun",
+    "meaning": "Extremely large sets of data that computers analyze to find patterns and trends, especially about human behavior.",
+    "ipa": "/ˌbɪɡ ˈdeɪtə/",
+    "collocations": [
+      "the era of big data",
+      "big data analytics",
+      "harness big data",
+      "big data and privacy",
+      "use big data to"
+    ],
+    "examples": [
+      "Retailers use big data to predict what customers will buy before they know it themselves.",
+      "In the era of big data, personal information has become one of the most valuable assets a company owns."
+    ],
+    "cloze": "Public health officials used ____ from mobile phones to track how the virus was spreading.",
+    "clozeAnswer": "big data",
+    "register": "neutral",
+    "commonMistake": "Learners write 'big datas' or 'a big data'. It is uncountable: 'big data is' (or 'are' in some academic writing), never 'datas'.",
+    "tags": [
+      "technology",
+      "business",
+      "privacy"
+    ],
+    "synonyms": [
+      "large datasets",
+      "data analytics"
+    ]
+  },
+  {
+    "id": "v-t-1-071",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "the internet of things",
+    "pos": "noun phrase",
+    "meaning": "Everyday objects, such as fridges, cars and watches, that are connected to the internet and can send and receive data.",
+    "ipa": "/ði ˈɪntɚˌnɛt əv ˈθɪŋz/",
+    "collocations": [
+      "the growth of the internet of things",
+      "internet of things devices",
+      "the industrial internet of things",
+      "security risks in the internet of things",
+      "part of the internet of things"
+    ],
+    "examples": [
+      "The internet of things allows farmers to monitor soil moisture from their phones.",
+      "Security experts warn that cheap devices on the internet of things are easy targets for hackers."
+    ],
+    "cloze": "Smart meters, fitness trackers and connected cars are all part of ____.",
+    "clozeAnswer": "the internet of things",
+    "register": "academic",
+    "commonMistake": "Learners say 'the internet of objects' or 'the things internet'. The fixed term is 'the internet of things', often shortened to 'IoT' after the first mention.",
+    "tags": [
+      "technology",
+      "internet"
+    ],
+    "synonyms": [
+      "IoT",
+      "connected devices",
+      "smart devices"
+    ]
+  },
+  {
+    "id": "v-t-1-072",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "data protection",
+    "pos": "noun + noun",
+    "meaning": "Laws and practices that control how personal information is collected, stored and used, so that people's privacy is respected.",
+    "ipa": "/ˈdeɪtə prəˌtɛkʃən/",
+    "collocations": [
+      "data protection laws",
+      "comply with data protection rules",
+      "data protection regulations",
+      "a breach of data protection law",
+      "a data protection officer"
+    ],
+    "examples": [
+      "European data protection laws require websites to ask permission before using tracking cookies.",
+      "The company was fined for a serious breach of data protection rules."
+    ],
+    "cloze": "Before we launch the sign-up form, we need to make sure it complies with ____ regulations in the EU.",
+    "clozeAnswer": "data protection",
+    "register": "formal",
+    "commonMistake": "Learners say 'protection of datas' or 'data's protection'. The fixed term is 'data protection', used like an adjective before nouns: 'data protection law'.",
+    "tags": [
+      "technology",
+      "law",
+      "privacy"
+    ],
+    "synonyms": [
+      "data privacy",
+      "information protection"
+    ]
+  },
+  {
+    "id": "v-t-1-073",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "emerging technologies",
+    "pos": "adjective + noun",
+    "meaning": "New technologies that are still developing but are expected to have a big effect in the future.",
+    "ipa": "/ɪˈmɝdʒɪŋ tɛkˈnɑlədʒiz/",
+    "collocations": [
+      "invest in emerging technologies",
+      "regulate emerging technologies",
+      "the risks of emerging technologies",
+      "emerging technologies such as",
+      "keep up with emerging technologies"
+    ],
+    "examples": [
+      "Governments often struggle to regulate emerging technologies such as gene editing and AI.",
+      "The fund invests mainly in emerging technologies like quantum computing and battery storage."
+    ],
+    "cloze": "Our agency runs monthly workshops so that clients can keep up with ____.",
+    "clozeAnswer": "emerging technologies",
+    "register": "academic",
+    "commonMistake": "Learners write 'emergent technologies' or 'emergency technologies'. The usual phrase is 'emerging technologies'; 'emergency' means a dangerous situation.",
+    "tags": [
+      "technology",
+      "science",
+      "business"
+    ],
+    "synonyms": [
+      "new technologies",
+      "frontier technologies",
+      "cutting-edge tech"
+    ],
+    "opposites": [
+      "established technologies",
+      "legacy technologies"
+    ]
+  },
+  {
+    "id": "v-t-1-074",
+    "category": "client",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "open-source software",
+    "pos": "adjective + noun",
+    "meaning": "Software whose code is freely available for anyone to use, change and share.",
+    "ipa": "/ˈoʊpənˌsɔrs ˈsɔftˌwɛr/",
+    "collocations": [
+      "rely on open-source software",
+      "contribute to open-source software",
+      "free and open-source software",
+      "open-source software projects",
+      "build on open-source software"
+    ],
+    "examples": [
+      "Much of the internet runs on open-source software maintained by unpaid volunteers.",
+      "Using open-source software helped the charity cut its licensing costs to almost zero."
+    ],
+    "cloze": "We built the client's dashboard on ____, so they are not locked into one vendor.",
+    "clozeAnswer": "open-source software",
+    "register": "neutral",
+    "commonMistake": "Learners think 'open-source' simply means 'free of charge'. It means the source code is open to read and change; some open-source products are sold, and some free products are not open-source.",
+    "tags": [
+      "technology",
+      "business",
+      "internet"
+    ],
+    "synonyms": [
+      "free software",
+      "FOSS"
+    ],
+    "opposites": [
+      "proprietary software",
+      "closed-source software"
+    ]
+  },
+  {
+    "id": "v-t-1-075",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "net neutrality",
+    "pos": "adjective + noun",
+    "meaning": "The principle that internet providers must treat all online data equally and not block, slow down or charge more for some websites.",
+    "ipa": "/ˌnɛt nuˈtræləti/",
+    "collocations": [
+      "the principle of net neutrality",
+      "net neutrality rules",
+      "repeal net neutrality",
+      "defend net neutrality",
+      "the debate over net neutrality"
+    ],
+    "examples": [
+      "Supporters of net neutrality fear that without it, big companies could pay for a faster lane on the internet.",
+      "The repeal of net neutrality rules sparked protests from small online businesses."
+    ],
+    "cloze": "Without ____, a broadband provider could slow down a rival's streaming service to favor its own.",
+    "clozeAnswer": "net neutrality",
+    "register": "formal",
+    "commonMistake": "Learners think 'net neutrality' means the internet should be politically neutral. It is about equal treatment of data by internet providers, not about opinions or content.",
+    "tags": [
+      "technology",
+      "internet",
+      "law"
+    ],
+    "synonyms": [
+      "internet neutrality",
+      "open internet"
+    ]
+  },
+  {
+    "id": "v-t-1-076",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "misinformation",
+    "pos": "noun",
+    "meaning": "False or wrong information that is spread, whether or not the person sharing it knows it is untrue.",
+    "ipa": "/ˌmɪsɪnfɚˈmeɪʃən/",
+    "collocations": [
+      "spread misinformation",
+      "health misinformation",
+      "a wave of misinformation",
+      "combat misinformation",
+      "misinformation about vaccines"
+    ],
+    "examples": [
+      "During the pandemic, health misinformation spread faster on social media than official advice.",
+      "Platforms now label posts that contain misinformation about elections."
+    ],
+    "cloze": "Many people shared the fake cure without checking it, which helped the ____ spread even further.",
+    "clozeAnswer": "misinformation",
+    "register": "neutral",
+    "commonMistake": "Learners write 'a misinformation' or 'misinformations'. It is uncountable: 'a piece of misinformation', 'a lot of misinformation'.",
+    "tags": [
+      "media",
+      "internet",
+      "society"
+    ],
+    "family": [
+      "inform (verb)",
+      "information (noun)",
+      "misinform (verb)",
+      "misinformation (noun)",
+      "misinformed (adjective)"
+    ],
+    "synonyms": [
+      "false information",
+      "inaccurate information",
+      "falsehoods"
+    ],
+    "opposites": [
+      "accurate information",
+      "facts"
+    ]
+  },
+  {
+    "id": "v-t-1-077",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "journalism",
+    "pos": "noun",
+    "meaning": "The work of collecting, writing and publishing news and reports for newspapers, websites, radio or television.",
+    "ipa": "/ˈdʒɝnəˌlɪzəm/",
+    "collocations": [
+      "investigative journalism",
+      "quality journalism",
+      "a career in journalism",
+      "citizen journalism",
+      "local journalism"
+    ],
+    "examples": [
+      "Investigative journalism exposed the company's use of child labor in its supply chain.",
+      "As advertising money moved online, many local newspapers could no longer afford quality journalism."
+    ],
+    "cloze": "Smartphones have turned ordinary people into reporters, creating a new form of citizen ____.",
+    "clozeAnswer": "journalism",
+    "register": "neutral",
+    "commonMistake": "Learners use 'journalism' for a person: 'He is a journalism'. The person is a 'journalist'; 'journalism' is the profession or the work.",
+    "tags": [
+      "media",
+      "careers",
+      "society"
+    ],
+    "family": [
+      "journal (noun)",
+      "journalist (noun)",
+      "journalism (noun)",
+      "journalistic (adjective)"
+    ],
+    "synonyms": [
+      "reporting",
+      "news coverage",
+      "the press"
+    ]
+  },
+  {
+    "id": "v-t-1-078",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "sponsorship",
+    "pos": "noun",
+    "meaning": "Financial support that a company gives to an event, team or person, usually in return for advertising its name.",
+    "ipa": "/ˈspɑnsɚˌʃɪp/",
+    "collocations": [
+      "a sponsorship deal",
+      "corporate sponsorship",
+      "secure sponsorship",
+      "sponsorship of",
+      "withdraw sponsorship"
+    ],
+    "examples": [
+      "The energy company withdrew its sponsorship of the festival after protests from climate activists.",
+      "Many podcasts survive mainly on sponsorship from small online brands."
+    ],
+    "cloze": "The tennis star signed a ____ deal worth ten million dollars with a sportswear brand.",
+    "clozeAnswer": "sponsorship",
+    "register": "business",
+    "commonMistake": "Learners call the company 'the sponsorship': 'The sponsorship of the team is Nike'. The company is the 'sponsor'; 'sponsorship' is the support. Use 'sponsorship from' for the giver and 'sponsorship of' for what is supported.",
+    "tags": [
+      "media",
+      "advertising",
+      "business"
+    ],
+    "family": [
+      "sponsor (noun)",
+      "sponsor (verb)",
+      "sponsorship (noun)",
+      "sponsored (adjective)"
+    ],
+    "synonyms": [
+      "backing",
+      "funding",
+      "patronage"
+    ]
+  },
+  {
+    "id": "v-t-1-079",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "broadcaster",
+    "pos": "noun",
+    "meaning": "A company that sends out radio or television programs, or a person who presents them.",
+    "ipa": "/ˈbrɔdˌkæstɚ/",
+    "collocations": [
+      "a public broadcaster",
+      "the national broadcaster",
+      "commercial broadcasters",
+      "a veteran broadcaster",
+      "broadcasters and streaming platforms"
+    ],
+    "examples": [
+      "Public broadcasters are funded by taxpayers and are expected to stay politically neutral.",
+      "Traditional broadcasters are losing young viewers to streaming platforms and video apps."
+    ],
+    "cloze": "The ____ apologized after airing an interview that contained several false claims.",
+    "clozeAnswer": "broadcaster",
+    "register": "neutral",
+    "commonMistake": "Learners write 'broadcasted' as the past form. The usual past form is 'broadcast': 'The interview was broadcast live'. The company or presenter is the 'broadcaster'.",
+    "tags": [
+      "media",
+      "television"
+    ],
+    "family": [
+      "broadcast (verb)",
+      "broadcast (noun)",
+      "broadcaster (noun)",
+      "broadcasting (noun)"
+    ],
+    "synonyms": [
+      "network",
+      "channel",
+      "presenter"
+    ]
+  },
+  {
+    "id": "v-t-1-080",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "word",
+    "phrase": "editorial",
+    "pos": "noun / adjective",
+    "meaning": "As a noun, a newspaper article that gives the editor's opinion; as an adjective, connected with choosing and preparing content for publication.",
+    "ipa": "/ˌɛdɪˈtɔriəl/",
+    "collocations": [
+      "editorial independence",
+      "a newspaper editorial",
+      "editorial decisions",
+      "an editorial board",
+      "editorial content"
+    ],
+    "examples": [
+      "The newspaper ran an editorial urging the government to invest more in public transportation.",
+      "Journalists fear that the new owner will interfere with the paper's editorial independence."
+    ],
+    "cloze": "The magazine insists that advertisers have no influence over its ____ decisions.",
+    "clozeAnswer": "editorial",
+    "register": "neutral",
+    "commonMistake": "Learners use 'editorial' for any news article. An editorial is an opinion piece that represents the newspaper's view; a normal report is a 'news article' or 'story'.",
+    "tags": [
+      "media",
+      "journalism"
+    ],
+    "family": [
+      "edit (verb)",
+      "editor (noun)",
+      "edition (noun)",
+      "editorial (noun)",
+      "editorial (adjective)",
+      "editorially (adverb)"
+    ],
+    "synonyms": [
+      "opinion piece",
+      "editorial column"
+    ]
+  },
+  {
+    "id": "v-t-1-081",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "censorship",
+    "pos": "noun",
+    "meaning": "The control of what people can say, publish or watch, usually by a government or organization removing parts it does not like.",
+    "ipa": "/ˈsɛnsɚˌʃɪp/",
+    "collocations": [
+      "internet censorship",
+      "strict censorship",
+      "state censorship",
+      "self-censorship",
+      "accuse someone of censorship"
+    ],
+    "examples": [
+      "Internet censorship in some countries blocks access to foreign news sites and social media.",
+      "Fear of losing advertisers can lead to self-censorship among journalists."
+    ],
+    "cloze": "Critics accused the platform of ____ after it removed posts criticizing the government.",
+    "clozeAnswer": "censorship",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'censor' (to remove content) with 'censure' (to criticize formally) and 'sensor' (a device). 'Censorship' comes from 'censor'.",
+    "tags": [
+      "media",
+      "politics",
+      "society"
+    ],
+    "family": [
+      "censor (verb)",
+      "censor (noun)",
+      "censorship (noun)",
+      "censored (adjective)",
+      "uncensored (adjective)"
+    ],
+    "synonyms": [
+      "suppression",
+      "restriction",
+      "banning"
+    ],
+    "opposites": [
+      "freedom of speech",
+      "free expression"
+    ]
+  },
+  {
+    "id": "v-t-1-082",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "propaganda",
+    "pos": "noun",
+    "meaning": "Information, often one-sided or false, that a government or group spreads to make people support its ideas.",
+    "ipa": "/ˌprɑpəˈɡændə/",
+    "collocations": [
+      "political propaganda",
+      "state propaganda",
+      "a propaganda campaign",
+      "a propaganda tool",
+      "spread propaganda"
+    ],
+    "examples": [
+      "During the war, both sides used radio broadcasts as a powerful propaganda tool.",
+      "State propaganda presented the economic crisis as the fault of foreign enemies."
+    ],
+    "cloze": "The documentary was criticized as government ____ rather than independent journalism.",
+    "clozeAnswer": "propaganda",
+    "register": "neutral",
+    "commonMistake": "Learners use 'propaganda' to mean advertising or promotion in a neutral sense: 'We need propaganda for our new product'. In English it is strongly negative. Say 'promotion' or 'marketing'.",
+    "tags": [
+      "media",
+      "politics"
+    ],
+    "family": [
+      "propaganda (noun)",
+      "propagandist (noun)",
+      "propagandize (verb)",
+      "propagate (verb)"
+    ],
+    "synonyms": [
+      "disinformation",
+      "spin",
+      "indoctrination"
+    ]
+  },
+  {
+    "id": "v-t-1-083",
+    "category": "client",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "endorsement",
+    "pos": "noun",
+    "meaning": "Public support or approval for a person or product, especially when a famous person promotes a product for money.",
+    "ipa": "/ɪnˈdɔrsmənt/",
+    "collocations": [
+      "a celebrity endorsement",
+      "an endorsement deal",
+      "a strong endorsement of",
+      "win the endorsement of",
+      "paid endorsements"
+    ],
+    "examples": [
+      "Celebrity endorsements can make a new brand famous overnight, but they can also backfire.",
+      "The report was a strong endorsement of the government's plan to expand public transportation."
+    ],
+    "cloze": "The athlete earns far more from ____ deals than from prize money.",
+    "clozeAnswer": "endorsement",
+    "register": "neutral",
+    "commonMistake": "Learners spell it 'endorsment' or say 'endorse for a product'. Keep the e: 'endorsement'. The verb takes a direct object: 'She endorsed the product', not 'She endorsed for the product'.",
+    "tags": [
+      "media",
+      "advertising",
+      "business"
+    ],
+    "family": [
+      "endorse (verb)",
+      "endorsement (noun)",
+      "endorser (noun)"
+    ],
+    "synonyms": [
+      "backing",
+      "approval",
+      "recommendation",
+      "support"
+    ],
+    "opposites": [
+      "criticism",
+      "rejection"
+    ]
+  },
+  {
+    "id": "v-t-1-084",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "impartiality",
+    "pos": "noun",
+    "meaning": "The quality of being fair and not supporting one side or person more than another.",
+    "ipa": "/ɪmˌpɑrʃiˈæləti/",
+    "collocations": [
+      "journalistic impartiality",
+      "maintain impartiality",
+      "question the impartiality of",
+      "a commitment to impartiality",
+      "strict impartiality"
+    ],
+    "examples": [
+      "Public broadcasters are legally required to maintain impartiality during election campaigns.",
+      "Some viewers questioned the impartiality of the debate moderator."
+    ],
+    "cloze": "The news channel's reputation for ____ was damaged when its owner openly backed a candidate.",
+    "clozeAnswer": "impartiality",
+    "register": "formal",
+    "commonMistake": "Learners write 'impartialness' or 'unpartiality'. The noun is 'impartiality' and the adjective is 'impartial' ('an impartial judge').",
+    "tags": [
+      "media",
+      "journalism",
+      "politics"
+    ],
+    "family": [
+      "impartial (adjective)",
+      "impartially (adverb)",
+      "impartiality (noun)",
+      "partial (adjective)",
+      "partiality (noun)"
+    ],
+    "synonyms": [
+      "neutrality",
+      "objectivity",
+      "fairness",
+      "even-handedness"
+    ],
+    "opposites": [
+      "bias",
+      "partiality",
+      "partisanship"
+    ]
+  },
+  {
+    "id": "v-t-1-085",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "readership",
+    "pos": "noun",
+    "meaning": "The number or type of people who regularly read a particular newspaper, magazine or website.",
+    "ipa": "/ˈridɚˌʃɪp/",
+    "collocations": [
+      "a wide readership",
+      "a loyal readership",
+      "a declining readership",
+      "an online readership",
+      "reach a younger readership"
+    ],
+    "examples": [
+      "The newspaper's print readership has halved, but its online readership keeps growing.",
+      "The blog built a loyal readership among small-business owners by publishing practical guides."
+    ],
+    "cloze": "To reach a younger ____, the magazine started publishing short videos on social media.",
+    "clozeAnswer": "readership",
+    "register": "neutral",
+    "commonMistake": "Learners use 'readers' and 'readership' as the same. 'Readers' are individual people; 'readership' is the whole group or its size: 'a readership of two million', not 'two million readerships'.",
+    "tags": [
+      "media",
+      "journalism",
+      "business"
+    ],
+    "family": [
+      "read (verb)",
+      "reader (noun)",
+      "readership (noun)",
+      "readable (adjective)"
+    ],
+    "synonyms": [
+      "audience",
+      "circulation",
+      "readers"
+    ]
+  },
+  {
+    "id": "v-t-1-086",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "commercialization",
+    "pos": "noun",
+    "meaning": "The process of turning something into a business that makes money, often in a way that people feel damages its true value.",
+    "ipa": "/kəˌmɝʃələˈzeɪʃən/",
+    "collocations": [
+      "the commercialization of",
+      "growing commercialization",
+      "excessive commercialization",
+      "resist commercialization",
+      "the commercialization of childhood"
+    ],
+    "examples": [
+      "Many fans complain about the commercialization of professional sports, with ticket prices rising every season.",
+      "Critics argue that the commercialization of holidays turns family occasions into shopping events."
+    ],
+    "cloze": "Some teachers worry about the ____ of education, as companies sponsor classroom materials.",
+    "clozeAnswer": "commercialization",
+    "register": "academic",
+    "commonMistake": "Learners write 'commercialisation' in American texts or use the noun 'commercial' for the process. 'A commercial' is a TV advertisement; the process is 'commercialization'.",
+    "tags": [
+      "media",
+      "advertising",
+      "culture"
+    ],
+    "family": [
+      "commerce (noun)",
+      "commercial (adjective)",
+      "commercial (noun)",
+      "commercialize (verb)",
+      "commercialization (noun)",
+      "commercially (adverb)"
+    ],
+    "synonyms": [
+      "commodification",
+      "marketization",
+      "monetization"
+    ]
+  },
+  {
+    "id": "v-t-1-087",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "gullible",
+    "pos": "adjective",
+    "meaning": "Too ready to believe what other people say, so you are easy to trick.",
+    "ipa": "/ˈɡʌləbəl/",
+    "collocations": [
+      "gullible consumers",
+      "prey on the gullible",
+      "too gullible to",
+      "a gullible audience",
+      "naive and gullible"
+    ],
+    "examples": [
+      "Online scams often target gullible users with promises of quick and easy money.",
+      "Some advertisements seem to assume that viewers are gullible enough to believe any claim."
+    ],
+    "cloze": "I was ____ enough to believe the email saying I had won a free phone.",
+    "clozeAnswer": "gullible",
+    "register": "neutral",
+    "commonMistake": "Learners use 'gullible' to describe information: 'gullible news'. It describes people who believe too easily. For information, use 'misleading' or 'false'.",
+    "tags": [
+      "media",
+      "advertising",
+      "personality"
+    ],
+    "family": [
+      "gullible (adjective)",
+      "gullibility (noun)",
+      "gull (verb)"
+    ],
+    "synonyms": [
+      "credulous",
+      "naive",
+      "easily fooled"
+    ],
+    "opposites": [
+      "skeptical",
+      "wary",
+      "discerning"
+    ]
+  },
+  {
+    "id": "v-t-1-088",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "word",
+    "phrase": "credibility",
+    "pos": "noun",
+    "meaning": "The quality of being believed and trusted.",
+    "ipa": "/ˌkrɛdəˈbɪləti/",
+    "collocations": [
+      "lose credibility",
+      "damage your credibility",
+      "lend credibility to",
+      "a lack of credibility",
+      "restore credibility"
+    ],
+    "examples": [
+      "The newspaper lost much of its credibility after publishing an invented interview.",
+      "Client testimonials lend credibility to a freelancer's website."
+    ],
+    "cloze": "Missing three deadlines in a row seriously damaged the agency's ____ with the client.",
+    "clozeAnswer": "credibility",
+    "register": "neutral",
+    "commonMistake": "Learners confuse 'credibility' with 'credit' or 'creditability'. 'Credibility' means being trusted; 'credit' is about money or praise. 'Creditability' is almost never correct.",
+    "tags": [
+      "media",
+      "journalism",
+      "client work"
+    ],
+    "family": [
+      "credible (adjective)",
+      "credibly (adverb)",
+      "credibility (noun)",
+      "discredit (verb)",
+      "discredited (adjective)"
+    ],
+    "synonyms": [
+      "trustworthiness",
+      "reliability",
+      "believability",
+      "reputation"
+    ],
+    "opposites": [
+      "implausibility",
+      "unreliability"
+    ]
+  },
+  {
+    "id": "v-t-1-089",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "disinformation",
+    "pos": "noun",
+    "meaning": "False information that is spread on purpose to deceive people, often by governments or organized groups.",
+    "ipa": "/ˌdɪsɪnfɚˈmeɪʃən/",
+    "collocations": [
+      "a disinformation campaign",
+      "spread disinformation",
+      "state-sponsored disinformation",
+      "counter disinformation",
+      "the threat of disinformation"
+    ],
+    "examples": [
+      "Security services uncovered a foreign disinformation campaign aimed at influencing the election.",
+      "Deepfake videos make it easier than ever to spread convincing disinformation."
+    ],
+    "cloze": "Analysts traced thousands of fake accounts to a coordinated ____ campaign.",
+    "clozeAnswer": "disinformation",
+    "register": "formal",
+    "commonMistake": "Learners use 'disinformation' and 'misinformation' as if they were the same. Disinformation is false on purpose, created to deceive; misinformation may be shared by people who honestly believe it.",
+    "tags": [
+      "media",
+      "politics",
+      "internet"
+    ],
+    "family": [
+      "inform (verb)",
+      "information (noun)",
+      "disinformation (noun)",
+      "misinformation (noun)"
+    ],
+    "synonyms": [
+      "propaganda",
+      "deliberate falsehoods",
+      "fake news"
+    ],
+    "opposites": [
+      "accurate information",
+      "fact-checking"
+    ]
+  },
+  {
+    "id": "v-t-1-090",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "word",
+    "phrase": "subliminal",
+    "pos": "adjective",
+    "meaning": "Affecting your mind without you being aware of it, for example through images or sounds too quick or quiet to notice.",
+    "ipa": "/səˈblɪmənəl/",
+    "collocations": [
+      "subliminal messages",
+      "subliminal advertising",
+      "a subliminal effect",
+      "on a subliminal level",
+      "subliminal influence"
+    ],
+    "examples": [
+      "Subliminal advertising, such as hiding a brand name in a single film frame, is banned in many countries.",
+      "Store music can have a subliminal effect on how quickly customers walk and how much they spend."
+    ],
+    "cloze": "Some viewers claimed the music video contained hidden ____ messages.",
+    "clozeAnswer": "subliminal",
+    "register": "formal",
+    "commonMistake": "Learners use 'subliminal' to mean 'subtle' or 'indirect' in general. It means below the level of conscious awareness. A clever but noticeable hint is 'subtle', not 'subliminal'.",
+    "tags": [
+      "media",
+      "advertising",
+      "psychology"
+    ],
+    "family": [
+      "subliminal (adjective)",
+      "subliminally (adverb)"
+    ],
+    "synonyms": [
+      "subconscious",
+      "unconscious",
+      "hidden"
+    ],
+    "opposites": [
+      "conscious",
+      "overt",
+      "explicit"
+    ]
+  },
+  {
+    "id": "v-t-1-091",
+    "category": "academic",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "mass media",
+    "pos": "adjective + noun",
+    "meaning": "Ways of communicating that reach very large numbers of people, such as television, radio, newspapers and the internet.",
+    "ipa": "/ˌmæs ˈmidiə/",
+    "collocations": [
+      "the influence of the mass media",
+      "the role of the mass media",
+      "mass media coverage",
+      "portrayed in the mass media",
+      "the mass media and politics"
+    ],
+    "examples": [
+      "The mass media plays a major role in shaping how the public sees crime.",
+      "Young women are often portrayed in the mass media in ways that promote unrealistic body images."
+    ],
+    "cloze": "Before the internet, politicians depended on the ____ to reach voters.",
+    "clozeAnswer": "mass media",
+    "register": "academic",
+    "commonMistake": "Learners write 'the mass medias'. 'Media' is already plural (of 'medium'), so never add -s. In modern usage, 'the mass media is' and 'the mass media are' are both accepted.",
+    "tags": [
+      "media",
+      "society"
+    ],
+    "synonyms": [
+      "the media",
+      "news media",
+      "mainstream media"
+    ]
+  },
+  {
+    "id": "v-t-1-092",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "press release",
+    "pos": "noun + noun",
+    "meaning": "An official written statement that an organization sends to journalists to announce news.",
+    "ipa": "/ˈprɛs rɪˌlis/",
+    "collocations": [
+      "issue a press release",
+      "draft a press release",
+      "according to a press release",
+      "a press release announcing",
+      "send out a press release"
+    ],
+    "examples": [
+      "The company issued a press release announcing a new chief executive.",
+      "According to a press release from the Department of Labor, the new law will take effect in January."
+    ],
+    "cloze": "Before the launch, the client asked us to draft a short ____ for tech journalists.",
+    "clozeAnswer": "press release",
+    "register": "business",
+    "commonMistake": "Learners say 'make a press release' or 'press note'. The usual verbs are 'issue', 'put out' or 'send out a press release'.",
+    "tags": [
+      "media",
+      "business",
+      "client work"
+    ],
+    "synonyms": [
+      "news release",
+      "press statement",
+      "media release"
+    ]
+  },
+  {
+    "id": "v-t-1-093",
+    "category": "general",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "public relations",
+    "pos": "adjective + noun",
+    "meaning": "The work of creating and protecting a good public image for a company, person or organization.",
+    "ipa": "/ˌpʌblɪk rɪˈleɪʃənz/",
+    "collocations": [
+      "a public relations firm",
+      "a public relations disaster",
+      "work in public relations",
+      "a public relations exercise",
+      "a public relations campaign"
+    ],
+    "examples": [
+      "The product recall turned into a public relations disaster when the CEO blamed customers for misusing it.",
+      "Critics dismissed the tree-planting program as a public relations exercise."
+    ],
+    "cloze": "After the scandal, the company hired an expensive ____ firm to repair its image.",
+    "clozeAnswer": "public relations",
+    "register": "neutral",
+    "commonMistake": "Learners write 'public relation' in the singular. The term is always plural, 'public relations', often shortened to 'PR': 'a PR firm'.",
+    "tags": [
+      "media",
+      "business",
+      "careers"
+    ],
+    "synonyms": [
+      "PR",
+      "image management",
+      "communications"
+    ]
+  },
+  {
+    "id": "v-t-1-094",
+    "category": "client",
+    "stage": 1,
+    "cefr": "B2",
+    "kind": "collocation",
+    "phrase": "brand awareness",
+    "pos": "noun + noun",
+    "meaning": "How well people know and recognize a particular brand, product or company.",
+    "ipa": "/ˈbrænd əˌwɛrnəs/",
+    "collocations": [
+      "build brand awareness",
+      "raise brand awareness",
+      "increase brand awareness",
+      "a brand awareness campaign",
+      "low brand awareness"
+    ],
+    "examples": [
+      "The startup spent most of its first-year budget on social media ads to build brand awareness.",
+      "Sponsoring local events is a cheap way for small businesses to raise brand awareness in their community."
+    ],
+    "cloze": "The client's main goal for the video campaign is to increase ____, not to make direct sales.",
+    "clozeAnswer": "brand awareness",
+    "register": "business",
+    "commonMistake": "Learners say 'make brand awareness' or 'brand knowledge'. The fixed term is 'brand awareness', with the verbs 'build', 'raise' or 'increase'. Also, awareness is not the same as sales: people may know a brand and still not buy it.",
+    "tags": [
+      "media",
+      "advertising",
+      "marketing"
+    ],
+    "synonyms": [
+      "brand recognition",
+      "brand visibility",
+      "name recognition"
+    ],
+    "opposites": [
+      "obscurity"
+    ]
+  },
+  {
+    "id": "v-t-1-095",
+    "category": "general",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "product placement",
+    "pos": "noun + noun",
+    "meaning": "A form of advertising in which a company pays for its product to appear in a film, TV show or online video.",
+    "ipa": "/ˈprɑdəkt ˌpleɪsmənt/",
+    "collocations": [
+      "paid product placement",
+      "product placement in movies",
+      "a product placement deal",
+      "subtle product placement",
+      "rely on product placement"
+    ],
+    "examples": [
+      "The spy film was criticized for its constant product placement of cars and watches.",
+      "Product placement lets brands reach viewers who skip traditional advertisements."
+    ],
+    "cloze": "The YouTuber had to tell viewers that the energy drink in her video was paid ____.",
+    "clozeAnswer": "product placement",
+    "register": "neutral",
+    "commonMistake": "Learners say 'product location' or 'placing of products'. The fixed term is 'product placement'. It refers to paid appearances, not to how goods are arranged on store shelves.",
+    "tags": [
+      "media",
+      "advertising",
+      "business"
+    ],
+    "synonyms": [
+      "embedded marketing",
+      "brand integration",
+      "covert advertising"
+    ]
+  },
+  {
+    "id": "v-t-1-096",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "consumer behavior",
+    "pos": "noun + noun",
+    "meaning": "The way people choose, buy and use products and services, and the reasons behind their choices.",
+    "ipa": "/kənˈsumɚ bɪˈheɪvjɚ/",
+    "collocations": [
+      "changes in consumer behavior",
+      "influence consumer behavior",
+      "study consumer behavior",
+      "patterns of consumer behavior",
+      "consumer behavior research"
+    ],
+    "examples": [
+      "The pandemic caused lasting changes in consumer behavior, especially a shift to online shopping.",
+      "Advertisers spend millions on research into consumer behavior to predict what will sell."
+    ],
+    "cloze": "Small changes in store layout can have a surprisingly large effect on ____.",
+    "clozeAnswer": "consumer behavior",
+    "register": "academic",
+    "commonMistake": "Learners write 'consumers behaviors' or 'consumer's behavior'. The fixed term is 'consumer behavior' (singular, uncountable, American spelling without u).",
+    "tags": [
+      "media",
+      "advertising",
+      "business"
+    ],
+    "synonyms": [
+      "buying behavior",
+      "purchasing habits",
+      "spending patterns"
+    ]
+  },
+  {
+    "id": "v-t-1-097",
+    "category": "academic",
+    "stage": 2,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "targeted advertising",
+    "pos": "adjective + noun",
+    "meaning": "Advertising that is shown to particular people based on data about them, such as their age, location or browsing history.",
+    "ipa": "/ˈtɑrɡɪtɪd ˈædvɚˌtaɪzɪŋ/",
+    "collocations": [
+      "the rise of targeted advertising",
+      "use data for targeted advertising",
+      "ban targeted advertising",
+      "highly targeted advertising",
+      "targeted advertising to children"
+    ],
+    "examples": [
+      "Targeted advertising is the main reason social media platforms collect so much personal data.",
+      "Lawmakers are considering a ban on targeted advertising to children."
+    ],
+    "cloze": "Many users find ____ creepy, especially when an ad appears right after a private conversation.",
+    "clozeAnswer": "targeted advertising",
+    "register": "academic",
+    "commonMistake": "Learners write 'targetted advertising' with double t. In American English it is 'targeted' (one t), like 'targeting' and 'targeter'.",
+    "tags": [
+      "media",
+      "advertising",
+      "privacy"
+    ],
+    "synonyms": [
+      "personalized advertising",
+      "behavioral advertising",
+      "microtargeting"
+    ],
+    "opposites": [
+      "mass advertising",
+      "contextual advertising"
+    ]
+  },
+  {
+    "id": "v-t-1-098",
+    "category": "academic",
+    "stage": 3,
+    "cefr": "C1",
+    "kind": "collocation",
+    "phrase": "media literacy",
+    "pos": "noun + noun",
+    "meaning": "The ability to understand, question and judge the information and messages you see in the media.",
+    "ipa": "/ˈmidiə ˈlɪtərəsi/",
+    "collocations": [
+      "teach media literacy",
+      "improve media literacy",
+      "media literacy skills",
+      "a lack of media literacy",
+      "media literacy education"
+    ],
+    "examples": [
+      "Finland teaches media literacy in schools to help children recognize fake news.",
+      "A lack of media literacy makes older internet users more likely to share false stories."
+    ],
+    "cloze": "Rather than banning social media, some experts argue we should teach ____ from an early age.",
+    "clozeAnswer": "media literacy",
+    "register": "academic",
+    "commonMistake": "Learners think 'media literacy' means being able to use media tools. It means thinking critically about media messages: who made them, why, and whether they are reliable.",
+    "tags": [
+      "media",
+      "education",
+      "internet"
+    ],
+    "synonyms": [
+      "news literacy",
+      "critical media skills",
+      "information literacy"
+    ]
+  },
+  {
+    "id": "v-t-1-099",
+    "category": "general",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "smear campaign",
+    "pos": "noun + noun",
+    "meaning": "A planned effort to damage someone's reputation by spreading false or misleading stories about them.",
+    "ipa": "/ˈsmɪr kæmˌpeɪn/",
+    "collocations": [
+      "launch a smear campaign",
+      "the target of a smear campaign",
+      "a vicious smear campaign",
+      "a smear campaign against",
+      "orchestrate a smear campaign"
+    ],
+    "examples": [
+      "The candidate claimed she was the target of a smear campaign funded by her opponents.",
+      "Leaked emails revealed that the company had orchestrated a smear campaign against a critical journalist."
+    ],
+    "cloze": "The minister dismissed the allegations as part of a politically motivated ____.",
+    "clozeAnswer": "smear campaign",
+    "register": "neutral",
+    "commonMistake": "Learners use 'smear campaign' for honest criticism. It implies the attacks are unfair, false or misleading. For fair criticism, say 'criticism' or 'a campaign against'.",
+    "tags": [
+      "media",
+      "politics"
+    ],
+    "synonyms": [
+      "character assassination",
+      "mudslinging",
+      "hatchet job"
+    ]
+  },
+  {
+    "id": "v-t-1-100",
+    "category": "academic",
+    "stage": 4,
+    "cefr": "C2",
+    "kind": "collocation",
+    "phrase": "the fourth estate",
+    "pos": "noun phrase",
+    "meaning": "The press and news media, seen as an important power in society that watches and checks governments.",
+    "ipa": "/ðə ˌfɔrθ ɪˈsteɪt/",
+    "collocations": [
+      "the role of the fourth estate",
+      "a free fourth estate",
+      "the fourth estate holds power to account",
+      "the decline of the fourth estate",
+      "a watchdog role for the fourth estate"
+    ],
+    "examples": [
+      "A free fourth estate is essential for holding powerful people to account.",
+      "Some fear that the collapse of local newspapers has weakened the fourth estate in small towns."
+    ],
+    "cloze": "In a healthy democracy, ____ exposes corruption that politicians would prefer to hide.",
+    "clozeAnswer": "the fourth estate",
+    "register": "formal",
+    "commonMistake": "Learners use 'the fourth estate' for property or a fourth building. It is a fixed, formal term for the press. In normal speech, 'the press' or 'the media' is more common.",
+    "tags": [
+      "media",
+      "journalism",
+      "politics"
+    ],
+    "synonyms": [
+      "the press",
+      "the news media",
+      "journalists"
+    ]
+  }
+]
