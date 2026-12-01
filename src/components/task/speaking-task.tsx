@@ -138,7 +138,7 @@ export function SpeakingTask(p: SpeakingTaskProps) {
 
   const stopSpeaking = () => {
     talk.pause();
-    recorder.current?.state === "recording" && recorder.current.stop();
+    if (recorder.current?.state === "recording") recorder.current.stop();
     recog.current?.stop();
     setRecording(false);
     setListening(false);

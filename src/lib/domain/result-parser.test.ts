@@ -158,3 +158,16 @@ describe("parseResult: failures fall back to a score found in text", () => {
     expect(normalizeCategory(undefined)).toBe("other");
   });
 });
+
+describe("parseResult: real replies", () => {
+  it("a real Claude reply to the writing_general prompt (tests/fixtures/claude-reply-writing.md)", async () => {
+    const { readFileSync } = await import("node:fs");
+    const text = readFileSync("tests/fixtures/claude-reply-writing.md", "utf8");
+    const r = ok(text);
+    expect(r.overall).toBeGreaterThanOrEqual(0);
+    expect(Object.keys(r.criteria).sort()).toEqual(["coherence", "grammar", "task", "vocabulary"]);
+    expect(r.mistakes.length).toBeGreaterThanOrEqual(3);
+    expect(r.upgrades.length).toBeGreaterThanOrEqual(3);
+    expect(r.focus_next).toBeTruthy();
+  });
+});

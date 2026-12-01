@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Lightbulb } from "lucide-react";
-import { getAccentUnit, getScenario, getSpeaking, getWriting } from "@/content";
+import { getAccentUnit, getGrammarUnit, getScenario, getSpeaking, getWriting } from "@/content";
+import { GrammarUnitView } from "@/components/task/grammar-unit";
+import { MistakeReview } from "@/components/task/mistake-review";
+import { VocabSession } from "@/components/task/vocab-session";
+import { getMistakeCards } from "@/lib/server/mistakes";
+import { getVocabSession } from "@/lib/server/vocab";
 import type { PromptKind } from "../../../../../content/prompts";
 import { PageShell } from "@/components/page-header";
 import { CheckHistory } from "@/components/task/check-history";
@@ -237,6 +242,34 @@ export default async function TaskPage({ params }: PageProps<"/task/[id]">) {
   } else if (task.task_type === "real_work_check") {
     intro = <p className="text-muted-foreground">Paste a real message before you send it. You get a corrected, send-ready version first, then feedback and a bonus score.</p>;
     body = <RealWorkTask taskId={task.id} defaultProvider={provider} baseVars={common} />;
+  } else if (task.task_type === "vocab_session") {
+    const session = await getVocabSession(supabase, userId, {
+      today: task.local_date,
+      newPerDay: profile.new_items_per_day,
+      stage: stages.writing.stage,
+      quiz: !!meta.quiz,
+    });
+    intro = <p className="text-muted-foreground">Recall each phrase before you reveal it. Rate yourself honestly: the schedule depends on it.</p>;
+    body = (
+      <VocabSession
+        taskId={task.id}
+        review={session.review}
+        fresh={session.fresh}
+        quiz={session.quiz}
+        defaultProvider={provider}
+        baseVars={common}
+        alreadyDone={task.status === "done"}
+      />
+    );
+  } else if (task.task_type === "mistake_review") {
+    const cards = await getMistakeCards(supabase, userId, task.local_date);
+    intro = <p className="text-muted-foreground">Your own mistakes come back until they stay fixed. Correct each sentence, then check.</p>;
+    body = <MistakeReview taskId={task.id} cards={cards} alreadyDone={task.status === "done"} />;
+  } else if (task.task_type === "grammar_unit") {
+    const unit = task.content_id ? getGrammarUnit(task.content_id) : null;
+    if (!unit) notFound();
+    intro = <p className="text-muted-foreground">This week&apos;s unit, chosen from your most frequent mistakes. Read the rule, then answer 10 questions.</p>;
+    body = <GrammarUnitView unit={unit} taskId={task.id} />;
   } else {
     body = <OtherTask task={task} />;
   }

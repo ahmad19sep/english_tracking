@@ -26,3 +26,11 @@ Plan, assumptions and questions sent. Building with the brief's defaults.
 - On save: one atomic RPC stores the check, marks the task done, merges mistakes into the Mistake Bank; upgrades become one-tap deck cards; score shown beside the rolling average; deck phrases found in the text are marked "used in the wild".
 - Writing screen (prompt, word range, timer, try-to-use phrases, ruled editor, live word count, autosave, Recharts chart for Academic Task 1), rewrite screen (first version and feedback), speaking screen (cue card, prep timer and notes, MediaRecorder record/playback/download, live transcript via SpeechRecognition where it exists, dictation or paste, WPM, 4 pronunciation self-checks, voice-mode prompt), client role-play, real-message check.
 - E2E: by-hand writing save in under a minute; paste path on speaking fills the Mistake Bank and adds an upgrade to the deck.
+
+## Phase 4: Memory ✅
+- Vocabulary: SM-2 scheduling (Again/Hard/Good/Easy with next-interval labels), due reviews first, then today's new items (own cards first, then seed items in teaching order), cloze fronts, full new-item card (simple meaning, American IPA, collocations, 2 examples, register, common mistake, browser text-to-speech), Saturday weekly quiz, "Use it" sentences with optional AI check.
+- Deck: counts by state, search, filters (state, source, tag, used in the wild), add your own phrase, delete own cards.
+- Mistake Bank: grouped by category with counts, active/fixed, last seen; each category opens its examples and matching grammar unit. Mistake review flashcards (yesterday's first); fixed after 3 correct in a row and 14 days unseen.
+- Grammar units: lesson card, 10 auto-marked items (choice, gap, correction), score out of 10, saved to grammar_attempts.
+- A real Claude reply to the writing prompt is kept as a parser fixture and parses fully.
+- E2E: a full vocabulary session; mistakes from a check reach the Mistake Bank and next day's review.
