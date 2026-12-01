@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { getClientPhrase, getVocab } from "@/content";
+import { vocabCefr, vocabKind } from "@/content/schemas";
+import { WORD_TYPE_LABEL } from "@/lib/domain/word-catalog";
 import { PageHeader, PageShell, Section } from "@/components/page-header";
 import { buttonVariants } from "@/components/ui/button";
 import { requireLearner } from "@/lib/server/auth";
@@ -43,7 +45,7 @@ export default async function WordDetailPage({ params }: PageProps<"/words/[id]"
       </Link>
 
       <PageHeader
-        eyebrow={vocab ? `${vocab.category} vocabulary · Stage ${vocab.stage}` : `Client phrase · ${clientPhrase!.situation.replaceAll("-", " ")}`}
+        eyebrow={vocab ? `${WORD_TYPE_LABEL[vocabKind(vocab)].replace(/s$/, "")} · ${vocabCefr(vocab)} · ${vocab.category}` : `Client phrase · ${clientPhrase!.situation.replaceAll("-", " ")}`}
         title={item.phrase}
         subtitle={vocab ? [vocab.pos, vocab.ipa, vocab.register].join(" · ") : `${clientPhrase!.tone} tone`}
       />
@@ -61,6 +63,33 @@ export default async function WordDetailPage({ params }: PageProps<"/words/[id]"
           <Section title="Meaning">
             <p className="rounded-2xl border bg-card p-5 text-lg leading-relaxed">{vocab.meaning}</p>
           </Section>
+
+          {(vocab.family?.length || vocab.synonyms?.length || vocab.opposites?.length) ? (
+            <section className="mt-8 grid gap-3 sm:grid-cols-3">
+              {vocab.family?.length ? (
+                <div className="rounded-2xl border bg-card p-4 sm:col-span-1">
+                  <h2 className="text-sm font-medium text-muted-foreground">Word family</h2>
+                  <ul className="mt-2 grid gap-1">
+                    {vocab.family.map((w) => (
+                      <li key={w}>{w}</li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+              {vocab.synonyms?.length ? (
+                <div className="rounded-2xl border bg-card p-4">
+                  <h2 className="text-sm font-medium text-muted-foreground">Similar meaning</h2>
+                  <p className="mt-2">{vocab.synonyms.join(", ")}</p>
+                </div>
+              ) : null}
+              {vocab.opposites?.length ? (
+                <div className="rounded-2xl border bg-card p-4">
+                  <h2 className="text-sm font-medium text-muted-foreground">Opposite</h2>
+                  <p className="mt-2">{vocab.opposites.join(", ")}</p>
+                </div>
+              ) : null}
+            </section>
+          ) : null}
 
           <Section title="Common combinations" description="Natural words that often appear with this item.">
             <ul className="flex flex-wrap gap-2">

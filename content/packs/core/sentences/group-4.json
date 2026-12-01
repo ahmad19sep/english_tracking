@@ -1,0 +1,2133 @@
+[
+  {
+    "id": "sp-describing-trends-01",
+    "function": "describing-trends",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ rose steadily from ___ to ___.",
+    "use": "Use it to describe a slow, continuous increase between two points.",
+    "examples": [
+      "Our monthly website traffic rose steadily from 12,000 to 19,000 visits over the year.",
+      "Sign-ups to the newsletter rose steadily from January to June.",
+      "In the chart, the share of students who study online rose steadily from one in five to one in three."
+    ],
+    "note": "\"Rise\" has no object (sales rose); \"raise\" needs one (we raised prices). The past forms are \"rose\" and \"risen\", never \"rised\".",
+    "drill": {
+      "unscramble": "Our monthly revenue rose steadily from March to September.",
+      "gap": {
+        "prompt": "Visits to the help page ____ from 300 to 900 a week after the update.",
+        "answer": "rose steadily",
+        "accept": [
+          "increased steadily",
+          "grew steadily",
+          "climbed steadily",
+          "rose gradually",
+          "increased gradually",
+          "grew gradually",
+          "climbed gradually"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern with \"rose steadily\".",
+        "prompt": "Sales went up slowly but all the time between January and June.",
+        "answer": "Sales rose steadily from January to June.",
+        "accept": [
+          "Sales rose steadily between January and June",
+          "Sales rose steadily from January through June"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-02",
+    "function": "describing-trends",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "There was a sharp ___ in ___ between ___ and ___.",
+    "use": "Use it to describe a fast, big change with a noun instead of a verb.",
+    "examples": [
+      "There was a sharp increase in support tickets between Monday and Wednesday.",
+      "There was a sharp drop in ad clicks between May and July.",
+      "There was a sharp rise in job applications between the first and second rounds of hiring."
+    ],
+    "note": "Use \"in\" for the thing that changed (an increase in sales) and \"of\" for the amount (an increase of 20%). \"An increase of sales\" is wrong.",
+    "drill": {
+      "unscramble": "There was a sharp drop in orders between June and August.",
+      "gap": {
+        "prompt": "There was a sharp ____ costs after we switched to a cheaper hosting plan.",
+        "answer": "drop in",
+        "accept": [
+          "fall in",
+          "decrease in",
+          "decline in",
+          "reduction in",
+          "cut in"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"There was a sharp ___ in ___\".",
+        "prompt": "Complaints went up very quickly between March and April.",
+        "answer": "There was a sharp increase in complaints between March and April.",
+        "accept": [
+          "There was a sharp rise in complaints between March and April",
+          "There was a sharp jump in complaints between March and April",
+          "There was a sharp increase in the number of complaints between March and April",
+          "There was a sharp rise in the number of complaints between March and April"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-03",
+    "function": "describing-trends",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ peaked at ___ in ___ and then ___.",
+    "use": "Use it to say when something reached its highest point and what happened after that.",
+    "examples": [
+      "Traffic to the online store peaked at 8,000 visits in December and then fell back in January.",
+      "Our average response time peaked at six hours during launch week and then improved.",
+      "Enrollment in the course peaked at 120 students in September and then slowly declined."
+    ],
+    "note": "\"Peak\" is a verb here: say \"peaked at 80\" or \"reached a peak of 80\", not \"reached the peak at 80\".",
+    "drill": {
+      "unscramble": "Website traffic peaked at 5,000 visits in May and then dropped.",
+      "gap": {
+        "prompt": "Demand for the service ____ 400 orders in July and then leveled off.",
+        "answer": "peaked at",
+        "accept": [
+          "reached a peak of",
+          "hit a peak of",
+          "peaked at around",
+          "peaked at about"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"peaked at\".",
+        "prompt": "Downloads reached their highest number, 2,000, in April and after that they went down.",
+        "answer": "Downloads peaked at 2,000 in April and then went down.",
+        "accept": [
+          "Downloads peaked at 2,000 in April and then fell",
+          "Downloads peaked at 2,000 in April and then declined",
+          "Downloads peaked at 2,000 in April and then dropped",
+          "Downloads peaked at 2,000 in April and then decreased"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-04",
+    "function": "describing-trends",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ remained stable at around ___ throughout ___.",
+    "use": "Use it to say that a number did not change much over a period.",
+    "examples": [
+      "Our monthly churn remained stable at around 3% throughout the year.",
+      "The number of active users remained stable at around 2,000 throughout the summer.",
+      "Average class size remained stable at around 25 students throughout the decade."
+    ],
+    "note": "Use \"remained\" or \"stayed\" with an adjective (stable, steady, flat), not an adverb: \"remained stable\", not \"remained stably\".",
+    "drill": {
+      "unscramble": "Prices remained stable at around ten dollars throughout the year.",
+      "gap": {
+        "prompt": "The team's workload ____ around 40 hours a week throughout the project.",
+        "answer": "remained stable at",
+        "accept": [
+          "stayed stable at",
+          "remained steady at",
+          "stayed steady at",
+          "remained constant at",
+          "stayed constant at",
+          "remained flat at",
+          "stayed flat at",
+          "held steady at"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using \"remained stable\".",
+        "prompt": "The number of clients didn't really change. It was about 50 all year.",
+        "answer": "The number of clients remained stable at around 50 throughout the year.",
+        "accept": [
+          "The number of clients remained stable at about 50 throughout the year",
+          "The number of clients remained stable at roughly 50 throughout the year",
+          "The number of clients remained stable at approximately 50 throughout the year"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-05",
+    "function": "describing-trends",
+    "stage": 2,
+    "register": "academic",
+    "pattern": "___ experienced a gradual decline, falling from ___ to ___ over ___.",
+    "use": "Use it in a report to describe a slow fall and give the start and end figures in one sentence.",
+    "examples": [
+      "The agency's print advertising budget experienced a gradual decline, falling from $20,000 to $8,000 over five years.",
+      "Attendance at the weekly meeting experienced a gradual decline, falling from 30 people to 12 over the quarter.",
+      "Average reply time experienced a gradual decline, falling from two days to six hours over the year."
+    ],
+    "note": "The \"-ing\" clause must have the same subject as the main clause: the budget experienced a decline and the budget was falling.",
+    "drill": {
+      "unscramble": "Phone sales experienced a gradual decline, falling from 500 to 300 units.",
+      "gap": {
+        "prompt": "Paper invoices experienced a gradual decline, ____ 60% to 10% of all invoices over three years.",
+        "answer": "falling from",
+        "accept": [
+          "dropping from",
+          "decreasing from",
+          "declining from",
+          "going down from"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern with \"falling from ... to ...\".",
+        "prompt": "Newspaper subscriptions slowly went down over ten years. They went from 9,000 to 4,000.",
+        "answer": "Newspaper subscriptions experienced a gradual decline, falling from 9,000 to 4,000 over ten years.",
+        "accept": [
+          "Newspaper subscriptions experienced a gradual decline, falling from 9,000 to 4,000 over a decade",
+          "Newspaper subscriptions experienced a gradual decline, falling from 9,000 to 4,000 over the course of ten years",
+          "Newspaper subscriptions experienced a gradual decline over ten years, falling from 9,000 to 4,000",
+          "Over ten years, newspaper subscriptions experienced a gradual decline, falling from 9,000 to 4,000"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-06",
+    "function": "describing-trends",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___ more than doubled, from ___ to ___.",
+    "use": "Use it to describe a big increase with a multiple (doubled, tripled) instead of a percentage.",
+    "examples": [
+      "Our client base more than doubled in two years, from 18 to 41 accounts.",
+      "Mobile orders more than doubled over the holiday season, from 600 to 1,350.",
+      "The cost of the software license more than doubled, from $10 to $25 per user."
+    ],
+    "note": "\"Double\", \"triple\" and \"halve\" are verbs: say \"sales doubled\", not \"sales increased two times\". For a trend, use the active form (\"sales doubled\"); \"were doubled\" means someone doubled them on purpose.",
+    "drill": {
+      "unscramble": "The monthly price of our basic plan has more than doubled.",
+      "gap": {
+        "prompt": "The number of freelance projects on the platform ____ in two years, from about 200 to 450.",
+        "answer": "more than doubled",
+        "accept": [
+          "has more than doubled"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"more than doubled\".",
+        "prompt": "We had 40 students last year and 95 this year.",
+        "answer": "The number of students more than doubled, from 40 to 95.",
+        "accept": [
+          "The number of students more than doubled from 40 to 95",
+          "The number of students has more than doubled, from 40 to 95",
+          "The number of students has more than doubled from 40 to 95",
+          "The number of students more than doubled, going from 40 to 95",
+          "The number of students more than doubled in a year, from 40 to 95",
+          "The number of students more than doubled in one year, from 40 to 95",
+          "The number of students has more than doubled in a year, from 40 to 95",
+          "Our number of students more than doubled, from 40 to 95"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-07",
+    "function": "describing-trends",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "After a slow start, ___ picked up in ___.",
+    "use": "Use it, often in speech, to say something began slowly and then grew or improved.",
+    "examples": [
+      "After a slow start, sales picked up in the second quarter.",
+      "After a slow start, the project picked up once the client approved the designs.",
+      "After a slow start, attendance picked up when we moved the workshop online."
+    ],
+    "note": "Here \"pick up\" has no object and means \"improve or increase\"; do not confuse it with \"pick something up\" (collect it).",
+    "drill": {
+      "unscramble": "After a slow start, bookings picked up in the spring.",
+      "gap": {
+        "prompt": "After a slow start, demand for the new feature ____ in March.",
+        "answer": "picked up",
+        "accept": [
+          "took off",
+          "increased",
+          "grew",
+          "rose",
+          "started to pick up",
+          "began to pick up",
+          "improved"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a natural spoken style using \"After a slow start, ___ picked up\".",
+        "prompt": "At first we didn't get many leads, but the number increased in the summer.",
+        "answer": "After a slow start, leads picked up in the summer.",
+        "accept": [
+          "After a slow start, the number of leads picked up in the summer",
+          "After a slow start, leads picked up over the summer",
+          "After a slow start, the number of leads picked up over the summer",
+          "After a slow start, leads picked up during the summer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-08",
+    "function": "describing-trends",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "___ fluctuated between ___ and ___ before settling at ___.",
+    "use": "Use it to describe a number that went up and down several times and then became steady.",
+    "examples": [
+      "The exchange rate fluctuated between 1.05 and 1.15 before settling at 1.10.",
+      "Weekly sign-ups fluctuated between 80 and 140 before settling at around 110.",
+      "Server response times fluctuated between 200 and 900 milliseconds before settling at 300."
+    ],
+    "note": "\"Fluctuate\" means going up and down again and again; do not use it for one rise or one fall, and say \"fluctuated between\", not \"fluctuated from\".",
+    "drill": {
+      "unscramble": "Ad costs fluctuated between two and five dollars before settling at three.",
+      "gap": {
+        "prompt": "Our conversion rate ____ 1% and 3% for months before settling at 2%.",
+        "answer": "fluctuated between",
+        "accept": [
+          "varied between",
+          "swung between",
+          "moved between",
+          "went up and down between",
+          "bounced between"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using \"fluctuated between ... before settling at\".",
+        "prompt": "Traffic kept going up and down, from 2,000 to 6,000 visits, and then it stayed at about 4,000.",
+        "answer": "Traffic fluctuated between 2,000 and 6,000 visits before settling at about 4,000.",
+        "accept": [
+          "Traffic fluctuated between 2,000 and 6,000 visits before settling at about 4,000 visits",
+          "Traffic fluctuated between 2,000 and 6,000 visits before finally settling at about 4,000",
+          "Traffic fluctuated between 2,000 and 6,000 visits before settling at around 4,000",
+          "Traffic fluctuated between 2,000 and 6,000 visits before settling at around 4,000 visits",
+          "Traffic fluctuated between 2,000 and 6,000 visits before finally settling at around 4,000",
+          "Traffic fluctuated between 2,000 and 6,000 visits before settling at roughly 4,000",
+          "Traffic fluctuated between 2,000 and 6,000 visits before settling at roughly 4,000 visits",
+          "Traffic fluctuated between 2,000 and 6,000 visits before finally settling at roughly 4,000",
+          "Traffic fluctuated between 2,000 and 6,000 visits before settling at approximately 4,000",
+          "Traffic fluctuated between 2,000 and 6,000 visits before settling at approximately 4,000 visits",
+          "Traffic fluctuated between 2,000 and 6,000 visits before finally settling at approximately 4,000"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-09",
+    "function": "describing-trends",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "The period ___ was marked by a sustained ___ in ___.",
+    "use": "Use it in formal writing to sum up the main trend of a whole period.",
+    "examples": [
+      "The period after the redesign was marked by a sustained rise in returning visitors.",
+      "The years following the policy change were marked by a sustained fall in youth unemployment.",
+      "The second half of the year was marked by a sustained increase in client referrals."
+    ],
+    "note": "\"Sustained\" means it lasted a long time, so do not use it for a short spike. Keep the passive: \"was marked by\", not \"marked by\" alone.",
+    "drill": {
+      "unscramble": "The final quarter was marked by a sustained increase in demand.",
+      "gap": {
+        "prompt": "The months after the price change were ____ a sustained drop in cancellations.",
+        "answer": "marked by",
+        "accept": [
+          "characterized by",
+          "defined by"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in an academic style using \"was marked by a sustained ___\".",
+        "prompt": "In the second half of the decade, the number of people working from home kept going up.",
+        "answer": "The second half of the decade was marked by a sustained increase in the number of people working from home.",
+        "accept": [
+          "The second half of the decade was marked by a sustained rise in the number of people working from home",
+          "The second half of the decade was marked by sustained growth in the number of people working from home",
+          "The second half of the decade was marked by a sustained rise in home working",
+          "The second half of the decade was marked by a sustained increase in remote work"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-10",
+    "function": "describing-trends",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "___ continued its upward trend, albeit at a slower pace than ___.",
+    "use": "Use it to say a trend continued but add an important limit in a short, formal way.",
+    "examples": [
+      "Revenue continued its upward trend in the final quarter, albeit at a slower pace than in the first half of the year.",
+      "Online enrollment continued its upward trend, albeit at a slower pace than in the previous year.",
+      "Our use of freelance designers continued its upward trend, albeit at a slower pace than before."
+    ],
+    "note": "\"Albeit\" is followed by a word or phrase, not a full clause: \"albeit slowly\" or \"albeit at a slower pace\", not \"albeit it was slow\".",
+    "drill": {
+      "unscramble": "Sales continued their upward trend, albeit at a slower pace than before.",
+      "gap": {
+        "prompt": "Membership continued to grow, ____ at a much slower rate than last year.",
+        "answer": "albeit",
+        "accept": [
+          "though",
+          "although",
+          "but",
+          "if"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the sentences using \"albeit\".",
+        "prompt": "Downloads kept growing. But they grew more slowly than in the spring.",
+        "answer": "Downloads continued their upward trend, albeit at a slower pace than in the spring.",
+        "accept": [
+          "Downloads continued their upward trend, albeit at a slower rate than in the spring",
+          "Downloads continued their upward trend, albeit more slowly than in the spring",
+          "Downloads continued to grow, albeit at a slower pace than in the spring",
+          "Downloads continued to grow, albeit at a slower rate than in the spring",
+          "Downloads continued to grow, albeit more slowly than in the spring",
+          "Downloads kept growing, albeit at a slower pace than in the spring",
+          "Downloads kept growing, albeit at a slower rate than in the spring",
+          "Downloads kept growing, albeit more slowly than in the spring",
+          "Downloads continued growing, albeit at a slower pace than in the spring",
+          "Downloads continued growing, albeit at a slower rate than in the spring",
+          "Downloads continued growing, albeit more slowly than in the spring"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-11",
+    "function": "describing-trends",
+    "stage": 3,
+    "register": "business",
+    "pattern": "___ is trending upward, and if that holds, we can expect ___.",
+    "use": "Use it in a meeting or update to describe a current trend and say what it means for the future.",
+    "examples": [
+      "Mobile traffic is trending upward, and if that holds, we can expect most orders to come from phones by next year.",
+      "Support tickets are trending downward, and if that holds, we can expect to cut weekend support hours in the spring.",
+      "Client retention is trending upward, and if that holds, we can expect steadier revenue next quarter."
+    ],
+    "note": "\"Trend\" as a verb (\"is trending upward\") is normal in business talk; in academic writing, prefer \"shows an upward trend\".",
+    "drill": {
+      "unscramble": "Our churn rate is trending downward, and if that holds, we can expect more renewals.",
+      "gap": {
+        "prompt": "Average order value ____ upward, and if that holds, we can expect a stronger quarter.",
+        "answer": "is trending",
+        "accept": [
+          "has been trending"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it for a meeting using \"is trending ___, and if that holds, we can expect ___\".",
+        "prompt": "Sign-ups are going up at the moment. If this continues, we will probably hit our target in June.",
+        "answer": "Sign-ups are trending upward, and if that holds, we can expect to hit our target in June.",
+        "accept": [
+          "Sign-ups are trending upward and if that holds, we can expect to hit our target in June",
+          "Sign-ups are trending upward, and if that holds we can expect to hit our target in June",
+          "Sign-ups are trending upward and if that holds we can expect to hit our target in June",
+          "Sign-ups are trending upward, and if that holds, we can expect to reach our target in June",
+          "Sign-ups are trending upward and if that holds, we can expect to reach our target in June",
+          "Sign-ups are trending upward, and if that holds we can expect to reach our target in June",
+          "Sign-ups are trending upward and if that holds we can expect to reach our target in June",
+          "Sign-ups are trending up, and if that holds, we can expect to hit our target in June",
+          "Sign-ups are trending up and if that holds, we can expect to hit our target in June",
+          "Sign-ups are trending up, and if that holds we can expect to hit our target in June",
+          "Sign-ups are trending up and if that holds we can expect to hit our target in June",
+          "Sign-ups are trending up, and if that holds, we can expect to reach our target in June",
+          "Sign-ups are trending up and if that holds, we can expect to reach our target in June",
+          "Sign-ups are trending up, and if that holds we can expect to reach our target in June",
+          "Sign-ups are trending up and if that holds we can expect to reach our target in June"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-12",
+    "function": "describing-trends",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "What began as ___ has since become ___.",
+    "use": "Use it to show how a small trend or project grew into something much bigger.",
+    "examples": [
+      "What began as a handful of remote contractors has since become a fully distributed team of forty.",
+      "What began as a niche interest among developers has since become a standard part of web design.",
+      "What began as a temporary measure during the office renovation has since become the company's permanent hybrid policy."
+    ],
+    "note": "\"What began as\" takes a singular verb, even with a plural noun: \"What began as two clients has since become...\".",
+    "drill": {
+      "unscramble": "What began as a side project has since become our main source of income.",
+      "gap": {
+        "prompt": "____ a small experiment has since become the core of our marketing strategy.",
+        "answer": "What began as",
+        "accept": [
+          "What started as"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more elegant style using \"What began as ___ has since become ___\".",
+        "prompt": "At first it was a weekly newsletter. Now it is a paid community with 3,000 members.",
+        "answer": "What began as a weekly newsletter has since become a paid community with 3,000 members.",
+        "accept": [
+          "What began as a weekly newsletter has since grown into a paid community with 3,000 members",
+          "What began as a weekly newsletter has now become a paid community with 3,000 members",
+          "What began as a weekly newsletter has now grown into a paid community with 3,000 members",
+          "What started as a weekly newsletter has since become a paid community with 3,000 members",
+          "What started as a weekly newsletter has since grown into a paid community with 3,000 members",
+          "What started as a weekly newsletter has now become a paid community with 3,000 members",
+          "What started as a weekly newsletter has now grown into a paid community with 3,000 members"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-trends-13",
+    "function": "describing-trends",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "Far from ___, ___ has shown signs of ___.",
+    "use": "Use it to say the real trend is the opposite of what people expected.",
+    "examples": [
+      "Far from leveling off, demand for video content has shown signs of accelerating.",
+      "Far from recovering, the market for printed brochures has shown signs of shrinking further.",
+      "Far from slowing down, interest in the course has shown signs of growing since the price increase."
+    ],
+    "note": "After \"far from\" use an \"-ing\" form or a noun (\"far from slowing\", \"far from a decline\"), never a full clause.",
+    "drill": {
+      "unscramble": "Far from slowing down, growth in subscriptions has shown signs of accelerating.",
+      "gap": {
+        "prompt": "____ declining, the number of freelance projects has shown signs of recovering this year.",
+        "answer": "Far from",
+        "accept": [
+          "Rather than"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"Far from ___, ___ has shown signs of ___\".",
+        "prompt": "People expected client demand to fall, but it hasn't. In fact, it seems to be rising.",
+        "answer": "Far from falling, client demand has shown signs of rising.",
+        "accept": [
+          "Far from falling, client demand has shown signs of increasing",
+          "Far from falling, client demand has shown signs of growing",
+          "Far from declining, client demand has shown signs of rising",
+          "Far from declining, client demand has shown signs of increasing",
+          "Far from declining, client demand has shown signs of growing",
+          "Far from dropping, client demand has shown signs of rising",
+          "Far from dropping, client demand has shown signs of increasing",
+          "Far from dropping, client demand has shown signs of growing",
+          "Far from decreasing, client demand has shown signs of rising",
+          "Far from decreasing, client demand has shown signs of increasing",
+          "Far from decreasing, client demand has shown signs of growing"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-01",
+    "function": "comparing-data",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ was considerably higher than ___.",
+    "use": "Use it to say that one figure is a lot bigger than another.",
+    "examples": [
+      "The cost of the custom design was considerably higher than the price of the template.",
+      "Engagement on video posts was considerably higher than on image posts.",
+      "Spending on software was considerably lower than we had expected."
+    ],
+    "note": "Before a comparative, use \"much\", \"far\" or \"considerably\", not \"very\": \"much higher\", never \"very higher\".",
+    "drill": {
+      "unscramble": "Hosting costs were considerably higher than the client had expected.",
+      "gap": {
+        "prompt": "The response rate for personal emails was ____ than for the newsletter.",
+        "answer": "considerably higher",
+        "accept": [
+          "much higher",
+          "far higher",
+          "significantly higher",
+          "substantially higher",
+          "a lot higher",
+          "considerably greater",
+          "much greater",
+          "far greater",
+          "significantly greater",
+          "substantially greater"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"considerably higher than\".",
+        "prompt": "Our competitor's prices are a lot more than ours.",
+        "answer": "Our competitor's prices are considerably higher than ours.",
+        "accept": [
+          "Our competitor's prices are considerably higher than our prices"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-02",
+    "function": "comparing-data",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Compared with ___, ___.",
+    "use": "Use it to put one figure or option next to another so the difference is clear.",
+    "examples": [
+      "Compared with last year, we lost far fewer clients in the first quarter.",
+      "Compared with email, live chat gets a much faster response from customers.",
+      "Compared with the old homepage, the new design keeps visitors on the site twice as long."
+    ],
+    "note": "Say \"Compared with\" or \"Compared to\" (both are fine), not \"Comparing with\" or \"In compare with\".",
+    "drill": {
+      "unscramble": "Compared with the old system, the new one is much faster.",
+      "gap": {
+        "prompt": "____ the previous version, the new app uses half as much memory.",
+        "answer": "Compared with",
+        "accept": [
+          "Compared to",
+          "In comparison with",
+          "In comparison to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it starting with \"Compared with\".",
+        "prompt": "Train tickets are cheaper than plane tickets for this trip.",
+        "answer": "Compared with plane tickets, train tickets are cheaper for this trip.",
+        "accept": [
+          "Compared to plane tickets, train tickets are cheaper for this trip",
+          "Compared with plane tickets, train tickets for this trip are cheaper",
+          "Compared to plane tickets, train tickets for this trip are cheaper"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-03",
+    "function": "comparing-data",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ accounted for the largest share of ___, at ___.",
+    "use": "Use it to say which part of a total was the biggest, and give the figure.",
+    "examples": [
+      "Website projects accounted for the largest share of our revenue, at 45%.",
+      "Rent accounted for the largest share of monthly costs, at just over a third.",
+      "Mobile users accounted for the largest share of visitors, at around 60%."
+    ],
+    "note": "\"Account for\" means \"make up\" here; do not drop \"for\" (\"accounted the largest share\" is wrong).",
+    "drill": {
+      "unscramble": "Design work accounted for the largest share of our income.",
+      "gap": {
+        "prompt": "Salaries ____ the largest share of the budget, at 52%.",
+        "answer": "accounted for",
+        "accept": [
+          "made up",
+          "represented",
+          "comprised",
+          "constituted"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"accounted for the largest share of ___, at ___\".",
+        "prompt": "The biggest part of our traffic, about 55%, came from search engines.",
+        "answer": "Search engines accounted for the largest share of our traffic, at about 55%.",
+        "accept": [
+          "Search engines accounted for the largest share of traffic, at about 55%",
+          "Search engines accounted for the largest share of our traffic, at around 55%",
+          "Search engines accounted for the largest share of traffic, at around 55%",
+          "Search engines accounted for the largest share of our traffic, at roughly 55%",
+          "Search engines accounted for the largest share of traffic, at roughly 55%",
+          "Search engines accounted for the largest share of our traffic, at approximately 55%",
+          "Search engines accounted for the largest share of traffic, at approximately 55%"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-04",
+    "function": "comparing-data",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ is twice as ___ as ___.",
+    "use": "Use it to compare two things by saying how many times bigger or more one is.",
+    "examples": [
+      "The premium plan is twice as expensive as the basic plan.",
+      "In our last campaign, video ads were three times as effective as banner ads.",
+      "Writing the proposal took twice as long as we had planned."
+    ],
+    "note": "Use \"as\" + the base adjective + \"as\": \"twice as fast as\", not \"twice faster than\" or \"two times as faster\".",
+    "drill": {
+      "unscramble": "The new server is twice as fast as the old one.",
+      "gap": {
+        "prompt": "The last project took three weeks and this one took six, so it took ____ as the last one.",
+        "answer": "twice as long",
+        "accept": [
+          "two times as long"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"twice as ___ as\".",
+        "prompt": "The agency charges $100 an hour. The freelancer charges $50 an hour.",
+        "answer": "The agency is twice as expensive as the freelancer.",
+        "accept": [
+          "The agency charges twice as much as the freelancer",
+          "The agency is two times as expensive as the freelancer",
+          "The agency's rate is twice as high as the freelancer's",
+          "The agency's hourly rate is twice as high as the freelancer's"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-05",
+    "function": "comparing-data",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "The figure for ___ was ___, compared with ___ for ___.",
+    "use": "Use it in reports and IELTS Task 1 to give two numbers side by side.",
+    "examples": [
+      "The figure for mobile visits was 68%, compared with 32% for desktop.",
+      "The figure for the design team was 12 hours of overtime, compared with 30 for the developers.",
+      "The figure for repeat clients was $90,000, compared with $35,000 for new clients."
+    ],
+    "note": "Use \"figure\" (singular) for one number, and do not repeat the full noun: \"compared with 32% for desktop\" is enough.",
+    "drill": {
+      "unscramble": "The figure for our own team was 54%, compared with 46% for theirs.",
+      "gap": {
+        "prompt": "The figure for email was 21%, ____ 9% for social media.",
+        "answer": "compared with",
+        "accept": [
+          "compared to",
+          "as opposed to",
+          "as against"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the two sentences using \"The figure for ___ was ___, compared with ___ for ___\".",
+        "prompt": "Full-time staff made up 70% of the team. Contractors made up 30%.",
+        "answer": "The figure for full-time staff was 70%, compared with 30% for contractors.",
+        "accept": [
+          "The figure for full-time staff was 70% compared with 30% for contractors",
+          "The figure for full-time staff was 70%, compared to 30% for contractors",
+          "The figure for full-time staff was 70% compared to 30% for contractors"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-06",
+    "function": "comparing-data",
+    "stage": 2,
+    "register": "academic",
+    "pattern": "___, whereas ___.",
+    "use": "Use it to show two very different or opposite figures or groups in one sentence.",
+    "examples": [
+      "Spending on paid ads fell by 20%, whereas spending on content marketing rose by 15%.",
+      "Most junior staff preferred remote work, whereas most managers wanted more office days.",
+      "Small clients usually pay on time, whereas large companies often take 60 days or more."
+    ],
+    "note": "Put a comma before \"whereas\" when it joins two clauses; it is for written or careful speech, so do not use it as a casual \"but\" in chat.",
+    "drill": {
+      "unscramble": "The junior designers liked the new tool, whereas their managers found it confusing.",
+      "gap": {
+        "prompt": "Freelancers can start immediately, ____ agencies usually need two weeks' notice.",
+        "answer": "whereas",
+        "accept": [
+          "while",
+          "but"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the two sentences with \"whereas\".",
+        "prompt": "Desktop users read the whole page. Mobile users usually stop after the first screen.",
+        "answer": "Desktop users read the whole page, whereas mobile users usually stop after the first screen.",
+        "accept": [
+          "Desktop users read the whole page whereas mobile users usually stop after the first screen",
+          "Mobile users usually stop after the first screen, whereas desktop users read the whole page",
+          "Whereas desktop users read the whole page, mobile users usually stop after the first screen",
+          "Whereas mobile users usually stop after the first screen, desktop users read the whole page"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-07",
+    "function": "comparing-data",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "The figures for ___ and ___ were almost identical, at around ___.",
+    "use": "Use it to say that two numbers were very close or the same.",
+    "examples": [
+      "The figures for Monday and Friday were almost identical, at around 300 orders.",
+      "The figures for the two landing pages were almost identical, at around 4% conversion.",
+      "The figures for the morning and evening classes were almost identical, at around 20 students each."
+    ],
+    "note": "Say \"similar to\" and \"the same as\", not \"similar with\" or \"the same like\".",
+    "drill": {
+      "unscramble": "The figures for both teams were almost identical, at around ninety percent.",
+      "gap": {
+        "prompt": "The figures for the two ads were ____, at around 2,000 clicks each.",
+        "answer": "almost identical",
+        "accept": [
+          "nearly identical",
+          "virtually identical",
+          "practically identical",
+          "very similar",
+          "almost the same",
+          "nearly the same",
+          "virtually the same",
+          "roughly the same",
+          "about the same"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"The figures for ___ and ___ were almost identical\".",
+        "prompt": "Sales in March were about 500, and sales in April were about 500 too.",
+        "answer": "The figures for March and April were almost identical, at around 500.",
+        "accept": [
+          "The figures for March and April were almost identical, at about 500",
+          "The figures for March and April were almost identical, at about 500 sales",
+          "The figures for March and April were almost identical, at around 500 sales",
+          "The figures for March and April were almost identical, at roughly 500",
+          "The figures for March and April were almost identical, at roughly 500 sales",
+          "The figures for March and April were almost identical, at approximately 500",
+          "The figures for March and April were almost identical, at approximately 500 sales",
+          "The figures for March and April were nearly identical, at about 500",
+          "The figures for March and April were nearly identical, at about 500 sales",
+          "The figures for March and April were nearly identical, at around 500",
+          "The figures for March and April were nearly identical, at around 500 sales",
+          "The figures for March and April were nearly identical, at roughly 500",
+          "The figures for March and April were nearly identical, at roughly 500 sales",
+          "The figures for March and April were nearly identical, at approximately 500",
+          "The figures for March and April were nearly identical, at approximately 500 sales",
+          "The figures for March and April were virtually identical, at about 500",
+          "The figures for March and April were virtually identical, at about 500 sales",
+          "The figures for March and April were virtually identical, at around 500",
+          "The figures for March and April were virtually identical, at around 500 sales",
+          "The figures for March and April were virtually identical, at roughly 500",
+          "The figures for March and April were virtually identical, at roughly 500 sales",
+          "The figures for March and April were virtually identical, at approximately 500",
+          "The figures for March and April were virtually identical, at approximately 500 sales"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-08",
+    "function": "comparing-data",
+    "stage": 2,
+    "register": "business",
+    "pattern": "___ outperformed ___ by ___.",
+    "use": "Use it to say one option did better than another and by how much.",
+    "examples": [
+      "The short subject line outperformed the long one by 12 percentage points.",
+      "In our A/B test, the new checkout page outperformed the old version by almost 30%.",
+      "This quarter, organic search outperformed paid ads by a wide margin."
+    ],
+    "note": "\"Outperform\" takes a direct object: \"outperformed the old version\", not \"outperformed than\" or \"outperformed over\".",
+    "drill": {
+      "unscramble": "Our new pricing page outperformed the old one by nearly twenty percent.",
+      "gap": {
+        "prompt": "In the test, the shorter form ____ the longer one by 15%.",
+        "answer": "outperformed",
+        "accept": [
+          "beat",
+          "did better than",
+          "performed better than",
+          "outdid"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"outperformed\".",
+        "prompt": "The new ad got 40% more clicks than the old ad.",
+        "answer": "The new ad outperformed the old ad by 40%.",
+        "accept": [
+          "The new ad outperformed the old ad by 40% in clicks",
+          "The new ad outperformed the old ad by 40% in terms of clicks",
+          "The new ad outperformed the old ad by 40% on clicks",
+          "The new ad outperformed the old one by 40%",
+          "The new ad outperformed the old one by 40% in clicks",
+          "The new ad outperformed the old one by 40% in terms of clicks",
+          "The new ad outperformed the old one by 40% on clicks"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-09",
+    "function": "comparing-data",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "___, which stands in stark contrast to ___.",
+    "use": "Use it to point out that two figures or situations are extremely different.",
+    "examples": [
+      "Nearly 90% of clients renewed this year, which stands in stark contrast to last year's 60%.",
+      "The startup doubled its team in a year, which stands in stark contrast to the slow hiring at larger firms.",
+      "The online group finished the course in four weeks on average, which stands in stark contrast to the eight weeks the classroom group needed."
+    ],
+    "note": "The phrase is \"in stark contrast to\" (or \"with\"); do not write \"in a stark contrast of\".",
+    "drill": {
+      "unscramble": "Repeat orders rose sharply, which stands in stark contrast to last year.",
+      "gap": {
+        "prompt": "Only 5% of users opened the app daily, which stands ____ the 40% we had predicted.",
+        "answer": "in stark contrast to",
+        "accept": [
+          "in stark contrast with",
+          "in sharp contrast to",
+          "in sharp contrast with"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the sentences using \"which stands in stark contrast to\".",
+        "prompt": "This year, our team closed 40 deals. Last year, it closed only 12.",
+        "answer": "This year, our team closed 40 deals, which stands in stark contrast to the 12 it closed last year.",
+        "accept": [
+          "This year, our team closed 40 deals, which stands in stark contrast to last year's 12",
+          "This year, our team closed 40 deals, which stands in stark contrast to only 12 last year",
+          "This year our team closed 40 deals, which stands in stark contrast to the 12 it closed last year",
+          "This year our team closed 40 deals, which stands in stark contrast to last year's 12",
+          "This year our team closed 40 deals, which stands in stark contrast to only 12 last year",
+          "Our team closed 40 deals this year, which stands in stark contrast to the 12 it closed last year",
+          "Our team closed 40 deals this year, which stands in stark contrast to last year's 12",
+          "Our team closed 40 deals this year, which stands in stark contrast to only 12 last year"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-10",
+    "function": "comparing-data",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "___ and ___ stood at ___ and ___, respectively.",
+    "use": "Use it to give two figures for two things in one sentence, in the same order.",
+    "examples": [
+      "The completion rates for the online and in-person courses stood at 62% and 85%, respectively.",
+      "Average project budgets in the first and second years stood at $3,000 and $5,200, respectively.",
+      "Response times for chat and email stood at four minutes and six hours, respectively."
+    ],
+    "note": "The order of the numbers must match the order of the nouns, and \"respectively\" usually goes at the end after a comma.",
+    "drill": {
+      "unscramble": "Our costs and revenue last year stood at $40,000 and $60,000, respectively.",
+      "gap": {
+        "prompt": "The bounce rates for the blog and the shop stood at 70% and 35%, ____.",
+        "answer": "respectively",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Combine the sentences using \"stood at ___ and ___, respectively\".",
+        "prompt": "In 2024 our profit margin was 18%. In 2025 it was 23%.",
+        "answer": "Our profit margins in 2024 and 2025 stood at 18% and 23%, respectively.",
+        "accept": [
+          "Our profit margins in 2024 and 2025 stood at 18% and 23% respectively",
+          "Our profit margin in 2024 and 2025 stood at 18% and 23%, respectively",
+          "Our profit margin in 2024 and 2025 stood at 18% and 23% respectively"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-11",
+    "function": "comparing-data",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "The gap between ___ and ___ widened/narrowed from ___ to ___.",
+    "use": "Use it to describe how the difference between two figures changed over time.",
+    "examples": [
+      "The gap between mobile and desktop sales narrowed from 30 points to just 5.",
+      "The gap between quoted and actual hours narrowed from 25% to under 10% once we started tracking time.",
+      "The gap between the highest and lowest salaries in the team widened from $20,000 to $35,000."
+    ],
+    "note": "Gaps \"widen\" or \"narrow\" (or \"close\"); say \"the gap between A and B\", not \"the gap of A with B\".",
+    "drill": {
+      "unscramble": "The gap between quoted prices and final invoices narrowed to five percent.",
+      "gap": {
+        "prompt": "The gap between the two teams' results ____ from 20 points to just 3.",
+        "answer": "narrowed",
+        "accept": [
+          "shrank",
+          "decreased",
+          "fell",
+          "dropped",
+          "closed"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"The gap between ___ and ___ widened from ___ to ___\".",
+        "prompt": "In January, the price difference between our plan and the competitor's plan was $5. By June it was $15.",
+        "answer": "The gap between our plan and the competitor's plan widened from $5 to $15.",
+        "accept": [
+          "The price gap between our plan and the competitor's plan widened from $5 to $15",
+          "The gap between our plan and the competitor's widened from $5 to $15",
+          "The price gap between our plan and the competitor's widened from $5 to $15",
+          "The gap between our plan and the competitor's plan widened from $5 to $15 between January and June",
+          "The gap between our plan and the competitor's plan widened from $5 in January to $15 by June",
+          "The gap between our plan and the competitor's plan widened from $5 to $15 by June",
+          "The price gap between our plan and the competitor's plan widened from $5 in January to $15 by June"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-12",
+    "function": "comparing-data",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "___ dwarfs/dwarfed ___.",
+    "use": "Use it to say one figure is so big that it makes another look tiny.",
+    "examples": [
+      "Spending on paid search dwarfed every other marketing cost, at almost $50,000 a month.",
+      "The cost of fixing the bug after launch dwarfed what it would have cost to test properly.",
+      "Demand for the evening sessions dwarfed interest in the morning ones."
+    ],
+    "note": "\"Dwarf\" is a very strong verb; use it only for a huge difference, not a gap of a few percent.",
+    "drill": {
+      "unscramble": "Revenue from our largest client dwarfed the income from all the others.",
+      "gap": {
+        "prompt": "The cost of the data breach ____ the small amount the company had saved on security.",
+        "answer": "dwarfed",
+        "accept": [
+          "far exceeded",
+          "vastly exceeded",
+          "greatly exceeded"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more powerfully using \"dwarfs\".",
+        "prompt": "The new contract is worth much, much more than all our other contracts together.",
+        "answer": "The new contract dwarfs all our other contracts combined.",
+        "accept": [
+          "The new contract dwarfs all our other contracts put together",
+          "The new contract dwarfs all our other contracts together",
+          "The new contract dwarfs all our other contracts combined in value",
+          "The new contract dwarfs all of our other contracts combined",
+          "The new contract dwarfs all of our other contracts put together",
+          "The new contract dwarfs all of our other contracts together",
+          "The new contract dwarfs all of our other contracts combined in value",
+          "The value of the new contract dwarfs all our other contracts combined",
+          "The new contract dwarfs the value of all our other contracts combined"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-comparing-data-13",
+    "function": "comparing-data",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "Set against ___, ___ looks ___.",
+    "use": "Use it to judge a figure against a bigger background, which often makes it seem smaller or larger.",
+    "examples": [
+      "Set against last year's 40% growth, this year's 12% looks modest.",
+      "Set against the cost of losing the client, a two-week delay looks like a reasonable price to pay.",
+      "Set against the industry average, our staff turnover looks remarkably low."
+    ],
+    "note": "The main clause must be about the thing you are judging, and it normally uses \"looks\", \"seems\" or \"appears\": not \"Set against last year, I think...\".",
+    "drill": {
+      "unscramble": "Set against our original estimate, the final bill looks surprisingly reasonable.",
+      "gap": {
+        "prompt": "____ the size of the project, a one-day delay looks almost trivial.",
+        "answer": "Set against",
+        "accept": [
+          "Measured against",
+          "Compared with",
+          "Compared to",
+          "Viewed against",
+          "Seen against",
+          "Judged against"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"Set against ___, ___ looks ___\".",
+        "prompt": "Our 5% growth seems small when you compare it with the 20% growth of our main competitor.",
+        "answer": "Set against our main competitor's 20% growth, our 5% growth looks small.",
+        "accept": [
+          "Set against our main competitor's 20% growth, our 5% growth looks modest",
+          "Set against our main competitor's 20% growth, our 5% growth seems small",
+          "Set against our main competitor's 20% growth, our 5% growth seems modest",
+          "Set against our main competitor's 20% growth, our 5% growth appears small",
+          "Set against our main competitor's 20% growth, our 5% growth looks rather small",
+          "Set against the 20% growth of our main competitor, our 5% growth looks small",
+          "Set against the 20% growth of our main competitor, our 5% growth looks modest",
+          "Set against the 20% growth of our main competitor, our 5% growth seems small",
+          "Set against the 20% growth of our main competitor, our 5% growth seems modest",
+          "Set against the 20% growth of our main competitor, our 5% growth appears small",
+          "Set against the 20% growth of our main competitor, our 5% growth looks rather small",
+          "Set against our main competitor's growth of 20%, our 5% growth looks small",
+          "Set against our main competitor's growth of 20%, our 5% growth looks modest",
+          "Set against our main competitor's growth of 20%, our 5% growth seems small",
+          "Set against our main competitor's growth of 20%, our 5% growth seems modest",
+          "Set against our main competitor's growth of 20%, our 5% growth appears small",
+          "Set against our main competitor's growth of 20%, our 5% growth looks rather small"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-01",
+    "function": "describing-a-process",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "The first step is to ___.",
+    "use": "Use it to introduce the first action in a process clearly.",
+    "examples": [
+      "The first step is to agree on the scope and the budget with the client.",
+      "The first step is to collect all the old content before we move it to the new site.",
+      "The first step is to register for an account and verify your email address."
+    ],
+    "note": "You need \"to\" before the verb: \"The first step is to send the brief\", not \"The first step is send the brief\".",
+    "drill": {
+      "unscramble": "The first step is to set up a short call with the client.",
+      "gap": {
+        "prompt": "____ to choose a domain name and check that it is available.",
+        "answer": "The first step is",
+        "accept": [
+          "The first thing to do is",
+          "Step one is",
+          "The first thing is"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"The first step is to ___\".",
+        "prompt": "Before anything else, you have to make a list of all the pages.",
+        "answer": "The first step is to make a list of all the pages.",
+        "accept": [
+          "The first step is to list all the pages",
+          "The first step is to make a list of every page",
+          "The first step is to list every page"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-02",
+    "function": "describing-a-process",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Once ___, ___.",
+    "use": "Use it to say that one step starts as soon as another step is finished.",
+    "examples": [
+      "Once the client approves the wireframes, we move on to the visual design.",
+      "Once the payment has cleared, the files are sent automatically.",
+      "Once you have filled out the form, a member of the team will contact you within a day."
+    ],
+    "note": "Use the present simple or present perfect after \"once\", even about the future: \"Once you have finished\", not \"Once you will finish\".",
+    "drill": {
+      "unscramble": "Once the code has been tested, we release it to users.",
+      "gap": {
+        "prompt": "____ the contract is signed, we will send you the first invoice.",
+        "answer": "Once",
+        "accept": [
+          "As soon as",
+          "After",
+          "When"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the sentences using \"Once\".",
+        "prompt": "The client pays the deposit. Then we start the project.",
+        "answer": "Once the client pays the deposit, we start the project.",
+        "accept": [
+          "Once the client pays the deposit, we will start the project",
+          "Once the client pays the deposit, we'll start the project",
+          "Once the client pays the deposit, we can start the project",
+          "Once the client has paid the deposit, we start the project",
+          "Once the client has paid the deposit, we will start the project",
+          "Once the client has paid the deposit, we'll start the project",
+          "Once the client has paid the deposit, we can start the project"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-03",
+    "function": "describing-a-process",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "The ___ is then ___ and ___.",
+    "use": "Use it to describe the next step when the action matters more than the person doing it.",
+    "examples": [
+      "The draft is then checked by an editor and sent back to the writer.",
+      "The raw coffee beans are then roasted and packed in airtight bags.",
+      "Each order is then labeled and handed to the courier."
+    ],
+    "note": "Process descriptions often use the passive (is checked, are sent). Do not drop \"is\" or \"are\": \"the file then sent\" is wrong.",
+    "drill": {
+      "unscramble": "The final design is then exported and sent to the developers.",
+      "gap": {
+        "prompt": "After the interview, the recording ____ transcribed and stored securely.",
+        "answer": "is then",
+        "accept": [
+          "is",
+          "will then be",
+          "will be",
+          "is next"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in the passive using \"is then\".",
+        "prompt": "Next, our designer checks the logo and sends it to the client.",
+        "answer": "The logo is then checked by our designer and sent to the client.",
+        "accept": [
+          "The logo is then checked and sent to the client",
+          "The logo is then checked by our designer and then sent to the client",
+          "The logo is then checked by the designer and sent to the client"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-04",
+    "function": "describing-a-process",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "The process consists of ___ main stages: ___.",
+    "use": "Use it to give an overview of a process before you describe each stage.",
+    "examples": [
+      "The process consists of four main stages: research, design, development and testing.",
+      "Our hiring process consists of three main stages: a short call, a test task and a final interview.",
+      "The onboarding process consists of two main stages: account setup and a training session."
+    ],
+    "note": "Say \"consists of\", not \"consists in\" or \"is consisted of\".",
+    "drill": {
+      "unscramble": "The process consists of three main stages: planning, writing and editing.",
+      "gap": {
+        "prompt": "Our review process ____ two main stages: a peer review and a final check by the client.",
+        "answer": "consists of",
+        "accept": [
+          "is made up of",
+          "comprises",
+          "involves",
+          "has",
+          "includes"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using \"consists of ___ main stages\".",
+        "prompt": "There are three big parts to how we make a website: we plan it, we build it, and we test it.",
+        "answer": "The process consists of three main stages: planning, building and testing.",
+        "accept": [
+          "The process consists of three main stages: planning, building, and testing",
+          "Our process consists of three main stages: planning, building and testing",
+          "Our process consists of three main stages: planning, building, and testing",
+          "The website process consists of three main stages: planning, building and testing",
+          "The website process consists of three main stages: planning, building, and testing",
+          "Our website process consists of three main stages: planning, building and testing",
+          "Our website process consists of three main stages: planning, building, and testing",
+          "Our web design process consists of three main stages: planning, building and testing",
+          "Our web design process consists of three main stages: planning, building, and testing",
+          "The process of making a website consists of three main stages: planning, building and testing",
+          "The process of making a website consists of three main stages: planning, building, and testing"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-05",
+    "function": "describing-a-process",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "After being ___, ___ is/are ___.",
+    "use": "Use it to join two passive steps in one smooth sentence.",
+    "examples": [
+      "After being reviewed by the legal team, the contract is sent to the client for signature.",
+      "After being washed and sorted, the bottles are crushed into small pieces.",
+      "After being collected, survey responses are cleaned and entered into a spreadsheet."
+    ],
+    "note": "The subject of the main clause must be the thing that was \"-ed\": \"After being tested, the app is released\", not \"After being tested, we release the app\".",
+    "drill": {
+      "unscramble": "After being approved, the invoice is sent to the finance team.",
+      "gap": {
+        "prompt": "____ edited, the article is published on the company blog.",
+        "answer": "After being",
+        "accept": [
+          "Once",
+          "After it has been",
+          "Once it has been",
+          "After it is",
+          "Once it is"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the sentences using \"After being ___\".",
+        "prompt": "The photos are edited. Then they are uploaded to the website.",
+        "answer": "After being edited, the photos are uploaded to the website.",
+        "accept": [
+          "After being edited, the photos are then uploaded to the website"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-06",
+    "function": "describing-a-process",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "Before ___ can ___, ___ must first ___.",
+    "use": "Use it to explain a step that has to happen before another step is possible.",
+    "examples": [
+      "Before the site can go live, it must first pass a security check.",
+      "Before a new hire can access client files, they must first sign a confidentiality agreement.",
+      "Before the budget can be approved, it must first be reviewed by the finance director."
+    ],
+    "note": "Use the base verb after \"must\" and put \"first\" between them: \"must first pass\", not \"must passing first\".",
+    "drill": {
+      "unscramble": "Before the app can launch, it must first pass review.",
+      "gap": {
+        "prompt": "Before the money can be released, the work ____ approved by the client.",
+        "answer": "must first be",
+        "accept": [
+          "must be",
+          "has to be",
+          "needs to be",
+          "first has to be",
+          "first needs to be"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"Before ___ can ___, it must first ___\".",
+        "prompt": "You can't publish the report until a manager checks it.",
+        "answer": "Before the report can be published, it must first be checked by a manager.",
+        "accept": [
+          "Before the report can be published it must first be checked by a manager",
+          "Before you can publish the report, it must first be checked by a manager",
+          "Before the report can be published, a manager must first check it",
+          "Before you can publish the report, a manager must first check it"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-07",
+    "function": "describing-a-process",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "At this stage, ___.",
+    "use": "Use it, often when explaining a process aloud, to point to the step you are talking about.",
+    "examples": [
+      "At this stage, the client can still request changes at no extra cost.",
+      "At this stage, we usually share a clickable prototype so you can test the flow.",
+      "At this stage, the applications are scored by two separate reviewers."
+    ],
+    "note": "Say \"At this stage\", not \"In this stage\" or \"On this stage\", for a point in a process.",
+    "drill": {
+      "unscramble": "At this stage, we only need a rough idea of your budget.",
+      "gap": {
+        "prompt": "____, the design is fixed, so any big changes will add time to the project.",
+        "answer": "At this stage",
+        "accept": [
+          "At this point",
+          "By this stage",
+          "By this point"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it for a client call using \"At this stage\".",
+        "prompt": "Right now in the project, we are just collecting your ideas; nothing is final.",
+        "answer": "At this stage, we are just collecting your ideas; nothing is final.",
+        "accept": [
+          "At this stage, we are just collecting your ideas, and nothing is final",
+          "At this stage, we are just collecting your ideas and nothing is final",
+          "At this stage, we are only collecting your ideas; nothing is final",
+          "At this stage, we are only collecting your ideas, and nothing is final",
+          "At this stage, we are only collecting your ideas and nothing is final",
+          "At this stage, we're just collecting your ideas; nothing is final",
+          "At this stage, we're just collecting your ideas, and nothing is final",
+          "At this stage, we're just collecting your ideas and nothing is final",
+          "At this stage, we're only collecting your ideas; nothing is final",
+          "At this stage, we're only collecting your ideas, and nothing is final",
+          "At this stage, we're only collecting your ideas and nothing is final",
+          "At this stage we are just collecting your ideas; nothing is final",
+          "At this stage we are just collecting your ideas, and nothing is final",
+          "At this stage we are just collecting your ideas and nothing is final",
+          "At this stage we are only collecting your ideas; nothing is final",
+          "At this stage we are only collecting your ideas, and nothing is final",
+          "At this stage we are only collecting your ideas and nothing is final",
+          "At this stage we're just collecting your ideas; nothing is final",
+          "At this stage we're just collecting your ideas, and nothing is final",
+          "At this stage we're just collecting your ideas and nothing is final",
+          "At this stage we're only collecting your ideas; nothing is final",
+          "At this stage we're only collecting your ideas, and nothing is final",
+          "At this stage we're only collecting your ideas and nothing is final"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-08",
+    "function": "describing-a-process",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "This is followed by ___, in which ___.",
+    "use": "Use it to introduce the next stage and explain what happens in it.",
+    "examples": [
+      "This is followed by a testing phase, in which real users try the main features.",
+      "This is followed by a two-week trial, in which the new hire works on a small project.",
+      "This is followed by fermentation, in which yeast turns sugar into alcohol."
+    ],
+    "note": "Use \"in which\" or \"during which\" for a stage: \"a phase in which users test it\", not \"a phase which users test it\".",
+    "drill": {
+      "unscramble": "This is followed by a review, in which the client gives feedback.",
+      "gap": {
+        "prompt": "This is followed by a short training session, ____ new staff learn the booking system.",
+        "answer": "in which",
+        "accept": [
+          "during which",
+          "where"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the sentences using \"This is followed by ___, in which ___\".",
+        "prompt": "Next comes the editing stage. In this stage, the writer cuts anything that isn't needed.",
+        "answer": "This is followed by the editing stage, in which the writer cuts anything that isn't needed.",
+        "accept": [
+          "This is followed by the editing stage, in which the writer cuts anything that is not needed",
+          "This is followed by the editing stage, during which the writer cuts anything that isn't needed",
+          "This is followed by the editing stage, during which the writer cuts anything that is not needed",
+          "This is followed by an editing stage, in which the writer cuts anything that isn't needed",
+          "This is followed by an editing stage, in which the writer cuts anything that is not needed",
+          "This is followed by an editing stage, during which the writer cuts anything that isn't needed",
+          "This is followed by an editing stage, during which the writer cuts anything that is not needed"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-09",
+    "function": "describing-a-process",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Having ___, ___ then ___.",
+    "use": "Use it to show, in a short formal way, that one step is fully finished before the next one starts.",
+    "examples": [
+      "Having agreed on the scope, the team then prepares a detailed timeline.",
+      "Having collected the data, the researchers then remove any incomplete responses.",
+      "Having signed the contract, the client then receives access to the project dashboard."
+    ],
+    "note": "The subject of the main clause must be the one who did the \"having\" action: \"Having finished the design, the code is written\" is wrong, because the code did not finish the design.",
+    "drill": {
+      "unscramble": "Having tested the prototype, the team then fixes the main problems.",
+      "gap": {
+        "prompt": "____ the feedback, the designer then updates the mockups.",
+        "answer": "Having received",
+        "accept": [
+          "Having reviewed",
+          "Having read",
+          "Having collected",
+          "Having gathered",
+          "After receiving",
+          "After reviewing",
+          "After reading"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"Having ___, ___ then ___\".",
+        "prompt": "The writer finishes the draft, and after that she sends it to the editor.",
+        "answer": "Having finished the draft, the writer then sends it to the editor.",
+        "accept": [
+          "Having finished the draft, the writer sends it to the editor",
+          "Having completed the draft, the writer then sends it to the editor",
+          "Having completed the draft, the writer sends it to the editor"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-10",
+    "function": "describing-a-process",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "___ undergoes ___ before ___.",
+    "use": "Use it to say that something goes through a test, treatment or change as part of a process.",
+    "examples": [
+      "Every new feature undergoes code review before it is merged into the main branch.",
+      "Drinking water undergoes several stages of treatment before it reaches homes.",
+      "Each proposal undergoes an internal review before it is sent to the client."
+    ],
+    "note": "\"Undergo\" is followed directly by a noun (\"undergoes testing\"), not by \"to\" or a verb. Its past forms are \"underwent\" and \"undergone\".",
+    "drill": {
+      "unscramble": "Each design undergoes two rounds of review before final approval.",
+      "gap": {
+        "prompt": "All new content ____ a careful fact check before it is published.",
+        "answer": "undergoes",
+        "accept": [
+          "goes through",
+          "passes through",
+          "is subjected to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using \"undergoes\".",
+        "prompt": "Every app update goes through a lot of testing before we release it.",
+        "answer": "Every app update undergoes extensive testing before it is released.",
+        "accept": [
+          "Every app update undergoes extensive testing before release",
+          "Every app update undergoes extensive testing before we release it",
+          "Every app update undergoes extensive testing before being released",
+          "Every app update undergoes thorough testing before it is released",
+          "Every app update undergoes thorough testing before release",
+          "Every app update undergoes thorough testing before we release it",
+          "Every app update undergoes thorough testing before being released",
+          "Every app update undergoes rigorous testing before it is released",
+          "Every app update undergoes rigorous testing before release",
+          "Every app update undergoes rigorous testing before we release it",
+          "Every app update undergoes rigorous testing before being released",
+          "Every app update undergoes a lot of testing before it is released",
+          "Every app update undergoes a lot of testing before release",
+          "Every app update undergoes a lot of testing before we release it",
+          "Every app update undergoes a lot of testing before being released"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-11",
+    "function": "describing-a-process",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "___, at which point ___.",
+    "use": "Use it to say that the next thing happens exactly when an earlier step or moment is reached.",
+    "examples": [
+      "The trial runs until day 14, at which point you can choose a paid plan or cancel.",
+      "We keep testing until the error rate drops below 1%, at which point the update goes live.",
+      "The ticket stays open until the client confirms the fix, at which point it is closed automatically."
+    ],
+    "note": "Say \"at which point\", not \"in which point\" or \"at that point which\".",
+    "drill": {
+      "unscramble": "The draft stays with the editor until Friday, at which point it is published.",
+      "gap": {
+        "prompt": "The offer is valid until the end of the month, ____ the price returns to normal.",
+        "answer": "at which point",
+        "accept": [
+          "after which",
+          "when",
+          "at which time"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the sentences using \"at which point\".",
+        "prompt": "The project stays in beta until we reach 500 users. When that happens, we open it to everyone.",
+        "answer": "The project stays in beta until we reach 500 users, at which point we open it to everyone.",
+        "accept": [
+          "The project stays in beta until we reach 500 users, at which point we will open it to everyone",
+          "The project stays in beta until we reach 500 users, at which point we'll open it to everyone",
+          "The project stays in beta until we reach 500 users, at which point we open it up to everyone",
+          "The project stays in beta until we reach 500 users, at which point it opens to everyone",
+          "The project stays in beta until we reach 500 users, at which point it will open to everyone",
+          "The project will stay in beta until we reach 500 users, at which point we open it to everyone",
+          "The project will stay in beta until we reach 500 users, at which point we will open it to everyone",
+          "The project will stay in beta until we reach 500 users, at which point we'll open it to everyone",
+          "The project will stay in beta until we reach 500 users, at which point we open it up to everyone",
+          "The project will stay in beta until we reach 500 users, at which point it opens to everyone",
+          "The project will stay in beta until we reach 500 users, at which point it will open to everyone"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-12",
+    "function": "describing-a-process",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "Only once ___ has been ___ does/is ___.",
+    "use": "Use it to stress strongly that a step cannot happen until an earlier one is complete.",
+    "examples": [
+      "Only once the client has signed off on the copy does the design team begin the layout.",
+      "Only once every test has been passed does the update reach real users.",
+      "Only once the deposit has been received is the booking confirmed."
+    ],
+    "note": "After \"Only once\" or \"Only when\" at the start, invert the main clause (\"does the team begin\", \"is the booking confirmed\"). \"Only once the deposit is paid, the booking is confirmed\" is wrong.",
+    "drill": {
+      "unscramble": "Only once the contract is signed does the work actually begin.",
+      "gap": {
+        "prompt": "Only once the files have been backed up ____ we start the migration.",
+        "answer": "do",
+        "accept": [
+          "can",
+          "will",
+          "should",
+          "may"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more emphatically using \"Only once ___ does ___\".",
+        "prompt": "The website goes live only after the client has approved every page.",
+        "answer": "Only once the client has approved every page does the website go live.",
+        "accept": [
+          "Only once the client has approved every page will the website go live",
+          "Only once every page has been approved by the client does the website go live",
+          "Only once every page has been approved by the client will the website go live",
+          "Only once every page has been approved does the website go live",
+          "Only when the client has approved every page does the website go live",
+          "Only when the client has approved every page will the website go live",
+          "Only when every page has been approved by the client does the website go live",
+          "Only when every page has been approved by the client will the website go live",
+          "Only when every page has been approved does the website go live",
+          "Only after the client has approved every page does the website go live",
+          "Only after the client has approved every page will the website go live",
+          "Only after every page has been approved by the client does the website go live",
+          "Only after every page has been approved by the client will the website go live",
+          "Only after every page has been approved does the website go live"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-describing-a-process-13",
+    "function": "describing-a-process",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "The process culminates in ___.",
+    "use": "Use it to name the final, most important result that a long process leads to.",
+    "examples": [
+      "The process culminates in a launch event where the client presents the new brand to staff.",
+      "The course culminates in a final project that students present to a panel of employers.",
+      "Months of negotiation culminated in a three-year contract with the city council."
+    ],
+    "note": "\"Culminate\" needs \"in\" + a noun and suggests a high point, so do not use it for a small final step such as \"culminates in sending an email\".",
+    "drill": {
+      "unscramble": "The whole process culminates in a live presentation to the board.",
+      "gap": {
+        "prompt": "The six-month program ____ a final exam and a short interview.",
+        "answer": "culminates in",
+        "accept": [
+          "ends with",
+          "concludes with",
+          "finishes with",
+          "culminates with",
+          "ends in"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using \"culminates in\".",
+        "prompt": "At the end of the whole process, the client gets a finished website and a training session.",
+        "answer": "The process culminates in the delivery of a finished website and a training session.",
+        "accept": [
+          "The process culminates in the client receiving a finished website and a training session",
+          "The process culminates in a finished website and a training session for the client",
+          "The whole process culminates in the delivery of a finished website and a training session",
+          "The whole process culminates in the client receiving a finished website and a training session",
+          "The whole process culminates in a finished website and a training session for the client",
+          "The entire process culminates in the delivery of a finished website and a training session",
+          "The entire process culminates in the client receiving a finished website and a training session",
+          "The entire process culminates in a finished website and a training session for the client"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-01",
+    "function": "concluding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "In conclusion, ___.",
+    "use": "Use it to start the last paragraph of an essay or report.",
+    "examples": [
+      "In conclusion, remote work offers real benefits, but only when teams communicate clearly.",
+      "In conclusion, the new process has saved time and reduced errors.",
+      "In conclusion, governments should invest more in adult education."
+    ],
+    "note": "Use it once, at the start of the final paragraph. Do not say \"As a conclusion\" or \"In the conclusion\", and do not use it in emails or chat.",
+    "drill": {
+      "unscramble": "In conclusion, small businesses should take online security more seriously.",
+      "gap": {
+        "prompt": "____, the benefits of the plan clearly outweigh its costs.",
+        "answer": "In conclusion",
+        "accept": [
+          "To conclude",
+          "To sum up",
+          "In summary",
+          "Overall",
+          "All in all",
+          "In short",
+          "To summarize"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this final sentence using \"In conclusion\".",
+        "prompt": "So, to finish, I think the city needs better public transportation.",
+        "answer": "In conclusion, the city needs better public transportation.",
+        "accept": [
+          "In conclusion, I think the city needs better public transportation",
+          "In conclusion, I believe the city needs better public transportation",
+          "In conclusion, I believe that the city needs better public transportation",
+          "In conclusion, I think that the city needs better public transportation"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-02",
+    "function": "concluding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "So, to sum up, ___.",
+    "use": "Use it to close a talk, meeting or call by repeating the main points briefly.",
+    "examples": [
+      "So, to sum up, we'll send the draft on Monday and get your feedback by Thursday.",
+      "So, to sum up, the new tool is cheaper, faster and easier to use.",
+      "So, to sum up, we need two more developers and an extra month."
+    ],
+    "note": "\"Sum up\" is a phrasal verb: do not say \"summarize up\". Keep the summary short and only repeat the key points.",
+    "drill": {
+      "unscramble": "So, to sum up, we need final approval by Friday.",
+      "gap": {
+        "prompt": "So, to ____, the launch moves to May and the budget stays the same.",
+        "answer": "sum up",
+        "accept": [
+          "summarize",
+          "recap",
+          "wrap up",
+          "sum it up",
+          "sum things up"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a natural end to a meeting using \"So, to sum up\".",
+        "prompt": "Okay, the main points are: you send the logo, and we start on Monday.",
+        "answer": "So, to sum up, you send the logo, and we start on Monday.",
+        "accept": [
+          "So, to sum up, you send the logo and we start on Monday",
+          "So, to sum up, you'll send the logo, and we'll start on Monday",
+          "So, to sum up, you'll send the logo and we'll start on Monday",
+          "So, to sum up, you'll send the logo and we start on Monday",
+          "So, to sum up, you'll send the logo, and we start on Monday",
+          "So to sum up, you send the logo, and we start on Monday",
+          "So to sum up, you send the logo and we start on Monday",
+          "So to sum up, you'll send the logo, and we'll start on Monday",
+          "So to sum up, you'll send the logo and we'll start on Monday",
+          "So to sum up, you'll send the logo and we start on Monday",
+          "So to sum up, you'll send the logo, and we start on Monday"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-03",
+    "function": "concluding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Overall, ___.",
+    "use": "Use it to give the general picture after looking at the details, especially for data or a review.",
+    "examples": [
+      "Overall, the campaign brought in more leads than any previous one.",
+      "Overall, customers were happy with the service, though some found delivery slow.",
+      "Overall, the figures show a clear shift from desktop to mobile."
+    ],
+    "note": "Put a comma after \"Overall\" at the start. In IELTS Task 1, the overview starts this way and gives the main trend, not a small detail.",
+    "drill": {
+      "unscramble": "Overall, the number of online sales rose throughout the period.",
+      "gap": {
+        "prompt": "____, the project was a success, despite a few delays.",
+        "answer": "Overall",
+        "accept": [
+          "All in all",
+          "On the whole",
+          "In general",
+          "Generally",
+          "All things considered",
+          "On balance"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"Overall,\".",
+        "prompt": "If we look at everything together, the trip was useful.",
+        "answer": "Overall, the trip was useful.",
+        "accept": [
+          "Overall the trip was useful"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-04",
+    "function": "concluding",
+    "stage": 1,
+    "register": "formal",
+    "pattern": "For these reasons, I believe that ___.",
+    "use": "Use it to restate your opinion at the end and link it to the reasons you already gave.",
+    "examples": [
+      "For these reasons, I believe that companies should allow flexible hours.",
+      "For these reasons, I believe that the second option is the better choice for your business.",
+      "For these reasons, I believe that schools should teach basic coding."
+    ],
+    "note": "Only refer to reasons you have already given; do not add a new reason in the conclusion.",
+    "drill": {
+      "unscramble": "For these reasons, I believe that the plan should be approved.",
+      "gap": {
+        "prompt": "____, I believe that a monthly retainer would work better for both of us.",
+        "answer": "For these reasons",
+        "accept": [
+          "For all these reasons",
+          "For all of these reasons",
+          "For the reasons above",
+          "For the reasons given above",
+          "For the reasons mentioned above",
+          "For the reasons outlined above"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"For these reasons, I believe that ___\".",
+        "prompt": "So that's why I think we should hire a full-time designer.",
+        "answer": "For these reasons, I believe that we should hire a full-time designer.",
+        "accept": [
+          "For these reasons, I believe we should hire a full-time designer",
+          "For all these reasons, I believe that we should hire a full-time designer",
+          "For all these reasons, I believe we should hire a full-time designer",
+          "For all of these reasons, I believe that we should hire a full-time designer",
+          "For all of these reasons, I believe we should hire a full-time designer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-05",
+    "function": "concluding",
+    "stage": 2,
+    "register": "academic",
+    "pattern": "On balance, ___ outweigh ___.",
+    "use": "Use it to give your final judgment after weighing both sides of an argument.",
+    "examples": [
+      "On balance, the advantages of working with a local supplier outweigh the higher cost.",
+      "On balance, the benefits of online learning outweigh its drawbacks for working adults.",
+      "On balance, the risks of launching early outweigh the possible gains."
+    ],
+    "note": "\"Outweigh\" is a verb with no preposition after it: \"the benefits outweigh the costs\", not \"outweigh over the costs\".",
+    "drill": {
+      "unscramble": "On balance, the benefits of the new system outweigh its costs.",
+      "gap": {
+        "prompt": "On balance, the advantages of a shorter workweek ____ the disadvantages.",
+        "answer": "outweigh",
+        "accept": [
+          "are greater than",
+          "exceed"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using \"On balance, ___ outweigh ___\".",
+        "prompt": "All things considered, there are more good points than bad points about moving to the cloud.",
+        "answer": "On balance, the advantages of moving to the cloud outweigh the disadvantages.",
+        "accept": [
+          "On balance, the advantages of moving to the cloud outweigh its disadvantages",
+          "On balance, the benefits of moving to the cloud outweigh the drawbacks",
+          "On balance, the benefits of moving to the cloud outweigh its drawbacks",
+          "On balance, the advantages of moving to the cloud outweigh the drawbacks",
+          "On balance, the advantages of moving to the cloud outweigh its drawbacks",
+          "On balance, the benefits of moving to the cloud outweigh the disadvantages",
+          "On balance, the benefits of moving to the cloud outweigh its disadvantages",
+          "On balance, the pros of moving to the cloud outweigh the cons",
+          "On balance, the pros of moving to the cloud outweigh its cons",
+          "On balance, the benefits of moving to the cloud outweigh the costs",
+          "On balance, the benefits of moving to the cloud outweigh its costs"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-06",
+    "function": "concluding",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "All things considered, ___.",
+    "use": "Use it, in writing or speech, to give a final judgment after thinking about all the points.",
+    "examples": [
+      "All things considered, the redesign was worth the investment.",
+      "All things considered, I'd recommend the cheaper plan for now.",
+      "All things considered, the conference was a good use of our time."
+    ],
+    "note": "This is a fixed phrase: do not say \"All things considering\" or \"All the things considered\".",
+    "drill": {
+      "unscramble": "All things considered, the move to remote work has been a success.",
+      "gap": {
+        "prompt": "____, I think we made the right decision to delay the launch.",
+        "answer": "All things considered",
+        "accept": [
+          "On balance",
+          "All in all",
+          "Overall",
+          "On the whole",
+          "Taking everything into account",
+          "Everything considered"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"All things considered\".",
+        "prompt": "When I think about all the good and bad points, the new office is better.",
+        "answer": "All things considered, the new office is better.",
+        "accept": [
+          "All things considered, I think the new office is better",
+          "All things considered, I think that the new office is better",
+          "All things considered, the new office is the better one"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-07",
+    "function": "concluding",
+    "stage": 2,
+    "register": "business",
+    "pattern": "The bottom line is that ___.",
+    "use": "Use it in a meeting, call or email to state the most important point or decision.",
+    "examples": [
+      "The bottom line is that we can't meet the deadline without more people.",
+      "The bottom line is that the client wants results, not more meetings.",
+      "The bottom line is that this option saves us money in the long run."
+    ],
+    "note": "It is natural business English for meetings and emails, but too informal for academic essays.",
+    "drill": {
+      "unscramble": "The bottom line is that we need to raise our prices.",
+      "gap": {
+        "prompt": "The ____ is that the current server can't handle more traffic.",
+        "answer": "bottom line",
+        "accept": [
+          "main point",
+          "key point"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in natural business English using \"The bottom line is that ___\".",
+        "prompt": "After all this discussion, the most important thing is that we must finish by June.",
+        "answer": "The bottom line is that we must finish by June.",
+        "accept": [
+          "The bottom line is we must finish by June",
+          "The bottom line is that we have to finish by June",
+          "The bottom line is we have to finish by June",
+          "The bottom line is that we need to finish by June",
+          "The bottom line is we need to finish by June",
+          "The bottom line is that we've got to finish by June",
+          "The bottom line is we've got to finish by June"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-08",
+    "function": "concluding",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "What this shows is that ___.",
+    "use": "Use it to draw the main lesson from facts or an example you have just given.",
+    "examples": [
+      "What this shows is that clients value quick replies more than low prices.",
+      "What this shows is that small changes to a page can have a big effect on sales.",
+      "What this shows is that training needs to continue after the first week."
+    ],
+    "note": "\"What this shows\" takes \"is\", not \"are\", and is followed by \"that\" + a full clause.",
+    "drill": {
+      "unscramble": "What this shows is that our customers prefer shorter emails.",
+      "gap": {
+        "prompt": "____ is that the problem was never the price; it was the delivery time.",
+        "answer": "What this shows",
+        "accept": [
+          "What this tells us",
+          "What this means",
+          "What this suggests",
+          "What this proves"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using \"What this shows is that ___\".",
+        "prompt": "This example proves that planning saves time later.",
+        "answer": "What this shows is that planning saves time later.",
+        "accept": [
+          "What this shows is that planning saves time later on",
+          "What this shows is that planning ahead saves time later"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-09",
+    "function": "concluding",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "It would therefore seem that ___.",
+    "use": "Use it to draw a careful conclusion that your evidence supports but does not fully prove.",
+    "examples": [
+      "It would therefore seem that price is not the main reason clients leave.",
+      "It would therefore seem that shorter meetings lead to faster decisions.",
+      "It would therefore seem that the problem lies with the onboarding process rather than the product."
+    ],
+    "note": "\"It would seem\" is softer than \"It is clear\"; use it when your evidence is limited, and do not combine it with \"definitely\".",
+    "drill": {
+      "unscramble": "It would therefore seem that the new policy has had little effect.",
+      "gap": {
+        "prompt": "It would therefore ____ that most users never read the full terms of service.",
+        "answer": "seem",
+        "accept": [
+          "appear"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a careful conclusion using \"It would therefore seem that ___\".",
+        "prompt": "So clearly, the delays were caused by poor communication.",
+        "answer": "It would therefore seem that the delays were caused by poor communication.",
+        "accept": [
+          "It would therefore appear that the delays were caused by poor communication",
+          "It would seem, therefore, that the delays were caused by poor communication",
+          "It would therefore seem that poor communication caused the delays"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-10",
+    "function": "concluding",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "Taken together, these findings suggest that ___.",
+    "use": "Use it to combine several results into one general conclusion in a report.",
+    "examples": [
+      "Taken together, these findings suggest that users want fewer features, not more.",
+      "Taken together, these results suggest that the training program improved both speed and accuracy.",
+      "Taken together, these comments suggest that clients feel rushed during the sales call."
+    ],
+    "note": "\"Taken together\" refers to several points you have already given. Use \"suggest\" or \"indicate\" rather than \"prove\" unless the evidence is very strong.",
+    "drill": {
+      "unscramble": "Taken together, these findings suggest that the problem is not technical.",
+      "gap": {
+        "prompt": "____, these results indicate that the new layout is easier to use.",
+        "answer": "Taken together",
+        "accept": [
+          "Taken as a whole",
+          "Considered together",
+          "Overall",
+          "Together"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a formal style using \"Taken together, these findings suggest that ___\".",
+        "prompt": "If we look at all these results at the same time, it looks like customers want faster delivery.",
+        "answer": "Taken together, these findings suggest that customers want faster delivery.",
+        "accept": [
+          "Taken together, these findings suggest customers want faster delivery",
+          "Taken together, these findings indicate that customers want faster delivery",
+          "Taken together, these findings indicate customers want faster delivery",
+          "Taken together, these results suggest that customers want faster delivery",
+          "Taken together, these results suggest customers want faster delivery",
+          "Taken together, these results indicate that customers want faster delivery",
+          "Taken together, these results indicate customers want faster delivery"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-11",
+    "function": "concluding",
+    "stage": 3,
+    "register": "business",
+    "pattern": "Going forward, I'd suggest that ___.",
+    "use": "Use it to end an email, report or meeting with a clear, polite recommendation for the future.",
+    "examples": [
+      "Going forward, I'd suggest that we agree on deadlines in writing.",
+      "Going forward, I'd suggest we hold a short check-in every Friday.",
+      "Going forward, I'd suggest that all change requests go through the project board."
+    ],
+    "note": "After \"suggest that\", use the base verb (\"that we agree\"), not \"to\": \"I'd suggest to agree\" is wrong.",
+    "drill": {
+      "unscramble": "Going forward, I'd suggest that we share progress reports every week.",
+      "gap": {
+        "prompt": "Going forward, ____ that we keep all feedback in a single document.",
+        "answer": "I'd suggest",
+        "accept": [
+          "I would suggest",
+          "I suggest",
+          "I'd recommend",
+          "I would recommend",
+          "I recommend",
+          "I'd propose",
+          "I would propose",
+          "I propose"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite recommendation using \"Going forward, I'd suggest that ___\".",
+        "prompt": "From now on we should send the client a summary after every call.",
+        "answer": "Going forward, I'd suggest that we send the client a summary after every call.",
+        "accept": [
+          "Going forward, I'd suggest we send the client a summary after every call",
+          "Going forward, I would suggest that we send the client a summary after every call",
+          "Going forward, I would suggest we send the client a summary after every call"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-12",
+    "function": "concluding",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "If there is one lesson to be drawn from ___, it is that ___.",
+    "use": "Use it to give a strong, memorable final point by pulling out the single main lesson.",
+    "examples": [
+      "If there is one lesson to be drawn from this project, it is that the client must be involved early.",
+      "If there is one lesson to be drawn from our first year in business, it is that cash flow matters more than profit.",
+      "If there is one lesson to be drawn from these failed launches, it is that testing cannot be rushed."
+    ],
+    "note": "Keep \"it is that\" + a full clause in the second half; \"..., it is deadlines need a buffer\" (without \"that\") is wrong. Use it once, for your single strongest point.",
+    "drill": {
+      "unscramble": "If there is one lesson to be drawn here, it is that clarity matters.",
+      "gap": {
+        "prompt": "If there is one lesson to be ____ from this crisis, it is that communication must be honest.",
+        "answer": "drawn",
+        "accept": [
+          "learned",
+          "taken"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a strong final sentence using \"If there is one lesson to be drawn from ___, it is that ___\".",
+        "prompt": "The main thing this project teaches us is that deadlines need a buffer.",
+        "answer": "If there is one lesson to be drawn from this project, it is that deadlines need a buffer.",
+        "accept": [
+          "If there is one lesson to be drawn from this project, it's that deadlines need a buffer",
+          "If there is one lesson to be learned from this project, it is that deadlines need a buffer",
+          "If there is one lesson to be learned from this project, it's that deadlines need a buffer",
+          "If there's one lesson to be drawn from this project, it is that deadlines need a buffer",
+          "If there's one lesson to be drawn from this project, it's that deadlines need a buffer",
+          "If there's one lesson to be learned from this project, it is that deadlines need a buffer",
+          "If there's one lesson to be learned from this project, it's that deadlines need a buffer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-concluding-13",
+    "function": "concluding",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "Ultimately, the question is not whether ___, but how ___.",
+    "use": "Use it to end an argument by moving the debate to a deeper, more useful question.",
+    "examples": [
+      "Ultimately, the question is not whether AI will change design work, but how designers will adapt.",
+      "Ultimately, the question is not whether the company should train its staff, but how it can do so without slowing down client work.",
+      "Ultimately, the question is not whether cities should grow, but how they can grow without pricing people out."
+    ],
+    "note": "Keep the two halves parallel (\"not whether..., but how...\"); do not write \"not whether..., but it is how...\". In formal writing, \"whether\" is better than \"if\" here.",
+    "drill": {
+      "unscramble": "Ultimately, the question is not whether to automate, but how far.",
+      "gap": {
+        "prompt": "Ultimately, the question is ____ remote work is here to stay, but how we make it work well.",
+        "answer": "not whether",
+        "accept": [
+          "not if"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a closing sentence using \"Ultimately, the question is not whether ___, but how ___\".",
+        "prompt": "In the end, we all know clients will use AI tools. What matters is how we explain our value to them.",
+        "answer": "Ultimately, the question is not whether clients will use AI tools, but how we explain our value to them.",
+        "accept": [
+          "Ultimately, the question is not whether clients will use AI tools but how we explain our value to them",
+          "Ultimately, the question is not whether clients will use AI tools, but how we can explain our value to them",
+          "Ultimately, the question is not whether clients will use AI tools but how we can explain our value to them",
+          "Ultimately, the question is not whether clients will use AI tools, but how we should explain our value to them",
+          "Ultimately, the question is not whether clients will use AI tools but how we should explain our value to them"
+        ]
+      }
+    }
+  }
+]

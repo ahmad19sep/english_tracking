@@ -1,11 +1,24 @@
-import type { ClientPhrase, Stage, VocabItem } from "@/content/schemas";
+import { vocabCefr, vocabKind, type ClientPhrase, type Stage, type VocabItem } from "@/content/schemas";
 
 export type WordCategory = VocabItem["category"];
 export type WordRegister = VocabItem["register"];
+/** What kind of entry it is, as a learner thinks of it (the Lists on the Words screen). */
+export type WordType = "word" | "collocation" | "phrasal-verb" | "idiom" | "client-phrase";
+export type WordCefr = "B2" | "C1" | "C2";
+export const WORD_TYPES: WordType[] = ["word", "collocation", "phrasal-verb", "idiom", "client-phrase"];
+export const WORD_TYPE_LABEL: Record<WordType, string> = {
+  word: "Core words",
+  collocation: "Collocations",
+  "phrasal-verb": "Phrasal verbs",
+  idiom: "Idioms",
+  "client-phrase": "Client phrases",
+};
 
 type CatalogBase = {
   id: string;
   phrase: string;
+  type: WordType;
+  cefr: WordCefr | null;
   category: WordCategory;
   tags: string[];
   searchText: string;
@@ -34,6 +47,8 @@ export type WordCatalogFilters = {
   stage?: Stage;
   tag?: string;
   register?: WordRegister;
+  type?: WordType;
+  cefr?: WordCefr;
 };
 
 export type WordFacet<T extends string | number> = {
@@ -46,6 +61,8 @@ export type WordCatalogFacets = {
   stages: WordFacet<Stage>[];
   tags: WordFacet<string>[];
   registers: WordFacet<WordRegister>[];
+  types: WordFacet<WordType>[];
+  cefrs: WordFacet<WordCefr>[];
 };
 
 const CATEGORY_ORDER: WordCategory[] = ["general", "academic", "client"];
@@ -94,6 +111,8 @@ export function buildWordCatalog(vocab: readonly VocabItem[], phrases: readonly 
         kind: "vocab",
         id: item.id,
         phrase: item.phrase,
+        type: vocabKind(item),
+        cefr: vocabCefr(item),
         category: item.category,
         stage: item.stage,
         register: item.register,
@@ -107,6 +126,8 @@ export function buildWordCatalog(vocab: readonly VocabItem[], phrases: readonly 
         kind: "client_phrase",
         id: item.id,
         phrase: item.phrase,
+        type: "client-phrase",
+        cefr: null,
         category: "client",
         stage: null,
         register: null,
@@ -131,6 +152,8 @@ export function filterWordCatalog(entries: readonly WordCatalogEntry[], filters:
     if (filters.stage && entry.stage !== filters.stage) return false;
     if (tag && !entry.tags.some((value) => normalize(value) === tag)) return false;
     if (filters.register && entry.register !== filters.register) return false;
+    if (filters.type && entry.type !== filters.type) return false;
+    if (filters.cefr && entry.cefr !== filters.cefr) return false;
     return true;
   });
 }
@@ -173,5 +196,39 @@ export function wordCatalogFacets(entries: readonly WordCatalogEntry[]): WordCat
       entries.flatMap((entry) => (entry.register ? [entry.register] : [])),
       REGISTER_ORDER,
     ),
+    types: orderedFacets(
+      entries.map((entry) => entry.type),
+      WORD_TYPES,
+    ),
+    cefrs: orderedFacets(
+      entries.flatMap((entry) => (entry.cefr ? [entry.cefr] : [])),
+      ["B2", "C1", "C2"] as WordCefr[],
+    ),
   };
+}
+
+/**
+ * Word of the day: the same item all day on every device. Picks from core words and collocations
+ * at the learner's level (falls back to all vocabulary). Deterministic by local date.
+ */
+export function wordOfTheDay(entries: readonly WordCatalogEntry[], localDate: string, cefr?: WordCefr): WordCatalogEntry | null {
+  const vocab = entries.filter((e) => e.kind === "vocab" && (e.type === "word" || e.type === "collocation"));
+  const pool = cefr ? vocab.filter((e) => e.cefr === cefr) : vocab;
+  const list = pool.length ? pool : vocab;
+  if (!list.length) return null;
+  let h = 0;
+  for (const c of localDate) h = (Math.imul(h, 31) + c.charCodeAt(0)) | 0;
+  return list[Math.abs(h) % list.length];
+}
+
+/** Learned / total per list, for the progress shown on each list chip. */
+export function listProgress(entries: readonly WordCatalogEntry[], learnedIds: ReadonlySet<string>) {
+  const out = new Map<WordType, { total: number; learned: number }>();
+  for (const t of WORD_TYPES) out.set(t, { total: 0, learned: 0 });
+  for (const e of entries) {
+    const p = out.get(e.type)!;
+    p.total++;
+    if (learnedIds.has(e.id)) p.learned++;
+  }
+  return out;
 }

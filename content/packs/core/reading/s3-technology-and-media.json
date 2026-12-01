@@ -1,0 +1,768 @@
+[
+  {
+    "id": "r3-07",
+    "stage": 3,
+    "topic": "technology-and-media",
+    "title": "Paying with attention",
+    "dek": "Much of the internet is free at the point of use, but the price is paid in a currency we rarely count: our focus.",
+    "body": [
+      "Most of what we consume online costs nothing, at least at the checkout. The news site, the video platform, the social feed and the endless supply of games on a phone ask for no money up front. Yet businesses do not run on goodwill. If you are not paying with cash, you are almost always paying with something else, and the currency that powers much of the internet is human attention: the hours, minutes and half-seconds we spend looking at one thing rather than another.",
+      "The phrase \"attention economy\" captures a simple but unsettling idea. In a world where information is abundant, the scarce resource is not content but the capacity to notice it. A single person can read only so many articles, watch so many videos and answer so many messages in a day. When thousands of companies compete for the same limited pool of focus, attention becomes something that can be captured, measured, packaged and sold, usually to advertisers who want a few seconds of it.",
+      "Seen from this angle, many familiar design choices make sense. Infinite scrolling removes the natural stopping point that the bottom of a page once provided. Autoplay starts the next video before we have decided whether we want it. Notifications arrive with a little red badge that is surprisingly hard to ignore. None of these features is sinister on its own, and each can be defended as a convenience. Taken together, however, they reflect a business model that rewards keeping people on a screen for as long as possible, whether or not that time leaves them better off.",
+      "It is worth being careful here, because the debate tends to swing between two caricatures. In one, users are helpless victims of manipulative engineers who have hacked the human brain. In the other, people are rational adults who simply choose how to spend their free time. The truth is messier. Most of us are perfectly capable of putting a phone down, and many of the hours we spend online are genuinely enjoyable or useful. But being able to stop is not the same as stopping. A system designed to make leaving slightly harder than staying will, across millions of people, tilt behavior in its favor, even if no individual feels pushed.",
+      "Part of the reason is that attention is not a single, steady faculty. Psychologists have long distinguished between the deliberate focus we bring to a task we have chosen and the automatic pull of anything new, moving or emotionally charged. The second kind is ancient and fast; it probably helped our ancestors notice a predator in the grass. Digital products do not need to invent this reflex. They only need to trigger it often enough, with a sound, a flash of color or a headline that hints at conflict, and the deliberate kind of focus has to work harder to stay in charge.",
+      "The costs are hard to measure precisely, and dramatic claims about shrinking attention spans should be taken with a grain of salt. The popular comparison between human concentration and that of a goldfish, for example, has little solid evidence behind it. What is easier to observe is fragmentation. Many knowledge workers recognize the experience of a day broken into pieces, in which a report that needs two hours of thought is attempted in fifteen-minute slices between messages. The work may still get done, but it tends to be shallower, and the feeling of having been busy all day sits uneasily with the feeling of having achieved very little.",
+      "There are also wider social effects. If attention is the product, then content that reliably captures it gains an advantage, regardless of its quality. Outrage, novelty and fear tend to perform well; patient explanation and careful nuance tend not to. A publisher that refuses to write clickbait headlines may find itself losing readers to one that does. Over time, the incentives can quietly reshape what gets produced, not because anyone set out to lower standards, but because the metrics that pay the bills reward a particular kind of reaction.",
+      "None of this means the attention economy is a conspiracy, or that the free services it supports are worthless. Advertising has funded newspapers, radio and television for generations, and the arrangement has brought information and entertainment to people who could never have paid for it directly. The difference today lies in precision and scale. A printed newspaper could not track which story you lingered over or rearrange the next page to keep you reading. A modern app can do both, continuously and for every user at once.",
+      "What, then, can be done? At the individual level, the familiar advice has some value: turning off nonessential notifications, keeping the phone out of the bedroom, setting aside blocks of time for focused work. These habits help, but they place the entire burden on the person with the least power in the relationship. It is a little like asking shoppers to resist the candy placed beside the register while leaving the layout of the store untouched.",
+      "A more ambitious response would change the incentives themselves. Some argue for design standards that make it as easy to leave a service as to join it, or for clearer limits on features aimed at children. Others point to subscription models, which, in theory, reward a company for delivering value rather than for maximizing time on screen. Each idea has drawbacks. Regulation struggles to keep pace with fast-moving products, and subscriptions risk creating a world in which thoughtful content sits behind a paywall while the free, attention-hungry version remains open to everyone.",
+      "Perhaps the most useful shift is a change in how we describe the exchange. As long as online services are called \"free,\" it is easy to forget that something of value is changing hands. Attention is not unlimited, and it is not trivial. Where we direct it shapes what we know, what we care about and, in the end, how we spend our lives. Treating it as a resource worth protecting, rather than something we give away by default, may be the first step toward spending it more wisely."
+    ],
+    "wordCount": 1020,
+    "glossary": [
+      {
+        "phrase": "taken with a grain of salt",
+        "meaning": "Not fully believed; treated with some doubt.",
+        "vocabId": "v-g-091"
+      },
+      {
+        "phrase": "clickbait headlines",
+        "meaning": "Titles written mainly to make people click, often by exaggerating or hiding the real content.",
+        "vocabId": "v-g-256"
+      },
+      {
+        "phrase": "sits uneasily with",
+        "meaning": "Does not fit comfortably with something; seems to conflict with it."
+      },
+      {
+        "phrase": "keep pace with",
+        "meaning": "Move or change as fast as something else."
+      },
+      {
+        "phrase": "place the entire burden on",
+        "meaning": "Make one person or group responsible for all of the difficult work."
+      },
+      {
+        "phrase": "changing hands",
+        "meaning": "Passing from one person to another, as in a sale or exchange."
+      },
+      {
+        "phrase": "set out to",
+        "meaning": "Start doing something with a clear aim or intention."
+      },
+      {
+        "phrase": "by default",
+        "meaning": "Automatically, because no other choice has been made."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the writer, what is the central idea behind the term \"attention economy\"?",
+        "options": [
+          "When information is plentiful, people's limited focus becomes the valuable thing that companies compete for.",
+          "Online content is becoming more expensive, so people must choose carefully what to pay for.",
+          "People today are less able to concentrate than any earlier generation.",
+          "Advertising is a new business model that the internet invented."
+        ],
+        "answer": "When information is plentiful, people's limited focus becomes the valuable thing that companies compete for.",
+        "explanation": "The second paragraph says the scarce resource is not content but the capacity to notice it."
+      },
+      {
+        "q": "What is the writer's position on whether users are \"helpless victims\" of app design?",
+        "options": [
+          "Users are completely controlled by engineers and cannot resist.",
+          "Users can resist, but design that makes leaving slightly harder still shifts behavior across millions of people.",
+          "Design has no real effect, because adults simply choose how to spend their time.",
+          "Only children are affected by design choices such as autoplay."
+        ],
+        "answer": "Users can resist, but design that makes leaving slightly harder still shifts behavior across millions of people.",
+        "explanation": "The writer rejects both extremes and says small design pressures tilt behavior when millions of people are involved."
+      },
+      {
+        "q": "Why does the writer mention the comparison with a goldfish?",
+        "options": [
+          "To prove that human attention spans have shrunk sharply.",
+          "To add humor without making any real point.",
+          "To give an example of a popular claim about attention that is not well supported.",
+          "To show that animals are affected by screens too."
+        ],
+        "answer": "To give an example of a popular claim about attention that is not well supported.",
+        "explanation": "The writer says the comparison has little solid evidence behind it, so such claims should be doubted."
+      },
+      {
+        "q": "What does the writer suggest about the effect of the attention economy on the quality of content?",
+        "options": [
+          "Publishers deliberately decide to lower their standards to earn more money.",
+          "The incentives reward strong reactions such as outrage, which can reshape content even when nobody intends it.",
+          "Careful, nuanced articles now attract more readers than sensational ones.",
+          "Content quality has improved because metrics show what readers really value."
+        ],
+        "answer": "The incentives reward strong reactions such as outrage, which can reshape content even when nobody intends it.",
+        "explanation": "The writer says standards change not because anyone set out to lower them but because the metrics reward certain reactions."
+      },
+      {
+        "q": "What point is the writer making with the image of candy placed beside the register?",
+        "options": [
+          "Personal habits are useless and should be abandoned.",
+          "Stores and apps use exactly the same technology.",
+          "Shoppers should be blamed for buying things they do not need.",
+          "Individual habits help, but they leave the responsibility with the side that has less power."
+        ],
+        "answer": "Individual habits help, but they leave the responsibility with the side that has less power.",
+        "explanation": "The comparison shows that advice to individuals ignores the design of the environment around them."
+      }
+    ],
+    "discussion": [
+      "Which apps or services compete most strongly for your attention during the working day, and how do you manage them?",
+      "Should governments regulate design features such as infinite scrolling and autoplay, or is this a matter of personal responsibility? Give reasons.",
+      "Would you rather pay for an online service with money or with your attention? Explain the trade-offs."
+    ],
+    "usefulPhrases": [
+      "Seen from this angle,",
+      "The truth is messier.",
+      "None of this means",
+      "Each idea has drawbacks.",
+      "Perhaps the most useful shift is"
+    ]
+  },
+  {
+    "id": "r3-08",
+    "stage": 3,
+    "topic": "technology-and-media",
+    "title": "Who pays for free software?",
+    "dek": "Open-source code holds up much of the digital world, yet the people who maintain it are often unpaid, overstretched and largely invisible.",
+    "body": [
+      "Almost every website, app and online service in use today rests on a foundation that its users never paid for, at least not directly. Open-source software, meaning code that anyone may read, use, modify and share, runs much of the modern internet. The web servers, programming languages, databases and small utility libraries that hold up commercial products are very often written and maintained by communities of volunteers, alongside paid developers whose employers have chosen to contribute. For a business, it can feel like a gift. The question that has troubled the software world for years is who, exactly, keeps paying for the gift once it has been given.",
+      "To see why the question matters, consider a developer building a website for a client. In a single afternoon, she may install dozens of open-source packages: one to handle dates, another to resize images, another to check that forms are filled out correctly. Each of those packages may depend on others, and those on others still. Without anyone deciding it, her project now relies on the work of hundreds of strangers. She has not read their code, signed a contract with them or paid them anything, and in most cases that is exactly how the system is meant to work.",
+      "The arrangement has been remarkably productive. Because code can be shared freely, nobody needs to reinvent the basic building blocks of software, and a two-person agency can build products that would once have required a large engineering department. Open licenses also allow anyone to inspect how a tool works, fix its flaws and adapt it to new purposes. In the language of economists, open-source software behaves much like a public good: one person's use of it does not reduce what is available to anyone else, and it is difficult to exclude those who do not pay.",
+      "That last feature is also the root of the problem. Public goods tend to be underfunded, because each user can reasonably assume that someone else will cover the cost. In open source, the cost is mostly labor: reviewing contributions, answering bug reports, patching security holes and keeping up with changes in the wider ecosystem. This work is rarely glamorous. A project that began as a weekend hobby can, over a few years, become a dependency for thousands of companies, while its maintainer is still working on it in the evenings, unpaid, fielding demanding messages from users who have never once said thank you.",
+      "The risks are not merely personal. When a widely used component is poorly maintained, the consequences can spread through the entire software supply chain. Security flaws in small, overlooked libraries have, on more than one occasion, forced organizations around the world into urgent patching. Afterward, commentators tend to ask the same question: how could something so important be looked after by so few people? The uncomfortable answer is that nobody felt responsible for asking until it was too late.",
+      "Several funding models have grown up in response, and each has strengths and weaknesses. The oldest is corporate sponsorship, in which large technology firms employ developers to work on projects they depend on. This brings stability, but it also concentrates influence, and a project can find its priorities quietly shaped by the needs of its biggest backer. A second model relies on donations, often through platforms that let individuals and companies make small recurring payments. Donations are welcome, yet they tend to flow toward a few well-known projects, leaving less visible but equally critical ones with very little.",
+      "A third approach treats open source as the basis for a business. A company releases its core product for free and earns money by selling hosting, support, training or extra features to larger customers. When this works, it can fund a full-time team. It does, however, create a tension between the free version and the paid one. If the free version is too good, few customers upgrade; if it is deliberately limited, the community may feel that the spirit of openness has been compromised.",
+      "Some projects have responded to this pressure by changing their licenses, restricting how large commercial cloud providers may use the code. Supporters see this as a fair attempt to stop the biggest players from profiting without giving anything back. Critics argue that it undermines the very freedom that made the project popular in the first place, and that a license which treats different users differently is no longer truly open. The jury is still out on whether such changes protect projects in the long term or slowly erode the trust they depend on.",
+      "There is also a growing recognition that governments may have a role. If open-source code underpins hospitals, banks and public services, it is arguably part of a nation's critical infrastructure, in the same way as roads or power lines. Public money could pay for security reviews or support the maintainers of essential components. The difficulty lies in deciding which projects deserve help, and in offering it without burying volunteers under paperwork that drives them away.",
+      "For an individual developer or a small agency, the issue can seem too large to matter. Yet there are modest, practical steps. A business that profits from an open-source tool can sponsor it, even with a small monthly amount. Developers can report bugs carefully, contribute documentation or fixes, and remember that a maintainer is a person, not a help desk. When quoting for client work, it is worth being honest that a project's long-term health depends partly on code maintained by others, and building time for updates into the plan.",
+      "Free software was never really free. Someone always paid, usually in time and often at the expense of their evenings, weekends and patience. The open-source model has given the world an extraordinary shared resource, and it is unlikely to disappear. Whether it stays healthy depends on a simple change of attitude among those who benefit most: seeing it less as a gift to be taken for granted and more as a commons that everyone has some responsibility to look after."
+    ],
+    "wordCount": 1006,
+    "glossary": [
+      {
+        "phrase": "the root of the problem",
+        "meaning": "The basic cause of a difficulty."
+      },
+      {
+        "phrase": "a public good",
+        "meaning": "Something everyone can use, where one person's use does not take it away from others."
+      },
+      {
+        "phrase": "fielding",
+        "meaning": "Dealing with questions, requests or complaints as they arrive."
+      },
+      {
+        "phrase": "supply chain",
+        "meaning": "All the steps and suppliers that a product depends on before it reaches the user."
+      },
+      {
+        "phrase": "in the first place",
+        "meaning": "At the beginning; originally."
+      },
+      {
+        "phrase": "The jury is still out",
+        "meaning": "People have not yet decided; the answer is still unclear.",
+        "vocabId": "v-g-207"
+      },
+      {
+        "phrase": "underpins",
+        "meaning": "Supports something from below; forms the base of it."
+      },
+      {
+        "phrase": "at the expense of",
+        "meaning": "Causing a loss or harm to something else."
+      },
+      {
+        "phrase": "taken for granted",
+        "meaning": "Expected to always be there, so not properly valued.",
+        "vocabId": "v-g-143"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the example of the developer building a website mainly show?",
+        "options": [
+          "Developers should avoid using open-source packages in client projects.",
+          "Modern projects quietly depend on the unpaid work of many people the developer never meets.",
+          "Most open-source packages are badly written and need to be checked line by line.",
+          "Clients usually pay open-source authors through the agencies they hire."
+        ],
+        "answer": "Modern projects quietly depend on the unpaid work of many people the developer never meets.",
+        "explanation": "The paragraph shows that one project relies on the work of hundreds of strangers who are not paid."
+      },
+      {
+        "q": "Why, according to the writer, are public goods such as open-source software often underfunded?",
+        "options": [
+          "Because each user can assume that someone else will pay for them.",
+          "Because governments have banned companies from paying for them.",
+          "Because the software is too simple to need any maintenance.",
+          "Because most users do not know that the software exists."
+        ],
+        "answer": "Because each user can assume that someone else will pay for them.",
+        "explanation": "The fourth paragraph says each user can reasonably assume that someone else will cover the cost."
+      },
+      {
+        "q": "What weakness of donations does the writer point out?",
+        "options": [
+          "They give large companies too much control over projects.",
+          "They are usually illegal for businesses to make.",
+          "They tend to go to famous projects, while less visible but critical ones get very little.",
+          "They force maintainers to sell extra features."
+        ],
+        "answer": "They tend to go to famous projects, while less visible but critical ones get very little.",
+        "explanation": "The writer says donations flow toward a few well-known projects and leave others with very little."
+      },
+      {
+        "q": "What is the writer's attitude toward projects that change their licenses to restrict cloud providers?",
+        "options": [
+          "Strong support, because big companies should always pay.",
+          "Open rejection, because such changes are clearly dishonest.",
+          "Indifference, because licenses do not affect how software is used.",
+          "Uncertainty, because there are fair arguments on both sides and the long-term effect is unclear."
+        ],
+        "answer": "Uncertainty, because there are fair arguments on both sides and the long-term effect is unclear.",
+        "explanation": "The writer presents both views and says the jury is still out."
+      },
+      {
+        "q": "What does the writer mean by describing open source as \"a commons\"?",
+        "options": [
+          "It is cheap and therefore of low quality.",
+          "It is a shared resource that everyone who benefits has some duty to help maintain.",
+          "It belongs to governments and should be managed by them.",
+          "It is a private gift that users may use without any concern."
+        ],
+        "answer": "It is a shared resource that everyone who benefits has some duty to help maintain.",
+        "explanation": "The final sentence contrasts a gift taken for granted with a commons that everyone should look after."
+      }
+    ],
+    "discussion": [
+      "How much does your own work depend on free or open-source tools, and have you ever thought about who maintains them?",
+      "Should companies that profit from open-source software be required to contribute something back? Why or why not?",
+      "Is it reasonable for governments to spend public money on software that anyone in the world can use for free?"
+    ],
+    "usefulPhrases": [
+      "To see why the question matters, consider",
+      "That last feature is also the root of the problem.",
+      "The risks are not merely personal.",
+      "each has strengths and weaknesses",
+      "The difficulty lies in deciding"
+    ]
+  },
+  {
+    "id": "r3-09",
+    "stage": 3,
+    "topic": "technology-and-media",
+    "title": "Why false stories stick",
+    "dek": "Corrections often fail not because people are foolish, but because human memory gives a good falsehood several quiet advantages over the truth.",
+    "body": [
+      "Anyone who has tried to correct a false rumor knows the frustration. You explain, patiently and with evidence, that the story is untrue. Your listener nods and agrees. A few weeks later, you hear them repeating the original claim as if the conversation had never happened. It is tempting to conclude that people are simply stubborn or careless with the truth. The reality is more interesting, and in some ways more troubling: human memory works in ways that give false stories a surprising advantage.",
+      "Start with repetition. Psychologists have found again and again that hearing a statement several times makes it feel more true, even when people have some reason to doubt it and sometimes even when it contradicts what they already know. The effect seems to work through familiarity. A claim we have met before is easier to process, and the mind tends to mistake that ease for accuracy. In everyday life this shortcut is often reasonable, since things we hear repeatedly are frequently true. In an information environment where a falsehood can be shared millions of times in a day, the same shortcut becomes a weakness.",
+      "Memory also separates content from its source more readily than we might like. We may remember a striking detail about a celebrity or a new medicine long after we have forgotten whether we read it in a respected newspaper, saw it in a joke, or heard it from a friend who was not sure himself. Over time, the claim floats free of the context that should have made us cautious. When it comes back to mind, it arrives without its warning label, looking much like any other fact we happen to know.",
+      "Then there is the matter of stories. False claims often come wrapped in a vivid narrative: a villain, a secret, a moment of revelation. Narratives are easier to remember than abstract statements, because they link facts together in a chain of cause and effect. A correction, by contrast, usually takes the form of a dry denial. If the false story explained why something happened and the correction simply says \"that is not true,\" the listener is left with a gap. Research on the lasting influence of misinformation suggests that people often fill that gap with the very explanation they have been told to reject, because a wrong explanation feels more satisfying than none at all.",
+      "Emotion strengthens the effect. Stories that provoke fear, disgust or anger tend to be noticed, shared and remembered, and false stories are frequently shaped, whether deliberately or through a kind of natural selection online, to provoke exactly those feelings. Accurate reporting is often more cautious and more complicated, and it rarely produces the same jolt. In the competition for space in memory, the calm, qualified truth starts at a disadvantage.",
+      "Identity plays a part too. When a claim fits neatly with what our group already believes, accepting it feels comfortable, and challenging it can feel like disloyalty. Some years ago, there was considerable concern that corrections might routinely backfire, making people cling even more tightly to a false belief. Later work has suggested that this reaction is less common than first feared, and that corrections usually do move beliefs in the right direction. The problem is that they move them only part of the way, and the improvement may fade over time while the original story lingers.",
+      "None of this means that correcting falsehoods is pointless. It means that how we correct them matters a great deal. One lesson is to avoid repeating the myth more than necessary. A headline that states the false claim in large type and the correction in small print may end up strengthening the very idea it was meant to defeat. A better approach is to lead with the accurate information, mention the myth briefly and clearly as false, and then return to the truth.",
+      "A second lesson is to replace, not just remove. If a false story offered an explanation, an effective correction offers an alternative one that is just as clear and, ideally, just as memorable. Saying that a product did not cause a problem is weaker than explaining what actually did. The aim is to leave no empty space for the old story to move back into.",
+      "A third approach works in advance. Sometimes called prebunking, it involves warning people about the techniques used to mislead them before they meet a specific falsehood: emotional language, fake experts, cherry-picked numbers, false choices between two extremes. The idea borrows its logic from vaccination. A small, weakened dose of manipulation, clearly explained, may help people recognize and resist the real thing later. It is not a cure, but it shifts the effort from chasing every individual rumor to building a more general resistance.",
+      "For professionals, these findings have practical consequences. Imagine a web agency whose client has been told by a competitor that the platform the agency recommended is insecure. Simply replying that this is a myth may not be enough. A more persuasive answer explains where the concern came from, what the real risk is, what protections are in place and how the client can check for themselves. The same principles apply in a team meeting or a customer support thread: give the clear version first, avoid echoing the rumor, and offer a better story in its place.",
+      "In the end, false stories stick not because people are foolish but because memory developed for a different world, one in which familiar information was usually reliable and a good story was usually worth remembering. Those instincts are not going away. The best we can do is understand them, design our corrections with them in mind, and keep a certain humility about our own beliefs. Some of the things we feel most sure about may simply be the things we have heard most often."
+    ],
+    "wordCount": 973,
+    "glossary": [
+      {
+        "phrase": "It is tempting to conclude that",
+        "meaning": "It is easy to believe something, although it may be wrong.",
+        "vocabId": "v-a-140"
+      },
+      {
+        "phrase": "floats free of",
+        "meaning": "Becomes separated from something it was attached to."
+      },
+      {
+        "phrase": "come wrapped in",
+        "meaning": "Are presented inside or together with something else."
+      },
+      {
+        "phrase": "starts at a disadvantage",
+        "meaning": "Begins in a weaker position than others."
+      },
+      {
+        "phrase": "cling even more tightly to",
+        "meaning": "Hold on to a belief even more strongly."
+      },
+      {
+        "phrase": "lingers",
+        "meaning": "Stays for a long time instead of going away."
+      },
+      {
+        "phrase": "cherry-picked",
+        "meaning": "Carefully chosen to support one view, while other facts are ignored."
+      },
+      {
+        "phrase": "with them in mind",
+        "meaning": "While thinking about them and allowing for them."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the writer, why does repetition make a false claim seem true?",
+        "options": [
+          "Because people only repeat things they have checked carefully.",
+          "Because familiar claims are easier to process, and the mind mistakes that ease for accuracy.",
+          "Because repeated claims usually come from respected newspapers.",
+          "Because people forget a claim completely unless they hear it many times."
+        ],
+        "answer": "Because familiar claims are easier to process, and the mind mistakes that ease for accuracy.",
+        "explanation": "The second paragraph says repetition works through familiarity, which feels like truth."
+      },
+      {
+        "q": "Why are simple denials often weak as corrections?",
+        "options": [
+          "They are usually written by people with no expertise.",
+          "They are usually too long and detailed for people to remember.",
+          "They leave a gap in the explanation, which people may fill with the false story.",
+          "They are too emotional to be believed."
+        ],
+        "answer": "They leave a gap in the explanation, which people may fill with the false story.",
+        "explanation": "The writer says a wrong explanation feels more satisfying than having no explanation at all."
+      },
+      {
+        "q": "What does the writer say about the fear that corrections \"backfire\"?",
+        "options": [
+          "Corrections nearly always make false beliefs stronger.",
+          "The fear was fully confirmed by later research.",
+          "Backfiring is now the main reason false stories spread.",
+          "It seems less common than first feared, although corrections often work only partly."
+        ],
+        "answer": "It seems less common than first feared, although corrections often work only partly.",
+        "explanation": "The sixth paragraph says corrections usually help but move beliefs only part of the way."
+      },
+      {
+        "q": "Why does the writer compare prebunking to vaccination?",
+        "options": [
+          "Because it shows people a weak, explained form of manipulation so they can resist the real thing later.",
+          "Because it is mainly used to fight false stories about medicine.",
+          "Because it works completely and permanently after one dose.",
+          "Because doctors were the first people to use it."
+        ],
+        "answer": "Because it shows people a weak, explained form of manipulation so they can resist the real thing later.",
+        "explanation": "The writer says a small, weakened dose of manipulation may help people recognize it later."
+      },
+      {
+        "q": "What is the writer's main message in the final paragraph?",
+        "options": [
+          "People who believe false stories are not intelligent enough to know better.",
+          "Memory can be trained to ignore all false information.",
+          "False beliefs come from normal features of memory, so we should be humble about our own beliefs too.",
+          "There is no point in trying to correct false stories."
+        ],
+        "answer": "False beliefs come from normal features of memory, so we should be humble about our own beliefs too.",
+        "explanation": "The writer says false stories stick because of how memory developed and asks for humility about what we feel sure of."
+      }
+    ],
+    "discussion": [
+      "Can you think of a false story or rumor that you once believed? Why do you think it was convincing?",
+      "If a client believed something untrue about your work or your industry, how would you correct it without making them feel foolish?",
+      "Who should be mainly responsible for stopping false stories online: platforms, governments, journalists or ordinary users?"
+    ],
+    "usefulPhrases": [
+      "The reality is more interesting, and in some ways more troubling",
+      "Then there is the matter of",
+      "Identity plays a part too.",
+      "It means that how we correct them matters a great deal.",
+      "It is not a cure, but"
+    ]
+  },
+  {
+    "id": "r3-10",
+    "stage": 3,
+    "topic": "technology-and-media",
+    "title": "Feeds that choose for us",
+    "dek": "Ranked feeds promise to show us what matters most, but they also quietly change who decides what we see.",
+    "body": [
+      "There was a time, not so long ago, when a social feed was simply a list. Posts from the people and pages you followed appeared in the order they were published, newest at the top. If you stopped scrolling, you knew roughly where you had stopped. Today, most large platforms work differently. What appears on your screen is the result of a ranking system that weighs a huge number of signals, from what you have liked and lingered over to what people similar to you have watched, and then decides, in a fraction of a second, what you are most likely to engage with next.",
+      "The shift happened for understandable reasons. As people followed more accounts, a chronological feed became unmanageable. Important posts from close friends were buried under a flood of updates from brands and acquaintances. Ranking promised to solve the problem by putting the most relevant material first, and for many users it does exactly that. A well-tuned recommendation system can introduce you to a musician you would never have found, a craftsperson whose work you love, or a small community of people who share an unusual interest.",
+      "Yet the move from a list to a selection is more than a technical upgrade. It changes who is doing the choosing. In a chronological feed, your own decisions about whom to follow shape what you see. In a ranked feed, those decisions are only one input among many, and the final say belongs to a system whose goals are set by the company that built it. Those goals are usually expressed as measurable outcomes: clicks, watch time, shares, comments, return visits. They are proxies for what users value, but they are not the same thing.",
+      "The gap between the proxy and the real goal is where most of the problems begin. A system optimized for engagement will learn that some kinds of content provoke a reaction more reliably than others. It does not need to understand why a heated argument keeps people commenting or why an alarming video gets shared; it only needs to notice that it does. Without anyone making a conscious decision to promote conflict, the feed may drift toward material that is louder, angrier or more extreme than what users would have chosen if asked directly.",
+      "A familiar worry is that ranked feeds trap people in echo chambers, showing them only views they already agree with. The evidence here is more mixed than popular commentary suggests. Some research indicates that many people see a reasonably wide range of sources online, and that our own choices, including the friends we keep and the accounts we follow, narrow our exposure at least as much as any algorithm does. Other work suggests that recommendation systems can push a minority of users toward increasingly narrow or extreme content. Both can be true at once: the average experience may be fairly varied while the experience at the edges is not.",
+      "A subtler concern is about agency. When a feed is good at predicting what we want, we may stop asking ourselves what we want. Choosing what to read or watch has always involved some effort, and that effort is part of how tastes and judgments form. A system that removes it entirely risks turning active readers into passive recipients. The danger is not that the algorithm forces anything on us, but that it makes the path of least resistance so smooth that we rarely step off it.",
+      "There is also the question of fairness for those who create content. For a small business, a freelance designer or an independent journalist, visibility on a major platform can make or break a month's income. When ranking rules change, often without explanation, reach can collapse overnight. Creators then find themselves guessing at what the system rewards, adjusting the length of their videos, the style of their thumbnails or the wording of their captions to suit preferences that no one has written down. The feed, in effect, becomes an invisible editor with enormous influence and very little accountability.",
+      "Concerns about algorithmic bias add another layer. Ranking systems learn from past behavior, and past behavior reflects existing inequalities. If certain kinds of creators or viewpoints have historically received less attention, a system trained on that history may continue to overlook them, not by intention but because it is faithfully repeating a pattern. Detecting this from the outside is difficult, because the systems are complex and the data behind them is private.",
+      "Several remedies have been proposed. One is transparency: platforms could explain, in plain language, why a particular post was shown and which signals matter most. Another is choice: users could be offered a genuine alternative, such as a chronological feed or one ranked by different criteria, and that option could be easy to find rather than hidden several menus deep. A third is independent auditing, in which qualified researchers are allowed to examine how ranking systems behave across large numbers of users. Each idea raises practical difficulties, from protecting privacy to preventing bad actors from gaming the system, but none is impossible.",
+      "Individuals have some room to act as well. Being deliberate about whom you follow, using lists or favorites where they exist, and occasionally visiting sources directly rather than waiting for them to appear are small habits that restore a measure of choice. So is paying attention to your own reactions: if a feed reliably leaves you anxious or irritated, that tells you something about what it has learned to show you.",
+      "Recommendation systems are not going to disappear, and in many ways they make an overwhelming internet usable. The real question is not whether machines should help us choose, but on whose terms. A feed that serves its users' long-term interests, rather than simply their most immediate reactions, is technically possible. Whether it becomes common will depend less on engineering than on what users, regulators and the companies themselves decide to value."
+    ],
+    "wordCount": 989,
+    "glossary": [
+      {
+        "phrase": "the final say",
+        "meaning": "The power to make the last and deciding choice."
+      },
+      {
+        "phrase": "proxies for",
+        "meaning": "Things that are measured or used in place of something harder to measure."
+      },
+      {
+        "phrase": "echo chambers",
+        "meaning": "Spaces where people mostly hear opinions that match their own.",
+        "vocabId": "v-g-257"
+      },
+      {
+        "phrase": "the path of least resistance",
+        "meaning": "The easiest way of doing something, which needs the least effort."
+      },
+      {
+        "phrase": "make or break",
+        "meaning": "Decide whether something succeeds or fails.",
+        "vocabId": "v-g-189"
+      },
+      {
+        "phrase": "algorithmic bias",
+        "meaning": "Unfair results produced by an automated system, often because of the data it learned from.",
+        "vocabId": "v-g-242"
+      },
+      {
+        "phrase": "gaming the system",
+        "meaning": "Using the rules in a clever, unfair way to get an advantage."
+      },
+      {
+        "phrase": "a measure of",
+        "meaning": "A certain amount of something, but not all of it."
+      },
+      {
+        "phrase": "on whose terms",
+        "meaning": "According to whose rules and interests."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the writer, why did platforms move away from chronological feeds?",
+        "options": [
+          "Governments required platforms to rank posts by importance.",
+          "Chronological feeds became hard to manage as people followed more and more accounts.",
+          "Users complained that they could never find the newest posts.",
+          "Ranking was cheaper to build than a simple list."
+        ],
+        "answer": "Chronological feeds became hard to manage as people followed more and more accounts.",
+        "explanation": "The second paragraph says important posts were buried as people followed more accounts."
+      },
+      {
+        "q": "In the third paragraph, what does the writer mean by calling clicks and watch time \"proxies\"?",
+        "options": [
+          "They are illegal ways of tracking users.",
+          "They are the only things users really care about.",
+          "They are indirect measures of what users value, not the real thing itself.",
+          "They are tools that users can switch off in their settings."
+        ],
+        "answer": "They are indirect measures of what users value, not the real thing itself.",
+        "explanation": "The writer says these measures stand in for what users value but are not the same thing."
+      },
+      {
+        "q": "What is the writer's view of the claim that ranked feeds trap people in echo chambers?",
+        "options": [
+          "It is completely false and has no support at all.",
+          "It is proven true for almost every user.",
+          "It matters less than the cost of running ranking systems.",
+          "The evidence is mixed: most people may see a varied range, while some users are pushed toward narrow content."
+        ],
+        "answer": "The evidence is mixed: most people may see a varied range, while some users are pushed toward narrow content.",
+        "explanation": "The writer says both findings can be true at once, for the average user and for those at the edges."
+      },
+      {
+        "q": "What is the main concern about \"agency\" described in the sixth paragraph?",
+        "options": [
+          "Algorithms force users to watch content they dislike.",
+          "Feeds make choosing so easy that people may stop actively deciding what they want.",
+          "Users spend too much effort choosing what to read.",
+          "Creators lose control over their own accounts."
+        ],
+        "answer": "Feeds make choosing so easy that people may stop actively deciding what they want.",
+        "explanation": "The writer says the danger is a path of least resistance so smooth that we rarely step off it."
+      },
+      {
+        "q": "What can be inferred from the writer's description of the feed as \"an invisible editor\"?",
+        "options": [
+          "Platforms shape what creators produce while being hard to see and hard to hold responsible.",
+          "Platforms employ secret human editors to choose every post.",
+          "Creators can easily find out what the ranking system rewards.",
+          "Editors at newspapers have lost all of their influence."
+        ],
+        "answer": "Platforms shape what creators produce while being hard to see and hard to hold responsible.",
+        "explanation": "The writer says the feed has enormous influence but very little accountability, and creators must guess its rules."
+      }
+    ],
+    "discussion": [
+      "Do you prefer feeds that are ranked for you or feeds in time order? What do you gain and lose with each?",
+      "If your business depended on reach from one platform, how would you protect yourself against sudden changes to its ranking rules?",
+      "Should platforms be required to explain why they show each post to each user? Is that realistic?"
+    ],
+    "usefulPhrases": [
+      "The shift happened for understandable reasons.",
+      "is more than a technical upgrade",
+      "The evidence here is more mixed than popular commentary suggests.",
+      "Both can be true at once",
+      "The real question is not whether"
+    ]
+  },
+  {
+    "id": "r3-11",
+    "stage": 3,
+    "topic": "technology-and-media",
+    "title": "The right to repair",
+    "dek": "A growing movement argues that if you buy a device, you should be free to fix it, and the debate says a lot about what ownership means today.",
+    "body": [
+      "When a laptop battery stops holding a charge or a phone screen cracks, the owner faces a decision that would have puzzled earlier generations: is it worth fixing? For many devices, the honest answer has become no. Repairs can cost a large share of the price of a new model, official service may be slow or unavailable, and independent shops are often unable to obtain the parts, tools or information they need. The movement known as the right to repair argues that this situation is neither natural nor inevitable, but the result of choices made by manufacturers, and that those choices should be challenged.",
+      "At its heart, the argument is about ownership. If you have bought something, the reasoning goes, you should be free to open it, fix it, or pay someone of your choosing to fix it. In practice, that freedom has been steadily narrowed. Some devices are held together with unusual screws or strong adhesives that make opening them risky. Others rely on parts that are linked to the device through software, so that a genuine replacement component installed by anyone other than an authorized technician may trigger warnings or stop certain features from working. Repair manuals and diagnostic software, once fairly easy to find, may be restricted to approved partners.",
+      "The issue reaches well beyond phones. Farmers have become some of the most vocal supporters of the movement, because modern agricultural machinery depends heavily on software. A faulty sensor during harvest can leave an expensive machine standing idle while the owner waits for an authorized dealer, even if a local mechanic could have fixed it in an hour. Similar complaints come from hospitals about medical equipment, from small businesses about printers and coffee machines, and from ordinary households about washing machines and refrigerators.",
+      "Manufacturers offer several reasons for their approach, and not all of them are self-serving. Modern devices are complex and tightly packed, and making them thinner, lighter and more resistant to water often means gluing components together. Safety is a genuine concern: lithium-ion batteries can catch fire if they are handled badly, and some equipment poses real risks if it is repaired incorrectly. Companies also worry about their reputation. If a poor repair causes a device to fail, the customer may blame the brand rather than the repair shop. Finally, there are concerns about security and intellectual property, since detailed technical information could help counterfeiters or attackers.",
+      "Critics accept some of these points but argue that they are often stretched to justify something else: control over a profitable market. Repairs and replacement parts can be lucrative, and limiting who may perform them reduces competition. Making repair difficult can also encourage customers to upgrade sooner than they otherwise would. Whether or not this is a deliberate strategy, the effect is the same. Devices that could have lasted for years end up in drawers or landfills.",
+      "This is where the environmental case becomes central. For many electronic devices, a large part of the environmental cost is paid before the product ever reaches the customer, in mining materials, manufacturing and shipping. Keeping a phone or laptop in use for a few more years therefore spreads that cost over a longer life, which often does more good than recycling it at the end. Electronic waste is also difficult to process safely, and much of it is never properly recycled. A throwaway culture in consumer electronics is, in this view, not just wasteful but hard to defend.",
+      "In recent years, the argument has moved from activist circles into law. Lawmakers in a number of places, including several US states and the European Union, have adopted or debated rules that require manufacturers to make spare parts, tools and repair information available to independent repairers and, in some cases, to owners themselves. The details vary widely, and many rules cover only certain kinds of product or include significant exceptions. Still, the direction of travel is clear: repairability is becoming a matter of public policy rather than a private arrangement between a company and its customers.",
+      "Some manufacturers have responded by launching self-repair programs that offer parts and guides directly to consumers. Supporters of the movement welcome these steps while remaining cautious. A program that requires customers to rent specialized tools, register each part to a specific device, or pay prices close to those of an official repair may satisfy the letter of a new rule without changing much in practice. The real test is not whether repair is technically possible but whether it is affordable and convenient enough for people to choose it.",
+      "There is also a cultural side to the debate. For generations, fixing things was an ordinary skill. People repaired radios, bicycles and clothing as a matter of course, and small repair shops were a familiar part of many neighborhoods. As products became cheaper and more complicated, that culture faded. The right-to-repair movement is partly an attempt to revive it, through community repair events, online guides and a renewed respect for the knowledge of skilled technicians.",
+      "For businesses in the digital world, the principle raises interesting parallels. Clients increasingly expect to be able to maintain the websites and systems they pay for, or to move them to another provider, without being locked in by undocumented code or tools that only one company controls. A web agency that hands over clear documentation and full access may lose some future work, but it earns a kind of trust that is difficult to buy. In that sense, the right to repair belongs to a wider question about whether customers truly own what they pay for.",
+      "No one seriously argues that every product must be easy to take apart, or that safety concerns are imaginary. The disagreement is about defaults. Should a device be designed to last and to be fixed unless there is a strong reason otherwise, or should repair be an afterthought, permitted only on the manufacturer's terms? As more of the objects around us depend on software and remote services, that question will only become more pressing."
+    ],
+    "wordCount": 1006,
+    "glossary": [
+      {
+        "phrase": "self-serving",
+        "meaning": "Done mainly to help yourself, not others."
+      },
+      {
+        "phrase": "stretched to justify",
+        "meaning": "Pushed beyond their fair use in order to defend something else."
+      },
+      {
+        "phrase": "lucrative",
+        "meaning": "Producing a lot of money; very profitable."
+      },
+      {
+        "phrase": "a throwaway culture",
+        "meaning": "A way of living in which people throw things away instead of keeping or repairing them.",
+        "vocabId": "v-g-429"
+      },
+      {
+        "phrase": "the direction of travel",
+        "meaning": "The general way that a situation is developing."
+      },
+      {
+        "phrase": "satisfy the letter of",
+        "meaning": "Follow the exact words of a rule but not its real purpose."
+      },
+      {
+        "phrase": "as a matter of course",
+        "meaning": "As a normal, expected part of life."
+      },
+      {
+        "phrase": "locked in",
+        "meaning": "Unable to change to another supplier easily."
+      },
+      {
+        "phrase": "an afterthought",
+        "meaning": "Something added later, without much care, rather than planned from the start."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the central claim of the right-to-repair movement, as the writer describes it?",
+        "options": [
+          "Modern devices are naturally too complex for anyone except the manufacturer to fix.",
+          "Every device should be repaired for free by the company that made it.",
+          "The difficulty of repair is the result of manufacturers' choices, and those choices should be challenged.",
+          "People should stop buying new devices altogether."
+        ],
+        "answer": "The difficulty of repair is the result of manufacturers' choices, and those choices should be challenged.",
+        "explanation": "The first paragraph says the situation is neither natural nor inevitable but caused by manufacturers' choices."
+      },
+      {
+        "q": "How does the writer treat the reasons manufacturers give for restricting repair?",
+        "options": [
+          "As entirely dishonest excuses with no basis.",
+          "As partly genuine, although critics say they are sometimes used to protect profits.",
+          "As fully convincing, so that no change is needed.",
+          "As irrelevant to the debate."
+        ],
+        "answer": "As partly genuine, although critics say they are sometimes used to protect profits.",
+        "explanation": "The writer says not all the reasons are self-serving, but critics argue they are often stretched."
+      },
+      {
+        "q": "Why does the writer think keeping devices longer helps the environment?",
+        "options": [
+          "Because much of a device's environmental cost comes before purchase, so a longer life spreads that cost.",
+          "Because old devices use much less electricity than new ones.",
+          "Because recycling electronics causes more pollution than mining.",
+          "Because manufacturers stop producing devices when people keep them longer."
+        ],
+        "answer": "Because much of a device's environmental cost comes before purchase, so a longer life spreads that cost.",
+        "explanation": "The sixth paragraph says a large part of the cost is paid in mining, manufacturing and shipping."
+      },
+      {
+        "q": "Why are supporters of the movement cautious about some self-repair programs?",
+        "options": [
+          "Because they make repairs too cheap for independent shops to compete.",
+          "Because they are only available to farmers.",
+          "Because they break the new repair laws.",
+          "Because they may follow the rules on paper while still being too costly or inconvenient to use."
+        ],
+        "answer": "Because they may follow the rules on paper while still being too costly or inconvenient to use.",
+        "explanation": "The writer says such programs may satisfy the letter of a rule without changing much in practice."
+      },
+      {
+        "q": "What point does the writer make with the example of the web agency?",
+        "options": [
+          "Agencies should keep their code secret to protect future income.",
+          "Giving clients documentation and access may cost some work but builds valuable trust.",
+          "Websites cannot be repaired in the same way as physical devices.",
+          "Clients rarely care whether they can change providers."
+        ],
+        "answer": "Giving clients documentation and access may cost some work but builds valuable trust.",
+        "explanation": "The writer says such an agency may lose some future work but earns trust that is difficult to buy."
+      }
+    ],
+    "discussion": [
+      "When something you own breaks, do you usually repair it or replace it? What influences your decision?",
+      "Should governments force manufacturers to make products easier to repair, even if this makes them slightly more expensive or bulkier?",
+      "How do you make sure your clients are not locked into your services? Is that good for your business in the long run?"
+    ],
+    "usefulPhrases": [
+      "At its heart, the argument is about",
+      "the reasoning goes",
+      "not all of them are self-serving",
+      "Whether or not this is a deliberate strategy, the effect is the same.",
+      "The real test is not whether"
+    ]
+  },
+  {
+    "id": "r3-12",
+    "stage": 3,
+    "topic": "technology-and-media",
+    "title": "The ethics of collecting data",
+    "dek": "Gathering information about users has become so easy that the hardest question is no longer how to collect data, but whether we should.",
+    "body": [
+      "Every time someone visits a website, opens an app or walks past a smart doorbell, information is created. Some of it is obvious: a name typed into a form, a payment made at checkout. Much more is invisible: the device a person is using, their approximate location, how long they paused over a product, which link they clicked and which they ignored. Collecting this data has become so routine that many businesses do it without a second thought. The ethical questions arise precisely because it is so easy.",
+      "The standard defense of data collection rests on consent. Users are told what will be collected, they click to agree, and the exchange is complete. In principle, this respects individual choice. In practice, it is widely recognized as something of a fiction. Privacy policies are long, vague and written in legal language, and reading every one we encounter would take an unrealistic amount of time. Consent banners are often designed so that accepting everything takes one click while refusing takes several. Agreement obtained in this way says more about the design of the form than about what people actually want.",
+      "Even genuinely informed consent has limits, because the value and the risk of data are hard to predict at the moment it is collected. A single data point, such as the time someone usually opens an app, seems harmless. Combined with thousands of others and analyzed with modern techniques, it may reveal sleeping habits, working hours, health problems or financial stress. The person who agreed to share one small piece of information did not, in any meaningful sense, agree to every conclusion that might later be drawn from it.",
+      "This problem of inference is at the center of many current debates. Companies often say that they do not collect sensitive information such as religion, health or sexual orientation. But they may not need to. Patterns of behavior can serve as close substitutes, allowing a system to guess characteristics that a person never disclosed and might never wish to. When those guesses are used to decide what prices someone sees, which jobs are advertised to them or what loans they are offered, the line between personalization and discrimination becomes difficult to draw.",
+      "A common reassurance is that data is anonymized before it is shared or analyzed. Anonymization is valuable, but it is harder to achieve than it sounds. Researchers have shown repeatedly that datasets with names removed can sometimes be linked back to individuals by combining them with other available information, especially when they include detailed locations or times. A few pieces of seemingly ordinary information can be enough to single someone out. This does not make anonymization pointless, but it does mean the word should be treated as a claim to be tested rather than a guarantee.",
+      "Behind these technical issues lies a question of power. The organizations that collect data usually understand far better than individuals what it can be used for, and they have far more resources to use it. A person cannot easily see what has been gathered about them, correct it or take it back. This imbalance is one reason why data protection laws in Europe and elsewhere have tried to give individuals specific rights, such as access to their data and the ability to request its deletion, and to place duties on organizations rather than relying on consent alone.",
+      "Several principles have emerged as a kind of ethical baseline. The first is minimization: collect only what is genuinely needed for a clear purpose, rather than gathering everything in case it proves useful later. The second is purpose limitation: data collected for one reason should not quietly be reused for another. The third is security: information that is kept must be protected, and information that was never collected cannot be leaked. The fourth is transparency in a real sense, meaning explanations that an ordinary person could understand in a minute, not a document that only a lawyer would read.",
+      "These principles sound straightforward, but they cut against strong commercial instincts. Data is often described as an asset, and assets are something businesses want to accumulate. Teams are rewarded for growth in their numbers, not for the data they chose not to collect. Deleting old records feels like throwing away potential value. Building a product that works with less information can take more effort and slow down development. In other words, handling data ethically usually has a cost, and that is exactly why it requires a deliberate choice rather than good intentions.",
+      "For people who build websites and digital products for clients, these questions are not abstract. Consider a small agency setting up analytics, contact forms and marketing tools for a local business. Every plugin and tracking script it adds may send visitors' information to third parties that neither the agency nor the client fully understands. The easiest path is to install whatever is standard and move on. A more responsible approach is to ask, for each tool, what it collects, where that information goes and whether the client really needs it. Often a simpler setup serves the business just as well and reduces both legal risk and the chance of a damaging data breach.",
+      "There is also a case to be made that careful data practices are good business, though it should not be overstated. Customers are increasingly aware of how their information is used, and trust, once lost, is expensive to rebuild. A company known for handling data carefully may win loyalty that competitors cannot easily copy. At the same time, plenty of organizations that collect data aggressively continue to thrive, which suggests that market pressure alone will not settle the matter.",
+      "Ultimately, the ethics of data collection come down to a change of perspective. Instead of asking what can be collected and what users can be persuaded to accept, organizations could ask what they would be comfortable explaining, clearly and in full, to the people whose information they hold. If the honest explanation would surprise or alarm those people, that is a strong sign that something should be done differently. Data is not merely a resource to be extracted; it is, in the end, a record of human lives."
+    ],
+    "wordCount": 1033,
+    "glossary": [
+      {
+        "phrase": "without a second thought",
+        "meaning": "Without stopping to think about whether it is right or wise."
+      },
+      {
+        "phrase": "something of a fiction",
+        "meaning": "Mostly untrue, although people pretend it is real."
+      },
+      {
+        "phrase": "in any meaningful sense",
+        "meaning": "In any way that really matters."
+      },
+      {
+        "phrase": "single someone out",
+        "meaning": "Identify or choose one particular person from a group."
+      },
+      {
+        "phrase": "cut against",
+        "meaning": "Go in the opposite direction to something; conflict with it."
+      },
+      {
+        "phrase": "data breach",
+        "meaning": "An event in which private information is stolen or exposed.",
+        "vocabId": "v-g-235"
+      },
+      {
+        "phrase": "a case to be made",
+        "meaning": "A reasonable argument that could be offered."
+      },
+      {
+        "phrase": "overstated",
+        "meaning": "Described as bigger or more important than it really is."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer describe consent as \"something of a fiction\"?",
+        "options": [
+          "Because users never click to agree to anything.",
+          "Because long policies and one-sided banners mean that agreement does not reflect a real, informed choice.",
+          "Because consent is not required by any law.",
+          "Because companies always ask permission in person."
+        ],
+        "answer": "Because long policies and one-sided banners mean that agreement does not reflect a real, informed choice.",
+        "explanation": "The second paragraph says such agreement says more about the form's design than about what people want."
+      },
+      {
+        "q": "What is the \"problem of inference\" described in the article?",
+        "options": [
+          "Companies can guess sensitive personal details from behavior without ever being told them.",
+          "Users cannot understand the conclusions drawn from their data.",
+          "Data scientists often make mathematical errors.",
+          "Sensitive information is always collected directly through forms."
+        ],
+        "answer": "Companies can guess sensitive personal details from behavior without ever being told them.",
+        "explanation": "The fourth paragraph says patterns of behavior can serve as close substitutes for sensitive information."
+      },
+      {
+        "q": "What is the writer's view of anonymization?",
+        "options": [
+          "It is useless and should be abandoned.",
+          "It completely removes any risk to individuals.",
+          "It is useful, but claims that data is anonymous should be checked rather than trusted.",
+          "It is only needed for location data."
+        ],
+        "answer": "It is useful, but claims that data is anonymous should be checked rather than trusted.",
+        "explanation": "The writer says the word should be treated as a claim to be tested rather than a guarantee."
+      },
+      {
+        "q": "According to the writer, why are ethical principles such as minimization hard to follow in practice?",
+        "options": [
+          "Because they are too complicated for most engineers to understand.",
+          "Because laws forbid companies from deleting old records.",
+          "Because customers demand that companies collect more data.",
+          "Because they conflict with business incentives to gather and keep as much data as possible."
+        ],
+        "answer": "Because they conflict with business incentives to gather and keep as much data as possible.",
+        "explanation": "The eighth paragraph says the principles cut against strong commercial instincts."
+      },
+      {
+        "q": "What is the writer's attitude toward the idea that careful data practices are good business?",
+        "options": [
+          "Cautious agreement: there is some truth in it, but market pressure alone will not solve the problem.",
+          "Complete rejection, because customers do not care about privacy.",
+          "Full confidence that the market will reward every careful company.",
+          "No opinion, because the article is only about the law."
+        ],
+        "answer": "Cautious agreement: there is some truth in it, but market pressure alone will not solve the problem.",
+        "explanation": "The writer says the case should not be overstated, since aggressive collectors still thrive."
+      }
+    ],
+    "discussion": [
+      "When you set up a website or app for a client, how do you decide which tracking and analytics tools to include?",
+      "Do you read privacy policies or cookie banners before you click \"accept\"? Should the system work differently?",
+      "Is it ever acceptable for a company to use personal data in ways that customers did not expect? Give examples."
+    ],
+    "usefulPhrases": [
+      "The ethical questions arise precisely because",
+      "In principle, this respects individual choice. In practice,",
+      "Behind these technical issues lies a question of",
+      "These principles sound straightforward, but they cut against",
+      "There is also a case to be made that"
+    ]
+  }
+]

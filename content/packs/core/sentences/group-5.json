@@ -1,0 +1,1850 @@
+[
+  {
+    "id": "sp-email-opening-01",
+    "function": "email-opening",
+    "stage": 1,
+    "register": "business",
+    "pattern": "I'm writing to ___.",
+    "use": "Use it in the first line of an email to say clearly why you are writing.",
+    "examples": [
+      "I'm writing to confirm the details of our call on Thursday.",
+      "I'm writing to ask about the deadline for the research proposal.",
+      "I'm writing to share some concerns about the new parking rules in our neighborhood."
+    ],
+    "note": "Use the -ing form plus to + base verb. Avoid \"I write to inform you\" and \"I'm writing for asking\".",
+    "drill": {
+      "unscramble": "I'm writing to confirm the new deadline for the website project.",
+      "gap": {
+        "prompt": "____ ask whether the March workshop is still on schedule.",
+        "answer": "I'm writing to",
+        "accept": [
+          "I am writing to",
+          "I'm emailing to",
+          "I am emailing to",
+          "I wanted to",
+          "I just wanted to",
+          "I'd like to",
+          "I would like to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a clear email opening using the pattern.",
+        "prompt": "Hi, I want to ask about the payment date for the invoice.",
+        "answer": "I'm writing to ask about the payment date for the invoice.",
+        "accept": [
+          "I am writing to ask about the payment date for the invoice.",
+          "Hi, I'm writing to ask about the payment date for the invoice.",
+          "Hi, I am writing to ask about the payment date for the invoice."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-02",
+    "function": "email-opening",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I hope ___ is going well.",
+    "use": "Use it as a short, friendly first line before you get to the point.",
+    "examples": [
+      "I hope your week is going well.",
+      "I hope the product launch is going well.",
+      "I hope the new semester is going well for you and your students."
+    ],
+    "note": "\"I hope you are fine\" sounds unnatural to most native speakers; say \"I hope you're well\" or name something specific. Keep it to one line, then move on.",
+    "drill": {
+      "unscramble": "I hope the rest of your busy week is going well.",
+      "gap": {
+        "prompt": "Hi Maria, I hope the move to the new office ____.",
+        "answer": "is going well",
+        "accept": [
+          "has been going well",
+          "is going smoothly"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this casual opener as a friendly professional first line using the pattern.",
+        "prompt": "Hey, how's the redesign going?",
+        "answer": "I hope the redesign is going well.",
+        "accept": [
+          "I hope that the redesign is going well.",
+          "Hi, I hope the redesign is going well.",
+          "I hope the redesign is going smoothly."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-03",
+    "function": "email-opening",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Thanks for getting back to me about ___.",
+    "use": "Use it to open your reply when someone has answered your earlier message.",
+    "examples": [
+      "Thanks for getting back to me about the revised quote.",
+      "Thanks for getting back to me about the internship application.",
+      "Thanks for getting back to me about the volunteer schedule for the food drive."
+    ],
+    "note": "Use the -ing form after \"for\": \"Thanks for getting\", not \"Thanks for get\". Only use it when the other person is replying to you.",
+    "drill": {
+      "unscramble": "Thanks for getting back to me about the revised project timeline.",
+      "gap": {
+        "prompt": "____ about the hosting options; the comparison table was really helpful.",
+        "answer": "Thanks for getting back to me",
+        "accept": [
+          "Thank you for getting back to me",
+          "Thanks for your reply",
+          "Thank you for your reply",
+          "Thanks for your email",
+          "Thank you for your email"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a natural, friendly professional tone using the pattern.",
+        "prompt": "I received your reply about the logo drafts.",
+        "answer": "Thanks for getting back to me about the logo drafts.",
+        "accept": [
+          "Thank you for getting back to me about the logo drafts."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-04",
+    "function": "email-opening",
+    "stage": 1,
+    "register": "business",
+    "pattern": "I'm reaching out to see if ___.",
+    "use": "Use it to open a first-contact email that asks about a need or an opportunity.",
+    "examples": [
+      "I'm reaching out to see if you'd be open to a short call next week.",
+      "I'm reaching out to see if your team still needs help with the mobile app.",
+      "I'm reaching out to see if there are any volunteer roles left for the city marathon."
+    ],
+    "note": "\"Reach out\" is very common in business email, but don't use it twice in one message. Say \"see if\" or \"see whether\", not \"see that\".",
+    "drill": {
+      "unscramble": "I'm reaching out to see if you need help with your website.",
+      "gap": {
+        "prompt": "____ you would be interested in a free review of your online store.",
+        "answer": "I'm reaching out to see if",
+        "accept": [
+          "I am reaching out to see if",
+          "I'm reaching out to see whether",
+          "I am reaching out to see whether"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this cold message as a natural first line using the pattern.",
+        "prompt": "Do you need a designer for your new product?",
+        "answer": "I'm reaching out to see if you need a designer for your new product.",
+        "accept": [
+          "I am reaching out to see if you need a designer for your new product.",
+          "I'm reaching out to see whether you need a designer for your new product.",
+          "I am reaching out to see whether you need a designer for your new product."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-05",
+    "function": "email-opening",
+    "stage": 2,
+    "register": "business",
+    "pattern": "As discussed on ___, ___.",
+    "use": "Use it to open an email that continues something you already talked about.",
+    "examples": [
+      "As discussed on Tuesday's call, I've attached the revised scope of work.",
+      "As discussed on Monday, the study group will now meet in the library.",
+      "As discussed on the community forum, the town hall meeting has moved to next month."
+    ],
+    "note": "Write \"As discussed\" or \"As we discussed\", never \"As we discussed about\". Only use it if the point really was discussed.",
+    "drill": {
+      "unscramble": "As discussed on our call, I have attached the revised proposal.",
+      "gap": {
+        "prompt": "____ yesterday's call, here is the updated timeline for the launch.",
+        "answer": "As discussed on",
+        "accept": [
+          "As discussed during",
+          "As discussed in",
+          "As we discussed on",
+          "As we discussed during",
+          "As we discussed in",
+          "Following",
+          "After"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more concisely and professionally using the pattern.",
+        "prompt": "We talked on the phone on Monday, and now I am sending you the contract.",
+        "answer": "As discussed on Monday, I'm sending you the contract.",
+        "accept": [
+          "As discussed on Monday, I am sending you the contract.",
+          "As discussed on the phone on Monday, I'm sending you the contract.",
+          "As discussed on the phone on Monday, I am sending you the contract.",
+          "As discussed on our call on Monday, I'm sending you the contract.",
+          "As discussed on our call on Monday, I am sending you the contract.",
+          "As discussed on Monday, here is the contract.",
+          "As discussed on Monday, I've attached the contract.",
+          "As discussed on Monday, I have attached the contract."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-06",
+    "function": "email-opening",
+    "stage": 2,
+    "register": "business",
+    "pattern": "___ suggested I get in touch with you about ___.",
+    "use": "Use it to open a first email when a shared contact recommended you write.",
+    "examples": [
+      "Daniel Reyes suggested I get in touch with you about your plans for a new booking system.",
+      "My thesis advisor suggested I get in touch with you about the research assistant position.",
+      "A colleague at the local library suggested I get in touch with you about the digital skills program."
+    ],
+    "note": "Say \"suggested I get\" or \"suggested that I get\", never \"suggested me to get\".",
+    "drill": {
+      "unscramble": "Sarah suggested I get in touch with you about the analytics role.",
+      "gap": {
+        "prompt": "Our mutual contact, Omar, ____ in touch with you about your rebranding project.",
+        "answer": "suggested I get",
+        "accept": [
+          "suggested that I get",
+          "suggested I should get",
+          "suggested that I should get"
+        ]
+      },
+      "transform": {
+        "instruction": "Correct and improve this opening using the pattern.",
+        "prompt": "Lena suggested me to contact you about the app redesign.",
+        "answer": "Lena suggested I get in touch with you about the app redesign.",
+        "accept": [
+          "Lena suggested that I get in touch with you about the app redesign.",
+          "Lena suggested I contact you about the app redesign.",
+          "Lena suggested that I contact you about the app redesign."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-07",
+    "function": "email-opening",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Apologies for the delay in getting back to you about ___.",
+    "use": "Use it to open a reply that is late, then move straight to the answer.",
+    "examples": [
+      "Apologies for the delay in getting back to you about the budget figures.",
+      "Apologies for the delay in getting back to you about your thesis draft; here are my comments.",
+      "Apologies for the delay in getting back to you about the recycling survey results."
+    ],
+    "note": "Say \"the delay in getting back\", not \"the delay to get back\". One line is enough; long apologies make the delay seem bigger.",
+    "drill": {
+      "unscramble": "Apologies for the delay in getting back to you about the budget.",
+      "gap": {
+        "prompt": "Apologies for the delay ____ back to you about the server migration.",
+        "answer": "in getting",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite this as a professional email opening using the pattern.",
+        "prompt": "Sorry I'm late answering your question about the logo.",
+        "answer": "Apologies for the delay in getting back to you about the logo.",
+        "accept": [
+          "Apologies for the delay in getting back to you about your question about the logo.",
+          "Apologies for the delay in getting back to you about your logo question."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-08",
+    "function": "email-opening",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "I wanted to let you know that ___.",
+    "use": "Use it to open a short email that shares news or an update.",
+    "examples": [
+      "I wanted to let you know that the staging site is ready for your review.",
+      "I wanted to let you know that I'll be out of the office from the 14th to the 18th.",
+      "I wanted to let you know that the community survey closes on Friday."
+    ],
+    "note": "The past form \"wanted\" sounds softer than \"I want to\"; it does not mean the wish is over.",
+    "drill": {
+      "unscramble": "I wanted to let you know that the staging site is ready.",
+      "gap": {
+        "prompt": "Hi Tom, I ____ that your order has shipped.",
+        "answer": "wanted to let you know",
+        "accept": [
+          "just wanted to let you know"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this as a softer, more polite opening using the pattern.",
+        "prompt": "The new design files are ready.",
+        "answer": "I wanted to let you know that the new design files are ready.",
+        "accept": [
+          "I wanted to let you know the new design files are ready.",
+          "I just wanted to let you know that the new design files are ready.",
+          "I just wanted to let you know the new design files are ready."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-09",
+    "function": "email-opening",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "I'm writing on behalf of ___ to ___.",
+    "use": "Use it to open an email you send for another person, team or organization.",
+    "examples": [
+      "I'm writing on behalf of our design team to share some feedback on the brand guidelines.",
+      "I'm writing on behalf of the graduate students' association to request a meeting with the dean.",
+      "I'm writing on behalf of the residents of Elm Street to raise concerns about the new traffic plan."
+    ],
+    "note": "\"On behalf of\" means you are acting for someone. Name the person or group clearly. Don't write \"on behalf of me\" when you speak only for yourself; just say \"I'm writing to\".",
+    "drill": {
+      "unscramble": "I'm writing on behalf of our CEO to invite you to the launch.",
+      "gap": {
+        "prompt": "I'm writing ____ the organizing committee to thank you for your talk.",
+        "answer": "on behalf of",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "My manager asked me to email you and ask for a meeting.",
+        "answer": "I'm writing on behalf of my manager to ask for a meeting.",
+        "accept": [
+          "I am writing on behalf of my manager to ask for a meeting.",
+          "I'm writing on behalf of my manager to request a meeting.",
+          "I am writing on behalf of my manager to request a meeting."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-10",
+    "function": "email-opening",
+    "stage": 3,
+    "register": "business",
+    "pattern": "I came across ___ and was struck by ___.",
+    "use": "Use it to open a cold email with a specific, sincere reason for writing.",
+    "examples": [
+      "I came across your article on accessible design and was struck by your point about color contrast.",
+      "I came across your lab's open dataset and was struck by how carefully it was documented.",
+      "I came across the city's new cycling plan and was struck by how much it relies on public feedback."
+    ],
+    "note": "\"Came across\" means you found it by chance. Follow it with a real detail; vague praise like \"your great work\" sounds like a template.",
+    "drill": {
+      "unscramble": "I came across your talk on remote teams and was struck by your examples.",
+      "gap": {
+        "prompt": "I ____ your portfolio last week and was struck by the clarity of your case studies.",
+        "answer": "came across",
+        "accept": [
+          "stumbled across",
+          "stumbled upon",
+          "came upon",
+          "found",
+          "discovered",
+          "saw",
+          "happened upon"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this cold-email opener so it sounds more natural and specific using the pattern.",
+        "prompt": "I saw your blog post about pricing. I liked your idea about value-based fees.",
+        "answer": "I came across your blog post about pricing and was struck by your idea about value-based fees.",
+        "accept": [
+          "I came across your blog post on pricing and was struck by your idea about value-based fees.",
+          "I came across your blog post about pricing and was struck by your idea of value-based fees.",
+          "I came across your blog post on pricing and was struck by your idea of value-based fees."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-11",
+    "function": "email-opening",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "Picking up where we left off ___, ___.",
+    "use": "Use it to open an email that continues an earlier conversation without repeating everything.",
+    "examples": [
+      "Picking up where we left off on Friday, I've drafted three options for the homepage.",
+      "Picking up where we left off in the seminar, I'd like to add a point about data privacy.",
+      "Picking up where we left off at the last council meeting, here is the revised budget for the park."
+    ],
+    "note": "The phrase is \"where we left off\", not \"where we left\". Use it only when there really was an earlier discussion.",
+    "drill": {
+      "unscramble": "Picking up where we left off yesterday, here are the revised wireframes.",
+      "gap": {
+        "prompt": "Picking up ____ on Thursday, I've listed the open questions below.",
+        "answer": "where we left off",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite this opening so it links smoothly to the last discussion using the pattern.",
+        "prompt": "We stopped our discussion on Monday. Here are the final numbers.",
+        "answer": "Picking up where we left off on Monday, here are the final numbers.",
+        "accept": [
+          "Picking up where we left off Monday, here are the final numbers."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-12",
+    "function": "email-opening",
+    "stage": 4,
+    "register": "business",
+    "pattern": "I appreciate that ___, so I'll keep this brief: ___.",
+    "use": "Use it to open an email to a busy person, showing respect for their time before a short request.",
+    "examples": [
+      "I appreciate that this is a busy time of year, so I'll keep this brief: we need your approval on the final copy by Thursday.",
+      "I appreciate that you're reviewing several applications, so I'll keep this brief: my portfolio link is below.",
+      "I appreciate that the committee has a full agenda, so I'll keep this brief: we're asking for ten minutes to present the petition."
+    ],
+    "note": "\"Appreciate that\" plus a clause means \"understand\". After this line, the email must actually be short, or the phrase sounds empty.",
+    "drill": {
+      "unscramble": "I appreciate that you're busy, so I'll keep this brief.",
+      "gap": {
+        "prompt": "I ____ the end of the quarter is hectic, so I'll keep this brief.",
+        "answer": "appreciate that",
+        "accept": [
+          "appreciate",
+          "realize that",
+          "realize",
+          "understand that",
+          "understand",
+          "know that",
+          "know"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it with more tact using the pattern.",
+        "prompt": "You are busy, so this is a short email: please approve the budget.",
+        "answer": "I appreciate that you're busy, so I'll keep this brief: please approve the budget.",
+        "accept": [
+          "I appreciate that you are busy, so I'll keep this brief: please approve the budget.",
+          "I appreciate that you're busy, so I will keep this brief: please approve the budget.",
+          "I appreciate that you are busy, so I will keep this brief: please approve the budget.",
+          "I appreciate that you're busy, so I'll keep this brief: could you please approve the budget?",
+          "I appreciate that you're busy, so I'll keep this brief: could you approve the budget?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-opening-13",
+    "function": "email-opening",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "Rather than ___, I thought it would be more useful to ___.",
+    "use": "Use it to open an email that does something different from what the reader expects, and to say why.",
+    "examples": [
+      "Rather than send another long status report, I thought it would be more useful to list the three decisions we need from you.",
+      "Rather than repeat the lecture notes, I thought it would be more useful to share a one-page summary of the key arguments.",
+      "Rather than argue about the survey wording by email, I thought it would be more useful to meet for twenty minutes."
+    ],
+    "note": "After \"rather than\" here, use the base verb (\"rather than send\"); \"rather than sending\" is also correct. Don't write \"rather than to send\".",
+    "drill": {
+      "unscramble": "Rather than wait, I thought it would be more useful to share the draft.",
+      "gap": {
+        "prompt": "____ schedule another meeting, I thought it would be more useful to summarize the open issues here.",
+        "answer": "Rather than",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite these two sentences as one tactful opening using the pattern.",
+        "prompt": "I won't send a long update. A short list of decisions is more useful.",
+        "answer": "Rather than send a long update, I thought it would be more useful to share a short list of decisions.",
+        "accept": [
+          "Rather than sending a long update, I thought it would be more useful to share a short list of decisions.",
+          "Rather than send a long update, I thought it would be more useful to send a short list of decisions.",
+          "Rather than sending a long update, I thought it would be more useful to send a short list of decisions.",
+          "Rather than send a long update, I thought it would be more useful to give you a short list of decisions.",
+          "Rather than sending a long update, I thought it would be more useful to give you a short list of decisions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-01",
+    "function": "email-requests",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Could you please ___ by ___?",
+    "use": "Use it to ask for something politely and give a clear deadline.",
+    "examples": [
+      "Could you please send the logo files by Wednesday?",
+      "Could you please submit your reading notes by Friday morning?",
+      "Could you please confirm the number of volunteers by the end of the day?"
+    ],
+    "note": "Use the base verb after \"could you\": \"Could you please send\", not \"Could you please to send\". A request without a deadline is easy to ignore.",
+    "drill": {
+      "unscramble": "Could you please send me the final logo files by Friday?",
+      "gap": {
+        "prompt": "____ review the attached draft by Thursday?",
+        "answer": "Could you please",
+        "accept": [
+          "Could you",
+          "Would you please",
+          "Would you",
+          "Can you please",
+          "Could you kindly",
+          "Can you"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this as a polite request using the pattern.",
+        "prompt": "Send me the report by Monday.",
+        "answer": "Could you please send me the report by Monday?",
+        "accept": [
+          "Could you please send the report by Monday?",
+          "Could you send me the report by Monday, please?",
+          "Could you send me the report by Monday?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-02",
+    "function": "email-requests",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Would it be possible to ___?",
+    "use": "Use it to ask for a change or a favor in a soft, polite way.",
+    "examples": [
+      "Would it be possible to move our call to Thursday afternoon?",
+      "Would it be possible to submit the essay a day late because of a family emergency?",
+      "Would it be possible to add a ramp at the side entrance of the community center?"
+    ],
+    "note": "Follow it with to + base verb: \"Would it be possible to move\", not \"Would it be possible moving\". It is softer than \"Can you\".",
+    "drill": {
+      "unscramble": "Would it be possible to move our call to Thursday afternoon?",
+      "gap": {
+        "prompt": "____ to extend the deadline by two days?",
+        "answer": "Would it be possible",
+        "accept": [
+          "Is it possible",
+          "Would it be OK",
+          "Would it be okay"
+        ]
+      },
+      "transform": {
+        "instruction": "Make this request softer using the pattern.",
+        "prompt": "Can we have one more week for testing?",
+        "answer": "Would it be possible to have one more week for testing?",
+        "accept": [
+          "Would it be possible to get one more week for testing?",
+          "Would it be possible for us to have one more week for testing?",
+          "Would it be possible for us to get one more week for testing?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-03",
+    "function": "email-requests",
+    "stage": 1,
+    "register": "business",
+    "pattern": "I'd appreciate it if you could ___.",
+    "use": "Use it to make a polite request that still sounds clear and direct.",
+    "examples": [
+      "I'd appreciate it if you could share the login details today.",
+      "I'd appreciate it if you could check my bibliography before I submit the paper.",
+      "I'd appreciate it if you could forward this notice to the other parents."
+    ],
+    "note": "Don't forget \"it\": say \"I'd appreciate it if\", not \"I'd appreciate if\". Use \"could\", not \"can\", after it.",
+    "drill": {
+      "unscramble": "I'd appreciate it if you could share the login details today.",
+      "gap": {
+        "prompt": "I'd appreciate ____ you could check the figures before the meeting.",
+        "answer": "it if",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Correct this request using the pattern.",
+        "prompt": "I'd appreciate if you can send the invoice again.",
+        "answer": "I'd appreciate it if you could send the invoice again.",
+        "accept": [
+          "I would appreciate it if you could send the invoice again.",
+          "I'd appreciate it if you could resend the invoice.",
+          "I would appreciate it if you could resend the invoice."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-04",
+    "function": "email-requests",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Please let me know which ___ works best for you.",
+    "use": "Use it to ask someone to choose from a set of options you have offered.",
+    "examples": [
+      "Please let me know which of the three time slots works best for you.",
+      "Please let me know which version of the logo works best for your team.",
+      "Please let me know which date works best for the next study group session."
+    ],
+    "note": "Use \"works\" as the verb: \"which date works best for you\", not \"which date is suitable to you\". Use \"which\" when you have listed the choices; use \"what\" when the choice is open.",
+    "drill": {
+      "unscramble": "Please let me know which of these dates works best for you.",
+      "gap": {
+        "prompt": "Please let me know which time slot ____ for you.",
+        "answer": "works best",
+        "accept": [
+          "would work best",
+          "is best",
+          "works better",
+          "would work better"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite request using the pattern.",
+        "prompt": "Choose one of the three hosting plans.",
+        "answer": "Please let me know which of the three hosting plans works best for you.",
+        "accept": [
+          "Please let me know which hosting plan works best for you.",
+          "Please let me know which of the hosting plans works best for you.",
+          "Please let me know which of the three hosting plans would work best for you.",
+          "Please let me know which hosting plan would work best for you."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-05",
+    "function": "email-requests",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Would you mind ___ing ___?",
+    "use": "Use it to ask for a small favor in a very polite way.",
+    "examples": [
+      "Would you mind sending me the slides before the client meeting?",
+      "Would you mind reading the introduction of my essay and telling me if it's clear?",
+      "Would you mind sharing the survey link with your neighbors?"
+    ],
+    "note": "Use the -ing form after \"mind\": \"Would you mind checking\", not \"Would you mind to check\". If someone answers \"No\", it means \"No problem, I'll do it\".",
+    "drill": {
+      "unscramble": "Would you mind sending me the slides before the client meeting?",
+      "gap": {
+        "prompt": "Would you mind ____ a quick look at the contract before I sign it?",
+        "answer": "taking",
+        "accept": [
+          "having"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite request using the pattern.",
+        "prompt": "Can you check my calculations?",
+        "answer": "Would you mind checking my calculations?",
+        "accept": [
+          "Would you mind checking my calculations for me?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-06",
+    "function": "email-requests",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I was wondering if you could ___.",
+    "use": "Use it to make a request sound gentle and indirect, especially to someone senior or new.",
+    "examples": [
+      "I was wondering if you could introduce me to your marketing lead.",
+      "I was wondering if you could write me a reference for the scholarship.",
+      "I was wondering if you could speak at our neighborhood climate meeting next month."
+    ],
+    "note": "The past progressive makes it softer, not past in meaning. Use statement order after \"if\": \"if you could help\", not \"if could you help\".",
+    "drill": {
+      "unscramble": "I was wondering if you could introduce me to your marketing lead.",
+      "gap": {
+        "prompt": "I was ____ you could spare twenty minutes this week to discuss the brief.",
+        "answer": "wondering if",
+        "accept": [
+          "wondering whether"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more indirectly and politely using the pattern.",
+        "prompt": "Can you give me feedback on my proposal?",
+        "answer": "I was wondering if you could give me feedback on my proposal.",
+        "accept": [
+          "I was wondering whether you could give me feedback on my proposal.",
+          "I was wondering if you could give me some feedback on my proposal.",
+          "I was wondering whether you could give me some feedback on my proposal."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-07",
+    "function": "email-requests",
+    "stage": 2,
+    "register": "business",
+    "pattern": "To keep ___ on track, we'll need ___ by ___.",
+    "use": "Use it to give the reason for a request first, so the deadline feels fair, not pushy.",
+    "examples": [
+      "To keep the launch on track, we'll need your feedback on the homepage by Friday.",
+      "To keep the group project on track, we'll need everyone's sections by Sunday night.",
+      "To keep the grant application on track, we'll need your signed letter by the end of the week."
+    ],
+    "note": "Say \"on track\" with no article, not \"on the track\". Name one clear item and one clear date.",
+    "drill": {
+      "unscramble": "To keep the launch on track, we'll need your feedback by Friday.",
+      "gap": {
+        "prompt": "To keep the redesign ____, we'll need the content from your team by Monday.",
+        "answer": "on track",
+        "accept": [
+          "on schedule"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it so the request includes a reason using the pattern.",
+        "prompt": "Send your feedback by Thursday. Otherwise the project will be late.",
+        "answer": "To keep the project on track, we'll need your feedback by Thursday.",
+        "accept": [
+          "To keep the project on track, we will need your feedback by Thursday.",
+          "To keep the project on schedule, we'll need your feedback by Thursday.",
+          "To keep the project on schedule, we will need your feedback by Thursday."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-08",
+    "function": "email-requests",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "I would be grateful if you could ___.",
+    "use": "Use it for formal requests, for example in a first email or to an official office.",
+    "examples": [
+      "I would be grateful if you could confirm receipt of this email.",
+      "I would be grateful if you could send me a copy of the course syllabus.",
+      "I would be grateful if you could look into the delays on the number 12 bus route."
+    ],
+    "note": "Spell it \"grateful\", not \"greatful\". It is more formal than \"I'd appreciate it if\"; with a client you know well it can sound stiff.",
+    "drill": {
+      "unscramble": "I would be grateful if you could confirm receipt of this email.",
+      "gap": {
+        "prompt": "I would be ____ if you could send a copy of the signed agreement.",
+        "answer": "grateful",
+        "accept": [
+          "very grateful",
+          "most grateful"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "Please send me the course schedule.",
+        "answer": "I would be grateful if you could send me the course schedule.",
+        "accept": [
+          "I'd be grateful if you could send me the course schedule.",
+          "I would be very grateful if you could send me the course schedule.",
+          "I'd be very grateful if you could send me the course schedule."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-09",
+    "function": "email-requests",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "If you get a chance, could you ___?",
+    "use": "Use it to show that a request is not urgent and the reader can fit it in when convenient.",
+    "examples": [
+      "If you get a chance, could you look over the draft before Thursday?",
+      "If you get a chance, could you add your name to the shared reading list?",
+      "If you get a chance, could you share the event poster on your social media?"
+    ],
+    "note": "This tells the reader the task is flexible. If the deadline is firm, state it plainly instead; otherwise the request may slip down the reader's list.",
+    "drill": {
+      "unscramble": "If you get a chance, could you look over the draft before Thursday?",
+      "gap": {
+        "prompt": "If you ____ a chance, could you update the shared spreadsheet?",
+        "answer": "get",
+        "accept": [
+          "have"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this as a low-pressure request using the pattern.",
+        "prompt": "Read my notes before the meeting.",
+        "answer": "If you get a chance, could you read my notes before the meeting?",
+        "accept": [
+          "If you have a chance, could you read my notes before the meeting?",
+          "If you get a chance, could you look at my notes before the meeting?",
+          "If you have a chance, could you look at my notes before the meeting?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-10",
+    "function": "email-requests",
+    "stage": 3,
+    "register": "business",
+    "pattern": "It would be really helpful to have ___ so that we can ___.",
+    "use": "Use it to make an indirect request by explaining what the item will let you do.",
+    "examples": [
+      "It would be really helpful to have the brand fonts so that we can finish the mockups.",
+      "It would be really helpful to have the marking criteria so that we can plan our essays properly.",
+      "It would be really helpful to have the meeting minutes online so that residents can follow the discussion."
+    ],
+    "note": "This is an indirect request, so make sure the reader can tell you want them to act. Write \"so that we can finish\", not \"so that we can able to finish\".",
+    "drill": {
+      "unscramble": "It would be really helpful to have the data so that we can plan ahead.",
+      "gap": {
+        "prompt": "It would be really helpful ____ the access codes so that we can start testing.",
+        "answer": "to have",
+        "accept": [
+          "to get",
+          "to receive"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as an indirect request using the pattern.",
+        "prompt": "Give us the server details. Then we can start the migration.",
+        "answer": "It would be really helpful to have the server details so that we can start the migration.",
+        "accept": [
+          "It would be really helpful to have the server details so we can start the migration.",
+          "It would be very helpful to have the server details so that we can start the migration.",
+          "It would be very helpful to have the server details so we can start the migration."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-11",
+    "function": "email-requests",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Could I ask you to ___?",
+    "use": "Use it for a request that is polite but firm, often to someone who is expected to help.",
+    "examples": [
+      "Could I ask you to forward this email to your finance team?",
+      "Could I ask you to keep your presentation to ten minutes?",
+      "Could I ask you to keep the noise down after ten at night, as the building rules require?"
+    ],
+    "note": "Use to + base verb: \"Could I ask you to check\", not \"Could I ask you for checking\". The tone is firmer than \"Would you mind\".",
+    "drill": {
+      "unscramble": "Could I ask you to forward this email to your finance team?",
+      "gap": {
+        "prompt": "Could I ____ to double-check the totals before you send the invoice?",
+        "answer": "ask you",
+        "accept": [
+          "get you"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite but firm request using the pattern.",
+        "prompt": "Please fill in the form before Friday.",
+        "answer": "Could I ask you to fill in the form before Friday?",
+        "accept": [
+          "Could I ask you to fill out the form before Friday?",
+          "Could I ask you to complete the form before Friday?",
+          "Could I ask you to please fill in the form before Friday?",
+          "Could I ask you to please fill out the form before Friday?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-12",
+    "function": "email-requests",
+    "stage": 4,
+    "register": "business",
+    "pattern": "Would you be open to ___?",
+    "use": "Use it to suggest an idea or next step as an invitation, not a demand.",
+    "examples": [
+      "Would you be open to a short call later this week?",
+      "Would you be open to splitting the project into two smaller phases?",
+      "Would you be open to hosting a panel on housing costs at the community center?"
+    ],
+    "note": "\"Open to\" is followed by a noun or an -ing form: \"open to meeting\", not \"open to meet\". It gives the reader real room to say no.",
+    "drill": {
+      "unscramble": "Would you be open to a short call later this week?",
+      "gap": {
+        "prompt": "Would you ____ to moving our weekly check-in to Friday mornings?",
+        "answer": "be open",
+        "accept": [
+          "be amenable"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this as a gentle invitation using the pattern.",
+        "prompt": "Let's meet in person next month.",
+        "answer": "Would you be open to meeting in person next month?",
+        "accept": [
+          "Would you be open to meeting up in person next month?",
+          "Would you be open to an in-person meeting next month?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-requests-13",
+    "function": "email-requests",
+    "stage": 4,
+    "register": "business",
+    "pattern": "I realize this is short notice, but would you be able to ___?",
+    "use": "Use it to make an urgent request while admitting that it is inconvenient.",
+    "examples": [
+      "I realize this is short notice, but would you be able to join the client call at 3 p.m.?",
+      "I realize this is short notice, but would you be able to cover my seminar on Tuesday?",
+      "I realize this is short notice, but would you be able to help set up the polling station tomorrow?"
+    ],
+    "note": "Say \"short notice\" with no article, not \"a short notice\". \"Would you be able to\" leaves room for a no, which makes a yes more likely.",
+    "drill": {
+      "unscramble": "I realize this is short notice, but would you be able to join?",
+      "gap": {
+        "prompt": "I realize this is ____ notice, but would you be able to review the slides tonight?",
+        "answer": "short",
+        "accept": [
+          "very short",
+          "rather short",
+          "such short"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this urgent request with more tact using the pattern.",
+        "prompt": "Join the client call in one hour.",
+        "answer": "I realize this is short notice, but would you be able to join the client call in one hour?",
+        "accept": [
+          "I realize this is short notice, but would you be able to join the client call in an hour?",
+          "I realize this is very short notice, but would you be able to join the client call in one hour?",
+          "I realize this is very short notice, but would you be able to join the client call in an hour?",
+          "I realize it's short notice, but would you be able to join the client call in one hour?",
+          "I realize it's short notice, but would you be able to join the client call in an hour?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-01",
+    "function": "email-follow-up",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I'm following up on ___.",
+    "use": "Use it to open an email that reminds someone about an earlier message or task.",
+    "examples": [
+      "I'm following up on my email from last Tuesday about the proposal.",
+      "I'm following up on our conversation after class about the field trip.",
+      "I'm following up on the petition we discussed at the residents' meeting."
+    ],
+    "note": "Say \"follow up on\" something, not \"follow up\" something. As a noun or adjective it has a hyphen: \"a follow-up email\".",
+    "drill": {
+      "unscramble": "I'm following up on my email about the website proposal.",
+      "gap": {
+        "prompt": "I'm ____ my message from Monday about the invoice.",
+        "answer": "following up on",
+        "accept": [
+          "just following up on"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this as a professional follow-up using the pattern.",
+        "prompt": "Did you read my email about the quote?",
+        "answer": "I'm following up on my email about the quote.",
+        "accept": [
+          "I am following up on my email about the quote.",
+          "I'm following up on my email regarding the quote.",
+          "I am following up on my email regarding the quote.",
+          "I'm just following up on my email about the quote."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-02",
+    "function": "email-follow-up",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Just a quick reminder that ___.",
+    "use": "Use it to remind someone about a date or task in a short, friendly way.",
+    "examples": [
+      "Just a quick reminder that the invoice is due on Friday.",
+      "Just a quick reminder that the library closes early during exam week.",
+      "Just a quick reminder that the neighborhood cleanup starts at 9 a.m. on Saturday."
+    ],
+    "note": "Use \"reminder that\" plus a clause, or \"reminder about\" plus a noun. Don't write \"reminder for that\".",
+    "drill": {
+      "unscramble": "Just a quick reminder that the survey closes this Friday.",
+      "gap": {
+        "prompt": "Just a quick ____ that our call has moved to 3 p.m.",
+        "answer": "reminder",
+        "accept": [
+          "friendly reminder"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a friendly reminder using the pattern.",
+        "prompt": "Don't forget: the invoice is due tomorrow.",
+        "answer": "Just a quick reminder that the invoice is due tomorrow.",
+        "accept": [
+          "Just a friendly reminder that the invoice is due tomorrow.",
+          "Just a quick reminder that your invoice is due tomorrow."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-03",
+    "function": "email-follow-up",
+    "stage": 1,
+    "register": "business",
+    "pattern": "I wanted to check whether you've had a chance to ___.",
+    "use": "Use it to ask politely if someone has done something you are waiting for.",
+    "examples": [
+      "I wanted to check whether you've had a chance to review the contract.",
+      "I wanted to check whether you've had a chance to read my draft chapter.",
+      "I wanted to check whether you've had a chance to sign the letter to the school board."
+    ],
+    "note": "\"Had a chance\" is followed by to + base verb. It gives the reader a polite excuse, so it sounds much softer than \"You haven't replied\".",
+    "drill": {
+      "unscramble": "I wanted to check whether you've had a chance to review the contract.",
+      "gap": {
+        "prompt": "I wanted to check whether you've ____ to look at the new mockups.",
+        "answer": "had a chance",
+        "accept": [
+          "had the chance",
+          "had time",
+          "had a moment"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more politely using the pattern.",
+        "prompt": "You still haven't read the proposal.",
+        "answer": "I wanted to check whether you've had a chance to read the proposal.",
+        "accept": [
+          "I wanted to check whether you have had a chance to read the proposal.",
+          "I wanted to check if you've had a chance to read the proposal.",
+          "I wanted to check if you have had a chance to read the proposal.",
+          "I wanted to check whether you've had a chance to look at the proposal.",
+          "I wanted to check whether you've had a chance to review the proposal."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-04",
+    "function": "email-follow-up",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "As promised, ___.",
+    "use": "Use it to open an email that delivers something you said you would send.",
+    "examples": [
+      "As promised, here are the links to the three website templates.",
+      "As promised, I've attached the reading list for next week's seminar.",
+      "As promised, here is a short summary of the new recycling rules."
+    ],
+    "note": "Use it only when you really promised something. It shows you keep your word, which builds trust with clients.",
+    "drill": {
+      "unscramble": "As promised, here is the summary of our call this morning.",
+      "gap": {
+        "prompt": "____, I've attached the updated price list.",
+        "answer": "As promised",
+        "accept": [
+          "As I promised",
+          "As discussed",
+          "As requested",
+          "As agreed"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this follow-up more naturally using the pattern.",
+        "prompt": "I said I would send the notes. Here they are.",
+        "answer": "As promised, here are the notes.",
+        "accept": [
+          "As promised, I've attached the notes.",
+          "As promised, I have attached the notes.",
+          "As promised, I'm sending the notes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-05",
+    "function": "email-follow-up",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I haven't heard back about ___, so I wanted to ___.",
+    "use": "Use it to follow up after silence by stating the fact calmly and giving a reason to reply.",
+    "examples": [
+      "I haven't heard back about the signed contract, so I wanted to make sure it reached you.",
+      "I haven't heard back about my application, so I wanted to ask whether you need any more documents.",
+      "I haven't heard back about the noise complaint, so I wanted to check whether it has been passed on."
+    ],
+    "note": "Say \"heard back about\" a thing or \"heard back from\" a person. State the fact without blame; \"You never answered\" sounds angry.",
+    "drill": {
+      "unscramble": "I haven't heard back about the quote, so I wanted to check in.",
+      "gap": {
+        "prompt": "I haven't ____ from your team, so I wanted to make sure the files arrived.",
+        "answer": "heard back",
+        "accept": [
+          "heard",
+          "heard anything",
+          "heard anything back"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this follow-up so it sounds neutral, not annoyed, using the pattern.",
+        "prompt": "You never replied about the invoice. Did you even get it?",
+        "answer": "I haven't heard back about the invoice, so I wanted to make sure you received it.",
+        "accept": [
+          "I have not heard back about the invoice, so I wanted to make sure you received it.",
+          "I haven't heard back about the invoice, so I wanted to make sure you got it.",
+          "I haven't heard back about the invoice, so I wanted to check that you received it.",
+          "I haven't heard back about the invoice, so I wanted to check whether you received it.",
+          "I haven't heard back about the invoice, so I wanted to check if you received it.",
+          "I haven't heard back about the invoice, so I wanted to make sure it reached you."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-06",
+    "function": "email-follow-up",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Just circling back on ___.",
+    "use": "Use it for a light, friendly follow-up in email or chat when a topic has gone quiet.",
+    "examples": [
+      "Just circling back on the budget question from last week.",
+      "Just circling back on the group presentation; are we still meeting on Wednesday?",
+      "Just circling back on the idea of a shared garden for the building."
+    ],
+    "note": "This is common in American business email and chat. It is friendly once, but if you use it again and again it starts to sound pushy.",
+    "drill": {
+      "unscramble": "Just circling back on the budget question from last week.",
+      "gap": {
+        "prompt": "Just ____ back on my question about the hosting plan.",
+        "answer": "circling",
+        "accept": [
+          "checking"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a light, friendly follow-up using the pattern.",
+        "prompt": "I am writing again about the design feedback.",
+        "answer": "Just circling back on the design feedback.",
+        "accept": [
+          "I'm just circling back on the design feedback.",
+          "I am just circling back on the design feedback."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-07",
+    "function": "email-follow-up",
+    "stage": 2,
+    "register": "business",
+    "pattern": "To recap what we agreed, ___.",
+    "use": "Use it after a call or meeting to put the decisions in writing.",
+    "examples": [
+      "To recap what we agreed, the launch moves to May 12 and the blog is out of scope.",
+      "To recap what we agreed, each of us will write one section and we'll edit together on Sunday.",
+      "To recap what we agreed, the committee will collect signatures until the end of the month."
+    ],
+    "note": "\"Recap\" is neutral and common in business; in very formal writing use \"To summarize\". Keep the list short and factual so it is easy to confirm.",
+    "drill": {
+      "unscramble": "To recap what we agreed, the launch moves to May 12.",
+      "gap": {
+        "prompt": "To ____ what we agreed, you will send the content and we will build the pages.",
+        "answer": "recap",
+        "accept": [
+          "summarize",
+          "sum up"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this note as a clear follow-up using the pattern.",
+        "prompt": "On the call we said the deadline is June 5.",
+        "answer": "To recap what we agreed, the deadline is June 5.",
+        "accept": [
+          "To recap what we agreed on the call, the deadline is June 5.",
+          "To recap what we agreed, the deadline is June 5th."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-08",
+    "function": "email-follow-up",
+    "stage": 2,
+    "register": "informal",
+    "pattern": "I'm bumping this to the top of your inbox in case ___.",
+    "use": "Use it for a friendly second follow-up when your message may have been missed.",
+    "examples": [
+      "I'm bumping this to the top of your inbox in case it got buried.",
+      "I'm bumping this to the top of your inbox in case you missed it before the holidays.",
+      "I'm bumping this to the top of your inbox in case the original email went to spam."
+    ],
+    "note": "It is informal and friendly, so use it with people you know. Use \"in case\" plus a clause, not \"in case of\" plus a clause.",
+    "drill": {
+      "unscramble": "I'm bumping this to the top of your inbox in case it got buried.",
+      "gap": {
+        "prompt": "I'm bumping this to the top of your inbox ____ it got lost over the holidays.",
+        "answer": "in case",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it as a light, friendly follow-up using the pattern.",
+        "prompt": "Maybe you missed my last email.",
+        "answer": "I'm bumping this to the top of your inbox in case you missed it.",
+        "accept": [
+          "I'm bumping this to the top of your inbox in case you missed my last email.",
+          "I am bumping this to the top of your inbox in case you missed it.",
+          "I am bumping this to the top of your inbox in case you missed my last email."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-09",
+    "function": "email-follow-up",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Following our conversation on ___, I've ___.",
+    "use": "Use it to open a follow-up that reports what you did after a meeting or call.",
+    "examples": [
+      "Following our conversation on Monday, I've revised the scope to remove the blog.",
+      "Following our conversation on Thursday, I've restructured the second chapter of my thesis.",
+      "Following our conversation on Tuesday, I've contacted the city about the broken streetlights."
+    ],
+    "note": "\"Following\" here simply means \"after\". Don't write \"Following to our conversation\" or \"Following with our conversation\".",
+    "drill": {
+      "unscramble": "Following our conversation on Monday, I've updated the project timeline.",
+      "gap": {
+        "prompt": "____ our meeting yesterday, I've drafted a revised budget.",
+        "answer": "Following",
+        "accept": [
+          "After"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "We talked on Friday. After that, I changed the contract.",
+        "answer": "Following our conversation on Friday, I've changed the contract.",
+        "accept": [
+          "Following our conversation on Friday, I have changed the contract.",
+          "Following our conversation on Friday, I've updated the contract.",
+          "Following our conversation on Friday, I have updated the contract.",
+          "Following our conversation on Friday, I've revised the contract.",
+          "Following our conversation on Friday, I have revised the contract."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-10",
+    "function": "email-follow-up",
+    "stage": 3,
+    "register": "business",
+    "pattern": "I don't want ___ to slip through the cracks, so ___.",
+    "use": "Use it to follow up in a caring way, showing you want to protect the work, not blame anyone.",
+    "examples": [
+      "I don't want this to slip through the cracks, so I've added it to Thursday's agenda.",
+      "I don't want your question to slip through the cracks, so I've forwarded it to the course coordinator.",
+      "I don't want the playground repairs to slip through the cracks, so I'm raising them again."
+    ],
+    "note": "\"Slip through the cracks\" means \"be forgotten by accident\". It points to the process, not the person, which keeps the tone friendly.",
+    "drill": {
+      "unscramble": "I don't want this to slip through the cracks, so here's a reminder.",
+      "gap": {
+        "prompt": "I don't want the contract renewal to slip ____, so I'm raising it again.",
+        "answer": "through the cracks",
+        "accept": [
+          "through the net"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a tactful follow-up using the pattern.",
+        "prompt": "Don't forget the server renewal; I'm reminding you again.",
+        "answer": "I don't want the server renewal to slip through the cracks, so I'm reminding you again.",
+        "accept": [
+          "I do not want the server renewal to slip through the cracks, so I'm reminding you again.",
+          "I don't want the server renewal to slip through the cracks, so I am reminding you again.",
+          "I don't want the server renewal to slip through the cracks, so I'm sending a reminder.",
+          "I don't want the server renewal to slip through the cracks, so here's a reminder."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-11",
+    "function": "email-follow-up",
+    "stage": 3,
+    "register": "business",
+    "pattern": "If ___ is no longer a priority, just let me know and I'll ___.",
+    "use": "Use it in a last follow-up to give the reader an easy, polite way to say no.",
+    "examples": [
+      "If the redesign is no longer a priority, just let me know and I'll close the file.",
+      "If the reading group is no longer a priority for you, just let me know and I'll update the list.",
+      "If the bike lane proposal is no longer a priority, just let me know and I'll stop sending updates."
+    ],
+    "note": "Keep the tone neutral; it should feel like a kind exit, not a threat. An easy way out often makes it easier for people to reply at all.",
+    "drill": {
+      "unscramble": "If this is no longer a priority, just let me know.",
+      "gap": {
+        "prompt": "If the app update is no longer ____, just let me know and I'll pause the work.",
+        "answer": "a priority",
+        "accept": [
+          "a priority for you",
+          "needed"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this final follow-up politely using the pattern.",
+        "prompt": "Maybe you don't need the project now. Tell me and I will close it.",
+        "answer": "If the project is no longer a priority, just let me know and I'll close it.",
+        "accept": [
+          "If the project is no longer a priority, just let me know and I will close it.",
+          "If the project is no longer a priority, let me know and I'll close it.",
+          "If the project is no longer a priority, let me know and I will close it.",
+          "If the project is no longer a priority for you, just let me know and I'll close it.",
+          "If the project is no longer a priority for you, just let me know and I will close it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-12",
+    "function": "email-follow-up",
+    "stage": 4,
+    "register": "business",
+    "pattern": "In the interest of ___, I'll ___ unless I hear otherwise by ___.",
+    "use": "Use it to set a sensible default and a deadline when replies have stalled.",
+    "examples": [
+      "In the interest of keeping things moving, I'll go ahead with option B unless I hear otherwise by Friday.",
+      "In the interest of time, I'll submit our group report as it is unless I hear otherwise by noon.",
+      "In the interest of fairness, I'll share the meeting notes with all residents unless I hear otherwise by Monday."
+    ],
+    "note": "Use it only when the action is low-risk and you have the right to decide. \"Hear otherwise\" means \"hear a different instruction\".",
+    "drill": {
+      "unscramble": "In the interest of time, I'll proceed unless I hear otherwise by Friday.",
+      "gap": {
+        "prompt": "In the interest of keeping things moving, I'll book the venue unless I ____ by noon tomorrow.",
+        "answer": "hear otherwise",
+        "accept": [
+          "hear otherwise from you"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a firm but polite follow-up using the pattern.",
+        "prompt": "You haven't answered, so I will start the work on Monday if you don't stop me.",
+        "answer": "In the interest of time, I'll start the work on Monday unless I hear otherwise.",
+        "accept": [
+          "In the interest of time, I will start the work on Monday unless I hear otherwise.",
+          "In the interest of time, I'll start work on Monday unless I hear otherwise.",
+          "In the interest of time, I'll start the work on Monday unless I hear otherwise from you.",
+          "In the interest of keeping things moving, I'll start the work on Monday unless I hear otherwise.",
+          "In the interest of keeping things moving, I will start the work on Monday unless I hear otherwise.",
+          "In the interest of time, I'll start the work unless I hear otherwise by Monday."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-follow-up-13",
+    "function": "email-follow-up",
+    "stage": 4,
+    "register": "business",
+    "pattern": "I realize ___ may have shifted since ___, but ___.",
+    "use": "Use it to restart a quiet conversation while giving the reader a face-saving reason for the silence.",
+    "examples": [
+      "I realize priorities may have shifted since we last spoke, but I wanted to see whether the April launch still stands.",
+      "I realize your schedule may have shifted since the start of the semester, but I'd still value your comments on my draft.",
+      "I realize the council's plans may have shifted since the spring, but residents are still asking about the new library."
+    ],
+    "note": "This does not accuse anyone. Keep the question after \"but\" specific, so the reader can answer in one line.",
+    "drill": {
+      "unscramble": "I realize your priorities may have shifted since our last call.",
+      "gap": {
+        "prompt": "I realize things may have ____ since we last spoke, but I wanted to ask whether the budget is still approved.",
+        "answer": "shifted",
+        "accept": [
+          "changed",
+          "evolved"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this follow-up so it gives the client a polite reason for their silence, using the pattern.",
+        "prompt": "You stopped replying. Is the launch still in April?",
+        "answer": "I realize priorities may have shifted since we last spoke, but I wanted to check whether the launch is still in April.",
+        "accept": [
+          "I realize priorities may have shifted since we last spoke, but is the launch still in April?",
+          "I realize priorities may have changed since we last spoke, but is the launch still in April?",
+          "I realize things may have shifted since we last spoke, but is the launch still in April?",
+          "I realize things may have changed since we last spoke, but is the launch still in April?",
+          "I realize your priorities may have shifted since we last spoke, but is the launch still in April?",
+          "I realize priorities may have shifted since we last spoke, but I wanted to check if the launch is still in April.",
+          "I realize priorities may have changed since we last spoke, but I wanted to check whether the launch is still in April.",
+          "I realize things may have shifted since we last spoke, but I wanted to check whether the launch is still in April.",
+          "I realize priorities may have shifted since we last spoke, but I wanted to ask whether the launch is still in April."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-01",
+    "function": "email-closing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Please let me know if you have any ___.",
+    "use": "Use it as a last line to invite questions or comments.",
+    "examples": [
+      "Please let me know if you have any questions about the quote.",
+      "Please let me know if you have any comments on my outline before I start writing.",
+      "Please let me know if you have any concerns about the new trash pickup schedule."
+    ],
+    "note": "Use the plural: \"any questions\", not \"any question\". It is safe but common; \"Feel free to reach out\" sounds a little warmer.",
+    "drill": {
+      "unscramble": "Please let me know if you have any questions about the quote.",
+      "gap": {
+        "prompt": "Please ____ if you have any questions about the schedule.",
+        "answer": "let me know",
+        "accept": [
+          "do let me know"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite closing line using the pattern.",
+        "prompt": "Ask me if something is unclear.",
+        "answer": "Please let me know if you have any questions.",
+        "accept": [
+          "Let me know if you have any questions.",
+          "Please let me know if you have any questions or concerns."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-02",
+    "function": "email-closing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I look forward to ___ing ___.",
+    "use": "Use it as a last line to show you expect the next step with interest.",
+    "examples": [
+      "I look forward to hearing your thoughts on the first draft.",
+      "I look forward to working with your team on the new campaign.",
+      "I look forward to discussing these ideas at the next town hall meeting."
+    ],
+    "note": "\"Look forward to\" takes an -ing form or a noun: \"I look forward to hearing from you\", not \"to hear from you\".",
+    "drill": {
+      "unscramble": "I look forward to hearing your thoughts on the first draft.",
+      "gap": {
+        "prompt": "____ working with you on the new campaign.",
+        "answer": "I look forward to",
+        "accept": [
+          "I'm looking forward to",
+          "I am looking forward to",
+          "We look forward to",
+          "We're looking forward to",
+          "We are looking forward to"
+        ]
+      },
+      "transform": {
+        "instruction": "Correct this closing line using the pattern.",
+        "prompt": "I look forward to hear from you soon.",
+        "answer": "I look forward to hearing from you soon.",
+        "accept": [
+          "I'm looking forward to hearing from you soon.",
+          "I am looking forward to hearing from you soon."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-03",
+    "function": "email-closing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Thanks in advance for ___.",
+    "use": "Use it to close an email that asks for a small, expected piece of help.",
+    "examples": [
+      "Thanks in advance for your help with the user testing.",
+      "Thanks in advance for sharing your lecture slides.",
+      "Thanks in advance for spreading the word about the fundraiser."
+    ],
+    "note": "Some readers find it a little pushy because it assumes they will help. Use it for small tasks, not for big favors.",
+    "drill": {
+      "unscramble": "Thanks in advance for your help with the user testing.",
+      "gap": {
+        "prompt": "Thanks ____ for checking the translation.",
+        "answer": "in advance",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it as a friendly closing line using the pattern.",
+        "prompt": "I'm thanking you now for your help with the survey.",
+        "answer": "Thanks in advance for your help with the survey.",
+        "accept": [
+          "Thank you in advance for your help with the survey."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-04",
+    "function": "email-closing",
+    "stage": 1,
+    "register": "business",
+    "pattern": "Feel free to reach out if ___.",
+    "use": "Use it as a warm last line that invites the reader to contact you.",
+    "examples": [
+      "Feel free to reach out if anything in the contract is unclear.",
+      "Feel free to reach out if you'd like to review your exam paper together.",
+      "Feel free to reach out if you want to join the tenants' association."
+    ],
+    "note": "\"Feel free to\" is followed by the base verb. It sounds open and friendly, so don't use it when you are giving firm instructions.",
+    "drill": {
+      "unscramble": "Feel free to reach out if anything in the contract is unclear.",
+      "gap": {
+        "prompt": "____ to call me if you'd like to talk it through.",
+        "answer": "Feel free",
+        "accept": [
+          "Please feel free",
+          "Don't hesitate",
+          "Do not hesitate",
+          "Please don't hesitate",
+          "Please do not hesitate"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a friendly closing line using the pattern.",
+        "prompt": "You can contact me if you need more information.",
+        "answer": "Feel free to reach out if you need more information.",
+        "accept": [
+          "Please feel free to reach out if you need more information.",
+          "Feel free to contact me if you need more information.",
+          "Please feel free to contact me if you need more information.",
+          "Feel free to get in touch if you need more information.",
+          "Feel free to reach out if you need any more information."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-05",
+    "function": "email-closing",
+    "stage": 2,
+    "register": "business",
+    "pattern": "In the meantime, ___.",
+    "use": "Use it near the end of an email to say what will happen while you wait for something.",
+    "examples": [
+      "We'll have the final figures on Friday. In the meantime, here is a rough estimate.",
+      "The grades will be posted next week. In the meantime, I'm happy to answer questions about the feedback.",
+      "The city will decide in March. In the meantime, residents can send comments through the online form."
+    ],
+    "note": "\"In the meantime\" means \"between now and a later event\". The standard form is \"in the meantime\"; avoid \"in the meanwhile\" in professional email.",
+    "drill": {
+      "unscramble": "In the meantime, I'll keep working on the homepage layout.",
+      "gap": {
+        "prompt": "The developer is fixing the bug today. In the ____, you can still use the old checkout page.",
+        "answer": "meantime",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence so it links to the first using the pattern.",
+        "prompt": "The client will reply next week. Until then, I'll prepare the slides.",
+        "answer": "The client will reply next week. In the meantime, I'll prepare the slides.",
+        "accept": [
+          "The client will reply next week. In the meantime, I will prepare the slides.",
+          "The client will reply next week; in the meantime, I'll prepare the slides.",
+          "The client will reply next week; in the meantime, I will prepare the slides."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-06",
+    "function": "email-closing",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I'll ___ and keep you posted.",
+    "use": "Use it to close by promising an action and an update.",
+    "examples": [
+      "I'll send the revised quote by Thursday and keep you posted.",
+      "I'll speak to the professor after class and keep you posted.",
+      "I'll call the housing office tomorrow and keep you posted."
+    ],
+    "note": "\"Keep you posted\" means \"keep you updated\". If you promise an update, send one, even if there is no news yet.",
+    "drill": {
+      "unscramble": "I'll send the revised quote by Thursday and keep you posted.",
+      "gap": {
+        "prompt": "I'll talk to the developer today and keep you ____.",
+        "answer": "posted",
+        "accept": [
+          "updated",
+          "informed"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a confident closing line using the pattern.",
+        "prompt": "I'll check with the printer tomorrow and then I'll tell you what they say.",
+        "answer": "I'll check with the printer tomorrow and keep you posted.",
+        "accept": [
+          "I will check with the printer tomorrow and keep you posted.",
+          "I'll check with the printer tomorrow and keep you updated.",
+          "I will check with the printer tomorrow and keep you updated."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-07",
+    "function": "email-closing",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Let me know if ___ works for you, and I'll ___.",
+    "use": "Use it to close with one simple question and a clear next step.",
+    "examples": [
+      "Let me know if Tuesday works for you, and I'll send an invite.",
+      "Let me know if this outline works for you, and I'll start drafting the essay.",
+      "Let me know if the new route works for you, and I'll share it with the other volunteers."
+    ],
+    "note": "Use \"works for you\" for a single plan or time, not \"is working for you\". The reader should be able to answer with one word.",
+    "drill": {
+      "unscramble": "Let me know if Tuesday works for you, and I'll send an invite.",
+      "gap": {
+        "prompt": "Let me know if this plan ____ for you, and I'll get started on Monday.",
+        "answer": "works",
+        "accept": [
+          "would work"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a closing line with a clear next step using the pattern.",
+        "prompt": "Is 10 a.m. OK? If yes, I will book the room.",
+        "answer": "Let me know if 10 a.m. works for you, and I'll book the room.",
+        "accept": [
+          "Let me know if 10 a.m. works for you, and I will book the room.",
+          "Let me know if 10 a.m. works for you and I'll book the room.",
+          "Let me know if 10 a.m. works for you and I will book the room.",
+          "Please let me know if 10 a.m. works for you, and I'll book the room.",
+          "Please let me know if 10 a.m. works for you, and I will book the room."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-08",
+    "function": "email-closing",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "Thank you again for ___.",
+    "use": "Use it as a warm last line when you have already thanked the reader earlier.",
+    "examples": [
+      "Thank you again for your patience while we fixed the issue.",
+      "Thank you again for agreeing to supervise my project.",
+      "Thank you again for the time you've given to the neighborhood watch."
+    ],
+    "note": "Use \"again\" only if you already thanked them earlier in the email or in person. \"Thanks again\" is the less formal version.",
+    "drill": {
+      "unscramble": "Thank you again for your patience while we fixed the issue.",
+      "gap": {
+        "prompt": "Thank you ____ for taking the time to meet with us.",
+        "answer": "again",
+        "accept": [
+          "once again"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a warm closing line using the pattern.",
+        "prompt": "As I said, thanks for your quick help.",
+        "answer": "Thank you again for your quick help.",
+        "accept": [
+          "Thanks again for your quick help.",
+          "Thank you once again for your quick help."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-09",
+    "function": "email-closing",
+    "stage": 3,
+    "register": "informal",
+    "pattern": "Happy to ___ if that would help.",
+    "use": "Use it to close by offering extra help in a relaxed, generous way.",
+    "examples": [
+      "Happy to jump on a quick call if that would help.",
+      "Happy to share my notes from the lecture if that would help.",
+      "Happy to print some flyers for the event if that would help."
+    ],
+    "note": "Leaving out \"I'm\" is normal in email and chat, but not in formal letters. It is an offer, not a promise, so only offer what you can really do.",
+    "drill": {
+      "unscramble": "Happy to walk you through the dashboard if that would help.",
+      "gap": {
+        "prompt": "Happy to send over a few more design samples if that ____.",
+        "answer": "would help",
+        "accept": [
+          "helps",
+          "would be helpful",
+          "would be useful"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite this offer more naturally using the pattern.",
+        "prompt": "If you want, I can explain the report on a call.",
+        "answer": "Happy to explain the report on a call if that would help.",
+        "accept": [
+          "I'm happy to explain the report on a call if that would help.",
+          "I'd be happy to explain the report on a call if that would help.",
+          "Happy to explain the report on a call if that helps."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-10",
+    "function": "email-closing",
+    "stage": 3,
+    "register": "business",
+    "pattern": "I'll leave it with you for now, but ___.",
+    "use": "Use it to close when you have done your part and the next decision belongs to the reader.",
+    "examples": [
+      "I'll leave it with you for now, but I'm happy to talk through the options on a call.",
+      "I'll leave it with you for now, but let me know if you'd like me to rewrite the conclusion.",
+      "I'll leave it with you for now, but the petition needs to be filed by the 30th."
+    ],
+    "note": "\"Leave it with you\" means \"the next step is yours\". It is polite pressure, so don't use it when you still owe the reader something.",
+    "drill": {
+      "unscramble": "I'll leave it with you for now, but I'm here if you need anything.",
+      "gap": {
+        "prompt": "I'll leave it ____ for now, but let me know if anything changes.",
+        "answer": "with you",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it to show that the next step is the client's, using the pattern.",
+        "prompt": "You decide now. I can help if you have questions.",
+        "answer": "I'll leave it with you for now, but I can help if you have questions.",
+        "accept": [
+          "I will leave it with you for now, but I can help if you have questions.",
+          "I'll leave it with you for now, but I can help if you have any questions.",
+          "I'll leave it with you for now, but I'm happy to help if you have questions.",
+          "I'll leave it with you for now, but I'm happy to help if you have any questions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-11",
+    "function": "email-closing",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Should you need ___, please don't hesitate to ___.",
+    "use": "Use it as a formal closing line that offers further help.",
+    "examples": [
+      "Should you need any further information, please don't hesitate to contact me.",
+      "Should you need an extension for medical reasons, please don't hesitate to email the department.",
+      "Should you need help completing the application form, please don't hesitate to visit our office."
+    ],
+    "note": "\"Should you need\" is a formal way of saying \"If you need\". Don't combine them: \"If should you need\" is wrong.",
+    "drill": {
+      "unscramble": "Should you need anything else, please don't hesitate to contact me.",
+      "gap": {
+        "prompt": "____ need further details, please don't hesitate to contact our office.",
+        "answer": "Should you",
+        "accept": [
+          "If you"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "If you need more help, just email me.",
+        "answer": "Should you need more help, please don't hesitate to email me.",
+        "accept": [
+          "Should you need more help, please do not hesitate to email me.",
+          "Should you need any more help, please don't hesitate to email me.",
+          "Should you need further help, please don't hesitate to email me.",
+          "Should you need further help, please do not hesitate to email me.",
+          "Should you need more help, please don't hesitate to contact me.",
+          "Should you need more help, please do not hesitate to contact me.",
+          "Should you need further assistance, please don't hesitate to contact me.",
+          "Should you need further assistance, please do not hesitate to contact me."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-12",
+    "function": "email-closing",
+    "stage": 4,
+    "register": "business",
+    "pattern": "Whatever you decide, ___.",
+    "use": "Use it to close an email when the reader may say no, keeping the relationship warm.",
+    "examples": [
+      "Whatever you decide, it's been a pleasure working on this proposal with you.",
+      "Whatever you decide about graduate school, I'm glad to have been your mentor this year.",
+      "Whatever you decide about the vote, thank you for listening to the residents' concerns."
+    ],
+    "note": "It signals no pressure, so don't follow it with another sales push. It works best after you have made your case clearly.",
+    "drill": {
+      "unscramble": "Whatever you decide, it has been a pleasure working with your team.",
+      "gap": {
+        "prompt": "____ you decide, I'm grateful for the chance to pitch for this project.",
+        "answer": "Whatever",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite this closing line so it stays warm even if the client says no, using the pattern.",
+        "prompt": "Maybe you'll choose another agency. Anyway, I enjoyed working with you.",
+        "answer": "Whatever you decide, I've enjoyed working with you.",
+        "accept": [
+          "Whatever you decide, I have enjoyed working with you.",
+          "Whatever you decide, I enjoyed working with you.",
+          "Whatever you decide, it's been a pleasure working with you.",
+          "Whatever you decide, it has been a pleasure working with you."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-email-closing-13",
+    "function": "email-closing",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "I trust this ___; if not, ___.",
+    "use": "Use it to close with quiet confidence while still inviting the reader to come back to you.",
+    "examples": [
+      "I trust this answers your question; if not, I'm happy to go into more detail.",
+      "I trust this clarifies the marking criteria; if not, please come to my office hours.",
+      "I trust this explains the change to the parking rules; if not, the council office can help."
+    ],
+    "note": "\"I trust\" means \"I hope and believe\". It is confident and fairly formal; with a worried or upset client, \"I hope\" sounds softer.",
+    "drill": {
+      "unscramble": "I trust this clarifies the situation; if not, please let me know.",
+      "gap": {
+        "prompt": "I ____ this covers everything you need for the audit; if not, just let me know.",
+        "answer": "trust",
+        "accept": [
+          "hope",
+          "believe"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a confident, formal tone using the pattern.",
+        "prompt": "I think this solves the problem. If it doesn't, tell me.",
+        "answer": "I trust this solves the problem; if not, please let me know.",
+        "accept": [
+          "I trust that this solves the problem; if not, please let me know.",
+          "I trust this solves the problem; if not, let me know.",
+          "I trust this solves the problem. If not, please let me know.",
+          "I trust this solves the problem, but if not, please let me know.",
+          "I trust this resolves the problem; if not, please let me know.",
+          "I trust this solves the problem; if not, please do let me know."
+        ]
+      }
+    }
+  }
+]

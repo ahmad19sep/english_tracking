@@ -1,0 +1,816 @@
+[
+  {
+    "id": "r3-19",
+    "stage": 3,
+    "topic": "science-health-environment-education",
+    "title": "When science cannot repeat itself",
+    "dek": "Many well-known findings have failed when other researchers tried to repeat them, and the reasons say more about the way science is rewarded than about the honesty of scientists.",
+    "body": [
+      "In the popular imagination, a scientific finding is something like a fact carved in stone. A researcher runs an experiment, a journal publishes the result, and the world now knows something it did not know before. Working scientists have always understood that the reality is messier, but over roughly the last fifteen years that messiness has spilled into public view. In several fields, most famously psychology but also parts of medicine, economics and biology, researchers who set out to repeat well-known experiments found that the original effects shrank dramatically or vanished altogether. The episode has come to be known as the replication crisis, and it raises an uncomfortable question: if a result cannot be reproduced, what exactly did we learn from it in the first place?",
+      "Replication is supposed to be the backbone of the scientific method. A single study, however carefully designed, is a snapshot taken under particular conditions, with a particular group of participants, by a particular team with its own habits and hopes. When a different team, working independently, can replicate the results, our confidence that the effect is real grows considerably. When it cannot, there are several possibilities. The original finding may have been a fluke. The second attempt may have been flawed. Or the effect may be real but far more fragile, or far smaller, than anyone assumed.",
+      "It would be easy to read the crisis as a story about dishonest researchers, and outright fraud does occasionally come to light. But most observers agree that fraud explains only a small part of the problem. The deeper causes are structural, and they are woven into the way research is funded, published and rewarded.",
+      "Consider the incentives facing a young scientist. Careers are built on publications, and journals have traditionally favored studies that report a striking, positive result over those that find nothing at all. A paper announcing that a brief exercise dramatically improves memory is far more likely to be accepted, and far more likely to make headlines, than one reporting that the same exercise had no measurable effect. Studies with disappointing results often end up unpublished, filed away in what researchers wryly call the file drawer. The published record therefore gives a distorted picture: it captures the hits and quietly omits the misses.",
+      "A second problem is subtler. Any dataset can be analyzed in many reasonable ways. A researcher might decide to exclude a few unusual participants, to measure the outcome slightly differently, or to stop collecting data once the numbers look promising. None of these choices is necessarily wrong on its own. Taken together, however, they give researchers enough room to find a result that is statistically significant, meaning that the pattern would be unlikely to appear by chance if there were no real effect, even when there is in fact nothing to find. The practice, often called p-hacking, rarely involves conscious cheating. More often it reflects a sincere belief that the hypothesis is true and that the data simply need to be coaxed into showing it.",
+      "Small samples make matters worse. A study involving a few dozen people can easily produce an impressive-looking effect through random variation alone. Such studies are cheaper and faster to run, which makes them attractive to researchers under pressure to publish, but they are also the ones most likely to collapse when someone tries to repeat them with a larger group. In this way, research can fall into a vicious circle: small, flashy studies attract attention, attention brings funding and prestige, and prestige encourages more small, flashy studies.",
+      "None of this means that science is broken, and it is worth being precise about what the crisis does and does not show. A failed replication does not prove that an original finding was false; it lowers our confidence in it. Some effects that failed once have held up in later, more careful attempts. Others have quietly disappeared from textbooks. And many findings, particularly in fields where measurements are precise and experiments are easy to repeat, have never been seriously in doubt. To lump all of science together would be to make a sweeping generalization of exactly the kind that good research is meant to avoid.",
+      "What is striking, in fact, is how much of the alarm was raised by scientists themselves. The large, coordinated replication projects that exposed the problem were organized by researchers who cared enough about their disciplines to test them in public. Out of that effort has come a series of reforms. Many researchers now preregister their studies, publicly recording their hypotheses and analysis plans before collecting any data, which makes it much harder to move the goalposts afterward. Some journals offer a format in which a study is accepted on the strength of its design, before the results are known, so that a disappointing outcome is no longer a death sentence for a paper. Sharing data and code openly, once unusual, is increasingly expected.",
+      "For readers outside the laboratory, the lessons are practical. It pays to be wary of any single study, especially one that promises a dramatic change from a small and simple intervention. A headline built on one surprising experiment deserves less trust than a conclusion supported by many studies pointing in the same direction. A finding that has been repeated by independent teams, in different places and with larger samples, is worth far more than one that has merely passed peer review, since peer review checks whether a study seems sound, not whether its result is true. In short, we should not take any single finding at face value, however confidently it is reported.",
+      "There is a certain irony in all this. The replication crisis has damaged public trust in some scientific claims, yet it is also a demonstration of science doing precisely what it is supposed to do: checking its own work and discarding what does not hold up. Science has never been a collection of certainties; it is a method for becoming gradually less wrong. A field that can admit its mistakes, change its habits and try again is not in crisis so much as in repair. Whether the reforms will last, and whether the incentives that created the problem will truly change, is a question on which the jury is still out. But the willingness to ask it is itself a reason for cautious optimism."
+    ],
+    "wordCount": 1056,
+    "glossary": [
+      {
+        "phrase": "replicate the results",
+        "meaning": "To repeat a study and get the same findings as the first time.",
+        "vocabId": "v-a-163"
+      },
+      {
+        "phrase": "outright fraud",
+        "meaning": "Complete and deliberate cheating, with no doubt about it."
+      },
+      {
+        "phrase": "make headlines",
+        "meaning": "To be reported widely in the news.",
+        "vocabId": "v-g-247"
+      },
+      {
+        "phrase": "statistically significant",
+        "meaning": "Strong enough in the numbers that it is unlikely to be only chance.",
+        "vocabId": "v-a-155"
+      },
+      {
+        "phrase": "a vicious circle",
+        "meaning": "A situation where one problem causes another, which then makes the first one worse.",
+        "vocabId": "v-g-154"
+      },
+      {
+        "phrase": "a sweeping generalization",
+        "meaning": "A statement that is too broad and ignores important differences.",
+        "vocabId": "v-g-084"
+      },
+      {
+        "phrase": "move the goalposts",
+        "meaning": "To change the rules or aims after something has started, to get the result you want.",
+        "vocabId": "v-g-212"
+      },
+      {
+        "phrase": "at face value",
+        "meaning": "Accepting something as true exactly as it appears, without questioning it.",
+        "vocabId": "v-g-163"
+      },
+      {
+        "phrase": "the jury is still out",
+        "meaning": "People have not yet decided; there is no clear answer yet.",
+        "vocabId": "v-g-207"
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the writer, what is the main cause of the replication crisis?",
+        "options": [
+          "The way research is funded, published and rewarded",
+          "Widespread, deliberate fraud by many researchers",
+          "Old equipment that gives unreliable measurements",
+          "The refusal of journals to publish psychology research"
+        ],
+        "answer": "The way research is funded, published and rewarded",
+        "explanation": "The writer says fraud explains only a small part and that the deeper causes are structural incentives."
+      },
+      {
+        "q": "What does the writer suggest about p-hacking?",
+        "options": [
+          "It usually comes from honest belief in a hypothesis rather than a plan to cheat.",
+          "It is a rare form of fraud that journals can easily detect.",
+          "It only happens when researchers use very large samples.",
+          "It is a useful technique that makes weak data more reliable."
+        ],
+        "answer": "It usually comes from honest belief in a hypothesis rather than a plan to cheat.",
+        "explanation": "The text says it rarely involves conscious cheating and often reflects a sincere belief that the hypothesis is true."
+      },
+      {
+        "q": "In paragraph 4, what does \"the file drawer\" refer to?",
+        "options": [
+          "Studies with disappointing results that are never published",
+          "The place where journals store papers they plan to publish",
+          "Data that researchers hide because it shows fraud",
+          "Old experiments that have been removed from textbooks"
+        ],
+        "answer": "Studies with disappointing results that are never published",
+        "explanation": "The writer uses the phrase for studies that end up unpublished because their results were not exciting."
+      },
+      {
+        "q": "Why does the writer point out that scientists themselves raised the alarm?",
+        "options": [
+          "To show that science is able to find and correct its own mistakes",
+          "To blame scientists for damaging public trust in research",
+          "To argue that outside regulators should control research",
+          "To suggest that the crisis has been greatly exaggerated"
+        ],
+        "answer": "To show that science is able to find and correct its own mistakes",
+        "explanation": "The writer presents this as evidence of science checking its own work and reforming itself."
+      },
+      {
+        "q": "Which best describes the writer's attitude in the final paragraph?",
+        "options": [
+          "Cautiously hopeful, while unsure whether the reforms will last",
+          "Confident that the problem has now been fully solved",
+          "Deeply pessimistic about the future of scientific research",
+          "Uninterested in whether the reforms succeed or fail"
+        ],
+        "answer": "Cautiously hopeful, while unsure whether the reforms will last",
+        "explanation": "The writer says the jury is still out but calls the willingness to ask a reason for cautious optimism."
+      }
+    ],
+    "discussion": [
+      "Why do you think surprising findings get more attention than careful studies that find nothing? Is this a problem only in science, or in other areas too?",
+      "Think of a claim you read online about health, productivity or business. How could you decide whether to trust it?",
+      "In your own work, how do you check that something you built or decided really works, rather than just looking like it works?"
+    ],
+    "usefulPhrases": [
+      "it is worth being precise about what the crisis does and does not show",
+      "None of these choices is necessarily wrong on its own.",
+      "It pays to be wary of any single study",
+      "is not in crisis so much as in repair",
+      "a question on which the jury is still out"
+    ]
+  },
+  {
+    "id": "r3-20",
+    "stage": 3,
+    "topic": "science-health-environment-education",
+    "title": "Cities preparing for a hotter climate",
+    "dek": "Heat rarely makes the dramatic headlines that floods and storms do, yet it is quietly forcing cities to rethink their streets, roofs and public services.",
+    "body": [
+      "Picture a city street at four o'clock on a July afternoon. The asphalt has been soaking up sunlight since dawn, the glass towers reflect it back onto the sidewalk, and hundreds of air conditioners are blowing hot air out of the buildings and into the street. There is no breeze to speak of and almost no shade. Long after sunset, the pavement will still be releasing heat, and the apartments above it will barely cool down before the next day begins. For a growing number of urban residents, this is not an unusual day. It is simply summer.",
+      "Of all the extreme weather events associated with a warming climate, heat is perhaps the least visible. A hurricane leaves behind wrecked buildings and flooded roads; a wildfire leaves blackened hills. A heat wave leaves almost nothing to photograph. Its victims are often elderly people living alone, people with chronic illnesses and outdoor workers, and many of them suffer behind closed doors. Because the damage is spread out and largely invisible, heat has historically received far less attention from planners and politicians than its human cost deserves.",
+      "Cities face a particular version of the problem. Scientists have long described the urban heat island effect: built-up areas tend to be noticeably warmer than the surrounding countryside, especially at night. The reasons are not mysterious. Dark roofs and roads absorb sunlight and release it slowly. Tall buildings trap warm air and block cooling winds. Vehicles, factories and air conditioners add waste heat of their own. And concrete has replaced much of the vegetation that would otherwise cool the air by shading the ground and releasing moisture through its leaves.",
+      "The good news is that many of the most effective responses are neither expensive nor technologically complicated. Painting roofs in light, reflective colors can lower the temperature of the building below and the air around it. Planting trees along streets and in schoolyards provides shade, and a mature tree can make the sidewalk beneath it dramatically more comfortable on a summer afternoon. Replacing some paved surfaces with grass, gardens or permeable materials helps the ground stay cooler and absorb rainwater at the same time. These measures are the low-hanging fruit of urban adaptation, and many cities have begun to pick them.",
+      "Yet a closer look at where the trees and parks are located reveals an uncomfortable pattern. In many cities, wealthier neighborhoods are greener and shadier, while poorer districts, often more densely built and closer to highways and industrial areas, have far less tree cover. The residents of these districts are also less likely to own efficient air conditioning or to be able to afford running it. As a result, the people with the fewest resources often bear the brunt of extreme heat. Any serious adaptation plan therefore has to ask not only how much a city is cooling down but which parts of it, and for whom.",
+      "Air conditioning illustrates the dilemma especially clearly. In a severe heat wave, it saves lives, and denying it to vulnerable people in the name of environmental purity would be both cruel and absurd. But it is also a double-edged sword. Each unit pumps heat out of a building and into the street, making the outdoors slightly hotter for everyone else. If the electricity comes from burning fossil fuels, it adds to the emissions that are driving the warming in the first place. And when everyone switches on their units during the same scorching afternoon, the power grid can come under enormous strain, with blackouts arriving precisely when cooling is most needed.",
+      "For this reason, many experts argue that cities should treat air conditioning as one tool among many rather than the whole answer. Better building design can reduce the need for it. Thick walls, shaded windows, ventilation that allows cool night air to flow through a building, and courtyards that create pockets of shade are hardly new ideas. Builders in hot regions have relied on such techniques for centuries, long before electricity existed. Some modern architects are rediscovering this traditional knowledge and combining it with new materials, producing buildings that stay comfortable while using far less energy.",
+      "Physical changes take years, however, and people need protection now. That is why many cities have drawn up heat action plans: early warning systems that alert residents when dangerous temperatures are forecast, cooling centers in libraries and community buildings, extended opening hours for public pools, and outreach programs that check on elderly residents who live alone. Some employers have changed working hours so that construction and delivery workers can avoid the hottest part of the day. Such measures are relatively cheap, but they depend on coordination between health services, city governments and local communities, which is often harder to achieve than planting a tree.",
+      "None of this is a substitute for reducing emissions. Adaptation can make a hotter world more bearable, but there are limits to how much heat any city can adapt to. Cities that invest in infrastructure for a warmer future are not giving up on the effort to curb emissions; they are acknowledging that some degree of warming is already locked in and that their residents will have to live with it. The two strategies work best together. A tree-lined street that is cooler, more pleasant to walk along and less dependent on air conditioning serves both goals at once.",
+      "The cities that cope best with the summers ahead will probably be those that stop thinking of heat as an occasional emergency and start treating it as a permanent feature of urban life, as fundamental to planning as traffic or housing. That shift in mindset may prove more important than any single technology. Cooling a city is not only an engineering challenge; it is a question of who gets shade, who gets protection, and who is left to endure the afternoon heat alone."
+    ],
+    "wordCount": 976,
+    "glossary": [
+      {
+        "phrase": "extreme weather events",
+        "meaning": "Very severe weather, such as heat waves, floods and storms.",
+        "vocabId": "v-g-274"
+      },
+      {
+        "phrase": "heat island",
+        "meaning": "A built-up area that stays hotter than the land around it."
+      },
+      {
+        "phrase": "the low-hanging fruit",
+        "meaning": "The easiest things to do that still bring clear benefits.",
+        "vocabId": "v-c-193"
+      },
+      {
+        "phrase": "bear the brunt of",
+        "meaning": "To suffer the worst part of something bad.",
+        "vocabId": "v-g-158"
+      },
+      {
+        "phrase": "a double-edged sword",
+        "meaning": "Something that has both good and bad effects.",
+        "vocabId": "v-g-152"
+      },
+      {
+        "phrase": "come under enormous strain",
+        "meaning": "To face so much pressure that it may stop working."
+      },
+      {
+        "phrase": "invest in infrastructure",
+        "meaning": "To spend money on basic public systems such as roads, power and water.",
+        "vocabId": "v-g-411"
+      },
+      {
+        "phrase": "curb emissions",
+        "meaning": "To reduce and control the gases that cause global warming.",
+        "vocabId": "v-g-272"
+      },
+      {
+        "phrase": "locked in",
+        "meaning": "Already certain to happen and impossible to stop."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why, according to the writer, has heat received less attention than other weather disasters?",
+        "options": [
+          "Its damage is spread out and hard to see.",
+          "It affects fewer people than floods or storms.",
+          "Scientists only recently discovered the risk.",
+          "Heat waves always happen in poor rural areas."
+        ],
+        "answer": "Its damage is spread out and hard to see.",
+        "explanation": "The writer says heat leaves almost nothing to photograph and its damage is largely invisible."
+      },
+      {
+        "q": "What point does the writer make about trees and parks in paragraph 5?",
+        "options": [
+          "They are often unequally shared, with poorer areas getting fewer.",
+          "They are too expensive for most cities to plant.",
+          "They make little difference to street temperatures.",
+          "They are more common in densely built districts."
+        ],
+        "answer": "They are often unequally shared, with poorer areas getting fewer.",
+        "explanation": "The text says wealthier neighborhoods tend to be greener while poorer districts have less tree cover."
+      },
+      {
+        "q": "What is the writer's view of air conditioning?",
+        "options": [
+          "It is necessary in emergencies but creates problems if relied on alone.",
+          "It should be banned because it increases emissions.",
+          "It is the only realistic solution to urban heat.",
+          "It has no real effect on outdoor temperatures."
+        ],
+        "answer": "It is necessary in emergencies but creates problems if relied on alone.",
+        "explanation": "The writer says it saves lives but calls it a double-edged sword and one tool among many."
+      },
+      {
+        "q": "Why does the writer mention builders in hot regions in paragraph 7?",
+        "options": [
+          "To show that useful cooling ideas existed long before modern technology",
+          "To argue that cities should stop using modern materials",
+          "To explain why air conditioning was invented",
+          "To criticize architects for ignoring the climate"
+        ],
+        "answer": "To show that useful cooling ideas existed long before modern technology",
+        "explanation": "The writer notes these techniques were used for centuries before electricity and are now being rediscovered."
+      },
+      {
+        "q": "What does the phrase \"some degree of warming is already locked in\" suggest?",
+        "options": [
+          "Some future warming will happen whatever we do now.",
+          "Warming can be stopped completely by planting trees.",
+          "Cities have decided to stop reducing emissions.",
+          "Scientists disagree about whether warming is real."
+        ],
+        "answer": "Some future warming will happen whatever we do now.",
+        "explanation": "The writer means cities must adapt because a certain amount of warming can no longer be avoided."
+      }
+    ],
+    "discussion": [
+      "How does hot weather affect daily life and work in the city where you live? What has changed in recent years?",
+      "Should cities spend more money on adapting to heat or on reducing emissions? How would you balance the two?",
+      "Who do you think should be responsible for protecting vulnerable people during a heat wave: governments, employers, families or communities?"
+    ],
+    "usefulPhrases": [
+      "are neither expensive nor technologically complicated",
+      "reveals an uncomfortable pattern",
+      "is not only an engineering challenge; it is a question of",
+      "one tool among many rather than the whole answer",
+      "None of this is a substitute for"
+    ]
+  },
+  {
+    "id": "r3-21",
+    "stage": 3,
+    "topic": "science-health-environment-education",
+    "title": "Why nutrition advice keeps changing",
+    "dek": "Eggs were bad, then fine; fat was the enemy, then sugar took its place. The constant reversals are frustrating, but they are not a sign that nobody knows anything about food.",
+    "body": [
+      "Few areas of science test public patience quite like nutrition. One year, a food is presented as a threat to the heart; a few years later, it is quietly rehabilitated. Breakfast is the most important meal of the day, until it is not. Coffee is a danger, then a mild benefit, then something in between. For anyone simply trying to eat sensibly, the steady stream of contradictory headlines can make the whole field look like guesswork, and it is tempting to conclude that the experts have no idea what they are talking about.",
+      "That conclusion is understandable but wrong. To see why, it helps to understand just how difficult it is to study the effects of food on human health, and why the most dramatic headlines tend to come from the least reliable kinds of evidence.",
+      "In an ideal world, researchers would answer questions about diet the way drug companies test a new medicine. They would take a large group of people, randomly assign half of them to eat one way and half to eat another, and follow both groups for decades to see who developed heart disease, diabetes or cancer. In practice, this is almost impossible. Few people will agree to follow a strict diet chosen for them for twenty years, and fewer still will actually stick to it. Such trials are enormously expensive, and the diseases researchers care most about often take a lifetime to develop.",
+      "So much of what we know comes instead from observational research, in which scientists track what large numbers of people say they eat and see what happens to their health over time. A long-term study of this kind can reveal valuable patterns, but it has two serious weaknesses. The first is measurement. Most of us cannot accurately remember what we ate last Tuesday, let alone how often we ate cheese over the past year, yet questionnaires frequently depend on exactly that kind of recall.",
+      "The second weakness is more fundamental. Imagine a study finds that people who eat a lot of nuts tend to live longer. Does that mean nuts are protective? Perhaps. But people who eat nuts regularly may also exercise more, smoke less, earn more and visit the doctor more often. Researchers try to control for these factors statistically, but they can never be sure they have captured all of them. An association between a food and an outcome is not the same as a causal link between them, and many of the reversals in nutrition advice can be traced to associations that turned out to be explained by something else.",
+      "A further complication is that people do not eat nutrients; they eat meals. When researchers isolate a single ingredient, such as fat, salt or a particular vitamin, they risk missing the bigger picture. The history of advice about dietary fat is often cited as a cautionary tale. For a period in the late twentieth century, much official guidance focused heavily on cutting fat. Many food manufacturers responded by producing low-fat versions of their products, and in some cases they replaced the fat with sugar and refined starches to keep the taste appealing. The advice was not entirely baseless, but its narrow focus may have encouraged people to swap one problem for another.",
+      "Then there is the way research reaches the public. A single small study suggesting that chocolate improves memory or that red wine protects the heart is far more likely to be shared than a careful review concluding that the evidence is mixed. Journalists, under pressure to produce eye-catching stories, sometimes present preliminary findings as settled facts. Food companies, for their part, have an obvious interest in promoting research that flatters their products. The result is a public conversation that exaggerates every swing of the pendulum and gives the impression of constant upheaval.",
+      "What gets lost in all this noise is how much has stayed the same. Beneath the shifting headlines, the core of mainstream nutrition advice has been remarkably stable for a long time: eat plenty of vegetables, fruit, whole grains and legumes; limit heavily processed foods and sugary drinks; do not overdo salt or alcohol. The debates that make the news are usually about the margins, such as exactly how many eggs are acceptable or whether one type of fat is slightly better than another. These questions matter to researchers, but for most people they are far less important than the broad shape of what they eat every day.",
+      "This suggests a sensible way for ordinary readers to respond. Treat any single study, especially one that overturns established thinking, with a grain of salt until other studies confirm it. Be suspicious of advice that promises dramatic results from one miracle food or warns that one ingredient is responsible for all our problems. And pay more attention to the overall pattern of a diet than to any single item on the plate. A balanced diet built on familiar, mostly unprocessed foods has survived decades of conflicting evidence about the details.",
+      "Nor should the reversals themselves be seen purely as failures. Changing advice in response to new evidence is exactly what a responsible scientific field is supposed to do. The alternative, clinging to old recommendations after better information arrives, would be far more worrying. The real problem is not that nutrition science changes its mind, but that it has often communicated tentative conclusions with too much confidence, inviting a backlash when they were revised.",
+      "Giving up on nutrition advice altogether because some of it has changed would be to throw the baby out with the bathwater. The details will keep shifting as research improves, and some of today's confident claims will no doubt look naive in twenty years. But the fundamentals are unlikely to change much, and they remain the best guide we have."
+    ],
+    "wordCount": 966,
+    "glossary": [
+      {
+        "phrase": "quietly rehabilitated",
+        "meaning": "Accepted again as good, without much public attention, after being seen as bad."
+      },
+      {
+        "phrase": "let alone",
+        "meaning": "Used to say that a second thing is even less likely than the first."
+      },
+      {
+        "phrase": "control for",
+        "meaning": "To adjust a study so that a certain factor does not affect the results.",
+        "vocabId": "v-a-165"
+      },
+      {
+        "phrase": "a causal link between",
+        "meaning": "A connection where one thing actually causes the other.",
+        "vocabId": "v-a-088"
+      },
+      {
+        "phrase": "a cautionary tale",
+        "meaning": "A story that warns people about possible dangers or mistakes."
+      },
+      {
+        "phrase": "swing of the pendulum",
+        "meaning": "A change from one extreme opinion to the opposite one."
+      },
+      {
+        "phrase": "with a grain of salt",
+        "meaning": "With some doubt, not believing it completely.",
+        "vocabId": "v-g-091"
+      },
+      {
+        "phrase": "a balanced diet",
+        "meaning": "Eating the right amounts of many different kinds of food.",
+        "vocabId": "v-g-302"
+      },
+      {
+        "phrase": "conflicting evidence",
+        "meaning": "Research results that point in different directions.",
+        "vocabId": "v-a-159"
+      },
+      {
+        "phrase": "throw the baby out with the bathwater",
+        "meaning": "To reject something good because of a small problem with it.",
+        "vocabId": "v-g-213"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why are long-term randomized trials of diet rarely carried out?",
+        "options": [
+          "They are costly and people seldom follow an assigned diet for years.",
+          "Governments do not allow researchers to change what people eat.",
+          "Observational studies have proved to be more accurate.",
+          "Diseases linked to diet usually develop within a few months."
+        ],
+        "answer": "They are costly and people seldom follow an assigned diet for years.",
+        "explanation": "The writer says such trials are very expensive and few people would stick to a strict diet for decades."
+      },
+      {
+        "q": "What is the purpose of the example about nuts in paragraph 5?",
+        "options": [
+          "To show that a link between a food and health may be caused by other habits",
+          "To prove that eating nuts helps people live longer",
+          "To argue that people who eat nuts are healthier in every way",
+          "To explain how questionnaires measure what people eat"
+        ],
+        "answer": "To show that a link between a food and health may be caused by other habits",
+        "explanation": "The writer uses it to show that an association is not the same as a cause."
+      },
+      {
+        "q": "What does the writer suggest about the low-fat advice of the late twentieth century?",
+        "options": [
+          "Its narrow focus may have led people to eat more sugar instead.",
+          "It was invented by food companies to sell more products.",
+          "It has been proved completely wrong in every respect.",
+          "It was ignored by most food manufacturers."
+        ],
+        "answer": "Its narrow focus may have led people to eat more sugar instead.",
+        "explanation": "The text says manufacturers sometimes replaced fat with sugar, so people may have swapped one problem for another."
+      },
+      {
+        "q": "According to the writer, what has stayed the same in nutrition advice?",
+        "options": [
+          "The basic advice to eat mostly vegetables, whole foods and little processed food",
+          "The exact number of eggs a person can safely eat",
+          "The belief that dietary fat is the main cause of disease",
+          "The idea that one miracle food can protect health"
+        ],
+        "answer": "The basic advice to eat mostly vegetables, whole foods and little processed food",
+        "explanation": "Paragraph 8 says the core of mainstream advice has been remarkably stable."
+      },
+      {
+        "q": "What does the writer see as the real problem with nutrition science?",
+        "options": [
+          "It has often presented uncertain conclusions too confidently.",
+          "It changes its advice too often when new evidence appears.",
+          "It refuses to accept new evidence about old recommendations.",
+          "It depends too much on large randomized trials."
+        ],
+        "answer": "It has often presented uncertain conclusions too confidently.",
+        "explanation": "The writer says changing advice is good, but tentative conclusions were communicated with too much confidence."
+      }
+    ],
+    "discussion": [
+      "Have you ever changed your eating habits because of something you read or heard? Did it turn out to be good advice?",
+      "Who do you think should be responsible for clear health information: scientists, journalists, governments or food companies?",
+      "In your work, how do you explain to a client that your advice has changed because you now have better information?"
+    ],
+    "usefulPhrases": [
+      "That conclusion is understandable but wrong.",
+      "is often cited as a cautionary tale",
+      "What gets lost in all this noise is",
+      "The real problem is not that",
+      "can be traced to"
+    ]
+  },
+  {
+    "id": "r3-22",
+    "stage": 3,
+    "topic": "science-health-environment-education",
+    "title": "Grade inflation: when everyone gets an A",
+    "dek": "Top grades have become more common in many schools and universities. Whether that reflects better learning or softer standards depends on what we think grades are for.",
+    "body": [
+      "Ask a group of older professionals what a top grade meant when they were students, and many will describe something rare: an honor reserved for the few who had truly mastered a subject. Ask their children, and the answer may be different. In many schools and universities, particularly in the United States and the United Kingdom, the share of high grades has crept upward over several decades. A grade that once signaled exceptional work now often signals that a student completed the course without serious trouble. Critics call this grade inflation, and they argue that it is quietly emptying grades of meaning.",
+      "The analogy with money is deliberate. When a government prints too much currency, each note buys less. When institutions award too many top grades, each one says less about the student who receives it. If most of a class earns an A, the grade no longer distinguishes the brilliant from the merely competent. A B, once a respectable grade, can now read like being damned with faint praise: to an employer, it may suggest that something went wrong.",
+      "Before accepting this story, however, it is worth asking whether rising grades must mean falling standards. There are other possible explanations. Teaching methods may have improved. Students may be better prepared, more motivated or more strategic about the courses they choose. Many educators have also moved deliberately away from grading on a curve, in which only a fixed percentage of students can receive top grades, toward assessing each student against clear criteria. Under that approach, if every student genuinely meets the standard, every student deserves the top grade. Seen this way, a class full of A grades might be a sign of success rather than leniency.",
+      "The difficulty is that it is extremely hard to tell these explanations apart. Unlike a standardized test, which is designed to be comparable from year to year, most course grades are set by individual teachers using their own judgment. There is rarely a fixed benchmark against which today's essays can be compared with those written thirty years ago. As a result, the debate often relies on impressions and anecdotes, and both sides can point to evidence that seems to support their view.",
+      "Still, there are good reasons to suspect that at least some of the rise is driven by pressures that have little to do with learning. In many universities, students evaluate their instructors at the end of each course, and those evaluations can affect promotions and contract renewals. It would take an unusually principled young professor to ignore the risk that tough grading might lead to harsh reviews. As tuition has risen, some students have also come to see themselves as customers who are entitled to a good result for their money. And because graduates compete for jobs and spots in graduate programs, institutions may worry that strict grading will put their own students at a disadvantage compared with those from more generous schools.",
+      "This last point reveals why grade inflation is so difficult to stop. No single school wants to be the one that grades harshly while everyone else is generous. Each institution acting sensibly in its own interest contributes to an outcome that is worse for the system as a whole, a classic collective action problem. Some institutions that have tried to hold the line on grades have later relaxed their policies, partly because students complained that they were being punished in a competitive job market.",
+      "The consequences fall unevenly. When grades bunch together at the top, employers and admissions officers look for other ways to sort applicants: the reputation of the university, unpaid internships, polished personal statements, connections. Many of these signals favor students from wealthier backgrounds. In other words, a policy that seems kind to students in the short term may end up rewarding privilege rather than ability. Meanwhile, the most talented students lose the chance to show that they stand out, and weaker students lose honest feedback about where they need to improve.",
+      "Proposed solutions tend to involve adding information rather than taking grades away. Some schools now print the average grade for each course on a student's transcript, so that an A in a course where almost everyone received an A can be read differently from an A in a course where few did. Others report a student's rank within a class. A few have experimented with limits on the proportion of top grades, although such caps raise their own problems, setting classmates against one another and discouraging collaboration.",
+      "The crux of the matter is a question that is rarely asked directly: what are grades for? If their main purpose is to sort students for employers and selective programs, then inflation is a serious failure, because a measuring tool that gives everyone the same reading is useless. If their main purpose is to certify that a student has learned what a course set out to teach, then high grades are not necessarily a problem at all. Most institutions want grades to do both jobs at once, and the tension between those two goals is at the heart of the controversy.",
+      "Perhaps the healthiest response is to rely on grades a little less. A single letter was always a crude summary of what a person knows and can do. Portfolios of real work, detailed written feedback and evidence of skills applied to genuine problems can tell a far richer story. For students who want to get good grades, the lesson is not to stop caring about them, but to remember that the grade is a signal of learning, not a substitute for it. In a world where top grades are increasingly common, the extent to which someone can actually use what they learned may be the only distinction that still counts."
+    ],
+    "wordCount": 963,
+    "glossary": [
+      {
+        "phrase": "crept upward",
+        "meaning": "Increased slowly and steadily, often without people noticing."
+      },
+      {
+        "phrase": "damned with faint praise",
+        "meaning": "Criticized by being praised only weakly, so the praise sounds like a complaint.",
+        "vocabId": "v-g-197"
+      },
+      {
+        "phrase": "grading on a curve",
+        "meaning": "Giving grades based on how students compare with each other, not on a fixed standard."
+      },
+      {
+        "phrase": "a standardized test",
+        "meaning": "An exam that is given and scored in the same way for everyone.",
+        "vocabId": "v-g-354"
+      },
+      {
+        "phrase": "hold the line",
+        "meaning": "To refuse to change a position or standard under pressure."
+      },
+      {
+        "phrase": "collective action problem",
+        "meaning": "A situation where each person acting in their own interest leads to a bad result for everyone."
+      },
+      {
+        "phrase": "in other words",
+        "meaning": "Used to explain the same idea more simply.",
+        "vocabId": "v-a-169"
+      },
+      {
+        "phrase": "the crux of the matter",
+        "meaning": "The most important and central part of a problem.",
+        "vocabId": "v-a-189"
+      },
+      {
+        "phrase": "get good grades",
+        "meaning": "To receive high marks in school or university.",
+        "vocabId": "v-g-348"
+      },
+      {
+        "phrase": "the extent to which",
+        "meaning": "How much, or how far, something is true.",
+        "vocabId": "v-a-186"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer compare grades to money in paragraph 2?",
+        "options": [
+          "When too many top grades are given, each one means less.",
+          "Students with top grades usually earn more money later.",
+          "Universities charge higher fees for courses with high grades.",
+          "Grades and money are both controlled by governments."
+        ],
+        "answer": "When too many top grades are given, each one means less.",
+        "explanation": "Just as extra money buys less, extra top grades say less about each student."
+      },
+      {
+        "q": "Why, according to the writer, is it hard to decide whether standards have fallen?",
+        "options": [
+          "Most course grades have no fixed benchmark to compare across years.",
+          "Universities refuse to publish their grade data.",
+          "Students today take completely different subjects.",
+          "Standardized tests have been abolished in most countries."
+        ],
+        "answer": "Most course grades have no fixed benchmark to compare across years.",
+        "explanation": "Paragraph 4 says grades depend on teachers' judgment and there is rarely a fixed benchmark."
+      },
+      {
+        "q": "What does the writer mean by calling grade inflation \"a classic collective action problem\"?",
+        "options": [
+          "Each school's sensible choice adds up to a bad result for the whole system.",
+          "Students work together to pressure teachers into giving high grades.",
+          "Governments must act together to set international grading rules.",
+          "Teachers in the same school often disagree about grading."
+        ],
+        "answer": "Each school's sensible choice adds up to a bad result for the whole system.",
+        "explanation": "The writer explains that no school wants to grade harshly alone, so all stay generous."
+      },
+      {
+        "q": "Why does the writer think grade inflation may favor wealthier students?",
+        "options": [
+          "Employers turn to other signals, such as internships and connections, that richer students find easier to get.",
+          "Wealthier students can pay universities to give them higher grades.",
+          "Teachers grade wealthier students more generously.",
+          "Wealthier students choose easier courses with higher grades."
+        ],
+        "answer": "Employers turn to other signals, such as internships and connections, that richer students find easier to get.",
+        "explanation": "When grades bunch together, other signals matter more, and many of them favor wealthier backgrounds."
+      },
+      {
+        "q": "What is the writer's main conclusion?",
+        "options": [
+          "Grades should be relied on less, and real ability to use knowledge matters more.",
+          "Schools should return to strict grading on a curve.",
+          "Grades should be abolished in all schools and universities.",
+          "High grades prove that teaching has improved."
+        ],
+        "answer": "Grades should be relied on less, and real ability to use knowledge matters more.",
+        "explanation": "The final paragraph suggests relying on grades less and valuing what people can actually do."
+      }
+    ],
+    "discussion": [
+      "Did grades in your school or university reflect what you really learned? Give an example.",
+      "If you were hiring someone for a project, how much would their grades matter to you compared with their portfolio or experience?",
+      "Should every student who meets the standard receive the top grade, or should top grades be limited to the best few? Explain your view."
+    ],
+    "usefulPhrases": [
+      "it is worth asking whether",
+      "Seen this way,",
+      "there are good reasons to suspect that",
+      "The consequences fall unevenly.",
+      "is a signal of learning, not a substitute for it"
+    ]
+  },
+  {
+    "id": "r3-23",
+    "stage": 3,
+    "topic": "science-health-environment-education",
+    "title": "Learning for a lifetime",
+    "dek": "The old idea that education ends when a career begins no longer fits the way work changes, but turning lifelong learning from a slogan into a habit is harder than it sounds.",
+    "body": [
+      "For most of the twentieth century, education followed a simple timetable. You studied for the first two decades of your life, earned a degree or diploma, and then spent the next forty years using what you had learned. Training at work existed, but it was usually narrow and occasional. The knowledge acquired in youth was expected to last, more or less, for an entire career.",
+      "That model has been under strain for some time. Technologies that were new a decade ago are now routine, and some skills that once guaranteed steady employment have been rendered obsolete. Consider a web developer who learned the trade fifteen years ago. The languages, tools and design conventions that defined the job then have changed several times over, and a developer who stopped learning in the meantime would struggle to find clients today. The same is true, to varying degrees, in marketing, accounting, journalism, medicine and many other fields. The idea of lifelong learning, once the kind of phrase found mainly in policy documents, has become a practical necessity for anyone who wants to keep up with their profession.",
+      "One persistent obstacle is a belief that adults are simply worse at learning than children. There is a grain of truth here: young children pick up the sounds of a new language with remarkable ease, and some kinds of rapid memorization become harder with age. But the broader picture is far more encouraging. The adult brain remains capable of change throughout life, and adults bring advantages that children lack. They have a large store of existing knowledge to which new ideas can be connected. They understand why they are learning something, which can make their efforts more focused. And they are often better at planning, reflecting on their mistakes and adjusting their methods.",
+      "If adults are perfectly capable of learning, why do so many of them stop? The most common answers are painfully ordinary: lack of time, lack of money and lack of confidence. A full-time job, a family and the basic chores of daily life leave little room for study, and an evening course that seemed like a good idea in January can easily fall by the wayside by March. Many adults also carry unhappy memories of school, and the prospect of being a beginner again, of making mistakes in front of others, can be surprisingly intimidating for people who are used to being competent at work.",
+      "There is also a troubling imbalance in who receives training. In many workplaces, the employees who already have the most education and the most skilled jobs are the ones most likely to be offered further courses, while those in routine roles, whose jobs may be most at risk from automation, receive the least. Without deliberate effort from employers and governments, lifelong learning can end up widening the very gaps it is supposed to close.",
+      "Technology has made learning more accessible than ever, at least in theory. Anyone with a reliable internet connection can watch lectures from leading universities, follow detailed tutorials or take short courses that award a certificate at the end. Yet self-paced online courses are notorious for the number of people who sign up enthusiastically and never finish. Access, it turns out, is only part of the problem. Without deadlines, a community of fellow learners or a clear reason to continue, most people drift away once the initial excitement fades.",
+      "What seems to work better is learning that is closely tied to real tasks. Adults tend to learn most effectively when they can apply new knowledge immediately, receive feedback and see the results. A designer who learns a new prototyping tool by using it on a client project, with a colleague available to answer questions, is likely to retain far more than one who watches hours of videos in isolation. Hands-on experience, combined with occasional structured study, often beats either approach on its own.",
+      "Mindset matters too. Professionals who have reached a comfortable level of expertise face a quiet temptation to rest on their laurels. They are good at what they do, their clients are satisfied, and learning something new means accepting a period of feeling clumsy and slow. Facing a steep learning curve in mid-career can feel like a step backward. But the people who remain valuable over long careers are usually those who accept this discomfort as the price of staying relevant, and who treat their own competence as something to maintain rather than something they own.",
+      "It would be a mistake, however, to see lifelong learning purely in economic terms. Learning a language, an instrument or a craft for its own sake has value that no job market can measure. It keeps the mind active, provides a sense of progress at stages of life when progress can be hard to find, and often brings people into contact with others who share their interests. Schools that foster a love of learning, rather than simply preparing children for exams, may be doing more for their students' future careers than any specific skill they teach.",
+      "The most realistic version of lifelong learning is probably not a series of grand reinventions but a steady habit: a few hours each week spent reading, practicing or experimenting with something slightly beyond one's current ability. Small, regular efforts add up over years in a way that occasional bursts of enthusiasm rarely do. In a world where the half-life of professional knowledge keeps shrinking, the ability to keep learning may be the most valuable qualification of all."
+    ],
+    "wordCount": 916,
+    "glossary": [
+      {
+        "phrase": "rendered obsolete",
+        "meaning": "Made no longer useful because something newer has replaced it.",
+        "vocabId": "v-g-241"
+      },
+      {
+        "phrase": "lifelong learning",
+        "meaning": "Continuing to learn new knowledge and skills throughout your whole life.",
+        "vocabId": "v-g-349"
+      },
+      {
+        "phrase": "keep up with",
+        "meaning": "To stay informed about and adapt to changes.",
+        "vocabId": "v-g-037"
+      },
+      {
+        "phrase": "a grain of truth",
+        "meaning": "A small part that is true in an idea that is mostly wrong."
+      },
+      {
+        "phrase": "fall by the wayside",
+        "meaning": "To be stopped or forgotten before it is finished.",
+        "vocabId": "v-g-193"
+      },
+      {
+        "phrase": "hands-on experience",
+        "meaning": "Knowledge gained by actually doing something, not only reading about it.",
+        "vocabId": "v-g-353"
+      },
+      {
+        "phrase": "rest on their laurels",
+        "meaning": "To stop trying because you are happy with what you have already achieved.",
+        "vocabId": "v-g-160"
+      },
+      {
+        "phrase": "a steep learning curve",
+        "meaning": "A situation where you must learn a lot of difficult things quickly.",
+        "vocabId": "v-g-159"
+      },
+      {
+        "phrase": "foster a love of learning",
+        "meaning": "To help someone enjoy learning and want to keep doing it.",
+        "vocabId": "v-g-359"
+      },
+      {
+        "phrase": "half-life",
+        "meaning": "Here, the time it takes for knowledge to lose half of its usefulness."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer describe the web developer in paragraph 2?",
+        "options": [
+          "To show how quickly the skills needed in a profession can change",
+          "To argue that web development is a poor career choice",
+          "To prove that older developers cannot learn new tools",
+          "To explain how developers find new clients"
+        ],
+        "answer": "To show how quickly the skills needed in a profession can change",
+        "explanation": "The example shows that the tools of the job changed several times, so continued learning became necessary."
+      },
+      {
+        "q": "What is the writer's view of the belief that adults are worse at learning than children?",
+        "options": [
+          "It contains a little truth, but adults also have important advantages.",
+          "It is completely correct and explains why adults stop learning.",
+          "It has no basis at all in how people learn.",
+          "It applies only to learning languages."
+        ],
+        "answer": "It contains a little truth, but adults also have important advantages.",
+        "explanation": "The writer admits a grain of truth but says the broader picture is far more encouraging."
+      },
+      {
+        "q": "According to paragraph 5, how might lifelong learning increase inequality?",
+        "options": [
+          "Training is often given to people who are already highly skilled.",
+          "Courses are usually too expensive for employers to offer.",
+          "Workers in routine jobs refuse to take part in training.",
+          "Governments only fund training for young people."
+        ],
+        "answer": "Training is often given to people who are already highly skilled.",
+        "explanation": "The text says those with the most education are most likely to be offered further courses."
+      },
+      {
+        "q": "What does the writer suggest about online courses?",
+        "options": [
+          "Easy access is not enough if learners lack deadlines, community or a clear purpose.",
+          "They are of lower quality than courses taught in classrooms.",
+          "Most people who start them complete them successfully.",
+          "They have solved the problem of adult education."
+        ],
+        "answer": "Easy access is not enough if learners lack deadlines, community or a clear purpose.",
+        "explanation": "The writer says access is only part of the problem and many people drift away without structure."
+      },
+      {
+        "q": "Which statement best summarizes the writer's conclusion?",
+        "options": [
+          "Small, regular learning habits are more realistic and effective than occasional big changes.",
+          "Adults should return to full-time university study every ten years.",
+          "Lifelong learning matters only because it helps people earn more.",
+          "Employers alone should decide what their staff need to learn."
+        ],
+        "answer": "Small, regular learning habits are more realistic and effective than occasional big changes.",
+        "explanation": "The final paragraph describes lifelong learning as a steady habit rather than grand reinventions."
+      }
+    ],
+    "discussion": [
+      "What is the most important skill you have learned since you started working, and how did you learn it?",
+      "What stops you from learning as much as you would like to? What could you change to make regular learning easier?",
+      "Should employers pay for their staff's training, even if those employees might later leave for another company? Why or why not?"
+    ],
+    "usefulPhrases": [
+      "has been under strain for some time",
+      "There is a grain of truth here",
+      "But the broader picture is far more encouraging.",
+      "can end up widening the very gaps it is supposed to close",
+      "Access, it turns out, is only part of the problem."
+    ]
+  },
+  {
+    "id": "r3-24",
+    "stage": 3,
+    "topic": "science-health-environment-education",
+    "title": "Living with less water",
+    "dek": "As droughts grow longer and demand keeps rising, many regions are learning that water scarcity is as much a problem of management, habits and price as a problem of nature.",
+    "body": [
+      "For people who have always lived with reliable plumbing, water is the resource most taken for granted. You turn a tap and it flows, clean and cheap, as often as you like. The idea that it might one day stop seems almost absurd. Yet in a growing number of places, from farming regions to major cities, that assumption is being tested. Rivers run lower in late summer, reservoirs take longer to refill, and underground water supplies are being pumped faster than nature can replace them.",
+      "A vivid example came in 2018, when the South African city of Cape Town, after several years of severe drought, warned residents that it might have to shut off most household taps. The date on which this would happen became known as Day Zero. In the end, the city avoided it, largely because residents and businesses cut their water use dramatically under strict limits. The episode was frightening, but it also demonstrated something important: when people understand that a crisis is real, they can change their habits far more quickly than anyone expected.",
+      "It is tempting to think of water scarcity as a simple matter of rainfall, something determined by geography and climate and therefore beyond human control. Climate certainly matters, and changing rainfall patterns are making some regions drier and less predictable. But the way water is managed often matters at least as much. Many places that suffer shortages are not short of water in any absolute sense; they are using it inefficiently, losing it through leaking pipes, or allocating it in ways that made sense decades ago but no longer do.",
+      "The single biggest user, by a wide margin, is agriculture. Around the world, farming accounts for the lion's share of the fresh water people withdraw from rivers, lakes and underground sources. This means that household efforts to take shorter showers, while worthwhile, can only go so far. Real change depends on how food is grown. Traditional flood irrigation, in which fields are simply covered with water, loses a great deal to evaporation and runoff. Drip irrigation, which delivers small amounts of water directly to the roots of each plant, can grow the same crops with considerably less. The technology is well understood; the obstacles are cost, habit and, in many places, rules that give farmers little reason to save.",
+      "Groundwater presents a particular danger because its decline is largely invisible. Aquifers are layers of rock and soil that hold water underground. Some take centuries or even longer to refill, but modern pumps can drain them within decades. In some farming regions, wells must be drilled deeper and deeper each year as the water table falls. When an aquifer is overused, the ground above it can even sink as the emptied layers compact, causing irreversible damage to the aquifer's ability to store water in the future. Because each farmer pumping from the same source has an incentive to take as much as possible before others do, managing shared groundwater is a tall order without clear rules and reliable monitoring.",
+      "Price is another uncomfortable part of the story. In many places, water is sold to households and farms for far less than it costs to collect, treat and deliver, let alone to protect the environment it comes from. Cheap water feels generous, but it can be a false economy. When something costs almost nothing, people have little reason to use it carefully, and utilities lack the money to repair aging pipes. Some cities have introduced tiered pricing, in which a basic amount for drinking, cooking and washing is cheap, while heavy use for things like large lawns and swimming pools costs much more. Approaches like this try to encourage conservation without making essential water unaffordable for poorer households.",
+      "Technology offers new sources, though none is free of drawbacks. Desalination, which removes salt from seawater, now supplies drinking water to many coastal cities, especially in dry regions. But it requires large amounts of energy and produces a concentrated salty waste that must be disposed of carefully. Recycling wastewater is often cheaper. Treated to a high standard, used water can be made safe enough to drink, and places such as Singapore and Windhoek, the capital of Namibia, have relied on recycled water for many years. The main barrier is often psychological rather than technical. Many people feel a strong reluctance to drink water that was once sewage, however thoroughly it has been cleaned.",
+      "Seen as a whole, the response to water scarcity resembles a ladder. The first steps are the cheapest and least controversial: fixing leaks, using water more efficiently and pricing it more sensibly. The middle steps involve harder choices about how water is shared between farms, cities, industry and nature. Expensive new sources such as desalination are, in most cases, best treated as a last resort rather than a first response, because they allow wasteful habits to continue at a high price.",
+      "Living with less water does not have to mean living worse. It means designing gardens that suit the local climate, building homes and factories that reuse what they can, and growing food in ways that respect the limits of the land. Above all, it means abandoning the comfortable belief that water will always be there simply because it always has been. The regions that adapt best will be those that start treating every drop as something valuable before a crisis forces them to."
+    ],
+    "wordCount": 901,
+    "glossary": [
+      {
+        "phrase": "taken for granted",
+        "meaning": "Expected to always be there, without being valued properly.",
+        "vocabId": "v-g-143"
+      },
+      {
+        "phrase": "in any absolute sense",
+        "meaning": "In total amount, without comparing it with how it is used."
+      },
+      {
+        "phrase": "the lion's share of",
+        "meaning": "The largest part of something.",
+        "vocabId": "v-a-046"
+      },
+      {
+        "phrase": "go so far",
+        "meaning": "To help only up to a certain limit, not completely."
+      },
+      {
+        "phrase": "irreversible damage",
+        "meaning": "Harm that cannot be undone or repaired.",
+        "vocabId": "v-g-277"
+      },
+      {
+        "phrase": "a tall order",
+        "meaning": "Something that is very difficult to achieve.",
+        "vocabId": "v-g-200"
+      },
+      {
+        "phrase": "a false economy",
+        "meaning": "Something that seems to save money but costs more in the end.",
+        "vocabId": "v-g-433"
+      },
+      {
+        "phrase": "a last resort",
+        "meaning": "The thing you do only when every other option has failed.",
+        "vocabId": "v-g-120"
+      },
+      {
+        "phrase": "free of drawbacks",
+        "meaning": "Having no disadvantages at all."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What lesson does the writer draw from the Cape Town example?",
+        "options": [
+          "People can change their water habits quickly when they see a crisis is real.",
+          "Large cities cannot survive long periods of drought.",
+          "Strict water limits never work in practice.",
+          "Droughts in South Africa are caused mainly by poor pipes."
+        ],
+        "answer": "People can change their water habits quickly when they see a crisis is real.",
+        "explanation": "The writer says the city avoided Day Zero because people cut their use dramatically once they understood the danger."
+      },
+      {
+        "q": "What is the writer's main argument in paragraph 3?",
+        "options": [
+          "Water shortages are often caused as much by management as by climate.",
+          "Climate has no real effect on water supplies.",
+          "Most regions have far more water than they need.",
+          "Only rainfall determines whether a place has enough water."
+        ],
+        "answer": "Water shortages are often caused as much by management as by climate.",
+        "explanation": "The writer says climate matters but the way water is managed often matters at least as much."
+      },
+      {
+        "q": "Why does the writer say that household efforts \"can only go so far\"?",
+        "options": [
+          "Agriculture uses far more fresh water than households do.",
+          "Most households already use very little water.",
+          "Short showers do not actually save any water.",
+          "Governments do not measure how much water homes use."
+        ],
+        "answer": "Agriculture uses far more fresh water than households do.",
+        "explanation": "The phrase follows the point that farming takes the lion's share of fresh water."
+      },
+      {
+        "q": "According to the writer, why is very cheap water a problem?",
+        "options": [
+          "It gives people little reason to save water and leaves utilities short of money for repairs.",
+          "It makes water unaffordable for poorer households.",
+          "It encourages cities to build too many desalination plants.",
+          "It causes farmers to switch to drip irrigation."
+        ],
+        "answer": "It gives people little reason to save water and leaves utilities short of money for repairs.",
+        "explanation": "Paragraph 6 explains both effects of pricing water far below its real cost."
+      },
+      {
+        "q": "Why does the writer think desalination should usually be a last resort?",
+        "options": [
+          "It is expensive and can allow wasteful habits to continue.",
+          "It produces water that is not safe to drink.",
+          "It works only in cities far from the sea.",
+          "People refuse to drink desalinated water."
+        ],
+        "answer": "It is expensive and can allow wasteful habits to continue.",
+        "explanation": "The writer says expensive new sources let wasteful habits continue at a high price."
+      }
+    ],
+    "discussion": [
+      "Is water ever scarce where you live? How do people and the government respond when it is?",
+      "Would you be willing to drink recycled wastewater if experts said it was completely safe? Why might many people feel uncomfortable about it?",
+      "Should water cost more so that people use it more carefully, even if this is unpopular? How could poorer households be protected?"
+    ],
+    "usefulPhrases": [
+      "that assumption is being tested",
+      "It is tempting to think of",
+      "by a wide margin",
+      "is another uncomfortable part of the story",
+      "The main barrier is often psychological rather than technical."
+    ]
+  }
+]

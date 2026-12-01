@@ -130,3 +130,35 @@ describe("word catalog", () => {
     ]);
   });
 });
+
+describe("learner-dictionary lists and levels", async () => {
+  const { buildWordCatalog, filterWordCatalog, listProgress, wordOfTheDay, wordCatalogFacets } = await import("./word-catalog");
+  const { VOCAB, PHRASES } = await import("@/content");
+  const all = buildWordCatalog(VOCAB, PHRASES);
+
+  it("every entry has a type, and vocabulary has a CEFR level", () => {
+    expect(all.every((e) => e.type)).toBe(true);
+    expect(all.filter((e) => e.kind === "vocab").every((e) => e.cefr)).toBe(true);
+    expect(all.filter((e) => e.kind === "client_phrase").every((e) => e.type === "client-phrase" && e.cefr === null)).toBe(true);
+  });
+  it("filters by list and level", () => {
+    const idioms = filterWordCatalog(all, { type: "idiom" });
+    expect(idioms.length).toBeGreaterThan(0);
+    expect(idioms.every((e) => e.type === "idiom")).toBe(true);
+    expect(filterWordCatalog(all, { cefr: "C2" }).every((e) => e.cefr === "C2")).toBe(true);
+    const f = wordCatalogFacets(all);
+    expect(f.types.reduce((n, x) => n + x.count, 0)).toBe(all.length);
+  });
+  it("word of the day is stable for a date and changes across dates", () => {
+    const a = wordOfTheDay(all, "2026-12-01", "C1");
+    expect(wordOfTheDay(all, "2026-12-01", "C1")?.id).toBe(a?.id);
+    const days = new Set(Array.from({ length: 10 }, (_, i) => wordOfTheDay(all, `2026-12-${String(i + 1).padStart(2, "0")}`, "C1")?.id));
+    expect(days.size).toBeGreaterThan(5);
+  });
+  it("list progress counts learned items per list", () => {
+    const first = all.find((e) => e.type === "client-phrase")!;
+    const p = listProgress(all, new Set([first.id]));
+    expect(p.get("client-phrase")!.learned).toBe(1);
+    expect([...p.values()].reduce((n, x) => n + x.total, 0)).toBe(all.length);
+  });
+});

@@ -9,12 +9,17 @@ import type {
   ClientPhrase,
   ClientScenario,
   GrammarUnit,
+  ListeningItem,
+  ModelAnswer,
+  ReadingArticle,
+  SentencePattern,
   SpeakingPrompt,
   Source,
   Tip,
   VocabItem,
   WritingPrompt,
 } from "./schemas";
+import { vocabKind } from "./schemas";
 
 const flat = <T,>(parts: ReadonlyArray<ReadonlyArray<unknown>>) => parts.flat() as T[];
 
@@ -28,6 +33,14 @@ export const VOCAB = flat<VocabItem>(RAW_PACKS.vocab);
 export const GRAMMAR = flat<GrammarUnit>(RAW_PACKS.grammar).sort((a, b) => a.order - b.order);
 export const ACCENT = flat<AccentUnit>(RAW_PACKS.accent).sort((a, b) => a.order - b.order);
 export const PHRASES = flat<ClientPhrase>(RAW_PACKS.phrases);
+const byId = <T extends { id: string }>(a: T, b: T) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+export const READING = flat<ReadingArticle>(RAW_PACKS.reading).sort(byId);
+export const LISTENING = flat<ListeningItem>(RAW_PACKS.listening).sort(byId);
+export const SENTENCES = flat<SentencePattern>(RAW_PACKS.sentences).map((p) => ({
+  ...p,
+  drill: { ...p.drill, gap: { ...p.drill.gap, accept: p.drill.gap.accept ?? [] }, transform: { ...p.drill.transform, accept: p.drill.transform.accept ?? [] } },
+}));
+export const MODELS = flat<ModelAnswer>(RAW_PACKS.models);
 export const SCENARIOS = flat<ClientScenario>(RAW_PACKS.scenarios);
 export const SOURCES = flat<Source>(RAW_PACKS.sources);
 export const TIPS = flat<Tip>(RAW_PACKS.tips);
@@ -50,33 +63,65 @@ export const getClientPhrase = (id: string) => phraseById.get(id) ?? null;
 export const getGrammarUnit = (id: string) => grammarById.get(id) ?? null;
 export const getAccentUnit = (id: string) => accentById.get(id) ?? null;
 export const getScenario = (id: string) => scenarioById.get(id) ?? null;
+const readingById = index(READING);
+const listeningById = index(LISTENING);
+const modelById = index(MODELS);
+export const getReading = (id: string) => readingById.get(id) ?? null;
+export const getListening = (id: string) => listeningById.get(id) ?? null;
+export const getModel = (id: string) => modelById.get(id) ?? null;
+export const modelFor = (writingType: string, stage: number) => MODELS.find((m) => m.writingType === writingType && m.stage === stage) ?? null;
 
 export const PLAN_CONTENT = {
   writing: WRITING,
   speaking: SPEAKING,
   scenarios: SCENARIOS,
+  reading: READING,
+  listening: LISTENING,
   baselineWriting: BASELINE_WRITING,
   baselineSpeaking: BASELINE_SPEAKING,
 };
 
-/** Seed vocabulary in teaching order: stage first, then a fixed interleave of categories. */
+/**
+ * Seed vocabulary in teaching order: the learner's stage first, then later stages, then earlier ones.
+ * Within a stage, a fixed round-robin mixes kinds so every session has core words, collocations,
+ * academic and client language, phrasal verbs and idioms.
+ */
 export function vocabTeachingOrder(stage: number): VocabItem[] {
-  const byStage = (s: number) => {
-    const g = VOCAB.filter((v) => v.stage === s && v.category === "general");
-    const a = VOCAB.filter((v) => v.stage === s && v.category === "academic");
-    const c = VOCAB.filter((v) => v.stage === s && v.category === "client");
-    // Interleave 2 general : 1 academic : 1 client so every session mixes all three.
+  const bucketOf = (v: VocabItem) => {
+    const k = vocabKind(v);
+    if (k === "phrasal-verb" || k === "idiom") return k;
+    if (v.category === "client") return "client";
+    if (v.category === "academic") return "academic";
+    return k === "word" ? "word" : "collocation";
+  };
+  // Two core words and two collocations per round, one of each other kind.
+  const ROUND = ["word", "collocation", "academic", "word", "client", "phrasal-verb", "collocation", "idiom"] as const;
+  const byStage = (st: number) => {
+    const buckets = new Map<string, VocabItem[]>();
+    for (const v of VOCAB.filter((x) => x.stage === st).sort((a, b) => (a.id < b.id ? -1 : 1))) {
+      const b = bucketOf(v);
+      buckets.set(b, [...(buckets.get(b) ?? []), v]);
+    }
     const out: VocabItem[] = [];
-    let gi = 0, ai = 0, ci = 0;
-    while (gi < g.length || ai < a.length || ci < c.length) {
-      if (gi < g.length) out.push(g[gi++]);
-      if (gi < g.length) out.push(g[gi++]);
-      if (ai < a.length) out.push(a[ai++]);
-      if (ci < c.length) out.push(c[ci++]);
+    let left = [...buckets.values()].reduce((n, l) => n + l.length, 0);
+    while (left > 0) {
+      for (const b of ROUND) {
+        const l = buckets.get(b);
+        if (l?.length) {
+          out.push(l.shift()!);
+          left--;
+        }
+      }
+      // Kinds not in the round (none today) are appended at the end of each pass.
+      for (const [b, l] of buckets) {
+        if (!(ROUND as readonly string[]).includes(b) && l.length) {
+          out.push(l.shift()!);
+          left--;
+        }
+      }
     }
     return out;
   };
-  // Current stage first, then the next stages, then earlier stages.
   const order = [stage, ...[1, 2, 3, 4].filter((s) => s > stage), ...[1, 2, 3, 4].filter((s) => s < stage)];
   return order.flatMap(byStage);
 }

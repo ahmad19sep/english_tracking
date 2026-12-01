@@ -1,0 +1,764 @@
+[
+  {
+    "id": "r1-19",
+    "stage": 1,
+    "topic": "science-health-environment-education",
+    "title": "Why Sleep Is Part of Studying",
+    "dek": "Staying up late to cram feels productive, but the hours you spend asleep may be doing more for your memory than the hours you spend at your desk.",
+    "body": [
+      "Most of us have pulled an all-nighter at some point. The logic seems sound: if there is too much to learn and too little time, the obvious solution is to cut into sleep. Students do it before exams, and professionals do it before big presentations. Yet a growing body of research on memory suggests that this trade-off is often a bad deal.",
+      "To understand why, it helps to think of learning as happening in two stages. The first takes place while you are awake: you read, listen, practice and take in new information. The second happens largely while you sleep, when the brain sorts through what it collected during the day, strengthens the parts that seem important and lets go of much of the rest. Scientists call this process consolidation, and it is one reason a skill that felt clumsy in the evening can feel noticeably smoother the next morning.",
+      "Different kinds of sleep appear to play different roles. Deep sleep, which tends to come earlier in the night, seems to help with facts and events, such as new vocabulary or the details of a meeting. The lighter, dream-rich stage known as REM sleep, which grows longer toward morning, is often linked to creativity and to making connections between ideas. Cut your night short by two hours, and you lose a disproportionate share of that later stage.",
+      "Sleep also matters before learning, not just after it. A tired brain finds it harder to focus and to hold on to new information in the first place. Anyone who has reread the same paragraph four times late at night knows the feeling. In practical terms, the student who sleeps well arrives at the desk with more capacity to absorb material, and then sleeps again to lock it in.",
+      "None of this means that sleep is a magic shortcut. You still have to do the work. But it does change how we might plan that work. Imagine a professional preparing for an English exam over three months. If she studies for an hour every evening and sleeps seven or eight hours a night, each session gets its own overnight processing period. If she instead crams twenty hours into the final weekend, she gives her brain only a night or two to make sense of everything. The total study time might look similar on paper, but the results are unlikely to be.",
+      "A few simple habits help you make the most of this. Reviewing difficult material in the evening, rather than first thing in the morning, means it is fresh in your mind when you go to bed. Spreading practice over several days, instead of packing it into one, gives you more nights of consolidation. Keeping a regular bedtime helps too, since the body tends to sleep better when it knows what to expect. Even a short nap after a demanding study session may help, though a long one late in the afternoon can make it harder to fall asleep at night.",
+      "Perhaps the hardest part is cultural rather than scientific. In many workplaces, and in plenty of universities, going without sleep is quietly admired as a sign of dedication. People boast about getting by on five hours a night. The research points in the opposite direction. If you are serious about learning, protecting your sleep is not a sign of laziness. It is part of the job."
+    ],
+    "wordCount": 564,
+    "glossary": [
+      {
+        "phrase": "pulled an all-nighter",
+        "meaning": "Stayed awake for the whole night, usually to study or work."
+      },
+      {
+        "phrase": "a growing body of research",
+        "meaning": "More and more studies that point to the same idea.",
+        "vocabId": "v-a-150"
+      },
+      {
+        "phrase": "trade-off",
+        "meaning": "A situation where you lose one thing in order to gain another."
+      },
+      {
+        "phrase": "a disproportionate share",
+        "meaning": "A part that is bigger than you would normally expect."
+      },
+      {
+        "phrase": "in the first place",
+        "meaning": "At the very beginning; before anything else happens."
+      },
+      {
+        "phrase": "lock it in",
+        "meaning": "Make something fixed and secure so it is not lost."
+      },
+      {
+        "phrase": "on paper",
+        "meaning": "In theory, or when you only look at the numbers, not at what really happens."
+      },
+      {
+        "phrase": "make the most of",
+        "meaning": "Use something in the best possible way to get the greatest benefit.",
+        "vocabId": "v-g-142"
+      },
+      {
+        "phrase": "getting by on",
+        "meaning": "Managing to live or work with only a small amount of something."
+      },
+      {
+        "phrase": "points in the opposite direction",
+        "meaning": "Suggests the reverse of what people believe."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the article, why is cramming twenty hours into the last weekend a weaker plan than studying an hour every evening?",
+        "options": [
+          "It leaves the brain only a night or two to consolidate what was studied.",
+          "It always adds up to fewer total hours of study.",
+          "Weekend study sessions are not long enough to cover new material.",
+          "Deep sleep does not happen after long study sessions."
+        ],
+        "answer": "It leaves the brain only a night or two to consolidate what was studied.",
+        "explanation": "The writer says the total time may look similar, but each evening session gets its own night of sleep to process it."
+      },
+      {
+        "q": "Why does cutting a night short by two hours cost more than you might expect?",
+        "options": [
+          "REM sleep, which is linked to making connections between ideas, is longer toward morning.",
+          "Deep sleep only begins after the first six hours of the night.",
+          "The brain cannot store any new facts after a short night.",
+          "Short nights make it impossible to take a nap the next day."
+        ],
+        "answer": "REM sleep, which is linked to making connections between ideas, is longer toward morning.",
+        "explanation": "The article explains that REM sleep grows longer toward morning, so a short night removes a large part of it."
+      },
+      {
+        "q": "In paragraph 5, what does the phrase \"look similar on paper\" suggest?",
+        "options": [
+          "The two plans seem equal if you only compare the hours, but they do not work equally well.",
+          "The student should write her study plan down before she begins.",
+          "Studying from printed books is as useful as studying on a screen.",
+          "Both plans produce the same exam results in the end."
+        ],
+        "answer": "The two plans seem equal if you only compare the hours, but they do not work equally well.",
+        "explanation": "\"On paper\" means in theory, and the writer adds that the results are unlikely to be the same."
+      },
+      {
+        "q": "What is the writer's attitude toward people who boast about sleeping only five hours a night?",
+        "options": [
+          "Critical, because the research suggests their habit harms learning.",
+          "Admiring, because they show real dedication to their work.",
+          "Neutral, because sleep needs are different for every person.",
+          "Amused, because the writer thinks they are not telling the truth."
+        ],
+        "answer": "Critical, because the research suggests their habit harms learning.",
+        "explanation": "The writer says the research points in the opposite direction and that protecting sleep is part of the job."
+      },
+      {
+        "q": "Which piece of advice does the article give?",
+        "options": [
+          "Review difficult material in the evening, before going to bed.",
+          "Study the hardest topics first thing in the morning.",
+          "Take a long nap late in the afternoon after studying.",
+          "Change your bedtime often so the body stays alert."
+        ],
+        "answer": "Review difficult material in the evening, before going to bed.",
+        "explanation": "The article says evening review keeps material fresh when you go to sleep, while the other options go against its advice."
+      }
+    ],
+    "discussion": [
+      "Have you ever stayed up very late to prepare for an exam or a deadline? How well did it work, and would you do it again?",
+      "Why do you think some workplaces admire people who work long hours and sleep very little? Is that changing?",
+      "How could you plan your own English practice so that sleep helps you remember more?"
+    ],
+    "usefulPhrases": [
+      "a growing body of research on memory suggests that",
+      "this trade-off is often a bad deal",
+      "None of this means that",
+      "might look similar on paper, but the results are unlikely to be",
+      "points in the opposite direction"
+    ]
+  },
+  {
+    "id": "r1-20",
+    "stage": 1,
+    "topic": "science-health-environment-education",
+    "title": "Walking Meetings: Thinking on Your Feet",
+    "dek": "Taking a conversation outdoors and on foot can loosen up a stiff discussion, but it is not the right format for every meeting.",
+    "body": [
+      "Picture a typical meeting: a windowless room, a long table, a screen at one end and half a dozen people checking their phones under the table. Now picture two colleagues walking side by side through a park, talking through a problem as they go. The second scene is what people mean by a walking meeting, and the idea has quietly won fans in offices and remote teams alike.",
+      "The most obvious appeal is physical. Many office workers spend most of the day sitting, and doctors widely agree that long, unbroken periods of sitting are not good for us. A thirty-minute walk built into the working day costs nothing and requires no gym membership. For people whose calendars are packed from morning to evening, combining exercise with a conversation that has to happen anyway is an easy win.",
+      "Supporters argue, however, that the real benefits are mental and social. Walking side by side changes the dynamic of a conversation. You are not staring at each other across a desk, so difficult topics can feel less confrontational. Differences in status seem to shrink a little when a manager and a junior employee are both stepping around the same puddles. Many people also find that their thinking feels looser and more creative when they are moving, which makes walks well suited to brainstorming or to a problem that has no obvious answer.",
+      "Consider a freelance web designer who has a weekly call with a long-term client. For months, the calls happened on video, with both of them staring at shared screens. When they switched to phone calls taken on a walk, the designer noticed that the client talked more openly about the business, its worries and its plans. The conversation drifted less into small technical details and more toward the bigger picture, and the work that followed was better as a result.",
+      "Still, walking meetings have clear limits. They are a poor fit for anything that requires looking at documents, designs or numbers together. It is hard to review a budget or comment on a page layout while crossing a busy street. Notes are another problem: unless someone writes a quick summary right afterward, decisions made on a walk can be forgotten by the time everyone is back at their desks. Group size matters too. Two or three people can walk and talk comfortably, but with six, the meeting turns into a long line in which half the team cannot hear.",
+      "There are also questions of fairness. Not everyone can walk long distances, and not everyone is comfortable in every kind of weather. A team that makes walking meetings the default may leave some members out without meaning to. The sensible approach is to offer them as an option rather than impose them on everyone.",
+      "If you want to try one, a few practical steps help. Agree on a clear purpose before you set off, so the walk does not turn into a pleasant but aimless chat. Choose a quiet, familiar route that does not demand much attention. Keep the group to two or three people, and save five minutes at the end to sum up what you agreed and who will do what. Done well, a walking meeting can be the most productive half hour of the week, and the only meeting people actually look forward to."
+    ],
+    "wordCount": 555,
+    "glossary": [
+      {
+        "phrase": "side by side",
+        "meaning": "Next to each other, facing the same direction."
+      },
+      {
+        "phrase": "won fans",
+        "meaning": "Gained supporters; became popular with people."
+      },
+      {
+        "phrase": "an easy win",
+        "meaning": "A simple action that brings a clear benefit with little effort."
+      },
+      {
+        "phrase": "changes the dynamic",
+        "meaning": "Changes the way people behave and relate to each other in a situation."
+      },
+      {
+        "phrase": "well suited to",
+        "meaning": "Right or useful for a particular purpose."
+      },
+      {
+        "phrase": "the bigger picture",
+        "meaning": "The general situation, rather than the small details."
+      },
+      {
+        "phrase": "a poor fit for",
+        "meaning": "Not suitable for a particular purpose."
+      },
+      {
+        "phrase": "without meaning to",
+        "meaning": "By accident; not on purpose."
+      },
+      {
+        "phrase": "sum up",
+        "meaning": "Give a short statement of the main points."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the article, why might difficult topics feel easier to discuss on a walk?",
+        "options": [
+          "People are not facing each other directly, so the talk feels less confrontational.",
+          "Walking makes people too tired to argue for long.",
+          "Fresh air makes people agree with their manager more quickly.",
+          "Walks are shorter than meetings, so there is less time for conflict."
+        ],
+        "answer": "People are not facing each other directly, so the talk feels less confrontational.",
+        "explanation": "The writer says that because you are not staring at each other across a desk, difficult topics feel less confrontational."
+      },
+      {
+        "q": "What does the story of the freelance web designer mainly show?",
+        "options": [
+          "Walking calls led the client to talk more openly about the bigger picture.",
+          "Video calls are always better for reviewing designs.",
+          "Clients prefer to meet designers in person rather than by phone.",
+          "The designer lost track of important technical details."
+        ],
+        "answer": "Walking calls led the client to talk more openly about the bigger picture.",
+        "explanation": "The example describes the client talking more openly about the business, which improved the work."
+      },
+      {
+        "q": "Which kind of meeting does the writer say is a poor fit for walking?",
+        "options": [
+          "A review of a budget or a page layout.",
+          "A brainstorming session between two colleagues.",
+          "A weekly catch-up call with a long-term client.",
+          "A conversation about a problem with no obvious answer."
+        ],
+        "answer": "A review of a budget or a page layout.",
+        "explanation": "The article says walks do not suit tasks that require looking at documents, designs or numbers together."
+      },
+      {
+        "q": "Why does the writer raise \"questions of fairness\"?",
+        "options": [
+          "Making walking meetings the default could exclude people who cannot walk far or dislike some weather.",
+          "Managers usually walk faster than junior employees.",
+          "Remote workers cannot take part in any walking meeting.",
+          "Walking meetings give an unfair advantage to people who talk the most."
+        ],
+        "answer": "Making walking meetings the default could exclude people who cannot walk far or dislike some weather.",
+        "explanation": "The writer warns that a default walking format may leave some team members out, so it should be an option."
+      },
+      {
+        "q": "What is the writer's overall view of walking meetings?",
+        "options": [
+          "They are useful for some conversations if they are planned well, but they have clear limits.",
+          "They should replace most traditional office meetings.",
+          "They are a passing trend with no real benefits.",
+          "They only work for managers and senior staff."
+        ],
+        "answer": "They are useful for some conversations if they are planned well, but they have clear limits.",
+        "explanation": "The article praises their benefits, lists their limits and ends with tips for doing them well."
+      }
+    ],
+    "discussion": [
+      "Have you ever had an important conversation while walking? Was it different from a conversation at a desk or on a video call?",
+      "Which of your regular calls or meetings could work as a walking meeting, and which could not? Why?",
+      "How do you make sure that decisions made in an informal conversation are not forgotten later?"
+    ],
+    "usefulPhrases": [
+      "has quietly won fans in",
+      "The most obvious appeal is",
+      "is an easy win",
+      "are a poor fit for anything that requires",
+      "save five minutes at the end to sum up what you agreed and who will do what"
+    ]
+  },
+  {
+    "id": "r1-21",
+    "stage": 1,
+    "topic": "science-health-environment-education",
+    "title": "Is It Ever Too Late to Learn a Language?",
+    "dek": "Children may have an edge when it comes to accent, but adults bring strengths of their own, and the real obstacles are usually habits rather than age.",
+    "body": [
+      "Ask a room full of adults why they never became fluent in a second language, and many will give the same answer: they started too late. It is a widely held belief that the window for learning languages closes in childhood, and that anyone who starts after their teens is fighting a losing battle. Like many popular ideas, this one contains a grain of truth wrapped in a good deal of exaggeration.",
+      "The grain of truth concerns pronunciation. Children who grow up surrounded by a language usually end up sounding like native speakers, while people who start as adults often keep some trace of their first language in their accent. Researchers still debate exactly why this happens and how sharp the age effect really is, but the general pattern is well established.",
+      "Accent, however, is only one part of a language, and arguably not the most important one. Plenty of adults with a noticeable accent speak and write with precision, range and confidence. They negotiate contracts, give presentations and write reports that native speakers admire. In professional life, being understood easily and expressing yourself clearly matter far more than whether a listener can guess where you grew up.",
+      "Adults also have real advantages that children lack. They can follow grammar explanations and apply rules on purpose. They already know how at least one language works, so they can notice patterns and compare the new language with their own. They can plan their learning, choose materials that match their goals, and stay motivated by a concrete reason, such as winning new clients or passing an exam. A child picks up a language by living in it for years; an adult who studies deliberately can often make faster progress in the early stages.",
+      "So why do so many adults stall? The usual reasons have little to do with the brain and a lot to do with circumstances. Adults are busy. They study in short, irregular bursts, then stop for weeks when work gets heavy. They spend years with textbooks but rarely use the language for anything that matters to them. And many are held back by embarrassment: after years of being competent professionals, they find it uncomfortable to sound clumsy, so they avoid speaking at all.",
+      "Each of these problems has a practical answer. Regular, modest practice beats occasional heroic effort, so twenty minutes a day will usually achieve more than a three-hour session once a month. Using the language for real tasks, such as writing emails, reading about your own field or joining calls, turns study into experience. And accepting a certain amount of discomfort is part of the process. Every mistake made out loud is useful information about what to fix next.",
+      "Imagine a developer in her thirties who uses English every day with clients but feels stuck at an upper-intermediate level. She does not need to start again from the beginning, and she certainly has not missed her chance. What she needs is a clear target, steady practice and feedback on the specific errors she keeps making. With those in place, moving from good to excellent is a realistic goal at almost any age.",
+      "The belief that it is too late can easily become a self-fulfilling prophecy. People who are convinced they cannot improve tend to stop trying, and their lack of progress then seems to prove them right. The evidence tells a more hopeful story. Age shapes how we learn, but it does not decide whether we can."
+    ],
+    "wordCount": 580,
+    "glossary": [
+      {
+        "phrase": "a widely held belief",
+        "meaning": "An idea that many people think is true."
+      },
+      {
+        "phrase": "fighting a losing battle",
+        "meaning": "Trying hard to do something that will probably fail."
+      },
+      {
+        "phrase": "a grain of truth",
+        "meaning": "A small amount of truth inside an idea that is mostly wrong or exaggerated."
+      },
+      {
+        "phrase": "well established",
+        "meaning": "Accepted as true by most experts because there is a lot of evidence for it."
+      },
+      {
+        "phrase": "picks up",
+        "meaning": "Learns something naturally, without formal study."
+      },
+      {
+        "phrase": "stall",
+        "meaning": "Stop making progress."
+      },
+      {
+        "phrase": "held back by",
+        "meaning": "Prevented from making progress because of something."
+      },
+      {
+        "phrase": "missed her chance",
+        "meaning": "Lost the opportunity to do something."
+      },
+      {
+        "phrase": "a self-fulfilling prophecy",
+        "meaning": "A belief that makes itself come true because people act as if it is true."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer accept as true about starting a language as an adult?",
+        "options": [
+          "Adult learners often keep some trace of their first language in their accent.",
+          "Adults can never reach a high level of precision in writing.",
+          "Adults learn more slowly than children at every stage.",
+          "Adults cannot understand grammar rules without a teacher."
+        ],
+        "answer": "Adult learners often keep some trace of their first language in their accent.",
+        "explanation": "The writer calls accent the grain of truth in the popular belief about age."
+      },
+      {
+        "q": "According to the article, why do many adults stop making progress?",
+        "options": [
+          "Busy lives, irregular study and fear of sounding clumsy get in the way.",
+          "The adult brain loses the ability to remember new words.",
+          "Textbooks for adults are usually too difficult.",
+          "Adults focus too much on their accent instead of grammar."
+        ],
+        "answer": "Busy lives, irregular study and fear of sounding clumsy get in the way.",
+        "explanation": "The writer says the reasons have little to do with the brain and a lot to do with circumstances and embarrassment."
+      },
+      {
+        "q": "In paragraph 4, what does \"on purpose\" mean in \"apply rules on purpose\"?",
+        "options": [
+          "Deliberately and consciously.",
+          "Only when a teacher asks them to.",
+          "Without understanding why.",
+          "Only for a specific exam."
+        ],
+        "answer": "Deliberately and consciously.",
+        "explanation": "The writer contrasts adults who apply rules deliberately with children who pick up a language by living in it."
+      },
+      {
+        "q": "What does the example of the developer in her thirties suggest?",
+        "options": [
+          "An adult at a good level can still reach an excellent level with clear goals and feedback.",
+          "Adults who use English at work no longer need to study it.",
+          "Developers find languages easier than other professionals.",
+          "Adults who feel stuck should start again from the beginning."
+        ],
+        "answer": "An adult at a good level can still reach an excellent level with clear goals and feedback.",
+        "explanation": "The writer says she has not missed her chance and that moving from good to excellent is realistic."
+      },
+      {
+        "q": "What is the writer's overall attitude toward adult language learners?",
+        "options": [
+          "Encouraging, because the main obstacles can be overcome with the right habits.",
+          "Doubtful, because age makes real fluency almost impossible.",
+          "Impatient, because adults make too many excuses.",
+          "Neutral, because the research gives no clear answer."
+        ],
+        "answer": "Encouraging, because the main obstacles can be overcome with the right habits.",
+        "explanation": "The article ends with a hopeful message that age shapes how we learn but does not decide whether we can."
+      }
+    ],
+    "discussion": [
+      "What has helped you most in learning English as an adult, and what has held you back?",
+      "Do you think having an accent matters in your work with international clients? Why or why not?",
+      "If a friend told you they were too old to learn a new language, what would you say to them?"
+    ],
+    "usefulPhrases": [
+      "It is a widely held belief that",
+      "contains a grain of truth wrapped in a good deal of exaggeration",
+      "have little to do with the brain and a lot to do with circumstances",
+      "Regular, modest practice beats occasional heroic effort",
+      "can easily become a self-fulfilling prophecy"
+    ]
+  },
+  {
+    "id": "r1-22",
+    "stage": 1,
+    "topic": "science-health-environment-education",
+    "title": "Cooking at Home or Ordering In?",
+    "dek": "Delivery apps have made takeout easier than ever, but the case for cooking your own meals goes well beyond saving money.",
+    "body": [
+      "It is seven o'clock on a weeknight. You have just closed your laptop after a long day of calls, and the fridge holds half an onion, a few eggs and a bag of tired spinach. On your phone, a few taps away, are dozens of restaurants ready to bring almost anything to your door within the hour. For many busy people, this is the moment when dinner is decided, and more and more often the restaurant wins.",
+      "It is easy to see why. Delivery saves time and mental energy at exactly the moment when both are in short supply. There is no shopping, no chopping and no cleaning up. For someone who lives alone, cooking a full meal can feel like a lot of effort for one plate. And takeout is genuinely enjoyable: it offers a variety that few home cooks can match.",
+      "The most obvious argument for cooking at home is cost. A restaurant meal has to cover rent, staff and packaging, and delivery fees and service charges are often added on top. The same dish made at home usually costs a fraction of the price, even with good ingredients. Ordering in once a week is a treat; ordering in every night can quietly add up to a large share of a monthly budget.",
+      "Health is the second argument, and it is a strong one. When you cook, you decide how much salt, sugar and oil goes into your food. Restaurant meals are designed above all to taste good, so they tend to be richer and larger than what most people would make for themselves. That is not a criticism of restaurants; it is simply their job. But eating that way every day makes it harder to keep track of what you are actually eating.",
+      "There is also a less obvious benefit. Cooking is one of the few everyday activities that uses your hands, produces a visible result within an hour and has nothing to do with a screen. For people who spend all day in meetings and inboxes, chopping vegetables can be surprisingly relaxing. Sharing a home-cooked meal also tends to bring people together in a way that eating out of plastic containers in front of the television rarely does.",
+      "None of this makes takeout the enemy. The real problem is not ordering in occasionally but ordering in by default, simply because there is no other plan. For most people, the answer is to make home cooking easier rather than to rely on willpower. Keeping a few basics in the pantry, such as rice, pasta, canned beans and frozen vegetables, means there is always a quick option. Cooking a large batch on Sunday provides several meals for busy evenings. And learning five or six reliable dishes that take less than thirty minutes removes much of the daily decision-making.",
+      "Think of it as a balance rather than a rule. A professional who cooks most evenings and orders from a favorite restaurant on Fridays is probably getting the best of both worlds: a lower bill, a healthier diet and a meal to look forward to at the end of the week."
+    ],
+    "wordCount": 521,
+    "glossary": [
+      {
+        "phrase": "a few taps away",
+        "meaning": "Very easy to get using a phone app."
+      },
+      {
+        "phrase": "in short supply",
+        "meaning": "There is not enough of something."
+      },
+      {
+        "phrase": "on top",
+        "meaning": "In addition to what has already been mentioned."
+      },
+      {
+        "phrase": "a fraction of the price",
+        "meaning": "A much smaller amount of money than something else costs."
+      },
+      {
+        "phrase": "add up to",
+        "meaning": "Together make a total of; slowly grow into a large amount."
+      },
+      {
+        "phrase": "keep track of",
+        "meaning": "Stay informed about something and know how much or what is happening.",
+        "vocabId": "v-g-075"
+      },
+      {
+        "phrase": "by default",
+        "meaning": "Automatically, because no other choice has been made."
+      },
+      {
+        "phrase": "rely on willpower",
+        "meaning": "Depend only on your own determination to do something difficult."
+      },
+      {
+        "phrase": "the best of both worlds",
+        "meaning": "The benefits of two different things at the same time."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why, according to the article, do so many people choose takeout on weeknights?",
+        "options": [
+          "They are tired, and delivery saves time and mental energy.",
+          "Takeout is usually cheaper than cooking at home.",
+          "Restaurant meals are healthier than most home cooking.",
+          "Most people do not know how to cook any dishes."
+        ],
+        "answer": "They are tired, and delivery saves time and mental energy.",
+        "explanation": "The writer says delivery saves time and mental energy at the moment when both are in short supply."
+      },
+      {
+        "q": "Why does the writer say restaurant meals tend to be richer and larger?",
+        "options": [
+          "Restaurants design their food above all to taste good.",
+          "Restaurants are trying to harm their customers' health.",
+          "Delivery food has to stay warm for a long time.",
+          "Customers always ask for extra salt and oil."
+        ],
+        "answer": "Restaurants design their food above all to taste good.",
+        "explanation": "The article says this is simply the restaurants' job and is not a criticism."
+      },
+      {
+        "q": "According to the writer, what is the real problem with takeout?",
+        "options": [
+          "Ordering in out of habit because there is no other plan.",
+          "Ordering in even once a week.",
+          "Choosing restaurants that are far away.",
+          "Eating takeout with other people."
+        ],
+        "answer": "Ordering in out of habit because there is no other plan.",
+        "explanation": "The writer says the problem is ordering in by default, not ordering in occasionally."
+      },
+      {
+        "q": "What is the main idea of the writer's practical advice in paragraph 6?",
+        "options": [
+          "Make cooking easier with simple ingredients, batch cooking and a few quick dishes.",
+          "Use strong willpower to avoid delivery apps completely.",
+          "Delete delivery apps and shop for food every day.",
+          "Learn many new and difficult recipes each month."
+        ],
+        "answer": "Make cooking easier with simple ingredients, batch cooking and a few quick dishes.",
+        "explanation": "The writer recommends making home cooking easier rather than relying on willpower."
+      },
+      {
+        "q": "Which statement best describes the writer's conclusion?",
+        "options": [
+          "A balance of mostly home cooking with occasional takeout works best.",
+          "Takeout should be avoided completely for health reasons.",
+          "Cooking at home only makes sense for families, not for people who live alone.",
+          "The cost of takeout is not important compared with the time it saves."
+        ],
+        "answer": "A balance of mostly home cooking with occasional takeout works best.",
+        "explanation": "The final paragraph describes cooking most evenings and ordering on Fridays as the best of both worlds."
+      }
+    ],
+    "discussion": [
+      "How often do you cook at home, and what makes it easier or harder for you on a busy workday?",
+      "Do you agree that cooking can be a relaxing break from screen-based work? Why or why not?",
+      "What simple changes could help a busy professional eat better without spending much more time?"
+    ],
+    "usefulPhrases": [
+      "at exactly the moment when both are in short supply",
+      "costs a fraction of the price",
+      "can quietly add up to",
+      "The real problem is not ordering in occasionally but ordering in by default",
+      "getting the best of both worlds"
+    ]
+  },
+  {
+    "id": "r1-23",
+    "stage": 1,
+    "topic": "science-health-environment-education",
+    "title": "Recycling: What Happens After the Bin",
+    "dek": "Dropping something in the recycling bin is only the first step in a long and imperfect journey, and knowing how that journey works can make your efforts count.",
+    "body": [
+      "For most households, recycling ends the moment the bin is wheeled out to the curb. We rinse a jar, flatten a box, drop them in the right container and feel we have done our part. What happens next is largely invisible, and that invisibility has allowed a number of comfortable myths to take hold.",
+      "The first stop for most collected recycling is a sorting facility. Mixed materials arrive by the truckload and travel along a series of conveyor belts. Some of the sorting is done by machines: magnets pull out steel cans, screens separate flat cardboard from heavier items, and in many modern plants, optical sensors identify different types of plastic and push them into separate streams with jets of air. The rest is done by workers who pick out items the machines have missed, or items that should never have been there in the first place.",
+      "Those unwanted items are the biggest headache in the system. People in the industry call the problem contamination: anything that is the wrong material, too dirty, or simply not accepted in that area. A greasy pizza box, a plastic bag tangled around a machine, a half-full bottle of shampoo: each one slows the line down or spoils a batch of otherwise clean material. If a load is too contaminated, it may end up in a landfill instead.",
+      "Once sorted, the materials are pressed into large bales and sold to companies that turn them back into raw materials. This is where the differences between materials become clear. Aluminum and steel can be melted down and reused again and again with little loss of quality, which makes metal cans one of recycling's genuine success stories. Glass can also be recycled many times. Paper is more limited, because its fibers get shorter each time, so after several rounds they can no longer hold together.",
+      "Plastic is the most complicated case. There are many different kinds, and they cannot simply be mixed and melted together. Some, such as the clear plastic used in many drink bottles, are in steady demand. Others have few buyers, so they may be stored, burned or buried even after they have been carefully sorted. And even when plastic is recycled, it is often turned into a lower-grade product, such as fiber for clothing or carpets, rather than another bottle. This is sometimes called downcycling.",
+      "None of this means recycling is pointless. Recovering metal, paper and glass saves energy and raw materials, and it keeps a large amount of waste out of landfills. But it does mean that the bin is not a magic solution, and that good intentions can backfire. Wishcycling, the habit of tossing in anything that might possibly be recyclable in the hope that someone further down the line will sort out the mess, makes the whole system less efficient.",
+      "The practical lessons are fairly simple. Check what your local program actually accepts, because the rules vary from one city to the next, depending on the equipment and the buyers available. Empty containers and give them a quick rinse rather than scrubbing them. Keep plastic bags out of the main bin unless you are told otherwise. And remember the advice that comes before recycling in the familiar slogan: reduce and reuse. The best bottle to recycle is the one you never needed to buy."
+    ],
+    "wordCount": 554,
+    "glossary": [
+      {
+        "phrase": "done our part",
+        "meaning": "Done our share of the work for a shared goal."
+      },
+      {
+        "phrase": "take hold",
+        "meaning": "Become strong and widely accepted."
+      },
+      {
+        "phrase": "the biggest headache",
+        "meaning": "The most annoying and difficult problem."
+      },
+      {
+        "phrase": "end up in",
+        "meaning": "Finally arrive somewhere, often without planning it."
+      },
+      {
+        "phrase": "success stories",
+        "meaning": "Examples of something that has worked very well."
+      },
+      {
+        "phrase": "in steady demand",
+        "meaning": "Wanted by buyers regularly and reliably."
+      },
+      {
+        "phrase": "backfire",
+        "meaning": "Have the opposite effect to the one you wanted."
+      },
+      {
+        "phrase": "further down the line",
+        "meaning": "At a later stage in a process."
+      },
+      {
+        "phrase": "sort out",
+        "meaning": "Deal with a problem or a mess successfully.",
+        "vocabId": "v-c-063"
+      },
+      {
+        "phrase": "unless you are told otherwise",
+        "meaning": "If nobody gives you different instructions."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer mean by \"comfortable myths\" in paragraph 1?",
+        "options": [
+          "Reassuring but incorrect beliefs about what happens to recycling.",
+          "Stories that recycling companies tell to attract customers.",
+          "Old ideas about recycling that have now been proven true.",
+          "Jokes that people make about sorting their waste."
+        ],
+        "answer": "Reassuring but incorrect beliefs about what happens to recycling.",
+        "explanation": "The writer says the process is invisible, which lets pleasant but wrong ideas spread."
+      },
+      {
+        "q": "Why is contamination such a serious problem at sorting facilities?",
+        "options": [
+          "It slows the line or spoils clean material, and a whole load may go to a landfill.",
+          "It damages the trucks that collect recycling.",
+          "It makes metal cans impossible to melt down.",
+          "It forces workers to wash every item by hand."
+        ],
+        "answer": "It slows the line or spoils clean material, and a whole load may go to a landfill.",
+        "explanation": "The article explains that wrong or dirty items spoil batches and can send a load to a landfill."
+      },
+      {
+        "q": "Why does the writer call metal cans \"one of recycling's genuine success stories\"?",
+        "options": [
+          "Metal can be recycled many times with little loss of quality.",
+          "Metal is the easiest material for workers to pick out by hand.",
+          "Metal cans are never contaminated.",
+          "Metal is always turned into lower-grade products."
+        ],
+        "answer": "Metal can be recycled many times with little loss of quality.",
+        "explanation": "The writer says aluminum and steel can be reused again and again with little loss of quality."
+      },
+      {
+        "q": "What is \"wishcycling,\" according to the article?",
+        "options": [
+          "Putting items in the recycling bin in the hope they can be recycled, even when unsure.",
+          "Buying products only because their packaging can be recycled.",
+          "Recycling plastic into clothing and carpets.",
+          "Hoping that your city will start a recycling program."
+        ],
+        "answer": "Putting items in the recycling bin in the hope they can be recycled, even when unsure.",
+        "explanation": "The article defines it as tossing in anything that might be recyclable and hoping someone will sort out the mess."
+      },
+      {
+        "q": "What is the writer's overall position on recycling?",
+        "options": [
+          "It is worthwhile but imperfect, and it works best when people follow local rules and buy less.",
+          "It is pointless because most materials end up in landfills.",
+          "It solves the waste problem as long as people use the bin.",
+          "It should be left entirely to machines rather than households."
+        ],
+        "answer": "It is worthwhile but imperfect, and it works best when people follow local rules and buy less.",
+        "explanation": "The writer says recycling is not pointless but not a magic solution, and recommends reducing and reusing first."
+      }
+    ],
+    "discussion": [
+      "How does recycling work where you live, and how confident are you that you sort your waste correctly?",
+      "Who should be most responsible for reducing waste: individuals, companies that make packaging, or governments? Why?",
+      "Think of a time when good intentions backfired in your work or life. What happened?"
+    ],
+    "usefulPhrases": [
+      "What happens next is largely invisible",
+      "None of this means recycling is pointless",
+      "good intentions can backfire",
+      "the rules vary from one city to the next",
+      "The practical lessons are fairly simple"
+    ]
+  },
+  {
+    "id": "r1-24",
+    "stage": 1,
+    "topic": "science-health-environment-education",
+    "title": "How Trees Keep Cities Cool",
+    "dek": "As summers grow hotter, cities are rediscovering one of the oldest and simplest ways to beat the heat: planting more trees.",
+    "body": [
+      "On a hot afternoon, walk from a bare parking lot into a park lined with mature trees, and you will feel the difference immediately. The air seems softer, the ground no longer burns through your shoes, and the glare of the sun fades away. That difference is not just a matter of comfort. For cities facing longer and more intense heat waves, it is increasingly a matter of public health.",
+      "Cities tend to be warmer than the countryside around them, a pattern known as the urban heat island effect. Roads, roofs and concrete walls soak up heat from the sun during the day and release it slowly at night, so neighborhoods stay warm long after sunset. Cars, air conditioners and other machines add their own waste heat. And because so much of the ground has been paved over, there is less soil and fewer plants to help cool things down.",
+      "Trees fight this effect in two main ways. The first is shade. A large tree blocks sunlight before it reaches the pavement, the walls of buildings or the people walking underneath, and shaded surfaces stay far cooler than nearby surfaces in full sun. The second is less obvious. Trees draw water up from the ground and release it through their leaves as water vapor, a process that takes heat from the surrounding air, much as sweat cools the skin.",
+      "The benefits go beyond temperature. Trees that shade a building can reduce the need for air conditioning, which saves money and lowers demand for electricity during the hottest weeks of the year. Their roots and the soil around them help absorb rain during storms, easing the pressure on drainage systems. Streets with trees are more pleasant to walk along, and many people find green surroundings calming. In short, a tree is a piece of infrastructure that also happens to be beautiful.",
+      "Yet planting trees in cities is harder than it sounds. A young tree needs regular watering for its first few years, and many die early because no one is clearly responsible for looking after them. The space under city streets is crowded with pipes and cables, leaving little room for roots. Some species cannot cope with pollution, salt from winter roads or long dry spells. Choosing the right tree for the right place takes expertise, and patience is essential: a young tree planted today may take many years to provide meaningful shade.",
+      "There is also a question of fairness. In many cities, wealthier neighborhoods have more trees than poorer ones, often as a result of decades of uneven investment. That means the residents who can least afford air conditioning may also live on the hottest streets. Some city governments now try to direct new planting to those areas first.",
+      "For individuals, the lessons are modest but real. Supporting local tree-planting programs, caring for a street tree outside your home or choosing shade trees for a garden all make a difference over time. Cities cannot plant their way out of a warming climate on their own, but trees remain one of the cheapest ways to beat the heat and make summers far more bearable. Sometimes the most effective technology for a modern problem has been growing quietly by the side of the road all along."
+    ],
+    "wordCount": 544,
+    "glossary": [
+      {
+        "phrase": "beat the heat",
+        "meaning": "Find a way to stay cool in very hot weather."
+      },
+      {
+        "phrase": "a matter of public health",
+        "meaning": "Something that affects the health and safety of the whole population."
+      },
+      {
+        "phrase": "soak up",
+        "meaning": "Take in and hold something, like a sponge takes in water."
+      },
+      {
+        "phrase": "paved over",
+        "meaning": "Covered with a hard surface such as concrete or asphalt."
+      },
+      {
+        "phrase": "easing the pressure on",
+        "meaning": "Making a system less overloaded or stressed."
+      },
+      {
+        "phrase": "in short",
+        "meaning": "To sum up in a few words."
+      },
+      {
+        "phrase": "harder than it sounds",
+        "meaning": "More difficult than it seems at first."
+      },
+      {
+        "phrase": "cope with",
+        "meaning": "Deal successfully with a difficult situation or condition.",
+        "vocabId": "v-g-079"
+      },
+      {
+        "phrase": "plant their way out of",
+        "meaning": "Solve a problem just by planting trees."
+      },
+      {
+        "phrase": "all along",
+        "meaning": "The whole time, from the beginning."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the article, why do city neighborhoods stay warm long after sunset?",
+        "options": [
+          "Roads, roofs and walls store heat during the day and release it slowly at night.",
+          "Trees release warm water vapor into the air after dark.",
+          "The countryside sends warm air into cities in the evening.",
+          "Air conditioners are switched off at night."
+        ],
+        "answer": "Roads, roofs and walls store heat during the day and release it slowly at night.",
+        "explanation": "The article explains the urban heat island effect as heat absorbed by hard surfaces and released slowly."
+      },
+      {
+        "q": "How does the writer explain the second, less obvious way trees cool the air?",
+        "options": [
+          "By comparing the release of water vapor through leaves to sweat cooling the skin.",
+          "By describing how leaves reflect sunlight back into the sky.",
+          "By explaining that tree roots pull heat down into the ground.",
+          "By showing that trees block wind from warm areas."
+        ],
+        "answer": "By comparing the release of water vapor through leaves to sweat cooling the skin.",
+        "explanation": "The writer says trees release water vapor that takes heat from the air, much as sweat cools the skin."
+      },
+      {
+        "q": "What does the writer mean by calling a tree \"a piece of infrastructure that also happens to be beautiful\"?",
+        "options": [
+          "Trees do practical work for a city, like other public systems, and are attractive too.",
+          "Trees should be managed by engineers rather than gardeners.",
+          "Trees are mainly decoration and have little practical value.",
+          "Trees are cheaper to build than roads and drainage systems."
+        ],
+        "answer": "Trees do practical work for a city, like other public systems, and are attractive too.",
+        "explanation": "The paragraph lists practical benefits such as cooling and absorbing rain before this summary."
+      },
+      {
+        "q": "Why does the writer raise \"a question of fairness\"?",
+        "options": [
+          "Poorer neighborhoods often have fewer trees, so people with less money may face more heat.",
+          "Wealthy residents pay more taxes for tree planting than other residents.",
+          "Some species of trees grow faster than others.",
+          "Only people with gardens can plant shade trees."
+        ],
+        "answer": "Poorer neighborhoods often have fewer trees, so people with less money may face more heat.",
+        "explanation": "The writer says residents who can least afford air conditioning may live on the hottest streets."
+      },
+      {
+        "q": "Which statement best matches the writer's view in the final paragraph?",
+        "options": [
+          "Trees cannot solve climate change alone, but they can make city summers much easier to live with.",
+          "Planting enough trees will stop cities from getting warmer.",
+          "Individuals can do nothing useful about heat in their city.",
+          "Modern technology will soon make city trees unnecessary."
+        ],
+        "answer": "Trees cannot solve climate change alone, but they can make city summers much easier to live with.",
+        "explanation": "The writer says cities cannot plant their way out of a warming climate but can make summers more bearable."
+      }
+    ],
+    "discussion": [
+      "How hot does your city get in summer, and are there enough trees and green spaces where you live?",
+      "If your city had money for only one project to deal with extreme heat, what should it be? Why?",
+      "The article calls a tree \"a piece of infrastructure.\" What other natural things could be described this way?"
+    ],
+    "usefulPhrases": [
+      "is not just a matter of comfort",
+      "is increasingly a matter of public health",
+      "The benefits go beyond",
+      "is harder than it sounds",
+      "make a difference over time"
+    ]
+  }
+]

@@ -99,14 +99,14 @@ isOneToOne: false
                   ]
                 },"input_logs": {
                   Row: {
-                    "created_at": string,"id": string,"is_sample": boolean,"kind": string,"local_date": string,"minutes": number,"noticed": (string)[],"source_id": string | null,"summary": string | null,"task_id": string | null,"title": string,"url": string | null,"user_id": string
+                    "created_at": string,"dictation_correct": number | null,"id": string,"is_sample": boolean,"kind": string,"local_date": string,"minutes": number,"noticed": (string)[],"quiz_correct": number | null,"quiz_total": number | null,"source_id": string | null,"summary": string | null,"task_id": string | null,"title": string,"url": string | null,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "created_at"?: string,"id"?: string,"is_sample"?: boolean,"kind": string,"local_date": string,"minutes": number,"noticed"?: (string)[],"source_id"?: string | null,"summary"?: string | null,"task_id"?: string | null,"title": string,"url"?: string | null,"user_id"?: string
+                    "created_at"?: string,"dictation_correct"?: number | null,"id"?: string,"is_sample"?: boolean,"kind": string,"local_date": string,"minutes": number,"noticed"?: (string)[],"quiz_correct"?: number | null,"quiz_total"?: number | null,"source_id"?: string | null,"summary"?: string | null,"task_id"?: string | null,"title": string,"url"?: string | null,"user_id"?: string
                   }
                   Update: {
-                    "created_at"?: string,"id"?: string,"is_sample"?: boolean,"kind"?: string,"local_date"?: string,"minutes"?: number,"noticed"?: (string)[],"source_id"?: string | null,"summary"?: string | null,"task_id"?: string | null,"title"?: string,"url"?: string | null,"user_id"?: string
+                    "created_at"?: string,"dictation_correct"?: number | null,"id"?: string,"is_sample"?: boolean,"kind"?: string,"local_date"?: string,"minutes"?: number,"noticed"?: (string)[],"quiz_correct"?: number | null,"quiz_total"?: number | null,"source_id"?: string | null,"summary"?: string | null,"task_id"?: string | null,"title"?: string,"url"?: string | null,"user_id"?: string
                   }
                   Relationships: [
                     {

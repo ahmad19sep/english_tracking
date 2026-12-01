@@ -1,0 +1,1497 @@
+[
+  {
+    "id": "l2-01",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Client calls",
+    "title": "Kicking Off a Website Redesign",
+    "setting": "A project manager at a small web agency holds a kickoff call with a new client who runs three dental clinics.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Maya",
+        "role": "Project manager",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Greg",
+        "role": "Operations director at the dental clinics",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi Greg, thanks for making the time. Can you hear me okay?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yes, loud and clear. Sorry I'm a couple of minutes late. My last meeting ran over."
+      },
+      {
+        "speaker": "A",
+        "text": "No problem at all. So, this is our kickoff call, and I've set an agenda with three parts. First, your goals for the new site. Second, the timeline. And third, who does what on each side. Does that sound good?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sounds great. Let's dive in."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. So, in your own words, what's the main problem with the current website?"
+      },
+      {
+        "speaker": "B",
+        "text": "Honestly, it's the booking. Right now, patients have to call us to book an appointment, and our front desk is completely swamped. I mean, the phones ring all morning. We'd love people to be able to book online, especially in the evenings."
+      },
+      {
+        "speaker": "A",
+        "text": "That makes sense. And is online booking a must-have for launch, or could it come in a second phase?"
+      },
+      {
+        "speaker": "B",
+        "text": "Oh, it's a must-have. If the new site doesn't do that, I'm not sure it's worth doing at all."
+      },
+      {
+        "speaker": "A",
+        "text": "Got it. That's really helpful. What about the look and feel? Is there anything you'd like to keep?"
+      },
+      {
+        "speaker": "B",
+        "text": "Not much, to be honest. Our logo stays, but everything else feels pretty dated. We want something clean and calm. A lot of our patients are nervous about seeing a dentist, so the site shouldn't feel clinical."
+      },
+      {
+        "speaker": "A",
+        "text": "Right, calm and reassuring rather than clinical. I'll pass that on to our designer. Now, timing. You mentioned a deadline in your email."
+      },
+      {
+        "speaker": "B",
+        "text": "Yes. We're opening a fourth clinic in the spring, and we'd like the new site live a few weeks before that."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. That's tight, but it's doable if we get content from your side on time. Who'll be our main point of contact?"
+      },
+      {
+        "speaker": "B",
+        "text": "That'll be me for decisions, but our office manager, Priya, will send over the photos and the text."
+      },
+      {
+        "speaker": "A",
+        "text": "Perfect. I'll put together a short project brief after this call, with the goals, the key deliverables and a rough timeline. Could you check it and let me know if I've missed anything?"
+      },
+      {
+        "speaker": "B",
+        "text": "Absolutely. When can I expect it?"
+      },
+      {
+        "speaker": "A",
+        "text": "By end of day tomorrow. And then let's schedule a call for next week to go through the first wireframes."
+      },
+      {
+        "speaker": "B",
+        "text": "That works. Thanks, Maya. This feels like a good start."
+      },
+      {
+        "speaker": "A",
+        "text": "Agreed. Talk soon, Greg."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "set an agenda",
+        "meaning": "Decide and share the list of topics for a meeting before it starts.",
+        "vocabId": "v-c-041"
+      },
+      {
+        "phrase": "swamped",
+        "meaning": "Having far too much work to deal with."
+      },
+      {
+        "phrase": "a must-have",
+        "meaning": "Something that is necessary, not optional.",
+        "vocabId": "v-c-140"
+      },
+      {
+        "phrase": "dated",
+        "meaning": "Looking old-fashioned; no longer modern."
+      },
+      {
+        "phrase": "doable",
+        "meaning": "Possible to do, although it may not be easy."
+      },
+      {
+        "phrase": "point of contact",
+        "meaning": "The person you speak to first about a project or an issue.",
+        "vocabId": "v-c-078"
+      },
+      {
+        "phrase": "send over",
+        "meaning": "Send something to someone, often by email.",
+        "vocabId": "v-c-014"
+      },
+      {
+        "phrase": "key deliverables",
+        "meaning": "The main things a project must produce and hand over.",
+        "vocabId": "v-c-056"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of this call?",
+        "options": [
+          "To agree on the goals, timing and roles for a new website project",
+          "To review the first wireframes of the new website",
+          "To sign a contract for an online booking system",
+          "To deal with a complaint about the current website"
+        ],
+        "answer": "To agree on the goals, timing and roles for a new website project",
+        "explanation": "Maya opens the call with an agenda of goals, timeline and who does what, which is the purpose of a kickoff call."
+      },
+      {
+        "q": "Why does Greg want patients to book online?",
+        "options": [
+          "Because the front desk gets too many phone calls",
+          "Because the new clinic will not have a phone line",
+          "Because patients complained about the website colors",
+          "Because he wants to reduce the number of staff"
+        ],
+        "answer": "Because the front desk gets too many phone calls",
+        "explanation": "Greg says the front desk is swamped and the phones ring all morning."
+      },
+      {
+        "q": "What does Greg suggest when he says, \"I'm not sure it's worth doing at all\"?",
+        "options": [
+          "Online booking is the main reason for the whole project",
+          "He is thinking about canceling the project",
+          "He thinks the agency's price is too high",
+          "The new clinic may not open in the spring"
+        ],
+        "answer": "Online booking is the main reason for the whole project",
+        "explanation": "He means a new site without online booking would not solve his real problem, so booking is the core of the project."
+      },
+      {
+        "q": "How does Greg feel about the current website?",
+        "options": [
+          "He thinks it looks old and wants to change almost everything except the logo",
+          "He likes its design but wants faster pages",
+          "He is happy with it and only wants small changes",
+          "He has no opinion and lets the agency decide"
+        ],
+        "answer": "He thinks it looks old and wants to change almost everything except the logo",
+        "explanation": "He says the logo stays but everything else feels pretty dated."
+      },
+      {
+        "q": "In \"our front desk is completely swamped,\" what does \"swamped\" mean?",
+        "options": [
+          "Having far too much work",
+          "Closed for the day",
+          "Badly organized",
+          "Waiting for new staff"
+        ],
+        "answer": "Having far too much work",
+        "explanation": "Greg explains that the phones ring all morning, so the staff are overloaded."
+      }
+    ],
+    "dictation": [
+      "Our logo stays, but everything else feels pretty dated.",
+      "We'd love people to be able to book online, especially in the evenings.",
+      "That's tight, but it's doable if we get content from your side on time."
+    ]
+  },
+  {
+    "id": "l2-02",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Client calls",
+    "title": "Telling a Client About a Delay",
+    "setting": "A lead developer calls the owner of a home goods store for a weekly update and has to explain that the new online store will launch late.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Jordan",
+        "role": "Lead developer",
+        "voice": "male"
+      },
+      {
+        "id": "B",
+        "name": "Laura",
+        "role": "Owner of a home goods store",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi Laura, it's Jordan. Is now still a good time for our weekly update?"
+      },
+      {
+        "speaker": "B",
+        "text": "Hi Jordan. Yes, go ahead. I've got about fifteen minutes."
+      },
+      {
+        "speaker": "A",
+        "text": "Great, I'll keep it short. So, the good news first. The product pages are finished, and the search is working really well. You can try both on the test site today."
+      },
+      {
+        "speaker": "B",
+        "text": "Oh, that's great. I'll take a look this afternoon."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, the less good news. We've run into an issue with the payment system, and I'm afraid it's going to affect the launch date."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. How bad is it?"
+      },
+      {
+        "speaker": "A",
+        "text": "It's not a disaster, but it's real. The payment provider changed part of their system last month, so some of the code we wrote no longer works the way it should. We need to rebuild that part and then test it properly."
+      },
+      {
+        "speaker": "B",
+        "text": "And how long will that take?"
+      },
+      {
+        "speaker": "A",
+        "text": "Our best estimate is about a week. So instead of launching on the fifth, we're looking at the twelfth."
+      },
+      {
+        "speaker": "B",
+        "text": "Hmm. That's frustrating. I've already told our customers about the fifth. We even mentioned it in our newsletter."
+      },
+      {
+        "speaker": "A",
+        "text": "I completely understand, and I'm sorry. I should've given you a heads-up as soon as we spotted the problem on Monday, instead of waiting for this call. That's on me."
+      },
+      {
+        "speaker": "B",
+        "text": "Well, I appreciate you saying that. Is there any way to keep the fifth?"
+      },
+      {
+        "speaker": "A",
+        "text": "There is one option. We could go live on the fifth with bank transfer only, and then switch on card payments a week later. But honestly, I wouldn't recommend it. Most of your customers pay by card, and a half-working checkout might cost you sales."
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah, I think you're right. I'd rather wait a week and do it properly."
+      },
+      {
+        "speaker": "A",
+        "text": "I think that's the safer choice. And to make sure we don't slip again, I've built in some buffer for the testing stage."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. So what do you need from me?"
+      },
+      {
+        "speaker": "A",
+        "text": "Just one thing. Could you send a short note to your newsletter list with the new date? I can draft it for you if that helps."
+      },
+      {
+        "speaker": "B",
+        "text": "That would actually be great."
+      },
+      {
+        "speaker": "A",
+        "text": "I'll send it over within the hour. And I'll keep you posted every couple of days until launch."
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks, Jordan. It's not ideal, but I appreciate the honesty."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "run into an issue",
+        "meaning": "Meet a problem you did not expect.",
+        "vocabId": "v-c-038"
+      },
+      {
+        "phrase": "the launch date",
+        "meaning": "The day a product or website becomes available to the public.",
+        "vocabId": "v-c-080"
+      },
+      {
+        "phrase": "a heads-up",
+        "meaning": "An early warning so someone can prepare.",
+        "vocabId": "v-c-052"
+      },
+      {
+        "phrase": "That's on me",
+        "meaning": "It is my fault; I take responsibility for it."
+      },
+      {
+        "phrase": "go live",
+        "meaning": "Start working for real users, for example a website or app.",
+        "vocabId": "v-c-039"
+      },
+      {
+        "phrase": "built in some buffer",
+        "meaning": "Added extra time to a plan in case something goes wrong.",
+        "vocabId": "v-c-102"
+      },
+      {
+        "phrase": "keep you posted",
+        "meaning": "Keep giving you the latest news.",
+        "vocabId": "v-c-032"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main news Jordan gives Laura?",
+        "options": [
+          "The store will launch a week later because of a payment problem",
+          "The product pages and the search have both failed their tests",
+          "The store will launch earlier than planned",
+          "The project will cost more because of extra features"
+        ],
+        "answer": "The store will launch a week later because of a payment problem",
+        "explanation": "Jordan says the payment issue moves the launch from the fifth to the twelfth."
+      },
+      {
+        "q": "What caused the problem with the payments?",
+        "options": [
+          "The payment provider changed part of its system",
+          "Laura asked for a new payment method",
+          "The developers forgot to test the checkout",
+          "The test site was shut down by mistake"
+        ],
+        "answer": "The payment provider changed part of its system",
+        "explanation": "Jordan explains that the provider's change means some of their code no longer works."
+      },
+      {
+        "q": "Why does Jordan most likely offer to write the newsletter note himself?",
+        "options": [
+          "To reduce the extra work the delay causes for Laura",
+          "Because Laura is not allowed to email her customers",
+          "Because he wants to advertise his agency",
+          "To hide the real reason for the delay"
+        ],
+        "answer": "To reduce the extra work the delay causes for Laura",
+        "explanation": "The delay is his team's problem, so he offers to make the fix easier for her."
+      },
+      {
+        "q": "How does Laura feel at the end of the call?",
+        "options": [
+          "Disappointed about the delay but grateful for Jordan's honesty",
+          "Angry enough to look for a new developer",
+          "Happy because the delay gives her more time",
+          "Confused about what the new launch date is"
+        ],
+        "answer": "Disappointed about the delay but grateful for Jordan's honesty",
+        "explanation": "She says it is not ideal, but she appreciates the honesty."
+      },
+      {
+        "q": "In \"to make sure we don't slip again,\" what does \"slip\" mean?",
+        "options": [
+          "Fall behind the planned schedule",
+          "Make a mistake in the code",
+          "Lose a customer",
+          "Forget to send an update"
+        ],
+        "answer": "Fall behind the planned schedule",
+        "explanation": "Jordan is talking about the launch date moving later, so \"slip\" means to be delayed."
+      }
+    ],
+    "dictation": [
+      "We need to rebuild that part and then test it properly.",
+      "I'd rather wait a week and do it properly.",
+      "Most of your customers pay by card, and a half-working checkout might cost you sales."
+    ]
+  },
+  {
+    "id": "l2-03",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Client calls",
+    "title": "A Broken Contact Form",
+    "setting": "The founder of a landscaping company calls his account manager at a web agency to complain that his website's contact form has stopped working.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Rachel",
+        "role": "Account manager",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Tom",
+        "role": "Founder of a landscaping company",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "text": "Rachel, hi. Look, I'll be honest, I'm not happy. I just found out that our contact form hasn't been working since Thursday."
+      },
+      {
+        "speaker": "A",
+        "text": "Tom, I'm really sorry to hear that. Thank you for calling me right away. Can you tell me exactly what you noticed?"
+      },
+      {
+        "speaker": "B",
+        "text": "A customer called us this morning and asked why nobody had answered her message. She sent it on Friday. So I checked, and we haven't received a single inquiry in four days. And it's spring, our busiest time. We usually get ten or fifteen a day."
+      },
+      {
+        "speaker": "A",
+        "text": "I understand. That's a serious problem, and I can see why you're upset. Let me check something while we're talking. Okay, I can see we updated a plugin on your site on Thursday afternoon. That's very likely the root cause."
+      },
+      {
+        "speaker": "B",
+        "text": "So your update broke it."
+      },
+      {
+        "speaker": "A",
+        "text": "It looks that way, yes. And we should have tested the form after the update. We didn't, and that's our mistake. I'm not going to make excuses for it."
+      },
+      {
+        "speaker": "B",
+        "text": "Well, okay. I appreciate that. But what happens now? Those are real customers."
+      },
+      {
+        "speaker": "A",
+        "text": "Right. Here's what I suggest. First, our developer will fix the form within the next hour, and I'll call you back to confirm it's working. Second, the messages might not be lost. Forms like yours often save a copy of each message on the website itself, even when the email doesn't go out. If that's the case here, we'll send you every message from the last four days."
+      },
+      {
+        "speaker": "B",
+        "text": "That would make a huge difference, honestly."
+      },
+      {
+        "speaker": "A",
+        "text": "And third, going forward, we'll test every form on your site after each update. I'll add that to our maintenance checklist today."
+      },
+      {
+        "speaker": "B",
+        "text": "Good. And what about this month's maintenance fee? I don't really feel like paying for a service that broke my website."
+      },
+      {
+        "speaker": "A",
+        "text": "That's a fair ask. I'll need to check with my director, but I'm confident we can waive this month's fee. I'll confirm that in writing by end of day."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. Look, I've been happy with you guys for two years. This is the first real problem we've had."
+      },
+      {
+        "speaker": "A",
+        "text": "And I want to keep it that way. I'll call you back within the hour."
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks, Rachel."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "right away",
+        "meaning": "Immediately, without waiting."
+      },
+      {
+        "phrase": "the root cause",
+        "meaning": "The real, basic reason a problem happened.",
+        "vocabId": "v-c-094"
+      },
+      {
+        "phrase": "make excuses",
+        "meaning": "Give reasons to avoid blame for something you did wrong.",
+        "vocabId": "v-g-080"
+      },
+      {
+        "phrase": "going forward",
+        "meaning": "From now on, in the future.",
+        "vocabId": "v-c-178"
+      },
+      {
+        "phrase": "a fair ask",
+        "meaning": "A reasonable request.",
+        "vocabId": "v-c-205"
+      },
+      {
+        "phrase": "waive",
+        "meaning": "Officially decide not to charge a fee or apply a rule."
+      },
+      {
+        "phrase": "by end of day",
+        "meaning": "Before the end of today's working hours.",
+        "vocabId": "v-c-076"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the call mainly about?",
+        "options": [
+          "A client's complaint about a broken form and how the agency will put it right",
+          "A client asking for a new contact form on his website",
+          "An agency asking a client to pay a late invoice",
+          "A customer complaining to a landscaping company about slow service"
+        ],
+        "answer": "A client's complaint about a broken form and how the agency will put it right",
+        "explanation": "Tom reports that the contact form has not worked for four days, and Rachel explains the steps to fix it."
+      },
+      {
+        "q": "What does Rachel think most likely caused the problem?",
+        "options": [
+          "A plugin update on Thursday afternoon",
+          "A customer who sent a message on Friday",
+          "Tom's email account being full",
+          "A problem with the hosting company"
+        ],
+        "answer": "A plugin update on Thursday afternoon",
+        "explanation": "She checks while they talk and sees a plugin was updated on Thursday afternoon."
+      },
+      {
+        "q": "Why is the timing of the problem especially bad for Tom?",
+        "options": [
+          "Spring is when his business normally gets the most inquiries",
+          "He was planning to sell his business that week",
+          "His maintenance contract ends this month",
+          "He was on vacation and could not check his email"
+        ],
+        "answer": "Spring is when his business normally gets the most inquiries",
+        "explanation": "He says it is spring, his busiest time, and he usually gets ten or fifteen inquiries a day."
+      },
+      {
+        "q": "Which best describes how Rachel handles the complaint?",
+        "options": [
+          "She admits the mistake and gives clear next steps",
+          "She blames the plugin company and avoids responsibility",
+          "She listens politely but promises nothing",
+          "She argues that Tom should have noticed sooner"
+        ],
+        "answer": "She admits the mistake and gives clear next steps",
+        "explanation": "She says \"that's our mistake\" and then lists three concrete actions."
+      },
+      {
+        "q": "When Rachel says she can \"waive this month's fee,\" what does she mean?",
+        "options": [
+          "Tom will not have to pay the fee this month",
+          "Tom can pay the fee later than usual",
+          "The fee will go up next month",
+          "Tom will pay only half of the fee"
+        ],
+        "answer": "Tom will not have to pay the fee this month",
+        "explanation": "To waive a fee means to decide not to charge it."
+      }
+    ],
+    "dictation": [
+      "We usually get ten or fifteen a day.",
+      "And we should have tested the form after the update.",
+      "I'll confirm that in writing by end of day."
+    ]
+  },
+  {
+    "id": "l2-04",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Pricing",
+    "title": "When the Quote Is Too High",
+    "setting": "A freelance brand designer talks to a startup founder who says her quote is higher than his budget.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Nina",
+        "role": "Freelance brand designer",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Marcus",
+        "role": "Founder of a fitness app startup",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "text": "Thanks for sending the quote, Nina. I took a look, and I'll be upfront with you. It's more than we budgeted for."
+      },
+      {
+        "speaker": "A",
+        "text": "I appreciate you being upfront. Can I ask what figure you had in mind?"
+      },
+      {
+        "speaker": "B",
+        "text": "We were thinking around four thousand. Your quote is six and a half."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, that's quite a gap. Let me walk you through where the number comes from, and then we can see what's possible."
+      },
+      {
+        "speaker": "B",
+        "text": "Sure, that'd help."
+      },
+      {
+        "speaker": "A",
+        "text": "So the quote covers three things. The logo and visual identity, a full set of app icons, and a brand guide your developers can use later. The brand guide is actually the biggest part, because it saves your team a lot of time down the road."
+      },
+      {
+        "speaker": "B",
+        "text": "I see. To be honest, we're a team of five right now. I'm not sure we need a full brand guide yet."
+      },
+      {
+        "speaker": "A",
+        "text": "That's a fair point. So one option is a phased approach. We do the logo and the icons now, and I create a short style sheet instead of the full guide. That would bring it down to about four and a half."
+      },
+      {
+        "speaker": "B",
+        "text": "That's much closer. Is there any flexibility on the rate itself?"
+      },
+      {
+        "speaker": "A",
+        "text": "I'd rather not lower my rate, if I'm honest. It's in line with the market for this kind of work, and dropping it would mean cutting corners somewhere. But I could offer something else. If you pay half upfront, I can start next week instead of next month."
+      },
+      {
+        "speaker": "B",
+        "text": "Hmm. Starting sooner would actually help us. We're hoping to launch the beta in the summer."
+      },
+      {
+        "speaker": "A",
+        "text": "Then that could work well for both of us. And when you're ready for the full brand guide, I'll build it on top of the style sheet, so nothing is wasted."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, I like that. Can you send me a revised quote with the phased option?"
+      },
+      {
+        "speaker": "A",
+        "text": "Of course. I'll send it over this afternoon, with the payment terms spelled out clearly."
+      },
+      {
+        "speaker": "B",
+        "text": "Great. I'll run it past my co-founder, but I think we can make this work."
+      },
+      {
+        "speaker": "A",
+        "text": "Sounds good. Thanks for being so open about the budget, Marcus. It makes this much easier."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "walk you through",
+        "meaning": "Explain something to you step by step.",
+        "vocabId": "v-c-123"
+      },
+      {
+        "phrase": "down the road",
+        "meaning": "In the future, later on."
+      },
+      {
+        "phrase": "a phased approach",
+        "meaning": "A way of doing a project in separate stages, one after another.",
+        "vocabId": "v-c-126"
+      },
+      {
+        "phrase": "in line with the market",
+        "meaning": "Similar to what others charge for the same work."
+      },
+      {
+        "phrase": "cutting corners",
+        "meaning": "Doing something quickly or cheaply in a way that lowers the quality.",
+        "vocabId": "v-g-140"
+      },
+      {
+        "phrase": "payment terms",
+        "meaning": "The agreed rules about when and how a client pays.",
+        "vocabId": "v-c-018"
+      },
+      {
+        "phrase": "run it past",
+        "meaning": "Show or explain something to someone to get their opinion or approval."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What do Nina and Marcus mainly do in this conversation?",
+        "options": [
+          "Find a version of the project that fits his budget better",
+          "Agree to cancel the project until next year",
+          "Argue about the quality of Nina's past work",
+          "Decide which developer should build the app"
+        ],
+        "answer": "Find a version of the project that fits his budget better",
+        "explanation": "They move from a price gap to a phased option that costs less."
+      },
+      {
+        "q": "About how much would the phased option cost?",
+        "options": [
+          "Four and a half thousand",
+          "Four thousand",
+          "Six and a half thousand",
+          "Five thousand"
+        ],
+        "answer": "Four and a half thousand",
+        "explanation": "Nina says the phased option would bring it down to about four and a half."
+      },
+      {
+        "q": "Why does Nina say that \"nothing is wasted\"?",
+        "options": [
+          "The style sheet will become the base of the full brand guide later",
+          "She will reuse designs from another client",
+          "Marcus will get a refund if he does not like the work",
+          "The app icons are already finished"
+        ],
+        "answer": "The style sheet will become the base of the full brand guide later",
+        "explanation": "She plans to build the full guide on top of the style sheet, so the early work is still useful."
+      },
+      {
+        "q": "Which best describes Nina's way of negotiating?",
+        "options": [
+          "Flexible about the scope but firm about her rate",
+          "Willing to accept any price to win the client",
+          "Unwilling to change anything in her quote",
+          "More interested in speed than in money"
+        ],
+        "answer": "Flexible about the scope but firm about her rate",
+        "explanation": "She reduces what is included but says she would rather not lower her rate."
+      },
+      {
+        "q": "When Marcus says, \"I'll be upfront with you,\" what does he mean?",
+        "options": [
+          "I'll be honest and direct with you",
+          "I'll pay you before you start",
+          "I'll meet you in person",
+          "I'll make the final decision now"
+        ],
+        "answer": "I'll be honest and direct with you",
+        "explanation": "Here \"upfront\" means open and honest, although later \"pay half upfront\" means paying in advance."
+      }
+    ],
+    "dictation": [
+      "Let me walk you through where the number comes from, and then we can see what's possible.",
+      "I'll run it past my co-founder, but I think we can make this work.",
+      "Thanks for being so open about the budget, Marcus."
+    ]
+  },
+  {
+    "id": "l2-05",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Scope change",
+    "title": "Can We Add a Chat Feature?",
+    "setting": "Halfway through building a mobile app for a language school, the client's product owner asks the project manager to add a big new feature.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Ben",
+        "role": "Project manager",
+        "voice": "male"
+      },
+      {
+        "id": "B",
+        "name": "Sofia",
+        "role": "Product owner at a language school",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "text": "Hi Ben. Thanks for hopping on a call at such short notice."
+      },
+      {
+        "speaker": "A",
+        "text": "Of course. Your message sounded urgent. What's up?"
+      },
+      {
+        "speaker": "B",
+        "text": "So, our director saw a competitor's app last week, and now she really wants a chat feature in ours. You know, so students can message their teachers directly."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. I can see why that's appealing. Just so I'm clear, are we talking about simple messages, or things like file sharing and notifications too?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ideally, all of it. Messages, files, notifications. And she'd like it in the first release."
+      },
+      {
+        "speaker": "A",
+        "text": "Right. I'll be honest with you, Sofia. That's a big piece of work. It's not in the current scope of work, so it would need a formal change request."
+      },
+      {
+        "speaker": "B",
+        "text": "I was afraid you'd say that. How big are we talking?"
+      },
+      {
+        "speaker": "A",
+        "text": "Off the top of my head, I'd say four to six weeks of extra development. Chat sounds simple, but it touches a lot of things. Security, storage, notifications. And moderation. I mean, who checks the messages if a student sends something inappropriate?"
+      },
+      {
+        "speaker": "B",
+        "text": "Hmm, good point. We hadn't really thought about that."
+      },
+      {
+        "speaker": "A",
+        "text": "And if we add it now, the launch moves from September to sometime in October, maybe later. That means you'd miss the start of the school term."
+      },
+      {
+        "speaker": "B",
+        "text": "No, that's not an option. The start of term is everything for us."
+      },
+      {
+        "speaker": "A",
+        "text": "Then here's what I'd suggest. We launch in September as planned, without chat. Meanwhile, my team writes up a proper estimate for chat as a second phase. That way, your director gets her feature, and you don't put the launch at risk."
+      },
+      {
+        "speaker": "B",
+        "text": "That sounds sensible. But she'll want something to show for it. Can we give her anything sooner?"
+      },
+      {
+        "speaker": "A",
+        "text": "Actually, yes. We could add a simple \"contact your teacher\" button that opens an email. It's maybe two days of work, and we could fit it into the current budget."
+      },
+      {
+        "speaker": "B",
+        "text": "Oh, I like that. It's a good stopgap solution for now."
+      },
+      {
+        "speaker": "A",
+        "text": "Exactly. I'll put it all in writing today: the quick option, the full chat estimate, and what each one means for the timeline. Then you can share it with your director."
+      },
+      {
+        "speaker": "B",
+        "text": "Perfect. That gives me something concrete to take to her. Thanks, Ben."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "hopping on a call",
+        "meaning": "Joining a short phone or video call, often at short notice.",
+        "vocabId": "v-c-046"
+      },
+      {
+        "phrase": "at such short notice",
+        "meaning": "With very little warning or time to prepare."
+      },
+      {
+        "phrase": "scope of work",
+        "meaning": "The agreed list of tasks and results a project includes.",
+        "vocabId": "v-c-093"
+      },
+      {
+        "phrase": "change request",
+        "meaning": "A formal request to change what a project includes.",
+        "vocabId": "v-c-092"
+      },
+      {
+        "phrase": "off the top of my head",
+        "meaning": "Without checking or thinking carefully; a quick first guess.",
+        "vocabId": "v-g-089"
+      },
+      {
+        "phrase": "put the launch at risk",
+        "meaning": "Make it more likely that the launch will be delayed or fail."
+      },
+      {
+        "phrase": "stopgap solution",
+        "meaning": "A simple, temporary fix used until a better one is ready.",
+        "vocabId": "v-c-153"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main issue in this call?",
+        "options": [
+          "The client wants to add a large feature in the middle of the project",
+          "The app has a serious security problem",
+          "The client wants to cancel the project because of a competitor",
+          "The team has already missed the September launch"
+        ],
+        "answer": "The client wants to add a large feature in the middle of the project",
+        "explanation": "Sofia asks for a full chat feature that is not in the current scope."
+      },
+      {
+        "q": "Why does Sofia reject a launch in October?",
+        "options": [
+          "It would miss the start of the school term",
+          "Her director will be away in October",
+          "The budget runs out at the end of September",
+          "A competitor is launching its app in October"
+        ],
+        "answer": "It would miss the start of the school term",
+        "explanation": "She says the start of term is everything for the school."
+      },
+      {
+        "q": "What does Ben's question about moderation show?",
+        "options": [
+          "The feature involves hidden work the client had not considered",
+          "Ben does not trust the school's students",
+          "Ben does not know how to build a chat feature",
+          "The school already has a team to check messages"
+        ],
+        "answer": "The feature involves hidden work the client had not considered",
+        "explanation": "Sofia admits they had not thought about it, which shows chat is bigger than it looks."
+      },
+      {
+        "q": "How does Ben respond to the request overall?",
+        "options": [
+          "He is honest about the cost but looks for a way to keep the client happy",
+          "He refuses it and ends the discussion",
+          "He agrees to it without thinking about the timeline",
+          "He tells Sofia to speak to the developers instead"
+        ],
+        "answer": "He is honest about the cost but looks for a way to keep the client happy",
+        "explanation": "He explains the extra weeks clearly and then offers a phased plan and a quick option."
+      },
+      {
+        "q": "When Ben says \"off the top of my head,\" he means his estimate is:",
+        "options": [
+          "A quick guess without careful checking",
+          "A final, fixed price",
+          "Based on a similar app he built last week",
+          "Higher than he really thinks"
+        ],
+        "answer": "A quick guess without careful checking",
+        "explanation": "The phrase signals a fast, rough answer, which is why he later promises a proper estimate."
+      }
+    ],
+    "dictation": [
+      "We launch in September as planned, without chat.",
+      "That way, your director gets her feature, and you don't put the launch at risk.",
+      "That gives me something concrete to take to her."
+    ]
+  },
+  {
+    "id": "l2-06",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Design feedback",
+    "title": "Feedback on the First Homepage Design",
+    "setting": "A project manager and a designer show the first homepage design to the marketing lead of an online coffee subscription company on a video call.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Hannah",
+        "role": "Project manager",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Leo",
+        "role": "UI designer",
+        "voice": "male"
+      },
+      {
+        "id": "C",
+        "name": "Carmen",
+        "role": "Marketing lead at the coffee company",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Okay, Carmen, you should be able to see Leo's screen now. Leo, do you want to take us through it?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sure. So this is the first draft of the new homepage. The big idea is to make the coffee the hero. That's why the photo at the top takes up most of the screen, and the main button, \"Start your subscription,\" sits right underneath it."
+      },
+      {
+        "speaker": "C",
+        "text": "Okay. First impressions? I love the photo. It looks really warm."
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks. We wanted it to feel like a coffee shop on a slow Sunday morning."
+      },
+      {
+        "speaker": "C",
+        "text": "It does. I'm less sure about the colors, though. The dark green is lovely, but it's not really us. Our customers know us for the orange."
+      },
+      {
+        "speaker": "B",
+        "text": "That's fair. We went a bit darker to make the text easier to read, but we can definitely bring the orange back. Maybe as the color of the buttons?"
+      },
+      {
+        "speaker": "C",
+        "text": "Yes, that could work. And another thing. Where are the prices? People always ask how much it costs before they do anything else."
+      },
+      {
+        "speaker": "A",
+        "text": "Good catch. They're on the second screen right now, but it sounds like they should move up."
+      },
+      {
+        "speaker": "C",
+        "text": "I think so. Maybe not the full price table, but at least a line that says \"from twelve dollars a month.\""
+      },
+      {
+        "speaker": "B",
+        "text": "Easy to do. I'll put it just under the button."
+      },
+      {
+        "speaker": "C",
+        "text": "Great. Oh, and the reviews section. I really like it, but three long reviews feel a bit heavy. Could we have shorter quotes, maybe one line each?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sure. Shorter quotes usually work better on phones anyway."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, let me just recap so we're all on the same page. Bring back the orange, probably for the buttons. Move a short price line up under the main button. And cut the reviews down to one line each. Did I miss anything?"
+      },
+      {
+        "speaker": "C",
+        "text": "No, that's everything. Overall, I'm really happy. It's much closer to what I had in mind than I expected from a first draft."
+      },
+      {
+        "speaker": "A",
+        "text": "That's great to hear. Leo, how long do you need for these changes?"
+      },
+      {
+        "speaker": "B",
+        "text": "Two days should be plenty."
+      },
+      {
+        "speaker": "A",
+        "text": "Perfect. So we'll share the revised version on Thursday, and if you're happy with it, Carmen, you can sign off on the homepage and we'll move on to the product pages."
+      },
+      {
+        "speaker": "C",
+        "text": "Sounds like a plan. Thanks, both of you."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "first draft",
+        "meaning": "The first version of a piece of work, which will be improved later.",
+        "vocabId": "v-c-025"
+      },
+      {
+        "phrase": "make the coffee the hero",
+        "meaning": "Make the coffee the main thing people notice on the page."
+      },
+      {
+        "phrase": "Good catch",
+        "meaning": "A way to thank someone for noticing a problem or mistake."
+      },
+      {
+        "phrase": "on the same page",
+        "meaning": "Having the same understanding of a plan or situation.",
+        "vocabId": "v-c-053"
+      },
+      {
+        "phrase": "cut the reviews down",
+        "meaning": "Make the reviews shorter."
+      },
+      {
+        "phrase": "sign off on",
+        "meaning": "Give official approval for something.",
+        "vocabId": "v-c-021"
+      },
+      {
+        "phrase": "Sounds like a plan",
+        "meaning": "An informal way to agree with a suggestion."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of the call?",
+        "options": [
+          "To get the client's feedback on the first homepage design",
+          "To choose a new logo for the coffee company",
+          "To decide on the price of the coffee subscription",
+          "To review customer complaints about the website"
+        ],
+        "answer": "To get the client's feedback on the first homepage design",
+        "explanation": "Leo presents the first draft and Carmen gives her reactions."
+      },
+      {
+        "q": "Why did Leo use a darker color in the design?",
+        "options": [
+          "To make the text easier to read",
+          "Because dark green is the company's brand color",
+          "To match the coffee photo",
+          "Because the client asked for it"
+        ],
+        "answer": "To make the text easier to read",
+        "explanation": "Leo says they went a bit darker to make the text easier to read."
+      },
+      {
+        "q": "What does Carmen's comment about the orange suggest?",
+        "options": [
+          "She thinks customers should recognize the company's own color",
+          "She thinks orange is easier to read than green",
+          "She wants to change the company's brand colors",
+          "She thinks the photo is too dark"
+        ],
+        "answer": "She thinks customers should recognize the company's own color",
+        "explanation": "She says customers know them for the orange, so the design should keep their brand identity."
+      },
+      {
+        "q": "What is Carmen's overall attitude to the design?",
+        "options": [
+          "Positive, with a few specific changes",
+          "Disappointed, and she wants a new direction",
+          "Uninterested, and she lets the designer decide",
+          "Unsure, and she needs to ask her manager first"
+        ],
+        "answer": "Positive, with a few specific changes",
+        "explanation": "She says she is really happy overall and asks for three small changes."
+      },
+      {
+        "q": "When Hannah says \"Good catch,\" she is:",
+        "options": [
+          "Thanking Carmen for noticing something important",
+          "Asking Carmen to repeat what she said",
+          "Telling Carmen that she is wrong",
+          "Changing the topic of the meeting"
+        ],
+        "answer": "Thanking Carmen for noticing something important",
+        "explanation": "Hannah agrees that the missing prices are a real issue Carmen spotted."
+      }
+    ],
+    "dictation": [
+      "Shorter quotes usually work better on phones anyway.",
+      "People always ask how much it costs before they do anything else.",
+      "It's much closer to what I had in mind than I expected from a first draft."
+    ]
+  },
+  {
+    "id": "l2-07",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Manager one-on-one",
+    "title": "Workload and the Next Step",
+    "setting": "A front-end developer has a monthly one-on-one meeting with his manager to talk about his workload and his career.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Alicia",
+        "role": "Engineering manager",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Omar",
+        "role": "Front-end developer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "So, Omar, how are things? How's the workload this month?"
+      },
+      {
+        "speaker": "B",
+        "text": "Honestly? It's been a lot. I'm on two client projects at the same time, and they both had deadlines last week."
+      },
+      {
+        "speaker": "A",
+        "text": "Yeah, I noticed you were online pretty late a few nights. Was that a one-off, or is it becoming normal?"
+      },
+      {
+        "speaker": "B",
+        "text": "I'd say it's becoming normal, which is why I wanted to bring it up. I don't mind a busy week now and then, but I don't want it to be every week."
+      },
+      {
+        "speaker": "A",
+        "text": "That's completely fair, and I'm glad you said something. What's taking up most of your time?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mostly the hotel booking project. The client keeps sending small changes by chat, and each one sounds quick, but together they add up to hours."
+      },
+      {
+        "speaker": "A",
+        "text": "Right. So that's partly a process problem. Changes should go through the project manager, not straight to you. I'll talk to Kevin about that this week."
+      },
+      {
+        "speaker": "B",
+        "text": "That would help a lot. I don't like saying no to the client myself. It feels awkward."
+      },
+      {
+        "speaker": "A",
+        "text": "And it shouldn't be your job. Okay, so that's one action item for me. What else?"
+      },
+      {
+        "speaker": "B",
+        "text": "Well, there's something I wanted to ask. I've been thinking about my next step. I'd really like to lead a project at some point, not just write code."
+      },
+      {
+        "speaker": "A",
+        "text": "That's great to hear. What appeals to you about leading?"
+      },
+      {
+        "speaker": "B",
+        "text": "I like talking to clients, actually. And I think I'm good at spotting problems early, before they get expensive."
+      },
+      {
+        "speaker": "A",
+        "text": "I agree. I've seen that. Here's an idea. There's a small website project starting next month. It's low risk, and the client is friendly. How would you feel about being the technical lead on it, with me supporting you?"
+      },
+      {
+        "speaker": "B",
+        "text": "I'd love that. But won't that make my workload worse?"
+      },
+      {
+        "speaker": "A",
+        "text": "Good question. If you take it on, we'll move you off the hotel project once its next milestone is done. I don't want to set you up to fail."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. That sounds really good. Thank you."
+      },
+      {
+        "speaker": "A",
+        "text": "Great. Let's both think it over, and we'll confirm the plan at our next one-on-one. And Omar, if things get too heavy again before then, don't wait a month to tell me."
+      },
+      {
+        "speaker": "B",
+        "text": "I won't. Thanks, Alicia."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "a one-off",
+        "meaning": "Something that happens only once and is not repeated."
+      },
+      {
+        "phrase": "bring it up",
+        "meaning": "Start talking about a subject or problem."
+      },
+      {
+        "phrase": "now and then",
+        "meaning": "Sometimes, but not often."
+      },
+      {
+        "phrase": "add up to",
+        "meaning": "Together make a total amount."
+      },
+      {
+        "phrase": "action item",
+        "meaning": "A task someone agrees to do after a meeting.",
+        "vocabId": "v-c-042"
+      },
+      {
+        "phrase": "take it on",
+        "meaning": "Accept a piece of work or a responsibility."
+      },
+      {
+        "phrase": "set you up to fail",
+        "meaning": "Put you in a situation where you are very likely to fail."
+      },
+      {
+        "phrase": "think it over",
+        "meaning": "Think carefully about something before deciding."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What are the two main topics of the meeting?",
+        "options": [
+          "Omar's heavy workload and his wish to lead a project",
+          "Omar's late deliveries and a client's complaint",
+          "A new hotel client and the agency's prices",
+          "Hiring a new developer and changing the team's tools"
+        ],
+        "answer": "Omar's heavy workload and his wish to lead a project",
+        "explanation": "They first discuss his long hours, and then his next career step."
+      },
+      {
+        "q": "What is making the hotel project take so much of Omar's time?",
+        "options": [
+          "The client sends many small changes to him directly by chat",
+          "The project has a very difficult payment system",
+          "Kevin keeps asking him to redo his code",
+          "The client wants weekly meetings with him"
+        ],
+        "answer": "The client sends many small changes to him directly by chat",
+        "explanation": "Omar says the client keeps sending small changes by chat, and together they add up to hours."
+      },
+      {
+        "q": "Why does Alicia probably choose this small website project for Omar?",
+        "options": [
+          "It is a safe first chance for him to practice leading",
+          "No one else on the team wants to work on it",
+          "It pays more than the hotel project",
+          "The client asked for Omar by name"
+        ],
+        "answer": "It is a safe first chance for him to practice leading",
+        "explanation": "She describes it as low risk with a friendly client, and she will support him."
+      },
+      {
+        "q": "Which best describes Alicia's attitude in the meeting?",
+        "options": [
+          "Supportive and practical",
+          "Critical and impatient",
+          "Friendly but unwilling to change anything",
+          "Worried and unsure what to do"
+        ],
+        "answer": "Supportive and practical",
+        "explanation": "She listens, takes an action herself and offers a clear plan for his growth."
+      },
+      {
+        "q": "When Alicia says \"I don't want to set you up to fail,\" she means:",
+        "options": [
+          "She doesn't want to give him so much work that he can't succeed",
+          "She doesn't think he is ready to lead a project",
+          "She wants him to fail once so he can learn",
+          "She doesn't want to test his skills"
+        ],
+        "answer": "She doesn't want to give him so much work that he can't succeed",
+        "explanation": "That is why she plans to move him off the hotel project first."
+      }
+    ],
+    "dictation": [
+      "I don't mind a busy week now and then, but I don't want it to be every week.",
+      "Changes should go through the project manager, not straight to you.",
+      "I think I'm good at spotting problems early, before they get expensive."
+    ]
+  },
+  {
+    "id": "l2-08",
+    "stage": 2,
+    "kind": "talk",
+    "topic": "Project update",
+    "title": "Weekly Update: The Learning Platform",
+    "setting": "At a weekly team meeting, a project lead gives a short update on an online learning platform the team is rebuilding for a training company.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Erin",
+        "role": "Project lead",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Okay, morning, everyone. I'll keep this to about five minutes, and then we can take questions. So, this is the weekly update on the learning platform we're rebuilding for our training client."
+      },
+      {
+        "speaker": "A",
+        "text": "Let's start with where we are. Overall, we're on track for the beta at the end of next month. The course pages are done, the new video player is working, and the sign-up flow has been tested on both phones and laptops. So, a good week, really. Thanks to everyone who stayed focused through all those bug fixes."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, there's one area I'm a bit worried about, and that's the quiz builder. That's the tool that lets the client's teachers create their own quizzes. It's turned out to be more complex than we expected, and right now, it's about a week behind schedule."
+      },
+      {
+        "speaker": "A",
+        "text": "Why? Mainly because the client changed their mind about question types. At the start, they wanted three types. Last week, they asked for seven. We've agreed to four for the beta, and the other three will come later. So that's settled, but we lost a few days figuring it out."
+      },
+      {
+        "speaker": "A",
+        "text": "So what are we doing about it? Two things. First, Sam is moving over from the reporting work to help with the quiz builder for the next two weeks. Reporting is ahead of schedule, so we can afford that. Second, I'm meeting the client on Thursday to make sure the four question types are signed off in writing. I don't want this to become a moving target."
+      },
+      {
+        "speaker": "A",
+        "text": "A couple of quick reminders. Please log your hours by Friday, because I need them for the client's monthly report. And if you're stuck on anything, don't sit on it. Message me or post it in the project channel the same day. Small problems are much easier to fix when we catch them early."
+      },
+      {
+        "speaker": "A",
+        "text": "Last thing. The client sent a really nice email this week about the new course pages. Their head of training said the pages finally look like their brand. So, well done, design team. That kind of feedback matters, and I'll forward the email to everyone after this meeting."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, that's it from me. Any questions?"
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "on track",
+        "meaning": "Making the progress needed to finish on time.",
+        "vocabId": "v-c-028"
+      },
+      {
+        "phrase": "behind schedule",
+        "meaning": "Later than planned.",
+        "vocabId": "v-c-029"
+      },
+      {
+        "phrase": "changed their mind",
+        "meaning": "Made a different decision from before.",
+        "vocabId": "v-g-003"
+      },
+      {
+        "phrase": "ahead of schedule",
+        "meaning": "Earlier than planned.",
+        "vocabId": "v-c-030"
+      },
+      {
+        "phrase": "signed off",
+        "meaning": "Officially approved.",
+        "vocabId": "v-c-021"
+      },
+      {
+        "phrase": "a moving target",
+        "meaning": "A goal or plan that keeps changing, so it is hard to reach.",
+        "vocabId": "v-c-146"
+      },
+      {
+        "phrase": "don't sit on it",
+        "meaning": "Don't wait or keep a problem to yourself; deal with it quickly."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of Erin's talk?",
+        "options": [
+          "To report progress, explain one risk and say how the team will handle it",
+          "To announce that the beta launch has been canceled",
+          "To introduce a new client to the team",
+          "To train the team on how to use the quiz builder"
+        ],
+        "answer": "To report progress, explain one risk and say how the team will handle it",
+        "explanation": "She covers what is done, the delayed quiz builder and the two actions to fix it."
+      },
+      {
+        "q": "How many question types will the beta include?",
+        "options": [
+          "Four",
+          "Three",
+          "Seven",
+          "Two"
+        ],
+        "answer": "Four",
+        "explanation": "Erin says they agreed to four for the beta and the other three will come later."
+      },
+      {
+        "q": "Why does Erin want the question types signed off in writing?",
+        "options": [
+          "To stop the client from changing the requirements again",
+          "Because the client's teachers cannot use the quiz builder",
+          "Because Sam needs the list before he can start",
+          "To get extra payment for the three later types"
+        ],
+        "answer": "To stop the client from changing the requirements again",
+        "explanation": "She says she doesn't want the plan to become a moving target after the client changed it once."
+      },
+      {
+        "q": "What is Erin's overall attitude toward the project?",
+        "options": [
+          "Generally positive, but concerned about one part",
+          "Very worried that the beta will fail",
+          "Frustrated with the team's slow work",
+          "Uninterested in the details"
+        ],
+        "answer": "Generally positive, but concerned about one part",
+        "explanation": "She calls it a good week and says she is only a bit worried about the quiz builder."
+      },
+      {
+        "q": "When Erin says \"if you're stuck on anything, don't sit on it,\" she means:",
+        "options": [
+          "Tell someone about a problem quickly instead of waiting",
+          "Take a break when you feel stuck",
+          "Try to solve every problem alone first",
+          "Write a report about each problem at the end of the week"
+        ],
+        "answer": "Tell someone about a problem quickly instead of waiting",
+        "explanation": "She asks the team to message her or post the problem the same day."
+      }
+    ],
+    "dictation": [
+      "Small problems are much easier to fix when we catch them early.",
+      "We've agreed to four for the beta, and the other three will come later.",
+      "Reporting is ahead of schedule, so we can afford that."
+    ]
+  }
+]

@@ -3,7 +3,7 @@ import { z } from "zod";
 import { generatePlan, type PlanInput } from "@/lib/domain/plan";
 import { addDays, dayNumber, weekIndex } from "@/lib/domain/dates";
 import { RAW_PACKS } from "./packs";
-import { ACCENT, GRAMMAR, PHRASES, PLAN_CONTENT, SCENARIOS, SOURCES, SPEAKING, TIPS, VOCAB, WRITING } from "./index";
+import { ACCENT, GRAMMAR, LISTENING, MODELS, PHRASES, PLAN_CONTENT, READING, SCENARIOS, SENTENCES, SOURCES, SPEAKING, TIPS, VOCAB, WRITING } from "./index";
 import * as S from "./schemas";
 
 function validateAll(name: string, schema: z.ZodType, files: ReadonlyArray<ReadonlyArray<unknown>>) {
@@ -112,5 +112,56 @@ describe("plan generator over real content", () => {
   it("12 weeks of plans repeat no prompt (General Training, Friday rest, from a Wednesday)", () => {
     const seen = simulate("general", 5, "2026-12-02", 84);
     expect(seen.filter((id, i) => seen.indexOf(id) !== i)).toEqual([]);
+  });
+});
+
+describe("in-app library content", () => {
+  validateAll("reading", S.ReadingArticle, RAW_PACKS.reading);
+  validateAll("listening", S.ListeningItem, RAW_PACKS.listening);
+  validateAll("sentences", S.SentencePattern, RAW_PACKS.sentences);
+  validateAll("models", S.ModelAnswer, RAW_PACKS.models);
+
+  it("meets the library minimums", () => {
+    for (const s of [1, 2, 3, 4]) {
+      expect(READING.filter((r) => r.stage === s).length, `reading stage ${s}`).toBeGreaterThanOrEqual(20);
+      expect(LISTENING.filter((l) => l.stage === s).length, `listening stage ${s}`).toBeGreaterThanOrEqual(12);
+    }
+    expect(SENTENCES.length).toBeGreaterThanOrEqual(300);
+    for (const f of S.SENTENCE_FUNCTIONS) expect(SENTENCES.filter((p) => p.function === f).length, f).toBeGreaterThanOrEqual(10);
+    expect(MODELS.length).toBe(20);
+  });
+
+  it("library ids are unique, also against the rest of the content", () => {
+    const ids = [READING, LISTENING, SENTENCES, MODELS, WRITING, SPEAKING, VOCAB, GRAMMAR, ACCENT, PHRASES, SCENARIOS, SOURCES, TIPS].flat().map((x) => x.id);
+    expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
+  });
+
+  it("every glossary vocabId points to a real vocabulary item", () => {
+    const vocabIds = new Set(VOCAB.map((v) => v.id));
+    const bad = [...READING, ...LISTENING].flatMap((x) => x.glossary.filter((g) => g.vocabId && !vocabIds.has(g.vocabId)).map((g) => `${x.id}:${g.vocabId}`));
+    expect(bad).toEqual([]);
+  });
+
+  it("every model answer answers a real prompt of its type and stage, inside its word range", () => {
+    for (const m of MODELS) {
+      const p = WRITING.find((w) => w.id === m.promptId);
+      expect(p, m.id).toBeDefined();
+      expect(p!.type, m.id).toBe(m.writingType);
+      expect(p!.stage, m.id).toBe(m.stage);
+      expect(m.wordCount, `${m.id} words`).toBeGreaterThanOrEqual(p!.wordRange[0]);
+      expect(m.wordCount, `${m.id} words`).toBeLessThanOrEqual(Math.round(p!.wordRange[1] * 1.1));
+    }
+    for (const s of [1, 2, 3, 4]) for (const t of S.WRITING_TYPES) expect(MODELS.some((m) => m.stage === s && m.writingType === t), `${t} s${s}`).toBe(true);
+  });
+
+  it("sentence drills mark their own answers as correct", async () => {
+    const { isCorrectAnswer } = await import("@/lib/domain/answers");
+    for (const p of SENTENCES) {
+      expect(isCorrectAnswer(p.drill.gap.answer, p.drill.gap.answer, p.drill.gap.accept), p.id).toBe(true);
+      expect(isCorrectAnswer(p.drill.transform.answer, p.drill.transform.answer, p.drill.transform.accept), p.id).toBe(true);
+      const words = p.drill.unscramble.trim().split(/\s+/).length;
+      expect(words, `${p.id} unscramble length`).toBeGreaterThanOrEqual(4);
+      expect(words, `${p.id} unscramble length`).toBeLessThanOrEqual(20);
+    }
   });
 });

@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "l3-09",
+    "stage": 3,
+    "kind": "dialogue",
+    "topic": "housing",
+    "title": "Negotiating a Lease Renewal",
+    "setting": "A tenant meets his property manager to discuss the rent increase in his lease renewal letter.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Rachel",
+        "role": "property manager",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Marcus",
+        "role": "tenant",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi Marcus, thanks for coming in. I take it you got the renewal letter we sent last week?"
+      },
+      {
+        "speaker": "B",
+        "text": "I did, yeah. That's actually why I wanted to talk in person. I'll be honest, the increase caught me off guard. Going from sixteen hundred to seventeen fifty is a pretty big jump."
+      },
+      {
+        "speaker": "A",
+        "text": "I understand. It's a little over nine percent, and I know that's not nothing. The owners looked at what similar units in the neighborhood are renting for, and frankly, we've been below market for a while."
+      },
+      {
+        "speaker": "B",
+        "text": "Sure, but I've been here three years. I've never paid late, I've never caused any trouble, and when the dishwasher leaked last spring, I'm the one who caught it before it reached the unit downstairs. Doesn't that count for something?"
+      },
+      {
+        "speaker": "A",
+        "text": "It absolutely does. Long-term tenants who pay on time are exactly who we want to keep. Turnover costs us money too, between cleaning, repainting and a unit sitting empty for a month or two."
+      },
+      {
+        "speaker": "B",
+        "text": "Right, so me staying is a win-win. Is there any flexibility on the number?"
+      },
+      {
+        "speaker": "A",
+        "text": "There's some, but I can't promise much. What did you have in mind?"
+      },
+      {
+        "speaker": "B",
+        "text": "Well, I was thinking something closer to sixteen fifty. And I'd be willing to sign for two years instead of one, so you'd have that stability."
+      },
+      {
+        "speaker": "A",
+        "text": "A two-year lease definitely helps your case. I can't go all the way down to sixteen fifty, though. The owners have been pretty firm. But what if we split the difference? Seventeen hundred, locked in for the full two years."
+      },
+      {
+        "speaker": "B",
+        "text": "Hmm. So no increase in the second year at all?"
+      },
+      {
+        "speaker": "A",
+        "text": "None. Same rent for twenty-four months. Given where prices are heading, that could work out in your favor."
+      },
+      {
+        "speaker": "B",
+        "text": "Maybe. There's one more thing, though. The bedroom windows are really drafty. Last winter my heating bill was through the roof. If I'm committing to two more years, I'd want those replaced, or at least properly sealed."
+      },
+      {
+        "speaker": "A",
+        "text": "That's fair. I can't promise new windows today, but I can have maintenance come out before the cold weather and seal them. And if that doesn't solve it, we'll look at replacing them."
+      },
+      {
+        "speaker": "B",
+        "text": "Could we put that in writing? Just the part about sealing them before November."
+      },
+      {
+        "speaker": "A",
+        "text": "I don't see why not. I'll draft an addendum and send it over with the new lease."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. Seventeen hundred for two years, with the windows sealed before November. I think I can live with that. Can I take a day to read the fine print before I sign?"
+      },
+      {
+        "speaker": "A",
+        "text": "Of course. Take your time. Just get it back to me by Friday so I can let the owners know."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "caught me off guard",
+        "meaning": "Surprised me because I was not expecting it or ready for it."
+      },
+      {
+        "phrase": "below market",
+        "meaning": "Lower than the usual price for similar things in the same area."
+      },
+      {
+        "phrase": "a win-win",
+        "meaning": "A situation that is good for both sides.",
+        "vocabId": "v-c-112"
+      },
+      {
+        "phrase": "split the difference",
+        "meaning": "To agree on an amount halfway between two different offers.",
+        "vocabId": "v-c-195"
+      },
+      {
+        "phrase": "through the roof",
+        "meaning": "Extremely high, much higher than normal."
+      },
+      {
+        "phrase": "addendum",
+        "meaning": "An extra section added to a contract or document."
+      },
+      {
+        "phrase": "the fine print",
+        "meaning": "The small, detailed parts of a contract that are easy to miss.",
+        "vocabId": "v-c-187"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "A tenant is negotiating the terms of his lease renewal.",
+          "A tenant is complaining about damage caused by a neighbor.",
+          "A property manager is asking a tenant to move out.",
+          "A tenant is applying to rent a different apartment."
+        ],
+        "answer": "A tenant is negotiating the terms of his lease renewal.",
+        "explanation": "Marcus came in to discuss the rent increase and agree on new terms before he renews."
+      },
+      {
+        "q": "What do they finally agree on?",
+        "options": [
+          "$1,650 a month for two years",
+          "$1,700 a month for two years",
+          "$1,750 a month for one year",
+          "$1,700 a month for the first year only"
+        ],
+        "answer": "$1,700 a month for two years",
+        "explanation": "Rachel offers seventeen hundred locked in for two years, and Marcus says he can live with that."
+      },
+      {
+        "q": "Why is Rachel probably willing to accept less than the amount in the letter?",
+        "options": [
+          "She thinks the apartment is in poor condition.",
+          "She is worried that Marcus will report the drafty windows.",
+          "Keeping a reliable tenant for two years saves the owners the cost of finding someone new.",
+          "The owners told her to lower the rent for every tenant."
+        ],
+        "answer": "Keeping a reliable tenant for two years saves the owners the cost of finding someone new.",
+        "explanation": "She says turnover costs money and that a two-year lease helps his case."
+      },
+      {
+        "q": "Which best describes how Marcus negotiates?",
+        "options": [
+          "He threatens to leave unless the rent stays the same.",
+          "He accepts the first offer without asking questions.",
+          "He gives reasons and offers something in return for a lower rent.",
+          "He refuses to discuss the windows until the rent is settled."
+        ],
+        "answer": "He gives reasons and offers something in return for a lower rent.",
+        "explanation": "He points to his good record and offers a two-year lease in exchange for a better price."
+      },
+      {
+        "q": "When Marcus says his heating bill was \"through the roof,\" he means it was",
+        "options": [
+          "paid late",
+          "extremely high",
+          "shared with his neighbors",
+          "included in the rent"
+        ],
+        "answer": "extremely high",
+        "explanation": "\"Through the roof\" means much higher than normal, which is why he wants the windows sealed."
+      }
+    ],
+    "dictation": [
+      "I'll be honest, the increase caught me off guard.",
+      "Turnover costs us money too, between cleaning, repainting and a unit sitting empty for a month or two.",
+      "I'll draft an addendum and send it over with the new lease."
+    ]
+  },
+  {
+    "id": "l3-10",
+    "stage": 3,
+    "kind": "dialogue",
+    "topic": "health",
+    "title": "A Doctor's Advice on Back Pain",
+    "setting": "A software developer sees his family doctor about lower back pain that has lasted for several weeks.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Laura",
+        "role": "family doctor",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "James",
+        "role": "patient",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "So, James, what brings you in today?"
+      },
+      {
+        "speaker": "B",
+        "text": "It's my lower back. It's been bothering me for about six weeks now. It's not unbearable, but it's always there, kind of a dull ache. And it gets worse by the end of the day."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. Did anything set it off? An injury, lifting something heavy, a fall?"
+      },
+      {
+        "speaker": "B",
+        "text": "Not that I can think of. I mean, I did help a friend move about two months ago, but it didn't really start until a couple of weeks after that."
+      },
+      {
+        "speaker": "A",
+        "text": "And what does a typical day look like for you? Are you on your feet, or mostly sitting?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sitting, mostly. I'm a software developer, so I'm at my desk eight, sometimes ten hours a day. And honestly, I don't get up as often as I should."
+      },
+      {
+        "speaker": "A",
+        "text": "That's really common. Let me ask a few quick questions to rule some things out. Any numbness or tingling in your legs? Any weakness, or trouble walking?"
+      },
+      {
+        "speaker": "B",
+        "text": "No, nothing like that."
+      },
+      {
+        "speaker": "A",
+        "text": "Any fever, or weight loss you can't explain?"
+      },
+      {
+        "speaker": "B",
+        "text": "No. Should I be worried?"
+      },
+      {
+        "speaker": "A",
+        "text": "Not at all. I ask everyone those questions because they're warning signs we don't want to miss. From what you're telling me, and from the exam, this looks like muscle strain. Sitting that long, day after day, is what we'd call a sedentary lifestyle, and it's hard on the back."
+      },
+      {
+        "speaker": "B",
+        "text": "So, do I need an X-ray or a scan? I was kind of expecting you to send me for one."
+      },
+      {
+        "speaker": "A",
+        "text": "I hear that a lot. But in a case like yours, a scan usually doesn't change what we do, and it can turn up things that look alarming but aren't actually causing the pain. So I'd rather hold off on imaging for now."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, that makes sense, I guess. So what do you recommend?"
+      },
+      {
+        "speaker": "A",
+        "text": "Two things. First, I'm going to refer you to a physical therapist. They'll give you exercises to strengthen your core and loosen up your hips. Finding the right ones can take a bit of trial and error, so be patient. Second, and this matters just as much, you need to break up the sitting. Set a timer, get up every thirty to forty-five minutes, walk around."
+      },
+      {
+        "speaker": "B",
+        "text": "I can do that. What about painkillers?"
+      },
+      {
+        "speaker": "A",
+        "text": "An over-the-counter pain reliever is fine for a short time if you need it, as long as you stick to the dose on the label. But I don't want you relying on it. Movement is the real treatment here."
+      },
+      {
+        "speaker": "B",
+        "text": "Got it. And if it doesn't get better?"
+      },
+      {
+        "speaker": "A",
+        "text": "Give it six weeks with the therapist. If you're not noticeably better by then, come back and we'll take another look. And if any of those warning signs show up, don't wait. Come in right away."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "set it off",
+        "meaning": "Caused something to start."
+      },
+      {
+        "phrase": "rule some things out",
+        "meaning": "Check and decide that some possible causes are not the reason."
+      },
+      {
+        "phrase": "warning signs",
+        "meaning": "Signals that something serious may be wrong."
+      },
+      {
+        "phrase": "a sedentary lifestyle",
+        "meaning": "A way of living with a lot of sitting and very little physical activity.",
+        "vocabId": "v-g-310"
+      },
+      {
+        "phrase": "hold off on",
+        "meaning": "To wait before doing something; to delay it for now."
+      },
+      {
+        "phrase": "trial and error",
+        "meaning": "Trying different things until you find what works.",
+        "vocabId": "v-g-134"
+      },
+      {
+        "phrase": "over-the-counter",
+        "meaning": "Able to be bought at a store without a doctor's prescription."
+      },
+      {
+        "phrase": "take another look",
+        "meaning": "Examine something again to check it more carefully."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is this conversation mainly about?",
+        "options": [
+          "A patient gets advice about ongoing back pain.",
+          "A patient asks for test results from a recent scan.",
+          "A doctor explains a serious injury from a fall.",
+          "A physical therapist teaches a patient new exercises."
+        ],
+        "answer": "A patient gets advice about ongoing back pain.",
+        "explanation": "James describes six weeks of back pain, and the doctor explains what he should do."
+      },
+      {
+        "q": "How often does the doctor tell James to get up from his desk?",
+        "options": [
+          "Every ten minutes",
+          "Every thirty to forty-five minutes",
+          "Every two hours",
+          "Only at lunchtime"
+        ],
+        "answer": "Every thirty to forty-five minutes",
+        "explanation": "She tells him to set a timer and get up every thirty to forty-five minutes."
+      },
+      {
+        "q": "Why does the doctor ask about numbness, weakness, fever and weight loss?",
+        "options": [
+          "She thinks James has caught an infection.",
+          "She asks every patient so she does not miss signs of a more serious problem.",
+          "She needs the answers before she can order a scan.",
+          "She believes the pain started when he helped a friend move."
+        ],
+        "answer": "She asks every patient so she does not miss signs of a more serious problem.",
+        "explanation": "She says she asks everyone because they are warning signs she does not want to miss."
+      },
+      {
+        "q": "How does James react when the doctor says he does not need a scan?",
+        "options": [
+          "He insists on having one anyway.",
+          "He is relieved because he is afraid of hospitals.",
+          "He expected one, but he accepts her reasons.",
+          "He thinks she is not taking him seriously."
+        ],
+        "answer": "He expected one, but he accepts her reasons.",
+        "explanation": "He says he was expecting a scan, then says \"that makes sense, I guess.\""
+      },
+      {
+        "q": "When the doctor says \"I'd rather hold off on imaging,\" she means she wants to",
+        "options": [
+          "cancel the scan completely",
+          "do the scan immediately",
+          "wait before deciding on a scan",
+          "send him to another doctor for a scan"
+        ],
+        "answer": "wait before deciding on a scan",
+        "explanation": "\"Hold off on\" means to delay something, not to cancel it forever."
+      }
+    ],
+    "dictation": [
+      "It's not unbearable, but it's always there, kind of a dull ache.",
+      "I ask everyone those questions because they're warning signs we don't want to miss.",
+      "Set a timer, get up every thirty to forty-five minutes, walk around."
+    ]
+  },
+  {
+    "id": "l3-11",
+    "stage": 3,
+    "kind": "talk",
+    "topic": "environment",
+    "title": "Why Cities Run Hot",
+    "setting": "A university lecturer explains the urban heat island effect to a class of first-year geography students.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Diane",
+        "role": "lecturer in urban geography",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good morning, everyone. Last week we looked at how cities affect air quality. Today I want to turn to something closely related, which is temperature, and specifically a phenomenon known as the urban heat island."
+      },
+      {
+        "speaker": "A",
+        "text": "So, what is it? Put simply, an urban heat island is a city, or part of a city, that's noticeably warmer than the countryside around it. The difference is often small during the day, but it tends to be most obvious at night. I'll come back to why in a moment."
+      },
+      {
+        "speaker": "A",
+        "text": "There are three main causes I'd like you to note down. The first is surfaces. Asphalt, concrete and dark roofs absorb a great deal of the sun's energy during the day and then release it slowly after sunset. That's why a city street can still feel warm at midnight, long after a nearby field has cooled down."
+      },
+      {
+        "speaker": "A",
+        "text": "The second cause is the loss of vegetation. Trees and plants cool the air around them, partly by providing shade and partly through evapotranspiration, which is basically water evaporating from leaves and soil. When we replace parks and trees with buildings and parking lots, we lose that natural cooling."
+      },
+      {
+        "speaker": "A",
+        "text": "The third cause is human activity itself. Air conditioners, cars, factories, even the lights in office buildings all give off waste heat. And here's the irony. The hotter a city gets, the more people turn on their air conditioning, which pushes even more heat into the street outside."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, why does this matter? It's not only a question of comfort. During heat waves, warmer nights mean the body never really gets a chance to recover, and that's a particular risk for older people and anyone with heart or lung conditions. There's also an energy cost, since cooling buildings uses a lot of electricity."
+      },
+      {
+        "speaker": "A",
+        "text": "So, what can cities do? Broadly speaking, the solutions fall into two groups. The first is to change surfaces. Cool roofs, which are painted white or coated with reflective materials, bounce sunlight back instead of absorbing it. Some cities are also experimenting with lighter-colored pavement."
+      },
+      {
+        "speaker": "A",
+        "text": "The second group involves bringing nature back in. Planting street trees, creating small pocket parks, and adding green roofs, which are roofs covered with plants, can all lower local temperatures."
+      },
+      {
+        "speaker": "A",
+        "text": "Each of these is a step in the right direction. I should add a word of caution, though. None of these measures is a silver bullet. Trees take years to grow, and they need water and maintenance. Reflective surfaces can create glare. And there's a link to social inequality here, too. In many cities, wealthier neighborhoods already have more trees, so the people who most need cooling are often the last to get it."
+      },
+      {
+        "speaker": "A",
+        "text": "For next week, I'd like you to choose one neighborhood you know well and think about which of these strategies would make the most sense there, and why. We'll discuss your ideas in the seminar."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "put simply",
+        "meaning": "Said in an easy way, without technical details."
+      },
+      {
+        "phrase": "give off",
+        "meaning": "To send out heat, light, smoke or a smell."
+      },
+      {
+        "phrase": "waste heat",
+        "meaning": "Heat that machines produce as a side effect and that is not used for anything."
+      },
+      {
+        "phrase": "broadly speaking",
+        "meaning": "In general, without looking at every detail."
+      },
+      {
+        "phrase": "a step in the right direction",
+        "meaning": "An action that helps, even if it does not solve the whole problem.",
+        "vocabId": "v-g-119"
+      },
+      {
+        "phrase": "a silver bullet",
+        "meaning": "A single, simple solution that fixes a difficult problem completely."
+      },
+      {
+        "phrase": "social inequality",
+        "meaning": "Unfair differences between groups in a society, for example in money or opportunities.",
+        "vocabId": "v-g-330"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of the lecture?",
+        "options": [
+          "To explain what urban heat islands are, why they happen and how cities can respond",
+          "To argue that air conditioning should be banned in large cities",
+          "To compare air quality in cities and in the countryside",
+          "To describe how trees grow in different climates"
+        ],
+        "answer": "To explain what urban heat islands are, why they happen and how cities can respond",
+        "explanation": "She defines the effect, gives three causes, explains why it matters and then discusses solutions."
+      },
+      {
+        "q": "According to the lecturer, when is the difference in temperature usually most obvious?",
+        "options": [
+          "In the early morning",
+          "At midday",
+          "At night",
+          "During the winter"
+        ],
+        "answer": "At night",
+        "explanation": "She says the difference is often small during the day but most obvious at night."
+      },
+      {
+        "q": "What is the \"irony\" she mentions about air conditioning?",
+        "options": [
+          "It is cheaper to use in cities than in the countryside.",
+          "It cools buildings inside but adds more heat to the street outside.",
+          "It works better in older buildings than in new ones.",
+          "It is used less during heat waves than at other times."
+        ],
+        "answer": "It cools buildings inside but adds more heat to the street outside.",
+        "explanation": "People use it because of the heat, but it pushes even more heat outdoors."
+      },
+      {
+        "q": "What is the lecturer's attitude toward the solutions she describes?",
+        "options": [
+          "She believes they will fully solve the problem within a few years.",
+          "She thinks they are useless and too expensive.",
+          "She supports them but points out their limits.",
+          "She prefers cool roofs and rejects the idea of planting trees."
+        ],
+        "answer": "She supports them but points out their limits.",
+        "explanation": "She calls them a step in the right direction but adds that none is a silver bullet."
+      },
+      {
+        "q": "When she says \"None of these measures is a silver bullet,\" she means that",
+        "options": [
+          "the measures are too expensive for most cities",
+          "no single measure will solve the problem on its own",
+          "the measures have never been tested",
+          "only wealthy neighborhoods will benefit"
+        ],
+        "answer": "no single measure will solve the problem on its own",
+        "explanation": "A silver bullet is one simple solution that fixes everything, and she says none of these is one."
+      }
+    ],
+    "dictation": [
+      "The difference is often small during the day, but it tends to be most obvious at night.",
+      "None of these measures is a silver bullet.",
+      "Trees take years to grow, and they need water and maintenance."
+    ]
+  },
+  {
+    "id": "l3-12",
+    "stage": 3,
+    "kind": "dialogue",
+    "topic": "shopping",
+    "title": "Faulty Headphones at the Returns Desk",
+    "setting": "A customer tries to return headphones that stopped working properly after the store's return period ended.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tanya",
+        "role": "customer service associate",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Kevin",
+        "role": "customer",
+        "voice": "male"
+      },
+      {
+        "id": "C",
+        "name": "Luis",
+        "role": "store manager",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "text": "Hi. I'd like to return these headphones, please. The left side has started crackling, and sometimes it cuts out completely."
+      },
+      {
+        "speaker": "A",
+        "text": "Sorry to hear that. Do you have the receipt?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yes, it's right here. I bought them about five or six weeks ago."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, let me look it up. Hmm. So, it looks like these were purchased forty-one days ago. Our return window for electronics is thirty days, so unfortunately I can't issue a refund."
+      },
+      {
+        "speaker": "B",
+        "text": "Right, but I'm not returning them because I changed my mind. They're faulty. That's got to be different, right?"
+      },
+      {
+        "speaker": "A",
+        "text": "I understand, and you're right that it sounds like a defect. In that case, though, it's covered by the manufacturer's warranty, not by our return policy. You'd contact them directly, and they'd repair or replace them."
+      },
+      {
+        "speaker": "B",
+        "text": "And how long does that usually take?"
+      },
+      {
+        "speaker": "A",
+        "text": "It depends on the brand. Typically two to three weeks, sometimes longer, because you'd have to ship them back."
+      },
+      {
+        "speaker": "B",
+        "text": "Three weeks without headphones. I use these every day for work calls. I was really hoping to walk out of here with a pair that works. Is there anyone else I could speak to about this?"
+      },
+      {
+        "speaker": "A",
+        "text": "Sure, let me grab my manager. One moment."
+      },
+      {
+        "speaker": "C",
+        "text": "Hi there, I'm Luis, the store manager. Tanya filled me in. So the left earcup is crackling?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah. Here, you can hear it if you turn the volume up. It started about a week ago, and it's been getting worse."
+      },
+      {
+        "speaker": "C",
+        "text": "Oh, yeah, I can hear that. That's definitely not normal. Okay, here's what I can do. I can't give you a refund, since we're past the thirty days. But because it's clearly a defect and you've still got the original box, I can do a straight exchange for the same model, as a goodwill gesture."
+      },
+      {
+        "speaker": "B",
+        "text": "That would be great, honestly. That's really all I wanted."
+      },
+      {
+        "speaker": "C",
+        "text": "The only catch is we're out of black in this model. We've got it in silver, or I can order the black one, and it should arrive in three to five business days."
+      },
+      {
+        "speaker": "B",
+        "text": "Silver's fine. I'm not that fussy about the color. I just need them to work."
+      },
+      {
+        "speaker": "C",
+        "text": "Perfect. Tanya will process the exchange for you. And I'll note on the receipt that this was an exchange for a defect, so if anything happens with the new pair, there's a record of it."
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks. I really appreciate you going the extra mile."
+      },
+      {
+        "speaker": "A",
+        "text": "No problem. I'll just need you to sign here, and you're all set."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "return window",
+        "meaning": "The period of time when a store lets you bring something back."
+      },
+      {
+        "phrase": "issue a refund",
+        "meaning": "To give a customer their money back.",
+        "vocabId": "v-c-133"
+      },
+      {
+        "phrase": "covered by",
+        "meaning": "Included in and paid for by an agreement, such as a warranty or insurance."
+      },
+      {
+        "phrase": "filled me in",
+        "meaning": "Told me the details I needed to know."
+      },
+      {
+        "phrase": "a goodwill gesture",
+        "meaning": "Something kind you do for a customer to keep a good relationship, even if you don't have to.",
+        "vocabId": "v-c-150"
+      },
+      {
+        "phrase": "the only catch",
+        "meaning": "The one problem or disadvantage in an otherwise good offer."
+      },
+      {
+        "phrase": "fussy",
+        "meaning": "Hard to please; caring a lot about small details."
+      },
+      {
+        "phrase": "going the extra mile",
+        "meaning": "Doing more than you are required to do to help someone.",
+        "vocabId": "v-c-115"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main situation in this conversation?",
+        "options": [
+          "A customer wants to return headphones because he found a cheaper pair.",
+          "A customer is complaining that a store employee was rude to him.",
+          "A customer has faulty headphones, but he bought them more than thirty days ago.",
+          "A customer wants to order headphones in a different color."
+        ],
+        "answer": "A customer has faulty headphones, but he bought them more than thirty days ago.",
+        "explanation": "The headphones are crackling, but the purchase was forty-one days ago, which is outside the return window."
+      },
+      {
+        "q": "What does Tanya first suggest Kevin do?",
+        "options": [
+          "Contact the manufacturer under the warranty",
+          "Buy a new pair at a discount",
+          "Come back with the original receipt",
+          "Wait for the black model to arrive"
+        ],
+        "answer": "Contact the manufacturer under the warranty",
+        "explanation": "She explains that a defect is covered by the manufacturer's warranty, not the store's return policy."
+      },
+      {
+        "q": "Why is Luis willing to exchange the headphones?",
+        "options": [
+          "Kevin bought them less than thirty days ago.",
+          "The fault is clear, and Kevin still has the original box.",
+          "The store is trying to sell its silver models.",
+          "Kevin threatened to write a bad review."
+        ],
+        "answer": "The fault is clear, and Kevin still has the original box.",
+        "explanation": "Luis hears the crackling and says the exchange is possible because it is clearly a defect and the box is there."
+      },
+      {
+        "q": "Which best describes Kevin's behavior at the desk?",
+        "options": [
+          "Rude and impatient",
+          "Polite but persistent",
+          "Confused about what he wants",
+          "Ready to give up after the first answer"
+        ],
+        "answer": "Polite but persistent",
+        "explanation": "He stays calm and thanks the staff, but he keeps explaining his problem and asks to speak to someone else."
+      },
+      {
+        "q": "When Luis says \"The only catch is we're out of black,\" he means",
+        "options": [
+          "the exchange has one small disadvantage",
+          "the store has caught a mistake on the receipt",
+          "the black model has the same fault",
+          "Kevin must pay extra for black"
+        ],
+        "answer": "the exchange has one small disadvantage",
+        "explanation": "\"The only catch\" introduces the one problem in an offer that is otherwise good."
+      }
+    ],
+    "dictation": [
+      "I'm not returning them because I changed my mind.",
+      "I can't give you a refund, since we're past the thirty days.",
+      "I was really hoping to walk out of here with a pair that works."
+    ]
+  },
+  {
+    "id": "l3-13",
+    "stage": 3,
+    "kind": "talk",
+    "topic": "learning",
+    "title": "Getting Past the Intermediate Plateau",
+    "setting": "The host of a learning podcast answers listeners who feel they have stopped making progress.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Owen",
+        "role": "podcast host",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hey, everyone, and welcome back to the show. So, today I want to talk about something a lot of you have written in about, and it's what people call the intermediate plateau."
+      },
+      {
+        "speaker": "A",
+        "text": "Here's the situation. You've been learning a language, or the guitar, or coding, for a couple of years. At the beginning, progress was fast. Every week you could do something new. And then, somewhere along the way, you hit a wall. You're still putting in the hours, but you don't feel like you're getting any better."
+      },
+      {
+        "speaker": "A",
+        "text": "First of all, if that's you, you're not alone, and it doesn't mean you've reached your limit. I'd actually argue it's a sign that you've done the easy part well."
+      },
+      {
+        "speaker": "A",
+        "text": "Think about it this way. When you're a beginner, almost everything you learn is high frequency. The most common words, the basic grammar, the chords that show up in every other song. Each new thing makes a big, visible difference. But once you've got the basics down, the gains get smaller and harder to notice. Learning one more word for annoyed doesn't feel like a breakthrough, even though it all adds up."
+      },
+      {
+        "speaker": "A",
+        "text": "The second reason is a bit less comfortable. A lot of us, myself included, get stuck because we keep doing what feels productive rather than what actually stretches us. We reread our notes, we watch shows we already understand, we practice the pieces we can already play. It feels good, but it's basically maintenance."
+      },
+      {
+        "speaker": "A",
+        "text": "So what actually helps? I've got three suggestions. Number one, make your weaknesses visible. Record yourself speaking for two minutes, then listen back and write down every place you hesitated or reached for a simpler word. That list is your real study plan."
+      },
+      {
+        "speaker": "A",
+        "text": "Number two, get feedback from someone who won't just be polite. Friends tend to say you sound great. A good teacher, or even a careful comparison with a model answer, will show you what's missing."
+      },
+      {
+        "speaker": "A",
+        "text": "And number three, which is the hardest, get comfortable being uncomfortable. If a practice session feels easy, it's probably too easy. You want tasks that are just slightly beyond what you can do, where you make mistakes, but you can see why."
+      },
+      {
+        "speaker": "A",
+        "text": "One last thing. Progress at this stage often shows up only in hindsight. You won't notice it from one week to the next. But compare yourself to where you were six months ago, and I think you'll be surprised at how far you've come. So keep a record. Save a recording or a piece of writing every month. Then, on the days you feel stuck, you'll have proof that you've come a long way."
+      },
+      {
+        "speaker": "A",
+        "text": "That's it for today. Keep at it, send me your questions, and I'll see you next week."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "written in",
+        "meaning": "Sent a message or letter to a show, newspaper or company."
+      },
+      {
+        "phrase": "hit a wall",
+        "meaning": "To reach a point where you cannot make any more progress.",
+        "vocabId": "v-g-188"
+      },
+      {
+        "phrase": "putting in the hours",
+        "meaning": "Spending a lot of time working or practicing."
+      },
+      {
+        "phrase": "got the basics down",
+        "meaning": "Have learned the simple, essential parts of a skill well."
+      },
+      {
+        "phrase": "stretches us",
+        "meaning": "Makes us use more skill or effort than usual, so we improve."
+      },
+      {
+        "phrase": "in hindsight",
+        "meaning": "When you look back at something after it has happened.",
+        "vocabId": "v-g-113"
+      },
+      {
+        "phrase": "come a long way",
+        "meaning": "Made a lot of progress.",
+        "vocabId": "v-g-118"
+      },
+      {
+        "phrase": "keep at it",
+        "meaning": "Continue working hard at something, even when it is difficult.",
+        "vocabId": "v-g-067"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main topic of this episode?",
+        "options": [
+          "Why learners stop feeling progress at the intermediate stage, and what they can do about it",
+          "How to choose between learning a language, the guitar or coding",
+          "Why beginners should study grammar before vocabulary",
+          "How to find a good teacher at a low price"
+        ],
+        "answer": "Why learners stop feeling progress at the intermediate stage, and what they can do about it",
+        "explanation": "Owen explains two reasons for the plateau and then gives three suggestions to get past it."
+      },
+      {
+        "q": "What does Owen suggest doing after recording yourself speaking?",
+        "options": [
+          "Send the recording to a friend for praise",
+          "Delete it and record a better version",
+          "Listen back and list every place you hesitated or used a simpler word",
+          "Compare it with recordings by native speakers only"
+        ],
+        "answer": "Listen back and list every place you hesitated or used a simpler word",
+        "explanation": "He says to listen back and write down each hesitation, because that list is your real study plan."
+      },
+      {
+        "q": "What does Owen suggest about feedback from friends?",
+        "options": [
+          "It is the most honest feedback you can get.",
+          "It may be too kind to show you what you need to fix.",
+          "It is useful only for beginners.",
+          "It is better than feedback from a teacher."
+        ],
+        "answer": "It may be too kind to show you what you need to fix.",
+        "explanation": "He says friends tend to say you sound great, while a teacher will show you what's missing."
+      },
+      {
+        "q": "What is Owen's overall attitude toward the plateau?",
+        "options": [
+          "He thinks it means most learners have reached their natural limit.",
+          "He sees it as normal and believes learners can get past it.",
+          "He thinks it can only be solved by paying for classes.",
+          "He believes it is mainly caused by lazy learners."
+        ],
+        "answer": "He sees it as normal and believes learners can get past it.",
+        "explanation": "He says listeners are not alone, calls it a sign of good early work, and offers practical steps."
+      },
+      {
+        "q": "When Owen says that rereading notes is \"basically maintenance,\" he means it",
+        "options": [
+          "keeps your current level but does not really improve it",
+          "is the most effective way to study",
+          "repairs mistakes you made in the past",
+          "takes too much time to be worth doing"
+        ],
+        "answer": "keeps your current level but does not really improve it",
+        "explanation": "Maintenance keeps something as it is, so he means these habits feel good but don't push you forward."
+      }
+    ],
+    "dictation": [
+      "You're still putting in the hours, but you don't feel like you're getting any better.",
+      "If a practice session feels easy, it's probably too easy.",
+      "Progress at this stage often shows up only in hindsight."
+    ]
+  },
+  {
+    "id": "l3-14",
+    "stage": 3,
+    "kind": "dialogue",
+    "topic": "technology and society",
+    "title": "An AI Assistant at City Hall",
+    "setting": "Three friends debate a local news story about their city's plan to let an AI assistant answer non-emergency calls.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Priya",
+        "role": "friend",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Sam",
+        "role": "friend",
+        "voice": "male"
+      },
+      {
+        "id": "C",
+        "name": "Elena",
+        "role": "friend",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Did you guys see the story about the city's new phone line? They're going to have an AI assistant answer the non-emergency calls, like potholes and missed trash pickups."
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah, I read that this morning. Honestly, I think it's long overdue. Last time I called about a broken streetlight, I was on hold for forty minutes."
+      },
+      {
+        "speaker": "C",
+        "text": "Sure, but is a chatbot actually going to fix that? It might just mean you wait less time to talk to something that can't help you."
+      },
+      {
+        "speaker": "B",
+        "text": "That's a bit cynical, isn't it? Most of those calls are really simple. Somebody reports a pothole on Fifth Street. You don't need a person to log that."
+      },
+      {
+        "speaker": "A",
+        "text": "I'm kind of in the middle on this one. For simple stuff, fine. But what about people who don't speak English well, or older people who get flustered talking to a machine? My grandmother would just hang up."
+      },
+      {
+        "speaker": "C",
+        "text": "Exactly. And the article said they're cutting call center jobs to pay for it. So it's not just about convenience. Real people are losing their jobs."
+      },
+      {
+        "speaker": "B",
+        "text": "Hold on, I don't think it said cutting. I'm pretty sure it said they wouldn't fill positions when people leave. Which isn't the same thing."
+      },
+      {
+        "speaker": "C",
+        "text": "Okay, fair enough. But the end result is still fewer people answering phones."
+      },
+      {
+        "speaker": "A",
+        "text": "Well, to be fair, the article also said you can ask to speak to a person at any point. If that actually works, it deals with a lot of the concerns."
+      },
+      {
+        "speaker": "C",
+        "text": "If it actually works. That's a big if. Every company says you can reach a human, and then you spend ten minutes shouting at your phone."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, I'll give you that. We've all been there."
+      },
+      {
+        "speaker": "A",
+        "text": "I think what bothers me more is accountability. If the system records a complaint wrong, or just loses it, who's responsible? With a person, at least there's a name and a reference number."
+      },
+      {
+        "speaker": "B",
+        "text": "Let me play devil's advocate for a second. The system would give you a reference number too, probably faster. And it doesn't have bad days."
+      },
+      {
+        "speaker": "C",
+        "text": "No, but it can be confidently wrong, which is arguably worse."
+      },
+      {
+        "speaker": "A",
+        "text": "So maybe the real question isn't whether they use AI, but how they test it. Like, run it alongside the human team for a few months and actually compare the results."
+      },
+      {
+        "speaker": "B",
+        "text": "That's reasonable. I'd support a trial period, as long as they publish the results."
+      },
+      {
+        "speaker": "C",
+        "text": "I could live with that too. I'm not against the technology. I just don't want saving money to be the only measure of success."
+      },
+      {
+        "speaker": "A",
+        "text": "See? We actually agree more than it sounded like five minutes ago."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "long overdue",
+        "meaning": "Should have happened a long time ago."
+      },
+      {
+        "phrase": "cynical",
+        "meaning": "Believing that people or plans will probably fail or have bad motives.",
+        "vocabId": "v-w-03-085"
+      },
+      {
+        "phrase": "flustered",
+        "meaning": "Nervous and confused, so you cannot think clearly."
+      },
+      {
+        "phrase": "to be fair",
+        "meaning": "Used before you add a point that makes a criticism less strong.",
+        "vocabId": "v-g-007"
+      },
+      {
+        "phrase": "a big if",
+        "meaning": "Something that is very uncertain to happen."
+      },
+      {
+        "phrase": "I'll give you that",
+        "meaning": "I admit that your point is correct."
+      },
+      {
+        "phrase": "play devil's advocate",
+        "meaning": "To argue the other side, even if you don't fully believe it, to test an idea.",
+        "vocabId": "v-g-083"
+      },
+      {
+        "phrase": "accountability",
+        "meaning": "Being responsible for what happens and having to explain it."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What are the friends mainly doing in this conversation?",
+        "options": [
+          "Complaining about a pothole on their street",
+          "Debating the good and bad sides of the city's plan",
+          "Planning to apply for jobs at the city call center",
+          "Testing a new AI assistant on their phones"
+        ],
+        "answer": "Debating the good and bad sides of the city's plan",
+        "explanation": "They discuss waiting times, older callers, jobs and accountability, and each person takes a different view."
+      },
+      {
+        "q": "According to Sam, what did the article actually say about jobs?",
+        "options": [
+          "Every call center worker would be fired.",
+          "The city would hire more staff to train the AI.",
+          "The city would not replace staff who leave.",
+          "Call center workers would move to other departments."
+        ],
+        "answer": "The city would not replace staff who leave.",
+        "explanation": "Sam says the article said they wouldn't fill positions when people leave, which is not the same as cutting jobs."
+      },
+      {
+        "q": "What does Elena mean when she says \"That's a big if\"?",
+        "options": [
+          "She thinks the option to reach a person may not work well in practice.",
+          "She agrees that the plan solves all the problems.",
+          "She did not read that part of the article.",
+          "She thinks the city should hire more people instead."
+        ],
+        "answer": "She thinks the option to reach a person may not work well in practice.",
+        "explanation": "She doubts the promise because companies often say you can reach a human when it is hard to do."
+      },
+      {
+        "q": "How do the friends feel by the end of the conversation?",
+        "options": [
+          "They still strongly disagree and decide to stop talking about it.",
+          "They all reject the use of AI completely.",
+          "They mostly agree that a tested trial with public results would be acceptable.",
+          "They all think the plan should start immediately with no changes."
+        ],
+        "answer": "They mostly agree that a tested trial with public results would be acceptable.",
+        "explanation": "Sam supports a trial if results are published, Elena could live with that, and Priya says they agree more than it seemed."
+      },
+      {
+        "q": "Priya says older people may get \"flustered\" talking to a machine. This means they may",
+        "options": [
+          "feel bored",
+          "become nervous and confused",
+          "get angry and shout",
+          "feel proud of learning something new"
+        ],
+        "answer": "become nervous and confused",
+        "explanation": "\"Flustered\" describes someone who is nervous and confused, which is why her grandmother would hang up."
+      }
+    ],
+    "dictation": [
+      "Last time I called about a broken streetlight, I was on hold for forty minutes.",
+      "So maybe the real question isn't whether they use AI, but how they test it.",
+      "I'd support a trial period, as long as they publish the results."
+    ]
+  },
+  {
+    "id": "l3-15",
+    "stage": 3,
+    "kind": "talk",
+    "topic": "history",
+    "title": "Who Decided What Time It Is?",
+    "setting": "A museum guide leads a group through a gallery about how railroads changed the way people kept time.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Thomas",
+        "role": "museum guide",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Okay, if everyone can gather around this case, we'll get started. Can you all hear me at the back? Great. So, welcome to the gallery we call Keeping Time. This room is about a question most of us never think about, which is, who decided what time it is?"
+      },
+      {
+        "speaker": "A",
+        "text": "Take a look at the pocket watch in the middle of the case. For much of the eighteen hundreds, the owner of a watch like this would have set it by a local clock, often the one on a church tower or the town hall."
+      },
+      {
+        "speaker": "A",
+        "text": "That's because back then, most towns kept their own time, based on the sun. When the sun was highest in the sky, it was noon. That worked perfectly well when hardly anyone traveled far. But it meant that a town a few dozen miles to the east would be a few minutes ahead of its neighbor."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, for most of history, nobody cared. A few minutes here or there didn't matter if you were traveling by horse. The real turning point was the railroad."
+      },
+      {
+        "speaker": "A",
+        "text": "Imagine you're running a railroad that passes through twenty towns, and each one has a slightly different time. Writing a timetable becomes a nightmare. Passengers miss connections. And, far more seriously, having two trains on the same stretch of track with two different ideas of the time is a recipe for disaster."
+      },
+      {
+        "speaker": "A",
+        "text": "So the railroads came up with a practical solution. They divided the country into a small number of time zones, and every station within a zone would use the same time. In the United States, the railroads made that switch in the eighteen eighties. For years afterward, standard time was really railroad time. It only became official law decades later."
+      },
+      {
+        "speaker": "A",
+        "text": "If you look at the map on the wall to your right, you can see how the early zones were drawn. Notice that the boundaries aren't straight lines. They tended to fall at the points where railroad routes were divided, because the system was designed around running trains, not around geography."
+      },
+      {
+        "speaker": "A",
+        "text": "And not everyone was thrilled. Some people resented being told that their noon was no longer noon. In some places, you'd see clocks showing local time and railroad time side by side, at least for a while."
+      },
+      {
+        "speaker": "A",
+        "text": "I find that a nice reminder that something we take for granted, like the time on your phone, is actually an agreement. It's a decision people made because it solved a problem."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, in the next room, we'll look at how that agreement went global, with ships and the telegraph. Please follow me, and watch your step on the way through."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "gather around",
+        "meaning": "Come together and stand in a group around something."
+      },
+      {
+        "phrase": "hardly anyone",
+        "meaning": "Almost nobody."
+      },
+      {
+        "phrase": "turning point",
+        "meaning": "A time when an important change happens.",
+        "vocabId": "v-g-040"
+      },
+      {
+        "phrase": "stretch of track",
+        "meaning": "A section of a railroad line."
+      },
+      {
+        "phrase": "a recipe for disaster",
+        "meaning": "A situation that is very likely to end badly.",
+        "vocabId": "v-g-157"
+      },
+      {
+        "phrase": "came up with",
+        "meaning": "Thought of an idea or a plan."
+      },
+      {
+        "phrase": "side by side",
+        "meaning": "Next to each other."
+      },
+      {
+        "phrase": "take for granted",
+        "meaning": "To expect something to always be there, so you don't think about it or value it.",
+        "vocabId": "v-g-143"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main subject of this part of the tour?",
+        "options": [
+          "How pocket watches were made by hand",
+          "How railroads led to standard time zones replacing local time",
+          "Why church towers were built in the center of towns",
+          "How ships first crossed the ocean using the telegraph"
+        ],
+        "answer": "How railroads led to standard time zones replacing local time",
+        "explanation": "The guide explains local time based on the sun and how railroads created time zones."
+      },
+      {
+        "q": "According to the guide, how did towns decide when it was noon?",
+        "options": [
+          "By following a national clock in the capital",
+          "By the time the first train arrived",
+          "By the moment the sun was highest in the sky",
+          "By a signal sent by telegraph"
+        ],
+        "answer": "By the moment the sun was highest in the sky",
+        "explanation": "He says that when the sun was highest in the sky, it was noon."
+      },
+      {
+        "q": "Why does the guide say the early zone boundaries were not straight lines?",
+        "options": [
+          "Mapmakers at the time made many mistakes.",
+          "They followed rivers and mountains.",
+          "They were drawn to fit how the railroads operated.",
+          "Each town voted on where the line should go."
+        ],
+        "answer": "They were drawn to fit how the railroads operated.",
+        "explanation": "He says the system was designed around running trains, not around geography."
+      },
+      {
+        "q": "What is the guide's view of standard time?",
+        "options": [
+          "He sees it as a human agreement made to solve a practical problem.",
+          "He thinks it was a mistake that should be reversed.",
+          "He believes it is based on natural laws that never change.",
+          "He thinks the people who resisted it were foolish."
+        ],
+        "answer": "He sees it as a human agreement made to solve a practical problem.",
+        "explanation": "He calls the time on your phone an agreement that people made because it solved a problem."
+      },
+      {
+        "q": "When the guide says writing a timetable \"becomes a nightmare,\" he means it becomes",
+        "options": [
+          "a job done mainly at night",
+          "extremely difficult and stressful",
+          "slightly more expensive",
+          "unnecessary"
+        ],
+        "answer": "extremely difficult and stressful",
+        "explanation": "Calling a task a nightmare means it is very hard and unpleasant to do."
+      }
+    ],
+    "dictation": [
+      "A few minutes here or there didn't matter if you were traveling by horse.",
+      "So the railroads came up with a practical solution.",
+      "It's a decision people made because it solved a problem."
+    ]
+  },
+  {
+    "id": "l3-16",
+    "stage": 3,
+    "kind": "talk",
+    "topic": "technology and lifestyle",
+    "title": "The Return of the Paper Notebook",
+    "setting": "A radio reporter presents a short feature about why some people who work on screens all day still choose paper notebooks.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Claire",
+        "role": "radio reporter",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "In a world where almost everything has moved onto a screen, you might expect the humble paper notebook to be on its way out. But walk into a small stationery store on a busy weekday afternoon, and you'll see something that seems to contradict that idea."
+      },
+      {
+        "speaker": "A",
+        "text": "The store I visited is run by a woman who opened it after twenty years of office work. She told me her customers aren't who you'd expect. Yes, there are artists and students. But there are also software engineers, project managers, and people who spend their entire working day at a keyboard."
+      },
+      {
+        "speaker": "A",
+        "text": "One of those customers, a product designer in his thirties, put it like this. He types all day, so writing by hand feels like switching to a different part of his brain. When he's stuck on a problem, he closes the laptop and sketches. No notifications, no open tabs, no temptation to check his email."
+      },
+      {
+        "speaker": "A",
+        "text": "That idea of a space without distractions came up again and again. A graduate student I spoke to takes lecture notes on paper precisely because she can't write fast enough to copy everything down. That forces her to decide what really matters, and she feels she remembers it better as a result."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, it's worth being careful here. Researchers have compared handwriting and typing for years, and the picture is more complicated than some headlines suggest. A lot seems to depend on how you take notes, not just what you take them with. Someone who types thoughtfully, in their own words, may do just as well as someone writing by hand."
+      },
+      {
+        "speaker": "A",
+        "text": "And of course, paper has obvious drawbacks. You can't search it. You can lose it. And you can't share it with a colleague on the other side of the world in two seconds."
+      },
+      {
+        "speaker": "A",
+        "text": "Several people I met had found a kind of compromise. They think on paper and store things digitally. One manager told me she starts every meeting with a blank page. Then, at the end of the day, she takes a photo of anything worth keeping and files it away."
+      },
+      {
+        "speaker": "A",
+        "text": "So is this a real trend, or just nostalgia? Probably a bit of both. But what struck me most was that nobody I spoke to was rejecting technology. Many of them admitted they're glued to their phones like everyone else. They were simply choosing, quite deliberately, when to take a step back from the screen."
+      },
+      {
+        "speaker": "A",
+        "text": "I'm Claire, and that's our feature for this week."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "on its way out",
+        "meaning": "Becoming less popular and likely to disappear soon."
+      },
+      {
+        "phrase": "contradict",
+        "meaning": "To show that an idea or statement is not true.",
+        "vocabId": "v-w-03-052"
+      },
+      {
+        "phrase": "came up again and again",
+        "meaning": "Was mentioned many times."
+      },
+      {
+        "phrase": "drawbacks",
+        "meaning": "Disadvantages or problems."
+      },
+      {
+        "phrase": "a kind of compromise",
+        "meaning": "A solution that takes something from each of two options.",
+        "vocabId": "v-w-03-022"
+      },
+      {
+        "phrase": "what struck me most",
+        "meaning": "The thing I noticed most or found most interesting."
+      },
+      {
+        "phrase": "glued to their phones",
+        "meaning": "Looking at their phones all the time.",
+        "vocabId": "v-g-239"
+      },
+      {
+        "phrase": "take a step back",
+        "meaning": "To stop for a while so you can think more clearly or calmly.",
+        "vocabId": "v-g-141"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main idea of this feature?",
+        "options": [
+          "Paper notebooks will soon replace laptops at work.",
+          "Some people who work on screens choose paper for certain tasks.",
+          "Stationery stores are struggling to find customers.",
+          "Typing notes is always better than writing by hand."
+        ],
+        "answer": "Some people who work on screens choose paper for certain tasks.",
+        "explanation": "The reporter describes tech workers and students who use paper on purpose, without rejecting technology."
+      },
+      {
+        "q": "Why does the graduate student take lecture notes on paper?",
+        "options": [
+          "Her laptop is too old to use in class.",
+          "Her professor does not allow laptops.",
+          "Writing slowly forces her to choose what is important.",
+          "She wants to sell her notes to other students."
+        ],
+        "answer": "Writing slowly forces her to choose what is important.",
+        "explanation": "She can't write fast enough to copy everything, so she has to decide what really matters."
+      },
+      {
+        "q": "What does the reporter suggest about research on handwriting and typing?",
+        "options": [
+          "It clearly proves that handwriting is better.",
+          "It has never been studied.",
+          "The results are mixed, and the way you take notes matters a lot.",
+          "It shows that typing improves memory more than handwriting."
+        ],
+        "answer": "The results are mixed, and the way you take notes matters a lot.",
+        "explanation": "She says the picture is more complicated than headlines suggest and depends on how you take notes."
+      },
+      {
+        "q": "Which best describes the reporter's attitude toward the trend?",
+        "options": [
+          "Strongly critical, because paper is old-fashioned",
+          "Balanced, showing both the benefits and the limits of paper",
+          "Excited, because she wants everyone to stop using screens",
+          "Uninterested, because she thinks it is not worth reporting"
+        ],
+        "answer": "Balanced, showing both the benefits and the limits of paper",
+        "explanation": "She reports the advantages people describe but also warns about the research and lists drawbacks."
+      },
+      {
+        "q": "When the reporter says the notebook might be \"on its way out,\" she means it might be",
+        "options": [
+          "leaving the store to be delivered",
+          "becoming less common and close to disappearing",
+          "becoming more expensive",
+          "moving to a digital format"
+        ],
+        "answer": "becoming less common and close to disappearing",
+        "explanation": "\"On its way out\" describes something that is losing popularity and may soon disappear."
+      }
+    ],
+    "dictation": [
+      "When he's stuck on a problem, he closes the laptop and sketches.",
+      "A lot seems to depend on how you take notes, not just what you take them with.",
+      "They think on paper and store things digitally."
+    ]
+  }
+]

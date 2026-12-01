@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, BookMarked, Check, Search } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookMarked, Check, Search, SlidersHorizontal, Sparkles } from "lucide-react";
 import { PHRASES, VOCAB } from "@/content";
 import { EmptyState, PageHeader, PageShell } from "@/components/page-header";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -8,10 +8,17 @@ import { Input } from "@/components/ui/input";
 import {
   buildWordCatalog,
   filterWordCatalog,
+  listProgress,
+  WORD_TYPE_LABEL,
+  WORD_TYPES,
   wordCatalogFacets,
+  wordOfTheDay,
   type WordCategory,
+  type WordCefr,
   type WordRegister,
+  type WordType,
 } from "@/lib/domain/word-catalog";
+import { LearnButton, SpeakButton } from "./word-controls";
 import { requireLearner } from "@/lib/server/auth";
 import { cn } from "@/lib/utils";
 
@@ -44,23 +51,30 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
     ? (registerValue as WordRegister)
     : undefined;
 
-  const filtered = filterWordCatalog(CATALOG, { query: q, category, stage, tag, register });
+  const typeValue = single(sp.type);
+  const type = (WORD_TYPES as string[]).includes(typeValue) ? (typeValue as WordType) : undefined;
+  const cefrValue = single(sp.cefr);
+  const cefr = ["B2", "C1", "C2"].includes(cefrValue) ? (cefrValue as WordCefr) : undefined;
+
+  const filtered = filterWordCatalog(CATALOG, { query: q, category, stage, tag, register, type, cefr });
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const requestedPage = Number.parseInt(single(sp.page), 10);
   const page = Number.isFinite(requestedPage) ? Math.min(Math.max(1, requestedPage), totalPages) : 1;
   const offset = (page - 1) * PAGE_SIZE;
   const entries = filtered.slice(offset, offset + PAGE_SIZE);
 
-  const { supabase, userId } = await requireLearner();
-  const { data: learnedRows, error } = entries.length
-    ? await supabase
-        .from("vocab_cards")
-        .select("content_id")
-        .eq("user_id", userId)
-        .in("content_id", entries.map((entry) => entry.id))
-    : { data: [], error: null };
+  const { supabase, userId, today, profile } = await requireLearner();
+  const { data: learnedRows, error } = await supabase
+    .from("vocab_cards")
+    .select("content_id")
+    .eq("user_id", userId)
+    .not("content_id", "is", null)
+    .limit(5000);
   if (error) throw new Error("Could not check your deck.");
   const learned = new Set((learnedRows ?? []).flatMap((row) => (row.content_id ? [row.content_id] : [])));
+  const progress = listProgress(CATALOG, learned);
+  const levelForToday: WordCefr = profile.current_level === "C2" || profile.current_level === "C1+" ? "C2" : profile.current_level === "C1" || profile.current_level === "B2+" ? "C1" : "B2";
+  const wotd = wordOfTheDay(CATALOG, today, levelForToday);
 
   const queryParams = (targetPage: number) => {
     const params = new URLSearchParams();
@@ -69,11 +83,25 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
     if (stage) params.set("stage", String(stage));
     if (tag) params.set("tag", tag);
     if (register) params.set("register", register);
+    if (type) params.set("type", type);
+    if (cefr) params.set("cefr", cefr);
     if (targetPage > 1) params.set("page", String(targetPage));
     return `/words${params.size ? `?${params}` : ""}`;
   };
 
-  const activeFilters = Boolean(q || category || stage || tag || register);
+  const activeFilters = Boolean(q || category || stage || tag || register || type || cefr);
+  const moreFilters = Boolean(category || stage || tag || register);
+  const listHref = (patch: { type?: WordType | null; cefr?: WordCefr | null }) => {
+    const p = new URLSearchParams();
+    if (q) p.set("q", q);
+    const t = "type" in patch ? patch.type : type;
+    const c = "cefr" in patch ? patch.cefr : cefr;
+    if (t) p.set("type", t);
+    if (c) p.set("cefr", c);
+    return `/words${p.size ? `?${p}` : ""}`;
+  };
+  const chip = (active: boolean) =>
+    cn("tap inline-flex items-center gap-2 rounded-full border px-3.5 text-sm whitespace-nowrap", active ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:border-foreground/30");
   const from = filtered.length ? offset + 1 : 0;
   const to = Math.min(offset + PAGE_SIZE, filtered.length);
 
@@ -81,7 +109,7 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
     <PageShell wide>
       <PageHeader
         title="Words & phrases"
-        subtitle={`Browse ${VOCAB.length.toLocaleString("en-US")} vocabulary items and ${PHRASES.length.toLocaleString("en-US")} client phrases. Learn any item without waiting for it in the course.`}
+        subtitle={`${(VOCAB.length + PHRASES.length).toLocaleString("en-US")} words, collocations, phrasal verbs, idioms and client phrases, each with American pronunciation, examples and the common mistake. Learn any of them now.`}
         actions={
           <Link href="/deck" className={cn(buttonVariants({ variant: "outline" }), "tap rounded-xl")}>
             <BookMarked aria-hidden /> My deck
@@ -89,8 +117,63 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
         }
       />
 
-      <form action="/words" className="mt-6 rounded-2xl border bg-card p-4">
-        <div className="grid gap-3 lg:grid-cols-[minmax(15rem,2fr)_repeat(4,minmax(8rem,1fr))]">
+      {wotd && wotd.kind === "vocab" && !activeFilters && (
+        <section aria-label="Word of the day" className="mt-6 rounded-3xl border bg-card p-5 sm:p-6">
+          <p className="flex items-center gap-2 text-sm font-medium text-flame-ink">
+            <Sparkles className="size-4" aria-hidden /> Word of the day · {wotd.cefr}
+          </p>
+          <div className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <Link href={`/words/${wotd.id}`} className="font-heading text-3xl font-medium underline-offset-4 hover:underline">
+              {wotd.phrase}
+            </Link>
+            <span className="text-muted-foreground">
+              {wotd.item.pos} · {wotd.item.ipa}
+            </span>
+          </div>
+          <p className="mt-2 text-lg">{wotd.item.meaning}</p>
+          <p className="mt-2 border-l-2 border-vocabulary pl-3 font-serif text-[16px] text-muted-foreground">{wotd.item.examples[0]}</p>
+          <div className="mt-4 flex flex-wrap gap-2">
+            <SpeakButton phrase={wotd.phrase} />
+            <LearnButton contentId={wotd.id} initialLearned={learned.has(wotd.id)} />
+          </div>
+        </section>
+      )}
+
+      <nav aria-label="Word lists" className="-mx-4 mt-6 overflow-x-auto px-4 pb-1">
+        <ul className="flex gap-2">
+          <li>
+            <Link href={listHref({ type: null })} className={chip(!type)} aria-current={!type ? "page" : undefined}>
+              All <span className="opacity-70">{CATALOG.length.toLocaleString("en-US")}</span>
+            </Link>
+          </li>
+          {WORD_TYPES.map((t) => {
+            const p = progress.get(t)!;
+            if (!p.total) return null;
+            return (
+              <li key={t}>
+                <Link href={listHref({ type: t })} className={chip(type === t)} aria-current={type === t ? "page" : undefined}>
+                  {WORD_TYPE_LABEL[t]}
+                  <span className="opacity-70">
+                    {p.learned}/{p.total.toLocaleString("en-US")}
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
+      <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Level">
+        {([null, "B2", "C1", "C2"] as const).map((c) => (
+          <Link key={c ?? "all"} href={listHref({ cefr: c })} className={chip(cefr === (c ?? undefined))}>
+            {c ?? "All levels"}
+          </Link>
+        ))}
+      </div>
+
+      <form action="/words" className="mt-4 rounded-2xl border bg-card p-4">
+        {type && <input type="hidden" name="type" value={type} />}
+        {cefr && <input type="hidden" name="cefr" value={cefr} />}
+        <div className="grid gap-3">
           <label className="grid gap-1.5">
             <span className="text-sm font-medium">Search</span>
             <span className="relative">
@@ -98,6 +181,12 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
               <Input type="search" name="q" defaultValue={q} maxLength={120} placeholder="Phrase, meaning, example…" className="h-11 rounded-xl pl-10" />
             </span>
           </label>
+        </div>
+        <details className="mt-3" open={moreFilters}>
+          <summary className="tap flex cursor-pointer items-center gap-2 text-sm font-medium">
+            <SlidersHorizontal className="size-4" aria-hidden /> More filters
+          </summary>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <label className="grid gap-1.5">
             <span className="text-sm font-medium">Category</span>
             <select name="category" defaultValue={category ?? ""} className={selectClass}>
@@ -142,7 +231,8 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
               ))}
             </select>
           </label>
-        </div>
+          </div>
+        </details>
         <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
           <p className="text-xs text-muted-foreground">Stage and register apply to vocabulary items; client phrases use situation and tone.</p>
           <div className="flex gap-2">
@@ -151,7 +241,7 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
                 Clear
               </Link>
             )}
-            <Button type="submit" className="tap rounded-xl">Apply filters</Button>
+            <Button type="submit" className="tap rounded-xl">Search</Button>
           </div>
         </div>
       </form>
@@ -186,8 +276,9 @@ export default async function WordsPage({ searchParams }: PageProps<"/words">) {
                   </div>
                   <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-muted-foreground">{description}</p>
                   <div className="mt-3 flex flex-wrap items-center gap-1.5 text-xs">
-                    <span className="rounded-full bg-muted px-2 py-0.5 capitalize">{entry.category}</span>
-                    {entry.stage && <span className="rounded-full bg-muted px-2 py-0.5">Stage {entry.stage}</span>}
+                    <span className="rounded-full bg-muted px-2 py-0.5">{WORD_TYPE_LABEL[entry.type].replace(/s$/, "")}</span>
+                    {entry.cefr && <span className="rounded-full bg-vocabulary/12 px-2 py-0.5 font-medium text-vocabulary-ink">{entry.cefr}</span>}
+                    {isVocab && entry.type === "word" && <span className="rounded-full bg-muted px-2 py-0.5">{entry.item.pos}</span>}
                     {entry.register && <span className="rounded-full bg-muted px-2 py-0.5 capitalize">{entry.register}</span>}
                     {!isVocab && <span className="rounded-full bg-client/12 px-2 py-0.5 text-client-ink capitalize">{entry.item.tone}</span>}
                   </div>

@@ -1,0 +1,1453 @@
+[
+  {
+    "id": "l2-09",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Housing",
+    "title": "Viewing a one-bedroom apartment",
+    "setting": "A man who is looking for a new home views a one-bedroom apartment with a leasing agent and asks about the rent, the lease and the neighborhood.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Rachel",
+        "role": "Leasing agent",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Marcus",
+        "role": "Apartment hunter who works from home part of the week",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi, you must be Marcus. I'm Rachel from the leasing office. Come on in. So, this is the one-bedroom we talked about on the phone."
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks for meeting me on such short notice. Oh, wow, it's a lot brighter than it looked in the photos."
+      },
+      {
+        "speaker": "A",
+        "text": "Yeah, people say that a lot. The windows face south, so you get sun most of the day. The kitchen was redone last year, too, so all the appliances are new."
+      },
+      {
+        "speaker": "B",
+        "text": "Nice. Actually, my first question is about the rent. The listing said eighteen fifty a month. Does that include utilities?"
+      },
+      {
+        "speaker": "A",
+        "text": "It includes water and trash. Electricity and internet are separate, and you'd set those up in your own name."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. And is there any flexibility on the price? I mean, I've seen a few places in this area, and honestly, rents around here have gone up a lot."
+      },
+      {
+        "speaker": "A",
+        "text": "I hear you. Soaring rents are a big topic right now. The owner won't go lower on the monthly price, but if you sign a fourteen-month lease instead of twelve, the second month is free."
+      },
+      {
+        "speaker": "B",
+        "text": "Hmm, that's interesting. So it works out a bit cheaper overall."
+      },
+      {
+        "speaker": "A",
+        "text": "Exactly. A lot of people take that option."
+      },
+      {
+        "speaker": "B",
+        "text": "Let me ask about the space, too. I work from home three days a week, so I need somewhere for a desk. Would that corner by the window work?"
+      },
+      {
+        "speaker": "A",
+        "text": "Definitely. The last tenant had a desk right there. And the building has a shared workspace on the ground floor, if you ever want a change of scenery."
+      },
+      {
+        "speaker": "B",
+        "text": "Oh, that's a nice bonus. What about getting downtown? On the other two days I commute to work, and I'd rather not drive."
+      },
+      {
+        "speaker": "A",
+        "text": "The bus stop is about two minutes from the front door, and the train station's a ten-minute walk. Public transportation is really one of the selling points here."
+      },
+      {
+        "speaker": "B",
+        "text": "Good. And what's the neighborhood like? Is it quiet at night?"
+      },
+      {
+        "speaker": "A",
+        "text": "It's mostly a residential area, so yes, pretty quiet. There's a coffee shop and a grocery store on the corner, but no bars on this street."
+      },
+      {
+        "speaker": "B",
+        "text": "That sounds about right for me. What would you need from me if I wanted to apply?"
+      },
+      {
+        "speaker": "A",
+        "text": "A completed application, proof of income, and a security deposit equal to one month's rent. We usually make a decision within two business days."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. I'm seeing one more place on Saturday, so I'd like to keep my options open until then. Is that a problem?"
+      },
+      {
+        "speaker": "A",
+        "text": "Not at all. I'll be honest with you, though. We've had a lot of interest, so I can't promise it'll still be available next week."
+      },
+      {
+        "speaker": "B",
+        "text": "Understood. Let me sleep on it, and I'll call you tomorrow either way."
+      },
+      {
+        "speaker": "A",
+        "text": "Sounds good. Here's my card. Take your time and look around before you go."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "soaring rents",
+        "meaning": "Rents that are rising very quickly.",
+        "vocabId": "v-g-412"
+      },
+      {
+        "phrase": "commute to work",
+        "meaning": "To travel regularly between your home and your workplace.",
+        "vocabId": "v-g-401"
+      },
+      {
+        "phrase": "public transportation",
+        "meaning": "Buses, trains and other transport that anyone can pay to use.",
+        "vocabId": "v-g-396"
+      },
+      {
+        "phrase": "selling points",
+        "meaning": "The good features that make something attractive to buyers or renters."
+      },
+      {
+        "phrase": "a residential area",
+        "meaning": "A part of a town where people mainly live, not work or shop.",
+        "vocabId": "v-g-400"
+      },
+      {
+        "phrase": "security deposit",
+        "meaning": "Money you pay before you move in, which you get back if you leave the place in good condition."
+      },
+      {
+        "phrase": "keep my options open",
+        "meaning": "To avoid making a final choice so that other choices are still possible.",
+        "vocabId": "v-g-121"
+      },
+      {
+        "phrase": "sleep on it",
+        "meaning": "To wait until the next day before you make a decision.",
+        "vocabId": "v-g-145"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "To complain about a broken kitchen appliance",
+          "To see an apartment and find out what renting it involves",
+          "To sign a lease for an apartment he has already chosen",
+          "To ask the owner for a lower rent after moving in"
+        ],
+        "answer": "To see an apartment and find out what renting it involves",
+        "explanation": "Marcus is viewing the apartment and asks about rent, space, transport and how to apply."
+      },
+      {
+        "q": "What does the owner offer to someone who signs a fourteen-month lease?",
+        "options": [
+          "A lower monthly rent",
+          "Free electricity and internet",
+          "One month without paying rent",
+          "A private desk in the shared workspace"
+        ],
+        "answer": "One month without paying rent",
+        "explanation": "Rachel says that with a fourteen-month lease, the second month is free."
+      },
+      {
+        "q": "Why does Rachel mention that there has been a lot of interest in the apartment?",
+        "options": [
+          "To explain why the rent recently went up",
+          "To tell Marcus that his application has been refused",
+          "To suggest that Marcus should not wait too long to decide",
+          "To show that the neighborhood is becoming noisy"
+        ],
+        "answer": "To suggest that Marcus should not wait too long to decide",
+        "explanation": "She warns him politely that someone else may rent it if he waits."
+      },
+      {
+        "q": "How does Marcus feel about the apartment at the end of the visit?",
+        "options": [
+          "Positive, but he wants some time before he decides",
+          "Disappointed, because it is darker than the photos",
+          "Certain that he will sign the lease immediately",
+          "Worried that it is too far from public transportation"
+        ],
+        "answer": "Positive, but he wants some time before he decides",
+        "explanation": "He likes many features but wants to see another place and sleep on it first."
+      },
+      {
+        "q": "When Marcus says he wants to \"keep my options open,\" what does he mean?",
+        "options": [
+          "He wants the windows to stay open during the day",
+          "He has already decided to rent a different apartment",
+          "He would like a lease with no fixed end date",
+          "He does not want to commit before seeing his other choices"
+        ],
+        "answer": "He does not want to commit before seeing his other choices",
+        "explanation": "He has one more apartment to see on Saturday, so he does not want to decide yet."
+      }
+    ],
+    "dictation": [
+      "The windows face south, so you get sun most of the day.",
+      "I work from home three days a week, so I need somewhere for a desk.",
+      "We usually make a decision within two business days."
+    ]
+  },
+  {
+    "id": "l2-10",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Health",
+    "title": "Back pain from the desk",
+    "setting": "A web designer visits his family doctor because his neck and lower back have been hurting for about a month.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Laura",
+        "role": "Family doctor",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "James",
+        "role": "Patient, a web designer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good morning, James. Have a seat. So, what brings you in today?"
+      },
+      {
+        "speaker": "B",
+        "text": "Morning. It's my neck and lower back, mainly. They've been aching for about a month, and it's getting worse, not better."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. Is the pain there all the time, or does it come and go?"
+      },
+      {
+        "speaker": "B",
+        "text": "It comes and goes. It's usually worst in the late afternoon, after I've been at my desk all day."
+      },
+      {
+        "speaker": "A",
+        "text": "And what kind of work do you do?"
+      },
+      {
+        "speaker": "B",
+        "text": "I'm a web designer, so I'm on the computer most of the day. Honestly, sometimes I look up and realize I haven't moved in three hours."
+      },
+      {
+        "speaker": "A",
+        "text": "Right. That's actually really common. Have you had any numbness or tingling in your arms or legs?"
+      },
+      {
+        "speaker": "B",
+        "text": "No, nothing like that. Just stiffness, and sometimes a dull ache."
+      },
+      {
+        "speaker": "A",
+        "text": "Good, that's reassuring. Let me take a quick look. Can you turn your head slowly to the left? And now to the right?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ouch. The right side is definitely tighter."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. From what you're describing, and from what I can see, this looks like muscle strain. Nothing serious, but it's a warning sign. A sedentary lifestyle puts a lot of pressure on your neck and back."
+      },
+      {
+        "speaker": "B",
+        "text": "So what should I do? Do I need to take medication?"
+      },
+      {
+        "speaker": "A",
+        "text": "You can take an over-the-counter painkiller for a few days if it's bad, but I don't want you relying on pills. The real fix is changing your routine."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. What kind of changes?"
+      },
+      {
+        "speaker": "A",
+        "text": "First, get up and move every thirty to forty-five minutes, even just for two minutes. Set a reminder on your phone if that helps. Second, check your screen height. The top of the screen should be roughly at eye level."
+      },
+      {
+        "speaker": "B",
+        "text": "Mine's definitely lower than that. I work on a laptop at the kitchen table most days."
+      },
+      {
+        "speaker": "A",
+        "text": "That would explain a lot. A separate keyboard and a laptop stand can make a big difference. I'd also like you to see a physical therapist for a few sessions. They'll give you some simple exercises to do at home."
+      },
+      {
+        "speaker": "B",
+        "text": "Is that covered by my insurance?"
+      },
+      {
+        "speaker": "A",
+        "text": "Most plans cover a certain number of sessions, but check with your provider first. The front desk can give you a referral today."
+      },
+      {
+        "speaker": "B",
+        "text": "Great. And how long before it gets better?"
+      },
+      {
+        "speaker": "A",
+        "text": "If you make these changes, most people feel a real difference within a few weeks. But if the pain gets worse, or you notice any numbness, come back and see me right away."
+      },
+      {
+        "speaker": "B",
+        "text": "Will do. Thanks, Doctor. I guess my body's trying to tell me something."
+      },
+      {
+        "speaker": "A",
+        "text": "Exactly. Listen to it now, and you'll avoid bigger problems later."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "come and go",
+        "meaning": "To happen sometimes and then stop, not all the time."
+      },
+      {
+        "phrase": "a warning sign",
+        "meaning": "Something that shows a bigger problem could develop later."
+      },
+      {
+        "phrase": "a sedentary lifestyle",
+        "meaning": "A way of living with a lot of sitting and very little physical activity.",
+        "vocabId": "v-g-310"
+      },
+      {
+        "phrase": "take medication",
+        "meaning": "To use medicine, such as pills, to treat a health problem.",
+        "vocabId": "v-g-308"
+      },
+      {
+        "phrase": "over-the-counter",
+        "meaning": "Describes medicine you can buy without a doctor's prescription."
+      },
+      {
+        "phrase": "make a big difference",
+        "meaning": "To have a strong, positive effect on a situation."
+      },
+      {
+        "phrase": "a referral",
+        "meaning": "A note from a doctor that sends a patient to another health professional, such as a specialist."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main problem James describes?",
+        "options": [
+          "Pain in his arms after an accident at work",
+          "Neck and back pain linked to long hours at a desk",
+          "Trouble sleeping because of stress about deadlines",
+          "Side effects from a painkiller he has been taking"
+        ],
+        "answer": "Neck and back pain linked to long hours at a desk",
+        "explanation": "He says his neck and lower back ache, especially after a full day at his desk."
+      },
+      {
+        "q": "According to the doctor, where should the top of his screen be?",
+        "options": [
+          "Slightly below his chin",
+          "At the height of the kitchen table",
+          "Roughly at eye level",
+          "A little above his head"
+        ],
+        "answer": "Roughly at eye level",
+        "explanation": "The doctor says the top of the screen should be roughly at eye level."
+      },
+      {
+        "q": "Why does the doctor most likely ask about numbness or tingling?",
+        "options": [
+          "To check for signs of a more serious problem",
+          "To decide which painkiller he should buy",
+          "To find out how often he exercises",
+          "To see whether his insurance will pay for therapy"
+        ],
+        "answer": "To check for signs of a more serious problem",
+        "explanation": "She is relieved when he says no, and she tells him to come back at once if numbness starts."
+      },
+      {
+        "q": "What is the doctor's attitude toward painkillers in this case?",
+        "options": [
+          "They are dangerous and he should never take them",
+          "They are the best long-term treatment for strain",
+          "They work faster than a physical therapist",
+          "They are fine for a few days but are not the real solution"
+        ],
+        "answer": "They are fine for a few days but are not the real solution",
+        "explanation": "She allows a painkiller for a few days but says the real fix is changing his routine."
+      },
+      {
+        "q": "When the doctor calls the pain \"a warning sign,\" what does she mean?",
+        "options": [
+          "The pain shows that he has a serious illness now",
+          "The pain suggests bigger problems could come if nothing changes",
+          "The pain is a normal part of getting older",
+          "The pain will disappear without any changes"
+        ],
+        "answer": "The pain suggests bigger problems could come if nothing changes",
+        "explanation": "She says it is nothing serious yet, but he should act now to avoid bigger problems later."
+      }
+    ],
+    "dictation": [
+      "It's usually worst in the late afternoon, after I've been at my desk all day.",
+      "Set a reminder on your phone if that helps.",
+      "A separate keyboard and a laptop stand can make a big difference."
+    ]
+  },
+  {
+    "id": "l2-11",
+    "stage": 2,
+    "kind": "talk",
+    "topic": "Learning and memory",
+    "title": "Why rereading fools you",
+    "setting": "A university lecturer gives a short talk to students about which study methods help people remember information for longer.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Diane",
+        "role": "Lecturer in educational psychology",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good afternoon, everyone. Last week we looked at how memories are formed. Today I want to focus on something more practical: what actually works when you're trying to learn something, and what only feels like it works."
+      },
+      {
+        "speaker": "A",
+        "text": "So, let's start with a quick question. When you prepare for an exam, what do most of you do? I'd guess the answer is rereading. You go back over your notes, maybe highlight the important parts, and read them again the night before."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, rereading isn't useless. But it has a big weakness. When you read the same page for the third time, it feels familiar, and that feeling tricks you into thinking you know the material. In other words, recognizing something is not the same as being able to recall it."
+      },
+      {
+        "speaker": "A",
+        "text": "This is where retrieval practice comes in. The idea is simple. Instead of putting information into your head again and again, you practice pulling it out. You close the book and try to write down everything you remember. Or you use flashcards, or you answer practice questions without looking at your notes."
+      },
+      {
+        "speaker": "A",
+        "text": "Researchers have tested this idea many times, in classrooms and in labs, and the general pattern is very consistent. Students who test themselves usually remember much more, weeks later, than students who spend the same time rereading."
+      },
+      {
+        "speaker": "A",
+        "text": "Why should that be? Well, one explanation is that every time you successfully recall something, you make it easier to find again. And interestingly, the struggle matters. If retrieval feels a bit difficult, that's often a sign the practice is working."
+      },
+      {
+        "speaker": "A",
+        "text": "The second idea I want to mention is spacing. Cramming everything into one long session the night before can get you through the exam, but you'll forget most of it soon after. If you spread the same amount of study over several days or weeks, the learning tends to last much longer."
+      },
+      {
+        "speaker": "A",
+        "text": "Put those two together, and you have a very effective approach: short, regular sessions where you test yourself, with gaps in between. It's not glamorous, and it's not always comfortable. But for lifelong learning, whether it's a language, a programming skill or medical knowledge, it's one of the most reliable methods we have."
+      },
+      {
+        "speaker": "A",
+        "text": "One last point before we move on. Many students say retrieval practice feels slower and less productive than rereading. That's a natural reaction, but it's misleading. The feeling of easy progress isn't the same as real progress."
+      },
+      {
+        "speaker": "A",
+        "text": "So, for next week, I'd like you to try a small experiment on yourselves. Pick one chapter, and instead of rereading it, test yourself on it three times during the week. Then we'll compare notes."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "in other words",
+        "meaning": "Used to say the same idea again in a clearer or simpler way.",
+        "vocabId": "v-a-169"
+      },
+      {
+        "phrase": "retrieval practice",
+        "meaning": "A way of studying where you try to remember information without looking at it."
+      },
+      {
+        "phrase": "comes in",
+        "meaning": "Becomes important or useful in a situation, as in \"this is where it comes in.\""
+      },
+      {
+        "phrase": "cramming",
+        "meaning": "Studying a lot of information in a very short time just before an exam."
+      },
+      {
+        "phrase": "get you through",
+        "meaning": "To help you manage or pass something difficult, often only just."
+      },
+      {
+        "phrase": "lifelong learning",
+        "meaning": "Continuing to learn new things during your whole life, not only at school.",
+        "vocabId": "v-g-349"
+      },
+      {
+        "phrase": "compare notes",
+        "meaning": "To share and discuss your experiences of the same thing."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main topic of the lecture?",
+        "options": [
+          "How memories are formed in the brain",
+          "Study methods that help people remember information for longer",
+          "Why exams are a poor way to measure learning",
+          "How to take better notes during lectures"
+        ],
+        "answer": "Study methods that help people remember information for longer",
+        "explanation": "The lecturer compares rereading with self-testing and spacing to show what really works."
+      },
+      {
+        "q": "According to the lecturer, what is the main weakness of rereading?",
+        "options": [
+          "It takes much more time than other methods",
+          "It makes students too tired to study well",
+          "It makes material feel familiar, so students think they know it",
+          "It only works for language learning"
+        ],
+        "answer": "It makes material feel familiar, so students think they know it",
+        "explanation": "She says familiarity tricks students into thinking they know the material."
+      },
+      {
+        "q": "What can be inferred about a student who finds self-testing difficult?",
+        "options": [
+          "The difficulty may show that the practice is helping",
+          "The student should go back to rereading",
+          "The student is not ready to take the exam",
+          "The student needs one long study session instead"
+        ],
+        "answer": "The difficulty may show that the practice is helping",
+        "explanation": "The lecturer says that when retrieval feels a bit difficult, it is often a sign it is working."
+      },
+      {
+        "q": "How does the lecturer feel about cramming?",
+        "options": [
+          "It is the most efficient way to prepare for an exam",
+          "It may help in the short term but does not lead to lasting learning",
+          "It works well if students also highlight their notes",
+          "It is harmful and never helps anyone pass an exam"
+        ],
+        "answer": "It may help in the short term but does not lead to lasting learning",
+        "explanation": "She admits cramming can get you through the exam, but says you forget most of it soon after."
+      },
+      {
+        "q": "At the end, the lecturer says, \"Then we'll compare notes.\" What does she mean?",
+        "options": [
+          "Students will check each other's handwriting",
+          "Students will copy the best lecture notes",
+          "The class will share and discuss what happened in the experiment",
+          "The class will grade each other's exams"
+        ],
+        "answer": "The class will share and discuss what happened in the experiment",
+        "explanation": "To compare notes means to talk about and compare your experiences."
+      }
+    ],
+    "dictation": [
+      "In other words, recognizing something is not the same as being able to recall it.",
+      "If retrieval feels a bit difficult, that's often a sign the practice is working.",
+      "The feeling of easy progress isn't the same as real progress."
+    ]
+  },
+  {
+    "id": "l2-12",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "Shopping and consumer rights",
+    "title": "At the returns desk",
+    "setting": "A customer brings a pair of wireless headphones back to an electronics store because one side has stopped working.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tanya",
+        "role": "Customer service associate at an electronics store",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Andre",
+        "role": "Customer returning faulty headphones",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi there, how can I help you today?"
+      },
+      {
+        "speaker": "B",
+        "text": "Hi. I'd like to return these headphones, please. I bought them here about five weeks ago, and the left side has stopped working."
+      },
+      {
+        "speaker": "A",
+        "text": "Oh, I'm sorry to hear that. Do you have the receipt with you?"
+      },
+      {
+        "speaker": "B",
+        "text": "I do. Here you go. I also have the box and the charging cable."
+      },
+      {
+        "speaker": "A",
+        "text": "Thanks. Okay, let me check. So, it looks like you bought them on the third of last month. Our standard return period is thirty days, so unfortunately they're just outside the window for a refund."
+      },
+      {
+        "speaker": "B",
+        "text": "Right, I was worried about that. But they're not working. I'm not returning them because I changed my mind. They're faulty."
+      },
+      {
+        "speaker": "A",
+        "text": "No, I completely understand, and that's a different situation. Since it's a defect, they're still covered by the manufacturer's warranty, which lasts a year."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. So what does that mean in practice? Do I have to send them somewhere?"
+      },
+      {
+        "speaker": "A",
+        "text": "There are two options. We can send them to the manufacturer for repair, which usually takes two to three weeks. Or, because they're still fairly new, I can offer you an exchange today."
+      },
+      {
+        "speaker": "B",
+        "text": "Honestly, I'm a bit worried the same thing will happen again. Could I exchange them for a different model instead?"
+      },
+      {
+        "speaker": "A",
+        "text": "Yes, you can. If the new pair costs more, you'd just pay the difference. If it costs less, we'd give you store credit for the rest."
+      },
+      {
+        "speaker": "B",
+        "text": "Store credit? I'd really rather have the money back."
+      },
+      {
+        "speaker": "A",
+        "text": "I get that. Unfortunately, after thirty days, the system won't let me process a cash refund. But let me check with my manager, just in case. One moment."
+      },
+      {
+        "speaker": "B",
+        "text": "Sure, thanks."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, good news. My manager says that since the problem is clearly a defect, she can approve a refund of the difference back to your card. She just asked me to note the issue on the return form."
+      },
+      {
+        "speaker": "B",
+        "text": "Oh, that's great. I appreciate you checking. So, which models do you have in a similar price range?"
+      },
+      {
+        "speaker": "A",
+        "text": "These two here are really popular. This one has slightly better battery life, and this one is lighter and folds up, if you travel a lot."
+      },
+      {
+        "speaker": "B",
+        "text": "I do travel quite a bit for work, so I'll go with the folding pair."
+      },
+      {
+        "speaker": "A",
+        "text": "Good choice. They're a little cheaper, so you'll get about twenty dollars back. I'll just test them in front of you before you go, so we know both sides are working."
+      },
+      {
+        "speaker": "B",
+        "text": "Perfect. I was just about to ask you that."
+      },
+      {
+        "speaker": "A",
+        "text": "And keep your new receipt somewhere safe. The warranty starts again from today."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "outside the window",
+        "meaning": "After the end of the time period when something is allowed."
+      },
+      {
+        "phrase": "changed my mind",
+        "meaning": "Made a different decision from the one you made before.",
+        "vocabId": "v-g-003"
+      },
+      {
+        "phrase": "faulty",
+        "meaning": "Not working correctly because something is wrong with it."
+      },
+      {
+        "phrase": "in practice",
+        "meaning": "In real life, as opposed to in theory or in the rules."
+      },
+      {
+        "phrase": "pay the difference",
+        "meaning": "To pay the extra amount when the new item costs more than the old one."
+      },
+      {
+        "phrase": "store credit",
+        "meaning": "Money that you can only spend in that particular store."
+      },
+      {
+        "phrase": "just in case",
+        "meaning": "Because something might be possible or useful, even if it probably is not."
+      },
+      {
+        "phrase": "price range",
+        "meaning": "The group of prices, from low to high, that you are willing to pay."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of the conversation?",
+        "options": [
+          "A customer is returning headphones that stopped working",
+          "A customer is buying a gift for a friend who travels",
+          "A customer is complaining about rude service at the store",
+          "A customer is asking how to charge his new headphones"
+        ],
+        "answer": "A customer is returning headphones that stopped working",
+        "explanation": "Andre brings back headphones because the left side has stopped working."
+      },
+      {
+        "q": "Why can't Tanya give Andre a normal refund at first?",
+        "options": [
+          "He does not have the receipt",
+          "He bought the headphones more than thirty days ago",
+          "He damaged the headphones himself",
+          "He paid in cash, not by card"
+        ],
+        "answer": "He bought the headphones more than thirty days ago",
+        "explanation": "Tanya says the standard return period is thirty days, and he bought them about five weeks ago."
+      },
+      {
+        "q": "Why does Tanya most likely offer to test the new headphones before Andre leaves?",
+        "options": [
+          "Store rules say every product must be tested twice",
+          "She thinks Andre might damage them on purpose",
+          "She wants to show him how to fold them up",
+          "She wants to make sure he does not have the same problem again"
+        ],
+        "answer": "She wants to make sure he does not have the same problem again",
+        "explanation": "Andre was worried about another fault, so testing both sides gives him confidence."
+      },
+      {
+        "q": "How would you describe Tanya's approach to the customer?",
+        "options": [
+          "Strict, because she only follows the written rules",
+          "Helpful, and willing to look for a better solution",
+          "Impatient, because she wants the conversation to end",
+          "Unsure, because she does not know the products well"
+        ],
+        "answer": "Helpful, and willing to look for a better solution",
+        "explanation": "She explains his options clearly and checks with her manager to get him a refund."
+      },
+      {
+        "q": "What does \"store credit\" mean in this conversation?",
+        "options": [
+          "A loan from the store that you pay back each month",
+          "A discount card for frequent customers",
+          "A cash refund paid back to your bank card",
+          "Money that can only be spent in that store"
+        ],
+        "answer": "Money that can only be spent in that store",
+        "explanation": "Andre prefers his money back because store credit can only be used at that store."
+      }
+    ],
+    "dictation": [
+      "I'm not returning them because I changed my mind.",
+      "If the new pair costs more, you'd just pay the difference.",
+      "I'll just test them in front of you before you go, so we know both sides are working."
+    ]
+  },
+  {
+    "id": "l2-13",
+    "stage": 2,
+    "kind": "talk",
+    "topic": "Personal finance",
+    "title": "When cheap gets expensive",
+    "setting": "The host of a personal finance podcast explains why buying the cheapest option can cost more over time.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Ben",
+        "role": "Host of a personal finance podcast",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hey everyone, welcome back to the show. I'm Ben, and this is the podcast where we talk about money without the jargon. Today's episode is about something I learned the hard way: buying cheap can actually cost you more."
+      },
+      {
+        "speaker": "A",
+        "text": "So, let me start with a story. A few years ago, I was on a tight budget. I'd just moved to a new city, and I needed a pair of winter boots. I found some for thirty dollars, and I thought, great, what a deal."
+      },
+      {
+        "speaker": "A",
+        "text": "They lasted one winter. Actually, not even a full winter. By February, my socks were wet every single day. So I bought another cheap pair. And the next year, another one. You can probably see where this is going."
+      },
+      {
+        "speaker": "A",
+        "text": "Eventually, a friend talked me into buying a good pair for about a hundred and fifty dollars. I nearly fainted at the register. But here's the thing: I still wear them. That's five winters and counting."
+      },
+      {
+        "speaker": "A",
+        "text": "There's a name for this. It's called a false economy. Basically, it's when you save a little money now, but you end up spending more in the long run."
+      },
+      {
+        "speaker": "A",
+        "text": "And it's not just about boots. Think about a cheap phone charger that breaks after a month, or skipping an oil change to save a bit of cash, and then paying for a much bigger engine repair later."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, I want to be careful here, because I'm not saying expensive is always better. Sometimes you're just paying for a brand name. And if you're living paycheck to paycheck, you don't always have the option to spend more upfront. I get that. I've been there."
+      },
+      {
+        "speaker": "A",
+        "text": "So how do you tell the difference? I use a simple rule of thumb. I ask myself two questions. First, how often will I use this? And second, what happens if it fails? If I'll use it every day, and something bad happens when it breaks, that's usually where it's worth paying for quality."
+      },
+      {
+        "speaker": "A",
+        "text": "Another trick is to think in cost per use. Those hundred-and-fifty-dollar boots? I've probably worn them five hundred times by now. That's about thirty cents a wear. The cheap ones fell apart after maybe sixty wears. That's fifty cents a wear, and wet socks on top of that."
+      },
+      {
+        "speaker": "A",
+        "text": "And on the flip side, for things you'll only use once or twice, like a costume for a party, cheap is perfectly fine. There's no point splurging on something that'll sit in a closet."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, that's it for today. This week, try picking one thing you replace often and work out its cost per use. You might be surprised. Talk soon."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "learned the hard way",
+        "meaning": "Learned something through a bad or painful experience.",
+        "vocabId": "v-g-032"
+      },
+      {
+        "phrase": "on a tight budget",
+        "meaning": "Having very little money to spend.",
+        "vocabId": "v-g-419"
+      },
+      {
+        "phrase": "a false economy",
+        "meaning": "Something that seems to save money but costs more in the end.",
+        "vocabId": "v-g-433"
+      },
+      {
+        "phrase": "in the long run",
+        "meaning": "Over a long period of time, not just now.",
+        "vocabId": "v-g-035"
+      },
+      {
+        "phrase": "living paycheck to paycheck",
+        "meaning": "Spending all your pay each month, with nothing left to save.",
+        "vocabId": "v-g-428"
+      },
+      {
+        "phrase": "rule of thumb",
+        "meaning": "A simple, practical rule based on experience, not exact science.",
+        "vocabId": "v-g-127"
+      },
+      {
+        "phrase": "on the flip side",
+        "meaning": "Used to introduce the opposite side of a situation."
+      },
+      {
+        "phrase": "splurging on",
+        "meaning": "Spending a lot of money on something you do not really need.",
+        "vocabId": "v-g-426"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main message of this episode?",
+        "options": [
+          "Expensive products are always better value",
+          "People should never buy anything secondhand",
+          "Paying more for quality can save money over time in some cases",
+          "Brand names are the best guide to quality"
+        ],
+        "answer": "Paying more for quality can save money over time in some cases",
+        "explanation": "Ben explains that cheap things can cost more in the long run, but only for some purchases."
+      },
+      {
+        "q": "Which two questions does Ben ask himself before buying something?",
+        "options": [
+          "How much it costs and whether it is on sale",
+          "How often he will use it and what happens if it fails",
+          "Whether his friends own it and if they like it",
+          "Where it was made and how long delivery takes"
+        ],
+        "answer": "How often he will use it and what happens if it fails",
+        "explanation": "He says his rule of thumb is to ask how often he will use it and what happens if it fails."
+      },
+      {
+        "q": "Why does Ben mention people who are living paycheck to paycheck?",
+        "options": [
+          "To admit that his advice is not always easy to follow",
+          "To suggest that they should borrow money for quality items",
+          "To criticize them for buying cheap products",
+          "To introduce a new product his podcast recommends"
+        ],
+        "answer": "To admit that his advice is not always easy to follow",
+        "explanation": "He recognizes that some people cannot spend more upfront, even if it saves money later."
+      },
+      {
+        "q": "What is Ben's attitude toward expensive brand-name products?",
+        "options": [
+          "He believes they are always a smart choice",
+          "He is cautious, because a high price does not always mean better quality",
+          "He thinks they are only for wealthy people",
+          "He refuses to buy them under any circumstances"
+        ],
+        "answer": "He is cautious, because a high price does not always mean better quality",
+        "explanation": "He says sometimes you are just paying for a brand name."
+      },
+      {
+        "q": "Ben says, \"And on the flip side, for things you'll only use once or twice, like a costume for a party, cheap is perfectly fine.\" What does \"on the flip side\" show here?",
+        "options": [
+          "He is repeating his earlier point in different words",
+          "He is giving an example of a false economy",
+          "He is changing the topic to a new story",
+          "He is introducing the opposite situation"
+        ],
+        "answer": "He is introducing the opposite situation",
+        "explanation": "After talking about things worth paying more for, he turns to cases where cheap is the better choice."
+      }
+    ],
+    "dictation": [
+      "Sometimes you're just paying for a brand name.",
+      "There's no point splurging on something that'll sit in a closet.",
+      "This week, try picking one thing you replace often and work out its cost per use."
+    ]
+  },
+  {
+    "id": "l2-14",
+    "stage": 2,
+    "kind": "dialogue",
+    "topic": "City life and news",
+    "title": "Should Main Street go car-free?",
+    "setting": "Three friends at a cafe discuss a news story about their city's plan to close part of its main downtown street to cars.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Sofia",
+        "role": "Graphic designer",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Tom",
+        "role": "Accountant who drives to work",
+        "voice": "male"
+      },
+      {
+        "id": "C",
+        "name": "Lena",
+        "role": "Teacher who bikes to work",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Did you two see the news this morning? The city council wants to close Main Street to cars. Just the six blocks downtown."
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah, I saw it. Honestly, I think it's a terrible idea. Where's everyone supposed to park?"
+      },
+      {
+        "speaker": "C",
+        "text": "Oh, come on, Tom. There are two parking garages right next to downtown. And nobody parks on Main Street anyway. You can never find a space."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, fair point. But what about the stores? If people can't drive right up to them, they'll just go to the mall instead."
+      },
+      {
+        "speaker": "A",
+        "text": "Actually, the article talked about that. The city wants to try it for six months first, as a pilot, and then look at what happens to local business before they decide."
+      },
+      {
+        "speaker": "B",
+        "text": "Well, I suppose that's more sensible than just doing it permanently."
+      },
+      {
+        "speaker": "C",
+        "text": "And I don't think the stores will suffer. When I'm walking or on my bike, I stop way more often. I'll see a bakery and just go in. When you're driving, you just drive past."
+      },
+      {
+        "speaker": "B",
+        "text": "Maybe for you. But not everyone can walk or cycle. What about older people, or people with disabilities?"
+      },
+      {
+        "speaker": "A",
+        "text": "That's actually my main concern too. The article said delivery vans and accessible taxis would still be allowed in the mornings, but it didn't say much more than that."
+      },
+      {
+        "speaker": "C",
+        "text": "I mean, that's something they'll have to get right. But in principle, I'm all for it. Fewer cars, cleaner air, more space for people. It just makes sense."
+      },
+      {
+        "speaker": "B",
+        "text": "In principle, sure. In practice, I think the traffic will just move to the side streets, and the people who live there will pay the price."
+      },
+      {
+        "speaker": "A",
+        "text": "Hmm. That's a good point, actually. I hadn't thought about that."
+      },
+      {
+        "speaker": "C",
+        "text": "But that's exactly why they're doing a pilot, right? To find out what really happens instead of just guessing."
+      },
+      {
+        "speaker": "B",
+        "text": "I guess. I'm still skeptical, though. These things always sound great on paper."
+      },
+      {
+        "speaker": "A",
+        "text": "So where does that leave us? Lena's for it, Tom's against it, and I'm somewhere in the middle."
+      },
+      {
+        "speaker": "C",
+        "text": "Sitting on the fence again, Sofia?"
+      },
+      {
+        "speaker": "A",
+        "text": "Hey, I'm keeping an open mind! I just want to see the results first."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, let's make a deal. If the pilot works, I'll buy you both dinner on Main Street. And I'll walk there."
+      },
+      {
+        "speaker": "C",
+        "text": "Deal. I'm holding you to that."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "fair point",
+        "meaning": "A reasonable comment that you accept is true.",
+        "vocabId": "v-g-090"
+      },
+      {
+        "phrase": "pilot",
+        "meaning": "A small test of a new plan before deciding to use it fully."
+      },
+      {
+        "phrase": "in principle",
+        "meaning": "In general, as an idea, even if the details are not yet clear."
+      },
+      {
+        "phrase": "pay the price",
+        "meaning": "To suffer the bad results of something."
+      },
+      {
+        "phrase": "on paper",
+        "meaning": "In theory or in plans, but not necessarily in real life."
+      },
+      {
+        "phrase": "Sitting on the fence",
+        "meaning": "Not choosing either side in an argument.",
+        "vocabId": "v-g-094"
+      },
+      {
+        "phrase": "keeping an open mind",
+        "meaning": "Being willing to listen to new ideas before you decide.",
+        "vocabId": "v-g-052"
+      },
+      {
+        "phrase": "holding you to that",
+        "meaning": "Making sure that you do what you promised."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What are the friends mainly discussing?",
+        "options": [
+          "Where to have dinner on Main Street",
+          "A plan to build a new shopping mall downtown",
+          "A city plan to stop cars from using part of a downtown street",
+          "The rising cost of parking in the city"
+        ],
+        "answer": "A city plan to stop cars from using part of a downtown street",
+        "explanation": "Sofia starts by saying the city council wants to close six blocks of Main Street to cars."
+      },
+      {
+        "q": "According to the article, what will the city do first?",
+        "options": [
+          "Close the street permanently and review it after a year",
+          "Test the idea for six months before making a decision",
+          "Build two new parking garages next to downtown",
+          "Ask local stores to vote on the plan"
+        ],
+        "answer": "Test the idea for six months before making a decision",
+        "explanation": "Sofia says the city wants to try it for six months as a pilot."
+      },
+      {
+        "q": "What can be inferred about Tom at the end of the conversation?",
+        "options": [
+          "He has completely changed his opinion",
+          "He refuses to accept any result of the pilot",
+          "He is still doubtful but willing to accept the pilot's results",
+          "He plans to move away from downtown"
+        ],
+        "answer": "He is still doubtful but willing to accept the pilot's results",
+        "explanation": "He says he is skeptical, but he promises dinner if the pilot works."
+      },
+      {
+        "q": "What is Sofia's attitude toward the plan?",
+        "options": [
+          "Strongly in favor, like Lena",
+          "Strongly against it, like Tom",
+          "Not interested in the topic at all",
+          "Undecided, because she wants to see evidence first"
+        ],
+        "answer": "Undecided, because she wants to see evidence first",
+        "explanation": "She says she is somewhere in the middle and wants to see the results first."
+      },
+      {
+        "q": "Tom says, \"These things always sound great on paper.\" What does he mean?",
+        "options": [
+          "The plan was printed clearly in the newspaper",
+          "Plans like this seem good in theory but may fail in reality",
+          "The plan will be too expensive for the city",
+          "Written news is more reliable than television"
+        ],
+        "answer": "Plans like this seem good in theory but may fail in reality",
+        "explanation": "On paper means in theory, so Tom doubts the plan will work as well in real life."
+      }
+    ],
+    "dictation": [
+      "There are two parking garages right next to downtown.",
+      "But that's exactly why they're doing a pilot, right?",
+      "If the pilot works, I'll buy you both dinner on Main Street."
+    ]
+  },
+  {
+    "id": "l2-15",
+    "stage": 2,
+    "kind": "talk",
+    "topic": "History and culture",
+    "title": "A short history of telling time",
+    "setting": "A museum guide leads a group of visitors through a gallery about how people have measured time.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Robert",
+        "role": "Museum guide",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Okay, if everyone can gather around this case here. Can you all hear me in the back? Great. Welcome to the Time Gallery. Over the next twenty minutes or so, we're going to look at how people have measured time, and how that changed the way we live."
+      },
+      {
+        "speaker": "A",
+        "text": "So, let's start with the simplest clock of all, which is the sun. The object in front of you is a sundial. The idea is very old. As the sun moves across the sky, the shadow moves across the face of the dial, and you read the hour from where the shadow falls."
+      },
+      {
+        "speaker": "A",
+        "text": "Of course, there's an obvious problem. What happens on a cloudy day, or at night? That's why people in several ancient civilizations also used water clocks. You can see a model of one on your left. Water drips out of a container at a steady rate, and the level inside tells you how much time has passed."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, if you'll follow me into the next room. Watch your step here. This large machine is a reconstruction of a mechanical tower clock. Clocks like this first appeared in Europe in the Middle Ages, and they were usually placed in church towers or town halls, where everyone could hear the bells."
+      },
+      {
+        "speaker": "A",
+        "text": "Here's something that surprises a lot of visitors. These early clocks weren't very accurate at all. They could gain or lose a lot of time in a single day. That's why many of them only had an hour hand. Honestly, a minute hand wouldn't have meant much."
+      },
+      {
+        "speaker": "A",
+        "text": "Things really changed in the seventeenth century with the pendulum clock, which you can see in the corner. Because a pendulum swings at a regular rate, these clocks were far more precise. For the first time, minutes really started to matter."
+      },
+      {
+        "speaker": "A",
+        "text": "And finally, this map on the wall tells one of my favorite stories. Until the nineteenth century, most towns set their clocks by the sun, so noon in one town could be several minutes different from noon in a town just down the road. Nobody really minded, until the railroads arrived."
+      },
+      {
+        "speaker": "A",
+        "text": "Imagine trying to print a train schedule when every station along the line has its own time. It was chaos. So, eventually, railroads and governments agreed on standard time zones, and that's basically the system we still use today."
+      },
+      {
+        "speaker": "A",
+        "text": "So, when you check your phone for the time later, take a second to think about it. That number on your screen is the result of thousands of years of trial and error."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, we've got about ten minutes for questions, and then you're free to explore the rest of the gallery on your own. Feel free to take photos, but please, no flash."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "gather around",
+        "meaning": "To come together in a group around someone or something."
+      },
+      {
+        "phrase": "at a steady rate",
+        "meaning": "At the same speed all the time, without getting faster or slower."
+      },
+      {
+        "phrase": "Watch your step",
+        "meaning": "Be careful where you walk, so you do not trip or fall."
+      },
+      {
+        "phrase": "gain or lose",
+        "meaning": "For a clock, to run too fast or too slow."
+      },
+      {
+        "phrase": "just down the road",
+        "meaning": "Very close by, not far away."
+      },
+      {
+        "phrase": "trial and error",
+        "meaning": "Trying different ways of doing something until you find one that works.",
+        "vocabId": "v-g-134"
+      },
+      {
+        "phrase": "Feel free to",
+        "meaning": "Used to tell someone politely that they are allowed to do something.",
+        "vocabId": "v-c-051"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main subject of the tour?",
+        "options": [
+          "How railroads were built across the country",
+          "How methods of measuring time developed",
+          "How to repair old clocks and watches",
+          "How ancient civilizations used water for farming"
+        ],
+        "answer": "How methods of measuring time developed",
+        "explanation": "The guide moves from sundials and water clocks to pendulum clocks and time zones."
+      },
+      {
+        "q": "Why did many early mechanical clocks have only an hour hand?",
+        "options": [
+          "Minute hands had not been invented yet",
+          "The church did not allow minute hands",
+          "They were not accurate enough for minutes to be useful",
+          "People could not see a minute hand from the street"
+        ],
+        "answer": "They were not accurate enough for minutes to be useful",
+        "explanation": "The guide says they could gain or lose a lot of time, so a minute hand would not mean much."
+      },
+      {
+        "q": "What does the guide suggest about life before the railroads?",
+        "options": [
+          "People did not need clocks in different towns to show exactly the same time",
+          "Most people could not read a clock",
+          "Every town used the same national time",
+          "People traveled by train using sundials"
+        ],
+        "answer": "People did not need clocks in different towns to show exactly the same time",
+        "explanation": "He says local times were different, but nobody really minded until trains arrived."
+      },
+      {
+        "q": "How does the guide feel about the story of standard time zones?",
+        "options": [
+          "He thinks it is too complicated for visitors",
+          "He finds it especially interesting",
+          "He doubts that it really happened",
+          "He believes it was a mistake"
+        ],
+        "answer": "He finds it especially interesting",
+        "explanation": "He calls it one of his favorite stories."
+      },
+      {
+        "q": "The guide says noon could be different \"in a town just down the road.\" What does \"just down the road\" mean here?",
+        "options": [
+          "On the other side of the country",
+          "On a road that goes downhill",
+          "Very close by",
+          "Along the railroad line"
+        ],
+        "answer": "Very close by",
+        "explanation": "Just down the road means not far away, so even nearby towns had different times."
+      }
+    ],
+    "dictation": [
+      "What happens on a cloudy day, or at night?",
+      "For the first time, minutes really started to matter.",
+      "Feel free to take photos, but please, no flash."
+    ]
+  },
+  {
+    "id": "l2-16",
+    "stage": 2,
+    "kind": "talk",
+    "topic": "Community",
+    "title": "The tool library on our street",
+    "setting": "A radio reporter presents a short feature about a neighborhood library where people borrow tools instead of books.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Hannah",
+        "role": "Radio reporter",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good morning, and welcome to this week's Neighbors segment. I'm Hannah. Today I'm standing in what used to be an empty storefront on a quiet residential street. Inside, the walls are covered with drills, ladders, saws, garden tools, even a pressure washer. But nothing here is for sale."
+      },
+      {
+        "speaker": "A",
+        "text": "This is a tool library. It works a lot like a book library. Members pay a small yearly fee, and then they can borrow almost anything on these shelves for up to a week."
+      },
+      {
+        "speaker": "A",
+        "text": "The idea came from a retired carpenter named Walter, who lives two doors down. He told me it started with a simple observation. Everyone on his street seemed to own the same drill, and most of those drills sat in a garage for years without being used."
+      },
+      {
+        "speaker": "A",
+        "text": "In his words, \"We had twenty drills on one block, and maybe two of them got used in a year. It seemed silly.\" So he put a note in a few mailboxes, asked people to donate tools they didn't need, and opened the doors with a couple of borrowed tables."
+      },
+      {
+        "speaker": "A",
+        "text": "That was three years ago. Today, the library is run entirely by volunteers. They check tools in and out, make small repairs, and on Saturday mornings they run free workshops on basic skills, like fixing a leaky faucet or putting up shelves."
+      },
+      {
+        "speaker": "A",
+        "text": "Of course, it hasn't all been smooth. Tools sometimes come back broken, or late, and in the early days a few never came back at all. The volunteers dealt with that by asking for a small deposit on expensive items, and it seems to have worked."
+      },
+      {
+        "speaker": "A",
+        "text": "But when you talk to members, it becomes clear that the tools are only part of the story. One young mother told me she joined to borrow a ladder, and now she knows half the people on her street. Another member, who works from home, said the Saturday workshops are often the only time he talks to people face-to-face all week."
+      },
+      {
+        "speaker": "A",
+        "text": "There's also an environmental side to it. If ten households share one lawn mower instead of buying ten, that's a lot less stuff being made, shipped and eventually thrown away. It's a small step, but a step in the right direction."
+      },
+      {
+        "speaker": "A",
+        "text": "As I was leaving, Walter was teaching a teenager how to sharpen a garden hoe. I asked him if he'd expected the library to grow like this. He laughed and said, \"Not at all. I just wanted to stop buying things I already owned.\""
+      },
+      {
+        "speaker": "A",
+        "text": "If you're thinking about starting something similar where you live, the volunteers here say the hardest part is simply getting the ball rolling. After that, they told me, the neighbors do the rest. For Neighbors, I'm Hannah."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "two doors down",
+        "meaning": "Living in the second house or building away from a place on the same street."
+      },
+      {
+        "phrase": "check tools in and out",
+        "meaning": "To record when tools are borrowed and when they are returned."
+      },
+      {
+        "phrase": "it hasn't all been smooth",
+        "meaning": "There have been some problems along the way."
+      },
+      {
+        "phrase": "only part of the story",
+        "meaning": "Not the whole truth; there is more that is important."
+      },
+      {
+        "phrase": "face-to-face",
+        "meaning": "In person, not by phone or online."
+      },
+      {
+        "phrase": "a step in the right direction",
+        "meaning": "A small action that helps you move toward a good result.",
+        "vocabId": "v-g-119"
+      },
+      {
+        "phrase": "getting the ball rolling",
+        "meaning": "Starting an activity or project so that it can continue.",
+        "vocabId": "v-g-139"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is this radio feature mainly about?",
+        "options": [
+          "A hardware store that is closing down",
+          "A local library where neighbors borrow tools",
+          "A course that trains people to become carpenters",
+          "A city program that gives away free lawn mowers"
+        ],
+        "answer": "A local library where neighbors borrow tools",
+        "explanation": "Hannah describes a tool library that works like a book library for tools."
+      },
+      {
+        "q": "How did the volunteers deal with tools that were not returned?",
+        "options": [
+          "They stopped lending expensive tools",
+          "They asked the police for help",
+          "They asked for a small deposit on expensive items",
+          "They raised the yearly fee for all members"
+        ],
+        "answer": "They asked for a small deposit on expensive items",
+        "explanation": "Hannah says a small deposit on expensive items seems to have solved the problem."
+      },
+      {
+        "q": "What does the reporter suggest is one of the most valuable results of the library?",
+        "options": [
+          "It helps neighbors get to know each other",
+          "It makes money for the neighborhood",
+          "It sells tools at very low prices",
+          "It trains teenagers for full-time jobs"
+        ],
+        "answer": "It helps neighbors get to know each other",
+        "explanation": "She says the tools are only part of the story and gives examples of members making connections."
+      },
+      {
+        "q": "What is the reporter's attitude toward the tool library?",
+        "options": [
+          "Doubtful, because she thinks it will soon close",
+          "Critical, because tools are often lost",
+          "Neutral, because she only lists facts about tools",
+          "Warm and positive, while admitting it has had problems"
+        ],
+        "answer": "Warm and positive, while admitting it has had problems",
+        "explanation": "She praises its benefits but also mentions broken and missing tools."
+      },
+      {
+        "q": "The volunteers say the hardest part is \"getting the ball rolling.\" What do they mean?",
+        "options": [
+          "Repairing broken tools",
+          "Starting the project in the first place",
+          "Finding a large enough building",
+          "Teaching children to play outside"
+        ],
+        "answer": "Starting the project in the first place",
+        "explanation": "Getting the ball rolling means starting something, and they say neighbors help after that."
+      }
+    ],
+    "dictation": [
+      "It works a lot like a book library.",
+      "It's a small step, but a step in the right direction.",
+      "Inside, the walls are covered with drills, ladders, saws, garden tools, even a pressure washer."
+    ]
+  }
+]

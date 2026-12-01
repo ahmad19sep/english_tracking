@@ -1,0 +1,217 @@
+[
+  {
+    "id": "ma-op-s1",
+    "writingType": "opinion",
+    "stage": 1,
+    "promptId": "w1-op-01",
+    "paragraphs": [
+      "On a typical working day, my alarm goes off at six-thirty, although I rarely need it, since my body has long since adjusted to the routine. The first thing I do is drink a large glass of water and open the curtains, which wakes me up far more effectively than any notification on my phone. I then take a twenty-minute walk around my neighborhood before I shower, have a light breakfast and review my calendar for the day.",
+      "Of all these habits, the morning walk helps me most. It gives me a quiet window to think through my priorities, so by the time I sit down at my desk, I usually know exactly which task deserves my full attention first.",
+      "If I could change one thing, I would stop checking client messages over breakfast. Reading an urgent request at that hour pulls me into work mode before I am ready, so I would rather wait until I am properly settled at my desk."
+    ],
+    "wordCount": 163,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "Three clear paragraphs answer the three parts of the task in order: the routine, the most helpful habit, and one change."
+      },
+      {
+        "label": "Linking",
+        "text": "Time words such as \"The first thing I do\", \"I then\" and \"by the time\" guide the reader through the morning without repeating \"and then\"."
+      },
+      {
+        "label": "Grammar",
+        "text": "The present simple describes habits, and \"If I could change one thing, I would...\" uses the second conditional for an imagined change."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Natural phrases like \"a quiet window\", \"work mode\" and \"properly settled\" sound fluent without being too formal."
+      },
+      {
+        "label": "Task",
+        "text": "Each choice comes with a reason, so the reader understands why the walk helps and why the breakfast habit should change."
+      }
+    ],
+    "keyPhrases": [
+      "has long since adjusted to the routine",
+      "far more effectively than",
+      "Of all these habits",
+      "by the time I sit down at my desk",
+      "If I could change one thing, I would"
+    ]
+  },
+  {
+    "id": "ma-ce-s1",
+    "writingType": "client_email",
+    "stage": 1,
+    "promptId": "w1-ce-01",
+    "paragraphs": [
+      "Hi Laura,",
+      "Thank you for reaching out about a website for your bakery. It sounds like a lovely project, and I would be glad to help.",
+      "My name is Sam, and I am a web developer who works mainly with small, independent businesses. Over the past few years, I have helped several cafes and local shops to launch clean, mobile-friendly websites that make it easy for customers to browse a menu and place orders online. Most recently, I built a simple pickup ordering system for a family-run deli, so its staff now spend far less time taking orders over the phone.",
+      "Before I suggest an approach, I would love to learn a little more about your bakery and what you have in mind. Would you be available for a short video call this week? Thursday or Friday afternoon (your time) would suit me well, but I am happy to work around your schedule. Twenty minutes should be plenty.",
+      "I look forward to hearing from you.",
+      "Best regards,",
+      "Sam"
+    ],
+    "wordCount": 168,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "The email follows the three points in the task: thanks, a short introduction with relevant work, and a clear next step."
+      },
+      {
+        "label": "Tone",
+        "text": "Friendly phrases like \"It sounds like a lovely project\" build warmth, while the rest stays clear and professional."
+      },
+      {
+        "label": "Task",
+        "text": "The past project is close to the client's need (menu and pickup orders), so it shows Laura that Sam understands her business."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "\"Mobile-friendly\", \"browse a menu\" and \"place orders online\" are simple, client-friendly words instead of technical jargon."
+      },
+      {
+        "label": "Grammar",
+        "text": "Polite forms such as \"Would you be available...?\" and \"I would love to...\" make the request soft but direct."
+      }
+    ],
+    "keyPhrases": [
+      "Thank you for reaching out about",
+      "I would be glad to help",
+      "I have helped several cafes and local shops to",
+      "Would you be available for a short video call this week?",
+      "I am happy to work around your schedule"
+    ]
+  },
+  {
+    "id": "ma-t2-s1",
+    "writingType": "ielts_task2",
+    "stage": 1,
+    "promptId": "w1-t2-01",
+    "paragraphs": [
+      "It is sometimes argued that university students should be required to complete a company internship before they can graduate. While I agree that work experience is enormously valuable, I believe that making it compulsory for every student would be a mistake.",
+      "Admittedly, internships offer benefits that lectures rarely can. Work experience allows students to apply theory to real problems, build professional networks and discover whether a chosen career genuinely suits them. A marketing student who spends three months managing a company's social media accounts, for instance, will graduate with practical skills that employers clearly value.",
+      "However, a universal requirement ignores the realities of many students' lives. Those with caregiving responsibilities or part-time jobs may simply be unable to work unpaid for several months, and suitable placements are scarce in some fields and regions. Such a rule could therefore penalize the least privileged students rather than prepare them.",
+      "For this reason, I am convinced that universities should actively encourage and support internships, but not make them a condition of graduation."
+    ],
+    "wordCount": 169,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "The writer gives a clear, balanced position in the introduction and keeps the same view to the end, which IELTS examiners reward."
+      },
+      {
+        "label": "Structure",
+        "text": "One paragraph accepts the benefits, one explains the problem, and a one-sentence conclusion repeats the position in new words."
+      },
+      {
+        "label": "Linking",
+        "text": "\"Admittedly\", \"However\" and \"For this reason\" show the reader exactly how each paragraph connects to the argument."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Precise words like \"compulsory\", \"universal requirement\", \"scarce\" and \"penalize\" show a wide range without sounding forced."
+      },
+      {
+        "label": "Grammar",
+        "text": "A mix of complex forms (a relative clause, \"may simply be unable to\", \"could therefore penalize\") shows control at band 9 level."
+      }
+    ],
+    "keyPhrases": [
+      "While I agree that",
+      "Work experience allows students to",
+      "ignores the realities of",
+      "rather than prepare them",
+      "For this reason, I am convinced that"
+    ]
+  },
+  {
+    "id": "ma-t1a-s1",
+    "writingType": "ielts_task1_academic",
+    "stage": 1,
+    "promptId": "w1-t1a-01",
+    "paragraphs": [
+      "The bar chart compares the average number of hours per week that adults in one city devoted to four leisure activities in 2010 and 2020.",
+      "Overall, the most striking change was a shift from television to social media, with social media overtaking TV as the most time-consuming pastime by 2020. By contrast, the figures for exercising and reading remained relatively low and changed far less.",
+      "In 2010, watching TV was by far the dominant activity, at 14 hours per week, but this figure fell to 9 hours a decade later. Over the same period, the time spent on social media almost tripled, rising from 4 to 11 hours.",
+      "The two remaining activities moved in opposite directions. Exercising rose slightly from 3 to 4 hours, whereas reading dropped from 5 to 3 hours, making it the activity that adults spent the least time on in 2020."
+    ],
+    "wordCount": 145,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "An introduction, a clear overview, and two body paragraphs that group the big changes and the small changes."
+      },
+      {
+        "label": "Task",
+        "text": "The overview names the main trend without numbers, and every figure in the body matches the chart exactly."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "The answer varies its verbs and nouns: \"fell to\", \"almost tripled\", \"rose slightly\", \"dropped from\", \"pastime\" and \"activity\"."
+      },
+      {
+        "label": "Linking",
+        "text": "\"By contrast\", \"Over the same period\" and \"whereas\" make comparisons, which the task asks for."
+      },
+      {
+        "label": "Grammar",
+        "text": "Participle clauses such as \"rising from 4 to 11 hours\" and \"making it the activity...\" add detail in a compact way."
+      }
+    ],
+    "keyPhrases": [
+      "the most striking change was",
+      "was by far the dominant activity",
+      "almost tripled, rising from",
+      "moved in opposite directions",
+      "remained relatively low"
+    ]
+  },
+  {
+    "id": "ma-t1g-s1",
+    "writingType": "ielts_task1_gt",
+    "stage": 1,
+    "promptId": "w1-t1g-01",
+    "paragraphs": [
+      "Dear Sir or Madam,",
+      "I am writing to complain about a damaged laptop bag that I recently ordered from your website. I placed the order on March 3 (order number 48215) and paid $65 for the black leather bag in medium.",
+      "On opening the package, I noticed that the buckle on the shoulder strap had snapped off and that there was a long scratch across the front panel. In addition, the main zipper is stuck halfway, so the bag cannot be closed. As the outer box was also crushed, I suspect the damage occurred during delivery.",
+      "I would be grateful if you could send a replacement as soon as possible, together with a prepaid label so that I can return the damaged item. If the bag is no longer in stock, I would prefer a full refund instead.",
+      "I look forward to your prompt reply.",
+      "Yours faithfully,",
+      "Sam Carter"
+    ],
+    "wordCount": 149,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "All three bullet points are covered: order details, a clear description of the damage, and exactly what the writer wants."
+      },
+      {
+        "label": "Tone",
+        "text": "The letter is firm but polite, and \"Dear Sir or Madam\" correctly ends with \"Yours faithfully\"."
+      },
+      {
+        "label": "Structure",
+        "text": "Each paragraph has one job, so the customer service team can find the order details and the request quickly."
+      },
+      {
+        "label": "Grammar",
+        "text": "\"On opening the package\" and \"I would be grateful if you could...\" are formal structures that suit a complaint letter."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Specific words like \"buckle\", \"snapped off\", \"crushed\" and \"prepaid label\" make the problem easy to picture."
+      }
+    ],
+    "keyPhrases": [
+      "I am writing to complain about",
+      "On opening the package, I noticed that",
+      "I suspect the damage occurred during delivery",
+      "I would be grateful if you could",
+      "I look forward to your prompt reply"
+    ]
+  }
+]

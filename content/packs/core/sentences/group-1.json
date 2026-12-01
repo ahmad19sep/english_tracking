@@ -1,0 +1,1818 @@
+[
+  {
+    "id": "sp-giving-opinion-01",
+    "function": "giving-opinion",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "In my view, ___.",
+    "use": "Use it to give your opinion clearly at the start of a sentence.",
+    "examples": [
+      "In my view, remote work suits most software teams better than office work.",
+      "In my view, the proposal needs a clearer timeline before we send it to the client.",
+      "In my view, cities should spend more on public transport than on new roads."
+    ],
+    "note": "Say \"in my view\" or \"in my opinion\", not \"according to me\". Use \"according to\" only for other people's views or for sources.",
+    "drill": {
+      "unscramble": "In my view, the homepage needs a much stronger headline.",
+      "gap": {
+        "prompt": "____, the client will accept the new price if we explain the extra features.",
+        "answer": "In my view",
+        "accept": [
+          "In my opinion",
+          "From my point of view",
+          "To my mind",
+          "As I see it",
+          "From my perspective",
+          "The way I see it"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "I think we should launch the site next week.",
+        "answer": "In my view, we should launch the site next week.",
+        "accept": [
+          "In my view we should launch the site next week."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-02",
+    "function": "giving-opinion",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I'm convinced that ___.",
+    "use": "Use it to give a firm opinion that you are sure about and ready to defend.",
+    "examples": [
+      "I'm convinced that the new onboarding flow will reduce support tickets.",
+      "I'm convinced that learning a second language makes people more patient listeners.",
+      "I'm convinced that most weekly meetings could be replaced by a short written update."
+    ],
+    "note": "Use \"convinced that\" before a full clause and \"convinced of\" before a noun (\"I'm convinced of its value\"). Don't say \"I'm convincing that\"; \"convincing\" describes something that persuades others.",
+    "drill": {
+      "unscramble": "I'm convinced that small teams make faster decisions.",
+      "gap": {
+        "prompt": "After seeing the test results, I'm ____ the redesign was worth the cost.",
+        "answer": "convinced that",
+        "accept": [
+          "convinced",
+          "fully convinced that",
+          "fully convinced",
+          "certain that",
+          "certain",
+          "sure that",
+          "sure"
+        ]
+      },
+      "transform": {
+        "instruction": "Make the opinion stronger using the pattern.",
+        "prompt": "I think the new pricing will work.",
+        "answer": "I'm convinced that the new pricing will work.",
+        "accept": [
+          "I am convinced that the new pricing will work.",
+          "I'm convinced the new pricing will work.",
+          "I am convinced the new pricing will work."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-03",
+    "function": "giving-opinion",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "As I see it, ___.",
+    "use": "Use it to introduce your personal view, especially when you speak.",
+    "examples": [
+      "As I see it, the real problem is not the budget but the deadline.",
+      "As I see it, social media has made public debate faster but shallower.",
+      "As I see it, we have two options, and both carry some risk."
+    ],
+    "note": "\"As I see it\" is a fixed phrase. Don't say \"As I am seeing it\" or leave out \"it\".",
+    "drill": {
+      "unscramble": "As I see it, we need a bigger testing budget.",
+      "gap": {
+        "prompt": "____, the client cares more about speed than about design.",
+        "answer": "As I see it",
+        "accept": [
+          "The way I see it",
+          "In my view",
+          "In my opinion",
+          "To my mind",
+          "From my perspective",
+          "From where I stand",
+          "From my point of view"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "I think the client wants a cheaper option.",
+        "answer": "As I see it, the client wants a cheaper option.",
+        "accept": [
+          "As I see it the client wants a cheaper option."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-04",
+    "function": "giving-opinion",
+    "stage": 1,
+    "register": "business",
+    "pattern": "From my perspective, ___.",
+    "use": "Use it in meetings and emails to give your view, especially when your role shapes how you see things.",
+    "examples": [
+      "From my perspective, the main risk is the integration with the payment system.",
+      "From my perspective, the project is on track, but testing needs more time.",
+      "From my perspective, flexible hours have improved the team's morale."
+    ],
+    "note": "Say \"from my perspective\", not \"in my perspective\". You can also name a role: \"from a technical perspective\".",
+    "drill": {
+      "unscramble": "From my perspective, the client needs more frequent updates.",
+      "gap": {
+        "prompt": "____, the launch date is realistic if the content arrives on time.",
+        "answer": "From my perspective",
+        "accept": [
+          "From where I stand",
+          "In my view",
+          "In my opinion",
+          "As I see it",
+          "To my mind",
+          "From my point of view",
+          "The way I see it"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it for a client email using the pattern.",
+        "prompt": "I think the budget is too small for this scope.",
+        "answer": "From my perspective, the budget is too small for this scope.",
+        "accept": [
+          "From my perspective the budget is too small for this scope."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-05",
+    "function": "giving-opinion",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "It seems to me that ___.",
+    "use": "Use it to give an opinion in a softer, more thoughtful way.",
+    "examples": [
+      "It seems to me that the team needs clearer priorities, not more tools.",
+      "It seems to me that online courses work best for people who already have strong study habits.",
+      "It seems to me that the client is worried about cost rather than quality."
+    ],
+    "note": "Keep \"to me\" when you mean your own opinion. \"It seems that\" sounds like a general impression, not a personal view.",
+    "drill": {
+      "unscramble": "It seems to me that the client wants more control.",
+      "gap": {
+        "prompt": "It ____ that we are adding features nobody has asked for.",
+        "answer": "seems to me",
+        "accept": [
+          "appears to me",
+          "strikes me"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it softer using the pattern.",
+        "prompt": "We are adding too many features.",
+        "answer": "It seems to me that we are adding too many features.",
+        "accept": [
+          "It seems to me we are adding too many features.",
+          "It seems to me that we're adding too many features.",
+          "It seems to me we're adding too many features."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-06",
+    "function": "giving-opinion",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "I would argue that ___.",
+    "use": "Use it to present your opinion as a reasoned claim, often in essays and serious discussions.",
+    "examples": [
+      "I would argue that the benefits of automation outweigh the short-term job losses.",
+      "I would argue that a clear brief saves more time than any project management tool.",
+      "I would argue that public libraries matter more now than they did twenty years ago."
+    ],
+    "note": "\"Argue that\" gives a reasoned opinion, while \"argue with someone\" means to quarrel. Don't write \"I would argue about that\" when you mean \"I would argue that\".",
+    "drill": {
+      "unscramble": "I would argue that the old system was never fit for purpose.",
+      "gap": {
+        "prompt": "I ____ that strong brands are built on consistency, not on big campaigns.",
+        "answer": "would argue",
+        "accept": [
+          "would suggest",
+          "would say",
+          "would contend",
+          "would maintain",
+          "believe",
+          "think",
+          "argue"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a more formal claim using the pattern.",
+        "prompt": "I think online reviews matter more than ads.",
+        "answer": "I would argue that online reviews matter more than ads.",
+        "accept": [
+          "I'd argue that online reviews matter more than ads.",
+          "I would argue online reviews matter more than ads.",
+          "I'd argue online reviews matter more than ads."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-07",
+    "function": "giving-opinion",
+    "stage": 2,
+    "register": "business",
+    "pattern": "My sense is that ___.",
+    "use": "Use it to share a calm, open opinion based on your experience or impression of a situation.",
+    "examples": [
+      "My sense is that the client wants a quick win before committing to the full project.",
+      "My sense is that the team is tired, not unwilling.",
+      "My sense is that younger users care less about brand names than about convenience."
+    ],
+    "note": "\"My sense is that\" shows an impression, so don't use it for facts you can prove. Don't say \"My sense says that\".",
+    "drill": {
+      "unscramble": "My sense is that the client wants a smaller first phase.",
+      "gap": {
+        "prompt": "My ____ is that they will sign if we offer a monthly payment plan.",
+        "answer": "sense",
+        "accept": [
+          "feeling",
+          "guess",
+          "hunch",
+          "instinct",
+          "impression",
+          "view",
+          "gut feeling"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it for a meeting using the pattern.",
+        "prompt": "I feel the client isn't ready to sign yet.",
+        "answer": "My sense is that the client isn't ready to sign yet.",
+        "accept": [
+          "My sense is that the client is not ready to sign yet.",
+          "My sense is the client isn't ready to sign yet.",
+          "My sense is the client is not ready to sign yet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-08",
+    "function": "giving-opinion",
+    "stage": 2,
+    "register": "informal",
+    "pattern": "If you ask me, ___.",
+    "use": "Use it in conversation to give your honest, often direct, opinion.",
+    "examples": [
+      "If you ask me, the old logo was better.",
+      "If you ask me, we're spending far too much time in meetings.",
+      "If you ask me, the city should close the downtown area to cars on weekends."
+    ],
+    "note": "This is spoken and informal, so avoid it in essays and formal reports. It can sound blunt, so use it carefully with clients.",
+    "drill": {
+      "unscramble": "If you ask me, the new dashboard is far too cluttered.",
+      "gap": {
+        "prompt": "If you ____, that meeting could have been an email.",
+        "answer": "ask me",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Make it more conversational using the pattern.",
+        "prompt": "In my opinion, the new app is too complicated.",
+        "answer": "If you ask me, the new app is too complicated.",
+        "accept": [
+          "If you ask me the new app is too complicated."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-09",
+    "function": "giving-opinion",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "There is a strong case for ___.",
+    "use": "Use it to say that an action or idea is well supported by reasons, in a balanced, formal way.",
+    "examples": [
+      "There is a strong case for teaching basic financial skills in high school.",
+      "There is a strong case for moving the client's site to a faster host.",
+      "There is a strong case for a four-day week in creative industries."
+    ],
+    "note": "Follow \"a case for\" with a noun or an -ing form, not \"to\" + verb. The opposite is \"a case against\".",
+    "drill": {
+      "unscramble": "There is a strong case for raising our hourly rate.",
+      "gap": {
+        "prompt": "Given the rising costs, there is a strong ____ simplifying the design.",
+        "answer": "case for",
+        "accept": [
+          "argument for"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it formally using the pattern.",
+        "prompt": "We should really cut the number of meetings.",
+        "answer": "There is a strong case for cutting the number of meetings.",
+        "accept": [
+          "There's a strong case for cutting the number of meetings."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-10",
+    "function": "giving-opinion",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "I'm inclined to think that ___.",
+    "use": "Use it to give a careful, tentative opinion while staying open to other views.",
+    "examples": [
+      "I'm inclined to think that the problem lies in the onboarding, not the pricing.",
+      "I'm inclined to think that shorter reports get read more carefully.",
+      "I'm inclined to think that the new rules will help renters more than landlords."
+    ],
+    "note": "\"Inclined to\" is followed by a verb: \"inclined to think\", \"inclined to agree\". It sounds softer than \"I think\", so it suits sensitive topics.",
+    "drill": {
+      "unscramble": "I'm inclined to think that the timeline is too ambitious.",
+      "gap": {
+        "prompt": "I'm ____ think that the client will want weekly updates.",
+        "answer": "inclined to",
+        "accept": [
+          "tempted to",
+          "starting to",
+          "beginning to"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it more tentative using the pattern.",
+        "prompt": "I think the timeline is too tight.",
+        "answer": "I'm inclined to think that the timeline is too tight.",
+        "accept": [
+          "I am inclined to think that the timeline is too tight.",
+          "I'm inclined to think the timeline is too tight.",
+          "I am inclined to think the timeline is too tight."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-11",
+    "function": "giving-opinion",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "What concerns me is ___.",
+    "use": "Use it to focus attention on the point you think matters most, usually a worry.",
+    "examples": [
+      "What concerns me is the lack of testing before launch.",
+      "What concerns me is that many students leave school without practical skills.",
+      "What concerns me is how we will support the site after handover."
+    ],
+    "note": "Don't say \"The thing what concerns me\". Use \"What concerns me is...\" or \"The thing that concerns me is...\". Add \"most\" for emphasis: \"What concerns me most is...\".",
+    "drill": {
+      "unscramble": "What concerns me is the lack of user testing.",
+      "gap": {
+        "prompt": "What ____ is the lack of a clear owner for the project.",
+        "answer": "concerns me",
+        "accept": [
+          "concerns me most",
+          "most concerns me",
+          "worries me",
+          "worries me most",
+          "most worries me",
+          "bothers me",
+          "troubles me"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it to put the focus on your main worry using the pattern.",
+        "prompt": "I'm worried about the lack of user testing.",
+        "answer": "What concerns me is the lack of user testing.",
+        "accept": [
+          "What concerns me most is the lack of user testing."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-12",
+    "function": "giving-opinion",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "It is hard to escape the conclusion that ___.",
+    "use": "Use it in formal writing to present a firm opinion as the logical result of the evidence.",
+    "examples": [
+      "It is hard to escape the conclusion that the project failed because of poor planning, not bad luck.",
+      "It is hard to escape the conclusion that cheap fashion carries a hidden environmental cost.",
+      "It is hard to escape the conclusion that the agency underpriced the work from the start."
+    ],
+    "note": "The phrase is \"escape the conclusion\", not \"escape from the conclusion\". Use it after you have given your reasons; it sounds odd at the very start of an essay.",
+    "drill": {
+      "unscramble": "It is hard to escape the conclusion that the plan failed.",
+      "gap": {
+        "prompt": "Looking at the numbers, it is hard to ____ that the campaign did not work.",
+        "answer": "escape the conclusion",
+        "accept": [
+          "avoid the conclusion",
+          "resist the conclusion"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it formally using the pattern.",
+        "prompt": "It's obvious the old system was too slow.",
+        "answer": "It is hard to escape the conclusion that the old system was too slow.",
+        "accept": [
+          "It's hard to escape the conclusion that the old system was too slow.",
+          "It is difficult to escape the conclusion that the old system was too slow."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-giving-opinion-13",
+    "function": "giving-opinion",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "I'd go so far as to say that ___.",
+    "use": "Use it to give a bold opinion that goes further than people might expect.",
+    "examples": [
+      "I'd go so far as to say that the redesign saved the product.",
+      "I'd go so far as to say that good documentation is a competitive advantage.",
+      "I'd go so far as to say that remote work has changed what an office is for."
+    ],
+    "note": "The full form is \"go so far as to say\" (or \"go as far as to say\"). Don't drop \"as\": \"I'd go so far to say\" is wrong.",
+    "drill": {
+      "unscramble": "I'd go so far as to say it saved the project.",
+      "gap": {
+        "prompt": "I'd go so far ____ say that this is our best release yet.",
+        "answer": "as to",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Make the claim bolder using the pattern.",
+        "prompt": "Honestly, the new process transformed the team.",
+        "answer": "I'd go so far as to say that the new process transformed the team.",
+        "accept": [
+          "I would go so far as to say that the new process transformed the team.",
+          "I'd go so far as to say the new process transformed the team.",
+          "I would go so far as to say the new process transformed the team.",
+          "I'd go as far as to say that the new process transformed the team.",
+          "I would go as far as to say that the new process transformed the team."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-01",
+    "function": "agreeing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I agree with you that ___.",
+    "use": "Use it to agree with one specific point that someone has made.",
+    "examples": [
+      "I agree with you that the deadline is tight.",
+      "I agree with you that the first draft was too long.",
+      "I agree with you that public transport should be cheaper for students."
+    ],
+    "note": "Say \"I agree\", never \"I am agree\". Use \"agree with\" + a person and \"agree that\" + a clause.",
+    "drill": {
+      "unscramble": "I agree with you that the brief is unclear.",
+      "gap": {
+        "prompt": "I ____ you that we need a backup plan.",
+        "answer": "agree with",
+        "accept": [
+          "completely agree with",
+          "totally agree with",
+          "fully agree with",
+          "absolutely agree with",
+          "really agree with",
+          "do agree with"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "You said the deadline is tight, and I think so too.",
+        "answer": "I agree with you that the deadline is tight.",
+        "accept": [
+          "I agree with you that the deadline's tight."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-02",
+    "function": "agreeing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "You're absolutely right that ___.",
+    "use": "Use it to agree strongly with what someone has just said.",
+    "examples": [
+      "You're absolutely right that we should test the site on older phones.",
+      "You're absolutely right that the price was never explained clearly.",
+      "You're absolutely right that cities need more green space."
+    ],
+    "note": "Write \"You're\" (you are), not \"Your\". Use \"right that\" + a clause or \"right about\" + a noun.",
+    "drill": {
+      "unscramble": "You're absolutely right that the checkout is too slow.",
+      "gap": {
+        "prompt": "You're absolutely ____ we should ask for feedback earlier.",
+        "answer": "right that",
+        "accept": [
+          "right",
+          "correct that",
+          "correct"
+        ]
+      },
+      "transform": {
+        "instruction": "Agree strongly using the pattern.",
+        "prompt": "Yes, the checkout takes too long.",
+        "answer": "You're absolutely right that the checkout takes too long.",
+        "accept": [
+          "You are absolutely right that the checkout takes too long.",
+          "You're absolutely right the checkout takes too long.",
+          "You are absolutely right the checkout takes too long."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-03",
+    "function": "agreeing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I couldn't agree more with ___.",
+    "use": "Use it to show that you agree completely, especially in conversation.",
+    "examples": [
+      "I couldn't agree more with your point about the budget.",
+      "I couldn't agree more with the idea of shorter meetings.",
+      "I couldn't agree more with what Maria said about testing."
+    ],
+    "note": "It means \"I agree completely\", not that you disagree. Use \"couldn't\", not \"can't\": \"I can't agree more\" is not the fixed phrase.",
+    "drill": {
+      "unscramble": "I couldn't agree more with your point about pricing.",
+      "gap": {
+        "prompt": "I couldn't ____ with your plan to simplify the menu.",
+        "answer": "agree more",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Show complete agreement using the pattern.",
+        "prompt": "I totally agree with your idea.",
+        "answer": "I couldn't agree more with your idea.",
+        "accept": [
+          "I could not agree more with your idea."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-04",
+    "function": "agreeing",
+    "stage": 1,
+    "register": "business",
+    "pattern": "___ works for me.",
+    "use": "Use it to agree to a time, plan or proposal in a short, friendly way.",
+    "examples": [
+      "Thursday at 3 p.m. works for me.",
+      "The revised scope works for me, so let's go ahead.",
+      "Splitting the payment into two parts works for me."
+    ],
+    "note": "Say \"works for me\", not \"is working for me\" or \"works with me\".",
+    "drill": {
+      "unscramble": "The new delivery date works for me.",
+      "gap": {
+        "prompt": "Monday morning ____, so let's book the call.",
+        "answer": "works for me",
+        "accept": [
+          "suits me",
+          "is fine with me",
+          "is fine by me",
+          "is good for me",
+          "is great for me",
+          "is perfect for me"
+        ]
+      },
+      "transform": {
+        "instruction": "Reply to agree using the pattern.",
+        "prompt": "The Friday call at 10 is OK for me.",
+        "answer": "The Friday call at 10 works for me.",
+        "accept": [
+          "Friday at 10 works for me.",
+          "A call on Friday at 10 works for me."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-05",
+    "function": "agreeing",
+    "stage": 2,
+    "register": "informal",
+    "pattern": "I'm with you on ___.",
+    "use": "Use it in conversation to agree with one part of what someone said.",
+    "examples": [
+      "I'm with you on the pricing, but I'm not sure about the timeline.",
+      "I'm with you on hiring a second designer.",
+      "I'm with you on that; the old process was far too slow."
+    ],
+    "note": "This is friendly and spoken. In formal writing, use \"I agree with you about\". Follow \"on\" with a noun or an -ing form.",
+    "drill": {
+      "unscramble": "I'm with you on hiring a second developer.",
+      "gap": {
+        "prompt": "I'm ____ on the new color scheme; it looks much cleaner.",
+        "answer": "with you",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it conversationally using the pattern.",
+        "prompt": "I agree with you about the pricing.",
+        "answer": "I'm with you on the pricing.",
+        "accept": [
+          "I am with you on the pricing."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-06",
+    "function": "agreeing",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I share your concern about ___.",
+    "use": "Use it to agree politely and seriously with a worry someone has raised.",
+    "examples": [
+      "I share your concern about the security of the login page.",
+      "I share your concern about how much time children spend on their phones.",
+      "I share your concern about the timeline, and I've asked the team for a revised plan."
+    ],
+    "note": "Use \"concern about\" or \"concern over\" for a worry about a problem. \"Concern for\" means caring about a person: \"concern for her health\".",
+    "drill": {
+      "unscramble": "I share your concern about the rising hosting costs.",
+      "gap": {
+        "prompt": "I ____ your concern about the delay, and we are working on a fix.",
+        "answer": "share",
+        "accept": [
+          "fully share",
+          "completely share",
+          "certainly share",
+          "do share",
+          "understand"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "I'm also worried about the security of the payments.",
+        "answer": "I share your concern about the security of the payments.",
+        "accept": [
+          "I share your concerns about the security of the payments."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-07",
+    "function": "agreeing",
+    "stage": 2,
+    "register": "business",
+    "pattern": "We're on the same page about ___.",
+    "use": "Use it in meetings or follow-up emails to confirm that you and the other person agree.",
+    "examples": [
+      "Great, so we're on the same page about the launch date.",
+      "I think we're on the same page about the budget now.",
+      "It's good to know we're on the same page about the brand's tone of voice."
+    ],
+    "note": "Say \"on the same page\", not \"in the same page\". It is common at work but too casual for academic essays.",
+    "drill": {
+      "unscramble": "I'm glad we're on the same page about the budget.",
+      "gap": {
+        "prompt": "Just to confirm, we're on the same ____ about the next steps.",
+        "answer": "page",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it for a follow-up email using the pattern.",
+        "prompt": "We agree about the launch date.",
+        "answer": "We're on the same page about the launch date.",
+        "accept": [
+          "We are on the same page about the launch date."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-08",
+    "function": "agreeing",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "That's a good point, and I'd add that ___.",
+    "use": "Use it to agree with someone and then build on their idea with a point of your own.",
+    "examples": [
+      "That's a good point, and I'd add that mobile users need a simpler menu.",
+      "That's a good point, and I'd add that the training should continue after launch.",
+      "That's a good point, and I'd add that the policy should be reviewed every year."
+    ],
+    "note": "Use \"add that\" + a clause. Don't say \"I'd add to that that\"; the double \"that\" sounds clumsy.",
+    "drill": {
+      "unscramble": "That's a good point, and I'd add that cost matters too.",
+      "gap": {
+        "prompt": "That's a good point, and I'd ____ the client should see a prototype first.",
+        "answer": "add that",
+        "accept": [
+          "also add that",
+          "add"
+        ]
+      },
+      "transform": {
+        "instruction": "Agree and build on the point using the pattern.",
+        "prompt": "Good point. Also, the site needs to load faster.",
+        "answer": "That's a good point, and I'd add that the site needs to load faster.",
+        "accept": [
+          "That's a good point and I'd add that the site needs to load faster.",
+          "That is a good point, and I would add that the site needs to load faster.",
+          "That's a good point, and I would add that the site needs to load faster."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-09",
+    "function": "agreeing",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "We are in full agreement with ___.",
+    "use": "Use it to state complete agreement in formal meetings, reports or emails.",
+    "examples": [
+      "We are in full agreement with your proposed changes to the contract.",
+      "I am in full agreement with the committee's recommendations.",
+      "The board is in full agreement with the decision to expand online."
+    ],
+    "note": "Say \"in full agreement with\", not \"in full agree with\". It is formal; in conversation, \"I completely agree\" sounds more natural.",
+    "drill": {
+      "unscramble": "We are in full agreement with your proposed changes.",
+      "gap": {
+        "prompt": "The team is in full ____ the revised schedule.",
+        "answer": "agreement with",
+        "accept": [
+          "support of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it formally using the pattern.",
+        "prompt": "We totally agree with your changes to the contract.",
+        "answer": "We are in full agreement with your changes to the contract.",
+        "accept": [
+          "We're in full agreement with your changes to the contract."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-10",
+    "function": "agreeing",
+    "stage": 3,
+    "register": "business",
+    "pattern": "I'd echo what ___ said about ___.",
+    "use": "Use it in a meeting to support a colleague's point and show you agree with it.",
+    "examples": [
+      "I'd echo what Sam said about testing on real devices.",
+      "I'd echo what the client said about keeping the design simple.",
+      "I'd echo what others have said about the need for clearer deadlines."
+    ],
+    "note": "\"Echo\" here means repeat and support. Say \"echo what X said\", not \"echo to X\". It works best when you add a short reason of your own.",
+    "drill": {
+      "unscramble": "I'd echo what Priya said about the onboarding flow.",
+      "gap": {
+        "prompt": "I'd ____ what Daniel said about reducing the number of steps.",
+        "answer": "echo",
+        "accept": [
+          "second",
+          "agree with",
+          "support",
+          "back up",
+          "endorse"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it for a meeting using the pattern.",
+        "prompt": "I agree with Lena's point about the onboarding.",
+        "answer": "I'd echo what Lena said about the onboarding.",
+        "accept": [
+          "I would echo what Lena said about the onboarding."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-11",
+    "function": "agreeing",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "There is a great deal of truth in ___.",
+    "use": "Use it in formal speech or writing to agree that a claim or view is largely correct.",
+    "examples": [
+      "There is a great deal of truth in the claim that remote work blurs the line between home and office.",
+      "There is a great deal of truth in what the client said about our response times.",
+      "There is a great deal of truth in the old idea that simple design is harder than complex design."
+    ],
+    "note": "Say \"truth in\" a claim, not \"truth of\" in this pattern. If you add \"but\" afterward, the sentence becomes a concession, so be clear which you mean.",
+    "drill": {
+      "unscramble": "There is a great deal of truth in this argument.",
+      "gap": {
+        "prompt": "There is a great deal of ____ the idea that habits matter more than talent.",
+        "answer": "truth in",
+        "accept": [
+          "sense in",
+          "wisdom in",
+          "merit in"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it formally using the pattern.",
+        "prompt": "The claim that people read less online is mostly true.",
+        "answer": "There is a great deal of truth in the claim that people read less online.",
+        "accept": [
+          "There's a great deal of truth in the claim that people read less online."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-12",
+    "function": "agreeing",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "___. If anything, ___.",
+    "use": "Use it to agree with someone and say the situation is even stronger or more serious than they suggested.",
+    "examples": [
+      "I agree the timeline is short. If anything, we've underestimated the testing.",
+      "Critics say the city lacks affordable housing; if anything, they understate the problem.",
+      "You're right that clients value speed. If anything, they value it more than price."
+    ],
+    "note": "\"If anything\" means \"possibly even more so\". It needs a clear earlier point to build on, so don't open a conversation with it.",
+    "drill": {
+      "unscramble": "I agree it's slow; if anything, it's getting worse.",
+      "gap": {
+        "prompt": "You're right that the app is slow. ____, it is even slower on older phones.",
+        "answer": "If anything",
+        "accept": [
+          "In fact",
+          "Actually",
+          "Indeed"
+        ]
+      },
+      "transform": {
+        "instruction": "Agree and go further using the pattern.",
+        "prompt": "You're right that the budget is tight. Actually, I think it's too small.",
+        "answer": "You're right that the budget is tight. If anything, it's too small.",
+        "accept": [
+          "You're right that the budget is tight. If anything, it is too small.",
+          "You're right that the budget is tight; if anything, it's too small.",
+          "You're right that the budget is tight; if anything, it is too small.",
+          "You're right that the budget is tight. If anything it's too small.",
+          "You are right that the budget is tight. If anything, it is too small.",
+          "You are right that the budget is tight. If anything, it's too small."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-agreeing-13",
+    "function": "agreeing",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "___ is borne out by ___.",
+    "use": "Use it in formal writing to say that evidence or experience confirms a claim.",
+    "examples": [
+      "The client's concern about load times is borne out by our own testing.",
+      "The idea that small classes help weaker students is borne out by many teachers' experience.",
+      "Her warning about the budget was borne out by the final figures."
+    ],
+    "note": "Write \"borne\" (from \"bear\"), not \"born\". The structure is passive: \"X is borne out by Y\".",
+    "drill": {
+      "unscramble": "His prediction was borne out by the final results.",
+      "gap": {
+        "prompt": "Your point about mobile users is ____ by our analytics.",
+        "answer": "borne out",
+        "accept": [
+          "fully borne out",
+          "clearly borne out",
+          "supported",
+          "confirmed",
+          "backed up"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it formally using the pattern.",
+        "prompt": "Our tests prove the client's point about the slow pages.",
+        "answer": "The client's point about the slow pages is borne out by our tests.",
+        "accept": [
+          "The client's point about the slow pages was borne out by our tests.",
+          "The client's point about the slow pages is fully borne out by our tests.",
+          "The client's point about the slow pages is clearly borne out by our tests."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-01",
+    "function": "disagreeing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I'm not sure I agree with ___.",
+    "use": "Use it to disagree in a soft, polite way.",
+    "examples": [
+      "I'm not sure I agree with the idea of launching without testing.",
+      "I'm not sure I agree with that; the data seems to point the other way.",
+      "I'm not sure I agree with banning phones in every school."
+    ],
+    "note": "Don't say \"I'm not agree\". The negative of \"agree\" is \"I don't agree\" or \"I disagree\".",
+    "drill": {
+      "unscramble": "I'm not sure I agree with this plan.",
+      "gap": {
+        "prompt": "I'm ____ I agree with cutting the testing phase.",
+        "answer": "not sure",
+        "accept": [
+          "not convinced"
+        ]
+      },
+      "transform": {
+        "instruction": "Disagree more politely using the pattern.",
+        "prompt": "Your plan is wrong.",
+        "answer": "I'm not sure I agree with your plan.",
+        "accept": [
+          "I am not sure I agree with your plan."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-02",
+    "function": "disagreeing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I see what you mean, but ___.",
+    "use": "Use it to show that you understand someone's view before you disagree with it.",
+    "examples": [
+      "I see what you mean, but the client asked for a dark theme.",
+      "I see what you mean, but I think a short video would explain it better.",
+      "I see what you mean, but higher taxes might push small businesses away."
+    ],
+    "note": "Use normal word order after \"what\": \"what you mean\", not \"what do you mean\". Put a comma before \"but\".",
+    "drill": {
+      "unscramble": "I see what you mean, but the budget is fixed.",
+      "gap": {
+        "prompt": "I see what you ____, but a shorter form might get more sign-ups.",
+        "answer": "mean",
+        "accept": [
+          "are saying"
+        ]
+      },
+      "transform": {
+        "instruction": "Disagree politely using the pattern.",
+        "prompt": "No, the client wants a simple design.",
+        "answer": "I see what you mean, but the client wants a simple design.",
+        "accept": [
+          "I see what you mean but the client wants a simple design."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-03",
+    "function": "disagreeing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I'm afraid I disagree with ___.",
+    "use": "Use it to disagree politely but clearly.",
+    "examples": [
+      "I'm afraid I disagree with the decision to drop the mobile version.",
+      "I'm afraid I disagree with you on this one.",
+      "I'm afraid I disagree with the view that exams measure real ability."
+    ],
+    "note": "\"I'm afraid\" here is polite and has nothing to do with fear. Say \"disagree with\" a person or idea, not \"disagree to\".",
+    "drill": {
+      "unscramble": "I'm afraid I disagree with the new pricing.",
+      "gap": {
+        "prompt": "I'm ____ I disagree with removing the search bar.",
+        "answer": "afraid",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Disagree politely using the pattern.",
+        "prompt": "I don't agree with the new deadline.",
+        "answer": "I'm afraid I disagree with the new deadline.",
+        "accept": [
+          "I am afraid I disagree with the new deadline.",
+          "I'm afraid I don't agree with the new deadline.",
+          "I am afraid I don't agree with the new deadline."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-04",
+    "function": "disagreeing",
+    "stage": 1,
+    "register": "business",
+    "pattern": "I see it a little differently: ___.",
+    "use": "Use it in a meeting to introduce a different view without sounding confrontational.",
+    "examples": [
+      "I see it a little differently: the problem is the onboarding, not the price.",
+      "I see it a little differently. Most of our users are on mobile, so we should start there.",
+      "I see it a little differently: the delay gives us time to fix the bugs properly."
+    ],
+    "note": "Use the adverb \"differently\", not \"different\". \"A little\" makes the disagreement softer.",
+    "drill": {
+      "unscramble": "I see it a little differently from you.",
+      "gap": {
+        "prompt": "Thanks, Tom. I see it a little ____: the copy matters more than the color.",
+        "answer": "differently",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Disagree gently using the pattern.",
+        "prompt": "No, I think the issue is the copy, not the color.",
+        "answer": "I see it a little differently: the issue is the copy, not the color.",
+        "accept": [
+          "I see it a little differently. The issue is the copy, not the color.",
+          "I see it a little differently; the issue is the copy, not the color.",
+          "I see it a little differently: I think the issue is the copy, not the color.",
+          "I see it a little differently. I think the issue is the copy, not the color."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-05",
+    "function": "disagreeing",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "That's not necessarily the case ___.",
+    "use": "Use it to challenge a general claim by saying it is not always true.",
+    "examples": [
+      "That's not necessarily the case; many small agencies deliver faster than large ones.",
+      "That's not necessarily the case for clients who already have a strong brand.",
+      "That's not necessarily the case, since online students often study more independently."
+    ],
+    "note": "\"Necessarily\" makes the disagreement softer: it means \"not always\". Spell it with one \"c\" and double \"s\".",
+    "drill": {
+      "unscramble": "That's not necessarily the case for every client.",
+      "gap": {
+        "prompt": "More features mean more sales? That's not ____ the case.",
+        "answer": "necessarily",
+        "accept": [
+          "always"
+        ]
+      },
+      "transform": {
+        "instruction": "Disagree more softly using the pattern.",
+        "prompt": "That's false for small companies.",
+        "answer": "That's not necessarily the case for small companies.",
+        "accept": [
+          "That is not necessarily the case for small companies."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-06",
+    "function": "disagreeing",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "I'm not convinced that ___.",
+    "use": "Use it to say that you doubt an idea, without rejecting it completely.",
+    "examples": [
+      "I'm not convinced that a new logo will solve the problem.",
+      "I'm not convinced that the client will pay for the extra hours.",
+      "I'm not convinced that longer school days lead to better results."
+    ],
+    "note": "Say \"I'm not convinced\", not \"I'm not convincing\"; \"convincing\" describes how well something persuades others.",
+    "drill": {
+      "unscramble": "I'm not convinced that the client will approve this budget.",
+      "gap": {
+        "prompt": "I'm not ____ that higher prices will drive clients away.",
+        "answer": "convinced",
+        "accept": [
+          "sure",
+          "certain",
+          "persuaded"
+        ]
+      },
+      "transform": {
+        "instruction": "Express doubt using the pattern.",
+        "prompt": "I doubt the new tool will save us time.",
+        "answer": "I'm not convinced that the new tool will save us time.",
+        "accept": [
+          "I am not convinced that the new tool will save us time.",
+          "I'm not convinced the new tool will save us time.",
+          "I am not convinced the new tool will save us time."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-07",
+    "function": "disagreeing",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I'd like to push back on ___.",
+    "use": "Use it in a meeting to disagree with a plan or idea in a polite but firm way.",
+    "examples": [
+      "I'd like to push back on the idea that we need a full rebuild.",
+      "I'd like to push back on that timeline; three weeks isn't enough for testing.",
+      "I'd like to push back on cutting the research phase."
+    ],
+    "note": "\"Push back on\" is common at work but too informal for essays. Use \"on\", not \"against\".",
+    "drill": {
+      "unscramble": "I'd like to push back on the proposed launch date.",
+      "gap": {
+        "prompt": "Before we decide, I'd like to ____ on the plan to skip user testing.",
+        "answer": "push back",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Disagree politely in a meeting using the pattern.",
+        "prompt": "I don't agree with the plan to skip user testing.",
+        "answer": "I'd like to push back on the plan to skip user testing.",
+        "accept": [
+          "I would like to push back on the plan to skip user testing."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-08",
+    "function": "disagreeing",
+    "stage": 2,
+    "register": "informal",
+    "pattern": "I'm not so sure about ___.",
+    "use": "Use it to show doubt in a relaxed conversation.",
+    "examples": [
+      "I'm not so sure about the new logo; it feels a bit cold.",
+      "I'm not so sure about that. Most people I know still prefer paper books.",
+      "I'm not so sure about working on weekends to catch up."
+    ],
+    "note": "Follow \"about\" with a noun or an -ing form, not a full clause. Say \"I'm not so sure that it works\", not \"I'm not so sure about it works\".",
+    "drill": {
+      "unscramble": "I'm not so sure about the new office layout.",
+      "gap": {
+        "prompt": "I'm not so ____ the bright orange buttons.",
+        "answer": "sure about",
+        "accept": [
+          "certain about",
+          "convinced about",
+          "convinced by",
+          "keen on"
+        ]
+      },
+      "transform": {
+        "instruction": "Express doubt informally using the pattern.",
+        "prompt": "I doubt the new logo is a good idea.",
+        "answer": "I'm not so sure about the new logo.",
+        "accept": [
+          "I am not so sure about the new logo."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-09",
+    "function": "disagreeing",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "This argument overlooks the fact that ___.",
+    "use": "Use it to show that an argument is weak because it ignores something important.",
+    "examples": [
+      "This argument overlooks the fact that many users visit the site on slow connections.",
+      "This argument overlooks the fact that cheaper housing often means longer commutes.",
+      "The proposal overlooks the fact that the client's team has no developer."
+    ],
+    "note": "Use \"overlooks the fact that\" + a clause. Don't confuse \"overlook\" (fail to notice) with \"look over\" (check something quickly).",
+    "drill": {
+      "unscramble": "This argument overlooks the fact that costs will rise.",
+      "gap": {
+        "prompt": "The plan ____ the fact that most of our traffic comes from mobile.",
+        "answer": "overlooks",
+        "accept": [
+          "ignores",
+          "fails to consider",
+          "neglects",
+          "disregards"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it formally using the pattern.",
+        "prompt": "This argument forgets that many people work night shifts.",
+        "answer": "This argument overlooks the fact that many people work night shifts.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-10",
+    "function": "disagreeing",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "With respect, I don't think ___.",
+    "use": "Use it to disagree clearly with a client or a senior person while staying polite.",
+    "examples": [
+      "With respect, I don't think the market is ready for this product.",
+      "With respect, I don't think that figure includes the hosting costs.",
+      "With respect, I don't think the delay was caused by our team."
+    ],
+    "note": "\"With all due respect\" often sounds annoyed in practice, so \"With respect\" is safer. Put the negative on \"think\": \"I don't think it is\" sounds more natural than \"I think it isn't\".",
+    "drill": {
+      "unscramble": "With respect, I don't think the numbers support this.",
+      "gap": {
+        "prompt": "____, I don't think the delay was caused by the design team.",
+        "answer": "With respect",
+        "accept": [
+          "With all due respect",
+          "Respectfully"
+        ]
+      },
+      "transform": {
+        "instruction": "Disagree politely with a senior colleague using the pattern.",
+        "prompt": "You're wrong; the numbers don't support this.",
+        "answer": "With respect, I don't think the numbers support this.",
+        "accept": [
+          "With respect I don't think the numbers support this.",
+          "With respect, I do not think the numbers support this.",
+          "With respect, I don't think that the numbers support this."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-11",
+    "function": "disagreeing",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "I'd question whether ___.",
+    "use": "Use it to raise serious doubt about a claim or a plan.",
+    "examples": [
+      "I'd question whether a chatbot can replace our support team.",
+      "I'd question whether the survey results represent all our users.",
+      "I'd question whether stricter rules will actually reduce crime."
+    ],
+    "note": "Use \"whether\" + a clause after \"question\". Don't write \"I question that whether\".",
+    "drill": {
+      "unscramble": "I'd question whether this approach will work at scale.",
+      "gap": {
+        "prompt": "I'd ____ whether the client really needs a custom system.",
+        "answer": "question",
+        "accept": [
+          "ask"
+        ]
+      },
+      "transform": {
+        "instruction": "Express strong doubt using the pattern.",
+        "prompt": "I don't think a chatbot can replace our support team.",
+        "answer": "I'd question whether a chatbot can replace our support team.",
+        "accept": [
+          "I would question whether a chatbot can replace our support team.",
+          "I'd question whether a chatbot could replace our support team."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-12",
+    "function": "disagreeing",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "To ___ is to confuse ___ with ___.",
+    "use": "Use it in a formal argument to show that someone has mixed up two different ideas.",
+    "examples": [
+      "To call the project a failure is to confuse a slow start with a poor result.",
+      "To judge a book by its sales is to confuse popularity with quality.",
+      "To equate screen time with learning is to confuse activity with progress."
+    ],
+    "note": "Keep both infinitives: \"To X is to confuse...\". Say \"confuse A with B\", where A is the thing wrongly taken for B.",
+    "drill": {
+      "unscramble": "To measure success by hours worked is to confuse effort with results.",
+      "gap": {
+        "prompt": "To judge a designer by speed alone is to ____ quantity with quality.",
+        "answer": "confuse",
+        "accept": [
+          "conflate",
+          "equate"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a formal objection using the pattern.",
+        "prompt": "Calling the app a success because of its downloads mixes up downloads and real use.",
+        "answer": "To call the app a success because of its downloads is to confuse downloads with real use.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-disagreeing-13",
+    "function": "disagreeing",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "I would take issue with ___.",
+    "use": "Use it to disagree firmly and formally with a specific claim or detail.",
+    "examples": [
+      "I would take issue with the claim that remote teams are less productive.",
+      "I would take issue with your description of the delay as our fault.",
+      "I would take issue with the idea that good design is just decoration."
+    ],
+    "note": "Say \"take issue with\", not \"take an issue with\" or \"take issue about\". It names the exact point you reject, so follow it with a clear reason.",
+    "drill": {
+      "unscramble": "I would take issue with the claim that remote teams are lazy.",
+      "gap": {
+        "prompt": "I would take ____ the report's claim that users dislike the new menu.",
+        "answer": "issue with",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Disagree formally using the pattern.",
+        "prompt": "I don't accept the idea that good design is just decoration.",
+        "answer": "I would take issue with the idea that good design is just decoration.",
+        "accept": [
+          "I'd take issue with the idea that good design is just decoration."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-01",
+    "function": "conceding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "It's true that ___, but ___.",
+    "use": "Use it to accept one point and then give a stronger point on the other side.",
+    "examples": [
+      "It's true that the new design costs more, but it will bring in more customers.",
+      "It's true that online classes are flexible, but they need strong self-discipline.",
+      "It's true that the deadline is close, but we can still add the contact form."
+    ],
+    "note": "Don't use \"although\" and \"but\" together: \"Although it's true that X, but Y\" is wrong.",
+    "drill": {
+      "unscramble": "It's true that we missed the deadline, but the client was happy anyway.",
+      "gap": {
+        "prompt": "It's ____ the app is popular, but its reviews are getting worse.",
+        "answer": "true that",
+        "accept": [
+          "true"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "The course is expensive. However, it is very useful.",
+        "answer": "It's true that the course is expensive, but it is very useful.",
+        "accept": [
+          "It is true that the course is expensive, but it is very useful.",
+          "It's true that the course is expensive, but it's very useful.",
+          "It is true that the course is expensive, but it's very useful.",
+          "It's true that the course is expensive but it is very useful.",
+          "It is true that the course is expensive but it is very useful.",
+          "It's true that the course is expensive but it's very useful."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-02",
+    "function": "conceding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Although ___, ___.",
+    "use": "Use it to accept one fact and show a contrast with it in the same sentence.",
+    "examples": [
+      "Although the project was late, the client loved the result.",
+      "Although I see your point, I still think we should wait.",
+      "Although big cities are expensive, many young people still move there."
+    ],
+    "note": "Don't use \"but\" after an \"although\" clause: \"Although it was late, but the client loved it\" is wrong.",
+    "drill": {
+      "unscramble": "Although the budget was small, the campaign still worked well.",
+      "gap": {
+        "prompt": "____ the client was unhappy at first, she signed the contract.",
+        "answer": "Although",
+        "accept": [
+          "Though",
+          "Even though",
+          "While"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "The meeting was short. We made several decisions.",
+        "answer": "Although the meeting was short, we made several decisions.",
+        "accept": [
+          "Although the meeting was short we made several decisions."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-03",
+    "function": "conceding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I agree up to a point, but ___.",
+    "use": "Use it to agree only partly before you give your own view.",
+    "examples": [
+      "I agree up to a point, but price is not the only factor.",
+      "I agree up to a point, but some teams really do need daily meetings.",
+      "I agree up to a point, but technology can't replace good teachers."
+    ],
+    "note": "\"Up to a point\" means \"partly\". Don't say \"until a point\".",
+    "drill": {
+      "unscramble": "I agree up to a point, but cost still matters.",
+      "gap": {
+        "prompt": "I agree up to a ____, but the design still needs work.",
+        "answer": "point",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Agree only partly using the pattern.",
+        "prompt": "You're partly right, but the price is still too high.",
+        "answer": "I agree up to a point, but the price is still too high.",
+        "accept": [
+          "I agree up to a point but the price is still too high."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-04",
+    "function": "conceding",
+    "stage": 1,
+    "register": "business",
+    "pattern": "That's a fair point. However, ___.",
+    "use": "Use it to accept someone's point politely, often a client's, before you add another view.",
+    "examples": [
+      "That's a fair point. However, a cheaper plan would mean slower support.",
+      "That's a fair point. However, the extra pages were not in the original scope.",
+      "That's a fair point. However, most of our users never see that screen."
+    ],
+    "note": "Say \"a fair point\" to show respect, not \"a right point\". \"However\" starts a new sentence or follows a semicolon; it can't join two sentences with only a comma.",
+    "drill": {
+      "unscramble": "That's a fair point. However, the scope has changed since March.",
+      "gap": {
+        "prompt": "That's a ____ point. However, the price includes a year of support.",
+        "answer": "fair",
+        "accept": [
+          "good",
+          "valid",
+          "reasonable"
+        ]
+      },
+      "transform": {
+        "instruction": "Accept the point politely using the pattern.",
+        "prompt": "OK, you're right, but the extra pages weren't in the original scope.",
+        "answer": "That's a fair point. However, the extra pages weren't in the original scope.",
+        "accept": [
+          "That's a fair point. However, the extra pages were not in the original scope.",
+          "That is a fair point. However, the extra pages were not in the original scope.",
+          "That is a fair point. However, the extra pages weren't in the original scope.",
+          "That's a fair point; however, the extra pages weren't in the original scope.",
+          "That's a fair point; however, the extra pages were not in the original scope."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-05",
+    "function": "conceding",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "Admittedly, ___. Even so, ___.",
+    "use": "Use it to admit a weakness in your own argument and then show why your view still holds.",
+    "examples": [
+      "Admittedly, the new system took time to learn. Even so, it now saves us hours each week.",
+      "Admittedly, the evidence is limited. Even so, the trend is hard to ignore.",
+      "Admittedly, we missed the first deadline. Even so, the final product went beyond the brief."
+    ],
+    "note": "\"Admittedly\" introduces a point against your own side. Follow it with \"even so\", \"still\" or \"but\", or the reader may think you have changed your mind.",
+    "drill": {
+      "unscramble": "Admittedly, the app is slow. Even so, our clients love it.",
+      "gap": {
+        "prompt": "____, the plan is expensive. Even so, it is the safest option.",
+        "answer": "Admittedly",
+        "accept": [
+          "Granted",
+          "Of course",
+          "True",
+          "Certainly",
+          "To be fair",
+          "Clearly"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "I know the evidence is limited, but the trend is clear.",
+        "answer": "Admittedly, the evidence is limited. Even so, the trend is clear.",
+        "accept": [
+          "Admittedly, the evidence is limited; even so, the trend is clear.",
+          "Admittedly the evidence is limited. Even so, the trend is clear.",
+          "Admittedly, the evidence is limited. Even so the trend is clear.",
+          "Admittedly the evidence is limited. Even so the trend is clear."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-06",
+    "function": "conceding",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "While I accept that ___, I still think ___.",
+    "use": "Use it to accept another person's point but keep your own opinion.",
+    "examples": [
+      "While I accept that the deadline is tight, I still think we can deliver the core features.",
+      "While I accept that cars are convenient, I still think the city center should be car-free.",
+      "While I accept that the design is bold, I still think it fits the brand."
+    ],
+    "note": "Don't add \"but\" after the \"while\" clause. Say \"accept that\" + a clause, not \"accept with\".",
+    "drill": {
+      "unscramble": "While I accept that the plan is risky, I still think we should try it.",
+      "gap": {
+        "prompt": "While I ____ that the budget is limited, I still think we need a designer.",
+        "answer": "accept",
+        "accept": [
+          "understand",
+          "recognize",
+          "acknowledge",
+          "appreciate",
+          "admit",
+          "agree",
+          "realize",
+          "know"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the ideas using the pattern.",
+        "prompt": "The plan is risky. But I still think we should try it.",
+        "answer": "While I accept that the plan is risky, I still think we should try it.",
+        "accept": [
+          "While I accept the plan is risky, I still think we should try it.",
+          "While I accept that the plan is risky I still think we should try it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-07",
+    "function": "conceding",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I take your point about ___, but ___.",
+    "use": "Use it to show a client or colleague that you have heard their concern before you explain your view.",
+    "examples": [
+      "I take your point about the cost, but the cheaper option would need more maintenance.",
+      "I take your point about the timeline, but rushing the testing would be risky.",
+      "I take your point about privacy, but the app only stores the data it needs."
+    ],
+    "note": "Say \"I take your point\", not \"I take your idea\". Use \"about\" + a noun to name the point you accept.",
+    "drill": {
+      "unscramble": "I take your point about the cost, but quality matters more.",
+      "gap": {
+        "prompt": "I ____ your point about the color, but it matches their brand guide.",
+        "answer": "take",
+        "accept": [
+          "see",
+          "understand",
+          "get",
+          "accept"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it for a client email using the pattern.",
+        "prompt": "OK, the timeline is a worry, but rushing the testing would be risky.",
+        "answer": "I take your point about the timeline, but rushing the testing would be risky.",
+        "accept": [
+          "I take your point about the timeline but rushing the testing would be risky."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-08",
+    "function": "conceding",
+    "stage": 2,
+    "register": "informal",
+    "pattern": "Fair enough, but ___.",
+    "use": "Use it in conversation to accept a point quickly and then add your own view.",
+    "examples": [
+      "Fair enough, but we still need someone to write the copy.",
+      "Fair enough, but I'd still like to see the numbers.",
+      "Fair enough, but not everyone can afford to live downtown."
+    ],
+    "note": "It is short and informal. In a client email it can sound dismissive, so write \"That's a fair point\" instead.",
+    "drill": {
+      "unscramble": "Fair enough, but we still need a final answer.",
+      "gap": {
+        "prompt": "Fair ____, but the client still has to approve it.",
+        "answer": "enough",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it informally using the pattern.",
+        "prompt": "I accept that, but I'd still like to see the numbers.",
+        "answer": "Fair enough, but I'd still like to see the numbers.",
+        "accept": [
+          "Fair enough, but I would still like to see the numbers.",
+          "Fair enough but I'd still like to see the numbers."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-09",
+    "function": "conceding",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "While it is true that ___, it does not follow that ___.",
+    "use": "Use it to accept a fact but reject the conclusion someone draws from it.",
+    "examples": [
+      "While it is true that the site gets many visitors, it does not follow that they are potential buyers.",
+      "While it is true that young people use technology easily, it does not follow that they use it wisely.",
+      "While it is true that the agency is small, it does not follow that it cannot handle large projects."
+    ],
+    "note": "\"It does not follow\" means \"this is not a logical result\". The second part must reject a conclusion that someone could draw from the first part.",
+    "drill": {
+      "unscramble": "While it is true that Sam is new, it does not follow that he is slow.",
+      "gap": {
+        "prompt": "While it is true that remote work saves time, it does not ____ that it improves teamwork.",
+        "answer": "follow",
+        "accept": [
+          "mean",
+          "necessarily follow"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it formally using the pattern.",
+        "prompt": "Yes, the course is cheap. That doesn't mean it is good.",
+        "answer": "While it is true that the course is cheap, it does not follow that it is good.",
+        "accept": [
+          "While it's true that the course is cheap, it doesn't follow that it's good.",
+          "While it's true that the course is cheap, it doesn't follow that it is good.",
+          "While it is true that the course is cheap, it doesn't follow that it is good.",
+          "While it's true that the course is cheap, it does not follow that it is good.",
+          "While it is true that the course is cheap, it does not follow that it's good."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-10",
+    "function": "conceding",
+    "stage": 3,
+    "register": "business",
+    "pattern": "I appreciate that ___; that said, ___.",
+    "use": "Use it to show you understand a client's situation before you hold firm or give bad news.",
+    "examples": [
+      "I appreciate that the launch is important to you; that said, we can't skip security testing.",
+      "I appreciate that budgets are tight this quarter. That said, the extra work would need a separate quote.",
+      "I appreciate that the team has worked hard; that said, the results are still below target."
+    ],
+    "note": "\"That said\" means \"even after saying that\". Put a semicolon or a period before it, not just a comma.",
+    "drill": {
+      "unscramble": "I appreciate that time is short; that said, quality comes first.",
+      "gap": {
+        "prompt": "I appreciate that you need it by Friday. ____, we cannot skip the review stage.",
+        "answer": "That said",
+        "accept": [
+          "Having said that",
+          "That being said",
+          "However",
+          "Even so",
+          "Still",
+          "Nevertheless",
+          "Nonetheless"
+        ]
+      },
+      "transform": {
+        "instruction": "Give the bad news politely using the pattern.",
+        "prompt": "I know budgets are tight, but the extra pages will cost more.",
+        "answer": "I appreciate that budgets are tight; that said, the extra pages will cost more.",
+        "accept": [
+          "I appreciate that budgets are tight. That said, the extra pages will cost more.",
+          "I appreciate budgets are tight; that said, the extra pages will cost more.",
+          "I appreciate budgets are tight. That said, the extra pages will cost more."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-11",
+    "function": "conceding",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "Even if we accept that ___, ___.",
+    "use": "Use it to accept a point for the sake of argument and show that your view still stands.",
+    "examples": [
+      "Even if we accept that the tool saves time, it is still too expensive for a small team.",
+      "Even if we accept that the data is accurate, it covers only one city.",
+      "Even if we accept that exams are imperfect, we still need some way to measure progress."
+    ],
+    "note": "\"Even if\" accepts something you may not fully believe; \"even though\" accepts a real fact. Don't mix them up.",
+    "drill": {
+      "unscramble": "Even if we accept that, the plan is still too expensive.",
+      "gap": {
+        "prompt": "____ we accept that the survey is reliable, it covers only one market.",
+        "answer": "Even if",
+        "accept": [
+          "Even though",
+          "Although",
+          "Though",
+          "While"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "Maybe the tool saves time, but it is still too expensive.",
+        "answer": "Even if we accept that the tool saves time, it is still too expensive.",
+        "accept": [
+          "Even if we accept the tool saves time, it is still too expensive.",
+          "Even if we accept that the tool saves time it is still too expensive.",
+          "Even if we accept that the tool saves time, it's still too expensive."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-12",
+    "function": "conceding",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "Whatever the merits of ___, ___.",
+    "use": "Use it to admit that an idea has some good points while making clear that a bigger problem remains.",
+    "examples": [
+      "Whatever the merits of the new policy, it was introduced far too quickly.",
+      "Whatever the merits of a single platform, moving every client onto it would cause months of disruption.",
+      "Whatever the merits of standardized testing, it cannot capture creativity."
+    ],
+    "note": "Follow \"the merits of\" with a noun or an -ing form. The main clause must carry your stronger point, or the sentence feels unfinished.",
+    "drill": {
+      "unscramble": "Whatever the merits of the plan, it came far too late.",
+      "gap": {
+        "prompt": "Whatever the ____ of the new design, users found it confusing.",
+        "answer": "merits",
+        "accept": [
+          "strengths",
+          "advantages",
+          "benefits"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more advanced style using the pattern.",
+        "prompt": "The new policy may have some good points, but it was introduced too quickly.",
+        "answer": "Whatever the merits of the new policy, it was introduced too quickly.",
+        "accept": [
+          "Whatever the merits of the new policy it was introduced too quickly."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-conceding-13",
+    "function": "conceding",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "___. This is not to say that ___.",
+    "use": "Use it to stop readers from taking your point too far by saying what you are not claiming.",
+    "examples": [
+      "The new process is slower. This is not to say that it is worse.",
+      "Online learning has clear limits. This is not to say that it has no place in schools.",
+      "The client's brief was vague. This is not to say that we couldn't have asked more questions."
+    ],
+    "note": "Follow it with \"that\" + a clause or just a clause. The structure is fixed: say \"This is not to say that it failed\", not \"This is not to say about the failure\".",
+    "drill": {
+      "unscramble": "This is not to say that the old system was perfect.",
+      "gap": {
+        "prompt": "The redesign has problems. This is not to ____ that it was a mistake.",
+        "answer": "say",
+        "accept": [
+          "suggest",
+          "claim",
+          "imply"
+        ]
+      },
+      "transform": {
+        "instruction": "Add a careful limit to the claim using the pattern.",
+        "prompt": "Remote work has costs. I'm not saying it should end.",
+        "answer": "Remote work has costs. This is not to say that it should end.",
+        "accept": [
+          "Remote work has costs. This is not to say it should end.",
+          "Remote work has costs; this is not to say that it should end.",
+          "Remote work has costs; this is not to say it should end."
+        ]
+      }
+    }
+  }
+]

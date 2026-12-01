@@ -1,0 +1,792 @@
+[
+  {
+    "id": "r4-19",
+    "stage": 4,
+    "topic": "science-health-environment-education",
+    "title": "What we owe the people not yet born",
+    "dek": "Almost everyone agrees that we have duties to future generations, but the agreement tends to fall apart as soon as anyone asks what those duties are and what they should cost us.",
+    "body": [
+      "Every society makes promises to people who cannot hold it to account. The clearest case is the generations who will inherit the planet after us. They cannot vote in our elections, lobby our legislators or sue us for damages, and by the time they arrive to discover what we have left them, most of us will be safely out of reach. It is a peculiar kind of relationship: one side holds nearly all the power, the other side holds nearly all the consequences, and the only thing standing between them is conscience.",
+      "That we owe future people something is rarely disputed in principle. Politicians of every stripe like to invoke \"our children and grandchildren\" when they want to sound serious. The difficulty begins when one asks what, exactly, the debt consists of, how large it is, and what we should be willing to give up today in order to pay it. Here the consensus dissolves rather quickly.",
+      "Economists have a tool that captures part of the problem. When they compare costs and benefits that fall at different times, they apply a discount rate, treating a dollar next year as worth slightly less than a dollar now. For ordinary investment decisions this makes sense: money available today can be invested and grow, and people generally prefer good things sooner rather than later. Stretch the same arithmetic across centuries, however, and it produces conclusions that most people find monstrous. At almost any positive rate, harm that falls two hundred years from now shrinks to a rounding error, so that a catastrophe for our descendants can look, on paper, like a minor inconvenience for us. The math is not wrong; it simply answers a different question from the one we thought we were asking.",
+      "Defenders of discounting have a reasonable reply. Future generations, they point out, are likely to be richer than we are, just as we are richer than our great-grandparents. Asking a relatively poor present to make heavy sacrifices for a relatively wealthy future looks less like justice than like a transfer from the poor to the rich. There is something to this. If growth continues, our descendants may well have technologies that make today's problems easier to solve, and money spent now might do more good if it were invested in their capacity to cope.",
+      "But the argument rests on an underlying assumption that deserves scrutiny: that the things we pass on can be traded against one another. Money is interchangeable; a stable climate, a species that no longer exists or topsoil that has blown away is not. Some losses involve irreversible damage, and no amount of future income will buy back what was never preserved. The more our choices close doors permanently, the weaker the case for treating the future as a richer version of the present that can simply pay its own way.",
+      "Philosophers have added a further twist, one that sounds like a parlor trick until you sit with it. The policies a society adopts shape not only the conditions future people live in but also which people come to exist at all. Different decisions about energy, cities or work lead to different couples meeting at different times, and therefore to different children being born. So if we choose a reckless path, the people who later suffer from it cannot easily claim they were harmed by it, since under the careful path they would never have existed. Philosophers call this the non-identity problem, and it has kept seminar rooms busy for decades. Most people, sensibly, conclude that something must be wrong with an argument that lets us off the hook for wrecking the world, even if they cannot say precisely what.",
+      "The practical response is to shift the focus from particular individuals to the conditions any future person would need. We may not know who will be alive in the twenty-second century, but we know a good deal about what they will require: breathable air, workable institutions, knowledge that has not been lost, and a reasonable chance of shaping their own lives. Framed this way, the duty is less like a debt to named creditors and more like the obligation of a tenant to leave a house in decent repair for whoever moves in next.",
+      "None of this settles how much the present should give up. Taken to its extreme, concern for the distant future could justify almost any demand on the living, since the number of people who might one day exist dwarfs the number alive today. Some thinkers embrace this conclusion with enthusiasm; others regard it as a warning sign. A moral theory that tells a family struggling to pay the rent that its first priority should be the welfare of people thousands of years hence has, at the very least, lost touch with how obligations actually feel. Duties to strangers, even existing ones, are usually understood to be weaker than duties to those close to us, and it would be odd if strangers who do not yet exist outranked everyone.",
+      "A more modest position seems both defensible and demanding enough. We should avoid imposing serious, avoidable harms that our successors cannot undo, and we should err on the side of caution when the stakes are permanent and the evidence uncertain. That is not the same as sacrificing everything for the future; it is closer to the ordinary ethics of not leaving a mess for others to clean up. It also implies a few things that are easy to state and hard to practice: keeping public debts within limits the next generation can carry, maintaining infrastructure rather than letting it quietly decay, and preserving knowledge, from scientific archives to endangered languages, that would be expensive or impossible to rebuild.",
+      "The real obstacle is not philosophical but political. Democratic systems run on short cycles, and the benefits of long-term investment tend to arrive after the people who paid for them have left office. Some countries have experimented with institutional fixes, such as officials or committees charged with considering the interests of future generations when new laws are drafted. Whether such bodies have real influence or merely lend a veneer of foresight to business as usual is, in most cases, too early to say. It is far easier to appoint a guardian of the future than to give that guardian a veto.",
+      "There is a certain irony in all this. We are ourselves the future generation of people who once worried, or failed to worry, about us. We live among roads, libraries, vaccines and legal systems built by people who would never see their full benefit, and also among polluted rivers and exhausted fisheries left by people who did not think about us at all. Both legacies were choices. The question is not whether we will shape the lives of people we will never meet; we cannot avoid doing so. It is only whether we will do it with our eyes open."
+    ],
+    "wordCount": 1155,
+    "glossary": [
+      {
+        "phrase": "hold it to account",
+        "meaning": "To make someone or something accept responsibility for what they have done."
+      },
+      {
+        "phrase": "of every stripe",
+        "meaning": "Of every type or opinion, especially in politics."
+      },
+      {
+        "phrase": "a rounding error",
+        "meaning": "An amount so small that it hardly matters at all."
+      },
+      {
+        "phrase": "an underlying assumption",
+        "meaning": "A basic idea that an argument depends on, often without saying so.",
+        "vocabId": "v-a-195"
+      },
+      {
+        "phrase": "irreversible damage",
+        "meaning": "Harm that can never be undone or repaired.",
+        "vocabId": "v-g-277"
+      },
+      {
+        "phrase": "off the hook",
+        "meaning": "Free from blame or from a duty you should have."
+      },
+      {
+        "phrase": "err on the side of caution",
+        "meaning": "To choose the safer option when you are not sure.",
+        "vocabId": "v-c-221"
+      },
+      {
+        "phrase": "a veneer of",
+        "meaning": "A thin outer appearance of a quality that hides what is really there."
+      },
+      {
+        "phrase": "business as usual",
+        "meaning": "The normal way of doing things, with no real change."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the writer's main criticism of using a discount rate over very long periods?",
+        "options": [
+          "It makes terrible harms in the distant future look almost unimportant.",
+          "It contains mathematical mistakes that economists have ignored.",
+          "It gives future people more weight than people alive today.",
+          "It cannot be used for any ordinary investment decision."
+        ],
+        "answer": "It makes terrible harms in the distant future look almost unimportant.",
+        "explanation": "The writer says that over centuries a catastrophe shrinks to \"a rounding error,\" although the math itself is not wrong."
+      },
+      {
+        "q": "How does the writer respond to the argument that future generations will probably be richer?",
+        "options": [
+          "He accepts part of it but says some losses cannot be bought back with money.",
+          "He rejects it completely as a selfish excuse for doing nothing.",
+          "He accepts it fully and concludes that we owe the future very little.",
+          "He says it is impossible to know whether growth will continue, so it is irrelevant."
+        ],
+        "answer": "He accepts part of it but says some losses cannot be bought back with money.",
+        "explanation": "He writes \"There is something to this\" but then points to irreversible losses such as lost species and a stable climate."
+      },
+      {
+        "q": "What does the writer suggest about the non-identity problem?",
+        "options": [
+          "Its conclusion is clearly unacceptable, even if the flaw in it is hard to find.",
+          "It proves that we cannot harm people who do not exist yet.",
+          "It is a simple trick that any careful thinker can easily answer.",
+          "It shows that philosophers should stop discussing future generations."
+        ],
+        "answer": "Its conclusion is clearly unacceptable, even if the flaw in it is hard to find.",
+        "explanation": "He says most people sensibly think something must be wrong with it, \"even if they cannot say precisely what.\""
+      },
+      {
+        "q": "When the writer says such bodies might \"lend a veneer of foresight to business as usual,\" what does he mean?",
+        "options": [
+          "They might make governments look forward-thinking without changing what they actually do.",
+          "They might slow down the process of passing new laws.",
+          "They might give future generations too much power over today's decisions.",
+          "They might make long-term planning more expensive for businesses."
+        ],
+        "answer": "They might make governments look forward-thinking without changing what they actually do.",
+        "explanation": "A veneer is a thin surface, so the bodies might only create the appearance of foresight while things stay the same."
+      },
+      {
+        "q": "What is the irony the writer points out in the final paragraph?",
+        "options": [
+          "We are ourselves the future generation that earlier people either helped or harmed.",
+          "People who care most about the future usually do the most damage.",
+          "Future generations will probably blame us for things we did not do.",
+          "Politicians talk about the future only when they want to avoid action."
+        ],
+        "answer": "We are ourselves the future generation that earlier people either helped or harmed.",
+        "explanation": "He notes that we live among both the gifts and the damage left by people who came before us."
+      }
+    ],
+    "discussion": [
+      "Do you think people today should accept a lower standard of living so that people in the future have a better world? Where would you draw the line?",
+      "Think of something built or protected by an earlier generation that you benefit from today. What did it cost them, and was it worth it?",
+      "In your own projects, how do you balance what a client needs now with what will make the work easy to maintain or improve later?"
+    ],
+    "usefulPhrases": [
+      "is rarely disputed in principle",
+      "There is something to this.",
+      "an underlying assumption that deserves scrutiny",
+      "Framed this way,",
+      "None of this settles"
+    ]
+  },
+  {
+    "id": "r4-20",
+    "stage": 4,
+    "topic": "science-health-environment-education",
+    "title": "In defense of boredom",
+    "dek": "We have quietly engineered boredom out of daily life, and it is worth asking whether something useful disappeared along with it.",
+    "body": [
+      "Not long ago, boredom was simply a condition of life. You waited for the bus, and there was nothing to do but wait. You sat in a doctor's office leafing through a magazine you had no interest in, or stared out of a train window as the same fields went past. These empty stretches were not chosen, and few people enjoyed them. But they were common enough that nobody thought to ask whether they did anything for us.",
+      "Today the question is harder to avoid, because for many people those stretches have all but disappeared. A phone in the pocket means that every gap in the day, from the thirty seconds before an elevator arrives to the minutes before falling asleep, can be filled with something: a message, a headline, a video, a game. We have, in effect, engineered boredom out of daily life, and we did it without anyone deciding it was a good idea. It simply happened, one small convenience at a time.",
+      "It is worth asking what we lost, if anything. The case for boredom has become something of a minor genre, and it is easy to be suspicious of it. There is a long tradition of older people lamenting that the young no longer know how to sit still, and almost every new medium, from novels to radio to television, has at some point been accused of rotting the minds of its audience. Anyone tempted to romanticize the long, empty afternoons of the past should remember that many of those afternoons were simply miserable.",
+      "Still, the defenders of boredom are making a more interesting claim than nostalgia. Their argument runs roughly like this. Boredom is not the absence of mental activity but a particular kind of discomfort: the feeling that the current situation offers nothing worth attending to. Like hunger or pain, it is a signal, and signals exist to prompt action. A bored mind is restless; it begins to wander, to rehearse problems, to recombine scraps of memory, to imagine. Much of what we call creativity, on this view, happens precisely in the space that boredom forces open.",
+      "Anyone who has had a good idea in the shower will recognize the pattern. The mind, deprived of fresh input, turns inward and starts doing its own work. Writers describe solutions to plot problems arriving on long walks; developers talk about bugs that refuse to yield at the desk and then resolve themselves on the drive home. These are anecdotes, not proof, and the research on mind-wandering is more mixed than the enthusiasts sometimes admit: a wandering mind can just as easily slide into worry and rumination. But the basic intuition is plausible enough to take seriously. Ideas need time to incubate, and incubation needs some room.",
+      "If that is right, the problem with constant stimulation is not that the content is bad. Much of it is perfectly good. The problem is that it relieves the discomfort before the discomfort can do its job. Reaching for a phone at the first flicker of tedium is a little like eating whenever the faintest hunger appears: it never lets the signal grow strong enough to change what you do. We get the relief without the restlessness, and so we never get whatever the restlessness might have led to.",
+      "There is also a subtler cost. Tolerating boredom is a skill, and like most skills it weakens without practice. Serious work of almost any kind involves long passages that are not intrinsically interesting: debugging, editing, revising a proposal for the fourth time, practicing the same sound until it finally stops being wrong. People who have lost the habit of sitting with mild discomfort may find these passages harder than they need to be, not because they lack ability but because their threshold for tedium has fallen. In that sense, boredom is less an enemy of productive work than a training ground for it.",
+      "It would be a mistake, though, to turn all this into a moral lecture. Boredom is not evenly distributed, and it is not always harmless. Chronic boredom, the kind that comes from work with no meaning or circumstances with no exit, is associated with real unhappiness, and nobody should tell a person stuck in a dead-end job that their suffering is secretly good for their imagination. The kind of boredom worth defending is the short, low-stakes variety: the idle hour, the unscheduled afternoon, the walk without headphones. It is boredom as a pause, not boredom as a life sentence.",
+      "There is a further irony. The language of productivity has begun to colonize even this argument. Articles now recommend boredom as a \"hack\" for creativity, as though the point of an empty afternoon were to generate better output on Monday morning. This rather misses the point. Part of the value of unstructured time is that it is not for anything. A mind that is always being optimized, even for creativity, never gets to rest in the way that genuine idleness allows.",
+      "What would a sensible approach look like? Probably nothing dramatic. Few people are going to throw away their phones, and fewer still should. But it is possible to reintroduce small, deliberate gaps: leaving the phone in a bag during a commute, resisting the urge to fill every wait in a checkout line with a screen, letting a meeting end five minutes early without immediately opening email. These are trivial changes, which is partly why they are so easy to dismiss. Their effect, if there is one, comes from repetition rather than from any single moment.",
+      "In the end, the case for boredom is a case for leaving some of our attention unclaimed. Many of the apps on a phone are designed, quite openly, to capture as much of that attention as possible, and they do so with considerable skill. Against that kind of competition, simply allowing yourself to be bored for ten minutes becomes a small act of independence. It may not produce a brilliant idea. But it keeps open the possibility that your mind, left to itself, might come up with something nobody designed it to want."
+    ],
+    "wordCount": 1020,
+    "glossary": [
+      {
+        "phrase": "all but disappeared",
+        "meaning": "Almost completely disappeared."
+      },
+      {
+        "phrase": "in effect",
+        "meaning": "In reality, even if not officially or on purpose."
+      },
+      {
+        "phrase": "romanticize",
+        "meaning": "To describe or remember something as better than it really was."
+      },
+      {
+        "phrase": "rumination",
+        "meaning": "Thinking about the same worries again and again in an unhelpful way."
+      },
+      {
+        "phrase": "at the first flicker of",
+        "meaning": "As soon as the smallest sign of a feeling appears."
+      },
+      {
+        "phrase": "a training ground",
+        "meaning": "A place or situation where you build a skill by practicing it."
+      },
+      {
+        "phrase": "a dead-end job",
+        "meaning": "A job with no chance of progress or promotion.",
+        "vocabId": "v-g-445"
+      },
+      {
+        "phrase": "low-stakes",
+        "meaning": "Not very important, so little is lost if it goes badly."
+      },
+      {
+        "phrase": "misses the point",
+        "meaning": "Fails to understand the most important part of an idea.",
+        "vocabId": "v-g-087"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the writer's attitude toward people who feel nostalgic about the boring afternoons of the past?",
+        "options": [
+          "He is cautious, reminding readers that many of those afternoons were genuinely unpleasant.",
+          "He fully shares their view that life was better before phones.",
+          "He thinks they are right but too shy to say so in public.",
+          "He believes they are mainly worried about the content young people watch."
+        ],
+        "answer": "He is cautious, reminding readers that many of those afternoons were genuinely unpleasant.",
+        "explanation": "He warns against romanticizing the past because many of those empty afternoons were \"simply miserable.\""
+      },
+      {
+        "q": "According to the writer, what is the main problem with constant stimulation?",
+        "options": [
+          "It removes the discomfort of boredom before that discomfort can lead to new thinking.",
+          "Most of the content people consume on their phones is low in quality.",
+          "It causes physical tiredness that makes creative work impossible.",
+          "It makes people too relaxed to care about their work."
+        ],
+        "answer": "It removes the discomfort of boredom before that discomfort can lead to new thinking.",
+        "explanation": "He says the content is often good, but it \"relieves the discomfort before the discomfort can do its job.\""
+      },
+      {
+        "q": "Why does the writer mention debugging, editing and revising a proposal?",
+        "options": [
+          "To show that serious work includes dull stretches that require a tolerance for boredom.",
+          "To argue that these tasks should be automated as soon as possible.",
+          "To give examples of jobs that are especially creative.",
+          "To prove that developers are more patient than other workers."
+        ],
+        "answer": "To show that serious work includes dull stretches that require a tolerance for boredom.",
+        "explanation": "These are examples of long passages of work that are \"not intrinsically interesting\" but still necessary."
+      },
+      {
+        "q": "Which kind of boredom does the writer actually defend?",
+        "options": [
+          "Short, low-stakes periods of idleness, such as a walk without headphones",
+          "Long-term boredom caused by meaningless work",
+          "Any boredom at all, because all of it helps creativity",
+          "Boredom that is planned in order to increase productivity"
+        ],
+        "answer": "Short, low-stakes periods of idleness, such as a walk without headphones",
+        "explanation": "He says chronic boredom can cause real unhappiness and defends only \"boredom as a pause.\""
+      },
+      {
+        "q": "What is the irony the writer describes in recommending boredom as a \"hack\" for creativity?",
+        "options": [
+          "Treating free time as a productivity tool destroys part of what makes it valuable.",
+          "Productivity experts usually dislike boredom more than anyone else.",
+          "Creative people are rarely bored, so the advice is useless to them.",
+          "The advice comes from the same companies that design addictive apps."
+        ],
+        "answer": "Treating free time as a productivity tool destroys part of what makes it valuable.",
+        "explanation": "He argues that part of the value of unstructured time is that \"it is not for anything.\""
+      }
+    ],
+    "discussion": [
+      "When were you last truly bored, with nothing to look at or do? What did your mind do during that time?",
+      "Have you ever solved a work problem while doing something unrelated, such as walking or showering? Why do you think it happened then?",
+      "Should employers give people unstructured time during the working day, or is that unrealistic for client work with deadlines?"
+    ],
+    "usefulPhrases": [
+      "has become something of a minor genre",
+      "Their argument runs roughly like this.",
+      "These are anecdotes, not proof,",
+      "is less an enemy of productive work than a training ground for it",
+      "This rather misses the point."
+    ]
+  },
+  {
+    "id": "r4-21",
+    "stage": 4,
+    "topic": "science-health-environment-education",
+    "title": "The hard art of saying \"we're not sure\"",
+    "dek": "Scientists live with uncertainty every day, but explaining it to the public without sounding either evasive or overconfident is one of the hardest jobs in modern communication.",
+    "body": [
+      "Scientists spend their working lives with uncertainty. Every measurement comes with a margin of error, every model rests on assumptions, and every conclusion is provisional in the sense that new evidence could overturn it. Inside the profession, none of this is controversial; it is simply how the work is done. The trouble starts at the boundary between science and everyone else, where uncertainty has to be translated into language that journalists, politicians and the public can act on. That translation is where much of the confusion, and a good deal of the mistrust, in public debates about science begins.",
+      "Consider the pressures on a researcher asked to explain a finding on the evening news. She has perhaps ninety seconds. The interviewer wants to know whether something is safe or dangerous, whether a policy will work or fail. Her honest answer is often \"probably, within limits, depending on circumstances we have not fully studied.\" That answer is accurate, and it is almost useless as television. So there is a strong temptation either to hedge so thoroughly that nothing is communicated, or to drop the qualifications altogether and give a crisp answer that the evidence does not quite support.",
+      "Both failures are common, and both carry costs. Excessive hedging leaves audiences with the impression that scientists know nothing, which is rarely true. Overconfidence produces clear messages that may later have to be withdrawn. When advice changes, as it inevitably does in a fast-moving field, people who were told something with total certainty feel they were misled, and they are not entirely wrong. The scientist did not lie, but she presented a working conclusion as a settled one, and the audience had no way of knowing the difference.",
+      "The early stages of the recent pandemic offered a painful illustration. Official guidance on several practical questions shifted as evidence came in, which is exactly what should happen when knowledge improves. Yet because many early messages had been delivered in the confident tone of established fact, each revision looked less like learning and more like incompetence or deceit. Commentators with an ax to grind were quick to exploit the gap. \"They told us one thing, and now they tell us another\" is a devastating line, and it is hard to rebut once the original statement has been framed as certain.",
+      "Does that mean communicators should simply be more upfront about doubt? Many people in the field have long assumed that admitting uncertainty would undermine the credibility of experts: that the public wants answers, not probabilities, and will turn to more confident voices if scientists sound unsure. It is a plausible fear. Snake-oil salesmen have never suffered from excessive modesty, and in a crowded media environment the person who sounds certain often wins the argument, whatever the evidence says.",
+      "But the fear may be overstated. Some researchers who study science communication have reported that when uncertainty is expressed clearly and specifically, audiences tend to trust the information only slightly less, if at all, rather than abandoning it. That evidence is still accumulating, and it would be ironic to present it with more confidence than it deserves. What seems to matter is not whether uncertainty is mentioned but how. A vague \"we can't be sure\" sounds evasive. A specific statement, such as \"our best estimate is this, the plausible range runs from here to here, and this is what would change our minds,\" sounds like competence.",
+      "Weather forecasting is often held up as a model. Most people understand, at least roughly, what a forecast of a seventy percent chance of rain means, and they make sensible decisions with it: they take an umbrella, or they postpone the picnic. Nobody accuses the forecaster of lying when it stays dry; the forecast was a probability, not a promise. That shared understanding took a long time to build, and it rests on repetition. People hear forecasts every day and gradually calibrate their expectations against what actually happens.",
+      "Most scientific questions do not enjoy that advantage. The public may encounter a claim about a new drug or a dietary risk only once, often through a headline that has stripped away every qualification. And probability itself is notoriously slippery. A statement that something doubles your risk sounds alarming; the same fact expressed as a rise from one in ten thousand to two in ten thousand sounds trivial. Both are true. Choosing between them is not a neutral act, and communicators who want to be trusted should, as a rule, give the figures in absolute terms as well as relative ones.",
+      "There is a deeper issue here, which is that different kinds of uncertainty call for different treatment. Some uncertainty is statistical: we understand the shape of the problem and can put numbers on the range of outcomes. Some concerns the models themselves: we are not sure we have captured the right causes. And some is plain ignorance, where nobody has yet asked the question properly. Lumping all three together under a single word, \"uncertain,\" does the public no favors. A forecast whose range is well understood deserves to be acted on with confidence; a guess dressed up as a forecast does not.",
+      "Journalists have a role here too, and not only as villains. Many science reporters work hard to preserve nuance, only to see their careful copy topped by a headline written by someone else to win clicks. Readers, for their part, could learn to treat any single study as a contribution to an argument rather than its conclusion. None of this will happen quickly, and none of it will remove the appetite for simple answers, which is a permanent feature of human psychology rather than a temporary fault in the audience.",
+      "The most persuasive case for honesty about uncertainty is not that it wins every argument in the short run. It probably does not. It is that trust, once lost by overpromising, is very hard to rebuild, whereas trust built on candor survives the inevitable revisions. A scientist who says \"this is our best current understanding, and here is how it might change\" has, in effect, warned her audience in advance that learning is part of the process. When the advice does change, she looks not like a liar but like someone doing her job. That is a modest reward for sounding less certain, but over time it may be the only one that lasts."
+    ],
+    "wordCount": 1064,
+    "glossary": [
+      {
+        "phrase": "a margin of error",
+        "meaning": "The amount by which a measurement or estimate might be wrong.",
+        "vocabId": "v-a-160"
+      },
+      {
+        "phrase": "a fast-moving field",
+        "meaning": "An area of work or study where new knowledge appears very quickly."
+      },
+      {
+        "phrase": "an ax to grind",
+        "meaning": "A private reason, often a grievance, for arguing a particular side.",
+        "vocabId": "v-g-215"
+      },
+      {
+        "phrase": "undermine the credibility of",
+        "meaning": "To make people trust or believe someone less.",
+        "vocabId": "v-a-221"
+      },
+      {
+        "phrase": "snake-oil salesmen",
+        "meaning": "People who sell false cures or promises with great confidence."
+      },
+      {
+        "phrase": "in absolute terms",
+        "meaning": "As real numbers or amounts, not as a comparison or percentage.",
+        "vocabId": "v-a-044"
+      },
+      {
+        "phrase": "does the public no favors",
+        "meaning": "Does not help the public at all, and may even harm them."
+      },
+      {
+        "phrase": "dressed up as",
+        "meaning": "Made to look like something better or more serious than it is."
+      },
+      {
+        "phrase": "candor",
+        "meaning": "The quality of being honest and open, even when it is uncomfortable."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the writer, why can overconfident messages damage trust in science?",
+        "options": [
+          "When the advice later changes, people feel they were misled.",
+          "Audiences usually prefer long, detailed explanations to short ones.",
+          "Confident scientists are more likely to make deliberate errors.",
+          "Journalists refuse to report messages that sound too certain."
+        ],
+        "answer": "When the advice later changes, people feel they were misled.",
+        "explanation": "He says a working conclusion presented as settled makes later revisions look like incompetence or deceit."
+      },
+      {
+        "q": "How does the writer present the research on how audiences react to uncertainty?",
+        "options": [
+          "As encouraging but still developing, so it should not be overstated.",
+          "As final proof that the public always prefers uncertain experts.",
+          "As evidence that admitting doubt destroys trust in science.",
+          "As too technical to be useful to science communicators."
+        ],
+        "answer": "As encouraging but still developing, so it should not be overstated.",
+        "explanation": "He says the evidence is \"still accumulating\" and that it would be ironic to present it too confidently."
+      },
+      {
+        "q": "Why does the writer discuss weather forecasts?",
+        "options": [
+          "To show how repeated exposure helps people understand and use probabilities.",
+          "To argue that weather forecasters are more honest than other scientists.",
+          "To prove that most forecasts are wrong about thirty percent of the time.",
+          "To suggest that science news should be reported every day like the weather."
+        ],
+        "answer": "To show how repeated exposure helps people understand and use probabilities.",
+        "explanation": "He says the public's understanding of forecasts \"rests on repetition,\" an advantage most scientific questions lack."
+      },
+      {
+        "q": "What does the example of a risk that \"doubles\" illustrate?",
+        "options": [
+          "The same fact can sound alarming or trivial depending on how it is presented.",
+          "Relative figures are always false and should never be used.",
+          "Small risks are not worth reporting to the public at all.",
+          "Doctors usually exaggerate the risks of new drugs."
+        ],
+        "answer": "The same fact can sound alarming or trivial depending on how it is presented.",
+        "explanation": "He notes that both versions are true but give very different impressions, so the choice is \"not a neutral act.\""
+      },
+      {
+        "q": "What is the writer's attitude toward science journalists?",
+        "options": [
+          "Fairly sympathetic, since many try to keep nuance but lose control of headlines.",
+          "Strongly hostile, since he blames them for most public mistrust.",
+          "Indifferent, since he thinks they have no real influence on the public.",
+          "Admiring, since he believes they understand uncertainty better than scientists."
+        ],
+        "answer": "Fairly sympathetic, since many try to keep nuance but lose control of headlines.",
+        "explanation": "He says journalists have a role \"and not only as villains\" because others often write the headlines."
+      }
+    ],
+    "discussion": [
+      "Think of a time when official advice on a health or safety issue changed. Did the change make you trust the source more or less? Why?",
+      "When you give a client an estimate for time or cost, how do you express uncertainty without sounding unprofessional?",
+      "Is it the responsibility of scientists, journalists or the public to make sure uncertainty is understood correctly?"
+    ],
+    "usefulPhrases": [
+      "and they are not entirely wrong",
+      "It is a plausible fear.",
+      "But the fear may be overstated.",
+      "What seems to matter is not whether ... but how.",
+      "That is a modest reward for ..., but over time it may be the only one that lasts."
+    ]
+  },
+  {
+    "id": "r4-22",
+    "stage": 4,
+    "topic": "science-health-environment-education",
+    "title": "Can a rich economy stop growing on purpose?",
+    "dek": "The degrowth movement asks whether wealthy countries should deliberately shrink their economies, and even people who reject its answer may find its question hard to dismiss.",
+    "body": [
+      "For most of the past century, economic growth has been the closest thing modern politics has to a shared religion. Left and right argue fiercely about how its fruits should be divided, but almost nobody running for office proposes that there should be fewer fruits. A government presiding over a shrinking economy is assumed to have failed, and the usual word for an economy that stops growing, recession, is itself a term of alarm. Into this consensus a small but persistent group of economists, ecologists and activists has thrown an unwelcome question: what if, in the richest countries, growth itself has become the problem?",
+      "The movement that asks this question goes by the name of degrowth, a label that even some of its supporters concede is a marketing disaster. Few causes have ever been helped by a name that sounds like a medical diagnosis. But the argument behind it is more careful than the slogan suggests, and it deserves to be stated fairly before it is judged.",
+      "It runs as follows. The planet has physical limits: a finite capacity to absorb carbon, supply fresh water, regenerate forests and replenish fish stocks. Economic activity, at least so far, has been closely tied to the use of energy and materials. If rich economies keep expanding by a few percent a year, compounding over decades, their demands on these resources will keep rising too, unless the link between output and environmental damage can be broken quickly and completely. Degrowth advocates doubt that it can. They therefore propose that wealthy nations deliberately scale back material production and consumption, while reorganizing society so that people's well-being no longer depends on ever-rising output.",
+      "The most serious reply from critics concerns precisely that link. Economists use the term decoupling for the separation of growth from its environmental costs. In relative terms, decoupling is old news: many economies now produce more value per unit of energy than they once did. The contested question is whether absolute decoupling, in which output rises while total emissions and resource use actually fall, can happen fast enough. Several wealthy countries have reduced the emissions produced within their borders while their economies grew, a development that supporters of \"green growth\" regard as proof of concept. Skeptics reply that some of those reductions reflect manufacturing that simply moved abroad, and that the pace is far slower than climate goals require. The truth probably lies somewhere in between, and it varies from country to country.",
+      "Even if one grants the degrowth diagnosis, the prescription raises hard questions. Modern economies are built to need growth in ways that go beyond habit. Pension systems assume rising incomes; public debts are easier to carry when the economy expands; businesses that stop growing often stop investing. Above all, employment tends to suffer when output falls. A recession is not a gentle slowdown but a period of lost jobs, closed businesses and frightened households, and those at the bottom tend to bear the brunt of it. Degrowth advocates insist that what they propose is not a recession but a planned transition, in the way that a diet differs from starvation. It is a fair distinction in theory. In practice, nobody has yet shown how a large, complex economy could shrink on purpose without many of the same effects.",
+      "There is also an awkward question of who gets to decide. Most degrowth writers are careful to say that poorer countries should continue to grow, since billions of people still lack things that wealthy societies take for granted. The reduction would fall on the rich. But that means asking voters in wealthy democracies to accept, for the sake of the planet, a lower material standard of living than they would otherwise enjoy. One might reasonably argue that this is the right thing to ask. Winning an election on it is a tall order.",
+      "And yet it would be a mistake to dismiss the debate as a fringe distraction, because some of its questions have a way of sticking. One is whether gross domestic product, which measures the market value of the goods and services an economy produces, is a good guide to how well a society is doing. It was never designed to be. It counts the fuel burned in a traffic jam and the cost of rebuilding after a flood as additions to output, while ignoring unpaid care, leisure and the gradual exhaustion of natural resources. Most economists readily acknowledge these limitations; the disagreement is about what to do with them.",
+      "Another is the question of what growth is for once a society is already rich. Above a certain level, extra income seems to buy less and less additional contentment, and many of the things people in wealthy countries say they want more of, such as time, security, good health and strong relationships, are not obviously delivered by a larger economy. A society could, in principle, choose to take some of its productivity gains as shorter working hours rather than higher consumption. That is hardly a radical idea; it is, broadly speaking, what happened in many industrial countries over the past century and a half as the working week gradually shortened.",
+      "Seen this way, the gap between degrowth and its more moderate rivals narrows. Supporters of green growth want an economy that keeps expanding while its environmental footprint shrinks. Supporters of what is sometimes called post-growth thinking are agnostic about the headline figure and want policy aimed directly at well-being and sustainability, letting GDP do whatever it does. Degrowth advocates want the material economy of rich nations to get smaller. All three camps agree that the current path is unsustainable; they disagree about whether the solution requires changing the size of the economy or only what it is made of.",
+      "Where does that leave someone trying to form a view? Probably with a degree of humility. The defenders of growth are right that prosperity has lifted enormous numbers of people out of poverty and paid for the science that may yet solve problems we cannot solve today. Abandoning growth as a goal before we know whether green growth can work would risk throwing the baby out with the bathwater. But the critics are right that faith in a technological rescue is also a bet, and that staking the habitability of the planet on a trend continuing is not obviously the prudent choice either.",
+      "Perhaps the most useful thing the degrowth movement has done is to make an unspoken assumption visible. For decades, growth was treated less as a policy than as a law of nature. Asking whether it should continue, and for whom, turns it back into a choice. One need not accept the movement's answer to see that the question is a legitimate one, and that a society capable of asking it is in a better position than one that never thinks to."
+    ],
+    "wordCount": 1143,
+    "glossary": [
+      {
+        "phrase": "in relative terms",
+        "meaning": "When compared with something else, not as a total amount.",
+        "vocabId": "v-a-045"
+      },
+      {
+        "phrase": "proof of concept",
+        "meaning": "Evidence that an idea can work in practice."
+      },
+      {
+        "phrase": "bear the brunt of",
+        "meaning": "To suffer the worst part of something bad.",
+        "vocabId": "v-g-158"
+      },
+      {
+        "phrase": "take for granted",
+        "meaning": "To expect something to be there and not value it, because you have always had it.",
+        "vocabId": "v-g-143"
+      },
+      {
+        "phrase": "one might reasonably argue that",
+        "meaning": "A polite way to introduce a sensible point of view.",
+        "vocabId": "v-a-138"
+      },
+      {
+        "phrase": "a tall order",
+        "meaning": "Something very difficult to achieve.",
+        "vocabId": "v-g-200"
+      },
+      {
+        "phrase": "have a way of",
+        "meaning": "To tend to happen in a certain way, often surprisingly."
+      },
+      {
+        "phrase": "agnostic about",
+        "meaning": "Not having a strong opinion for or against something."
+      },
+      {
+        "phrase": "the baby out with the bathwater",
+        "meaning": "Getting rid of something good while trying to get rid of something bad.",
+        "vocabId": "v-g-213"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer describe the name \"degrowth\" as a problem for the movement?",
+        "options": [
+          "It sounds negative, like an illness, so it puts people off before they hear the argument.",
+          "It is too technical for ordinary voters to understand.",
+          "It suggests that poor countries should also stop growing.",
+          "It was invented by the movement's opponents to mock it."
+        ],
+        "answer": "It sounds negative, like an illness, so it puts people off before they hear the argument.",
+        "explanation": "He calls it \"a marketing disaster\" and says it sounds like a medical diagnosis."
+      },
+      {
+        "q": "What is the central disagreement between degrowth advocates and supporters of green growth?",
+        "options": [
+          "Whether economic output can rise while total environmental damage falls quickly enough",
+          "Whether the planet has any physical limits at all",
+          "Whether poorer countries should be allowed to grow",
+          "Whether economists should continue to measure GDP"
+        ],
+        "answer": "Whether economic output can rise while total environmental damage falls quickly enough",
+        "explanation": "The writer says the contested question is whether absolute decoupling \"can happen fast enough.\""
+      },
+      {
+        "q": "What can be inferred from the comment that winning an election on degrowth \"is a tall order\"?",
+        "options": [
+          "Voters in rich countries are unlikely to choose a lower standard of living.",
+          "Degrowth parties already control several wealthy governments.",
+          "The writer believes elections should not decide environmental policy.",
+          "Most voters do not understand what economic growth means."
+        ],
+        "answer": "Voters in rich countries are unlikely to choose a lower standard of living.",
+        "explanation": "A tall order is something very difficult, and the proposal asks voters to accept having less."
+      },
+      {
+        "q": "What point does the writer make about GDP?",
+        "options": [
+          "It measures market activity, so it can count harmful events as gains and miss things people value.",
+          "It is a precise measure of how happy and healthy a society is.",
+          "Most economists believe it should be abolished immediately.",
+          "It was originally designed to measure environmental damage."
+        ],
+        "answer": "It measures market activity, so it can count harmful events as gains and miss things people value.",
+        "explanation": "He notes it counts traffic jams and flood repairs as output while ignoring unpaid care and leisure."
+      },
+      {
+        "q": "Which best describes the writer's overall position?",
+        "options": [
+          "He doubts the degrowth solution but thinks its central question is legitimate and useful.",
+          "He fully supports degrowth and wants rich countries to shrink their economies now.",
+          "He dismisses degrowth as a fringe idea that serious people should ignore.",
+          "He believes technology will certainly solve environmental problems, so growth is safe."
+        ],
+        "answer": "He doubts the degrowth solution but thinks its central question is legitimate and useful.",
+        "explanation": "He questions how shrinking could work in practice but ends by saying the question itself is legitimate."
+      }
+    ],
+    "discussion": [
+      "If your country could choose between higher incomes and shorter working hours, which would you prefer, and why?",
+      "Do you think GDP is a good way to judge how well a country is doing? What else would you measure?",
+      "Should rich and poor countries have different responsibilities for protecting the environment? Explain your view."
+    ],
+    "usefulPhrases": [
+      "it deserves to be stated fairly before it is judged",
+      "Even if one grants",
+      "It is a fair distinction in theory. In practice,",
+      "Seen this way, the gap between ... narrows.",
+      "One need not accept ... to see that"
+    ]
+  },
+  {
+    "id": "r4-23",
+    "stage": 4,
+    "topic": "science-health-environment-education",
+    "title": "The limits of willpower",
+    "dek": "We treat self-control as a personal virtue, but the people who seem to have the most of it may simply be the ones who need it least.",
+    "body": [
+      "Every January, a great many people make the same discovery. They resolve to exercise more, eat better, drink less or finally learn a language, and for a week or two they succeed through sheer determination. Then, somewhere around the third week, the determination runs out. The gym bag stays in the car, the textbook stays closed, and the resolution joins the long list of good intentions that did not survive contact with an ordinary Tuesday. The usual explanation is that they lacked willpower. It may be more accurate to say that they relied on it.",
+      "Willpower occupies a peculiar place in our moral imagination. We treat it as a personal virtue, almost a measure of character, and we tend to explain other people's failures by its absence. People who struggle with their weight, their debts, their deadlines or their addictions are routinely told, explicitly or otherwise, that they simply need to try harder. It is a comforting story for those who are doing well, since it implies that their success was earned. It is a much less useful story for anyone actually trying to change.",
+      "Psychology has had a complicated relationship with the idea. For a time, one influential theory held that self-control works like a muscle: it can be strengthened with training, but it tires with use, so that resisting one temptation leaves you more vulnerable to the next. The theory was intuitive and widely popularized, and it seemed to explain a great deal, from evening snacking to bad decisions late in a long meeting. In recent years, however, large attempts to replicate its key results have produced weak or inconsistent effects, and its standing has been considerably shaken. The jury is still out on what, if anything, survives of it; some researchers suspect that what runs low is not willpower itself but motivation, or our beliefs about how much effort we have left.",
+      "The story of a famous experiment with young children points the same way. Offered one treat now or two if they could wait, some children held out and others did not, and early follow-ups suggested that the patient ones did better in later life. The finding became a staple of self-help books, a neat parable about the rewards of self-discipline. Later work suggested that the link was weaker than first reported and partly reflected the children's family circumstances. A child who has learned that adults keep their promises has good reason to wait; a child whose experience suggests that promised treats tend to vanish is being entirely rational in taking what is on offer. What looked like a trait of character turned out, at least in part, to be a sensible response to an environment.",
+      "That last point is the crux of the matter. When people who appear to have excellent self-control are observed closely, they often turn out not to resist temptation more heroically than others so much as to meet it less often. They have arranged their lives so that the hard choices rarely come up. They do not keep cookies in the house, so they do not have to refuse them at midnight. They have their savings transferred automatically, so they never have to decide, month after month, not to spend that money. Their virtue, if that is the word, lies less in resistance than in sensible design.",
+      "This has practical implications that are almost disappointingly mundane. If you want to work without distraction, the most effective step is probably not to summon greater discipline but to put your phone in another room. If you want to practice English every day, attaching the practice to something you already do without thinking, such as a morning coffee or a commute, is likely to work better than waiting for motivation to strike afresh each morning. Habits are, in a sense, decisions made once and then handed over to routine. Every behavior that becomes automatic is one less battle that willpower has to fight.",
+      "There is something faintly deflating about this conclusion. We like to think of change as a matter of resolve, the kind of thing celebrated in films where the hero decides, in a single moment of clarity, to become a different person. The truth is less cinematic. It involves lists, reminders, the rearrangement of furniture and the unglamorous removal of temptations. Nobody makes a film about a man who moves the cookie jar to a higher shelf.",
+      "None of this means that effort is irrelevant. There are moments in any serious undertaking when no amount of clever design will help, and you simply have to keep going: the final week before a deadline, the difficult conversation with a client that cannot be postponed, the last mile of a long run. Determination matters in those moments. The point is that it is a scarce resource, or at least an unreliable one, and it is better spent on the battles that cannot be avoided than wasted on those that could have been designed away.",
+      "The willpower myth also has a political edge. If outcomes such as health, savings or success at school depend mainly on individual self-control, then the responsibility for poor outcomes lies with individuals, and there is little reason for society to change anything. If, on the other hand, behavior depends heavily on environment, then the design of that environment becomes a legitimate public concern. The availability of cheap, heavily marketed junk food, the structure of retirement savings plans, the ease of gambling online at three in the morning: these are not neutral backdrops against which free individuals exercise their will. They tilt the playing field, and some people stand on steeper ground than others.",
+      "This is not an argument for treating adults as children, and there is a real debate about how far governments should go in nudging citizens toward choices that officials consider wise. Paternalism has its own costs, and a society that removed every temptation would also remove a good deal of freedom. But it does suggest that blaming individuals for failing at tasks their surroundings make unusually difficult is both unfair and ineffective. Telling someone to try harder is cheap advice; it costs the adviser nothing and rarely changes anything.",
+      "The most hopeful reading of all this is that self-control is not a fixed gift that some people are born with and others are not. It is, to a large extent, a set of skills and arrangements that can be learned and copied. The person who seems effortlessly disciplined has usually just made the right choice easy and the wrong one awkward. That is something almost anyone can do, starting with very small changes, and it requires much less heroism than we have been led to believe."
+    ],
+    "wordCount": 1119,
+    "glossary": [
+      {
+        "phrase": "sheer determination",
+        "meaning": "Strong will and nothing else, without help from any plan or system."
+      },
+      {
+        "phrase": "the jury is still out",
+        "meaning": "People have not yet decided; there is no clear answer yet.",
+        "vocabId": "v-g-207"
+      },
+      {
+        "phrase": "a staple of",
+        "meaning": "A very common and expected part of something."
+      },
+      {
+        "phrase": "the crux of the matter",
+        "meaning": "The most important point in a situation or argument.",
+        "vocabId": "v-a-189"
+      },
+      {
+        "phrase": "afresh",
+        "meaning": "Again, as if for the first time."
+      },
+      {
+        "phrase": "tilt the playing field",
+        "meaning": "To make a situation unfair, so that some people have an advantage."
+      },
+      {
+        "phrase": "nudging",
+        "meaning": "Gently encouraging people toward a choice without forcing them."
+      },
+      {
+        "phrase": "paternalism",
+        "meaning": "Making decisions for people \"for their own good\" instead of letting them choose."
+      },
+      {
+        "phrase": "led to believe",
+        "meaning": "Made to think something, often something that is not true."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer suggest in the first paragraph about failed New Year's resolutions?",
+        "options": [
+          "People fail because they depend on willpower instead of better arrangements.",
+          "People fail because they choose goals that are far too ambitious.",
+          "People fail because January is a particularly stressful month.",
+          "People fail because they do not really want to change."
+        ],
+        "answer": "People fail because they depend on willpower instead of better arrangements.",
+        "explanation": "He says it is more accurate to say they \"relied on\" willpower, not that they lacked it."
+      },
+      {
+        "q": "According to the article, what has happened to the theory that self-control works like a muscle?",
+        "options": [
+          "Attempts to repeat its main findings have been disappointing, so it is now in doubt.",
+          "It has been fully confirmed by many large studies.",
+          "It has been replaced by a theory that willpower cannot be trained at all.",
+          "It was never popular outside a small group of researchers."
+        ],
+        "answer": "Attempts to repeat its main findings have been disappointing, so it is now in doubt.",
+        "explanation": "The writer says replications produced \"weak or inconsistent effects\" and the theory's standing has been shaken."
+      },
+      {
+        "q": "What lesson does the writer draw from the experiment with children and treats?",
+        "options": [
+          "Choosing not to wait can be a rational response to an unreliable environment.",
+          "Children who wait for a reward are naturally more intelligent.",
+          "Self-discipline in childhood guarantees success in adult life.",
+          "Experiments with children should not be used in psychology."
+        ],
+        "answer": "Choosing not to wait can be a rational response to an unreliable environment.",
+        "explanation": "He explains that a child who expects promises to be broken is \"entirely rational\" to take the treat now."
+      },
+      {
+        "q": "According to the writer, what do people with apparently strong self-control often do differently?",
+        "options": [
+          "They set up their lives so that they face fewer temptations.",
+          "They resist far more temptations every day than other people.",
+          "They avoid making any plans so that they never feel pressure.",
+          "They reward themselves with treats after each difficult choice."
+        ],
+        "answer": "They set up their lives so that they face fewer temptations.",
+        "explanation": "He says their virtue \"lies less in resistance than in sensible design.\""
+      },
+      {
+        "q": "What is the writer's position on governments shaping people's choices?",
+        "options": [
+          "He sees the risks of paternalism but believes environments affect behavior too much to ignore.",
+          "He wants governments to remove every possible temptation from society.",
+          "He thinks governments should never influence individual decisions.",
+          "He believes the topic has no connection to the question of willpower."
+        ],
+        "answer": "He sees the risks of paternalism but believes environments affect behavior too much to ignore.",
+        "explanation": "He admits paternalism has costs but says blaming individuals for hard environments is unfair and ineffective."
+      }
+    ],
+    "discussion": [
+      "Describe a habit you have built successfully. Was it mainly willpower, or did you change something in your environment?",
+      "How could you redesign your working day to make focused work easier and distractions harder?",
+      "Should governments limit things like junk food advertising or online gambling, or is that too much control over adults' choices?"
+    ],
+    "usefulPhrases": [
+      "It may be more accurate to say that",
+      "points the same way",
+      "That last point is the crux of the matter.",
+      "There is something faintly deflating about this conclusion.",
+      "This is not an argument for ..., but it does suggest that"
+    ]
+  },
+  {
+    "id": "r4-24",
+    "stage": 4,
+    "topic": "science-health-environment-education",
+    "title": "What are elite universities actually for?",
+    "dek": "Famous universities describe themselves as engines of knowledge and opportunity, but much of their power may come from deciding who gets in rather than from what happens once students arrive.",
+    "body": [
+      "Ask an elite university what it is for and you will receive a suitably lofty answer. It exists, the brochure will say, to advance knowledge, to educate the leaders of tomorrow, to serve society and to foster critical thinking. All of this may be true. But it is worth noticing that the people who actually compete to get in, and their parents, often have something more concrete in mind. They want a credential that opens doors, a network that lasts a lifetime and a name on a resume that will make employers sit up. The gap between those two accounts is where most of the arguments about elite higher education live.",
+      "Economists offer two broad explanations for why graduates of prestigious institutions tend to do well. The first is that these universities add a great deal of value: their teaching is better, their students learn more, and they leave with skills that command a premium. The second is that the universities mostly select people who would have done well anyway, and then certify them. On this view, the real work happens in the admissions office, and the four years that follow are less an education than an extended stamp of approval.",
+      "The truth almost certainly involves both, but the second explanation has more force than universities like to admit. Admission to the most selective institutions is fiercely competitive, and the students who get through have already demonstrated ability, ambition and, very often, the advantages of a well-resourced upbringing. It stands to reason that such people would prosper wherever they studied. Some researchers have tried to separate the two effects by comparing students who were admitted to highly selective colleges but chose to go elsewhere with those who attended, and their results have suggested that, for many students, the institution itself adds less than its reputation implies. The picture is not uniform; for students from disadvantaged backgrounds, the benefits appear to be larger, which is itself revealing.",
+      "If elite universities are largely in the business of selection, then the fairness of that selection becomes the central question. And here the record is uncomfortable. Children of wealthy families are heavily overrepresented at the most prestigious institutions in many countries, and not only because they are better prepared. Private tutoring, expensive extracurricular activities, polished application essays and, at some American universities, preferences for the children of alumni all tilt the competition. A system that presents itself as a meritocracy can, in practice, function as a sophisticated mechanism for passing advantage from one generation to the next, while allowing the beneficiaries to believe they earned every bit of it.",
+      "There is a certain irony in this. Many elite universities were once frankly aristocratic, and nobody pretended otherwise. Their modern admissions systems were introduced partly to break that pattern and open the doors to talent from anywhere. In many ways they succeeded: today's student bodies are far more diverse than those of a century ago. Yet the very language of merit has made the remaining inequalities harder to challenge. An heir who inherited his place could at least be accused of privilege; a graduate who scored brilliantly on every test, having been coached since childhood, can simply point to the numbers.",
+      "None of this means that elite universities are a fraud, and their critics sometimes overreach. The research done in their laboratories and libraries is real, and some of it changes the world. Concentrating outstanding scholars and students in one place produces conversations, collaborations and ambitions that would be harder to generate if talent were spread more thinly. A student who spends four years among people who take ideas seriously, and who assume they can make a difference, may absorb something that no syllabus can teach. That is a genuine good, even if it is unevenly distributed.",
+      "The question, then, is not whether these institutions do anything useful but whether their privileges are justified by their contribution to everyone else. Many of the most famous universities enjoy tax advantages, government research funding and enormous cultural prestige. In return, society might reasonably expect them to serve broader purposes than the advancement of their own students. That might mean admitting many more students, since the scarcity of places is partly a choice rather than a necessity. It might mean actively recruiting talented applicants who would never think of applying, or abandoning admissions practices that favor the already favored. It might mean measuring success not by how impressive the entering class looks but by how far students have traveled by the time they leave.",
+      "Some institutions have moved in these directions, and their efforts deserve credit. But there is a structural limit to how far reform can go while prestige depends on exclusivity. Rankings and reputations have long rewarded universities for turning applicants away, for attracting students with high test scores and for spending heavily on each one. A university that doubled its intake in order to serve more people would, by several common measures, appear to have become worse. When the yardstick rewards scarcity, it would be naive to expect institutions to choose abundance on their own.",
+      "Perhaps the clearest way to think about the question is to separate the different jobs that elite universities have accumulated. Producing research is one job. Educating undergraduates is another. Sorting young people into a social hierarchy is a third, and it is the one that generates most of the anxiety and resentment. The first two are public goods worth defending. The third is not obviously something a university should be doing at all, and the fact that employers and parents treat it as the main event says as much about the rest of society as about the institutions themselves.",
+      "For an individual, the practical conclusion may be oddly reassuring. If much of the elite advantage comes from who gets selected rather than what happens afterward, then missing out on a famous name matters less than the annual admissions frenzy suggests. Talent, effort and the ability to keep learning are portable. In fields such as software and design, where clients tend to judge people by their portfolio rather than their pedigree, this is especially true: a well-built product speaks louder than a diploma, and few clients ask the developer of a reliable system where they went to college.",
+      "For society, the conclusion is more demanding. A country that allows a handful of institutions to act as gatekeepers to influence should at least make sure the gates are fair, and it should ask whether so much should depend on a decision made about people at the age of seventeen or eighteen. Elite universities can be wonderful places. The problem is not that they exist, but that we have asked them to do a job, deciding who deserves to get ahead, that no institution can do well and that perhaps none should be asked to do at all."
+    ],
+    "wordCount": 1145,
+    "glossary": [
+      {
+        "phrase": "sit up",
+        "meaning": "To suddenly start paying attention or show interest."
+      },
+      {
+        "phrase": "command a premium",
+        "meaning": "To be valuable enough that people pay more for it."
+      },
+      {
+        "phrase": "stamp of approval",
+        "meaning": "An official sign that someone or something is accepted as good."
+      },
+      {
+        "phrase": "it stands to reason that",
+        "meaning": "It is logical or obvious that.",
+        "vocabId": "v-a-194"
+      },
+      {
+        "phrase": "overrepresented",
+        "meaning": "Present in larger numbers than their share of the whole population."
+      },
+      {
+        "phrase": "a meritocracy",
+        "meaning": "A system where people succeed because of their ability and effort."
+      },
+      {
+        "phrase": "overreach",
+        "meaning": "To go too far, for example by making claims that are too strong."
+      },
+      {
+        "phrase": "the yardstick",
+        "meaning": "The standard used to judge or measure something."
+      },
+      {
+        "phrase": "pedigree",
+        "meaning": "A person's background, such as family or the famous places they studied."
+      },
+      {
+        "phrase": "gatekeepers",
+        "meaning": "People or organizations that decide who can enter or get access to something."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Which explanation for the success of elite graduates does the writer find more convincing than universities admit?",
+        "options": [
+          "The universities mainly select people who would have succeeded anyway.",
+          "The universities teach far more useful skills than other colleges.",
+          "Employers are legally required to prefer elite graduates.",
+          "Elite graduates work harder after graduation than everyone else."
+        ],
+        "answer": "The universities mainly select people who would have succeeded anyway.",
+        "explanation": "He says the selection explanation \"has more force than universities like to admit.\""
+      },
+      {
+        "q": "Why does the writer find it \"revealing\" that disadvantaged students seem to benefit more?",
+        "options": [
+          "It suggests the institution matters most for students who lack advantages already.",
+          "It proves that wealthy students learn nothing at elite universities.",
+          "It shows that disadvantaged students are more talented than wealthy ones.",
+          "It means admissions offices are already completely fair."
+        ],
+        "answer": "It suggests the institution matters most for students who lack advantages already.",
+        "explanation": "A bigger benefit for students without other advantages suggests that much of what wealthier students gain comes from their background, not the university."
+      },
+      {
+        "q": "What is the irony the writer describes about modern admissions systems?",
+        "options": [
+          "The language of merit makes the remaining inequality harder to question.",
+          "Universities that wanted diversity have become less diverse than before.",
+          "Students admitted on merit usually perform worse than others.",
+          "Aristocratic families now refuse to send their children to elite universities."
+        ],
+        "answer": "The language of merit makes the remaining inequality harder to question.",
+        "explanation": "He contrasts an heir who can be accused of privilege with a coached graduate who can \"point to the numbers.\""
+      },
+      {
+        "q": "According to the writer, why is it hard for elite universities to reform themselves?",
+        "options": [
+          "Their prestige depends on exclusivity, so expanding would make them look worse.",
+          "Governments forbid them from increasing the number of students.",
+          "Their professors are strongly against teaching more undergraduates.",
+          "They do not have enough money to recruit students from poorer areas."
+        ],
+        "answer": "Their prestige depends on exclusivity, so expanding would make them look worse.",
+        "explanation": "He says the yardstick rewards scarcity, so doubling the intake would appear to make a university worse."
+      },
+      {
+        "q": "What practical point does the writer make for people working in software and design?",
+        "options": [
+          "Clients usually care more about the quality of your work than about where you studied.",
+          "A degree from a famous university is essential for winning international clients.",
+          "Developers should avoid mentioning their education to clients.",
+          "Portfolios are less important now than they were in the past."
+        ],
+        "answer": "Clients usually care more about the quality of your work than about where you studied.",
+        "explanation": "He says clients judge \"by their portfolio rather than their pedigree\" in these fields."
+      }
+    ],
+    "discussion": [
+      "In your field, how much does a famous university name help someone win clients or jobs compared with a strong portfolio?",
+      "Should top universities admit many more students, even if it makes them less exclusive? What would be gained and lost?",
+      "Is it fair that a decision made about someone at seventeen or eighteen can shape their whole career? How could this be changed?"
+    ],
+    "usefulPhrases": [
+      "it is worth noticing that",
+      "has more force than ... like to admit",
+      "which is itself revealing",
+      "None of this means that ..., and their critics sometimes overreach.",
+      "says as much about ... as about"
+    ]
+  }
+]

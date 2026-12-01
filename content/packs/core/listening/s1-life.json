@@ -1,0 +1,1334 @@
+[
+  {
+    "id": "l1-09",
+    "stage": 1,
+    "kind": "dialogue",
+    "topic": "housing",
+    "title": "Viewing a One-Bedroom Apartment",
+    "setting": "A leasing agent shows a prospective tenant around an apartment and answers his questions about the rent and the lease.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Megan",
+        "role": "leasing agent",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Daniel",
+        "role": "prospective tenant",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi, you must be Daniel. I'm Megan from the leasing office. Come on in. So, this is the one-bedroom I mentioned on the phone."
+      },
+      {
+        "speaker": "B",
+        "text": "Thanks for meeting me so early. Wow, it's a lot brighter than it looked in the photos."
+      },
+      {
+        "speaker": "A",
+        "text": "Yeah, it gets the morning sun. The kitchen was renovated last year, so all the appliances are fairly new."
+      },
+      {
+        "speaker": "B",
+        "text": "Nice. Can I ask about the rent? The listing said fourteen fifty a month. Does that include utilities?"
+      },
+      {
+        "speaker": "A",
+        "text": "It includes water and trash. Electricity and internet are separate, and you'd set those up in your own name."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. And how long is the lease?"
+      },
+      {
+        "speaker": "A",
+        "text": "Twelve months is standard. We do offer six-month leases, but the rent is about a hundred dollars higher."
+      },
+      {
+        "speaker": "B",
+        "text": "Right. I'd probably go with twelve months, then. I work from home, so I really need a reliable internet connection. Do you know which providers serve the building?"
+      },
+      {
+        "speaker": "A",
+        "text": "There are two. Most tenants seem happy with the fiber option. I can text you both names after this."
+      },
+      {
+        "speaker": "B",
+        "text": "That'd be great. What about the security deposit?"
+      },
+      {
+        "speaker": "A",
+        "text": "It's one month's rent, and you'd get it back when you move out, as long as there's no damage beyond normal wear and tear."
+      },
+      {
+        "speaker": "B",
+        "text": "Makes sense. One more thing, actually. Is the street noisy at night? It's a pretty busy area."
+      },
+      {
+        "speaker": "A",
+        "text": "Honestly, you'll hear some traffic during rush hour. But the bedroom faces the courtyard, so it's quiet at night."
+      },
+      {
+        "speaker": "B",
+        "text": "Good to know. I really like it, but I don't want to rush. Can I sleep on it and call you tomorrow?"
+      },
+      {
+        "speaker": "A",
+        "text": "Of course. Just so you know, we've had two other viewings this week, so I can't hold it for long."
+      },
+      {
+        "speaker": "B",
+        "text": "Understood. I'll call you by noon tomorrow either way."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "utilities",
+        "meaning": "Services for a home, such as water, electricity and gas, that you pay for."
+      },
+      {
+        "phrase": "security deposit",
+        "meaning": "Money you pay before you move in; you get it back later if you don't damage the home."
+      },
+      {
+        "phrase": "wear and tear",
+        "meaning": "Small damage that happens naturally when something is used every day."
+      },
+      {
+        "phrase": "a reliable internet connection",
+        "meaning": "Internet access that works well and does not often stop.",
+        "vocabId": "v-g-227"
+      },
+      {
+        "phrase": "rush hour",
+        "meaning": "The busy times of day when many people travel to or from work.",
+        "vocabId": "v-g-398"
+      },
+      {
+        "phrase": "sleep on it",
+        "meaning": "To wait until the next day before you make a decision.",
+        "vocabId": "v-g-145"
+      },
+      {
+        "phrase": "hold it",
+        "meaning": "To keep something available for one person so that nobody else can take it."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "A man who may rent an apartment is viewing it and asking about the terms.",
+          "A tenant is complaining to the leasing office about noise.",
+          "Two neighbors are comparing the rent they pay.",
+          "A leasing agent is asking a tenant to renew his lease."
+        ],
+        "answer": "A man who may rent an apartment is viewing it and asking about the terms.",
+        "explanation": "Daniel is seeing the apartment for the first time and asks about rent, the lease and the deposit."
+      },
+      {
+        "q": "Which costs are included in the monthly rent?",
+        "options": [
+          "Water and trash",
+          "Electricity and internet",
+          "Water and electricity",
+          "Internet and trash"
+        ],
+        "answer": "Water and trash",
+        "explanation": "Megan says the rent includes water and trash, but electricity and internet are separate."
+      },
+      {
+        "q": "Why does Megan mention the other viewings?",
+        "options": [
+          "To suggest that Daniel should not wait too long to decide",
+          "To show that the building is very noisy",
+          "To explain why the rent is going up next year",
+          "To tell Daniel that the apartment is already taken"
+        ],
+        "answer": "To suggest that Daniel should not wait too long to decide",
+        "explanation": "Other people are interested, so she cannot keep the apartment for him for long."
+      },
+      {
+        "q": "How does Daniel feel about the apartment at the end?",
+        "options": [
+          "He likes it but wants a little time before he commits.",
+          "He is disappointed because it is darker than the photos.",
+          "He is worried that the lease is too short for him.",
+          "He has already decided to take the six-month lease."
+        ],
+        "answer": "He likes it but wants a little time before he commits.",
+        "explanation": "He says he really likes it but wants to sleep on it and call the next day."
+      },
+      {
+        "q": "When Megan says \"I can't hold it for long,\" what does she mean?",
+        "options": [
+          "She cannot keep the apartment free for Daniel for many days.",
+          "She cannot stay at the apartment much longer today.",
+          "She cannot carry the keys around with her.",
+          "She cannot keep the rent at the same price next year."
+        ],
+        "answer": "She cannot keep the apartment free for Daniel for many days.",
+        "explanation": "To hold something here means to keep it available for one person."
+      }
+    ],
+    "dictation": [
+      "The kitchen was renovated last year, so all the appliances are fairly new.",
+      "But the bedroom faces the courtyard, so it's quiet at night.",
+      "I'll call you by noon tomorrow either way."
+    ]
+  },
+  {
+    "id": "l1-10",
+    "stage": 1,
+    "kind": "dialogue",
+    "topic": "health",
+    "title": "Headaches at the Laptop",
+    "setting": "A man who works from home visits his family doctor because of headaches and a stiff neck.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Laura",
+        "role": "family doctor",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Marcus",
+        "role": "patient",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good morning, Marcus. Have a seat. So, what brings you in today?"
+      },
+      {
+        "speaker": "B",
+        "text": "Morning. I've had these headaches for about three weeks now. They usually start in the afternoon and get worse by the evening."
+      },
+      {
+        "speaker": "A",
+        "text": "I see. Where exactly do you feel the pain?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mostly at the back of my head. And my neck feels really stiff."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. Can you tell me a bit about your work? Do you spend a lot of time at a computer?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah, pretty much all day. I work from home, so I'm usually on my laptop at the kitchen table."
+      },
+      {
+        "speaker": "A",
+        "text": "That could be part of it. When the screen is too low, people tend to lean their head forward for hours, and that puts a lot of strain on the neck. Are you sleeping okay?"
+      },
+      {
+        "speaker": "B",
+        "text": "Not great, to be honest. I've been working late to meet a deadline, so maybe five or six hours a night."
+      },
+      {
+        "speaker": "A",
+        "text": "Right. And how much water do you drink during the day?"
+      },
+      {
+        "speaker": "B",
+        "text": "Um, not much. Mostly coffee."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, so there are a few things we can try. First, raise the laptop so the top of the screen is at eye level. A stand and a separate keyboard work well. Second, take a short break every hour. Just stand up, roll your shoulders and look away from the screen."
+      },
+      {
+        "speaker": "B",
+        "text": "That sounds easy enough."
+      },
+      {
+        "speaker": "A",
+        "text": "It is, but people forget. Set a reminder on your phone. Also, try to get enough sleep, and swap a couple of those coffees for water."
+      },
+      {
+        "speaker": "B",
+        "text": "Should I take anything for the pain?"
+      },
+      {
+        "speaker": "A",
+        "text": "You can take an over-the-counter painkiller now and then, but not every day. If the headaches don't improve in two weeks, or if you notice any problems with your vision, come back and we'll look into it further."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, thanks. I'll start with the laptop setup tonight."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "what brings you in",
+        "meaning": "A polite question a doctor asks: why have you come here today?"
+      },
+      {
+        "phrase": "puts a lot of strain on",
+        "meaning": "Makes a part of the body work too hard, so it can hurt."
+      },
+      {
+        "phrase": "meet a deadline",
+        "meaning": "To finish work by the time it is due.",
+        "vocabId": "v-c-009"
+      },
+      {
+        "phrase": "get enough sleep",
+        "meaning": "To sleep for as many hours as your body needs.",
+        "vocabId": "v-g-305"
+      },
+      {
+        "phrase": "over-the-counter",
+        "meaning": "Describes a medicine you can buy in a store without a prescription from a doctor."
+      },
+      {
+        "phrase": "now and then",
+        "meaning": "Sometimes, but not often."
+      },
+      {
+        "phrase": "look into it",
+        "meaning": "To check a problem carefully to find out more about it.",
+        "vocabId": "v-c-035"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why has Marcus come to see the doctor?",
+        "options": [
+          "He has had headaches and a stiff neck for several weeks.",
+          "He hurt his back while moving his kitchen table.",
+          "He needs a note to take time off work.",
+          "He wants advice about drinking less coffee."
+        ],
+        "answer": "He has had headaches and a stiff neck for several weeks.",
+        "explanation": "Marcus says he has had headaches for about three weeks and his neck feels stiff."
+      },
+      {
+        "q": "When do Marcus's headaches usually begin?",
+        "options": [
+          "In the afternoon",
+          "Early in the morning",
+          "Late at night in bed",
+          "Right after lunch on weekends"
+        ],
+        "answer": "In the afternoon",
+        "explanation": "He says the headaches start in the afternoon and get worse by the evening."
+      },
+      {
+        "q": "What does the doctor suggest could be part of the problem?",
+        "options": [
+          "The way he sits at his laptop for many hours",
+          "An eye infection that needs urgent treatment",
+          "Drinking too much water during the day",
+          "A sports injury he did not mention"
+        ],
+        "answer": "The way he sits at his laptop for many hours",
+        "explanation": "She says his laptop setup could be part of it, because a low screen makes people lean forward and strain the neck."
+      },
+      {
+        "q": "What is the doctor's attitude toward her simple advice?",
+        "options": [
+          "She thinks it works, but she worries that patients forget to follow it.",
+          "She thinks it is too difficult for most people.",
+          "She doubts that it will help Marcus at all.",
+          "She thinks medicine will work much better than the advice."
+        ],
+        "answer": "She thinks it works, but she worries that patients forget to follow it.",
+        "explanation": "She agrees it is easy but says people forget, so she suggests a phone reminder."
+      },
+      {
+        "q": "In this conversation, \"now and then\" means:",
+        "options": [
+          "occasionally",
+          "every morning",
+          "right away",
+          "for a long time"
+        ],
+        "answer": "occasionally",
+        "explanation": "The doctor means he can take a painkiller sometimes, not every day."
+      }
+    ],
+    "dictation": [
+      "They usually start in the afternoon and get worse by the evening.",
+      "I've been working late to meet a deadline, so maybe five or six hours a night.",
+      "Just stand up, roll your shoulders and look away from the screen."
+    ]
+  },
+  {
+    "id": "l1-11",
+    "stage": 1,
+    "kind": "talk",
+    "topic": "education",
+    "title": "Why We Forget, and What Helps",
+    "setting": "A lecturer gives a short university talk about memory and how students can review more effectively.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Ruth",
+        "role": "psychology lecturer",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good morning, everyone. Today we're looking at a question every student cares about. Why do we forget things we've studied, and what can we actually do about it?"
+      },
+      {
+        "speaker": "A",
+        "text": "Let's start with a little history. In the late eighteen hundreds, a German researcher named Hermann Ebbinghaus ran a series of experiments on his own memory. He learned lists of nonsense syllables, which are short made-up words with no meaning, and then tested himself after different periods of time."
+      },
+      {
+        "speaker": "A",
+        "text": "What he found is now called the forgetting curve. Basically, we lose a large part of new information very quickly, often within the first day or two. After that, forgetting slows down."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, that sounds depressing, but there's good news. Ebbinghaus also noticed that each time he reviewed the material, he forgot it more slowly afterward. In other words, every review makes the curve a little flatter."
+      },
+      {
+        "speaker": "A",
+        "text": "This is the idea behind what we call spaced practice. Instead of studying something five times in one evening, you study it once today, again in a couple of days, then a week later, and so on. The gaps get longer as the memory gets stronger."
+      },
+      {
+        "speaker": "A",
+        "text": "So why does this work? One explanation is that a review is most useful when you've almost forgotten something. Your brain has to work harder to pull the memory back, and that effort helps it last."
+      },
+      {
+        "speaker": "A",
+        "text": "Compare that with cramming the night before an exam. Cramming might help you pass a test the next morning, but a lot of that information is gone a few weeks later."
+      },
+      {
+        "speaker": "A",
+        "text": "So, what does this mean in practice? First, plan your reviews in advance, rather than waiting until you feel you've forgotten everything. Second, test yourself. Trying to recall an answer is usually more effective than simply reading your notes again."
+      },
+      {
+        "speaker": "A",
+        "text": "For next week, I'd like you to choose one topic from this course and design a two-week review plan for it. We'll compare your plans at the start of the next session."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "nonsense syllables",
+        "meaning": "Short made-up words that have no meaning, used in memory tests."
+      },
+      {
+        "phrase": "the forgetting curve",
+        "meaning": "The pattern that shows how fast people forget new information over time."
+      },
+      {
+        "phrase": "in other words",
+        "meaning": "Used to say the same idea again in a simpler or clearer way.",
+        "vocabId": "v-a-169"
+      },
+      {
+        "phrase": "spaced practice",
+        "meaning": "Studying something several times with longer and longer breaks in between."
+      },
+      {
+        "phrase": "cramming",
+        "meaning": "Studying a lot in a very short time, usually just before an exam."
+      },
+      {
+        "phrase": "in advance",
+        "meaning": "Before the time when something is needed or happens."
+      },
+      {
+        "phrase": "recall",
+        "meaning": "To bring information back into your mind; to remember it."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main topic of the lecture?",
+        "options": [
+          "Why we forget and how spaced review helps us remember",
+          "The life story of a famous German researcher",
+          "How to write good notes during lectures",
+          "Why exams are not a fair way to test students"
+        ],
+        "answer": "Why we forget and how spaced review helps us remember",
+        "explanation": "The talk explains the forgetting curve and then gives advice on spaced practice."
+      },
+      {
+        "q": "What did Ebbinghaus learn in his experiments?",
+        "options": [
+          "Lists of short made-up words",
+          "Long poems in several languages",
+          "Phone numbers of his students",
+          "Dates from European history"
+        ],
+        "answer": "Lists of short made-up words",
+        "explanation": "The lecturer says he learned nonsense syllables, which are made-up words with no meaning."
+      },
+      {
+        "q": "According to the lecturer, when is a review most useful?",
+        "options": [
+          "When you have almost forgotten the material",
+          "Right after you finish learning something",
+          "Only on the night before an exam",
+          "When you can already remember everything perfectly"
+        ],
+        "answer": "When you have almost forgotten the material",
+        "explanation": "She says the brain works harder to pull the memory back then, and that effort helps it last."
+      },
+      {
+        "q": "What is the lecturer's view of cramming?",
+        "options": [
+          "It may help in the short term, but it does not build lasting memory.",
+          "It is the best way to prepare for an important exam.",
+          "It is useless, even for a test the next morning.",
+          "It works well if you combine it with reading your notes."
+        ],
+        "answer": "It may help in the short term, but it does not build lasting memory.",
+        "explanation": "She says cramming might help you pass a test the next day, but much of it is gone weeks later."
+      },
+      {
+        "q": "When the lecturer says each review makes the curve \"flatter,\" she means that:",
+        "options": [
+          "you forget the material more slowly",
+          "you need to study for longer each time",
+          "the material becomes less interesting",
+          "you remember less after every review"
+        ],
+        "answer": "you forget the material more slowly",
+        "explanation": "A flatter forgetting curve shows that memory drops more slowly over time."
+      }
+    ],
+    "dictation": [
+      "The gaps get longer as the memory gets stronger.",
+      "Your brain has to work harder to pull the memory back, and that effort helps it last.",
+      "Trying to recall an answer is usually more effective than simply reading your notes again."
+    ]
+  },
+  {
+    "id": "l1-12",
+    "stage": 1,
+    "kind": "dialogue",
+    "topic": "shopping",
+    "title": "A Leaking Coffee Maker",
+    "setting": "A customer brings a faulty coffee maker back to a store's returns desk without his receipt.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tanya",
+        "role": "customer service associate",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Kevin",
+        "role": "customer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi there. How can I help you?"
+      },
+      {
+        "speaker": "B",
+        "text": "Hi. I'd like to return this coffee maker. I bought it about two weeks ago, and it's started leaking from the bottom."
+      },
+      {
+        "speaker": "A",
+        "text": "Oh, I'm sorry to hear that. Do you have your receipt with you?"
+      },
+      {
+        "speaker": "B",
+        "text": "Well, that's the thing. I think I threw it away with the box. I did pay by card, though, if that helps."
+      },
+      {
+        "speaker": "A",
+        "text": "It does, actually. If you paid by card, I can usually find the purchase in our system. Could I see the card you used?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sure, here you go."
+      },
+      {
+        "speaker": "A",
+        "text": "Thanks. Okay, here it is. You bought it on the third, so you're well within our thirty-day return window."
+      },
+      {
+        "speaker": "B",
+        "text": "Great. So can I get my money back?"
+      },
+      {
+        "speaker": "A",
+        "text": "You have a couple of options. Since the item is faulty, I can give you a full refund to your card, or I can swap it for a new one of the same model today."
+      },
+      {
+        "speaker": "B",
+        "text": "Hmm. To be honest, I'm a little worried the new one might have the same problem."
+      },
+      {
+        "speaker": "A",
+        "text": "That's fair. If it helps, we haven't had other complaints about this model, so it may just be a bad unit. But it's completely up to you."
+      },
+      {
+        "speaker": "B",
+        "text": "Could I exchange it for a different model instead? The one on the shelf over there looks a bit nicer."
+      },
+      {
+        "speaker": "A",
+        "text": "Absolutely. That one's twenty dollars more, so you'd just pay the difference."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, I think I'll do that. How long does a refund take, by the way? Just in case I change my mind about the new one."
+      },
+      {
+        "speaker": "A",
+        "text": "Refunds to a card usually show up within five to seven business days. And you'd have thirty days to return the new one, too."
+      },
+      {
+        "speaker": "B",
+        "text": "Perfect. Let's go with the exchange, then."
+      },
+      {
+        "speaker": "A",
+        "text": "Great. I'll just print a new receipt for you. Try not to throw this one away."
+      },
+      {
+        "speaker": "B",
+        "text": "Ha, I'll put it somewhere safe this time."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "faulty",
+        "meaning": "Not working correctly because something is wrong with it."
+      },
+      {
+        "phrase": "well within",
+        "meaning": "Easily inside a limit, with time or space to spare."
+      },
+      {
+        "phrase": "a full refund",
+        "meaning": "When a store gives you back all the money you paid."
+      },
+      {
+        "phrase": "a bad unit",
+        "meaning": "One single product that has a defect, while others of the same model are fine."
+      },
+      {
+        "phrase": "up to you",
+        "meaning": "It is your decision."
+      },
+      {
+        "phrase": "pay the difference",
+        "meaning": "To pay the extra money when the new item costs more than the old one."
+      },
+      {
+        "phrase": "change my mind",
+        "meaning": "To make a different decision from the one you made before.",
+        "vocabId": "v-g-003"
+      },
+      {
+        "phrase": "business days",
+        "meaning": "Working days, usually Monday to Friday, not weekends or holidays."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What happens in this conversation?",
+        "options": [
+          "A customer returns a faulty coffee maker and chooses a different model.",
+          "A customer buys his first coffee maker and asks for advice.",
+          "A customer complains that his refund has not arrived.",
+          "A store worker refuses to help because there is no receipt."
+        ],
+        "answer": "A customer returns a faulty coffee maker and chooses a different model.",
+        "explanation": "Kevin brings back a leaking coffee maker and decides to exchange it for a nicer model."
+      },
+      {
+        "q": "How is Tanya able to find Kevin's purchase?",
+        "options": [
+          "By looking up the card he paid with",
+          "By checking the box he brought back",
+          "By calling the store manager",
+          "By reading the serial number on the machine"
+        ],
+        "answer": "By looking up the card he paid with",
+        "explanation": "She says she can usually find a purchase in the system if the customer paid by card."
+      },
+      {
+        "q": "Why does Kevin probably not want the same model again?",
+        "options": [
+          "He is afraid the new one will leak too.",
+          "He thinks it is too expensive.",
+          "He wants a model that makes more coffee.",
+          "He prefers to get store credit."
+        ],
+        "answer": "He is afraid the new one will leak too.",
+        "explanation": "He says he is worried the new one might have the same problem."
+      },
+      {
+        "q": "How does Tanya respond to Kevin's worry?",
+        "options": [
+          "She reassures him but leaves the decision to him.",
+          "She insists that he take the same model.",
+          "She tells him the model often breaks.",
+          "She suggests that he buy from another store."
+        ],
+        "answer": "She reassures him but leaves the decision to him.",
+        "explanation": "She says there have been no other complaints, but adds that it is completely up to him."
+      },
+      {
+        "q": "In this conversation, \"a bad unit\" means:",
+        "options": [
+          "one product with a defect, not a problem with the whole model",
+          "a model that is poorly designed",
+          "a part of the store that sells old products",
+          "a coffee maker that is too small"
+        ],
+        "answer": "one product with a defect, not a problem with the whole model",
+        "explanation": "Tanya means only Kevin's machine may be broken, since there are no other complaints."
+      }
+    ],
+    "dictation": [
+      "I think I threw it away with the box.",
+      "You bought it on the third, so you're well within our thirty-day return window.",
+      "Refunds to a card usually show up within five to seven business days."
+    ]
+  },
+  {
+    "id": "l1-13",
+    "stage": 1,
+    "kind": "talk",
+    "topic": "learning",
+    "title": "Being a Beginner Again",
+    "setting": "A podcast host talks to his listeners about learning the guitar as an adult and what kept him going.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Jordan",
+        "role": "podcast host",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hey, everyone, and welcome back to the show. Today I want to talk about something I've been struggling with lately, which is learning something new as an adult."
+      },
+      {
+        "speaker": "A",
+        "text": "So, a few months ago, I decided to learn the guitar. I'd always wanted to play, and I finally bought one. The first week was exciting. I learned three chords, and I felt like a rock star."
+      },
+      {
+        "speaker": "A",
+        "text": "Then came week three. My fingers hurt, the chords sounded terrible, and I just couldn't switch between them fast enough. Honestly, I almost gave up."
+      },
+      {
+        "speaker": "A",
+        "text": "And I think a lot of you know this feeling. When we're kids, we're used to being bad at things. Nobody expects a ten-year-old to be perfect. But as adults, we're used to being competent. So being a beginner again feels kind of embarrassing."
+      },
+      {
+        "speaker": "A",
+        "text": "Here's what helped me. First, I stopped setting big goals, like learning a whole song in a week. Instead, I made the goal tiny. Pick up the guitar for ten minutes every day. That's it. Some days I played for an hour, but ten minutes was enough to count."
+      },
+      {
+        "speaker": "A",
+        "text": "Second, I started recording myself once a week on my phone. I'll be honest, I hated listening at first. But after a month, I compared the first recording with the latest one, and the difference was obvious. That really kept me going."
+      },
+      {
+        "speaker": "A",
+        "text": "And third, I gave myself permission to sound bad. Progress isn't a straight line. Some weeks you improve a lot, and some weeks it feels like you're going backward. That's normal."
+      },
+      {
+        "speaker": "A",
+        "text": "So if you're learning something right now, whether it's a language, an instrument or a new skill for work, stick with it. Make the daily goal small, keep track of your progress, and be patient with yourself."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, that's it for today. Next week, I'm talking to a listener who learned to swim at fifty. See you then."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "gave up",
+        "meaning": "Stopped trying to do something because it was too hard."
+      },
+      {
+        "phrase": "competent",
+        "meaning": "Having enough skill or knowledge to do something well.",
+        "vocabId": "v-w-03-013"
+      },
+      {
+        "phrase": "kept me going",
+        "meaning": "Gave me the energy or reason to continue."
+      },
+      {
+        "phrase": "gave myself permission",
+        "meaning": "Decided that it was okay for me to do something."
+      },
+      {
+        "phrase": "a straight line",
+        "meaning": "Here: steady progress that always goes up, with no bad weeks."
+      },
+      {
+        "phrase": "stick with it",
+        "meaning": "To continue doing something even when it is difficult."
+      },
+      {
+        "phrase": "keep track of",
+        "meaning": "To record or watch something so you know how it is changing.",
+        "vocabId": "v-g-075"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main message of this episode?",
+        "options": [
+          "Adults learning a new skill should keep going through the difficult early stage.",
+          "Adults should not try to learn musical instruments.",
+          "The guitar is easier to learn than most other instruments.",
+          "Learning is only possible if you practice for an hour a day."
+        ],
+        "answer": "Adults learning a new skill should keep going through the difficult early stage.",
+        "explanation": "Jordan describes nearly giving up and then shares tips to help listeners stick with learning."
+      },
+      {
+        "q": "What daily goal did Jordan set for himself?",
+        "options": [
+          "To pick up the guitar for ten minutes",
+          "To learn one whole song",
+          "To practice for at least one hour",
+          "To record himself playing every day"
+        ],
+        "answer": "To pick up the guitar for ten minutes",
+        "explanation": "He says he made the goal tiny: pick up the guitar for ten minutes every day."
+      },
+      {
+        "q": "Why did recording himself help Jordan?",
+        "options": [
+          "It let him hear clear progress over time.",
+          "It helped him share his music online.",
+          "It showed him that he was not improving.",
+          "It made his practice sessions shorter."
+        ],
+        "answer": "It let him hear clear progress over time.",
+        "explanation": "When he compared his first and latest recordings, the difference was obvious, and that motivated him."
+      },
+      {
+        "q": "How does Jordan feel about being a beginner as an adult?",
+        "options": [
+          "He finds it uncomfortable but sees it as normal and worth accepting.",
+          "He thinks it is easier for adults than for children.",
+          "He believes adults should avoid things they are bad at.",
+          "He finds it relaxing because nobody expects much from adults."
+        ],
+        "answer": "He finds it uncomfortable but sees it as normal and worth accepting.",
+        "explanation": "He says it feels embarrassing, but he gave himself permission to sound bad and calls slow weeks normal."
+      },
+      {
+        "q": "When Jordan says \"That really kept me going,\" he means:",
+        "options": [
+          "it motivated him to continue",
+          "it made him travel more",
+          "it kept him busy all day",
+          "it stopped him from playing"
+        ],
+        "answer": "it motivated him to continue",
+        "explanation": "To keep someone going means to give them a reason to continue."
+      }
+    ],
+    "dictation": [
+      "When we're kids, we're used to being bad at things.",
+      "Some weeks you improve a lot, and some weeks it feels like you're going backward.",
+      "Make the daily goal small, keep track of your progress, and be patient with yourself."
+    ]
+  },
+  {
+    "id": "l1-14",
+    "stage": 1,
+    "kind": "dialogue",
+    "topic": "city life",
+    "title": "Should Main Street Close to Cars?",
+    "setting": "Three friends at a cafe argue about a local news story: their city wants to make its main street pedestrian-only.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Sophie",
+        "role": "friend",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Ryan",
+        "role": "friend",
+        "voice": "male"
+      },
+      {
+        "id": "C",
+        "name": "Nina",
+        "role": "friend",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Did you two see the news about Main Street? The city wants to close it to cars and make it pedestrian-only."
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah, I saw that this morning. Honestly, I think it's a terrible idea."
+      },
+      {
+        "speaker": "C",
+        "text": "Really? Why? I think it sounds great."
+      },
+      {
+        "speaker": "B",
+        "text": "Well, think about the shop owners. If people can't drive there, they'll just go to the mall instead. Some of those small stores are already struggling."
+      },
+      {
+        "speaker": "A",
+        "text": "I'm not so sure about that. The article said there'd be a new parking garage two blocks away. So people could still drive. They'd just walk the last part."
+      },
+      {
+        "speaker": "B",
+        "text": "Two blocks in the winter, though? With shopping bags? I don't know."
+      },
+      {
+        "speaker": "C",
+        "text": "Okay, but look at it from the other side. Right now, Main Street is loud, it's full of traffic, and nobody wants to sit outside. If you take the cars away, cafes could put tables on the street. It'd feel more like a place to hang out."
+      },
+      {
+        "speaker": "B",
+        "text": "I get that, and I'm not completely against it. I just think they should test it first. Maybe close it on weekends for a few months and see what happens."
+      },
+      {
+        "speaker": "A",
+        "text": "Actually, that's a fair point. A trial would show whether the shops really lose customers or not."
+      },
+      {
+        "speaker": "C",
+        "text": "True. And it'd give people time to get used to it. I mean, people always hate change at first."
+      },
+      {
+        "speaker": "B",
+        "text": "Exactly. So it's not that I don't like the idea. I just don't want the city to rush into it."
+      },
+      {
+        "speaker": "A",
+        "text": "So we all kind of agree, then? Try it on weekends first?"
+      },
+      {
+        "speaker": "C",
+        "text": "Ha, I guess so. Although I still think they'll end up keeping it for good."
+      },
+      {
+        "speaker": "B",
+        "text": "We'll see. Let's talk about it again in six months."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "pedestrian-only",
+        "meaning": "Open to people walking, but closed to cars."
+      },
+      {
+        "phrase": "struggling",
+        "meaning": "Having serious problems, for example not making enough money."
+      },
+      {
+        "phrase": "look at it from the other side",
+        "meaning": "Think about a situation from a different point of view."
+      },
+      {
+        "phrase": "hang out",
+        "meaning": "To spend relaxed time somewhere, often with friends."
+      },
+      {
+        "phrase": "a fair point",
+        "meaning": "A reasonable idea that you accept, even if you disagreed before.",
+        "vocabId": "v-g-090"
+      },
+      {
+        "phrase": "get used to",
+        "meaning": "To slowly start to feel normal about something new."
+      },
+      {
+        "phrase": "rush into",
+        "meaning": "To do something too quickly, without enough thought."
+      },
+      {
+        "phrase": "for good",
+        "meaning": "Forever; permanently."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What are the friends mainly discussing?",
+        "options": [
+          "A city plan to close a main street to cars",
+          "Where to open a new cafe downtown",
+          "Whether to buy a car or use public transportation",
+          "A new shopping mall outside the city"
+        ],
+        "answer": "A city plan to close a main street to cars",
+        "explanation": "The conversation is about the news that Main Street may become pedestrian-only."
+      },
+      {
+        "q": "According to the article, how could people still drive to Main Street?",
+        "options": [
+          "By parking in a new garage two blocks away",
+          "By driving there only on weekends",
+          "By using special parking spaces on Main Street",
+          "By getting a permit from the city"
+        ],
+        "answer": "By parking in a new garage two blocks away",
+        "explanation": "Sophie says the article mentioned a new parking garage two blocks away."
+      },
+      {
+        "q": "What do we learn about Ryan's opinion by the end?",
+        "options": [
+          "He is not against the idea itself but wants a careful trial first.",
+          "He now fully supports closing the street right away.",
+          "He still thinks the idea is terrible in every way.",
+          "He has decided the shop owners do not matter."
+        ],
+        "answer": "He is not against the idea itself but wants a careful trial first.",
+        "explanation": "He says it is not that he dislikes the idea; he just doesn't want the city to rush into it."
+      },
+      {
+        "q": "Which word best describes Nina's attitude toward the plan?",
+        "options": [
+          "Enthusiastic",
+          "Worried",
+          "Uninterested",
+          "Angry"
+        ],
+        "answer": "Enthusiastic",
+        "explanation": "She says it sounds great and believes the city will keep the change for good."
+      },
+      {
+        "q": "When Ryan says he doesn't want the city to \"rush into it,\" he means:",
+        "options": [
+          "he doesn't want them to act too quickly without testing",
+          "he doesn't want them to close the street at rush hour",
+          "he doesn't want them to spend money on a garage",
+          "he doesn't want them to ask people for their opinions"
+        ],
+        "answer": "he doesn't want them to act too quickly without testing",
+        "explanation": "To rush into something means to do it too fast, without enough thought."
+      }
+    ],
+    "dictation": [
+      "If people can't drive there, they'll just go to the mall instead.",
+      "Maybe close it on weekends for a few months and see what happens.",
+      "And it'd give people time to get used to it."
+    ]
+  },
+  {
+    "id": "l1-15",
+    "stage": 1,
+    "kind": "talk",
+    "topic": "culture",
+    "title": "Keeping in Touch: A Museum Tour",
+    "setting": "A museum guide leads a group through a gallery about the history of long-distance communication.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Grace",
+        "role": "museum guide",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Okay, everyone, if you could gather around this way. Welcome to our gallery on long-distance communication. Over the next twenty minutes or so, we'll walk from handwritten letters all the way to the phone in your pocket."
+      },
+      {
+        "speaker": "A",
+        "text": "Let's start with this case on the left. These are letters written by families in the eighteen hundreds. Back then, a letter to a relative in another part of the country could take weeks to arrive. So people wrote long, detailed letters and saved up their news."
+      },
+      {
+        "speaker": "A",
+        "text": "If you look closely at this one, you'll see the writer apologizes for not writing sooner. Some things never change, right?"
+      },
+      {
+        "speaker": "A",
+        "text": "Now, moving along to this machine here. This is a telegraph key. Operators tapped out messages in Morse code, using short and long signals. For the first time, a message could cross a continent in minutes instead of weeks. But it was expensive, so people kept their messages very short. Every word cost money."
+      },
+      {
+        "speaker": "A",
+        "text": "Next, we have one of my favorite pieces, a telephone switchboard. In the early days of the telephone, you couldn't dial a number yourself. You'd pick up the phone, and an operator would connect your call by hand, using these cables."
+      },
+      {
+        "speaker": "A",
+        "text": "Many of these operators were young women, and it was a demanding job. They had to be fast, polite and very accurate, often for long shifts."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, let's keep going. Here at the end, you can see how quickly things sped up. There's a pay phone, a fax machine, an early mobile phone about the size of a brick, and finally, a smartphone."
+      },
+      {
+        "speaker": "A",
+        "text": "Before you move on, take a look at the screen on the wall. Visitors can record a short message for someone they love, and we'll add it to our collection."
+      },
+      {
+        "speaker": "A",
+        "text": "Feel free to take your time here. And please don't touch the switchboard. It's over a hundred years old. If you have any questions, I'll be by the door."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "gather around",
+        "meaning": "To come together and stand in a group near someone."
+      },
+      {
+        "phrase": "saved up their news",
+        "meaning": "Kept their news for a while so they could share a lot of it at once."
+      },
+      {
+        "phrase": "tapped out",
+        "meaning": "Sent a message by pressing a key again and again."
+      },
+      {
+        "phrase": "by hand",
+        "meaning": "Done by a person, not by a machine."
+      },
+      {
+        "phrase": "a demanding job",
+        "meaning": "A job that needs a lot of skill, effort and attention.",
+        "vocabId": "v-w-04-008"
+      },
+      {
+        "phrase": "sped up",
+        "meaning": "Became faster."
+      },
+      {
+        "phrase": "feel free to",
+        "meaning": "Used to tell someone they are welcome to do something.",
+        "vocabId": "v-c-051"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the gallery mainly about?",
+        "options": [
+          "How long-distance communication changed over time",
+          "The life of a famous telephone inventor",
+          "How to repair old machines",
+          "Why handwritten letters are better than phones"
+        ],
+        "answer": "How long-distance communication changed over time",
+        "explanation": "The tour moves from old letters to the telegraph, the telephone and finally the smartphone."
+      },
+      {
+        "q": "Why did people keep their telegraph messages short?",
+        "options": [
+          "Every word cost money.",
+          "Operators could only send ten words.",
+          "Long messages took weeks to arrive.",
+          "Morse code had very few letters."
+        ],
+        "answer": "Every word cost money.",
+        "explanation": "The guide says sending a telegraph was expensive and every word cost money."
+      },
+      {
+        "q": "Why does the guide point out the writer's apology in the old letter?",
+        "options": [
+          "To show, with a little humor, that people today do the same thing",
+          "To prove that letters in the past were always late",
+          "To criticize the writer for being lazy",
+          "To explain why the museum bought the letter"
+        ],
+        "answer": "To show, with a little humor, that people today do the same thing",
+        "explanation": "She says \"Some things never change,\" which links the old letter to modern habits."
+      },
+      {
+        "q": "How does the guide feel about the telephone switchboard?",
+        "options": [
+          "She especially likes it and wants visitors to protect it.",
+          "She thinks it is less interesting than the smartphone.",
+          "She is unsure why it is in the museum.",
+          "She thinks visitors should try using it."
+        ],
+        "answer": "She especially likes it and wants visitors to protect it.",
+        "explanation": "She calls it one of her favorite pieces and asks people not to touch it."
+      },
+      {
+        "q": "In this talk, \"a demanding job\" means a job that:",
+        "options": [
+          "needs a lot of skill and effort",
+          "pays a very high salary",
+          "people often ask to do",
+          "is only done at night"
+        ],
+        "answer": "needs a lot of skill and effort",
+        "explanation": "The guide explains that operators had to be fast, polite and accurate for long shifts."
+      }
+    ],
+    "dictation": [
+      "For the first time, a message could cross a continent in minutes instead of weeks.",
+      "In the early days of the telephone, you couldn't dial a number yourself.",
+      "If you have any questions, I'll be by the door."
+    ]
+  },
+  {
+    "id": "l1-16",
+    "stage": 1,
+    "kind": "talk",
+    "topic": "community",
+    "title": "Saturday at the Repair Cafe",
+    "setting": "A local radio reporter visits a monthly event where volunteers help people fix broken things for free.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tom",
+        "role": "radio reporter",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "It's Saturday morning, and the basement of the public library is busier than you'd expect. There's a long table covered in lamps, toasters, bikes and even a sewing machine. This is the neighborhood repair cafe, and it happens once a month."
+      },
+      {
+        "speaker": "A",
+        "text": "The idea is simple. You bring something that's broken, and a volunteer helps you fix it, for free. The point isn't just to repair things, though. It's to show people that they can do it themselves."
+      },
+      {
+        "speaker": "A",
+        "text": "One of the volunteers, a retired electrician named Frank, has been coming since the cafe opened two years ago. He told me the most common item by far is the lamp. Nine times out of ten, he says, the problem is just a loose wire."
+      },
+      {
+        "speaker": "A",
+        "text": "Across the table, a college student is learning to patch a hole in her backpack. She says she was about to throw it away and buy a new one. Now she's planning to come back next month with a jacket."
+      },
+      {
+        "speaker": "A",
+        "text": "The organizers say the cafe has two goals. The first is to cut down on waste. A lot of things end up in the trash because of one small problem that takes ten minutes to fix. The second goal is less obvious. It's about bringing people together."
+      },
+      {
+        "speaker": "A",
+        "text": "And you can see that here. People wait their turn, drink coffee and chat with strangers. Older volunteers pass on their skills to younger visitors. And sometimes it works the other way around, when a teenager helps someone set up a new phone."
+      },
+      {
+        "speaker": "A",
+        "text": "Of course, not everything can be saved. Some modern products are glued shut or need special parts that aren't easy to find. When that happens, volunteers explain what went wrong, so people can make a better choice the next time they buy something."
+      },
+      {
+        "speaker": "A",
+        "text": "By noon, the table is starting to clear. A toaster works again, the sewing machine is running, and Frank is still bent over a lamp. The next repair cafe is on the first Saturday of next month. So, bring something broken."
+      },
+      {
+        "speaker": "A",
+        "text": "Reporting from the library, I'm Tom."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "by far",
+        "meaning": "By a large amount; clearly more than any other."
+      },
+      {
+        "phrase": "nine times out of ten",
+        "meaning": "Almost always."
+      },
+      {
+        "phrase": "cut down on waste",
+        "meaning": "To throw away fewer things.",
+        "vocabId": "v-g-271"
+      },
+      {
+        "phrase": "end up in the trash",
+        "meaning": "To finally be thrown away, often when this was not planned."
+      },
+      {
+        "phrase": "wait their turn",
+        "meaning": "To wait patiently until it is your time to be served or helped."
+      },
+      {
+        "phrase": "the other way around",
+        "meaning": "In the opposite way or direction."
+      },
+      {
+        "phrase": "glued shut",
+        "meaning": "Closed with glue, so it is very hard to open."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is this radio feature about?",
+        "options": [
+          "A monthly event where volunteers help people fix broken items",
+          "A library that sells old furniture and electronics",
+          "A new store that buys used bikes and toasters",
+          "A college course for future electricians"
+        ],
+        "answer": "A monthly event where volunteers help people fix broken items",
+        "explanation": "The reporter describes the neighborhood repair cafe, where volunteers help people repair things for free."
+      },
+      {
+        "q": "According to Frank, what is usually wrong with the lamps?",
+        "options": [
+          "A loose wire",
+          "A broken switch",
+          "A missing bulb",
+          "A cracked base"
+        ],
+        "answer": "A loose wire",
+        "explanation": "He says that nine times out of ten the problem is just a loose wire."
+      },
+      {
+        "q": "Why do volunteers explain what went wrong when something can't be fixed?",
+        "options": [
+          "So people can choose products that are easier to repair or last longer",
+          "So people can ask the store for a refund",
+          "So people will pay for a professional repair",
+          "So volunteers can order the special parts later"
+        ],
+        "answer": "So people can choose products that are easier to repair or last longer",
+        "explanation": "The reporter says volunteers explain the problem so people can make a better choice the next time they buy something."
+      },
+      {
+        "q": "What is the reporter's attitude toward the repair cafe?",
+        "options": [
+          "Warm and positive",
+          "Doubtful and critical",
+          "Bored and uninterested",
+          "Worried and anxious"
+        ],
+        "answer": "Warm and positive",
+        "explanation": "He describes friendly scenes and ends by inviting listeners to bring something broken."
+      },
+      {
+        "q": "When the reporter says \"it works the other way around,\" he means that:",
+        "options": [
+          "a young person teaches an older person",
+          "a repair takes longer than expected",
+          "visitors fix things for the volunteers' families",
+          "the cafe runs on a different day"
+        ],
+        "answer": "a young person teaches an older person",
+        "explanation": "Usually older volunteers teach younger visitors, but sometimes a teenager helps an older person."
+      }
+    ],
+    "dictation": [
+      "You bring something that's broken, and a volunteer helps you fix it, for free.",
+      "People wait their turn, drink coffee and chat with strangers.",
+      "Some modern products are glued shut or need special parts that aren't easy to find."
+    ]
+  }
+]

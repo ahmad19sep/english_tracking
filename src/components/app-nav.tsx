@@ -4,7 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookMarked,
+  BookOpen,
   BookOpenText,
+  Headphones,
+  MessageSquareText,
   CalendarDays,
   GraduationCap,
   Library,
@@ -26,6 +29,9 @@ const TABS = [
 ];
 const MORE = [
   { href: "/words", label: "Words & phrases", icon: BookOpenText },
+  { href: "/read", label: "Reading", icon: BookOpen },
+  { href: "/listen", label: "Listening", icon: Headphones },
+  { href: "/sentences", label: "Sentence bank", icon: MessageSquareText },
   { href: "/journal", label: "Journal", icon: NotebookText },
   { href: "/mistakes", label: "Mistake Bank", icon: Repeat2 },
   { href: "/weekly", label: "Weekly review", icon: CalendarDays },

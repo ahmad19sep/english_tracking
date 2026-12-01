@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpenText, ExternalLink } from "lucide-react";
-import { ACCENT, GRAMMAR, PHRASES, SCENARIOS, SOURCES, VOCAB } from "@/content";
+import { ArrowRight, BookOpen, BookOpenText, ExternalLink, FileText, Headphones, MessageSquareText, SpellCheck } from "lucide-react";
+import { ACCENT, GRAMMAR, LISTENING, MODELS, PHRASES, READING, SCENARIOS, SENTENCES, SOURCES, VOCAB, getWriting } from "@/content";
 import { CLIENT_SITUATIONS } from "@/content/schemas";
 import { PROMPT_INFO, PROMPT_KINDS, PROMPT_TEMPLATES } from "../../../../content/prompts";
 import { CopyButton } from "@/components/copy-button";
@@ -19,7 +19,17 @@ const TABS = [
   { key: "grammar", label: "Grammar" },
   { key: "accent", label: "Accent guide" },
   { key: "sources", label: "Sources" },
+  { key: "models", label: "Model answers" },
   { key: "prompts", label: "Prompts" },
+] as const;
+
+const HUB = [
+  { href: "/words", label: "Words & phrases", count: () => VOCAB.length + PHRASES.length, unit: "items", icon: BookOpenText, cls: "bg-vocabulary/12 text-vocabulary-ink" },
+  { href: "/read", label: "Reading", count: () => READING.length, unit: "articles", icon: BookOpen, cls: "bg-reading/12 text-reading-ink" },
+  { href: "/listen", label: "Listening", count: () => LISTENING.length, unit: "dialogues and talks", icon: Headphones, cls: "bg-listening/12 text-listening-ink" },
+  { href: "/sentences", label: "Sentence bank", count: () => SENTENCES.length, unit: "patterns", icon: MessageSquareText, cls: "bg-writing/12 text-writing-ink" },
+  { href: "/library?tab=models", label: "Model answers", count: () => MODELS.length, unit: "C2 answers", icon: FileText, cls: "bg-client/12 text-client-ink" },
+  { href: "/library?tab=grammar", label: "Grammar", count: () => GRAMMAR.length, unit: "units", icon: SpellCheck, cls: "bg-grammar/15 text-grammar-ink" },
 ] as const;
 
 const TONE: Record<string, string> = {
@@ -37,6 +47,23 @@ export default async function LibraryPage({ searchParams }: PageProps<"/library"
   return (
     <PageShell>
       <PageHeader title="Library" subtitle="Everything the app teaches, in one place. Use it any time." />
+      <ul className="mt-6 grid grid-cols-2 gap-2.5 lg:grid-cols-3">
+        {HUB.map(({ href, label, count, unit, icon: Icon, cls }) => (
+          <li key={href}>
+            <Link href={href} className="flex h-full items-center gap-3 rounded-2xl border bg-card p-3.5 outline-none hover:border-foreground/30 focus-visible:ring-3 focus-visible:ring-ring/50">
+              <span className={cn("grid size-10 shrink-0 place-items-center rounded-xl", cls)}>
+                <Icon className="size-5" aria-hidden />
+              </span>
+              <span className="min-w-0">
+                <span className="block font-medium leading-tight">{label}</span>
+                <span className="block text-xs text-muted-foreground">
+                  {count().toLocaleString("en-US")} {unit}
+                </span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
       <nav aria-label="Library sections" className="-mx-4 mt-6 overflow-x-auto px-4">
         <ul className="flex gap-2">
           {TABS.map((t) => (
@@ -172,6 +199,29 @@ export default async function LibraryPage({ searchParams }: PageProps<"/library"
             </li>
           ))}
         </ul>
+      )}
+
+      {tab === "models" && (
+        <section className="mt-6">
+          <p className="text-sm text-muted-foreground">Original C2 answers to real tasks from your plan, with notes on why they work. Read one after you write your own.</p>
+          {MODELS.length === 0 ? (
+            <p className="mt-4 rounded-2xl border border-dashed p-6 text-center text-sm text-muted-foreground">Model answers are on their way.</p>
+          ) : (
+            <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+              {[...MODELS].sort((a, b) => a.stage - b.stage || a.writingType.localeCompare(b.writingType)).map((m) => (
+                <li key={m.id}>
+                  <Link href={`/library/models/${m.id}`} className="flex h-full flex-col rounded-2xl border bg-card p-4 outline-none hover:border-foreground/30 focus-visible:ring-3 focus-visible:ring-ring/50">
+                    <span className="text-xs font-medium tracking-wide text-client-ink uppercase">
+                      Stage {m.stage} · {m.writingType.replaceAll("_", " ")}
+                    </span>
+                    <span className="mt-1 font-medium">{getWriting(m.promptId)?.title ?? m.id}</span>
+                    <span className="mt-1 text-xs text-muted-foreground">{m.wordCount} words</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
       )}
 
       {tab === "prompts" && (

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "ma-op-s4",
+    "writingType": "opinion",
+    "stage": 4,
+    "promptId": "w4-op-01",
+    "paragraphs": [
+      "Every generation of managers inherits a working week it did not design. Ours was shaped by the factory whistle, and it is long overdue for a rethink. Companies should move to a four-day week with no cut in pay, not as a perk, but as a deliberate bet on focus.",
+      "The case begins with a simple observation: hours worked and value created are not the same thing. Anyone who has sat through a third status meeting on a Thursday afternoon knows how much of the modern week is spent looking busy rather than being useful. Compress the week, and teams are forced to decide what actually matters. Meetings shrink, priorities sharpen, and the work that survives tends to be the work that counts.",
+      "There is also a hard-headed commercial argument. Skilled people are expensive to hire and even more expensive to lose. A company that offers a genuine three-day weekend gains a recruiting edge that no office perk can match, and it is far more likely to keep its best people, with less burnout along the way.",
+      "Admittedly, the transition would not be painless. Not every role can be compressed. A patient on a hospital ward, a customer waiting on a support line or a client who expects an answer on Friday morning does not care about a firm's internal experiments. For these businesses, a shorter week means careful scheduling, staggered days off and, in some cases, extra hires. Yet this objection, however valid, misses the larger point. It is an argument about implementation, not principle. Hospitals and airlines already run around the clock on rotating shifts; covering a Friday is hardly beyond the wit of a competent manager.",
+      "The firms that move first will not be the ones that work least, but the ones that have learned to work deliberately. For them, the question is no longer whether, but how. The rest will discover, sooner or later, that Friday was never where the value was."
+    ],
+    "wordCount": 326,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "A punchy opening, two arguments, one paragraph of concession, then a closing line that echoes the opening. Each paragraph does one job."
+      },
+      {
+        "label": "Task",
+        "text": "The writer takes a clear side, admits a strong objection (some roles cannot be compressed) and explains why it does not change the conclusion, exactly as the prompt asks."
+      },
+      {
+        "label": "Tone",
+        "text": "Short sentences such as \"Meetings shrink, priorities sharpen\" and the final line about Friday give the confident, engaging voice an op-ed needs."
+      },
+      {
+        "label": "Linking",
+        "text": "\"Admittedly\" opens the concession and \"Yet this objection, however valid\" turns it around, so the reader always knows where the argument is going."
+      },
+      {
+        "label": "Grammar",
+        "text": "\"Compress the week, and teams are forced to...\" uses an imperative as a condition, a compact and stylish alternative to \"If you compress the week\"."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Phrases like \"a deliberate bet on focus\", \"hard-headed commercial argument\" and \"beyond the wit of\" show precise, idiomatic C2 range."
+      }
+    ],
+    "keyPhrases": [
+      "it is long overdue for a rethink",
+      "hours worked and value created are not the same thing",
+      "Yet this objection, however valid, misses the larger point",
+      "It is an argument about implementation, not principle",
+      "the question is no longer whether, but how"
+    ]
+  },
+  {
+    "id": "ma-ce-s4",
+    "writingType": "client_email",
+    "stage": 4,
+    "promptId": "w4-ce-01",
+    "paragraphs": [
+      "Dear Laura,",
+      "Thank you for your message, and for being so open about the competing offer. We value our partnership greatly and want to be transparent about where we stand.",
+      "We are not able to match a 25% reduction. At that price, we could not keep the senior team that built and maintains your routing platform assigned to your account, and I would rather tell you that plainly than agree to a figure we could not sustain.",
+      "That said, a like-for-like comparison would also need to take into account what a switch would involve. Over the past three years, our developers have come to know your dispatch rules, your carrier integrations and the pressure your systems face in peak season. A new provider would need months to reach that level of understanding, and much of that learning would happen on your live operations. We have also seen your platform through every peak season without a major outage, which is not something a lower quote can guarantee.",
+      "In return for a two-year commitment, we would be prepared to reduce our annual fee by 8% and to add a quarterly performance review at no extra cost. This would give you a meaningful saving, and it would give us the stability to keep investing in your account.",
+      "I would welcome a short call this week to walk you through the details. Whatever you decide, we are grateful for the trust you have placed in us.",
+      "Best regards,",
+      "Sam"
+    ],
+    "wordCount": 245,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "Thanks first, then a clear no, then the value of staying, then a conditional offer, then a call to action. The refusal is never left without an alternative."
+      },
+      {
+        "label": "Tone",
+        "text": "The writer is appreciative but does not apologize for the price. \"I would rather tell you that plainly\" sounds honest and quietly confident."
+      },
+      {
+        "label": "Task",
+        "text": "All four parts of the task are covered: the relationship is protected, the price mostly holds, switching costs are explained and a smaller discount is traded for a two-year contract."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "\"Like-for-like comparison\", \"what a switch would involve\" and \"a meaningful saving\" are standard language for negotiating with procurement teams."
+      },
+      {
+        "label": "Grammar",
+        "text": "Conditionals (\"we could not keep\", \"we would be prepared to\") make the refusal and the offer sound measured rather than blunt."
+      }
+    ],
+    "keyPhrases": [
+      "We value our partnership greatly and want to be transparent about where we stand",
+      "I would rather tell you that plainly than agree to a figure we could not sustain",
+      "a like-for-like comparison would also need to take into account",
+      "In return for a two-year commitment, we would be prepared to",
+      "Whatever you decide, we are grateful for the trust you have placed in us"
+    ]
+  },
+  {
+    "id": "ma-t2-s4",
+    "writingType": "ielts_task2",
+    "stage": 4,
+    "promptId": "w4-t2-01",
+    "paragraphs": [
+      "In recent years, citizens have been urged to sort their waste, carry reusable bags and think twice before booking a flight. Some argue that this focus on personal virtue diverts attention from governments and large corporations, whose decisions have far greater environmental consequences. I largely agree with this view, although I believe that individual action, if properly framed, can strengthen rather than weaken the pressure for systemic change.",
+      "The case for this position is compelling. The heart of the problem lies in how energy is generated, how cities are planned and how goods are produced and transported, and none of these can be transformed by consumers acting alone. A household that recycles diligently has almost no say over whether its electricity comes from coal or wind. Moreover, the emphasis on personal responsibility conveniently shifts attention away from those who hold real power. When public debate centers on paper straws, it is easy to overlook the fact that a single regulation on power plants or vehicle emissions could achieve far more than millions of small personal sacrifices.",
+      "However, it would be a mistake to dismiss individual choices altogether. While individual action is by no means insignificant, its greatest value may be indirect. Growing demand for electric cars or plant-based food signals to companies where markets are heading, and people who have changed their own habits are often more willing to support ambitious policies at the ballot box. In this sense, systemic change and individual choices are, in fact, mutually reinforcing.",
+      "In conclusion, I agree that an exclusive focus on personal behavior risks letting governments and corporations off the hook, since meaningful progress depends above all on their decisions. Nevertheless, individual action should not be abandoned; rather, it should be presented as part of a broader demand for change, not a substitute for it."
+    ],
+    "wordCount": 302,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "The introduction gives a clear, qualified position (\"I largely agree... although\"), and the conclusion repeats it, which is what \"To what extent\" requires for band 9."
+      },
+      {
+        "label": "Structure",
+        "text": "One body paragraph supports the statement and one limits it, so the essay agrees to an extent rather than completely."
+      },
+      {
+        "label": "Linking",
+        "text": "\"Moreover\", \"However\", \"In this sense\" and \"Nevertheless\" guide the reader without sounding mechanical."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Less common phrases such as \"diverts attention from\", \"letting governments and corporations off the hook\" and \"mutually reinforcing\" are used naturally and precisely."
+      },
+      {
+        "label": "Grammar",
+        "text": "A parallel structure (\"how energy is generated, how cities are planned and how goods are produced\") packs three ideas into one controlled sentence."
+      }
+    ],
+    "keyPhrases": [
+      "diverts attention from",
+      "the emphasis on personal responsibility conveniently shifts attention away from",
+      "While individual action is by no means insignificant",
+      "systemic change and individual choices are, in fact, mutually reinforcing",
+      "part of a broader demand for change, not a substitute for it"
+    ]
+  },
+  {
+    "id": "ma-t1a-s4",
+    "writingType": "ielts_task1_academic",
+    "stage": 4,
+    "promptId": "w4-t1a-01",
+    "paragraphs": [
+      "The bar chart compares the proportion of their total spending that households in five income groups in one country allocated to housing, food, transport and healthcare in 2024.",
+      "Overall, housing was the largest category for every group, but the shares devoted to both housing and food declined as income increased. Transport followed a different pattern, peaking in the middle of the income range, while healthcare accounted for the smallest share throughout.",
+      "Housing absorbed a disproportionately large share of the poorest households' budgets, at 41%, compared with just 26% for the highest-income group, and the figure fell at every step in between, to 36%, 33% and 30%. Food showed an even sharper relative decline: the share spent on food fell steadily as income rose, from 24% in the lowest group to only 9% in the highest. In other words, the poorest fifth devoted well over twice as much of its spending to food as the richest fifth.",
+      "Transport, by contrast, peaked in the middle income groups. It rose from 11% among the lowest earners to 14% in the second group and 15% in both the middle and fourth groups, before dipping to 13% for the top group. Healthcare varied least of all, edging down from 9% to 6% across the five groups."
+    ],
+    "wordCount": 211,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "Introduction, overview, then two detail paragraphs that group the categories by pattern: the two steepest falls (housing and food) together, then transport and healthcare."
+      },
+      {
+        "label": "Task",
+        "text": "The overview gives the main features with no numbers, and every figure in the detail paragraphs matches the chart exactly. There is no opinion or explanation of causes."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Varied verbs for change (\"declined\", \"fell steadily\", \"dipping\", \"edging down\") avoid repeating \"increase\" and \"decrease\"."
+      },
+      {
+        "label": "Linking",
+        "text": "\"In other words\", \"by contrast\" and \"before\" connect comparisons smoothly across groups."
+      },
+      {
+        "label": "Grammar",
+        "text": "Participle clauses such as \"peaking in the middle of the income range\" and \"before dipping to 13%\", plus short phrases like \"at 41%\", add data without long sentences."
+      }
+    ],
+    "keyPhrases": [
+      "housing absorbed a disproportionately large share of the poorest households' budgets",
+      "the share spent on food fell steadily as income rose",
+      "transport, by contrast, peaked in the middle income groups",
+      "devoted well over twice as much of its spending to food",
+      "edging down from 9% to 6%"
+    ]
+  },
+  {
+    "id": "ma-t1g-s4",
+    "writingType": "ielts_task1_gt",
+    "stage": 4,
+    "promptId": "w4-t1g-01",
+    "paragraphs": [
+      "Dear Daniel,",
+      "Thank you for telling me about your plans for the coffee roastery. I really appreciate you trusting me enough to ask, and I know it can't have been easy. You've talked about running your own business for as long as I've known you, so I completely understand why you'd turn to a friend rather than a bank that doesn't know you.",
+      "I've thought about it a lot, and I'm afraid I'm not in a position to lend you the money. Most of my savings are tied up in the down payment on our apartment, and I've promised my family that we won't touch what's left until the move is finished. Just as importantly, our friendship matters too much to me to risk money ever coming between us.",
+      "What I can do, though, is help in other ways. I've written quite a few business plans at work, so I'd be glad to go through yours with you and get it ready for a bank or a small-business lender. I could also introduce you to a friend of mine who owns two cafes and might be interested in buying your coffee once you're up and running.",
+      "Let me know when you're free this week, and I'll bring my laptop.",
+      "All the best,",
+      "Sam"
+    ],
+    "wordCount": 213,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "Each of the three bullet points gets its own paragraph: understanding, a kind refusal with reasons, and two practical offers of help."
+      },
+      {
+        "label": "Tone",
+        "text": "Contractions and warm phrases (\"I know it can't have been easy\") suit a letter to a close friend, while the refusal stays clear and firm."
+      },
+      {
+        "label": "Structure",
+        "text": "The letter starts with the given greeting, moves from feelings to facts to solutions, and ends with a friendly, concrete next step."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "\"Tied up in\", \"up and running\" and \"come between us\" are natural, idiomatic phrases for personal money matters."
+      },
+      {
+        "label": "Grammar",
+        "text": "\"I'm afraid I'm not in a position to...\" softens a refusal politely, and \"so I'd be glad to...\" turns it into an offer."
+      }
+    ],
+    "keyPhrases": [
+      "I really appreciate you trusting me enough to ask",
+      "I'm afraid I'm not in a position to lend you the money",
+      "Most of my savings are tied up in",
+      "our friendship matters too much to me to risk money ever coming between us",
+      "What I can do, though, is help in other ways"
+    ]
+  }
+]

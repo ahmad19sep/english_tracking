@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { weekStart } from "@/lib/domain/dates";
 import { ArrowLeft, Lightbulb } from "lucide-react";
-import { getAccentUnit, getGrammarUnit, getScenario, getSpeaking, getWriting, SOURCES } from "@/content";
+import { getAccentUnit, getGrammarUnit, getListening, getReading, getScenario, getSpeaking, getWriting, modelFor, SOURCES } from "@/content";
+import { ListeningPlayer } from "@/components/library/listening-player";
+import { Reader } from "@/components/library/reader";
 import { AccentDrill } from "@/components/task/accent-drill";
 import { InputTask } from "@/components/task/input-task";
 import { GrammarUnitView } from "@/components/task/grammar-unit";
@@ -32,8 +34,9 @@ export const metadata: Metadata = { title: "Task" };
 
 type Meta = Record<string, unknown> & { label?: string; promptKind?: string; sourceTaskId?: string; timeLimitMin?: number; stages?: { writing: number; speaking: number } };
 
-export default async function TaskPage({ params }: PageProps<"/task/[id]">) {
+export default async function TaskPage({ params, searchParams }: PageProps<"/task/[id]">) {
   const { id } = await params;
+  const sp = await searchParams;
   const { supabase, userId, profile } = await requireLearner();
   const { data: task } = await supabase.from("tasks").select("*").eq("id", id).eq("user_id", userId).maybeSingle();
   if (!task) notFound();
@@ -165,6 +168,18 @@ export default async function TaskPage({ params }: PageProps<"/task/[id]">) {
           }}
         />
       );
+      const model = modelFor(w.type, stage);
+      if (model && history.length > 0) {
+        aside = (
+          <div className="grid gap-4">
+            {aside}
+            <Link href={`/library/models/${model.id}`} className="rounded-2xl border bg-card p-4 outline-none hover:border-foreground/30 focus-visible:ring-3 focus-visible:ring-ring/50">
+              <p className="text-sm font-medium">See a C2 model answer</p>
+              <p className="mt-1 text-sm text-muted-foreground">Same type of task, with notes on why it works.</p>
+            </Link>
+          </div>
+        );
+      }
     }
   } else if (task.task_type === "speaking") {
     const s = task.content_id ? getSpeaking(task.content_id) : null;
@@ -274,6 +289,24 @@ export default async function TaskPage({ params }: PageProps<"/task/[id]">) {
     if (!unit) notFound();
     intro = <p className="text-muted-foreground">This week&apos;s unit, chosen from your most frequent mistakes. Read the rule, then answer 10 questions.</p>;
     body = <GrammarUnitView unit={unit} taskId={task.id} />;
+  } else if (task.task_type === "reading" && task.content_id && getReading(task.content_id) && sp.external !== "1") {
+    const article = getReading(task.content_id)!;
+    const { data: logs } = await supabase.from("input_logs").select("minutes, quiz_correct, quiz_total").eq("task_id", task.id).order("created_at", { ascending: false }).limit(1);
+    intro = (
+      <p className="text-muted-foreground">
+        {article.dek} <Link href={`/task/${task.id}?external=1`} className="underline underline-offset-4">Read something else instead</Link>
+      </p>
+    );
+    body = <Reader article={article} taskId={task.id} logged={logs?.[0] ?? null} defaultProvider={provider} baseVars={common} />;
+  } else if (task.task_type === "listening" && task.content_id && getListening(task.content_id) && sp.external !== "1") {
+    const item = getListening(task.content_id)!;
+    const { data: logs } = await supabase.from("input_logs").select("minutes, quiz_correct").eq("task_id", task.id).order("created_at", { ascending: false }).limit(1);
+    intro = (
+      <p className="text-muted-foreground">
+        Listen first without the text. <Link href={`/task/${task.id}?external=1`} className="underline underline-offset-4">Use a real podcast instead</Link>
+      </p>
+    );
+    body = <ListeningPlayer item={item} taskId={task.id} logged={logs?.[0] ?? null} />;
   } else if (task.task_type === "listening" || task.task_type === "reading") {
     const kind = task.task_type;
     const { data: logs } = await supabase.from("input_logs").select("*").eq("task_id", task.id).order("created_at", { ascending: false }).limit(1);

@@ -151,3 +151,48 @@ describe("pickNext", () => {
     expect(pickNext(pool, used, last)?.id).toBe("b");
   });
 });
+
+describe("in-app reading and listening", () => {
+  const reading = ([1, 2, 3, 4] as const).flatMap((stage) =>
+    Array.from({ length: 3 }, (_, i) => ({ id: `r${stage}-0${i + 1}`, stage, title: `Article ${stage}.${i + 1}` })),
+  );
+  const listening = ([1, 2, 3, 4] as const).flatMap((stage) =>
+    Array.from({ length: 3 }, (_, i) => ({ id: `l${stage}-0${i + 1}`, stage, title: `Talk ${stage}.${i + 1}` })),
+  );
+  const content = { ...PLAN_CONTENT, reading, listening };
+
+  it("Monday, Wednesday and Friday read an in-app article at the writing stage", () => {
+    const mon = generatePlan(input({ date: "2026-11-30", content }));
+    const r = mon.tasks.find((t) => t.track === "reading")!;
+    expect(r.content_id).toBe("r1-01");
+    expect(r.meta.inApp).toBe(true);
+    const tue = generatePlan(input({ date: "2026-12-01", content }));
+    expect(tue.tasks.find((t) => t.track === "reading")?.content_id).toBeNull();
+  });
+
+  it("Tuesday, Thursday and Saturday listen in the app at the speaking stage", () => {
+    const tue = generatePlan(input({ date: "2026-12-01", content, stages: { writing: 1, speaking: 2 } }));
+    expect(tue.tasks.find((t) => t.track === "listening")?.content_id).toBe("l2-01");
+    const wed = generatePlan(input({ date: "2026-12-02", content }));
+    expect(wed.tasks.find((t) => t.track === "listening")?.content_id).toBeNull();
+  });
+
+  it("skips articles already read, and still matches the minute budget", () => {
+    const p = generatePlan(input({ date: "2026-12-02", content, used: new Set(["r1-01"]) }));
+    expect(p.tasks.find((t) => t.track === "reading")?.content_id).toBe("r1-02");
+    expect(p.plannedMinutes).toBe(90);
+  });
+
+  it("never repeats: a finished stage moves to the next stage, then to native sources", () => {
+    const p = generatePlan(input({ date: "2026-12-02", content, used: new Set(["r1-01", "r1-02", "r1-03"]) }));
+    expect(p.tasks.find((t) => t.track === "reading")?.content_id).toBe("r2-01");
+    const all = new Set(reading.map((r) => r.id));
+    const q = generatePlan(input({ date: "2026-12-02", content, used: all }));
+    expect(q.tasks.find((t) => t.track === "reading")?.content_id).toBeNull();
+  });
+
+  it("without in-app content, input tasks fall back to native sources", () => {
+    const p = generatePlan(input({ date: "2026-11-30", content: { ...PLAN_CONTENT, reading: [], listening: [] } }));
+    expect(p.tasks.find((t) => t.track === "reading")?.content_id).toBeNull();
+  });
+});

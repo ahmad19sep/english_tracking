@@ -34,6 +34,7 @@ test("no WCAG A/AA violations on any screen, light and dark", async ({ page }) =
     "/today", "/progress", "/deck", "/words", "/words/v-g-001", "/mistakes", "/journal", "/weekly", "/ielts", "/me",
     "/library?tab=words", "/library?tab=phrases", "/library?tab=scenarios", "/library?tab=grammar", "/library?tab=accent", "/library?tab=sources", "/library?tab=prompts",
     "/library/grammar/gu-articles", "/library/accent/au-american-r", "/offline",
+    "/read", "/read/r2-01", "/listen", "/listen/l2-01", "/sentences", "/sentences?fn=hedging&practice=1", "/library?tab=models", "/library/models/ma-t1a-s2",
     ...taskLinks,
   ];
   for (const scheme of ["light", "dark"] as const) {

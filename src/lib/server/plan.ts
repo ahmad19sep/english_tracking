@@ -70,7 +70,7 @@ export async function buildPlan(supabase: DB, userId: string, profile: Profile, 
     .select("content_id, local_date")
     .eq("user_id", userId)
     .eq("status", "done")
-    .in("track", ["writing", "speaking", "client"])
+    .in("track", ["writing", "speaking", "client", "reading", "listening"])
     .not("content_id", "is", null)
     .order("local_date");
   const used = new Set<string>();

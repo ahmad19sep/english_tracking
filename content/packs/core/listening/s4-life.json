@@ -1,0 +1,1444 @@
+[
+  {
+    "id": "l4-09",
+    "stage": 4,
+    "kind": "dialogue",
+    "topic": "housing",
+    "title": "Negotiating a Lease Renewal",
+    "setting": "A tenant meets his property manager to push back on a rent increase before he signs a lease renewal.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Rachel",
+        "role": "property manager",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Marcus",
+        "role": "tenant",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi, Marcus, thanks for coming in. So, I assume you got the renewal letter we sent last week?"
+      },
+      {
+        "speaker": "B",
+        "text": "I did, yeah. And, I mean, I'll be honest, the number caught me off guard. Going from sixteen hundred to seventeen-fifty is a pretty big jump."
+      },
+      {
+        "speaker": "A",
+        "text": "I hear you. It's a little over nine percent, which I know isn't nothing. But it's in line with what comparable units in the neighborhood are going for right now."
+      },
+      {
+        "speaker": "B",
+        "text": "Sure, but comparable units usually have in-unit laundry. And most of them didn't spend half of February without reliable heat."
+      },
+      {
+        "speaker": "A",
+        "text": "That's fair. The boiler situation was not our finest hour, and I did pass that on to the owners."
+      },
+      {
+        "speaker": "B",
+        "text": "I appreciate that. Look, I like the place, and I'd rather not move. Packing up a whole apartment is the last thing I want to deal with this spring. But I need the math to work."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay. So what did you have in mind?"
+      },
+      {
+        "speaker": "B",
+        "text": "I was thinking something closer to sixteen-fifty. I've paid on time every month for three years, nobody's ever complained about me, and I've basically handled the small repairs myself."
+      },
+      {
+        "speaker": "A",
+        "text": "Honestly, I can't get you to sixteen-fifty. The owners have set a floor, and that's well below it. But there's some wiggle room in how we structure the lease."
+      },
+      {
+        "speaker": "B",
+        "text": "Meaning what, exactly?"
+      },
+      {
+        "speaker": "A",
+        "text": "Well, if you'd commit to eighteen months instead of twelve, I could probably get them to agree to seventeen hundred. They like the stability. Turnover costs them a lot more than people think."
+      },
+      {
+        "speaker": "B",
+        "text": "Eighteen months. Hmm. That's a longer commitment than I was planning on. My job's fairly stable, but you never know."
+      },
+      {
+        "speaker": "A",
+        "text": "Understood. We could add an early termination clause. You'd give sixty days' notice, pay one month's rent as a fee, and you'd be free to go."
+      },
+      {
+        "speaker": "B",
+        "text": "That makes it a lot less scary. What about the heating, though? I'm not signing up for another winter like the last one."
+      },
+      {
+        "speaker": "A",
+        "text": "That's actually the good news. The owners approved a full boiler replacement. It's scheduled for September, well before it gets cold."
+      },
+      {
+        "speaker": "B",
+        "text": "Can that go in writing? No offense, but \"scheduled\" has meant a lot of different things in this building."
+      },
+      {
+        "speaker": "A",
+        "text": "None taken. I can add a line to the renewal saying the replacement will be finished by October first. If it isn't, you'd get a rent credit for every month it's delayed."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, now we're talking. And one small thing. Would they throw in a parking spot? I know there are a couple sitting empty behind the building."
+      },
+      {
+        "speaker": "A",
+        "text": "Ha, you don't miss a trick, do you? I can't promise that one, but I'll ask. Worst case, they say no."
+      },
+      {
+        "speaker": "B",
+        "text": "Fair enough. So if I'm hearing you right: seventeen hundred, eighteen months, an exit clause, and the boiler guarantee in writing."
+      },
+      {
+        "speaker": "A",
+        "text": "That's it. I'll run it by the owners today and email you a revised agreement by Friday."
+      },
+      {
+        "speaker": "B",
+        "text": "Great. I'll go through it carefully over the weekend and get back to you on Monday."
+      },
+      {
+        "speaker": "A",
+        "text": "Sounds good. And for what it's worth, I'd really like to keep you. Good tenants are hard to find."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "caught me off guard",
+        "meaning": "Surprised me because I was not expecting it."
+      },
+      {
+        "phrase": "in line with",
+        "meaning": "Similar to or matching something else."
+      },
+      {
+        "phrase": "wiggle room",
+        "meaning": "A small amount of freedom to change a plan or a deal."
+      },
+      {
+        "phrase": "turnover",
+        "meaning": "The rate at which people leave and must be replaced, for example tenants or staff."
+      },
+      {
+        "phrase": "early termination clause",
+        "meaning": "A part of a contract that explains how you can end it before the agreed date."
+      },
+      {
+        "phrase": "you don't miss a trick",
+        "meaning": "You notice every chance to get an advantage."
+      },
+      {
+        "phrase": "run it by",
+        "meaning": "Tell someone about a plan so they can approve it or give an opinion."
+      },
+      {
+        "phrase": "for what it's worth",
+        "meaning": "Used to add an opinion that the listener may or may not find useful.",
+        "vocabId": "v-c-225"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of this conversation?",
+        "options": [
+          "To negotiate the terms of a lease renewal",
+          "To report a broken boiler for the first time",
+          "To sign a lease for a different apartment",
+          "To complain about a noisy neighbor"
+        ],
+        "answer": "To negotiate the terms of a lease renewal",
+        "explanation": "Marcus wants to stay but needs a better deal than the new rent in the renewal letter."
+      },
+      {
+        "q": "What does Rachel offer if Marcus agrees to a longer lease?",
+        "options": [
+          "Rent of sixteen hundred fifty dollars a month",
+          "Rent of seventeen hundred dollars a month",
+          "A free parking spot behind the building",
+          "In-unit laundry before the winter"
+        ],
+        "answer": "Rent of seventeen hundred dollars a month",
+        "explanation": "She says an eighteen-month lease could get the owners to agree to seventeen hundred."
+      },
+      {
+        "q": "Why are the owners probably willing to accept less rent for a longer lease?",
+        "options": [
+          "Because the building has many empty apartments",
+          "Because Marcus has threatened to take legal action",
+          "Because replacing a tenant is expensive for them",
+          "Because the rent increase was a mistake in the letter"
+        ],
+        "answer": "Because replacing a tenant is expensive for them",
+        "explanation": "Rachel says turnover costs the owners more than people think, so stability is worth something to them."
+      },
+      {
+        "q": "How does Marcus feel when Rachel says the boiler replacement is \"scheduled\"?",
+        "options": [
+          "Relieved, because the problem is finally solved",
+          "Doubtful, because past promises in the building were not kept",
+          "Angry, because September is too late for him",
+          "Uninterested, because he is planning to move out"
+        ],
+        "answer": "Doubtful, because past promises in the building were not kept",
+        "explanation": "He asks for it in writing and says \"scheduled\" has meant many things in the building."
+      },
+      {
+        "q": "When Rachel says \"there's some wiggle room,\" what does she mean?",
+        "options": [
+          "The apartment has extra storage space",
+          "The owners refuse to discuss the price",
+          "There is some flexibility in the deal",
+          "Marcus can move to a bigger unit"
+        ],
+        "answer": "There is some flexibility in the deal",
+        "explanation": "She cannot lower the price much, but she can change how the lease is structured."
+      }
+    ],
+    "dictation": [
+      "Packing up a whole apartment is the last thing I want to deal with this spring.",
+      "Turnover costs them a lot more than people think.",
+      "I'll run it by the owners today and email you a revised agreement by Friday."
+    ]
+  },
+  {
+    "id": "l4-10",
+    "stage": 4,
+    "kind": "talk",
+    "topic": "education",
+    "title": "Why Rereading Lets You Down",
+    "setting": "A university lecturer gives a short talk to first-year students about study methods that help memory last.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Elena",
+        "role": "psychology lecturer",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good morning, everyone. Today I want to look at a question that, frankly, most of you have probably never asked: why does studying feel so productive when it so often isn't? We'll cover two ideas from memory research, retrieval practice and spacing, and then I'll finish with what they mean for how you prepare for exams."
+      },
+      {
+        "speaker": "A",
+        "text": "So let's start with a habit almost everyone has. You've got a test coming up, so you reread your notes, maybe highlight the important parts, and after the third pass the material feels familiar. And that feeling is the problem. Familiarity is not the same as being able to recall something. Recognizing an answer when you see it is much easier than producing it from scratch, which is what an exam actually asks you to do."
+      },
+      {
+        "speaker": "A",
+        "text": "This is where retrieval practice comes in. The idea is simple. Instead of putting information into your head again and again, you practice pulling it out. You close the book and try to write down everything you remember about a topic, or you answer questions without looking at your notes. It's harder, and it feels slower. But a large body of research suggests that the act of recalling something strengthens a memory far more than simply reviewing it."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, here's the counterintuitive part. The effort itself seems to be what makes it work. Some psychologists call this a desirable difficulty. When retrieval is a struggle, but a struggle you eventually win, the memory tends to stick. If it's too easy, you're not doing much. If it's impossible, you just get frustrated. The sweet spot is somewhere in between."
+      },
+      {
+        "speaker": "A",
+        "text": "The second idea is spacing. Picture two students. One studies a topic for three hours the night before the exam. The other spends the same three hours but spreads them out: an hour this week, an hour next week, an hour the week after. On the day of the exam, they might do about equally well. But test them again a month later, and the student who spaced out their study will typically remember a great deal more."
+      },
+      {
+        "speaker": "A",
+        "text": "Why should that be? One explanation is that a gap gives you time to partly forget, so each new session forces you to work harder to bring the material back. In other words, spacing and retrieval reinforce each other. A little forgetting, oddly enough, is good for learning."
+      },
+      {
+        "speaker": "A",
+        "text": "So what does this mean in practice? First, swap some of your rereading for self-testing. Flashcards are fine, as long as you genuinely try to answer before you flip the card. Second, plan your review backward from the exam date, so you return to each topic several times instead of cramming. And third, be suspicious of the feeling that you know something. Test it."
+      },
+      {
+        "speaker": "A",
+        "text": "One last point before we wrap up. A lot of students tell me these methods feel worse, and they're right. They do feel worse in the moment, because they expose what you don't know. But that discomfort is information. It tells you exactly where to focus. Next week, we'll look at how the same principles apply to learning skills rather than facts, things like playing an instrument or speaking a language."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "from scratch",
+        "meaning": "From the very beginning, with nothing prepared or given to you."
+      },
+      {
+        "phrase": "retrieval practice",
+        "meaning": "Learning by trying to remember information without looking at it."
+      },
+      {
+        "phrase": "counterintuitive",
+        "meaning": "Different from what you would naturally expect."
+      },
+      {
+        "phrase": "the memory tends to stick",
+        "meaning": "The memory usually stays in your mind for a long time."
+      },
+      {
+        "phrase": "sweet spot",
+        "meaning": "The best point or level, between too much and too little."
+      },
+      {
+        "phrase": "reinforce each other",
+        "meaning": "Make each other stronger or more effective."
+      },
+      {
+        "phrase": "cramming",
+        "meaning": "Studying a lot in a very short time just before an exam."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the lecture mainly about?",
+        "options": [
+          "Study methods that help people remember information for longer",
+          "The reasons many students fail their final exams",
+          "How to take better notes during lectures",
+          "Why highlighting is the best way to review notes"
+        ],
+        "answer": "Study methods that help people remember information for longer",
+        "explanation": "She explains retrieval practice and spacing and how students can use them."
+      },
+      {
+        "q": "According to the lecturer, what does an exam actually ask students to do?",
+        "options": [
+          "Recognize the correct answer from a list",
+          "Produce answers from memory",
+          "Show that the material feels familiar",
+          "Repeat their notes word for word"
+        ],
+        "answer": "Produce answers from memory",
+        "explanation": "She says an exam asks you to produce an answer from scratch, which is harder than recognizing it."
+      },
+      {
+        "q": "What can be inferred about studying for three hours the night before an exam?",
+        "options": [
+          "It is useless even for the next day's exam",
+          "It is the best method for long-term memory",
+          "It may work for the exam but is poor for remembering later",
+          "It is only a problem for students who highlight their notes"
+        ],
+        "answer": "It may work for the exam but is poor for remembering later",
+        "explanation": "Both students may do equally well on exam day, but the one who crammed remembers less a month later."
+      },
+      {
+        "q": "What is the lecturer's attitude toward the feeling that you know something after rereading?",
+        "options": [
+          "She thinks it is a reliable sign of progress",
+          "She thinks it can be misleading and should be checked",
+          "She thinks it only matters for language learning",
+          "She thinks students should ignore all their feelings when studying"
+        ],
+        "answer": "She thinks it can be misleading and should be checked",
+        "explanation": "She calls that feeling the problem and tells students to be suspicious of it and test it."
+      },
+      {
+        "q": "When the lecturer says \"the sweet spot is somewhere in between,\" what does she mean?",
+        "options": [
+          "Students should study only easy material",
+          "The best level of difficulty is neither too easy nor impossible",
+          "Students should take breaks between difficult topics",
+          "Memory works best in the middle of the day"
+        ],
+        "answer": "The best level of difficulty is neither too easy nor impossible",
+        "explanation": "She says too easy does little and impossible is frustrating, so the ideal is in the middle."
+      }
+    ],
+    "dictation": [
+      "Familiarity is not the same as being able to recall something.",
+      "A little forgetting, oddly enough, is good for learning.",
+      "They do feel worse in the moment, because they expose what you don't know."
+    ]
+  },
+  {
+    "id": "l4-11",
+    "stage": 4,
+    "kind": "dialogue",
+    "topic": "health",
+    "title": "A Pain in the Neck",
+    "setting": "A designer who works long hours at a laptop visits his family doctor about neck and shoulder pain and hopes for a quick prescription.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Laura",
+        "role": "family doctor",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Kevin",
+        "role": "patient and graphic designer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Okay, Kevin, come on in and have a seat. So, the form says you've been having neck and shoulder pain. How long has this been going on?"
+      },
+      {
+        "speaker": "B",
+        "text": "On and off for maybe six months? But the last few weeks it's been pretty much constant. By the end of the day, I can barely turn my head to the left."
+      },
+      {
+        "speaker": "A",
+        "text": "And what kind of work do you do?"
+      },
+      {
+        "speaker": "B",
+        "text": "I'm a designer, so, you know, I'm at a computer most of the day. Probably nine or ten hours, if I'm honest. More when there's a deadline."
+      },
+      {
+        "speaker": "A",
+        "text": "Right. And do you take breaks during that time? Get up, walk around?"
+      },
+      {
+        "speaker": "B",
+        "text": "In theory. In practice, I look up and it's three in the afternoon and I haven't moved since lunch."
+      },
+      {
+        "speaker": "A",
+        "text": "That's really common. Let me take a look. Can you tilt your head toward your right shoulder for me? Good. Now the left. Okay, that's where it catches, isn't it?"
+      },
+      {
+        "speaker": "B",
+        "text": "Yeah, right there. Ow."
+      },
+      {
+        "speaker": "A",
+        "text": "All right. The good news is that nothing here points to anything serious. Your strength and reflexes are normal, and there's no numbness or tingling in your hands, which is what I'd be more concerned about. What this looks like is muscle strain, mostly from posture and staying in one position for too long."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, that's a relief. So, could you just prescribe something to take the edge off? A friend of mine had muscle relaxants and swore by them."
+      },
+      {
+        "speaker": "A",
+        "text": "I could, but I'd rather not start there. They can make you drowsy, and honestly, they'd just be masking the problem. If we don't change what's causing it, the pain is going to come right back."
+      },
+      {
+        "speaker": "B",
+        "text": "I figured you'd say that."
+      },
+      {
+        "speaker": "A",
+        "text": "What I'd like is for you to see a physical therapist for a few sessions. They'll give you specific exercises and look at how you sit. In the meantime, set a timer to get up every forty-five minutes or so, even if it's just for a couple of minutes."
+      },
+      {
+        "speaker": "B",
+        "text": "Every forty-five minutes. That's going to be a hard sell when I'm in the middle of something."
+      },
+      {
+        "speaker": "A",
+        "text": "I get it. But think of it this way. You're losing a lot more time to the pain than you would to a two-minute break. And take a look at your setup. If your screen is too low, you end up craning your neck forward all day."
+      },
+      {
+        "speaker": "B",
+        "text": "It's a laptop on the kitchen table, so... yeah, probably too low."
+      },
+      {
+        "speaker": "A",
+        "text": "There you go. A separate keyboard and a stand to raise the screen to eye level can make a big difference, and they're not expensive. For the pain itself, an over-the-counter anti-inflammatory and some heat in the evening should be fine for now, as long as you follow the directions on the package."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay. And if it doesn't get better?"
+      },
+      {
+        "speaker": "A",
+        "text": "Give it four to six weeks with the therapy and the changes. If it isn't noticeably better by then, come back and we'll look into it further. And if you start getting numbness or weakness in your arms, don't wait. Come in right away."
+      },
+      {
+        "speaker": "B",
+        "text": "Got it. Honestly, I was kind of hoping for a quick fix."
+      },
+      {
+        "speaker": "A",
+        "text": "Most people are. But this is very fixable. It just takes some new habits rather than a prescription."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "on and off",
+        "meaning": "Sometimes, but not all the time."
+      },
+      {
+        "phrase": "take the edge off",
+        "meaning": "Make something unpleasant, such as pain, less strong."
+      },
+      {
+        "phrase": "swore by them",
+        "meaning": "Believed strongly that they work well."
+      },
+      {
+        "phrase": "masking the problem",
+        "meaning": "Hiding the signs of a problem without solving its cause."
+      },
+      {
+        "phrase": "a hard sell",
+        "meaning": "Something that is difficult to persuade someone to accept."
+      },
+      {
+        "phrase": "craning your neck",
+        "meaning": "Stretching your neck forward or up to see something."
+      },
+      {
+        "phrase": "over-the-counter",
+        "meaning": "Medicine you can buy without a doctor's prescription."
+      },
+      {
+        "phrase": "a quick fix",
+        "meaning": "A fast, easy solution that may not solve the real problem.",
+        "vocabId": "v-c-037"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main outcome of the visit?",
+        "options": [
+          "The doctor prescribes muscle relaxants for a few weeks",
+          "The doctor sends Kevin for a scan right away",
+          "The doctor recommends therapy and new work habits instead of strong medication",
+          "The doctor tells Kevin to stop working for a month"
+        ],
+        "answer": "The doctor recommends therapy and new work habits instead of strong medication",
+        "explanation": "She refers him to a physical therapist and asks him to change his breaks and his setup."
+      },
+      {
+        "q": "Which symptom would worry the doctor more than Kevin's current pain?",
+        "options": [
+          "Pain at the end of the working day",
+          "Numbness or tingling in his hands",
+          "Stiffness when he turns his head",
+          "Feeling tired in the afternoon"
+        ],
+        "answer": "Numbness or tingling in his hands",
+        "explanation": "She says numbness or tingling is what she would be more concerned about."
+      },
+      {
+        "q": "What does Kevin's reply \"I figured you'd say that\" suggest?",
+        "options": [
+          "He did not understand the doctor's advice",
+          "He expected the doctor to refuse his request",
+          "He is angry that the doctor is wasting his time",
+          "He has already tried physical therapy before"
+        ],
+        "answer": "He expected the doctor to refuse his request",
+        "explanation": "He seems to have guessed that she would not give him an easy prescription."
+      },
+      {
+        "q": "How does Kevin feel about taking a break every forty-five minutes?",
+        "options": [
+          "Doubtful that he will manage it during busy work",
+          "Excited to try a new routine",
+          "Sure that it will cure the pain quickly",
+          "Offended that the doctor thinks he is lazy"
+        ],
+        "answer": "Doubtful that he will manage it during busy work",
+        "explanation": "He calls it a hard sell when he is in the middle of something."
+      },
+      {
+        "q": "When Kevin asks for something to \"take the edge off,\" what does he want?",
+        "options": [
+          "Something to make the pain less severe",
+          "Something to help him sleep longer",
+          "Something to make him work faster",
+          "Something to fix the cause of the pain"
+        ],
+        "answer": "Something to make the pain less severe",
+        "explanation": "To take the edge off something means to make it less strong or unpleasant."
+      }
+    ],
+    "dictation": [
+      "If we don't change what's causing it, the pain is going to come right back.",
+      "Give it four to six weeks with the therapy and the changes.",
+      "It just takes some new habits rather than a prescription."
+    ]
+  },
+  {
+    "id": "l4-12",
+    "stage": 4,
+    "kind": "talk",
+    "topic": "language learning",
+    "title": "Getting Past the Plateau",
+    "setting": "The host of a learning podcast talks to listeners about why progress in a language seems to stop at the intermediate level and what to do about it.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Chris",
+        "role": "podcast host",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hey, everyone, welcome back to the show. So, this week I want to talk about something I get asked about more than almost anything else, and it's this: why does learning a language feel so fast at the beginning and then just stall? You know the feeling. You can hold a conversation, you can watch a movie with subtitles, you can write a decent email. And yet, month after month, you don't feel like you're getting any better."
+      },
+      {
+        "speaker": "A",
+        "text": "People call this the intermediate plateau. And I want to start by saying it's real, but it's also a bit of an illusion. In the early stages, every new word is a big, visible win. You learn \"thank you,\" and suddenly you can use it fifty times a day. Later on, the words you're learning are things like \"nuance\" or \"reluctant\" or \"in the long run.\" They're incredibly useful, but you might only need them once a week. So the progress is still happening. You just can't see it as clearly."
+      },
+      {
+        "speaker": "A",
+        "text": "That said, there's a second reason people stall, and this one's less comfortable to hear. Once you can get by, you stop being forced to improve. Think about it. If you can explain what you mean with simple words and a bit of rephrasing, your brain has no particular reason to reach for the more precise expression. You've found a way that works, and you stick with it. I call this \"good enough English,\" and it's a trap a lot of very smart people fall into."
+      },
+      {
+        "speaker": "A",
+        "text": "So how do you get out of it? Well, I've got three suggestions, and none of them are magic. The first is to raise the bar on purpose. Pick situations where your comfortable English isn't enough. Listen to a fast-paced debate instead of a slow, scripted lesson. Read opinion pieces where the writer's argument depends on fine distinctions. If you understand everything, the material is too easy."
+      },
+      {
+        "speaker": "A",
+        "text": "The second is what I think of as stealing. When you hear a native speaker say something in a way you wouldn't have, write it down. Not just the word, but the whole chunk around it. So not just \"compromise,\" but \"reach a compromise\" or \"meet someone halfway.\" Then, and this is the important part, use it yourself within the next day or two, before it fades."
+      },
+      {
+        "speaker": "A",
+        "text": "And the third is feedback. Honestly, this is the one most people skip, because it stings a bit. Record yourself, or ask someone you trust to point out the mistakes you keep making. Not every mistake, just the ones that come up again and again. You can't fix a habit you don't know you have."
+      },
+      {
+        "speaker": "A",
+        "text": "Look, I'm not going to pretend this is quick. Moving from comfortable to genuinely precise takes a long time, and a lot of it feels like running in place. But here's what I'd ask you to remember. A plateau isn't a wall. It's a signal that what got you here won't get you there. Change the input, change the challenge, and the progress comes back."
+      },
+      {
+        "speaker": "A",
+        "text": "All right, that's it for this week. If you've got a question you'd like me to tackle on the show, you know where to find me. Take care, and I'll talk to you next time."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "stall",
+        "meaning": "Stop making progress."
+      },
+      {
+        "phrase": "in the long run",
+        "meaning": "Over a long period of time, in the future.",
+        "vocabId": "v-g-035"
+      },
+      {
+        "phrase": "get by",
+        "meaning": "Manage with what you have, but only just."
+      },
+      {
+        "phrase": "raise the bar",
+        "meaning": "Set a higher standard to reach."
+      },
+      {
+        "phrase": "meet someone halfway",
+        "meaning": "Agree to a compromise where both sides give up something.",
+        "vocabId": "v-c-090"
+      },
+      {
+        "phrase": "it stings a bit",
+        "meaning": "It hurts your feelings a little."
+      },
+      {
+        "phrase": "running in place",
+        "meaning": "Working hard but not seeming to move forward."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main message of the episode?",
+        "options": [
+          "Adults cannot reach an advanced level in a new language",
+          "The plateau can be overcome by changing how you practice",
+          "Learners should focus on grammar instead of vocabulary",
+          "Subtitles are the main cause of slow progress"
+        ],
+        "answer": "The plateau can be overcome by changing how you practice",
+        "explanation": "He explains why the plateau happens and gives three ways to get past it."
+      },
+      {
+        "q": "What does the host say you should do with a useful new expression?",
+        "options": [
+          "Look it up in two different dictionaries",
+          "Teach it to another learner",
+          "Use it yourself within a day or two",
+          "Repeat it aloud fifty times"
+        ],
+        "answer": "Use it yourself within a day or two",
+        "explanation": "He says the important part is using it soon, before it fades."
+      },
+      {
+        "q": "What does the host imply about people who rely on \"good enough English\"?",
+        "options": [
+          "Their ability to communicate is actually slowing their progress",
+          "They are usually less intelligent than other learners",
+          "They should stop speaking until their grammar is perfect",
+          "They are already at a native-speaker level"
+        ],
+        "answer": "Their ability to communicate is actually slowing their progress",
+        "explanation": "Because simple English works for them, they have no reason to reach for more precise language."
+      },
+      {
+        "q": "How does the host present his three suggestions?",
+        "options": [
+          "As a guaranteed shortcut to fluency",
+          "As useful but slow, needing real effort",
+          "As ideas he has not tried himself",
+          "As a replacement for all language classes"
+        ],
+        "answer": "As useful but slow, needing real effort",
+        "explanation": "He says none of them are magic and that the process takes a long time."
+      },
+      {
+        "q": "What does the host mean by \"what got you here won't get you there\"?",
+        "options": [
+          "You should go back to the methods you used as a beginner",
+          "The methods that brought you to your level will not take you higher",
+          "Traveling abroad is the only way to improve",
+          "Your teacher is no longer useful to you"
+        ],
+        "answer": "The methods that brought you to your level will not take you higher",
+        "explanation": "He means you need new input and new challenges to keep improving."
+      }
+    ],
+    "dictation": [
+      "Once you can get by, you stop being forced to improve.",
+      "If you understand everything, the material is too easy.",
+      "You can't fix a habit you don't know you have."
+    ]
+  },
+  {
+    "id": "l4-13",
+    "stage": 4,
+    "kind": "dialogue",
+    "topic": "shopping",
+    "title": "Past the Return Window?",
+    "setting": "A customer tries to return faulty headphones at an electronics store, and the manager steps in when the return policy is unclear.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tasha",
+        "role": "sales associate",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Omar",
+        "role": "customer",
+        "voice": "male"
+      },
+      {
+        "id": "C",
+        "name": "Greg",
+        "role": "store manager",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hi there, how can I help you?"
+      },
+      {
+        "speaker": "B",
+        "text": "Hi. I'd like to return these headphones. The left side keeps cutting out, usually after twenty minutes or so. I've reset them twice, updated the software, the whole thing."
+      },
+      {
+        "speaker": "A",
+        "text": "Sorry to hear that. Do you have the receipt?"
+      },
+      {
+        "speaker": "B",
+        "text": "Right here."
+      },
+      {
+        "speaker": "A",
+        "text": "Okay, let me pull this up. So it looks like you bought them on November twenty-second. Unfortunately, our return window is thirty days, so we're a little past that. What I can do is give you the number for the manufacturer's warranty line. They're usually pretty good about replacements."
+      },
+      {
+        "speaker": "B",
+        "text": "Hmm. I'm not sure that's right, though. When I bought them, there was a sign at the register saying anything bought after November first could be returned until January fifteenth. The holiday policy."
+      },
+      {
+        "speaker": "A",
+        "text": "Oh. You know what, I'm not sure that applies to electronics. Let me check with my manager. Greg? Do you have a second?"
+      },
+      {
+        "speaker": "C",
+        "text": "Sure, what's up?"
+      },
+      {
+        "speaker": "A",
+        "text": "This customer bought headphones on the twenty-second, and they're faulty. He's asking about the holiday return policy."
+      },
+      {
+        "speaker": "C",
+        "text": "Right, yeah, that covers electronics too. Sorry, sir, that's on us. The extended window was only added to the system last week, so it might not have shown up. You're well within it."
+      },
+      {
+        "speaker": "B",
+        "text": "Great. Thanks for clearing that up."
+      },
+      {
+        "speaker": "C",
+        "text": "Of course. Now, the thing is, we're out of that model right now, and the next shipment isn't due until mid-January. So an exchange today isn't really an option."
+      },
+      {
+        "speaker": "B",
+        "text": "That's fine. Honestly, I'd rather just get my money back at this point."
+      },
+      {
+        "speaker": "C",
+        "text": "Sure, we can refund it to your original card. That usually takes three to five business days. Or, if you'd prefer, we can give you store credit today, and we'd add an extra ten percent on top."
+      },
+      {
+        "speaker": "B",
+        "text": "Ten percent on top of the full price?"
+      },
+      {
+        "speaker": "C",
+        "text": "On top of the full price, yeah. So on a two-hundred-dollar pair, you'd have two hundred and twenty to spend."
+      },
+      {
+        "speaker": "B",
+        "text": "It's tempting, but I'm not sure I want anything else from here right now. No offense."
+      },
+      {
+        "speaker": "C",
+        "text": "None taken. I'd probably say the same in your shoes."
+      },
+      {
+        "speaker": "B",
+        "text": "Actually, wait. Do you carry the newer version of these? The ones that came out this fall?"
+      },
+      {
+        "speaker": "A",
+        "text": "We do. They're two fifty, though."
+      },
+      {
+        "speaker": "B",
+        "text": "So with the credit, I'd only be paying thirty more for the newer model. Do they have the same problem, do you know? I don't want to end up back here in a month."
+      },
+      {
+        "speaker": "C",
+        "text": "I can't make any promises, but we haven't had a single one come back so far, and we've sold quite a few. And they'd fall under the same holiday policy, so if anything goes wrong, you just bring them straight back."
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, you've talked me into it. Store credit, and I'll take the new ones."
+      },
+      {
+        "speaker": "A",
+        "text": "Perfect. I'll process the return first, and then we'll ring up the new pair. Which card would you like to use for the difference?"
+      },
+      {
+        "speaker": "B",
+        "text": "This one. And thanks for not making me fight for it."
+      },
+      {
+        "speaker": "C",
+        "text": "Not at all. Thanks for your patience, and for pointing out the policy. I'll make sure the whole team knows about it."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "cutting out",
+        "meaning": "Suddenly stopping working for a short time, especially sound or power."
+      },
+      {
+        "phrase": "pull this up",
+        "meaning": "Find and show information on a computer screen."
+      },
+      {
+        "phrase": "that's on us",
+        "meaning": "That is our fault and our responsibility."
+      },
+      {
+        "phrase": "well within",
+        "meaning": "Easily inside a limit, with time or space to spare."
+      },
+      {
+        "phrase": "on top",
+        "meaning": "In addition to something."
+      },
+      {
+        "phrase": "in your shoes",
+        "meaning": "In your situation.",
+        "vocabId": "v-g-105"
+      },
+      {
+        "phrase": "talked me into it",
+        "meaning": "Persuaded me to do it."
+      },
+      {
+        "phrase": "ring up",
+        "meaning": "Enter a sale into the cash register so the customer can pay."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What happens in this conversation overall?",
+        "options": [
+          "A customer is refused a return and calls the manufacturer",
+          "A customer gets a refund to his card and leaves the store",
+          "A customer returns faulty headphones and uses store credit to buy a newer model",
+          "A customer exchanges his headphones for the same model"
+        ],
+        "answer": "A customer returns faulty headphones and uses store credit to buy a newer model",
+        "explanation": "Omar takes the store credit with the extra ten percent and buys the newer headphones."
+      },
+      {
+        "q": "Why can't Omar exchange the headphones for the same model today?",
+        "options": [
+          "The store has none in stock",
+          "The model has been discontinued",
+          "The holiday policy does not allow exchanges",
+          "His receipt does not show the model"
+        ],
+        "answer": "The store has none in stock",
+        "explanation": "Greg says they are out of that model until a shipment arrives in mid-January."
+      },
+      {
+        "q": "What is the most likely reason Tasha first said the return window had passed?",
+        "options": [
+          "She wanted to avoid extra work",
+          "She did not believe the headphones were faulty",
+          "The new holiday policy had not appeared in the system yet",
+          "Omar had lost part of the receipt"
+        ],
+        "answer": "The new holiday policy had not appeared in the system yet",
+        "explanation": "Greg explains the extended window was added to the system only last week."
+      },
+      {
+        "q": "How does Greg react when Omar says he may not want anything else from the store?",
+        "options": [
+          "He becomes defensive and insists the store is reliable",
+          "He calmly accepts the comment and understands it",
+          "He withdraws the offer of store credit",
+          "He asks Tasha to handle the customer instead"
+        ],
+        "answer": "He calmly accepts the comment and understands it",
+        "explanation": "He says \"None taken\" and admits he would feel the same in Omar's situation."
+      },
+      {
+        "q": "When Greg says \"that's on us,\" what does he mean?",
+        "options": [
+          "The store will pay for the new headphones",
+          "The mistake is the store's fault",
+          "The policy is written on the sign",
+          "The decision depends on the manufacturer"
+        ],
+        "answer": "The mistake is the store's fault",
+        "explanation": "\"That's on us\" is a way to accept responsibility for a problem."
+      }
+    ],
+    "dictation": [
+      "The extended window was only added to the system last week, so it might not have shown up.",
+      "That usually takes three to five business days.",
+      "I don't want to end up back here in a month."
+    ]
+  },
+  {
+    "id": "l4-14",
+    "stage": 4,
+    "kind": "talk",
+    "topic": "history and culture",
+    "title": "A Short History of Knowing the Time",
+    "setting": "A museum guide leads a group of visitors through a gallery about how people have measured time.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Diane",
+        "role": "museum guide",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Okay, if everyone could gather around just here, that's perfect. Can the people at the back hear me all right? Great. So, welcome to the timekeeping gallery. Over the next fifteen minutes or so, we're going to walk through a few thousand years of people trying to answer what sounds like a very simple question: what time is it?"
+      },
+      {
+        "speaker": "A",
+        "text": "Let's start with the object in this first case. It's a sundial. It's a reproduction, by the way, not an original, so don't worry, no one's going to faint if you lean on the glass. Sundials are among the oldest timekeeping tools we know of, and the idea is beautifully simple. As the sun moves across the sky, the shadow moves around the dial. Of course, the weakness is obvious. A sundial is no help at night, and not much help on a cloudy afternoon."
+      },
+      {
+        "speaker": "A",
+        "text": "Which brings us to the next case: the water clock. Several ancient cultures used some version of this. Water drips from one container into another at a fairly steady rate, and you read the time from the water level. It works in the dark, it works indoors, and it doesn't care about the weather. The catch is that water doesn't always flow at exactly the same speed, so somebody had to keep checking and adjusting it."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, if you'd like to follow me through to the next room. Watch the step there. This big iron mechanism is a model of an early mechanical tower clock, the kind you'd have found in European towns in the late Middle Ages. Take a look at the face. Notice anything missing? Exactly. There's no minute hand. For most people back then, knowing the hour was plenty. Nobody was rushing to catch the eight forty-two."
+      },
+      {
+        "speaker": "A",
+        "text": "And that leads into one of my favorite parts of the story. For a very long time, most towns kept their own local time, based on when the sun was highest in the sky. So noon in one town might be several minutes off from noon in a town just down the road. Nobody really minded, until the railroads came along. Suddenly you had trains running between towns that each had a slightly different idea of what time it was. You can imagine how well that went for the timetables."
+      },
+      {
+        "speaker": "A",
+        "text": "The solution, eventually, was standard time and the time zones we still use today. So, in a sense, the clock on your phone owes a lot to railroad schedules. It's one of those cases where a practical headache ended up reshaping how the whole world thinks about time."
+      },
+      {
+        "speaker": "A",
+        "text": "Before we move on, there's one more piece I'd like you to see, and that's this pendulum clock. When pendulums were brought into clockmaking in the seventeenth century, accuracy improved enormously. Clocks could suddenly keep time far more precisely than before. And that's really the thread running through this whole gallery. Each step forward in measuring time changed what people expected of each other."
+      },
+      {
+        "speaker": "A",
+        "text": "All right, the next room covers clocks at sea and how sailors worked out where they were. It's a little tight in there, so let's go in small groups. And feel free to ask me anything along the way."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "gather around",
+        "meaning": "Come together in a group close to someone or something."
+      },
+      {
+        "phrase": "the catch is",
+        "meaning": "The hidden problem or disadvantage is."
+      },
+      {
+        "phrase": "plenty",
+        "meaning": "As much as is needed, or more."
+      },
+      {
+        "phrase": "several minutes off",
+        "meaning": "Not correct by several minutes."
+      },
+      {
+        "phrase": "a practical headache",
+        "meaning": "An everyday problem that causes a lot of trouble."
+      },
+      {
+        "phrase": "reshaping",
+        "meaning": "Changing the form or nature of something."
+      },
+      {
+        "phrase": "the thread running through",
+        "meaning": "The main idea that connects all the different parts."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the guide's talk mainly about?",
+        "options": [
+          "How to repair old clocks",
+          "How ways of measuring time developed and changed daily life",
+          "Why sundials are still the most accurate clocks",
+          "The life of a famous clockmaker"
+        ],
+        "answer": "How ways of measuring time developed and changed daily life",
+        "explanation": "She moves from sundials to standard time and explains how each change affected people."
+      },
+      {
+        "q": "What advantage did the water clock have over the sundial?",
+        "options": [
+          "It never needed any adjustment",
+          "It showed minutes as well as hours",
+          "It worked at night and in bad weather",
+          "It was small enough to carry"
+        ],
+        "answer": "It worked at night and in bad weather",
+        "explanation": "She says it works in the dark, indoors and in any weather."
+      },
+      {
+        "q": "Why does the guide joke that \"nobody was rushing to catch the eight forty-two\"?",
+        "options": [
+          "To show that people in the Middle Ages did not need exact minutes",
+          "To explain that trains in the Middle Ages were often late",
+          "To suggest that tower clocks were built for train stations",
+          "To complain about modern train schedules"
+        ],
+        "answer": "To show that people in the Middle Ages did not need exact minutes",
+        "explanation": "There were no trains, and knowing the hour was enough for daily life."
+      },
+      {
+        "q": "How does the guide seem to feel about the role of the railroads in this story?",
+        "options": [
+          "She finds it boring but necessary to mention",
+          "She thinks it is an exaggerated myth",
+          "She finds it especially interesting and a little amusing",
+          "She is critical of how the railroads behaved"
+        ],
+        "answer": "She finds it especially interesting and a little amusing",
+        "explanation": "She calls it one of her favorite parts and jokes about the timetables."
+      },
+      {
+        "q": "When the guide says noon in one town \"might be several minutes off\" from noon in another, what does she mean?",
+        "options": [
+          "The towns stopped work for several minutes at noon",
+          "The two towns' clocks showed different times",
+          "One town turned its clocks off at night",
+          "The towns were several minutes apart by train"
+        ],
+        "answer": "The two towns' clocks showed different times",
+        "explanation": "Each town used its own local time, so the times did not match."
+      }
+    ],
+    "dictation": [
+      "A sundial is no help at night, and not much help on a cloudy afternoon.",
+      "For most people back then, knowing the hour was plenty.",
+      "So, in a sense, the clock on your phone owes a lot to railroad schedules."
+    ]
+  },
+  {
+    "id": "l4-15",
+    "stage": 4,
+    "kind": "dialogue",
+    "topic": "community and local news",
+    "title": "The Bike Lane Debate",
+    "setting": "Two neighbors and the owner of a local cafe argue about a news story on a city plan to replace street parking with a bike lane.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Linda",
+        "role": "longtime resident",
+        "voice": "female"
+      },
+      {
+        "id": "B",
+        "name": "Sam",
+        "role": "neighbor who cycles to work",
+        "voice": "male"
+      },
+      {
+        "id": "C",
+        "name": "Tom",
+        "role": "owner of a cafe on the street",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Sam! Did you see the piece in the local paper this morning? About Maple Street?"
+      },
+      {
+        "speaker": "B",
+        "text": "The bike lane? Yeah, I saw it. And I'm guessing from your face you're not thrilled."
+      },
+      {
+        "speaker": "A",
+        "text": "Thrilled is not the word. They're taking out every parking space on our side of the street. Every single one. Where am I supposed to park when I get back from the grocery store with ten bags?"
+      },
+      {
+        "speaker": "B",
+        "text": "Okay, that's a fair point. But, I mean, you've got the driveway, right?"
+      },
+      {
+        "speaker": "A",
+        "text": "I do, but my daughter visits every weekend, and so do half the people on this block. And what about Tom's cafe? His customers park right out front."
+      },
+      {
+        "speaker": "B",
+        "text": "Well, speak of the devil. Morning, Tom! We were just talking about you."
+      },
+      {
+        "speaker": "C",
+        "text": "Uh-oh. Let me guess. The bike lane."
+      },
+      {
+        "speaker": "A",
+        "text": "Exactly. You must be furious."
+      },
+      {
+        "speaker": "C",
+        "text": "Honestly? I was at first. When I read the headline, I thought, that's it, I'm finished. But then I actually read the whole article, and it's not quite as black and white as it sounds."
+      },
+      {
+        "speaker": "A",
+        "text": "How so?"
+      },
+      {
+        "speaker": "C",
+        "text": "Well, they're keeping two loading spots at the corner, and they're turning the empty lot behind the library into a small parking area. So it's a two-minute walk instead of right at the door. Not ideal, but not the end of the world either."
+      },
+      {
+        "speaker": "B",
+        "text": "And to be fair, a lot of your regulars walk or bike already, don't they? Every morning there's a row of bikes locked to your fence."
+      },
+      {
+        "speaker": "C",
+        "text": "That's true. Half my morning crowd comes in on two wheels. The ones I'm worried about are the older folks who drive in from out of town on weekends."
+      },
+      {
+        "speaker": "A",
+        "text": "That's my point exactly. This plan works great for young people who cycle everywhere. It doesn't do much for the rest of us."
+      },
+      {
+        "speaker": "B",
+        "text": "I don't think that's entirely fair, Linda. Right now, half the parents on this street won't let their kids ride to school because the traffic's so fast. A protected lane would change that. That's not just for young professionals."
+      },
+      {
+        "speaker": "A",
+        "text": "Hmm. I hadn't thought of it that way, I'll admit. I still think they rushed it, though. Did anyone even ask us?"
+      },
+      {
+        "speaker": "C",
+        "text": "Actually, on that one, I'm with you. The article said there's a public meeting next Thursday, but by the sound of it, the decision's basically been made."
+      },
+      {
+        "speaker": "B",
+        "text": "Not necessarily. Plans like this get changed all the time when enough people show up. If you want more short-term parking or a drop-off zone, that's the place to push for it."
+      },
+      {
+        "speaker": "A",
+        "text": "So you're saying I should stop complaining to you and go complain to them."
+      },
+      {
+        "speaker": "B",
+        "text": "Well, I wouldn't have put it quite like that, but... yes."
+      },
+      {
+        "speaker": "C",
+        "text": "Ha! Look, why don't we all go together? I'll bring coffee. If we show up with a reasonable list instead of just being angry, they're more likely to listen."
+      },
+      {
+        "speaker": "A",
+        "text": "Fine. But I'm still not giving up my parking spot without a fight."
+      },
+      {
+        "speaker": "B",
+        "text": "I wouldn't expect anything less."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "not thrilled",
+        "meaning": "Not happy about something; quite annoyed."
+      },
+      {
+        "phrase": "speak of the devil",
+        "meaning": "Said when the person you are talking about suddenly appears."
+      },
+      {
+        "phrase": "black and white",
+        "meaning": "Simple, with one side clearly right and the other clearly wrong."
+      },
+      {
+        "phrase": "not the end of the world",
+        "meaning": "Not as bad or serious as it might seem.",
+        "vocabId": "v-g-076"
+      },
+      {
+        "phrase": "on two wheels",
+        "meaning": "By bicycle."
+      },
+      {
+        "phrase": "I'm with you",
+        "meaning": "I agree with you."
+      },
+      {
+        "phrase": "push for",
+        "meaning": "Try hard to make something happen or to get something."
+      },
+      {
+        "phrase": "without a fight",
+        "meaning": "Without trying hard to stop or resist something."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What are the three people mainly discussing?",
+        "options": [
+          "A plan to close the local library",
+          "A city plan to replace street parking with a bike lane",
+          "Whether Tom should move his cafe",
+          "Rising traffic accidents in other cities"
+        ],
+        "answer": "A city plan to replace street parking with a bike lane",
+        "explanation": "The whole conversation is about the news story on the Maple Street bike lane."
+      },
+      {
+        "q": "According to Tom, how does the plan make up for the lost parking?",
+        "options": [
+          "It adds free parking in every driveway",
+          "It keeps two loading spots and adds a parking area behind the library",
+          "It allows parking on the bike lane on weekends",
+          "It gives cafe customers parking permits"
+        ],
+        "answer": "It keeps two loading spots and adds a parking area behind the library",
+        "explanation": "Tom read the full article and describes these two changes."
+      },
+      {
+        "q": "What does Tom's change of opinion suggest?",
+        "options": [
+          "He was paid to support the plan",
+          "A headline alone can give a misleading idea of a story",
+          "He has decided to close his cafe",
+          "He never cared about his customers' parking"
+        ],
+        "answer": "A headline alone can give a misleading idea of a story",
+        "explanation": "He was angry after the headline but calmer after reading the whole article."
+      },
+      {
+        "q": "What is Linda's attitude by the end of the conversation?",
+        "options": [
+          "She fully supports the bike lane now",
+          "She refuses to discuss the plan any further",
+          "She still opposes losing parking but agrees to take part in the meeting",
+          "She plans to sell her house and move away"
+        ],
+        "answer": "She still opposes losing parking but agrees to take part in the meeting",
+        "explanation": "She agrees to go to the meeting but says she won't give up her spot without a fight."
+      },
+      {
+        "q": "When Tom says the story is \"not quite as black and white as it sounds,\" what does he mean?",
+        "options": [
+          "The article was printed without color photos",
+          "The situation is more complicated than it first seems",
+          "The plan has been canceled",
+          "Everyone on the street agrees with the plan"
+        ],
+        "answer": "The situation is more complicated than it first seems",
+        "explanation": "He means the plan has good and bad sides, not a simple right and wrong."
+      }
+    ],
+    "dictation": [
+      "Not ideal, but not the end of the world either.",
+      "Plans like this get changed all the time when enough people show up.",
+      "If we show up with a reasonable list instead of just being angry, they're more likely to listen."
+    ]
+  },
+  {
+    "id": "l4-16",
+    "stage": 4,
+    "kind": "talk",
+    "topic": "travel",
+    "title": "The Case for Slow Travel",
+    "setting": "A radio presenter introduces a weekend feature on slow travel and offers listeners a simple way to plan their next trip.",
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Ben",
+        "role": "radio presenter",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You're listening to Weekend Journeys, and I'm Ben. Now, if you've ever come home from a vacation feeling like you need another vacation to recover, this one's for you. Today we're looking at an idea that's been gaining ground among travelers for a while now: slow travel. And no, it doesn't just mean taking the train instead of the plane, although that can be part of it."
+      },
+      {
+        "speaker": "A",
+        "text": "Let me paint you a picture. Imagine a couple with ten days off. They plan a trip through five cities. They book every hotel in advance, buy timed tickets for all the big museums, and build a spreadsheet, color-coded, naturally, so they don't miss a thing. By day six, they're exhausted. They've seen a lot, but if you asked them what any of it felt like, they'd struggle to tell you. Most of the trip happened on a phone screen or a station platform."
+      },
+      {
+        "speaker": "A",
+        "text": "Slow travel turns that approach on its head. Instead of five cities, you pick one, or maybe two. You rent an apartment instead of a hotel room, so you're shopping at the local market and figuring out how the laundromat works. You leave whole afternoons unplanned. The idea is that you trade breadth for depth: fewer famous sights, and more of the ordinary life that makes a place what it is."
+      },
+      {
+        "speaker": "A",
+        "text": "Now, I'll be honest. When I first came across this idea, I was a bit skeptical. It sounded like a fancy name for doing less. And to be fair, it isn't for everyone. If you've only got a long weekend, or there's one landmark you've dreamed about your whole life, of course you should go and see it. Nobody's saying you have to sit in one cafe for a week to be a real traveler."
+      },
+      {
+        "speaker": "A",
+        "text": "But here's what changed my mind. Think about the moments you actually remember from trips. For most of us, it's not the line outside the famous cathedral. It's the conversation with the owner of a tiny restaurant, or getting lost and stumbling into a street festival nobody told you about. Those moments need slack in the schedule. If every hour is booked, there's simply no room for them to happen."
+      },
+      {
+        "speaker": "A",
+        "text": "There's a practical side, too. Staying longer in one place often works out cheaper per night, especially if you rent by the week. You spend less on getting from city to city. And, frankly, you spend a lot less of your vacation dragging a suitcase over cobblestones."
+      },
+      {
+        "speaker": "A",
+        "text": "So, if you're planning something for next year, here's a simple experiment. Take your draft itinerary and cut one destination. Just one. Give those extra days to the places you're keeping, and leave at least one day with nothing on it at all. See how it feels. You might find you come home rested for once, with stories rather than just photos."
+      },
+      {
+        "speaker": "A",
+        "text": "After the break, we'll hear some tips on traveling by overnight train, and why it might be making a comeback. Stay with us."
+      }
+    ],
+    "glossary": [
+      {
+        "phrase": "gaining ground",
+        "meaning": "Becoming more popular or accepted."
+      },
+      {
+        "phrase": "paint you a picture",
+        "meaning": "Describe a situation so you can imagine it clearly."
+      },
+      {
+        "phrase": "on its head",
+        "meaning": "Completely reversed or changed."
+      },
+      {
+        "phrase": "trade breadth for depth",
+        "meaning": "Choose to do fewer things but in more detail."
+      },
+      {
+        "phrase": "stumbling into",
+        "meaning": "Finding something by chance, without planning to."
+      },
+      {
+        "phrase": "slack in the schedule",
+        "meaning": "Free time in a plan that is not booked for anything."
+      },
+      {
+        "phrase": "works out cheaper",
+        "meaning": "Costs less in the end, when you add everything up."
+      },
+      {
+        "phrase": "making a comeback",
+        "meaning": "Becoming popular again after a period of being less popular."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main purpose of this radio feature?",
+        "options": [
+          "To advertise cheap apartment rentals abroad",
+          "To introduce slow travel and encourage listeners to try it",
+          "To warn listeners about crowded museums",
+          "To compare train travel with air travel"
+        ],
+        "answer": "To introduce slow travel and encourage listeners to try it",
+        "explanation": "Ben explains the idea, gives its benefits, and suggests an experiment for the next trip."
+      },
+      {
+        "q": "What experiment does Ben suggest for listeners' next trip?",
+        "options": [
+          "Visit five cities but stay in apartments",
+          "Book every hotel before leaving home",
+          "Remove one destination and leave a day completely free",
+          "Travel only by overnight train"
+        ],
+        "answer": "Remove one destination and leave a day completely free",
+        "explanation": "He says to cut one destination and leave at least one day with nothing planned."
+      },
+      {
+        "q": "What does the story of the couple with the color-coded spreadsheet suggest?",
+        "options": [
+          "Too much planning can stop people from really enjoying a trip",
+          "Spreadsheets are the best way to save money on travel",
+          "Ten days is too short for any vacation",
+          "Museums should not sell timed tickets"
+        ],
+        "answer": "Too much planning can stop people from really enjoying a trip",
+        "explanation": "They saw a lot but were exhausted and could not say what any of it felt like."
+      },
+      {
+        "q": "How did Ben's opinion of slow travel change?",
+        "options": [
+          "He liked it at first but now thinks it is a waste of time",
+          "He was skeptical at first but came to see its value",
+          "He has always believed it is right for everyone",
+          "He still thinks it is just a fancy name for doing less"
+        ],
+        "answer": "He was skeptical at first but came to see its value",
+        "explanation": "He says he was skeptical, then explains what changed his mind, while admitting it is not for everyone."
+      },
+      {
+        "q": "When Ben says unplanned moments \"need slack in the schedule,\" what does he mean?",
+        "options": [
+          "Travelers should sleep later in the morning",
+          "Trips need free time that is not already booked",
+          "Schedules should be printed instead of kept on a phone",
+          "Travelers should be relaxed about arriving late"
+        ],
+        "answer": "Trips need free time that is not already booked",
+        "explanation": "He says if every hour is booked, there is no room for unexpected moments."
+      }
+    ],
+    "dictation": [
+      "It sounded like a fancy name for doing less.",
+      "If every hour is booked, there's simply no room for them to happen.",
+      "You might find you come home rested for once, with stories rather than just photos."
+    ]
+  }
+]

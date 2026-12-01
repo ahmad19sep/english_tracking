@@ -1,0 +1,1865 @@
+[
+  {
+    "id": "sp-examples-01",
+    "function": "examples",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___. For example, ___.",
+    "use": "Use it to give one concrete case that supports the general point you just made.",
+    "examples": [
+      "Remote work has changed how teams communicate. For example, many daily check-ins now happen in chat rather than in person.",
+      "Small businesses often struggle with cash flow. For example, a single late payment from a client can delay salaries.",
+      "Online courses make learning more flexible. For example, a nurse who works night shifts can study during the day."
+    ],
+    "note": "Put a comma after \"For example\" and follow it with a full clause. For a short list of nouns inside one sentence, \"such as\" is usually better.",
+    "drill": {
+      "unscramble": "For example, a late invoice can delay the whole project schedule.",
+      "gap": {
+        "prompt": "Some clients need more support than others. ____, first-time website owners often ask how to update their own pages.",
+        "answer": "For example",
+        "accept": [
+          "For instance"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence so it starts with the pattern.",
+        "prompt": "Our support team is very busy. Just look at Monday: we received forty tickets.",
+        "answer": "Our support team is very busy. For example, we received forty tickets on Monday.",
+        "accept": [
+          "Our support team is very busy. For instance, we received forty tickets on Monday.",
+          "For example, we received forty tickets on Monday.",
+          "For instance, we received forty tickets on Monday."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-02",
+    "function": "examples",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ such as ___ and ___.",
+    "use": "Use it to name a few typical examples inside one sentence.",
+    "examples": [
+      "Freelancers use tools such as shared calendars and video calls to work across time zones.",
+      "Many cities are investing in public services such as buses and bike lanes.",
+      "Students build soft skills such as teamwork and time management through group projects."
+    ],
+    "note": "\"Such as\" is followed by nouns, not a full clause. Do not add \"etc.\" at the end, because \"such as\" already shows the list is not complete.",
+    "drill": {
+      "unscramble": "Small shops need simple features such as online booking.",
+      "gap": {
+        "prompt": "The app supports payment methods ____ credit cards and bank transfers.",
+        "answer": "such as",
+        "accept": [
+          "like",
+          "including"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "Many small firms use cloud tools. Two of them are shared drives and online calendars.",
+        "answer": "Many small firms use cloud tools such as shared drives and online calendars.",
+        "accept": [
+          "Many small firms use cloud tools, such as shared drives and online calendars.",
+          "Many small firms use cloud tools such as online calendars and shared drives.",
+          "Many small firms use cloud tools, such as online calendars and shared drives."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-03",
+    "function": "examples",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___. A good example of this is ___.",
+    "use": "Use it after a general statement to point to one clear case.",
+    "examples": [
+      "Some apps are designed to keep us scrolling. A good example of this is the endless news feed.",
+      "Small design changes can have a big effect. A good example of this is moving the \"Buy\" button higher on the page.",
+      "Public libraries have changed their role. A good example of this is the free computer classes that many of them now offer."
+    ],
+    "note": "Say \"an example of\", not \"an example for\". Make sure \"this\" clearly refers to the idea in the sentence before.",
+    "drill": {
+      "unscramble": "A good example of this is the weekly client update email.",
+      "gap": {
+        "prompt": "Clear pricing builds trust. ____ the fixed monthly fee we charge for maintenance plans.",
+        "answer": "A good example of this is",
+        "accept": [
+          "A clear example of this is",
+          "A perfect example of this is",
+          "A great example of this is",
+          "One good example of this is",
+          "An example of this is"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern.",
+        "prompt": "Fast replies keep clients happy. Look at our live chat support, for example.",
+        "answer": "Fast replies keep clients happy. A good example of this is our live chat support.",
+        "accept": [
+          "A good example of this is our live chat support."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-04",
+    "function": "examples",
+    "stage": 1,
+    "register": "informal",
+    "pattern": "Take ___, for example. ___.",
+    "use": "Use it in speech to bring one case into the conversation and then talk about it.",
+    "examples": [
+      "Take our last website launch, for example. We finished two days early because the client approved everything quickly.",
+      "Take electric scooters, for example. Some cities welcome them, while others have banned them from sidewalks.",
+      "Take remote interviews, for example. They save travel time, but it is harder to read body language."
+    ],
+    "note": "Start with \"Take\" as an instruction and put a comma before \"for example\". It sounds natural in meetings and calls but too casual for an academic essay.",
+    "drill": {
+      "unscramble": "Take our new booking app, for example.",
+      "gap": {
+        "prompt": "____ the bakery website, for example. Its online orders went up after the redesign.",
+        "answer": "Take",
+        "accept": [
+          "Look at",
+          "Consider"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more spoken style using the pattern.",
+        "prompt": "One example is the logo project we did last spring.",
+        "answer": "Take the logo project we did last spring, for example.",
+        "accept": [
+          "Take, for example, the logo project we did last spring."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-05",
+    "function": "examples",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "___. This is well illustrated by ___.",
+    "use": "Use it in formal writing to show that a particular case proves your point.",
+    "examples": [
+      "Consumer habits can change quickly. This is well illustrated by the rapid spread of contactless payments.",
+      "The value of clear documentation is well illustrated by what happens when a key developer leaves a project.",
+      "The risks of depending on a single supplier were well illustrated by the shortages many businesses faced during the pandemic."
+    ],
+    "note": "Use the passive \"is illustrated by\", not \"is illustrated with\". In speech, \"You can see this in ___\" sounds more natural.",
+    "drill": {
+      "unscramble": "This is well illustrated by the growth of online learning.",
+      "gap": {
+        "prompt": "Clients increasingly value speed. This ____ the popularity of same-day delivery.",
+        "answer": "is well illustrated by",
+        "accept": [
+          "is clearly illustrated by",
+          "is illustrated by",
+          "is best illustrated by",
+          "is shown by",
+          "is clearly shown by",
+          "is well shown by"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence more formally using the pattern.",
+        "prompt": "Teams work better with clear goals. You can see this in how quickly our last project went.",
+        "answer": "Teams work better with clear goals. This is well illustrated by how quickly our last project went.",
+        "accept": [
+          "This is well illustrated by how quickly our last project went.",
+          "Teams work better with clear goals. This is clearly illustrated by how quickly our last project went.",
+          "Teams work better with clear goals. This is illustrated by how quickly our last project went."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-06",
+    "function": "examples",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___, including ___.",
+    "use": "Use it to mention some members of a larger group without listing them all.",
+    "examples": [
+      "The agency offers several services, including web design, branding and social media management.",
+      "Many factors affect sleep quality, including stress, screen time and caffeine.",
+      "The new policy applies to all staff, including part-time workers."
+    ],
+    "note": "\"Including\" already shows that the list is not complete, so do not add \"etc.\" or \"and so on\" at the end.",
+    "drill": {
+      "unscramble": "The discount applies to every plan, including the basic one.",
+      "gap": {
+        "prompt": "Our quote covers every stage of the project, ____ testing and launch.",
+        "answer": "including",
+        "accept": [
+          "such as",
+          "like"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "We work with clients in many countries. Some of them are Canada and Germany.",
+        "answer": "We work with clients in many countries, including Canada and Germany.",
+        "accept": [
+          "We work with clients in many countries, including Germany and Canada."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-07",
+    "function": "examples",
+    "stage": 2,
+    "register": "business",
+    "pattern": "___. To give you an idea, ___.",
+    "use": "Use it in calls and emails to give a specific number or case so the other person can picture the situation.",
+    "examples": [
+      "The redesign is a big job. To give you an idea, the current site has more than two hundred pages.",
+      "Prices vary a lot. To give you an idea, a simple landing page costs about a quarter of what a full online store does.",
+      "The course is demanding. To give you an idea, students write a short essay every week."
+    ],
+    "note": "Follow it with something concrete, such as a figure or a real case. If you only repeat the general idea, the phrase loses its purpose.",
+    "drill": {
+      "unscramble": "To give you an idea, a basic logo takes about three days.",
+      "gap": {
+        "prompt": "The migration is complex. ____, we have over ten thousand customer records to move.",
+        "answer": "To give you an idea",
+        "accept": [
+          "Just to give you an idea",
+          "To give you some idea"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a friendlier, more natural way using the pattern.",
+        "prompt": "For your information, the app currently has around five thousand users.",
+        "answer": "To give you an idea, the app currently has around five thousand users.",
+        "accept": [
+          "Just to give you an idea, the app currently has around five thousand users.",
+          "To give you some idea, the app currently has around five thousand users."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-08",
+    "function": "examples",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___. ___ is a case in point.",
+    "use": "Use it to present one example that strongly proves the point you just made.",
+    "examples": [
+      "Good ideas can fail if they are poorly explained. Our first pitch to the hotel group is a case in point.",
+      "Software projects often take longer than planned. The payment system we rebuilt last year is a case in point.",
+      "Cities that build safe bike lanes tend to see more people cycling. Copenhagen is a case in point."
+    ],
+    "note": "The phrase is fixed: say \"a case in point\", not \"a point in case\". It goes after the example, usually at the end of the sentence.",
+    "drill": {
+      "unscramble": "The delayed launch of our mobile app is a case in point.",
+      "gap": {
+        "prompt": "Scope creep can ruin a budget. The museum website project is ____.",
+        "answer": "a case in point",
+        "accept": [
+          "a perfect case in point",
+          "a good case in point",
+          "a classic case in point"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern.",
+        "prompt": "Clear contracts prevent arguments. Look at our deal with the furniture store.",
+        "answer": "Clear contracts prevent arguments. Our deal with the furniture store is a case in point.",
+        "accept": [
+          "Our deal with the furniture store is a case in point."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-09",
+    "function": "examples",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "___, notably ___.",
+    "use": "Use it to point to the most important example in a group.",
+    "examples": [
+      "Several markets have grown quickly, notably online education and health apps.",
+      "The audit raised a few concerns, notably the lack of data security training.",
+      "Some team members, notably the two senior developers, had doubts about the deadline."
+    ],
+    "note": "\"Notably\" means \"especially\" here and goes right before the example. Do not confuse it with \"noticeably\", which means \"in a way you can clearly see\".",
+    "drill": {
+      "unscramble": "The proposal had several weaknesses, notably its unclear budget.",
+      "gap": {
+        "prompt": "Several costs rose last quarter, ____ software licenses.",
+        "answer": "notably",
+        "accept": [
+          "most notably",
+          "particularly",
+          "especially",
+          "in particular"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "A few clients complained, especially the larger ones.",
+        "answer": "A few clients complained, notably the larger ones.",
+        "accept": [
+          "A few clients complained, most notably the larger ones."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-10",
+    "function": "examples",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "___, as evidenced by ___.",
+    "use": "Use it in formal writing to support a claim with a piece of evidence.",
+    "examples": [
+      "Demand for the service is growing, as evidenced by the steady rise in sign-ups.",
+      "The training had a real effect, as evidenced by the drop in support tickets.",
+      "Public interest in the issue remains high, as evidenced by the number of people who attended the meeting."
+    ],
+    "note": "Write \"as evidenced by\", not \"as evident by\". What follows should be concrete evidence, not another opinion.",
+    "drill": {
+      "unscramble": "Customer trust has improved, as evidenced by the fall in refund requests.",
+      "gap": {
+        "prompt": "The new layout works, ____ the longer time visitors spend on each page.",
+        "answer": "as evidenced by",
+        "accept": [
+          "as shown by",
+          "as demonstrated by",
+          "as indicated by"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one formal sentence using the pattern.",
+        "prompt": "The campaign worked. You can tell because sales went up.",
+        "answer": "The campaign worked, as evidenced by the rise in sales.",
+        "accept": [
+          "The campaign worked, as evidenced by the increase in sales.",
+          "The campaign worked, as evidenced by rising sales.",
+          "The campaign was effective, as evidenced by the rise in sales.",
+          "The campaign was effective, as evidenced by the increase in sales.",
+          "The campaign was successful, as evidenced by the rise in sales.",
+          "The campaign was successful, as evidenced by the increase in sales."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-11",
+    "function": "examples",
+    "stage": 3,
+    "register": "business",
+    "pattern": "___. To put this in concrete terms, ___.",
+    "use": "Use it to turn an abstract point into a specific, practical case.",
+    "examples": [
+      "Slow pages cost money. To put this in concrete terms, a visitor who waits too long for a product page may simply buy from a competitor instead.",
+      "The new rules will affect small landlords. To put this in concrete terms, someone who rents out one apartment will need a new safety certificate.",
+      "We need to reduce the scope. To put this in concrete terms, the blog and the online shop would move to phase two."
+    ],
+    "note": "Follow it with a specific case, number or consequence. If you only say the same idea in other words, use \"In other words\" instead.",
+    "drill": {
+      "unscramble": "To put this in concrete terms, the launch would move to June.",
+      "gap": {
+        "prompt": "The budget is tight. ____, we can afford one designer, not two.",
+        "answer": "To put this in concrete terms",
+        "accept": [
+          "To put it in concrete terms",
+          "To put that in concrete terms",
+          "Put in concrete terms"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern to make the point concrete.",
+        "prompt": "The delay is serious. Basically, the app will not be ready for the trade fair.",
+        "answer": "The delay is serious. To put this in concrete terms, the app will not be ready for the trade fair.",
+        "accept": [
+          "The delay is serious. To put it in concrete terms, the app will not be ready for the trade fair.",
+          "To put this in concrete terms, the app will not be ready for the trade fair.",
+          "To put it in concrete terms, the app will not be ready for the trade fair."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-12",
+    "function": "examples",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "Perhaps the most striking example of ___ is ___.",
+    "use": "Use it to introduce your strongest example while softening the claim slightly with \"perhaps\".",
+    "examples": [
+      "Perhaps the most striking example of this shift is the number of people who now bank only on their phones.",
+      "Perhaps the most striking example of poor planning was the decision to launch without any user testing.",
+      "Perhaps the most striking example of the town's change is the old harbor, which is now full of cafes and studios."
+    ],
+    "note": "The verb agrees with \"example\", so use \"is\" or \"was\" even when the example itself is plural. Keep \"perhaps\" at the start; without it the claim sounds stronger.",
+    "drill": {
+      "unscramble": "Perhaps the most striking example of this trend is remote hiring.",
+      "gap": {
+        "prompt": "____ of poor communication was the client learning about the delay on social media.",
+        "answer": "Perhaps the most striking example",
+        "accept": [
+          "The most striking example",
+          "Perhaps the most telling example",
+          "The most telling example",
+          "Perhaps the clearest example",
+          "The clearest example"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more sophisticated way using the pattern.",
+        "prompt": "The best example of the change is how many people now work from home.",
+        "answer": "Perhaps the most striking example of the change is how many people now work from home.",
+        "accept": [
+          "Perhaps the most striking example of this change is how many people now work from home.",
+          "The most striking example of the change is how many people now work from home."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-examples-13",
+    "function": "examples",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "___ offers a telling illustration of ___.",
+    "use": "Use it in formal writing to present an example that reveals something deeper about a situation.",
+    "examples": [
+      "The failed merger offers a telling illustration of how company culture can matter more than strategy.",
+      "The debate over the new bridge offers a telling illustration of the tension between growth and heritage.",
+      "Our first client project offers a telling illustration of why a written scope is essential."
+    ],
+    "note": "\"Telling\" is an adjective here and means \"revealing\". The phrase is formal, so in everyday speech \"shows\" or \"is a good example of\" sounds more natural.",
+    "drill": {
+      "unscramble": "The failed launch offers a telling illustration of weak leadership.",
+      "gap": {
+        "prompt": "The dispute over parking ____ how local politics really works.",
+        "answer": "offers a telling illustration of",
+        "accept": [
+          "provides a telling illustration of",
+          "is a telling illustration of",
+          "gives a telling illustration of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "The strike really shows how angry the workers were.",
+        "answer": "The strike offers a telling illustration of how angry the workers were.",
+        "accept": [
+          "The strike provides a telling illustration of how angry the workers were."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-01",
+    "function": "emphasis",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "The key point is that ___.",
+    "use": "Use it to tell the listener or reader which idea matters most.",
+    "examples": [
+      "The key point is that the client must approve the design before we start coding.",
+      "We discussed many options, but the key point is that we need to stay within budget.",
+      "The key point is that regular exercise helps both the body and the mind."
+    ],
+    "note": "In writing, keep \"that\" after \"is\". Do not say \"The key point is because...\"; use \"is that\" to introduce the idea.",
+    "drill": {
+      "unscramble": "The key point is that we must launch before the holidays.",
+      "gap": {
+        "prompt": "We can change the colors later. ____ that the checkout must work perfectly.",
+        "answer": "The key point is",
+        "accept": [
+          "The main point is",
+          "The important point is",
+          "The most important point is",
+          "The key thing is",
+          "The main thing is",
+          "The most important thing is"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern to stress the main idea.",
+        "prompt": "Mainly, the site has to load fast on phones.",
+        "answer": "The key point is that the site has to load fast on phones.",
+        "accept": [
+          "The key point is that the site must load fast on phones.",
+          "The key point is that the site has to load quickly on phones.",
+          "The key point is that the site must load quickly on phones."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-02",
+    "function": "emphasis",
+    "stage": 1,
+    "register": "business",
+    "pattern": "I'd like to emphasize that ___.",
+    "use": "Use it in meetings, calls or emails to draw attention to something important.",
+    "examples": [
+      "I'd like to emphasize that the price includes three rounds of changes.",
+      "I'd like to emphasize that all your data will stay on servers in your country.",
+      "Before we finish, I'd like to emphasize that the deadline cannot move."
+    ],
+    "note": "\"Emphasize\" takes a direct object or a \"that\" clause. Do not say \"emphasize on\"; the noun form is \"put emphasis on\".",
+    "drill": {
+      "unscramble": "I'd like to emphasize that the price includes hosting.",
+      "gap": {
+        "prompt": "I'd like to ____ that the first month of support is free.",
+        "answer": "emphasize",
+        "accept": [
+          "stress",
+          "point out",
+          "highlight",
+          "underline",
+          "underscore",
+          "make clear",
+          "make it clear"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more professional way using the pattern.",
+        "prompt": "Don't forget, the quote is only valid for thirty days.",
+        "answer": "I'd like to emphasize that the quote is only valid for thirty days.",
+        "accept": [
+          "I would like to emphasize that the quote is only valid for thirty days.",
+          "I'd like to emphasize that the quote is valid for only thirty days.",
+          "I would like to emphasize that the quote is valid for only thirty days."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-03",
+    "function": "emphasis",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ do / does / did + base verb ___.",
+    "use": "Use a stressed \"do\", \"does\" or \"did\" to show you really mean something, often before a \"but\" or to correct a misunderstanding.",
+    "examples": [
+      "I do understand that the budget is tight, but we cannot skip testing.",
+      "We did send the files on Friday; perhaps they went to your spam folder.",
+      "The new layout does look cleaner, even if it takes time to get used to."
+    ],
+    "note": "After emphatic \"do\", \"does\" or \"did\", use the base verb: \"She does know\", not \"She does knows\", and \"We did send\", not \"We did sent\".",
+    "drill": {
+      "unscramble": "I do understand your concern about the cost.",
+      "gap": {
+        "prompt": "I ____ appreciate your patience while we fix this.",
+        "answer": "do",
+        "accept": [
+          "really do",
+          "truly do"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it more emphatic using the pattern.",
+        "prompt": "We sent the invoice last week.",
+        "answer": "We did send the invoice last week.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-04",
+    "function": "emphasis",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Above all, ___.",
+    "use": "Use it to introduce the most important point in a list or argument.",
+    "examples": [
+      "A good website must be fast, clear and, above all, easy to use on a phone.",
+      "Above all, we want our clients to feel that they can call us at any time.",
+      "Teachers need patience, creativity and, above all, a genuine interest in their students."
+    ],
+    "note": "\"Above all\" means \"most importantly\". Do not confuse it with \"after all\", which means \"remember that\" or \"in the end\".",
+    "drill": {
+      "unscramble": "Above all, the new system must be easy to use.",
+      "gap": {
+        "prompt": "We value speed and price, but ____, we value reliability.",
+        "answer": "above all",
+        "accept": [
+          "most of all",
+          "most importantly"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "The most important thing is that clients need to trust us.",
+        "answer": "Above all, clients need to trust us.",
+        "accept": [
+          "Above all, clients need to be able to trust us."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-05",
+    "function": "emphasis",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "What ___ is ___.",
+    "use": "Use this cleft sentence to delay the key information so that it gets the focus at the end.",
+    "examples": [
+      "What the client really wants is a site they can update themselves.",
+      "What worries me is the lack of time for testing.",
+      "What makes this course different is the daily speaking practice."
+    ],
+    "note": "The verb after the \"what\" part is usually singular: \"What we need is more time.\" Do not repeat the subject, as in \"What we need it is...\".",
+    "drill": {
+      "unscramble": "What we need is a clear project timeline.",
+      "gap": {
+        "prompt": "____ we really need is more time for testing.",
+        "answer": "What",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it as a \"What\" cleft sentence.",
+        "prompt": "We need a better onboarding process.",
+        "answer": "What we need is a better onboarding process.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-06",
+    "function": "emphasis",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "It is / was ___ that / who ___.",
+    "use": "Use this cleft sentence to focus on one person, thing or time, often to correct or contrast.",
+    "examples": [
+      "It was the slow server, not the code, that caused the crash.",
+      "It is the small details that make a design feel professional.",
+      "It was only after the launch that we noticed the problem with mobile payments."
+    ],
+    "note": "Keep \"It is\" or \"It was\" at the start and use \"that\" (or \"who\" for people) after the focused part. Do not drop \"It\".",
+    "drill": {
+      "unscramble": "It was the client who asked for the change.",
+      "gap": {
+        "prompt": "____ the designer, not the developer, who missed the deadline.",
+        "answer": "It was",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it with \"It was ... that\" to focus on the day.",
+        "prompt": "We found the bug on Friday.",
+        "answer": "It was on Friday that we found the bug.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-07",
+    "function": "emphasis",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I can't stress enough how ___.",
+    "use": "Use it to show that you think something is extremely important.",
+    "examples": [
+      "I can't stress enough how important it is to back up your files.",
+      "I cannot stress enough how much a clear brief helps us.",
+      "I can't stress enough how useful it is to practice speaking every day."
+    ],
+    "note": "The word order is \"I can't stress enough how...\", not \"I can't stress how enough...\". Use it for real priorities only, or it loses its force.",
+    "drill": {
+      "unscramble": "I can't stress enough how important regular backups are.",
+      "gap": {
+        "prompt": "I ____ how important it is to test on real phones.",
+        "answer": "can't stress enough",
+        "accept": [
+          "cannot stress enough",
+          "can't emphasize enough",
+          "cannot emphasize enough"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it more emphatic using the pattern.",
+        "prompt": "It is very important to keep your password private.",
+        "answer": "I can't stress enough how important it is to keep your password private.",
+        "accept": [
+          "I cannot stress enough how important it is to keep your password private."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-08",
+    "function": "emphasis",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___. This is especially true for / of ___.",
+    "use": "Use it to show that a general point applies even more strongly to one case.",
+    "examples": [
+      "Good documentation saves time. This is especially true for small teams with no dedicated support staff.",
+      "First impressions matter, and this is especially true of a company's home page.",
+      "Sleep affects learning. This is especially true for students preparing for exams."
+    ],
+    "note": "Keep the word order \"This is especially true\", not \"This especially is true\". You can use \"for\" or \"of\" after \"true\".",
+    "drill": {
+      "unscramble": "This is especially true for companies with international clients.",
+      "gap": {
+        "prompt": "Clear writing matters. This is ____ for proposals sent to new clients.",
+        "answer": "especially true",
+        "accept": [
+          "particularly true",
+          "even more true",
+          "all the more true"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern.",
+        "prompt": "Fast replies matter. They matter most of all in customer support.",
+        "answer": "Fast replies matter. This is especially true in customer support.",
+        "accept": [
+          "Fast replies matter. This is particularly true in customer support.",
+          "Fast replies matter. This is especially true for customer support.",
+          "Fast replies matter. This is particularly true for customer support.",
+          "Fast replies matter. This is especially true of customer support.",
+          "Fast replies matter. This is particularly true of customer support."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-09",
+    "function": "emphasis",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Nowhere is this more evident than in ___.",
+    "use": "Use this inversion in formal writing to say that one area shows something most clearly.",
+    "examples": [
+      "Technology has changed how we shop, and nowhere is this more evident than in the rise of online grocery orders.",
+      "Good design is often invisible. Nowhere is this more evident than in a checkout page that simply works.",
+      "The city has become more diverse, and nowhere is this more evident than in its schools."
+    ],
+    "note": "After \"Nowhere\" at the start of a clause, put the verb before the subject: \"Nowhere is this...\", not \"Nowhere this is...\".",
+    "drill": {
+      "unscramble": "Nowhere is this more evident than in online banking.",
+      "gap": {
+        "prompt": "Remote work has changed office life. ____ than in the empty downtown cafes at lunchtime.",
+        "answer": "Nowhere is this more evident",
+        "accept": [
+          "Nowhere is this more apparent",
+          "Nowhere is this more obvious",
+          "Nowhere is this more visible",
+          "Nowhere is it more evident",
+          "Nowhere is this clearer"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the inversion pattern.",
+        "prompt": "Prices have risen sharply. You can see this most clearly in the housing market.",
+        "answer": "Prices have risen sharply. Nowhere is this more evident than in the housing market.",
+        "accept": [
+          "Prices have risen sharply. Nowhere is this more apparent than in the housing market.",
+          "Prices have risen sharply. Nowhere is this more obvious than in the housing market.",
+          "Prices have risen sharply. Nowhere is this clearer than in the housing market.",
+          "Nowhere is this more evident than in the housing market."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-10",
+    "function": "emphasis",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "If there's one thing ___, it's ___.",
+    "use": "Use it to single out the one idea you most want people to remember.",
+    "examples": [
+      "If there's one thing I've learned from freelancing, it's that every agreement should be in writing.",
+      "If there is one thing our users agree on, it is that the old dashboard was confusing.",
+      "If there's one thing this city needs, it's more affordable housing."
+    ],
+    "note": "Keep both halves: \"If there's one thing..., it's...\". Do not drop \"it's\" or start the second half with \"that is\".",
+    "drill": {
+      "unscramble": "If there's one thing clients hate, it's surprise costs.",
+      "gap": {
+        "prompt": "If there's one thing I'd change, ____ the confusing sign-up form.",
+        "answer": "it's",
+        "accept": [
+          "it is",
+          "it would be",
+          "it'd be"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "The most important lesson I learned was to ask questions early.",
+        "answer": "If there's one thing I learned, it's to ask questions early.",
+        "accept": [
+          "If there is one thing I learned, it is to ask questions early.",
+          "If there's one thing I learned, it was to ask questions early.",
+          "If there is one thing I learned, it was to ask questions early.",
+          "If there's one thing I've learned, it's to ask questions early.",
+          "If there is one thing I have learned, it is to ask questions early."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-11",
+    "function": "emphasis",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "The importance of ___ cannot be overstated.",
+    "use": "Use it in formal writing to say that something is so important that you cannot describe it too strongly.",
+    "examples": [
+      "The importance of early feedback cannot be overstated.",
+      "The value of a good mentor in the first year of a career cannot be overstated.",
+      "The role of trust in long-term client relationships cannot be overstated."
+    ],
+    "note": "\"Cannot be overstated\" means \"is extremely important\". Learners sometimes write \"cannot be understated\", which suggests the opposite.",
+    "drill": {
+      "unscramble": "The importance of clear contracts cannot be overstated.",
+      "gap": {
+        "prompt": "The importance of security testing ____.",
+        "answer": "cannot be overstated",
+        "accept": [
+          "can't be overstated",
+          "can never be overstated"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "Good customer service is extremely important.",
+        "answer": "The importance of good customer service cannot be overstated.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-12",
+    "function": "emphasis",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "So ___ is / was / were ___ that ___.",
+    "use": "Use this inversion in formal writing or storytelling to stress how great a quality or effect was.",
+    "examples": [
+      "So strong was the demand that the company had to hire three new developers.",
+      "So complex is the tax system that many small business owners pay an accountant to handle it.",
+      "So positive was the feedback that we extended the trial to all users."
+    ],
+    "note": "Put the adjective straight after \"So\", then the verb, then the subject: \"So high were the costs that...\", not \"So high the costs were that...\".",
+    "drill": {
+      "unscramble": "So high were the costs that the project was canceled.",
+      "gap": {
+        "prompt": "____ the response that the server went down within an hour.",
+        "answer": "So great was",
+        "accept": [
+          "So strong was",
+          "So huge was",
+          "So big was",
+          "So large was",
+          "So overwhelming was",
+          "So enormous was",
+          "So massive was"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the inversion pattern.",
+        "prompt": "The design was so popular that other clients asked for the same style.",
+        "answer": "So popular was the design that other clients asked for the same style.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-emphasis-13",
+    "function": "emphasis",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "It is precisely because ___ that ___.",
+    "use": "Use it to stress that one reason, and no other, explains a situation, often when answering an objection.",
+    "examples": [
+      "It is precisely because the market is crowded that a clear brand matters.",
+      "It was precisely because the team was small that every mistake was noticed quickly.",
+      "It is precisely because the topic is sensitive that we should discuss it openly."
+    ],
+    "note": "Keep the cleft frame \"It is ... that\", not \"It is ... why\". It works best when it turns the other person's argument around, so do not overuse it.",
+    "drill": {
+      "unscramble": "It is precisely because the market is crowded that branding matters.",
+      "gap": {
+        "prompt": "It is ____ the product is simple that people love it.",
+        "answer": "precisely because",
+        "accept": [
+          "exactly because"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern to stress the reason.",
+        "prompt": "People trust the agency because it is honest about delays.",
+        "answer": "It is precisely because the agency is honest about delays that people trust it.",
+        "accept": [
+          "It's precisely because the agency is honest about delays that people trust it.",
+          "It is precisely because it is honest about delays that people trust the agency.",
+          "It's precisely because it's honest about delays that people trust the agency."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-01",
+    "function": "hedging",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "It seems that ___.",
+    "use": "Use it to share a conclusion carefully when you are not completely sure.",
+    "examples": [
+      "It seems that the email went to the wrong address.",
+      "It seems that more people are choosing to study online.",
+      "It seems the client is happy with the first draft."
+    ],
+    "note": "You can drop \"that\" in speech. Do not say \"It seems like that...\"; use \"It seems that\" or, more informally, \"It seems like\" + a clause.",
+    "drill": {
+      "unscramble": "It seems that the payment has not arrived yet.",
+      "gap": {
+        "prompt": "____ the update fixed the login problem, but we are still checking.",
+        "answer": "It seems that",
+        "accept": [
+          "It seems",
+          "It seems like",
+          "It appears that",
+          "It appears",
+          "It looks like"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it less certain using the pattern.",
+        "prompt": "The server is down.",
+        "answer": "It seems that the server is down.",
+        "accept": [
+          "It seems the server is down.",
+          "It seems like the server is down."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-02",
+    "function": "hedging",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ may / might ___.",
+    "use": "Use \"may\" or \"might\" to say that something is possible, not certain.",
+    "examples": [
+      "The new layout may confuse some older users at first.",
+      "This might take a little longer than we planned.",
+      "Higher prices may lead some customers to look for cheaper options."
+    ],
+    "note": "After \"may\" or \"might\", use the base verb: \"it may take\", not \"it may takes\" or \"it may to take\".",
+    "drill": {
+      "unscramble": "The new feature may take another week to finish.",
+      "gap": {
+        "prompt": "The changes ____ affect your search ranking for a few weeks.",
+        "answer": "may",
+        "accept": [
+          "might",
+          "could"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it less certain using the pattern.",
+        "prompt": "The update will slow down older phones.",
+        "answer": "The update may slow down older phones.",
+        "accept": [
+          "The update might slow down older phones.",
+          "The update could slow down older phones.",
+          "The update may slow older phones down.",
+          "The update might slow older phones down.",
+          "The update could slow older phones down."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-03",
+    "function": "hedging",
+    "stage": 1,
+    "register": "informal",
+    "pattern": "I'm not completely sure, but I think ___.",
+    "use": "Use it in conversation to give an answer while showing that you might be wrong.",
+    "examples": [
+      "I'm not completely sure, but I think the meeting was moved to Thursday.",
+      "I'm not completely sure, but I think the file is too large to send by email.",
+      "I'm not completely sure, but I think the museum is closed on Mondays."
+    ],
+    "note": "One softener is enough here, so do not add \"maybe\" as well (\"I think maybe...\"). In formal writing, use \"It seems that\" or \"It is possible that\" instead.",
+    "drill": {
+      "unscramble": "I'm not completely sure, but I think it's fixed.",
+      "gap": {
+        "prompt": "I'm not ____ sure, but I think the client prefers blue.",
+        "answer": "completely",
+        "accept": [
+          "entirely",
+          "totally",
+          "quite",
+          "absolutely",
+          "100%",
+          "a hundred percent",
+          "one hundred percent"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it softer using the pattern.",
+        "prompt": "The invoice was paid last week.",
+        "answer": "I'm not completely sure, but I think the invoice was paid last week.",
+        "accept": [
+          "I am not completely sure, but I think the invoice was paid last week.",
+          "I'm not entirely sure, but I think the invoice was paid last week.",
+          "I am not entirely sure, but I think the invoice was paid last week."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-04",
+    "function": "hedging",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ tend(s) to ___.",
+    "use": "Use it to describe what usually happens without claiming that it is always true.",
+    "examples": [
+      "Clients tend to ask for more changes when the brief is vague.",
+      "Younger users tend to prefer chat over phone calls.",
+      "Prices tend to rise before the holiday season."
+    ],
+    "note": "\"Tend to\" is followed by the base verb. With \"he\", \"she\" or \"it\", use \"tends to\": \"She tends to reply late.\"",
+    "drill": {
+      "unscramble": "Small businesses tend to choose simple websites.",
+      "gap": {
+        "prompt": "People ____ read less carefully on phones than on laptops.",
+        "answer": "tend to",
+        "accept": [
+          "generally",
+          "usually",
+          "often",
+          "typically"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it less absolute using the pattern.",
+        "prompt": "Students always leave their assignments until the last minute.",
+        "answer": "Students tend to leave their assignments until the last minute.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-05",
+    "function": "hedging",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "There's a good chance (that) ___.",
+    "use": "Use it to say that something is quite likely but not certain.",
+    "examples": [
+      "There's a good chance that the client will ask for a discount.",
+      "There is a good chance that remote work will stay common in our industry.",
+      "If we start this week, there's a good chance we'll finish before the holidays."
+    ],
+    "note": "Say \"a good chance\" or \"a strong chance\", not \"a big chance\". For something unlikely, say \"there's a slim chance\".",
+    "drill": {
+      "unscramble": "There's a good chance that the price will go up.",
+      "gap": {
+        "prompt": "There's a ____ chance that the shipment will arrive on Monday.",
+        "answer": "good",
+        "accept": [
+          "strong",
+          "fair",
+          "high",
+          "decent",
+          "reasonable",
+          "real"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "The client will probably sign the contract this week.",
+        "answer": "There's a good chance that the client will sign the contract this week.",
+        "accept": [
+          "There is a good chance that the client will sign the contract this week.",
+          "There's a good chance the client will sign the contract this week.",
+          "There is a good chance the client will sign the contract this week."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-06",
+    "function": "hedging",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "This suggests that ___.",
+    "use": "Use it to draw a careful conclusion from evidence without saying it is proven.",
+    "examples": [
+      "Most visitors leave the page within seconds. This suggests that the headline is not clear enough.",
+      "Sales rose after the price cut, which suggests that customers are sensitive to cost.",
+      "Scores improved in the classes with weekly quizzes. This suggests that regular feedback helps students learn."
+    ],
+    "note": "Here \"suggest\" means \"shows that something is likely\". Use \"suggests that\" + a clause, not \"suggests to\" + a verb.",
+    "drill": {
+      "unscramble": "This suggests that users find the menu confusing.",
+      "gap": {
+        "prompt": "Most complaints came from mobile users. This ____ the problem is the mobile layout.",
+        "answer": "suggests that",
+        "accept": [
+          "suggests",
+          "indicates that",
+          "indicates",
+          "implies that",
+          "implies"
+        ]
+      },
+      "transform": {
+        "instruction": "Make the conclusion more careful using the pattern.",
+        "prompt": "Fewer people opened the email. This proves the subject line was weak.",
+        "answer": "Fewer people opened the email. This suggests that the subject line was weak.",
+        "accept": [
+          "Fewer people opened the email. This suggests the subject line was weak.",
+          "Fewer people opened the email, which suggests that the subject line was weak.",
+          "Fewer people opened the email, which suggests the subject line was weak."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-07",
+    "function": "hedging",
+    "stage": 2,
+    "register": "business",
+    "pattern": "As far as I know, ___.",
+    "use": "Use it to share information while showing that your knowledge may not be complete or up to date.",
+    "examples": [
+      "As far as I know, the contract has not been signed yet.",
+      "As far as I know, the library is open late on Thursdays.",
+      "As far as I know, nobody on the team has used this tool before."
+    ],
+    "note": "The fixed form is \"As far as I know\". Do not say \"As long as I know\", which means something different.",
+    "drill": {
+      "unscramble": "As far as I know, the deadline has not changed.",
+      "gap": {
+        "prompt": "____, the client has not paid the second invoice.",
+        "answer": "As far as I know",
+        "accept": [
+          "As far as I'm aware",
+          "As far as I am aware",
+          "To my knowledge",
+          "To the best of my knowledge"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it more careful using the pattern.",
+        "prompt": "The server problem is fixed.",
+        "answer": "As far as I know, the server problem is fixed.",
+        "accept": [
+          "As far as I know, the server problem has been fixed."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-08",
+    "function": "hedging",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "To some extent, ___.",
+    "use": "Use it to say that something is partly true, but not completely.",
+    "examples": [
+      "To some extent, the delay was our fault, because we started testing late.",
+      "I agree with the client to some extent, but the original scope did not include a blog.",
+      "Social media has changed how people read the news, at least to some extent."
+    ],
+    "note": "Say \"to some extent\", not \"in some extent\". \"To a large extent\" means \"mostly\", and \"to a lesser extent\" means \"less so\".",
+    "drill": {
+      "unscramble": "To some extent, the client was right about the design.",
+      "gap": {
+        "prompt": "I agree with your feedback ____, but some points need discussion.",
+        "answer": "to some extent",
+        "accept": [
+          "to a certain extent",
+          "to an extent",
+          "up to a point"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it less absolute using the pattern.",
+        "prompt": "The new process has made us faster.",
+        "answer": "To some extent, the new process has made us faster.",
+        "accept": [
+          "The new process has made us faster to some extent.",
+          "The new process has, to some extent, made us faster.",
+          "To a certain extent, the new process has made us faster.",
+          "The new process has made us faster to a certain extent."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-09",
+    "function": "hedging",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "It could be argued that ___.",
+    "use": "Use it in essays to present a view carefully, without stating it as your own fixed opinion.",
+    "examples": [
+      "It could be argued that social media has made public debate less thoughtful.",
+      "It could be argued that the new rules protect consumers more than businesses.",
+      "It could be argued that working from home blurs the line between work and rest."
+    ],
+    "note": "This is formal and written. In a meeting, \"You could say that...\" or \"One way to look at it is...\" sounds more natural.",
+    "drill": {
+      "unscramble": "It could be argued that the policy came too late.",
+      "gap": {
+        "prompt": "____ that free trials attract the wrong kind of customer.",
+        "answer": "It could be argued",
+        "accept": [
+          "It might be argued",
+          "It may be argued",
+          "It can be argued",
+          "One could argue",
+          "Some might argue",
+          "Some would argue",
+          "It could be said",
+          "It might be said"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more careful academic style using the pattern.",
+        "prompt": "Online learning is better than classroom learning.",
+        "answer": "It could be argued that online learning is better than classroom learning.",
+        "accept": [
+          "It might be argued that online learning is better than classroom learning.",
+          "It may be argued that online learning is better than classroom learning.",
+          "It can be argued that online learning is better than classroom learning."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-10",
+    "function": "hedging",
+    "stage": 3,
+    "register": "business",
+    "pattern": "It might be worth ___ing ___.",
+    "use": "Use it to suggest an idea politely, so it sounds like advice rather than an order.",
+    "examples": [
+      "It might be worth testing the new checkout with a few real users first.",
+      "It might be worth asking the client what budget they have in mind.",
+      "It might be worth reading the contract again before we reply."
+    ],
+    "note": "After \"worth\", use the -ing form: \"worth asking\", not \"worth to ask\".",
+    "drill": {
+      "unscramble": "It might be worth checking the figures again.",
+      "gap": {
+        "prompt": "____ asking the client before we change the design.",
+        "answer": "It might be worth",
+        "accept": [
+          "It may be worth",
+          "It could be worth",
+          "It would be worth",
+          "It might well be worth",
+          "It's worth",
+          "It is worth",
+          "It's probably worth",
+          "It is probably worth"
+        ]
+      },
+      "transform": {
+        "instruction": "Make the suggestion more polite using the pattern.",
+        "prompt": "Check the mobile version before the launch.",
+        "answer": "It might be worth checking the mobile version before the launch.",
+        "accept": [
+          "It might be worth checking the mobile version before launch.",
+          "It may be worth checking the mobile version before the launch.",
+          "It may be worth checking the mobile version before launch.",
+          "It could be worth checking the mobile version before the launch.",
+          "It would be worth checking the mobile version before the launch."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-11",
+    "function": "hedging",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "There is some evidence to suggest that ___.",
+    "use": "Use it in formal writing to report evidence without overstating how strong it is.",
+    "examples": [
+      "In our own client data, there is some evidence to suggest that shorter emails get faster replies.",
+      "There is some evidence to suggest that the new booking system has reduced waiting times.",
+      "In the first term of the pilot course, there was some evidence to suggest that students who taught a topic to others remembered it better."
+    ],
+    "note": "Only use it when real evidence exists. \"Evidence\" is uncountable, so say \"some evidence\" or \"a piece of evidence\", never \"evidences\".",
+    "drill": {
+      "unscramble": "There is some evidence to suggest that the change helped.",
+      "gap": {
+        "prompt": "In our own data, there is some evidence ____ that video calls lead to faster decisions.",
+        "answer": "to suggest",
+        "accept": [
+          "suggesting",
+          "to indicate",
+          "indicating"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more carefully using the pattern.",
+        "prompt": "Regular exercise improves mood.",
+        "answer": "There is some evidence to suggest that regular exercise improves mood.",
+        "accept": [
+          "There's some evidence to suggest that regular exercise improves mood.",
+          "There is some evidence to suggest regular exercise improves mood.",
+          "There's some evidence to suggest regular exercise improves mood."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-12",
+    "function": "hedging",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "It would seem / appear that ___.",
+    "use": "Use it to state a conclusion very cautiously, for example when you point out a problem politely in a formal email.",
+    "examples": [
+      "It would seem that the original estimate was too optimistic.",
+      "It would appear that there has been a misunderstanding about the deadline.",
+      "It would seem that public patience with the plan is running out."
+    ],
+    "note": "\"Would\" makes \"seem\" even softer, which is useful for diplomatic complaints. In casual speech it can sound stiff, so use \"It looks like\" there.",
+    "drill": {
+      "unscramble": "It would appear that the invoice was sent twice.",
+      "gap": {
+        "prompt": "It ____ that some of the files were not uploaded.",
+        "answer": "would seem",
+        "accept": [
+          "would appear",
+          "seems",
+          "appears"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more diplomatically using the pattern.",
+        "prompt": "There has clearly been a mistake with the order.",
+        "answer": "It would seem that there has been a mistake with the order.",
+        "accept": [
+          "It would appear that there has been a mistake with the order.",
+          "It would seem there has been a mistake with the order.",
+          "It would appear there has been a mistake with the order."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-hedging-13",
+    "function": "hedging",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "It is not inconceivable that ___.",
+    "use": "Use this double negative to say that something is possible, while showing you do not think it is likely.",
+    "examples": [
+      "It is not inconceivable that the project will need a second phase.",
+      "It is not inconceivable that new software tools will reshape some design jobs.",
+      "If costs keep rising, it is not inconceivable that the event will be canceled."
+    ],
+    "note": "\"Not inconceivable\" means \"possible\", not \"impossible\". It is formal and very cautious, so avoid it in quick chat messages.",
+    "drill": {
+      "unscramble": "It is not inconceivable that the client will cancel.",
+      "gap": {
+        "prompt": "It is ____ that the rules will change again next year.",
+        "answer": "not inconceivable",
+        "accept": [
+          "not impossible",
+          "possible",
+          "quite possible",
+          "entirely possible",
+          "conceivable",
+          "not unlikely"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more cautious, formal way using the pattern.",
+        "prompt": "The merger could possibly fail.",
+        "answer": "It is not inconceivable that the merger will fail.",
+        "accept": [
+          "It is not inconceivable that the merger could fail.",
+          "It is not inconceivable that the merger might fail.",
+          "It is not inconceivable that the merger may fail.",
+          "It's not inconceivable that the merger will fail.",
+          "It's not inconceivable that the merger could fail.",
+          "It's not inconceivable that the merger might fail.",
+          "It's not inconceivable that the merger may fail."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-01",
+    "function": "sequencing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "First, ___. Then, ___. Finally, ___.",
+    "use": "Use it to list steps or points in a clear order.",
+    "examples": [
+      "First, we agree on the scope. Then, we design the pages. Finally, we build and test the site.",
+      "First, read the question carefully. Then, plan your answer. Finally, check your grammar.",
+      "First, the client signs the contract. Then, we send the first invoice. Finally, the work begins."
+    ],
+    "note": "Use \"Finally\" for the last step. Do not use \"At last\" here, because it means \"after a long wait\".",
+    "drill": {
+      "unscramble": "Finally, we test the site on several devices.",
+      "gap": {
+        "prompt": "First, we collect your content. ____, we design the layout. Finally, we launch the site.",
+        "answer": "Then",
+        "accept": [
+          "Next",
+          "After that",
+          "After this",
+          "Second",
+          "Secondly",
+          "Afterward"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as three sentences using First, Then and Finally.",
+        "prompt": "We plan the site, we build it, and we launch it.",
+        "answer": "First, we plan the site. Then, we build it. Finally, we launch it.",
+        "accept": [
+          "First, we plan the site. Then we build it. Finally, we launch it.",
+          "First we plan the site. Then we build it. Finally we launch it.",
+          "First, we plan the site. Next, we build it. Finally, we launch it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-02",
+    "function": "sequencing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "After ___ing ___, ___.",
+    "use": "Use it to show that one action happened when another one was finished.",
+    "examples": [
+      "After reviewing your feedback, we updated the home page.",
+      "After finishing her degree, she joined a small design studio.",
+      "After signing the contract, the client sent us the brand guidelines."
+    ],
+    "note": "The subject of the main clause must be the person who did the -ing action. \"After reviewing the files, the meeting started\" is wrong because the meeting did not review anything.",
+    "drill": {
+      "unscramble": "After reading your email, I called the developer.",
+      "gap": {
+        "prompt": "____ checking the test results, we decided to delay the launch.",
+        "answer": "After",
+        "accept": [
+          "Upon",
+          "On"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "We read the report. Then we changed our plan.",
+        "answer": "After reading the report, we changed our plan.",
+        "accept": [
+          "After we read the report, we changed our plan.",
+          "After having read the report, we changed our plan.",
+          "After we had read the report, we changed our plan."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-03",
+    "function": "sequencing",
+    "stage": 1,
+    "register": "business",
+    "pattern": "Once ___, ___.",
+    "use": "Use it to say that something will happen as soon as another thing is done.",
+    "examples": [
+      "Once you approve the design, we will start coding.",
+      "Once the payment arrives, I'll send you the final files.",
+      "Once you get used to the software, it saves a lot of time."
+    ],
+    "note": "Use a present tense after \"once\" even when you talk about the future: \"Once you approve it\", not \"Once you will approve it\".",
+    "drill": {
+      "unscramble": "Once the client approves the budget, we will begin.",
+      "gap": {
+        "prompt": "____ the bug is fixed, we will release the update.",
+        "answer": "Once",
+        "accept": [
+          "As soon as",
+          "When",
+          "After"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "First, you sign the contract. After that, we will start work.",
+        "answer": "Once you sign the contract, we will start work.",
+        "accept": [
+          "Once you sign the contract, we'll start work.",
+          "Once you have signed the contract, we will start work.",
+          "Once you have signed the contract, we'll start work.",
+          "Once you've signed the contract, we will start work.",
+          "Once you've signed the contract, we'll start work.",
+          "We will start work once you sign the contract.",
+          "We'll start work once you sign the contract.",
+          "We will start work once you have signed the contract.",
+          "We'll start work once you've signed the contract."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-04",
+    "function": "sequencing",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "To begin with, ___.",
+    "use": "Use it to introduce the first of several points in an argument or explanation.",
+    "examples": [
+      "To begin with, the current site is too slow on mobile phones.",
+      "There are a few problems with the plan. To begin with, the budget is too small.",
+      "To begin with, public transportation reduces traffic in city centers."
+    ],
+    "note": "Only use it when more points will follow, and introduce them with words like \"Secondly\" or \"On top of that\".",
+    "drill": {
+      "unscramble": "To begin with, the price is too high.",
+      "gap": {
+        "prompt": "I have two concerns. ____, the timeline is very short.",
+        "answer": "To begin with",
+        "accept": [
+          "To start with",
+          "First",
+          "Firstly",
+          "First of all",
+          "For one thing",
+          "For a start"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern.",
+        "prompt": "I see two problems. The first one is that the design is outdated.",
+        "answer": "I see two problems. To begin with, the design is outdated.",
+        "accept": [
+          "To begin with, the design is outdated."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-05",
+    "function": "sequencing",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "___. Subsequently, ___.",
+    "use": "Use it in formal writing to show that something happened after an earlier event.",
+    "examples": [
+      "The client rejected the first proposal. Subsequently, we prepared a lower-cost option.",
+      "The company launched a pilot in one city and subsequently expanded to three more.",
+      "She worked as a teacher and subsequently moved into educational publishing."
+    ],
+    "note": "\"Subsequently\" means \"after that\". It is formal, so in conversation \"after that\" or \"later\" sounds more natural.",
+    "drill": {
+      "unscramble": "Subsequently, the client doubled the project budget.",
+      "gap": {
+        "prompt": "The first test failed. ____, the team rewrote the entire module.",
+        "answer": "Subsequently",
+        "accept": [
+          "After that",
+          "After this",
+          "Afterward",
+          "Afterwards",
+          "Later",
+          "Then",
+          "Following this"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "The meeting ended early. After that, we revised the timeline.",
+        "answer": "The meeting ended early. Subsequently, we revised the timeline.",
+        "accept": [
+          "The meeting ended early, and we subsequently revised the timeline.",
+          "The meeting ended early and we subsequently revised the timeline.",
+          "The meeting ended early. We subsequently revised the timeline."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-06",
+    "function": "sequencing",
+    "stage": 2,
+    "register": "business",
+    "pattern": "As a next step, ___.",
+    "use": "Use it in emails and meetings to say clearly what should happen next.",
+    "examples": [
+      "As a next step, I'll send you a detailed quote by Friday.",
+      "As a next step, could you share access to your hosting account?",
+      "As a next step, we suggest a short call with your marketing team."
+    ],
+    "note": "Keep the article: \"As a next step\", not \"As next step\". End emails with one clear next step rather than several vague ones.",
+    "drill": {
+      "unscramble": "As a next step, I'll send you the draft contract.",
+      "gap": {
+        "prompt": "____, we'll set up a test version of the site for you.",
+        "answer": "As a next step",
+        "accept": [
+          "As the next step",
+          "As our next step",
+          "Next"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a professional email style using the pattern.",
+        "prompt": "Now please send us your logo files.",
+        "answer": "As a next step, please send us your logo files.",
+        "accept": [
+          "As the next step, please send us your logo files.",
+          "As a next step, could you please send us your logo files?",
+          "As a next step, could you send us your logo files?"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-07",
+    "function": "sequencing",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___. In the meantime, ___.",
+    "use": "Use it to say what will happen, or what someone can do, during a waiting period.",
+    "examples": [
+      "The developer is fixing the bug. In the meantime, you can use the old form.",
+      "We are waiting for your feedback. In the meantime, we'll start on the contact page.",
+      "The new library opens next year; in the meantime, classes are held in the town hall."
+    ],
+    "note": "Use \"in the meantime\" or \"meanwhile\". \"In the meanwhile\" exists but sounds old-fashioned in modern writing.",
+    "drill": {
+      "unscramble": "In the meantime, please use the temporary login page.",
+      "gap": {
+        "prompt": "Your account is being reviewed. ____, you can still view your past orders.",
+        "answer": "In the meantime",
+        "accept": [
+          "Meanwhile",
+          "For now",
+          "Until then"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern.",
+        "prompt": "We are waiting for the client's reply. While we wait, let's prepare the slides.",
+        "answer": "We are waiting for the client's reply. In the meantime, let's prepare the slides.",
+        "accept": [
+          "We're waiting for the client's reply. In the meantime, let's prepare the slides.",
+          "In the meantime, let's prepare the slides."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-08",
+    "function": "sequencing",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "Having ___, ___.",
+    "use": "Use it to show that one action was completed before the next one started.",
+    "examples": [
+      "Having reviewed your brief, we have a few questions about the target audience.",
+      "Having lived abroad for years, she found it easy to work with international teams.",
+      "Having finished the first draft, the writer sent it to her editor."
+    ],
+    "note": "The subject of the main clause must be the person who did the \"having\" action. \"Having read the email, the answer was clear\" is wrong.",
+    "drill": {
+      "unscramble": "Having checked the figures, we found two errors.",
+      "gap": {
+        "prompt": "____ signed the contract, we can now begin the work.",
+        "answer": "Having",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "We tested the app. Then we sent it to the client.",
+        "answer": "Having tested the app, we sent it to the client.",
+        "accept": [
+          "Having tested the app, we then sent it to the client."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-09",
+    "function": "sequencing",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Prior to ___, ___.",
+    "use": "Use it in formal writing, policies and instructions to mean \"before\".",
+    "examples": [
+      "Prior to the launch, all pages will be tested on several devices.",
+      "Prior to joining the agency, he worked as a freelance copywriter.",
+      "Please read the terms prior to signing the agreement."
+    ],
+    "note": "Use a noun or an -ing form after \"prior to\": \"prior to signing\", not \"prior to sign\". In everyday speech, \"before\" is more natural.",
+    "drill": {
+      "unscramble": "Prior to the meeting, please read the attached report.",
+      "gap": {
+        "prompt": "All staff must complete the training ____ accessing client data.",
+        "answer": "prior to",
+        "accept": [
+          "before"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "Before you pay, please check the invoice details.",
+        "answer": "Prior to payment, please check the invoice details.",
+        "accept": [
+          "Prior to paying, please check the invoice details.",
+          "Prior to making a payment, please check the invoice details.",
+          "Prior to making payment, please check the invoice details.",
+          "Please check the invoice details prior to payment.",
+          "Please check the invoice details prior to paying.",
+          "Please check the invoice details prior to making a payment."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-10",
+    "function": "sequencing",
+    "stage": 3,
+    "register": "business",
+    "pattern": "Turning now to ___, ___.",
+    "use": "Use it to move clearly from one topic to the next in a presentation, meeting or report.",
+    "examples": [
+      "Turning now to the budget, we expect costs to stay within the agreed range.",
+      "Turning now to the second question, there are good reasons to be cautious.",
+      "Turning now to marketing, the new campaign starts next month."
+    ],
+    "note": "It signals a change of topic, not a later step in time, so do not use it to describe the order of events in a process.",
+    "drill": {
+      "unscramble": "Turning now to costs, the forecast looks stable.",
+      "gap": {
+        "prompt": "____ to the timeline, the design phase will take three weeks.",
+        "answer": "Turning now",
+        "accept": [
+          "Turning",
+          "Moving on",
+          "Moving now",
+          "Coming now"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a presentation style, using the pattern to change topic.",
+        "prompt": "Okay, next topic: security. We have added two-factor login.",
+        "answer": "Turning now to security, we have added two-factor login.",
+        "accept": [
+          "Turning now to security, we've added two-factor login.",
+          "Turning to security, we have added two-factor login.",
+          "Turning to security, we've added two-factor login."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-11",
+    "function": "sequencing",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "___ is followed by ___, after which ___.",
+    "use": "Use it to describe the stages of a process smoothly in one formal sentence.",
+    "examples": [
+      "The discovery phase is followed by design, after which the client reviews a clickable prototype.",
+      "The written exam is followed by an interview, after which candidates receive their results.",
+      "Each sprint is followed by a short review, after which the team plans the next sprint."
+    ],
+    "note": "Inside one sentence, join the next stage with \", after which\", not \", after that\", which would create a run-on sentence.",
+    "drill": {
+      "unscramble": "Design is followed by testing, after which the site goes live.",
+      "gap": {
+        "prompt": "Planning is ____ development, after which the site is tested.",
+        "answer": "followed by",
+        "accept": [
+          "usually followed by",
+          "then followed by"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the three sentences into one using the pattern.",
+        "prompt": "First comes the interview. Then there is a short test. After that, we make an offer.",
+        "answer": "The interview is followed by a short test, after which we make an offer.",
+        "accept": [
+          "The interview is followed by a short test, after which an offer is made."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-12",
+    "function": "sequencing",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "No sooner had ___ than ___.",
+    "use": "Use this inversion to show that the second event happened immediately after the first, often with some surprise.",
+    "examples": [
+      "No sooner had we launched the site than the orders started coming in.",
+      "No sooner had the meeting started than the client asked about the price.",
+      "No sooner had the new rules been announced than people began to criticize them."
+    ],
+    "note": "Use \"than\", not \"when\" or \"then\". After \"No sooner\", put \"had\" before the subject: \"No sooner had I arrived than...\".",
+    "drill": {
+      "unscramble": "No sooner had I sat down than the phone rang.",
+      "gap": {
+        "prompt": "No sooner had we fixed one bug ____ another appeared.",
+        "answer": "than",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it using the inversion pattern.",
+        "prompt": "As soon as the client approved the design, she asked for changes.",
+        "answer": "No sooner had the client approved the design than she asked for changes.",
+        "accept": []
+      }
+    }
+  },
+  {
+    "id": "sp-sequencing-13",
+    "function": "sequencing",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "Only after ___ did ___.",
+    "use": "Use this inversion to stress that something happened only after a particular event, and not before.",
+    "examples": [
+      "Only after the third complaint did the company change its refund policy.",
+      "Only after we met in person did we understand what the client really wanted.",
+      "Only after the data had been checked did the team publish the report."
+    ],
+    "note": "Invert the main clause, not the \"after\" part: \"Only after we met did we understand\", not \"Only after did we meet we understood\".",
+    "drill": {
+      "unscramble": "Only after the launch did we notice the error.",
+      "gap": {
+        "prompt": "Only after the second meeting ____ the client agree to the price.",
+        "answer": "did",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it using the inversion pattern.",
+        "prompt": "We understood the problem only after we read the logs.",
+        "answer": "Only after we read the logs did we understand the problem.",
+        "accept": [
+          "Only after we had read the logs did we understand the problem.",
+          "Only after reading the logs did we understand the problem."
+        ]
+      }
+    }
+  }
+]

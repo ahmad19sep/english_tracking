@@ -1,0 +1,791 @@
+[
+  {
+    "id": "r2-19",
+    "stage": 2,
+    "topic": "science-health-environment-education",
+    "title": "What standardized tests can and cannot measure",
+    "dek": "A test score is a useful snapshot of certain skills, but treating it as a full portrait of a student does more harm than good.",
+    "body": [
+      "Few experiences are as widely shared, or as widely dreaded, as the standardized test. Millions of students sit in silent rooms each year, filling in answer sheets or clicking through screens, knowing that a single number may shape which school accepts them, which class they are placed in or whether they qualify for a scholarship. Critics call these tests cold and narrow. Supporters call them the fairest tool we have. Both sides have a point, and the real question is not whether tests are good or bad but what, exactly, they are able to tell us.",
+      "Start with what they do well. A standardized test asks every student the same questions under the same conditions and scores the answers in the same way. That sounds dull, but it matters. Grading standards vary enormously from one school to another; an A in one classroom may represent far less work than a B in the next. A common test cuts through that inconsistency. It gives an admissions officer, an employer or a parent a way to compare students who have never been in the same room.",
+      "Tests are also reasonably good at measuring certain kinds of knowledge. Can a student solve an equation, identify the main idea of a passage or spot a grammatical error? These are skills with right and wrong answers, and a well-designed test can check them quickly and cheaply across a huge population. For a school district trying to find out whether its students are falling behind in basic math, that information is genuinely valuable.",
+      "There is even an argument that tests can be a force for fairness. Imagine a bright student from a small rural school with no famous name and no well-connected teachers to write glowing recommendations. A strong score can put that student on the radar of a university that would otherwise never have noticed her. In that sense, a test can open doors that personal networks keep closed.",
+      "The problems begin when we ask a test to do more than it was built for. A three-hour exam captures how a student performed on one particular morning. It cannot tell whether she slept badly, was worried about a sick parent or simply freezes under time pressure. Some people are poor test-takers who turn out to be excellent at the real work the test is supposed to predict. Others are skilled at exams and little else.",
+      "More fundamentally, many of the qualities that matter most in study and work do not fit neatly into multiple-choice questions. Curiosity, persistence, the ability to work in a team, the willingness to revise a draft five times until it is right, the creativity to approach a problem from an unexpected angle: none of these shows up clearly on an answer sheet. A test can tell you whether someone knows how a persuasive essay should be structured. It is much worse at telling you whether that person has anything interesting to say.",
+      "Then there is the issue of preparation. Because scores carry such high stakes, a whole industry has grown up around raising them. Families who can afford private tutors and prep courses often see their children's scores improve, sometimes substantially. That means the number partly reflects access to coaching rather than ability alone, which quietly undermines the fairness argument. The student from the rural school may still benefit from the test, but she is competing against peers who have spent months learning its tricks.",
+      "Schools feel the pressure too. When a school's reputation or funding depends on test results, teachers are tempted, or instructed, to teach to the test. Subjects that are not on the test, such as art, music or history, can be squeezed out of the school day. Lessons shift from exploring ideas to drilling the kinds of questions that are likely to appear. The test, which was meant to measure learning, starts to shape it, and not always for the better.",
+      "None of this means we should abandon standardized tests altogether. Without them, decisions would rely even more heavily on grades, essays and interviews, which carry biases of their own and are often easier for privileged families to polish. The sensible position lies somewhere in the middle. A test score should be treated as one piece of evidence among several, read alongside a student's grades, projects, references and personal circumstances.",
+      "The same lesson applies well beyond the classroom. Anyone who has been judged by a single metric, whether it is sales figures, client ratings or the number of support tickets closed in a week, knows how easily a useful indicator becomes a distorted target. Numbers are powerful precisely because they are simple. The danger is forgetting how much they leave out."
+    ],
+    "wordCount": 784,
+    "glossary": [
+      {
+        "phrase": "both sides have a point",
+        "meaning": "Each side of an argument is partly right."
+      },
+      {
+        "phrase": "cuts through",
+        "meaning": "Gets past something confusing or unclear to reach a simple, direct result."
+      },
+      {
+        "phrase": "falling behind",
+        "meaning": "Making slower progress than expected or than others.",
+        "vocabId": "v-c-128"
+      },
+      {
+        "phrase": "glowing recommendations",
+        "meaning": "Letters or comments that praise someone very strongly."
+      },
+      {
+        "phrase": "on the radar",
+        "meaning": "Noticed by someone or included in what they are paying attention to."
+      },
+      {
+        "phrase": "fit neatly into",
+        "meaning": "Match a category or format easily and completely."
+      },
+      {
+        "phrase": "high stakes",
+        "meaning": "Serious consequences, because a lot can be won or lost."
+      },
+      {
+        "phrase": "teach to the test",
+        "meaning": "To focus teaching only on what will appear on an exam, instead of broader skills.",
+        "vocabId": "v-g-360"
+      },
+      {
+        "phrase": "squeezed out",
+        "meaning": "Pushed aside because there is not enough room or time for it."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the writer's overall position on standardized tests?",
+        "options": [
+          "They are useful for some purposes but should be one piece of evidence among several.",
+          "They are unfair and should be replaced by grades and interviews.",
+          "They are the only reliable way to compare students from different schools.",
+          "They measure creativity and persistence better than most people think."
+        ],
+        "answer": "They are useful for some purposes but should be one piece of evidence among several.",
+        "explanation": "The writer lists real strengths and real limits, then says a score should be read alongside other evidence."
+      },
+      {
+        "q": "Why does the writer mention that an A in one classroom may mean less work than a B in another?",
+        "options": [
+          "To show that grades are inconsistent, which a common test helps to fix.",
+          "To argue that teachers should be stricter when they give grades.",
+          "To prove that students in some schools work harder than others.",
+          "To suggest that grades are more reliable than test scores."
+        ],
+        "answer": "To show that grades are inconsistent, which a common test helps to fix.",
+        "explanation": "The example supports the point that a common test makes fair comparison possible when grading standards differ."
+      },
+      {
+        "q": "According to the article, how does paid test preparation weaken the fairness argument?",
+        "options": [
+          "Scores partly reflect which families can afford coaching, not only ability.",
+          "Tutors often give students the real questions before the exam.",
+          "Prepared students become worse at the skills the test measures.",
+          "Rural schools are not allowed to offer prep courses."
+        ],
+        "answer": "Scores partly reflect which families can afford coaching, not only ability.",
+        "explanation": "The writer says the number partly reflects access to coaching, which favors families with money."
+      },
+      {
+        "q": "In paragraph 8, what does the writer mean by saying the test \"starts to shape\" learning?",
+        "options": [
+          "Schools change what and how they teach in order to raise scores.",
+          "Students learn more because the tests are well designed.",
+          "Test writers ask teachers which subjects to include.",
+          "Exams gradually become easier as students improve."
+        ],
+        "answer": "Schools change what and how they teach in order to raise scores.",
+        "explanation": "The paragraph describes unexamined subjects being cut and lessons turning into drills for likely questions."
+      },
+      {
+        "q": "What point does the final paragraph make about metrics at work?",
+        "options": [
+          "A simple number can become a misleading goal when people focus only on it.",
+          "Client ratings are more accurate than sales figures.",
+          "Professionals should refuse to be measured by numbers.",
+          "Workplace metrics are always fairer than school tests."
+        ],
+        "answer": "A simple number can become a misleading goal when people focus only on it.",
+        "explanation": "The writer warns that a useful indicator easily becomes a distorted target because numbers leave a lot out."
+      }
+    ],
+    "discussion": [
+      "Have you ever been judged by a test score or a single number that did not reflect your real ability? What happened?",
+      "Which skills that matter in your work could never be measured by a multiple-choice test, and how could they be assessed instead?",
+      "If you were designing a university admissions process, how much weight would you give to test scores, and why?"
+    ],
+    "usefulPhrases": [
+      "Both sides have a point, and the real question is",
+      "The problems begin when we ask",
+      "do not fit neatly into",
+      "The sensible position lies somewhere in the middle.",
+      "one piece of evidence among several"
+    ]
+  },
+  {
+    "id": "r2-20",
+    "stage": 2,
+    "topic": "science-health-environment-education",
+    "title": "The true cost of an electric car",
+    "dek": "The price on the window tells only part of the story; whether an electric car saves you money depends on how, where and how long you drive it.",
+    "body": [
+      "The sticker price of an electric car is usually the first thing people notice, and for many buyers it is also the reason they walk away. Electric models still tend to cost more up front than comparable gasoline cars, and that gap can feel decisive in the showroom. But the price on the window is only the opening line of a much longer story. To understand what an electric car really costs, you have to follow the money over years, not minutes.",
+      "The most obvious saving comes from fuel. Charging a car at home, particularly overnight when some utilities offer cheaper rates, generally costs considerably less per mile than filling a tank with gasoline. For a driver who covers long distances every week, such as a sales representative or someone with a long commute, that difference adds up quickly. Over several years it can wipe out a large share of the higher purchase price.",
+      "Maintenance is the second quiet advantage. An electric motor has far fewer moving parts than a combustion engine. There is no oil to change, no spark plugs to replace and no exhaust system to rust. Brakes often last longer as well, because electric cars use their motors to slow down and recover energy, a process known as regenerative braking. Owners who are used to regular visits to the mechanic are often pleasantly surprised by how rarely they need to go.",
+      "So far, the numbers look encouraging. The full picture, however, is more complicated, and enthusiasts sometimes gloss over the less convenient details.",
+      "The first is charging itself. The savings described above assume the owner can plug in at home. Someone who lives in an apartment without a dedicated parking space may have to rely on public chargers, and fast public charging can cost far more than charging at home, sometimes approaching the cost of gasoline. For that driver, the financial case becomes much weaker, and the time spent waiting at a charging station is a cost in itself, even if it never appears on a bill.",
+      "The second is the battery. It is the most expensive part of the car, and although modern batteries are built to last many years, they slowly lose capacity over time. Buyers worry, understandably, about the bill for a replacement once the warranty runs out. That anxiety also affects resale value. Used electric cars have sometimes lost value faster than their gasoline equivalents, partly because each new generation offers better range and partly because second-hand buyers are wary of an aging battery.",
+      "Insurance and tires belong on the list too. Electric cars are often heavier than similar gasoline models, which can wear tires down faster, and repairs after an accident may be more specialized and therefore more expensive. Neither cost is dramatic on its own, but together they chip away at the savings.",
+      "Then there is a cost that does not show up in the owner's budget at all: the environmental one. Manufacturing a large battery requires mining and a great deal of energy, so an electric car usually begins life with a bigger carbon footprint than a gasoline car. It pays back that debt gradually, through years of driving without burning fuel. How quickly it does so depends heavily on how the local electricity is generated. A car charged mainly from coal-fired power is a much smaller improvement than one charged from wind, solar or hydroelectric power.",
+      "What does all this add up to? For a driver who can charge at home, drives a fair amount and plans to keep the car for many years, an electric vehicle is likely to work out cheaper in the long run, and cleaner as well. For someone who drives very little, has no access to home charging or changes cars every two or three years, the case is far less clear-cut. Each buyer has to weigh the trade-offs against their own habits. The honest answer, as so often, is: it depends.",
+      "The broader lesson applies to almost any major purchase, from a car to a software subscription. The cheapest option at the checkout is not always the cheapest option over its lifetime. Anyone who has ever recommended a more expensive solution to a client because it will save money later knows how hard that argument can be to make, and how important it is to make it with honest numbers rather than wishful thinking."
+    ],
+    "wordCount": 731,
+    "glossary": [
+      {
+        "phrase": "sticker price",
+        "meaning": "The official price shown on a product, especially a new car, before any discount."
+      },
+      {
+        "phrase": "up front",
+        "meaning": "At the beginning, before you receive or use something."
+      },
+      {
+        "phrase": "wipe out",
+        "meaning": "Remove or cancel something completely."
+      },
+      {
+        "phrase": "gloss over",
+        "meaning": "Mention something only quickly so that people do not notice its problems."
+      },
+      {
+        "phrase": "chip away at",
+        "meaning": "Make something smaller or weaker little by little."
+      },
+      {
+        "phrase": "carbon footprint",
+        "meaning": "The amount of carbon dioxide that something or someone produces.",
+        "vocabId": "v-g-265"
+      },
+      {
+        "phrase": "in the long run",
+        "meaning": "After a long period of time; in the end.",
+        "vocabId": "v-g-035"
+      },
+      {
+        "phrase": "clear-cut",
+        "meaning": "Simple and certain, with no doubt about the answer."
+      },
+      {
+        "phrase": "weigh the trade-offs",
+        "meaning": "To compare the advantages and disadvantages of different options.",
+        "vocabId": "v-c-190"
+      },
+      {
+        "phrase": "wishful thinking",
+        "meaning": "Believing something because you want it to be true, not because it is true."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer call the price on the window \"only the opening line of a much longer story\"?",
+        "options": [
+          "Because the real cost depends on savings and expenses over many years.",
+          "Because dealers usually lower the price after negotiation.",
+          "Because the price on the window rarely includes taxes.",
+          "Because electric cars are cheaper than gasoline cars from day one."
+        ],
+        "answer": "Because the real cost depends on savings and expenses over many years.",
+        "explanation": "The writer says you have to follow the money over years to understand the real cost."
+      },
+      {
+        "q": "Which driver does the article suggest has the weakest financial case for an electric car?",
+        "options": [
+          "Someone who has no home charging and must use fast public chargers.",
+          "A sales representative who drives long distances every week.",
+          "A homeowner who charges overnight on a cheaper rate.",
+          "Someone who plans to keep the car for many years."
+        ],
+        "answer": "Someone who has no home charging and must use fast public chargers.",
+        "explanation": "The writer says fast public charging can cost far more, so the financial case becomes much weaker."
+      },
+      {
+        "q": "According to the article, why have used electric cars sometimes lost value quickly?",
+        "options": [
+          "Newer models offer better range and buyers worry about older batteries.",
+          "Their motors wear out faster than gasoline engines.",
+          "They need expensive oil changes as they get older.",
+          "Governments stop supporting them after a few years."
+        ],
+        "answer": "Newer models offer better range and buyers worry about older batteries.",
+        "explanation": "Paragraph 6 gives exactly these two reasons for faster loss of value."
+      },
+      {
+        "q": "In paragraph 8, what is the \"debt\" that the car pays back?",
+        "options": [
+          "The extra emissions created when its battery was made.",
+          "The loan the owner took out to buy the car.",
+          "The higher insurance cost of a heavy vehicle.",
+          "The money spent on public charging."
+        ],
+        "answer": "The extra emissions created when its battery was made.",
+        "explanation": "The car starts with a bigger carbon footprint and slowly makes up for it by driving without fuel."
+      },
+      {
+        "q": "Which word best describes the writer's attitude toward electric cars?",
+        "options": [
+          "Balanced",
+          "Dismissive",
+          "Uncritically enthusiastic",
+          "Indifferent"
+        ],
+        "answer": "Balanced",
+        "explanation": "The writer presents clear advantages and real costs and concludes that the answer depends on the driver."
+      }
+    ],
+    "discussion": [
+      "Would an electric car make financial sense for your own lifestyle? Explain your reasons.",
+      "Have you ever chosen a more expensive product or service because it would save money later? Was it the right choice?",
+      "How would you explain to a client that the cheapest option now might cost them more in the long run?"
+    ],
+    "usefulPhrases": [
+      "is only the opening line of a much longer story",
+      "that difference adds up quickly",
+      "Neither cost is dramatic on its own, but together they",
+      "the case is far less clear-cut",
+      "with honest numbers rather than wishful thinking"
+    ]
+  },
+  {
+    "id": "r2-21",
+    "stage": 2,
+    "topic": "science-health-environment-education",
+    "title": "Eating less meat: a matter of proportion, not purity",
+    "dek": "The arguments for cutting back on meat are strong, but the approach most likely to succeed asks for moderation rather than sacrifice.",
+    "body": [
+      "Few subjects can turn a pleasant dinner into a tense debate as quickly as meat. Mention that you are trying to eat less of it and someone at the table will almost certainly ask why, often in a tone that suggests they are preparing to defend their steak. Food is personal. It is tied to family, culture, religion and memory, so advice about what to put on our plates can easily feel like an attack on who we are.",
+      "Still, the case for cutting back has grown harder to ignore. It usually rests on three pillars: the environment, health and animal welfare. Each deserves a fair hearing, and so do the objections.",
+      "The environmental argument is the most widely discussed. Raising animals for food, especially cattle, uses enormous amounts of land and water, and it is a significant source of greenhouse gases, including the methane that cows release as they digest their food. Large areas of forest have been cleared to create pasture or to grow animal feed. Producing a pound of beef generally requires far more resources than producing a pound of beans or lentils. For anyone who worries about climate change, these comparisons are hard to dismiss.",
+      "The health argument is more nuanced. Meat is a rich source of protein, iron and vitamin B12, and for many people it is an easy way to meet those needs. At the same time, health authorities in many countries advise limiting red and processed meat, such as bacon, sausages and ham, which have been linked to a higher risk of certain diseases. A diet built around vegetables, whole grains, beans and nuts is widely regarded as good for the heart. The point is not that meat is poison, but that many people in wealthy countries eat more of it than they need.",
+      "Animal welfare is the most emotionally charged of the three. Industrial farming can keep animals in crowded conditions that many people would find disturbing if they saw them firsthand. Some people stop eating meat entirely for this reason. Others choose to buy less meat but from farms with higher standards, accepting a higher price as the cost of a clearer conscience.",
+      "The objections are not trivial either. For millions of farmers and ranchers, livestock is a livelihood, and rapid change could devastate rural communities. In some regions, grazing animals on land that cannot grow crops is one of the few practical ways to produce food at all. Cost matters too. Good plant-based cooking takes time, skill and sometimes ingredients that are not available or affordable everywhere. And for many families, a particular meat dish is woven into celebrations and traditions that no lentil stew can replace.",
+      "There is also the question of what replaces the meat. Some highly processed meat substitutes contain long lists of additives and a good deal of salt. Swapping a burger for an ultra-processed imitation is not automatically a step toward better health, even if it may be kinder to the planet.",
+      "Given all this, the most persuasive position may be the least dramatic one. Rather than an all-or-nothing choice between eating meat at every meal and giving it up forever, many people are finding a middle path. They might go meat-free on weekdays, treat meat as a side dish rather than the centerpiece, or save it for special occasions. Some call this approach flexitarian. It asks less of people, which makes it more likely to last.",
+      "That last point is easy to overlook. A small change that millions of people can sustain may achieve more than a radical change that a few people abandon after a month. Lecturing rarely changes anyone's diet; good recipes and convenient options usually do.",
+      "On balance, then, eating less meat is not about purity. It is about proportion. You do not have to become a vegetarian to make a difference, and you do not have to feel guilty about the occasional barbecue. You simply have to be willing to ask whether the amount of meat on your plate reflects a real choice or just a habit you have never questioned."
+    ],
+    "wordCount": 681,
+    "glossary": [
+      {
+        "phrase": "cutting back",
+        "meaning": "Reducing the amount of something you use, eat or spend."
+      },
+      {
+        "phrase": "a fair hearing",
+        "meaning": "A chance to be listened to and judged honestly."
+      },
+      {
+        "phrase": "hard to dismiss",
+        "meaning": "Too strong or serious to be ignored or rejected easily."
+      },
+      {
+        "phrase": "emotionally charged",
+        "meaning": "Causing strong feelings, so that people find it hard to discuss calmly."
+      },
+      {
+        "phrase": "a clearer conscience",
+        "meaning": "Feeling less guilty because you believe you are doing the right thing."
+      },
+      {
+        "phrase": "livelihood",
+        "meaning": "The way a person earns the money they need to live."
+      },
+      {
+        "phrase": "woven into",
+        "meaning": "Closely and deeply connected with something, as a natural part of it."
+      },
+      {
+        "phrase": "all-or-nothing",
+        "meaning": "Allowing only two extremes, with no middle option."
+      },
+      {
+        "phrase": "easy to overlook",
+        "meaning": "Easy to miss or not pay attention to."
+      },
+      {
+        "phrase": "on balance",
+        "meaning": "After considering all the arguments for and against.",
+        "vocabId": "v-a-182"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main argument of the article?",
+        "options": [
+          "Moderately reducing meat is a realistic and worthwhile goal for most people.",
+          "Everyone should become vegetarian for the sake of the planet.",
+          "Concerns about meat are exaggerated and can be safely ignored.",
+          "Meat substitutes are the best solution to the problems of meat."
+        ],
+        "answer": "Moderately reducing meat is a realistic and worthwhile goal for most people.",
+        "explanation": "The writer argues for a middle path and says the issue is proportion, not purity."
+      },
+      {
+        "q": "How does the writer describe the health argument against meat?",
+        "options": [
+          "As more complex, because meat has real benefits but many people eat too much.",
+          "As the strongest of the three arguments.",
+          "As a myth that health authorities have rejected.",
+          "As relevant only to people with heart disease."
+        ],
+        "answer": "As more complex, because meat has real benefits but many people eat too much.",
+        "explanation": "The writer calls it nuanced and says meat is not poison, but many people eat more than they need."
+      },
+      {
+        "q": "Why does the writer mention ultra-processed meat substitutes?",
+        "options": [
+          "To warn that replacing meat does not automatically make a diet healthier.",
+          "To recommend them as the easiest way to give up meat.",
+          "To argue that they are worse for the planet than beef.",
+          "To show that they taste the same as real meat."
+        ],
+        "answer": "To warn that replacing meat does not automatically make a diet healthier.",
+        "explanation": "The paragraph says swapping a burger for an imitation is not automatically a step toward better health."
+      },
+      {
+        "q": "According to paragraph 9, why might a flexitarian approach achieve more than a radical one?",
+        "options": [
+          "Because a small change that many people keep up can add up to more than a big change few people keep.",
+          "Because flexitarians eat more vegetables than vegetarians.",
+          "Because radical changes are bad for farmers.",
+          "Because lecturing people is the best way to change their diets."
+        ],
+        "answer": "Because a small change that many people keep up can add up to more than a big change few people keep.",
+        "explanation": "The writer says a sustainable small change by millions may beat a radical change that people abandon."
+      },
+      {
+        "q": "What is the writer's attitude toward people who enjoy an occasional barbecue?",
+        "options": [
+          "Understanding; they do not need to feel guilty.",
+          "Critical; they are ignoring the evidence.",
+          "Amused; their habits are old-fashioned.",
+          "Worried; they are risking their health."
+        ],
+        "answer": "Understanding; they do not need to feel guilty.",
+        "explanation": "The final paragraph says you do not have to feel guilty about the occasional barbecue."
+      }
+    ],
+    "discussion": [
+      "Has your own diet changed in the last few years? What caused the change?",
+      "Do you think governments should encourage people to eat less meat, or should diet be a purely personal choice?",
+      "Why do you think conversations about food can become so emotional?"
+    ],
+    "usefulPhrases": [
+      "the case for cutting back has grown harder to ignore",
+      "Each deserves a fair hearing, and so do the objections.",
+      "The point is not that meat is poison, but that",
+      "the most persuasive position may be the least dramatic one",
+      "is not about purity. It is about proportion."
+    ]
+  },
+  {
+    "id": "r2-22",
+    "stage": 2,
+    "topic": "science-health-environment-education",
+    "title": "The case for a gap year",
+    "dek": "Taking a year off between school and college can look like a detour, but with a clear plan it often sets young people on a better road.",
+    "body": [
+      "For many eighteen-year-olds, the path after high school looks like a conveyor belt. Final exams end in the spring, college applications are already submitted, and by the fall they are sitting in a lecture hall, sometimes studying a subject they chose in a hurry. The idea of stepping off that belt for a year can sound reckless to parents and teachers. Yet a well-planned gap year can be one of the most valuable decisions a young person makes.",
+      "The strongest argument is about direction. Many students start college without a clear sense of what they want to study or why. Some switch majors several times, which can add semesters and tuition costs. Others drift through a degree they never really wanted because changing course felt too difficult. A year spent working, volunteering or traveling gives a student time to discover what genuinely interests them before committing large sums of money and several years of their life.",
+      "A gap year can also build maturity in ways a classroom rarely does. Imagine a young woman who spends eight months working in a busy restaurant and then three months volunteering on a conservation project. She learns to deal with demanding customers, manage her own money, solve problems without a parent nearby and get along with people from very different backgrounds. When she arrives at college, she may be more motivated and more organized, and less likely to waste her first semester adjusting to independence.",
+      "Employers tend to value these experiences too, provided they can be explained clearly. An applicant who can describe how she handled a crisis at work or coordinated a group of volunteers has something concrete to talk about in an interview. That counts for far more than the vague claim that a year abroad helped her \"find herself.\"",
+      "None of this happens automatically, however, and critics raise legitimate concerns. The first is cost. The glossy version of the gap year, with international travel and expensive volunteer programs, is affordable mainly for families with money to spare. For students from less wealthy backgrounds, a year off can look like a luxury they simply cannot justify. Some programs charge high fees for placements that offer little real benefit to the communities they claim to help, and they have been rightly criticized for treating poverty as a backdrop for personal growth.",
+      "The second concern is momentum. Study habits can fade after a year away from books, and some students who plan to take one year off never go back. Friends move ahead, a part-time job becomes a full-time one, and returning to the classroom starts to feel strange. For students who already struggle with motivation, an unstructured year may make things worse rather than better.",
+      "These risks are real, but they are arguments for a better gap year, not against the idea itself. The difference between a wasted year and a transformative one usually comes down to planning. A good gap year has a purpose, a rough schedule and some form of accountability. That might mean saving a specific amount of money, learning a language to a level that can be tested, completing an internship in a field the student is considering, or volunteering locally rather than flying across the world. It does not have to be expensive to be meaningful.",
+      "It also helps to secure a college place first and then defer it. Many colleges allow admitted students to postpone their start date by a year, which removes much of the fear of never going back and gives the year a clear end point.",
+      "There is a broader lesson here about how we think about time. Our culture tends to treat any pause as a setback, as if life were a race with a fixed finish line. But a year is a small fraction of a working life that may last forty years or more. Spending one of those years figuring out what you actually want to do is hardly a waste. For some people, it turns out to be the most productive year they ever spend.",
+      "A gap year is not right for everyone. For a student who already knows what they want and is eager to start, delaying may serve no purpose. But for the many who are unsure, exhausted or simply curious about the world, stepping off the conveyor belt for a while may be exactly what keeps them from spending four years heading in the wrong direction."
+    ],
+    "wordCount": 739,
+    "glossary": [
+      {
+        "phrase": "conveyor belt",
+        "meaning": "A moving belt that carries things forward; here, a process that moves people along automatically without real choice."
+      },
+      {
+        "phrase": "drift through",
+        "meaning": "Pass through something without a clear aim or real effort."
+      },
+      {
+        "phrase": "changing course",
+        "meaning": "Deciding to follow a different plan or direction."
+      },
+      {
+        "phrase": "legitimate concerns",
+        "meaning": "Worries that are reasonable and deserve to be taken seriously."
+      },
+      {
+        "phrase": "money to spare",
+        "meaning": "More money than you need for basic things."
+      },
+      {
+        "phrase": "a backdrop for",
+        "meaning": "A background or setting for something else that is the main focus."
+      },
+      {
+        "phrase": "comes down to",
+        "meaning": "Depends mainly on; has this as its most important factor."
+      },
+      {
+        "phrase": "accountability",
+        "meaning": "Being responsible for your actions and having to explain your results to someone."
+      },
+      {
+        "phrase": "a setback",
+        "meaning": "Something that delays progress or makes a situation worse.",
+        "vocabId": "v-g-191"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer mean by comparing the path after high school to a conveyor belt?",
+        "options": [
+          "Students are carried from school to college automatically, often without a real decision.",
+          "College is a place where students learn practical, mechanical skills.",
+          "Students move through college faster than they did in the past.",
+          "The path after high school is the same in every country."
+        ],
+        "answer": "Students are carried from school to college automatically, often without a real decision.",
+        "explanation": "The image suggests a process that keeps moving people forward, sometimes into a subject chosen in a hurry."
+      },
+      {
+        "q": "According to the writer, why might a gap year save money in some cases?",
+        "options": [
+          "Students who know what they want are less likely to switch majors and add extra semesters.",
+          "Gap year programs usually pay students a salary.",
+          "Colleges offer discounts to students who take a year off.",
+          "Students can complete college credits while traveling."
+        ],
+        "answer": "Students who know what they want are less likely to switch majors and add extra semesters.",
+        "explanation": "Paragraph 2 says switching majors adds semesters and costs, and a gap year helps students find direction first."
+      },
+      {
+        "q": "What does the writer criticize about some expensive volunteer programs?",
+        "options": [
+          "They help the volunteers more than the communities they say they serve.",
+          "They are too difficult for young people to complete.",
+          "They do not allow volunteers to travel abroad.",
+          "They are not recognized by employers."
+        ],
+        "answer": "They help the volunteers more than the communities they say they serve.",
+        "explanation": "The writer says such programs offer little real benefit to the communities and treat poverty as a backdrop."
+      },
+      {
+        "q": "How does the writer respond to the risks of a gap year?",
+        "options": [
+          "By arguing that careful planning can solve most of them.",
+          "By saying the risks are too small to matter.",
+          "By admitting that gap years should be avoided.",
+          "By suggesting that only wealthy students should take one."
+        ],
+        "answer": "By arguing that careful planning can solve most of them.",
+        "explanation": "The writer says the risks are arguments for a better gap year and that success comes down to planning."
+      },
+      {
+        "q": "Which statement would the writer most likely agree with?",
+        "options": [
+          "A gap year is useful for many students, but not for those who already have a clear goal.",
+          "Every student should be required to take a gap year.",
+          "A gap year is only valuable if it includes international travel.",
+          "Students who take a gap year usually fall behind permanently."
+        ],
+        "answer": "A gap year is useful for many students, but not for those who already have a clear goal.",
+        "explanation": "The last paragraph says it is not right for everyone, especially students who know what they want and are eager to start."
+      }
+    ],
+    "discussion": [
+      "If you could have taken a year off before college or your first job, what would you have done with it?",
+      "Do you think employers value experience outside formal education as much as a degree? Give examples.",
+      "Is taking a long break from work or study seen as positive or negative in your culture? Why?"
+    ],
+    "usefulPhrases": [
+      "The strongest argument is about",
+      "None of this happens automatically, however",
+      "These risks are real, but they are arguments for a better gap year, not against the idea itself.",
+      "usually comes down to planning",
+      "is hardly a waste"
+    ]
+  },
+  {
+    "id": "r2-23",
+    "stage": 2,
+    "topic": "science-health-environment-education",
+    "title": "Do plastic bag bans work?",
+    "dek": "Banning thin plastic bags clearly reduces litter, but what shoppers use instead decides how much the environment actually gains.",
+    "body": [
+      "At first glance, banning plastic bags looks like one of the easiest environmental wins available. The bags are cheap, flimsy and used for a few minutes before being thrown away. They blow into rivers, tangle in trees and end up in the stomachs of sea animals. Many cities and countries have responded by banning thin plastic bags or charging shoppers for them. The policy is visible, simple to understand and usually popular with voters. But does it actually help the environment as much as it appears to?",
+      "In one sense, the answer is clearly yes. Where bans or fees have been introduced, the number of single-use plastic bags handed out at checkouts generally drops sharply. People adapt surprisingly quickly. Within a few weeks, carrying a reusable bag becomes a habit for most shoppers, and the early scenes of people juggling groceries in their arms at the exit soon fade. Fewer bags in circulation also means fewer bags caught in drains, littering beaches or drifting out to sea. For a coastal town that depends on clean beaches for tourism, that alone may justify the policy.",
+      "The story becomes more complicated when you look at what replaces the bags. Paper bags may seem like the obvious green alternative, but producing them typically requires more energy and water than producing thin plastic bags, and they are heavier to transport. A paper bag does break down far more easily if it ends up in nature, which is a genuine advantage, but in terms of its overall footprint, it is not the clear winner many people assume.",
+      "Cotton tote bags raise an even more surprising problem. Growing cotton is resource-intensive, so a cotton bag needs to be used a very large number of times before it makes up for the impact of producing it. Many households now own a drawer full of tote bags collected from conferences, stores and events, most of which are rarely used. A well-intentioned alternative can quietly turn into a new kind of waste.",
+      "There is also the question of what people did with their old plastic bags. Many shoppers reused them at home as trash can liners or for cleaning up after their dogs. When the free bags disappear, some of those households simply start buying plastic bags for the same purposes, and those bags are often thicker. Some researchers have pointed out that this effect can cancel out part of the reduction in plastic use, although it is unlikely to cancel out all of it.",
+      "None of this means bag bans are pointless. It means that their value depends on how they are designed and what people do next. A ban on thin plastic bags that simply pushes shoppers toward thicker plastic \"reusable\" bags, which are then used once and thrown away, achieves little. A policy that charges a small fee for every bag, paper or plastic, tends to encourage genuine reuse rather than a switch from one disposable option to another.",
+      "Critics also argue that bag bans attract attention out of proportion to their impact. Shopping bags make up a fairly small share of the plastic waste that ends up in the environment, compared with packaging, bottles and fishing gear. A government that bans bags and then declares victory may be avoiding harder and more expensive decisions about how products are packaged and how waste is collected and recycled.",
+      "There is, however, a more generous way to view these policies. Bag bans are small, but they are symbolic in a useful sense. They remind people every time they shop that their habits have consequences. A shopper who gets used to carrying a reusable bag may start to notice how much packaging is inside the bag as well. Small changes can open the door to bigger ones.",
+      "So do plastic bag bans work? They work at the narrow task of reducing the number of plastic bags that end up as litter, and that is worth something. They are much less effective as a tool for cutting overall environmental impact, especially if people simply replace one throwaway habit with another. The lesson for policymakers, and for anyone trying to change behavior, is that the easiest measure to announce is not always the one that does the most good. The real test of a policy is not how it looks on the day it is introduced, but what people are doing a year later."
+    ],
+    "wordCount": 733,
+    "glossary": [
+      {
+        "phrase": "at first glance",
+        "meaning": "When you first look at something, before you examine it carefully."
+      },
+      {
+        "phrase": "single-use",
+        "meaning": "Made to be used once and then thrown away.",
+        "vocabId": "v-g-267"
+      },
+      {
+        "phrase": "resource-intensive",
+        "meaning": "Needing a lot of materials, energy or water to produce."
+      },
+      {
+        "phrase": "makes up for",
+        "meaning": "Balances or repairs the effect of something bad."
+      },
+      {
+        "phrase": "well-intentioned",
+        "meaning": "Done with good aims, even if the result is not good."
+      },
+      {
+        "phrase": "cancel out",
+        "meaning": "Have an opposite effect that removes the effect of something else."
+      },
+      {
+        "phrase": "out of proportion to",
+        "meaning": "Much bigger or more serious than is reasonable compared with something else."
+      },
+      {
+        "phrase": "declares victory",
+        "meaning": "Says publicly that a problem has been solved, often too early."
+      },
+      {
+        "phrase": "open the door to",
+        "meaning": "Make something else possible."
+      },
+      {
+        "phrase": "throwaway",
+        "meaning": "Meant to be used briefly and then thrown away; also describing a habit of wasting things.",
+        "vocabId": "v-g-429"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer accept as a clear success of plastic bag bans?",
+        "options": [
+          "They sharply reduce the number of thin plastic bags given out and ending up as litter.",
+          "They greatly reduce the total amount of plastic waste in the environment.",
+          "They make paper bags the best choice for the environment.",
+          "They encourage stores to stop using plastic packaging."
+        ],
+        "answer": "They sharply reduce the number of thin plastic bags given out and ending up as litter.",
+        "explanation": "The writer says the number of bags drops sharply and fewer bags become litter, but doubts wider effects."
+      },
+      {
+        "q": "Why does the writer say paper bags are \"not the clear winner many people assume\"?",
+        "options": [
+          "Producing and transporting them uses more resources, even though they break down more easily.",
+          "They cannot be recycled or reused.",
+          "They are more harmful to sea animals than plastic bags.",
+          "Shoppers refuse to use them."
+        ],
+        "answer": "Producing and transporting them uses more resources, even though they break down more easily.",
+        "explanation": "Paragraph 3 compares the higher energy, water and transport costs with their one real advantage."
+      },
+      {
+        "q": "What problem does paragraph 5 describe?",
+        "options": [
+          "People who reused free bags at home may start buying new plastic bags instead.",
+          "Dog owners refuse to follow bag bans.",
+          "Stores secretly continue to give out plastic bags.",
+          "Trash cans become harder to clean without plastic liners."
+        ],
+        "answer": "People who reused free bags at home may start buying new plastic bags instead.",
+        "explanation": "The writer explains that bought bags, often thicker, can cancel out part of the reduction."
+      },
+      {
+        "q": "According to the article, what kind of policy is more likely to encourage real reuse?",
+        "options": [
+          "A small fee on every bag, whether paper or plastic.",
+          "A ban on thin plastic bags only.",
+          "Free cotton tote bags for every shopper.",
+          "Replacing plastic bags with thicker plastic bags."
+        ],
+        "answer": "A small fee on every bag, whether paper or plastic.",
+        "explanation": "Paragraph 6 says charging for every bag encourages reuse instead of switching to another disposable option."
+      },
+      {
+        "q": "What does the writer suggest about a government that bans bags and then \"declares victory\"?",
+        "options": [
+          "It may use a visible, easy measure to avoid harder decisions about bigger sources of waste.",
+          "It has solved the problem of plastic pollution.",
+          "It should be praised for acting quickly.",
+          "It is planning to ban all plastic packaging next."
+        ],
+        "answer": "It may use a visible, easy measure to avoid harder decisions about bigger sources of waste.",
+        "explanation": "The writer says bags are a small share of waste and a ban can be a way to avoid tougher choices."
+      }
+    ],
+    "discussion": [
+      "Has a rule about plastic bags or packaging changed your own habits? How?",
+      "Can you think of a policy at work or in your city that looks good but does little real good? Describe it.",
+      "Should governments focus on small symbolic changes or on large, expensive reforms? Explain your view."
+    ],
+    "usefulPhrases": [
+      "In one sense, the answer is clearly yes.",
+      "The story becomes more complicated when you look at",
+      "out of proportion to their impact",
+      "It means that their value depends on how they are designed",
+      "The real test of a policy is not how it looks on the day it is introduced, but"
+    ]
+  },
+  {
+    "id": "r2-24",
+    "stage": 2,
+    "topic": "science-health-environment-education",
+    "title": "Sports and mental health",
+    "dek": "Regular exercise and team sports can do a great deal for the mind, but only when they remain a release rather than another source of pressure.",
+    "body": [
+      "Ask people why they go running, swim laps or play pickup basketball on a Thursday night, and many will not mention their heart or their waistline. They will say it clears their head. They come home calmer, sleep better and feel more able to cope with whatever the next day brings. That everyday experience matches a growing body of research suggesting that physical activity is good for the mind as well as the body.",
+      "The reasons are reasonably well understood in general terms. Exercise affects chemicals in the brain that are linked to mood and stress, and it can release physical tension. It often improves sleep, and poor sleep is closely tied to anxiety and low mood. Health organizations in many countries now recommend regular physical activity as part of looking after mental health, and doctors sometimes suggest it alongside other treatment for mild depression. It is not a miracle cure, but it is one of the few interventions that are cheap, widely available and more likely to have useful side effects than harmful ones.",
+      "Sport, as opposed to exercise alone, adds something extra: other people. A weekly game with the same group provides structure, a sense of belonging and a reason to leave the house even on days when motivation is low. For adults who work from home, often spending whole days talking to clients through a screen, that kind of face-to-face contact can be surprisingly important. Loneliness is a serious threat to well-being, and a team or club offers an easy, low-pressure way to build friendships without the awkwardness of having to arrange them.",
+      "Sport can also offer a healthy kind of challenge. Learning a new skill, beating a personal best or finally mastering a difficult move gives people a sense of progress that is sometimes missing from their working lives. Losing, too, has its value. A match lost on Saturday is a manageable disappointment, and learning to shrug it off and show up again next week builds a kind of resilience that carries over into other areas of life.",
+      "Yet it would be naive to present sport as purely therapeutic. The same competitive spirit that motivates some people can crush others. In youth sports especially, pressure from coaches and parents can turn a game into a source of anxiety. Children who feel they are valued only when they win may drop out entirely, or carry that fear into adulthood.",
+      "At the elite level, the risks are even clearer. In recent years a number of well-known professional athletes have spoken openly about depression, anxiety and burnout, and their stories have helped challenge the idea that physical strength equals mental strength. Professional athletes come under intense public scrutiny, travel constantly, live with the threat of injury and know that a career may end suddenly. When a person's entire identity is built around performance, a serious injury or retirement can leave a painful emptiness.",
+      "Even amateurs are not immune. Some people slip into exercising compulsively, training through injuries or feeling guilty and irritable whenever they miss a session. Fitness apps, with their streaks and leaderboards, can make this worse by turning every workout into a number to beat. When exercise stops being a release and becomes another obligation, its benefits for the mind can start to disappear.",
+      "The key, then, seems to be the spirit in which sport is played. Activity that is enjoyable, sociable and flexible tends to support well-being. Activity driven by fear, guilt or an obsession with results can undermine it. This is less about which sport you choose than about how you relate to it. A gentle walk with a friend may do more for your state of mind than a punishing workout you dread.",
+      "For anyone with a demanding desk job, this suggests a practical approach. Rather than waiting for the motivation to train like an athlete, it may be better to find something you genuinely look forward to and protect the time for it, the way you would protect an important client meeting. Consistency matters more than intensity. And if low mood persists despite regular exercise, that is a sign to seek professional help, not a personal failure.",
+      "Sport will never replace proper mental health care. But as part of a balanced life, it offers something rare: a way to feel better that also makes you stronger, more connected and, quite often, a little happier."
+    ],
+    "wordCount": 731,
+    "glossary": [
+      {
+        "phrase": "clears their head",
+        "meaning": "Helps them stop worrying and think more calmly and clearly."
+      },
+      {
+        "phrase": "a growing body of research",
+        "meaning": "An increasing number of studies on a topic.",
+        "vocabId": "v-a-150"
+      },
+      {
+        "phrase": "a miracle cure",
+        "meaning": "A treatment that solves a problem completely and easily; usually used to say something is not one."
+      },
+      {
+        "phrase": "a sense of belonging",
+        "meaning": "The feeling of being accepted as part of a group."
+      },
+      {
+        "phrase": "shrug it off",
+        "meaning": "Treat a problem or disappointment as unimportant and move on."
+      },
+      {
+        "phrase": "carries over",
+        "meaning": "Continues to have an effect in a different situation."
+      },
+      {
+        "phrase": "come under intense public scrutiny",
+        "meaning": "Are watched and criticized very closely by the public and the media.",
+        "vocabId": "v-g-260"
+      },
+      {
+        "phrase": "not immune",
+        "meaning": "Not protected from a problem; still affected by it."
+      },
+      {
+        "phrase": "slip into",
+        "meaning": "Gradually start a habit or behavior without really noticing."
+      },
+      {
+        "phrase": "look forward to",
+        "meaning": "To feel happy about something that is going to happen.",
+        "vocabId": "v-g-026"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What extra benefit does sport offer compared with exercising alone, according to the writer?",
+        "options": [
+          "Social contact, structure and a feeling of being part of a group.",
+          "A faster improvement in physical fitness.",
+          "Protection from all kinds of injury.",
+          "A way to earn money from a hobby."
+        ],
+        "answer": "Social contact, structure and a feeling of being part of a group.",
+        "explanation": "Paragraph 3 says sport adds other people, structure and a sense of belonging."
+      },
+      {
+        "q": "Why does the writer say losing a match \"has its value\"?",
+        "options": [
+          "Dealing with small defeats builds resilience that helps in other parts of life.",
+          "Losing makes players more competitive and aggressive.",
+          "Teams that lose often are more popular.",
+          "Losing teaches people to avoid difficult challenges."
+        ],
+        "answer": "Dealing with small defeats builds resilience that helps in other parts of life.",
+        "explanation": "The writer says learning to shrug off a loss builds resilience that carries over into other areas."
+      },
+      {
+        "q": "Why does the writer mention professional athletes who have spoken openly about depression and anxiety?",
+        "options": [
+          "To show that being physically strong does not protect a person from mental health problems.",
+          "To argue that young people should not be allowed to play professional sports.",
+          "To prove that intense exercise is a direct cause of depression.",
+          "To suggest that athletes complain more than people in other careers."
+        ],
+        "answer": "To show that being physically strong does not protect a person from mental health problems.",
+        "explanation": "The writer says their stories challenge the idea that physical strength equals mental strength."
+      },
+      {
+        "q": "According to the article, when can exercise stop helping mental health?",
+        "options": [
+          "When it becomes a compulsive obligation driven by guilt or numbers.",
+          "When people exercise with friends instead of alone.",
+          "When the activity is too gentle, such as walking.",
+          "When people exercise fewer than five times a week."
+        ],
+        "answer": "When it becomes a compulsive obligation driven by guilt or numbers.",
+        "explanation": "Paragraph 7 says benefits can disappear when exercise becomes another obligation instead of a release."
+      },
+      {
+        "q": "What practical advice does the writer give to people with demanding desk jobs?",
+        "options": [
+          "Choose an activity you enjoy and protect regular time for it.",
+          "Train as hard as a professional athlete to see real results.",
+          "Use exercise instead of seeking professional help.",
+          "Exercise only when you feel motivated."
+        ],
+        "answer": "Choose an activity you enjoy and protect regular time for it.",
+        "explanation": "The writer says to find something you look forward to, protect the time and value consistency over intensity."
+      }
+    ],
+    "discussion": [
+      "What kind of physical activity helps you most when you are stressed, and why?",
+      "Do you think competitive sports are good for children, or do they create too much pressure?",
+      "How could a company encourage its employees to stay active without making it feel like another obligation?"
+    ],
+    "usefulPhrases": [
+      "It is not a miracle cure, but",
+      "as opposed to exercise alone",
+      "it would be naive to present sport as purely therapeutic",
+      "This is less about which sport you choose than about how you relate to it.",
+      "Consistency matters more than intensity."
+    ]
+  }
+]

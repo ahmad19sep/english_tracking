@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "sp-bad-news-01",
+    "function": "bad-news",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I'm afraid ___.",
+    "use": "Use it to soften bad news just before you give it.",
+    "examples": [
+      "I'm afraid the designer is out sick today, so the mockups will be a day late.",
+      "I'm afraid we can't offer a refund once the project has started.",
+      "I'm afraid the venue is fully booked for that weekend."
+    ],
+    "note": "Here 'I'm afraid' means 'I'm sorry to say', not that you feel fear. Don't say 'I afraid' or 'I'm afraid of' when you give bad news.",
+    "drill": {
+      "unscramble": "I'm afraid the server will be down until Monday morning.",
+      "gap": {
+        "prompt": "____ we won't be able to make the Friday deadline.",
+        "answer": "I'm afraid",
+        "accept": [
+          "I am afraid",
+          "I'm afraid that",
+          "I am afraid that"
+        ]
+      },
+      "transform": {
+        "instruction": "Soften the bad news using the pattern.",
+        "prompt": "We can't make the Friday deadline.",
+        "answer": "I'm afraid we can't make the Friday deadline.",
+        "accept": [
+          "I am afraid we can't make the Friday deadline",
+          "I'm afraid we cannot make the Friday deadline",
+          "I am afraid we cannot make the Friday deadline",
+          "I'm afraid that we can't make the Friday deadline",
+          "I'm afraid we won't be able to make the Friday deadline"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-02",
+    "function": "bad-news",
+    "stage": 1,
+    "register": "business",
+    "pattern": "Unfortunately, ___ won't be able to ___.",
+    "use": "Use it to say clearly and politely that something cannot happen.",
+    "examples": [
+      "Unfortunately, we won't be able to deliver the full website by the end of the month.",
+      "Unfortunately, I won't be able to attend the workshop on Thursday.",
+      "Unfortunately, the city won't be able to repair the bridge before winter."
+    ],
+    "note": "A common mistake is 'can't able to'. Say 'won't be able to' or 'can't', never both together.",
+    "drill": {
+      "unscramble": "Unfortunately, we won't be able to add that feature this month.",
+      "gap": {
+        "prompt": "Unfortunately, we ____ finish the translation before your launch date.",
+        "answer": "won't be able to",
+        "accept": [
+          "will not be able to",
+          "will be unable to"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it more polite and professional using the pattern.",
+        "prompt": "We can't fix the bug today.",
+        "answer": "Unfortunately, we won't be able to fix the bug today.",
+        "accept": [
+          "Unfortunately we won't be able to fix the bug today",
+          "Unfortunately, we will not be able to fix the bug today",
+          "Unfortunately we will not be able to fix the bug today"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-03",
+    "function": "bad-news",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I'm sorry to have to tell you that ___.",
+    "use": "Use it to give personal or serious bad news in a kind way.",
+    "examples": [
+      "I'm sorry to have to tell you that your application was not successful this time.",
+      "I'm sorry to have to tell you that the client has canceled the project.",
+      "I'm sorry to have to tell you that the course is now full."
+    ],
+    "note": "Say 'tell you that', not 'say you that'. 'Have to' shows that you don't enjoy giving the news.",
+    "drill": {
+      "unscramble": "I'm sorry to have to tell you that the order was lost.",
+      "gap": {
+        "prompt": "I'm ____ tell you that the payment did not go through.",
+        "answer": "sorry to have to",
+        "accept": [
+          "sorry to",
+          "afraid I have to",
+          "afraid I must"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more gently using the pattern.",
+        "prompt": "Your payment didn't go through.",
+        "answer": "I'm sorry to have to tell you that your payment didn't go through.",
+        "accept": [
+          "I am sorry to have to tell you that your payment didn't go through",
+          "I'm sorry to have to tell you that your payment did not go through",
+          "I am sorry to have to tell you that your payment did not go through",
+          "I'm sorry to have to tell you your payment didn't go through"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-04",
+    "function": "bad-news",
+    "stage": 1,
+    "register": "business",
+    "pattern": "Due to ___, we have had to ___.",
+    "use": "Use it to give the reason for a change before you state the change.",
+    "examples": [
+      "Due to a problem with our hosting provider, we have had to move the launch to next week.",
+      "Due to low numbers, we have had to cancel Saturday's class.",
+      "Due to rising costs, the cafe has had to raise its prices."
+    ],
+    "note": "'Due to' is followed by a noun, not a full clause. Say 'due to the delay', not 'due to the supplier was late'. Use 'because' before a clause.",
+    "drill": {
+      "unscramble": "Due to heavy demand, we have had to pause new orders.",
+      "gap": {
+        "prompt": "____ a staff shortage, we have had to close the office early today.",
+        "answer": "Due to",
+        "accept": [
+          "Because of",
+          "Owing to",
+          "As a result of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a professional way using the pattern.",
+        "prompt": "The weather was bad, so we had to cancel the photo shoot.",
+        "answer": "Due to bad weather, we have had to cancel the photo shoot.",
+        "accept": [
+          "Due to the bad weather, we have had to cancel the photo shoot",
+          "Due to bad weather we have had to cancel the photo shoot",
+          "Due to the bad weather we have had to cancel the photo shoot",
+          "Due to bad weather, we've had to cancel the photo shoot",
+          "Due to the bad weather, we've had to cancel the photo shoot",
+          "Due to bad weather, we had to cancel the photo shoot",
+          "Due to the bad weather, we had to cancel the photo shoot"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-05",
+    "function": "bad-news",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I wanted to let you know as early as possible that ___.",
+    "use": "Use it to share bad news early and show that you are being open with the other person.",
+    "examples": [
+      "I wanted to let you know as early as possible that the app review is taking longer than expected.",
+      "I wanted to let you know as early as possible that I won't be able to teach next week's seminar.",
+      "I wanted to let you know as early as possible that the budget for the event has been cut."
+    ],
+    "note": "The past tense 'wanted' sounds softer than 'want'. Don't change it to 'I was wanting', which sounds unnatural in an email.",
+    "drill": {
+      "unscramble": "I wanted to let you know as early as possible that we're behind.",
+      "gap": {
+        "prompt": "I wanted to let you know ____ that the supplier has changed its prices.",
+        "answer": "as early as possible",
+        "accept": [
+          "as soon as possible"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it to sound open and professional using the pattern.",
+        "prompt": "FYI, the launch is going to slip.",
+        "answer": "I wanted to let you know as early as possible that the launch is going to slip.",
+        "accept": [
+          "I wanted to let you know as early as possible that the launch is going to be delayed",
+          "I wanted to let you know as early as possible the launch is going to slip",
+          "I wanted to let you know as soon as possible that the launch is going to slip",
+          "I wanted to let you know as early as possible that the launch will slip",
+          "I wanted to let you know as early as possible that the launch is going to be late"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-06",
+    "function": "bad-news",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "We've run into ___, which means ___.",
+    "use": "Use it to explain a problem and its effect in one clear sentence.",
+    "examples": [
+      "We've run into an issue with the payment gateway, which means checkout won't be ready on Monday.",
+      "We've run into some unexpected costs, which means we'll need to review the budget.",
+      "The research team has run into problems with the data, which means the report will be late."
+    ],
+    "note": "'Run into' here means 'meet a problem you did not expect'. The past participle is 'run', so say 'we've run into', not 'we've ran into'.",
+    "drill": {
+      "unscramble": "We've run into a server problem, which means the demo will be late.",
+      "gap": {
+        "prompt": "We've ____ a licensing issue, which means we can't use that font.",
+        "answer": "run into",
+        "accept": [
+          "hit",
+          "come up against",
+          "encountered",
+          "run up against"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two sentences using the pattern.",
+        "prompt": "There's a problem with the API. The integration will be late.",
+        "answer": "We've run into a problem with the API, which means the integration will be late.",
+        "accept": [
+          "We have run into a problem with the API, which means the integration will be late",
+          "We've run into a problem with the API which means the integration will be late",
+          "We have run into a problem with the API which means the integration will be late",
+          "We've run into an issue with the API, which means the integration will be late"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-07",
+    "function": "bad-news",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "We regret to inform you that ___.",
+    "use": "Use it in formal letters and official emails to give a negative decision.",
+    "examples": [
+      "We regret to inform you that your proposal was not selected for funding.",
+      "We regret to inform you that the conference has been postponed.",
+      "We regret to inform you that the position has now been filled."
+    ],
+    "note": "'Regret to inform' means you are sorry to give the news now; 'regret informing' means you are sorry you told someone. With a regular client, this frame can sound cold, so prefer 'I'm sorry to let you know'.",
+    "drill": {
+      "unscramble": "We regret to inform you that the event has been canceled.",
+      "gap": {
+        "prompt": "We ____ you that your account will be closed on March 1.",
+        "answer": "regret to inform",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Make it formal using the pattern.",
+        "prompt": "Sorry, but your application was rejected.",
+        "answer": "We regret to inform you that your application has been rejected.",
+        "accept": [
+          "We regret to inform you that your application was rejected",
+          "We regret to inform you that your application has not been successful",
+          "We regret to inform you that your application was not successful",
+          "We regret to inform you your application was rejected",
+          "We regret to inform you your application has been rejected"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-08",
+    "function": "bad-news",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "The good news is that ___; the not-so-good news is that ___.",
+    "use": "Use it to give mixed news honestly, starting with the positive part.",
+    "examples": [
+      "The good news is that the design is approved; the not-so-good news is that development will take an extra week.",
+      "The good news is that enrollment is up; the not-so-good news is that we don't have enough teachers.",
+      "The good news is that the new park is open; the not-so-good news is that parking nearby is very limited."
+    ],
+    "note": "In speech you can use two sentences instead of a semicolon. If the bad news is serious, don't use this frame, because the 'good news' can look like you are hiding the problem.",
+    "drill": {
+      "unscramble": "The not-so-good news is that the costs have gone up.",
+      "gap": {
+        "prompt": "The good news is that the site is live; the ____ is that search is still broken.",
+        "answer": "not-so-good news",
+        "accept": [
+          "not so good news",
+          "bad news",
+          "less good news",
+          "less-good news"
+        ]
+      },
+      "transform": {
+        "instruction": "Combine the two pieces of news using the pattern.",
+        "prompt": "The client liked the logo. But they want a lower price.",
+        "answer": "The good news is that the client liked the logo; the not-so-good news is that they want a lower price.",
+        "accept": [
+          "The good news is that the client liked the logo. The not-so-good news is that they want a lower price",
+          "The good news is that the client liked the logo, but the not-so-good news is that they want a lower price",
+          "The good news is that the client liked the logo; the not so good news is that they want a lower price",
+          "The good news is that the client liked the logo; the bad news is that they want a lower price",
+          "The good news is the client liked the logo; the not-so-good news is they want a lower price"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-09",
+    "function": "bad-news",
+    "stage": 3,
+    "register": "business",
+    "pattern": "Having looked at ___ closely, we don't think we can ___ without ___.",
+    "use": "Use it to refuse or limit a request after showing that you considered it carefully.",
+    "examples": [
+      "Having looked at the timeline closely, we don't think we can add the booking system without putting the launch at risk.",
+      "Having looked at the figures closely, we don't think we can lower the fee without cutting the scope.",
+      "Having looked at the proposal closely, the committee doesn't think it can approve the study without more data."
+    ],
+    "note": "The subject of the main clause must be the people who did the looking. Say 'Having looked at it, we don't think...', not 'Having looked at it, the answer is no'.",
+    "drill": {
+      "unscramble": "Having looked at the brief, we don't think we can meet that date.",
+      "gap": {
+        "prompt": "____ the budget closely, we don't think we can add a third designer.",
+        "answer": "Having looked at",
+        "accept": [
+          "Having reviewed",
+          "Having gone through",
+          "Having checked",
+          "After looking at",
+          "Having examined"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern so the refusal sounds carefully considered.",
+        "prompt": "We looked at the schedule closely. We can't add the blog without delaying the launch.",
+        "answer": "Having looked at the schedule closely, we don't think we can add the blog without delaying the launch.",
+        "accept": [
+          "Having looked at the schedule closely we don't think we can add the blog without delaying the launch",
+          "Having looked closely at the schedule, we don't think we can add the blog without delaying the launch",
+          "Having looked at the schedule closely, we do not think we can add the blog without delaying the launch",
+          "Having looked closely at the schedule, we do not think we can add the blog without delaying the launch",
+          "Having looked closely at the schedule we don't think we can add the blog without delaying the launch"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-10",
+    "function": "bad-news",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "I know this isn't the news you were hoping for, but ___.",
+    "use": "Use it to recognize the other person's disappointment and then move to what you can still offer.",
+    "examples": [
+      "I know this isn't the news you were hoping for, but we can still launch a smaller version on time.",
+      "I know this isn't the news you were hoping for, but you can resubmit the paper next term.",
+      "I realize this isn't the news residents were hoping for, but the council will review the decision in the spring."
+    ],
+    "note": "Always follow it with something useful, such as an option or a next step. Without that, the sympathy can sound empty.",
+    "drill": {
+      "unscramble": "I know this isn't the news you were hoping for.",
+      "gap": {
+        "prompt": "I know this isn't the news you were ____, but we have a backup plan.",
+        "answer": "hoping for",
+        "accept": [
+          "expecting",
+          "hoping to hear",
+          "waiting for"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it to show empathy using the pattern.",
+        "prompt": "Bad news, sorry. We can offer a partial refund though.",
+        "answer": "I know this isn't the news you were hoping for, but we can offer a partial refund.",
+        "accept": [
+          "I know this is not the news you were hoping for, but we can offer a partial refund",
+          "I know this isn't the news you were hoping for but we can offer a partial refund",
+          "I know this isn't the news you were hoping for, but we can offer you a partial refund",
+          "I know this is not the news you were hoping for, but we can offer you a partial refund",
+          "This isn't the news you were hoping for, but we can offer a partial refund"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-11",
+    "function": "bad-news",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "In light of ___, we have made the difficult decision to ___.",
+    "use": "Use it in formal announcements to explain a hard decision and the reason behind it.",
+    "examples": [
+      "In light of recent delays, we have made the difficult decision to pause new client projects until March.",
+      "In light of feedback from parents, the school has made the difficult decision to cancel the trip.",
+      "In light of the current market conditions, we have made the difficult decision to close our second office."
+    ],
+    "note": "American English says 'make a decision'; 'take a decision' is mainly British. 'In light of' is followed by a noun, not a full clause.",
+    "drill": {
+      "unscramble": "In light of rising rents, the bakery has made the difficult decision to close.",
+      "gap": {
+        "prompt": "____ the survey results, we have made the difficult decision to end the pilot.",
+        "answer": "In light of",
+        "accept": [
+          "In view of",
+          "Given",
+          "Because of",
+          "Due to"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it formal using the pattern.",
+        "prompt": "Costs went up, so we decided to stop the free plan.",
+        "answer": "In light of rising costs, we have made the difficult decision to stop the free plan.",
+        "accept": [
+          "In light of rising costs we have made the difficult decision to stop the free plan",
+          "In light of the rising costs, we have made the difficult decision to stop the free plan",
+          "In light of higher costs, we have made the difficult decision to stop the free plan",
+          "In light of increased costs, we have made the difficult decision to stop the free plan",
+          "In light of rising costs, we've made the difficult decision to stop the free plan",
+          "In light of rising costs, we have made the difficult decision to end the free plan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-12",
+    "function": "bad-news",
+    "stage": 4,
+    "register": "business",
+    "pattern": "We're not in a position to ___; what we can do, however, is ___.",
+    "use": "Use it to refuse firmly but politely and move the focus straight to what you can offer.",
+    "examples": [
+      "We're not in a position to cut the price further; what we can do, however, is spread the payments over three months.",
+      "The library isn't in a position to extend its opening hours; what it can do, however, is offer online access around the clock.",
+      "I'm not in a position to promise a promotion; what I can do, however, is put your name forward for the leadership program."
+    ],
+    "note": "'Not in a position to' is a polite, firm way to say 'can't'. After 'what we can do is', both 'is offer' and 'is to offer' are correct; the first is more common in speech.",
+    "drill": {
+      "unscramble": "What we can do, however, is extend the deadline by a week.",
+      "gap": {
+        "prompt": "We're not ____ to offer a discount; what we can do, however, is add a free month of support.",
+        "answer": "in a position",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it more diplomatically using the pattern.",
+        "prompt": "We can't lower the price, but we can split the payments.",
+        "answer": "We're not in a position to lower the price; what we can do, however, is split the payments.",
+        "accept": [
+          "We are not in a position to lower the price; what we can do, however, is split the payments",
+          "We're not in a position to lower the price. What we can do, however, is split the payments",
+          "We are not in a position to lower the price. What we can do, however, is split the payments",
+          "We're not in a position to lower the price, what we can do, however, is split the payments",
+          "We're not in a position to lower the price; what we can do, however, is to split the payments",
+          "We aren't in a position to lower the price; what we can do, however, is split the payments"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-bad-news-13",
+    "function": "bad-news",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "I'd rather be upfront with you now than have to ___ later.",
+    "use": "Use it to explain that you are sharing bad news early to avoid a bigger problem later.",
+    "examples": [
+      "I'd rather be upfront with you now than have to apologize for a missed deadline later.",
+      "I'd rather be upfront with my team now than have to explain surprise budget cuts later.",
+      "I'd rather be upfront with you now than have to ask for more money later."
+    ],
+    "note": "'Upfront' means honest and direct. After 'I'd rather ... than', use the base verb ('than have to'), not 'than having to' or 'than to have to'.",
+    "drill": {
+      "unscramble": "I'd rather be upfront with you than have to apologize later.",
+      "gap": {
+        "prompt": "I'd rather be ____ with you now than have to ask for an extension later.",
+        "answer": "upfront",
+        "accept": [
+          "up front",
+          "honest",
+          "open",
+          "frank",
+          "straight"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "I'm telling you now so I don't have to say sorry later.",
+        "answer": "I'd rather be upfront with you now than have to say sorry later.",
+        "accept": [
+          "I would rather be upfront with you now than have to say sorry later",
+          "I'd rather be upfront with you now than have to apologize later",
+          "I would rather be upfront with you now than have to apologize later",
+          "I'd rather be up front with you now than have to say sorry later",
+          "I'd rather be upfront with you now than say sorry later"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-01",
+    "function": "meetings-and-calls",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Could we start by ___?",
+    "use": "Use it to suggest the first topic of a meeting or call in a polite way.",
+    "examples": [
+      "Could we start by going over last week's action items?",
+      "Could we start by hearing from the design team?",
+      "Could we start by agreeing on the main goal of the project?"
+    ],
+    "note": "After 'start by', use the -ing form: 'start by reviewing', not 'start by review' or 'start by to review'.",
+    "drill": {
+      "unscramble": "Could we start by looking at the latest numbers?",
+      "gap": {
+        "prompt": "Could we ____ going through the client's feedback?",
+        "answer": "start by",
+        "accept": [
+          "begin by"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it a polite suggestion using the pattern.",
+        "prompt": "First, let's look at the budget.",
+        "answer": "Could we start by looking at the budget?",
+        "accept": [
+          "Could we begin by looking at the budget",
+          "Can we start by looking at the budget",
+          "Could we start by going over the budget",
+          "Could we start by reviewing the budget"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-02",
+    "function": "meetings-and-calls",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Sorry, you cut out there. Could you repeat ___?",
+    "use": "Use it on a call or video meeting when the sound breaks and you miss something.",
+    "examples": [
+      "Sorry, you cut out there. Could you repeat the last part about the budget?",
+      "Sorry, you cut out there. Could you repeat the date of the exam?",
+      "Sorry, you cut out there. Could you repeat what you said about the new policy?"
+    ],
+    "note": "'Cut out' means the sound stopped for a moment. You can also say 'You're breaking up.' Avoid 'Your voice is cutting', which is not natural.",
+    "drill": {
+      "unscramble": "Sorry, you cut out there. Could you repeat the last part?",
+      "gap": {
+        "prompt": "Sorry, you ____ there. Could you say the price again?",
+        "answer": "cut out",
+        "accept": [
+          "broke up",
+          "were breaking up",
+          "froze",
+          "dropped out"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it politely for a video call using the pattern.",
+        "prompt": "What? I didn't hear the end.",
+        "answer": "Sorry, you cut out there. Could you repeat the end?",
+        "accept": [
+          "Sorry, you cut out there. Could you repeat the last part",
+          "Sorry, you cut out there, could you repeat the end",
+          "Sorry, you cut out there. Could you please repeat the end",
+          "Sorry, you cut out there. Could you repeat the end, please",
+          "Sorry, you cut out there. Could you repeat the end of that"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-03",
+    "function": "meetings-and-calls",
+    "stage": 1,
+    "register": "business",
+    "pattern": "Just to recap, we've agreed that ___.",
+    "use": "Use it near the end of a meeting to sum up the decisions so everyone remembers them.",
+    "examples": [
+      "Just to recap, we've agreed that Maria will send the new mockups by Thursday.",
+      "Just to recap, we've agreed that the essay deadline moves to Friday.",
+      "Just to recap, we've agreed that the trial will run for three months."
+    ],
+    "note": "'Recap' works as a verb and a noun ('a quick recap'). Avoid 'to recapitulate' in normal meetings; it sounds stiff.",
+    "drill": {
+      "unscramble": "Just to recap, we've agreed to launch on the first of June.",
+      "gap": {
+        "prompt": "Just to ____, we've agreed that the client will pay half upfront.",
+        "answer": "recap",
+        "accept": [
+          "sum up",
+          "summarize",
+          "confirm"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a meeting summary using the pattern.",
+        "prompt": "OK, so Sam does the slides, right?",
+        "answer": "Just to recap, we've agreed that Sam will do the slides.",
+        "accept": [
+          "Just to recap, we have agreed that Sam will do the slides",
+          "Just to recap, we've agreed that Sam will prepare the slides",
+          "Just to recap we've agreed that Sam will do the slides",
+          "Just to recap, we've agreed Sam will do the slides",
+          "Just to recap, we've agreed that Sam is doing the slides"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-04",
+    "function": "meetings-and-calls",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "I'll hand it over to ___, who will ___.",
+    "use": "Use it to pass the speaking turn to a colleague in a meeting or presentation.",
+    "examples": [
+      "I'll hand it over to Priya, who will walk you through the design.",
+      "I'll now hand it over to our team lead, who will explain the new process.",
+      "I'll hand it over to Dr. Lee, who will take your questions."
+    ],
+    "note": "In American English, people usually say 'hand it over to' or 'turn it over to' a person. Put a comma before 'who' because you have already named the person.",
+    "drill": {
+      "unscramble": "I'll hand it over to Tom, who will show you the demo.",
+      "gap": {
+        "prompt": "I'll ____ to Leila, who will cover the budget.",
+        "answer": "hand it over",
+        "accept": [
+          "turn it over",
+          "pass it over",
+          "hand over"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a smooth handover using the pattern.",
+        "prompt": "Now Ana. She'll talk about pricing.",
+        "answer": "I'll hand it over to Ana, who will talk about pricing.",
+        "accept": [
+          "I'll now hand it over to Ana, who will talk about pricing",
+          "I will hand it over to Ana, who will talk about pricing",
+          "I'll hand it over to Ana who will talk about pricing",
+          "I'll turn it over to Ana, who will talk about pricing",
+          "I'll hand it over to Ana, who'll talk about pricing",
+          "I'll hand over to Ana, who will talk about pricing"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-05",
+    "function": "meetings-and-calls",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Before we wrap up, ___.",
+    "use": "Use it to raise a last point or question near the end of a meeting.",
+    "examples": [
+      "Before we wrap up, does anyone have any questions about the handover?",
+      "Before we wrap up, I'd like to thank everyone for the extra hours this week.",
+      "Before we wrap up, let's confirm who is writing the summary."
+    ],
+    "note": "'Wrap up' is common and friendly. In a very formal meeting, 'Before we close' sounds more suitable.",
+    "drill": {
+      "unscramble": "Before we wrap up, let's agree on the next steps.",
+      "gap": {
+        "prompt": "Before we ____, let's quickly check the action items.",
+        "answer": "wrap up",
+        "accept": [
+          "wrap things up",
+          "finish",
+          "finish up",
+          "close",
+          "end"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a natural meeting phrase using the pattern.",
+        "prompt": "Last thing: any questions?",
+        "answer": "Before we wrap up, are there any questions?",
+        "accept": [
+          "Before we wrap up, does anyone have any questions",
+          "Before we wrap up, any questions",
+          "Before we wrap up, do you have any questions",
+          "Before we wrap up are there any questions",
+          "Before we wrap up, does anyone have questions"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-06",
+    "function": "meetings-and-calls",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Let's take this offline and ___.",
+    "use": "Use it to stop a detailed discussion that only matters to a few people and continue it later.",
+    "examples": [
+      "Let's take this offline and set up a separate call with the developers.",
+      "I think we should take this offline and come back to the group with a proposal.",
+      "Let's take this offline and keep the meeting on schedule."
+    ],
+    "note": "Here 'offline' doesn't mean 'without the internet'; it means 'outside this meeting'. Use it politely, not to shut someone down.",
+    "drill": {
+      "unscramble": "Let's take this offline and discuss it after the meeting.",
+      "gap": {
+        "prompt": "This needs more detail, so let's take it ____ and talk tomorrow.",
+        "answer": "offline",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "We shouldn't discuss this in the full meeting. Let's talk later, just us.",
+        "answer": "Let's take this offline and talk about it later.",
+        "accept": [
+          "Let's take this offline and talk later",
+          "Let's take this offline and discuss it later",
+          "Let us take this offline and talk about it later",
+          "Let's take this offline and talk about it later, just us"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-07",
+    "function": "meetings-and-calls",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "Sorry, can I just jump in here and ___?",
+    "use": "Use it to interrupt politely when you need to add something in a meeting.",
+    "examples": [
+      "Sorry, can I just jump in here and add something about the costs?",
+      "Sorry, can I just jump in here and ask how this affects the students?",
+      "Sorry, can I just jump in here and point out one risk?"
+    ],
+    "note": "'Jump in' means 'join the conversation quickly'. Keep your point short after you use it, or the interruption feels rude.",
+    "drill": {
+      "unscramble": "Sorry, can I just jump in here with a quick point?",
+      "gap": {
+        "prompt": "Sorry, can I just ____ here on the pricing question?",
+        "answer": "jump in",
+        "accept": [
+          "come in",
+          "cut in",
+          "chime in"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite interruption using the pattern.",
+        "prompt": "Wait, I want to say something about security.",
+        "answer": "Sorry, can I just jump in here and say something about security?",
+        "accept": [
+          "Can I just jump in here and say something about security",
+          "Sorry, could I just jump in here and say something about security",
+          "Sorry, can I just jump in here and add something about security",
+          "Can I just jump in here and add something about security",
+          "Sorry, can I just jump in here to say something about security"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-08",
+    "function": "meetings-and-calls",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I'm mindful of the time, so ___.",
+    "use": "Use it to move a meeting on politely when time is running short.",
+    "examples": [
+      "I'm mindful of the time, so let's move on to the last item.",
+      "I'm mindful of the time, so I'll keep my update short.",
+      "I'm mindful of the time, so could we leave the details for the follow-up email?"
+    ],
+    "note": "'Mindful of the time' means 'aware that time is short'. Say 'mindful of', not 'mindful about'. 'Conscious of the time' is also possible.",
+    "drill": {
+      "unscramble": "I'm mindful of the time, so let's move to the next item.",
+      "gap": {
+        "prompt": "I'm ____ the time, so let's keep the questions short.",
+        "answer": "mindful of",
+        "accept": [
+          "conscious of",
+          "aware of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more politely using the pattern.",
+        "prompt": "We're running out of time. Next topic.",
+        "answer": "I'm mindful of the time, so let's move on to the next topic.",
+        "accept": [
+          "I am mindful of the time, so let's move on to the next topic",
+          "I'm mindful of the time, so let's move to the next topic",
+          "I'm mindful of the time so let's move on to the next topic",
+          "I'm mindful of the time, so let's go to the next topic",
+          "I'm mindful of the time, so let's go on to the next topic",
+          "I'm conscious of the time, so let's move on to the next topic"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-09",
+    "function": "meetings-and-calls",
+    "stage": 3,
+    "register": "business",
+    "pattern": "Can I suggest we park ___ for now and come back to it ___?",
+    "use": "Use it to put aside a topic that is blocking progress, while promising to return to it.",
+    "examples": [
+      "Can I suggest we park the logo question for now and come back to it on Friday?",
+      "Can I suggest we park the funding issue for now and come back to it once we have the figures?",
+      "Can I suggest we park this for now and come back to it at the end?"
+    ],
+    "note": "'Park' means 'set aside for later'. Make sure you really come back to the topic, or people will feel ignored.",
+    "drill": {
+      "unscramble": "Can I suggest we park this for now and return to it later?",
+      "gap": {
+        "prompt": "Can I suggest we ____ the pricing question for now and come back to it next week?",
+        "answer": "park",
+        "accept": [
+          "set aside",
+          "put aside",
+          "table",
+          "shelve"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more diplomatically using the pattern.",
+        "prompt": "Stop talking about the fonts. We'll do it later.",
+        "answer": "Can I suggest we park the fonts for now and come back to them later?",
+        "accept": [
+          "Can I suggest that we park the fonts for now and come back to them later",
+          "Could I suggest we park the fonts for now and come back to them later",
+          "Can I suggest we park the font question for now and come back to it later",
+          "Can I suggest we park the fonts for now and return to them later"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-10",
+    "function": "meetings-and-calls",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "I'd like to build on what ___ said about ___.",
+    "use": "Use it to link your point to a colleague's point and add something new.",
+    "examples": [
+      "I'd like to build on what Omar said about onboarding new users.",
+      "I'd like to build on what the professor said about sample size.",
+      "I'd like to build on what you said about trust and add one practical step."
+    ],
+    "note": "'Build on' means 'add to an idea', so you must add something new. Just repeating the idea makes the phrase sound empty.",
+    "drill": {
+      "unscramble": "I'd like to build on what Sara said about the budget.",
+      "gap": {
+        "prompt": "I'd like to ____ what Kenji said about support hours.",
+        "answer": "build on",
+        "accept": [
+          "add to",
+          "follow up on",
+          "pick up on",
+          "expand on"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it to link to a colleague's point using the pattern.",
+        "prompt": "Lina talked about deadlines. I agree and want to add something.",
+        "answer": "I'd like to build on what Lina said about deadlines.",
+        "accept": [
+          "I would like to build on what Lina said about deadlines",
+          "I'd like to build on what Lina said about the deadlines",
+          "I would like to build on what Lina said about the deadlines"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-11",
+    "function": "meetings-and-calls",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "For the benefit of those who joined late, ___.",
+    "use": "Use it to repeat key information for people who missed the start, without blaming them.",
+    "examples": [
+      "For the benefit of those who joined late, we've agreed to move the launch to June.",
+      "For the benefit of those who joined late, the slides are in the shared folder.",
+      "For the benefit of anyone who joined late, we are discussing the new hiring policy."
+    ],
+    "note": "This sounds polite and neutral. 'For the people who were late' can sound like criticism, so avoid it.",
+    "drill": {
+      "unscramble": "For the benefit of those who joined late, we're discussing pricing.",
+      "gap": {
+        "prompt": "For the ____ of those who joined late, here is a quick summary.",
+        "answer": "benefit",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it more tactfully using the pattern.",
+        "prompt": "For the people who came late: we're on item three.",
+        "answer": "For the benefit of those who joined late, we're on item three.",
+        "accept": [
+          "For the benefit of those who joined late, we are on item three",
+          "For the benefit of those who came late, we're on item three",
+          "For the benefit of those who came late, we are on item three",
+          "For the benefit of anyone who joined late, we're on item three",
+          "For the benefit of those who joined late we're on item three"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-12",
+    "function": "meetings-and-calls",
+    "stage": 4,
+    "register": "business",
+    "pattern": "I don't want to derail the discussion, but ___.",
+    "use": "Use it to raise an important side issue while showing that you respect the agenda.",
+    "examples": [
+      "I don't want to derail the discussion, but have we checked whether the client actually owns these images?",
+      "I don't want to derail the discussion, but this plan assumes we'll keep all our current staff.",
+      "I don't want to derail the discussion, but there's a legal question we haven't touched on."
+    ],
+    "note": "Use it only when the point really matters. If you use it often, you become the person who derails the meeting.",
+    "drill": {
+      "unscramble": "I don't want to derail the discussion, but who approves the budget?",
+      "gap": {
+        "prompt": "I don't want to ____ the discussion, but has anyone tested this on mobile?",
+        "answer": "derail",
+        "accept": [
+          "sidetrack"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it so the interruption sounds respectful, using the pattern.",
+        "prompt": "Off topic, but the contract hasn't been signed.",
+        "answer": "I don't want to derail the discussion, but the contract hasn't been signed.",
+        "accept": [
+          "I do not want to derail the discussion, but the contract hasn't been signed",
+          "I don't want to derail the discussion, but the contract has not been signed",
+          "I don't want to derail the discussion but the contract hasn't been signed",
+          "I do not want to derail the discussion, but the contract has not been signed",
+          "I don't want to derail the discussion, but the contract still hasn't been signed"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-meetings-and-calls-13",
+    "function": "meetings-and-calls",
+    "stage": 4,
+    "register": "business",
+    "pattern": "It sounds as though there's broad agreement on ___, but we still need to ___.",
+    "use": "Use it to sum up where a group stands and name what is still open.",
+    "examples": [
+      "It sounds as though there's broad agreement on the new layout, but we still need to settle the color palette.",
+      "It sounds as though there's broad agreement on the goals, but we still need to decide who leads the study.",
+      "It sounds as though there's broad agreement on the policy, but we still need to work out how to fund it."
+    ],
+    "note": "'Broad agreement' means most people agree in general, not that everyone agrees on every detail. It is a careful way to show the decision is not final yet.",
+    "drill": {
+      "unscramble": "It sounds as though there's broad agreement on the timeline.",
+      "gap": {
+        "prompt": "It sounds as though there's ____ on the budget, but we still need to confirm the dates.",
+        "answer": "broad agreement",
+        "accept": [
+          "general agreement",
+          "wide agreement",
+          "consensus",
+          "a consensus",
+          "broad consensus",
+          "a broad consensus"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a careful summary using the pattern.",
+        "prompt": "Most of us like the plan. We haven't decided the price yet.",
+        "answer": "It sounds as though there's broad agreement on the plan, but we still need to decide the price.",
+        "accept": [
+          "It sounds as though there is broad agreement on the plan, but we still need to decide the price",
+          "It sounds as if there's broad agreement on the plan, but we still need to decide the price",
+          "It sounds as though there's broad agreement on the plan, but we still need to decide on the price",
+          "It sounds as though there is broad agreement on the plan, but we still need to decide on the price",
+          "It sounds like there's broad agreement on the plan, but we still need to decide the price",
+          "It sounds as though there's broad agreement on the plan but we still need to decide the price"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-01",
+    "function": "clarifying",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Sorry, what do you mean by ___?",
+    "use": "Use it to ask someone to explain a word or idea that is not clear to you.",
+    "examples": [
+      "Sorry, what do you mean by 'a cleaner look'?",
+      "Sorry, what do you mean by 'flexible hours'?",
+      "Sorry, what do you mean by 'sustainable growth' in this case?"
+    ],
+    "note": "Say 'What do you mean by...?', not 'What do you mean with...?' or 'What you mean?'.",
+    "drill": {
+      "unscramble": "Sorry, what do you mean by a quick turnaround?",
+      "gap": {
+        "prompt": "Sorry, what do you ____ 'more modern'?",
+        "answer": "mean by",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite question using the pattern.",
+        "prompt": "'Premium feel'? Explain.",
+        "answer": "Sorry, what do you mean by 'premium feel'?",
+        "accept": [
+          "Sorry, what do you mean by premium feel",
+          "Sorry, what do you mean by a premium feel",
+          "Sorry, what do you mean by \"premium feel\"",
+          "What do you mean by 'premium feel'",
+          "What do you mean by premium feel",
+          "Sorry, what do you mean by 'a premium feel'"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-02",
+    "function": "clarifying",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "So, if I understand correctly, ___?",
+    "use": "Use it to repeat what you heard in your own words and check that it is right.",
+    "examples": [
+      "So, if I understand correctly, you want the blog to go live before the shop?",
+      "So, if I understand correctly, the exam covers only the first six units?",
+      "So, if I understand correctly, the new rule applies only to new tenants?"
+    ],
+    "note": "Use the adverb: 'if I understand correctly', not 'if I understand correct'. You can keep statement word order and use a rising tone.",
+    "drill": {
+      "unscramble": "So, if I understand correctly, you need two versions?",
+      "gap": {
+        "prompt": "So, if I understand ____, the price includes hosting?",
+        "answer": "correctly",
+        "accept": [
+          "you correctly",
+          "this correctly",
+          "that correctly"
+        ]
+      },
+      "transform": {
+        "instruction": "Check your understanding using the pattern.",
+        "prompt": "You want three logo options? Is that right?",
+        "answer": "So, if I understand correctly, you want three logo options?",
+        "accept": [
+          "So if I understand correctly, you want three logo options",
+          "If I understand correctly, you want three logo options",
+          "So, if I understand you correctly, you want three logo options",
+          "If I understand you correctly, you want three logo options",
+          "So, if I understand correctly, you would like three logo options"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-03",
+    "function": "clarifying",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Could you give me an example of ___?",
+    "use": "Use it to ask for a concrete example when an idea is too general.",
+    "examples": [
+      "Could you give me an example of a website you like?",
+      "Could you give me an example of the kind of question that will be on the test?",
+      "Could you give me an example of how the new tax would affect small businesses?"
+    ],
+    "note": "Say 'an example of', not 'an example for' in this frame.",
+    "drill": {
+      "unscramble": "Could you give me an example of a typical customer?",
+      "gap": {
+        "prompt": "Could you give me an ____ a design style you don't like?",
+        "answer": "example of",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite request using the pattern.",
+        "prompt": "Show me what kind of email you mean.",
+        "answer": "Could you give me an example of the kind of email you mean?",
+        "accept": [
+          "Could you give me an example of the type of email you mean",
+          "Could you give me an example of the sort of email you mean",
+          "Can you give me an example of the kind of email you mean",
+          "Could you please give me an example of the kind of email you mean",
+          "Could you give me an example of what kind of email you mean"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-04",
+    "function": "clarifying",
+    "stage": 1,
+    "register": "business",
+    "pattern": "Just to confirm, ___?",
+    "use": "Use it to quickly check a fact, such as a date, time or price, before you act on it.",
+    "examples": [
+      "Just to confirm, the call is at 3 p.m. your time?",
+      "Just to confirm, we need to submit both essays online?",
+      "Just to confirm, the parking ban starts on Monday?"
+    ],
+    "note": "You can keep statement word order with a rising tone, or add 'is that right?' at the end. In writing, don't forget the question mark.",
+    "drill": {
+      "unscramble": "Just to confirm, the meeting is still on for Thursday?",
+      "gap": {
+        "prompt": "Just to ____, the invoice should go to your finance team?",
+        "answer": "confirm",
+        "accept": [
+          "check",
+          "double-check",
+          "be clear"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a quick check using the pattern.",
+        "prompt": "Is the deadline still the 15th?",
+        "answer": "Just to confirm, the deadline is still the 15th?",
+        "accept": [
+          "Just to confirm, is the deadline still the 15th",
+          "Just to confirm, the deadline is still the 15th, is that right",
+          "Just to confirm the deadline is still the 15th",
+          "Just to confirm, the deadline is still the 15th, right"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-05",
+    "function": "clarifying",
+    "stage": 2,
+    "register": "business",
+    "pattern": "When you say ___, do you mean ___ or ___?",
+    "use": "Use it to check a vague word by offering two possible meanings.",
+    "examples": [
+      "When you say 'soon,' do you mean this week or this month?",
+      "When you say 'the whole team,' do you mean the developers or everyone in the company?",
+      "When you say 'affordable housing,' do you mean public housing or homes below market price?"
+    ],
+    "note": "Two clear options make it easy for the other person to answer. Keep both options realistic, or the question can sound sarcastic.",
+    "drill": {
+      "unscramble": "When you say final, do you mean ready to publish?",
+      "gap": {
+        "prompt": "When you ____ 'simple,' do you mean fewer pages or fewer colors?",
+        "answer": "say",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Ask for clarification using the pattern.",
+        "prompt": "'Big'? How many users is that? A thousand? A million?",
+        "answer": "When you say big, do you mean a thousand users or a million?",
+        "accept": [
+          "When you say 'big,' do you mean a thousand users or a million",
+          "When you say 'big', do you mean a thousand users or a million",
+          "When you say \"big,\" do you mean a thousand users or a million",
+          "When you say big, do you mean a thousand or a million users",
+          "When you say 'big,' do you mean a thousand or a million users",
+          "When you say big, do you mean a thousand users or a million users"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-06",
+    "function": "clarifying",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "Would it be fair to say that ___?",
+    "use": "Use it to check, politely, whether your summary of someone's view is accurate.",
+    "examples": [
+      "Would it be fair to say that speed matters more to you than design?",
+      "Would it be fair to say that the main problem is a lack of funding?",
+      "Would it be fair to say that most users never read the terms?"
+    ],
+    "note": "It is a careful way to test an idea before you build on it. It is a question, so end it with a question mark, not a period.",
+    "drill": {
+      "unscramble": "Would it be fair to say that price is your main concern?",
+      "gap": {
+        "prompt": "Would it be ____ to say that the launch date is flexible?",
+        "answer": "fair",
+        "accept": [
+          "accurate",
+          "right",
+          "true",
+          "correct"
+        ]
+      },
+      "transform": {
+        "instruction": "Check your summary politely using the pattern.",
+        "prompt": "So you care more about cost than speed?",
+        "answer": "Would it be fair to say that you care more about cost than speed?",
+        "accept": [
+          "Would it be fair to say you care more about cost than speed",
+          "So would it be fair to say that you care more about cost than speed",
+          "Would it be fair to say that cost matters more to you than speed"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-07",
+    "function": "clarifying",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "Could you walk me through ___?",
+    "use": "Use it to ask someone to explain a process or a decision step by step.",
+    "examples": [
+      "Could you walk me through how you calculated the estimate?",
+      "Could you walk me through the steps for applying for the scholarship?",
+      "Could you walk me through the reasons behind the new policy?"
+    ],
+    "note": "'Walk me through' means 'explain step by step'. Follow it with a noun or a 'how/why/what' clause, not with 'to'.",
+    "drill": {
+      "unscramble": "Could you walk me through how the checkout works?",
+      "gap": {
+        "prompt": "Could you ____ me through the setup process?",
+        "answer": "walk",
+        "accept": [
+          "talk",
+          "take"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a polite request using the pattern.",
+        "prompt": "Explain the onboarding process to me step by step.",
+        "answer": "Could you walk me through the onboarding process?",
+        "accept": [
+          "Can you walk me through the onboarding process",
+          "Could you please walk me through the onboarding process",
+          "Could you walk me through the onboarding process step by step",
+          "Would you walk me through the onboarding process",
+          "Could you walk me through the onboarding process, please"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-08",
+    "function": "clarifying",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Just so we're on the same page, ___.",
+    "use": "Use it to make sure everyone has the same understanding before you move on.",
+    "examples": [
+      "Just so we're on the same page, the price covers design but not hosting.",
+      "Just so we're on the same page, group work counts for a third of the grade.",
+      "Just so we're on the same page, the survey is anonymous."
+    ],
+    "note": "'On the same page' means 'sharing the same understanding'. It is very common in spoken business English but too casual for formal reports.",
+    "drill": {
+      "unscramble": "Just so we're on the same page, the deadline is Friday.",
+      "gap": {
+        "prompt": "Just so we're on the same ____, the client pays for stock photos.",
+        "answer": "page",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it to check shared understanding using the pattern.",
+        "prompt": "To be clear: you'll write the copy, we'll do the design.",
+        "answer": "Just so we're on the same page, you'll write the copy and we'll do the design.",
+        "accept": [
+          "Just so we're on the same page, you'll write the copy, we'll do the design",
+          "Just so we're on the same page, you'll write the copy, and we'll do the design",
+          "Just so we are on the same page, you'll write the copy and we'll do the design",
+          "Just so we're on the same page, you will write the copy and we will do the design",
+          "Just so we're on the same page you'll write the copy and we'll do the design"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-09",
+    "function": "clarifying",
+    "stage": 3,
+    "register": "business",
+    "pattern": "I may have misunderstood, but I was under the impression that ___.",
+    "use": "Use it to point out a difference in understanding politely, taking some of the responsibility yourself.",
+    "examples": [
+      "I may have misunderstood, but I was under the impression that the content would come from your team.",
+      "I may have misunderstood, but I was under the impression that the seminar was optional.",
+      "I may have misunderstood, but I was under the impression that the grant covered travel costs."
+    ],
+    "note": "'Under the impression that' means 'believing something that may be wrong'. It is much softer than 'You said that...', which can sound like an accusation.",
+    "drill": {
+      "unscramble": "I was under the impression that the fee included hosting.",
+      "gap": {
+        "prompt": "I may have misunderstood, but I was ____ the impression that we had two rounds of edits.",
+        "answer": "under",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it more diplomatically using the pattern.",
+        "prompt": "You said translation was included!",
+        "answer": "I may have misunderstood, but I was under the impression that translation was included.",
+        "accept": [
+          "I may have misunderstood, but I was under the impression translation was included",
+          "I may have misunderstood but I was under the impression that translation was included",
+          "I might have misunderstood, but I was under the impression that translation was included",
+          "I may have misunderstood, but I was under the impression that the translation was included"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-10",
+    "function": "clarifying",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "To clarify, ___ refers to ___, not ___.",
+    "use": "Use it to define a term exactly when people are using it in different ways.",
+    "examples": [
+      "To clarify, 'launch' refers to the public release, not the internal test.",
+      "To clarify, 'income' here refers to income after tax, not before.",
+      "To clarify, 'remote' refers to working from home, not from another country."
+    ],
+    "note": "This frame is clear and slightly formal, so it suits emails, reports and documentation. Put the term in quotation marks the first time you define it.",
+    "drill": {
+      "unscramble": "To clarify, phase one refers to everything except the final build.",
+      "gap": {
+        "prompt": "To clarify, 'support' ____ bug fixes, not new features.",
+        "answer": "refers to",
+        "accept": [
+          "means",
+          "covers",
+          "includes"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more precisely using the pattern.",
+        "prompt": "By 'users' I mean paying customers, not free trial users.",
+        "answer": "To clarify, 'users' refers to paying customers, not free trial users.",
+        "accept": [
+          "To clarify, users refers to paying customers, not free trial users",
+          "To clarify, \"users\" refers to paying customers, not free trial users",
+          "To clarify, 'users' refers to paying customers, not free-trial users",
+          "To clarify, 'users' refers to paying customers and not free trial users"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-11",
+    "function": "clarifying",
+    "stage": 3,
+    "register": "business",
+    "pattern": "I want to make sure I'm not misrepresenting your position: are you saying ___?",
+    "use": "Use it to check a sensitive point carefully before you reply to it.",
+    "examples": [
+      "I want to make sure I'm not misrepresenting your position: are you saying the contract should end in March?",
+      "I want to make sure I'm not misrepresenting your position: are you saying the data is unreliable, or just incomplete?",
+      "I want to make sure I'm not misrepresenting your position: are you saying taxes should rise for everyone?"
+    ],
+    "note": "This frame shows respect in serious discussions and negotiations. In a casual chat it can sound too formal, so use 'Do you mean...?' there.",
+    "drill": {
+      "unscramble": "I want to make sure I'm not misrepresenting your position.",
+      "gap": {
+        "prompt": "I want to make sure I'm not ____ your position: are you against the merger?",
+        "answer": "misrepresenting",
+        "accept": [
+          "misunderstanding",
+          "misreading"
+        ]
+      },
+      "transform": {
+        "instruction": "Check the other person's view carefully using the pattern.",
+        "prompt": "So you think we should stop the project?",
+        "answer": "I want to make sure I'm not misrepresenting your position: are you saying we should stop the project?",
+        "accept": [
+          "I want to make sure I'm not misrepresenting your position. Are you saying we should stop the project",
+          "I want to make sure I am not misrepresenting your position: are you saying we should stop the project",
+          "I want to make sure I'm not misrepresenting your position: are you saying that we should stop the project",
+          "I want to make sure I'm not misrepresenting your position, are you saying we should stop the project",
+          "I want to make sure I'm not misrepresenting your position. Are you saying that we should stop the project"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-12",
+    "function": "clarifying",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "The point I'm making is not that ___, but that ___.",
+    "use": "Use it to correct a misunderstanding of your argument and restate what you really mean.",
+    "examples": [
+      "The point I'm making is not that the app is slow, but that users can't find the main features.",
+      "The point I'm making is not that exams are useless, but that they measure only a narrow range of skills.",
+      "The point I'm making is not that remote work fails, but that it needs clearer communication."
+    ],
+    "note": "Keep the two halves parallel: 'not that X, but that Y'. In writing, don't drop the second 'that'.",
+    "drill": {
+      "unscramble": "The point I'm making is not that we lack talent.",
+      "gap": {
+        "prompt": "The point I'm making is ____ the budget is too small, but that it's spent badly.",
+        "answer": "not that",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Correct the misunderstanding using the pattern.",
+        "prompt": "I'm not saying the team is lazy. I'm saying it's overloaded.",
+        "answer": "The point I'm making is not that the team is lazy, but that it's overloaded.",
+        "accept": [
+          "The point I'm making is not that the team is lazy, but that it is overloaded",
+          "The point I'm making is not that the team is lazy but that it's overloaded",
+          "The point I'm making is not that the team is lazy but that it is overloaded",
+          "The point I'm making is not that the team is lazy, but that they're overloaded",
+          "The point I'm making is not that the team is lazy, but that they are overloaded",
+          "The point I am making is not that the team is lazy, but that it's overloaded",
+          "The point I am making is not that the team is lazy, but that it is overloaded"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-clarifying-13",
+    "function": "clarifying",
+    "stage": 4,
+    "register": "academic",
+    "pattern": "Are we talking about ___ in the strict sense, or more broadly?",
+    "use": "Use it when one word is causing confusion and you need to agree on how wide its meaning is.",
+    "examples": [
+      "Are we talking about accessibility in the strict sense, or more broadly?",
+      "Are we talking about 'success' in the strict sense, or more broadly?",
+      "Are we talking about education in the strict sense, or more broadly?"
+    ],
+    "note": "'In the strict sense' means the exact, narrow meaning; 'more broadly' means the wider meaning. You can add an adjective for precision: 'in the strict legal sense'.",
+    "drill": {
+      "unscramble": "Are we talking about security in the strict sense?",
+      "gap": {
+        "prompt": "Are we talking about marketing in the ____ sense, or more broadly?",
+        "answer": "strict",
+        "accept": [
+          "narrow",
+          "narrower",
+          "strictest",
+          "technical",
+          "literal"
+        ]
+      },
+      "transform": {
+        "instruction": "Ask about the scope of the word using the pattern.",
+        "prompt": "Do you mean 'design' only as visuals, or in general?",
+        "answer": "Are we talking about design in the strict sense, or more broadly?",
+        "accept": [
+          "Are we talking about design in the strict sense or more broadly",
+          "Are we talking about 'design' in the strict sense, or more broadly",
+          "Are we talking about \"design\" in the strict sense, or more broadly",
+          "Are we talking about 'design' in the strict sense or more broadly"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-01",
+    "function": "persuading",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "It would make sense to ___.",
+    "use": "Use it to present an action as the logical and sensible choice.",
+    "examples": [
+      "It would make sense to test the new checkout with a few customers first.",
+      "It would make sense to start reviewing a month before the exam.",
+      "It would make sense to build the new library near the bus station."
+    ],
+    "note": "Use 'make sense' with a to-infinitive: 'It would make sense to wait', not 'It would make sense waiting'.",
+    "drill": {
+      "unscramble": "It would make sense to hire a second developer.",
+      "gap": {
+        "prompt": "It would make ____ to send the invoice after the final review.",
+        "answer": "sense",
+        "accept": [
+          "more sense"
+        ]
+      },
+      "transform": {
+        "instruction": "Make the suggestion more persuasive using the pattern.",
+        "prompt": "Maybe we should launch on a Tuesday.",
+        "answer": "It would make sense to launch on a Tuesday.",
+        "accept": [
+          "It would make more sense to launch on a Tuesday",
+          "It'd make sense to launch on a Tuesday",
+          "I think it would make sense to launch on a Tuesday"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-02",
+    "function": "persuading",
+    "stage": 1,
+    "register": "business",
+    "pattern": "The main advantage of ___ is that ___.",
+    "use": "Use it to focus the listener on the strongest benefit of an option.",
+    "examples": [
+      "The main advantage of a monthly plan is that you can cancel at any time.",
+      "The main advantage of studying in groups is that you learn from other people's mistakes.",
+      "The main advantage of good public transportation is that people don't need a car to get to work."
+    ],
+    "note": "Say 'the advantage of', not 'the advantage from'. After 'is that', use a full clause with a subject and verb.",
+    "drill": {
+      "unscramble": "The main advantage of this plan is that it saves time.",
+      "gap": {
+        "prompt": "The main ____ of a fixed price is that you know the total cost in advance.",
+        "answer": "advantage",
+        "accept": [
+          "benefit"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it to highlight the benefit using the pattern.",
+        "prompt": "A shared calendar is good because nobody double-books meetings.",
+        "answer": "The main advantage of a shared calendar is that nobody double-books meetings.",
+        "accept": [
+          "The main benefit of a shared calendar is that nobody double-books meetings",
+          "The main advantage of a shared calendar is that nobody double books meetings",
+          "The main advantage of having a shared calendar is that nobody double-books meetings",
+          "The main advantage of a shared calendar is that no one double-books meetings"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-03",
+    "function": "persuading",
+    "stage": 1,
+    "register": "business",
+    "pattern": "If we ___, we'll be able to ___.",
+    "use": "Use it to persuade by showing a clear benefit that will follow an action.",
+    "examples": [
+      "If we automate the reports, we'll be able to spend more time with clients.",
+      "If we start the project in May, we'll be able to finish before the holidays.",
+      "If we add more bike lanes, we'll be able to reduce traffic downtown."
+    ],
+    "note": "Use the present tense after 'if': 'If we start', not 'If we will start'.",
+    "drill": {
+      "unscramble": "If we move to the cloud, we'll be able to grow faster.",
+      "gap": {
+        "prompt": "If we update the design, we'll ____ attract younger users.",
+        "answer": "be able to",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Combine the ideas into one persuasive sentence using the pattern.",
+        "prompt": "Add a chat button. Then we can answer questions faster.",
+        "answer": "If we add a chat button, we'll be able to answer questions faster.",
+        "accept": [
+          "If we add a chat button, we will be able to answer questions faster",
+          "If we add a chat button we'll be able to answer questions faster",
+          "If we add a chat button we will be able to answer questions faster"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-04",
+    "function": "persuading",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Wouldn't it be better to ___?",
+    "use": "Use it to suggest a different option in a way that invites the other person to agree.",
+    "examples": [
+      "Wouldn't it be better to fix the bugs before adding new features?",
+      "Wouldn't it be better to ask the students what they need?",
+      "Wouldn't it be better to repair the old building than to build a new one?"
+    ],
+    "note": "This negative question expects a 'yes'. Say it in a friendly tone, or it can sound impatient.",
+    "drill": {
+      "unscramble": "Wouldn't it be better to wait for the final figures?",
+      "gap": {
+        "prompt": "Wouldn't it be ____ to call the client instead of sending another email?",
+        "answer": "better",
+        "accept": [
+          "easier",
+          "quicker",
+          "faster",
+          "simpler",
+          "wiser"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a persuasive question using the pattern.",
+        "prompt": "I think we should test it first.",
+        "answer": "Wouldn't it be better to test it first?",
+        "accept": [
+          "Would it not be better to test it first"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-05",
+    "function": "persuading",
+    "stage": 2,
+    "register": "business",
+    "pattern": "I'd strongly recommend ___, as ___.",
+    "use": "Use it to give firm, professional advice together with the reason for it.",
+    "examples": [
+      "I'd strongly recommend keeping the old site live for a week, as some users will need time to adjust.",
+      "I'd strongly recommend booking the exam early, as places fill up quickly.",
+      "I'd strongly recommend reading the contract carefully, as the cancellation terms are strict."
+    ],
+    "note": "After 'recommend', use an -ing form or 'that + subject + base verb'. Never say 'recommend you to do'.",
+    "drill": {
+      "unscramble": "I'd strongly recommend backing up the site before the update.",
+      "gap": {
+        "prompt": "I'd strongly ____ using a password manager, as it reduces the risk of leaks.",
+        "answer": "recommend",
+        "accept": [
+          "suggest",
+          "advise"
+        ]
+      },
+      "transform": {
+        "instruction": "Make the advice firmer and more professional using the pattern.",
+        "prompt": "You should get a security check because the site handles payments.",
+        "answer": "I'd strongly recommend getting a security check, as the site handles payments.",
+        "accept": [
+          "I would strongly recommend getting a security check, as the site handles payments",
+          "I'd strongly recommend getting a security check as the site handles payments",
+          "I'd strongly recommend a security check, as the site handles payments",
+          "I would strongly recommend a security check, as the site handles payments",
+          "I'd strongly recommend that you get a security check, as the site handles payments",
+          "I would strongly recommend that you get a security check, as the site handles payments"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-06",
+    "function": "persuading",
+    "stage": 2,
+    "register": "business",
+    "pattern": "In the long run, ___ will save you ___.",
+    "use": "Use it to argue that a higher cost now brings a bigger benefit later.",
+    "examples": [
+      "In the long run, a well-built site will save you money on fixes.",
+      "In the long run, steady weekly study will save you a lot of stress before exams.",
+      "In the long run, insulating older homes will save families a lot of money on heating."
+    ],
+    "note": "'In the long run' means 'over a long period'. Don't say 'in the long time' or 'on the long run'.",
+    "drill": {
+      "unscramble": "In the long run, this tool will save you hours every week.",
+      "gap": {
+        "prompt": "In the long ____, a clear brand guide will save you a lot of confusion.",
+        "answer": "run",
+        "accept": [
+          "term"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it to stress the long-term benefit using the pattern.",
+        "prompt": "It costs more now, but good hosting saves money later.",
+        "answer": "In the long run, good hosting will save you money.",
+        "accept": [
+          "In the long run good hosting will save you money",
+          "It costs more now, but in the long run, good hosting will save you money",
+          "It costs more now, but in the long run good hosting will save you money",
+          "In the long run, good hosting will save you money, even though it costs more now",
+          "In the long run, good hosting will save you more money"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-07",
+    "function": "persuading",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "What if we were to ___?",
+    "use": "Use it to suggest an idea gently, as a possibility rather than a demand.",
+    "examples": [
+      "What if we were to offer a free trial for the first month?",
+      "What if we were to split the assignment into two smaller tasks?",
+      "What if the town were to close Main Street to cars on Sundays?"
+    ],
+    "note": "'Were to' makes the idea sound hypothetical and less pushy. Use 'were' with every subject in this frame, including 'it' and 'the town'.",
+    "drill": {
+      "unscramble": "What if we were to start with a smaller pilot?",
+      "gap": {
+        "prompt": "What if we ____ to launch in two phases?",
+        "answer": "were",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Suggest it more gently using the pattern.",
+        "prompt": "Let's add a payment plan.",
+        "answer": "What if we were to add a payment plan?",
+        "accept": [
+          "What if we were to offer a payment plan",
+          "What if we were to introduce a payment plan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-08",
+    "function": "persuading",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "You'd be surprised how much ___.",
+    "use": "Use it to make a benefit sound bigger and catch the listener's attention.",
+    "examples": [
+      "You'd be surprised how much faster the site feels with smaller images.",
+      "You'd be surprised how much you remember when you teach a topic to someone else.",
+      "You'd be surprised how much energy an old fridge uses."
+    ],
+    "note": "Use statement word order after 'how much': 'how much it costs', not 'how much does it cost'.",
+    "drill": {
+      "unscramble": "You'd be surprised how much time a good template saves.",
+      "gap": {
+        "prompt": "You'd be ____ how much a clear headline improves sales.",
+        "answer": "surprised",
+        "accept": [
+          "amazed",
+          "astonished"
+        ]
+      },
+      "transform": {
+        "instruction": "Make it more persuasive using the pattern.",
+        "prompt": "A short video helps a lot with sign-ups.",
+        "answer": "You'd be surprised how much a short video helps with sign-ups.",
+        "accept": [
+          "You would be surprised how much a short video helps with sign-ups",
+          "You'd be surprised how much a short video helps sign-ups",
+          "You'd be surprised at how much a short video helps with sign-ups",
+          "You'd be surprised how much a short video helps with signups"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-09",
+    "function": "persuading",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "The real question isn't whether ___, but whether ___.",
+    "use": "Use it to move the discussion to the issue that really matters.",
+    "examples": [
+      "The real question isn't whether we can afford a redesign, but whether we can afford to wait.",
+      "The real question isn't whether students use AI, but whether they use it well.",
+      "The real question isn't whether the city will grow, but whether it will grow fairly."
+    ],
+    "note": "Keep both halves parallel: 'whether ... whether'. 'If' is possible in speech, but 'whether' is better in writing.",
+    "drill": {
+      "unscramble": "The real question is whether we can afford to wait.",
+      "gap": {
+        "prompt": "The real question isn't ____ we can build it, but whether anyone will pay for it.",
+        "answer": "whether",
+        "accept": [
+          "if"
+        ]
+      },
+      "transform": {
+        "instruction": "Reframe the issue using the pattern.",
+        "prompt": "Everyone asks if it's expensive. But will it bring more customers?",
+        "answer": "The real question isn't whether it's expensive, but whether it will bring more customers.",
+        "accept": [
+          "The real question isn't whether it is expensive, but whether it will bring more customers",
+          "The real question is not whether it's expensive, but whether it will bring more customers",
+          "The real question is not whether it is expensive, but whether it will bring more customers",
+          "The real question isn't whether it's expensive but whether it will bring more customers",
+          "The real question isn't whether it's expensive, but whether it'll bring more customers"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-10",
+    "function": "persuading",
+    "stage": 3,
+    "register": "business",
+    "pattern": "Given that ___, it only makes sense to ___.",
+    "use": "Use it to present an action as the natural result of a fact everyone accepts.",
+    "examples": [
+      "Given that most of your visitors use phones, it only makes sense to design for mobile first.",
+      "Given that the exam is taken on a computer, it only makes sense to practice typing your answers.",
+      "Given that energy prices can change quickly, it only makes sense to invest in efficiency."
+    ],
+    "note": "'Given that' is followed by a full clause; 'given' alone is followed by a noun ('given the cost'). Don't write 'Giving that'.",
+    "drill": {
+      "unscramble": "Given that time is short, it only makes sense to prioritize.",
+      "gap": {
+        "prompt": "Given that your team is small, it only ____ to outsource the illustrations.",
+        "answer": "makes sense",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it to sound logical and persuasive using the pattern.",
+        "prompt": "Most orders come from repeat buyers, so let's build a loyalty program.",
+        "answer": "Given that most orders come from repeat buyers, it only makes sense to build a loyalty program.",
+        "accept": [
+          "Given that most orders come from repeat buyers it only makes sense to build a loyalty program",
+          "Given that most orders come from repeat buyers, it makes sense to build a loyalty program",
+          "Given that most orders come from repeat buyers, it only makes sense to create a loyalty program",
+          "Given that most of our orders come from repeat buyers, it only makes sense to build a loyalty program"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-11",
+    "function": "persuading",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "There is a strong case for ___.",
+    "use": "Use it in formal writing to argue that an action is clearly justified.",
+    "examples": [
+      "There is a strong case for moving all client files to a single shared system.",
+      "There is a strong case for teaching personal finance in high school.",
+      "There is a strong case for investing in public transportation rather than new roads."
+    ],
+    "note": "Use 'a case for' with a noun or an -ing form. 'A case to do' is wrong in this frame.",
+    "drill": {
+      "unscramble": "There is a strong case for hiring a project manager.",
+      "gap": {
+        "prompt": "There is a strong ____ for offering an annual plan.",
+        "answer": "case",
+        "accept": [
+          "argument"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "We should really switch to a four-day week, I think.",
+        "answer": "There is a strong case for switching to a four-day week.",
+        "accept": [
+          "There's a strong case for switching to a four-day week",
+          "There is a strong case for moving to a four-day week",
+          "There's a strong case for moving to a four-day week",
+          "There is a strong case for a four-day week",
+          "There is a strong case for adopting a four-day week"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-12",
+    "function": "persuading",
+    "stage": 4,
+    "register": "business",
+    "pattern": "I appreciate your concerns about ___, but consider what happens if we don't ___.",
+    "use": "Use it to show you understand the other side's worry, then point out the cost of doing nothing.",
+    "examples": [
+      "I appreciate your concerns about the cost, but consider what happens if we don't fix the security gaps.",
+      "I appreciate your concerns about the workload, but consider what happens if we don't update the course.",
+      "I appreciate your concerns about the disruption, but consider what happens if we don't repair the bridge."
+    ],
+    "note": "Here 'appreciate' means 'understand and take seriously', not 'thank'. Always show understanding first; without it, the second half can sound like a threat.",
+    "drill": {
+      "unscramble": "Consider what happens if we don't update the software.",
+      "gap": {
+        "prompt": "I ____ your concerns about the timeline, but consider what happens if we don't act now.",
+        "answer": "appreciate",
+        "accept": [
+          "understand",
+          "hear",
+          "recognize"
+        ]
+      },
+      "transform": {
+        "instruction": "Respond to the worry persuasively using the pattern.",
+        "prompt": "Yes, it's expensive. But without backups, we could lose everything.",
+        "answer": "I appreciate your concerns about the cost, but consider what happens if we don't have backups.",
+        "accept": [
+          "I appreciate your concerns about the cost, but consider what happens if we do not have backups",
+          "I appreciate your concerns about the cost but consider what happens if we don't have backups",
+          "I appreciate your concern about the cost, but consider what happens if we don't have backups",
+          "I appreciate your concerns about the expense, but consider what happens if we don't have backups",
+          "I appreciate your concerns about the cost, but consider what happens if we don't have any backups",
+          "I appreciate your concerns about the price, but consider what happens if we don't have backups"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-persuading-13",
+    "function": "persuading",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "If anything, ___ makes it all the more important to ___.",
+    "use": "Use it to turn the other person's objection into a reason for your proposal.",
+    "examples": [
+      "If anything, the tight budget makes it all the more important to choose the right features.",
+      "If anything, the shorter semester makes it all the more important to plan your study time.",
+      "If anything, the growth of online scams makes it all the more important to teach digital skills."
+    ],
+    "note": "'All the more' + adjective means 'even more, for this reason'. Don't say 'all more important' or 'the all more important'.",
+    "drill": {
+      "unscramble": "If anything, the delay makes it all the more important to communicate.",
+      "gap": {
+        "prompt": "If anything, the smaller team makes it ____ important to automate testing.",
+        "answer": "all the more",
+        "accept": [
+          "even more"
+        ]
+      },
+      "transform": {
+        "instruction": "Turn the objection into a reason to plan, using the pattern.",
+        "prompt": "We're so busy that we have no time for planning.",
+        "answer": "If anything, being so busy makes it all the more important to plan.",
+        "accept": [
+          "If anything, being busy makes it all the more important to plan",
+          "If anything, being so busy makes it all the more important to make time for planning",
+          "If anything, being busy makes it all the more important to make time for planning",
+          "If anything, our busy schedule makes it all the more important to plan",
+          "If anything, being this busy makes it all the more important to plan"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ma-op-s3",
+    "writingType": "opinion",
+    "stage": 3,
+    "promptId": "w3-op-01",
+    "paragraphs": [
+      "Machines already make decisions that shape people's lives, from software that flags a worrying scan to systems that approve or decline loans. The question is no longer whether such systems will be used, but on what terms. I believe it is acceptable to let machines make decisions with moral consequences, provided that humans remain accountable for the outcomes and can overrule the machine when it matters.",
+      "The strongest argument against this view is that moral judgment requires understanding, and a machine understands nothing. A loan-approval system can calculate risk, but it cannot grasp what a rejection means to a family trying to buy its first home. On this account, handing such choices to software is not merely risky but a category error: it treats a question of value as one of arithmetic.",
+      "This objection deserves to be taken seriously, yet it proves less than it appears to. It is one thing to say that a machine cannot feel the weight of a decision, but quite another to conclude that its decisions must be worse. Doctors and loan officers can be swayed by fatigue, mood and prejudice, whereas a well-designed system applies the same standard to every case. Imagine a hospital that uses software to prioritize patients in an emergency room: if the system is tested, audited and open about its criteria, it may treat patients more consistently than an exhausted nurse late in a long shift.",
+      "The crux of the matter, then, is not whether machines decide, but whether anyone answers for what they decide. This is not to suggest that every choice can be automated; decisions that turn on mercy or context, such as sentencing, should stay with people. Where machines do decide, however, their reasoning must be open to inspection and their errors must have an owner."
+    ],
+    "wordCount": 299,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "Four paragraphs: a clear position, the strongest counterargument, a reply to it, and a conclusion that adds a limit."
+      },
+      {
+        "label": "Task",
+        "text": "The prompt asks you to deal fairly with the other side. A whole paragraph states the opposing view at its strongest before the reply."
+      },
+      {
+        "label": "Linking",
+        "text": "\"This objection deserves to be taken seriously, yet...\" and \"The crux of the matter, then,...\" connect ideas across paragraphs, not just sentences."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Precise academic phrases such as \"a category error\", \"swayed by\" and \"open to inspection\" show C1+ range without sounding forced."
+      },
+      {
+        "label": "Tone",
+        "text": "The writer concedes points (\"This is not to suggest that...\") instead of attacking, which keeps the tone calm and academic."
+      }
+    ],
+    "keyPhrases": [
+      "provided that humans remain accountable for the outcomes",
+      "This objection deserves to be taken seriously, yet it proves less than it appears to",
+      "It is one thing to say that",
+      "The crux of the matter, then, is not whether",
+      "This is not to suggest that"
+    ]
+  },
+  {
+    "id": "ma-ce-s3",
+    "writingType": "client_email",
+    "stage": 3,
+    "promptId": "w3-ce-01",
+    "paragraphs": [
+      "Hi Katrin,",
+      "Thank you for your ideas for the website. A multilingual blog and an online booking system would both be valuable additions, and it is clear you have thought carefully about how the site can work harder for your business.",
+      "I do want to be transparent about how they fit into our current project. The design we signed off on two weeks ago, and the fixed price attached to it, cover the pages and features listed in our agreement. A blog in three languages and a booking system are substantial pieces of work in their own right, each needing its own design, development and testing. As a result, these additions fall outside the scope we agreed on, and I could not include them without affecting both the budget and the launch date.",
+      "To keep the launch on track, I would suggest one of two options. First, I would be happy to prepare a separate estimate for both features now, so you can decide whether to add them before launch with an adjusted timeline. Alternatively, we could launch the site as planned and build the blog and booking system as a second phase, once the main site is live and you have seen how visitors use it.",
+      "Personally, I would recommend the second option, as it gets your new site online sooner and lets us plan the extras around real data. Just let me know which you prefer, and I will take it from there.",
+      "Best regards,",
+      "Sam"
+    ],
+    "wordCount": 248,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "Thanks first, then the scope explanation, then two clear options and a recommendation. The client can see the choice at a glance."
+      },
+      {
+        "label": "Tone",
+        "text": "Warm praise for the ideas softens the \"no\", but \"these additions fall outside the scope we agreed on\" leaves no doubt. Friendly and firm."
+      },
+      {
+        "label": "Task",
+        "text": "The email gives a reason, not just a rule: each feature needs design, development and testing, so it would affect the budget and the date."
+      },
+      {
+        "label": "Grammar",
+        "text": "Conditionals such as \"I could not include them without affecting...\" explain consequences politely, without sounding like a threat."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Business phrases like \"in their own right\", \"adjusted timeline\" and \"take it from there\" sound natural and professional."
+      }
+    ],
+    "keyPhrases": [
+      "I do want to be transparent about",
+      "these additions fall outside the scope we agreed on",
+      "To keep the launch on track, I would suggest",
+      "I would be happy to prepare a separate estimate for",
+      "I will take it from there"
+    ]
+  },
+  {
+    "id": "ma-t2-s3",
+    "writingType": "ielts_task2",
+    "stage": 3,
+    "promptId": "w3-t2-01",
+    "paragraphs": [
+      "Proponents of automated screening argue that software, unlike a human recruiter, does not form snap judgments based on an applicant's name, accent or appearance, and that hiring would therefore become fairer if algorithms screened applicants. While I accept that such tools can reduce individual prejudice, I largely disagree with this claim, because an algorithm can reproduce and even magnify the biases it is meant to eliminate.",
+      "There is admittedly some merit in the argument. Human recruiters are inconsistent: the same resume may be judged differently depending on who reads it, at what time of day and after how many others. A program, by contrast, applies identical criteria to every candidate, and can be designed to ignore details such as age or gender that should have no bearing on the decision. For employers receiving thousands of applications, this consistency is a genuine advantage.",
+      "However, it does not necessarily follow that a consistent process is a fair one. Algorithms are only as impartial as the data on which they are trained. If a company teaches its software to recognize \"successful\" employees by studying past hires, and those hires came mostly from a narrow group, the system will learn to prefer candidates who resemble them. Worse, it may do so through indirect signals, such as a gap in employment, which can disadvantage parents returning to work or applicants from poorer backgrounds. Because such systems are often opaque, these patterns can go unnoticed for years, whereas a biased interviewer can at least be challenged.",
+      "In conclusion, while screening software may reduce the influence of personal prejudice, it is not inherently fairer than human judgment. It can make recruitment fairer only if its training data and results are audited regularly and final decisions remain with people who can be held accountable."
+    ],
+    "wordCount": 296,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "The position (\"I largely disagree\") is clear in the introduction and repeated in the conclusion, which is what band 9 Task Response needs."
+      },
+      {
+        "label": "Structure",
+        "text": "One body paragraph gives the other side fairly; the next explains why it is not enough. Each paragraph has one central idea."
+      },
+      {
+        "label": "Linking",
+        "text": "\"There is admittedly some merit...\", \"However, it does not necessarily follow...\" and \"Worse,...\" guide the reader through the argument."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Precise collocations such as \"snap judgments\", \"have no bearing on\" and \"inherently fairer\" show a wide, accurate range."
+      },
+      {
+        "label": "Grammar",
+        "text": "A mix of conditionals, relative clauses and contrast clauses (\"whereas a biased interviewer can at least be challenged\") is used without errors."
+      }
+    ],
+    "keyPhrases": [
+      "Proponents of automated screening argue that",
+      "There is admittedly some merit in the argument",
+      "it does not necessarily follow that",
+      "Algorithms are only as impartial as the data on which they are trained",
+      "should have no bearing on the decision"
+    ]
+  },
+  {
+    "id": "ma-t1a-s3",
+    "writingType": "ielts_task1_academic",
+    "stage": 3,
+    "promptId": "w3-t1a-01",
+    "paragraphs": [
+      "The bar chart compares the percentages of employees in six industries who worked fully remotely, in a hybrid arrangement or fully on-site in 2025.",
+      "Overall, flexible arrangements dominated in technology and finance, whereas fully on-site work remained the norm in healthcare, retail and manufacturing. Education fell between these two groups.",
+      "Technology stood out as the most flexible sector. By far the highest proportion of fully remote workers was found there, at 38%, and a further 47% worked in a hybrid arrangement, leaving only 15% on-site. Finance showed a similar but less pronounced pattern: hybrid work accounted for 52% of its employees, the highest hybrid figure of all six industries, while 30% worked on-site and 18% fully remotely.",
+      "The reverse pattern can be seen in the hands-on sectors. On-site work accounted for 85% of retail employees, 83% of those in manufacturing and 75% of those in healthcare, with fully remote work at just 4%, 3% and 6% respectively. Hybrid arrangements were also limited, ranging from 11% in retail to 19% in healthcare. Education was more evenly divided, with half of its staff on-site, 41% hybrid and only 9% fully remote."
+    ],
+    "wordCount": 189,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "Every figure matches the chart, and the overview in the second paragraph gives the big picture before any details."
+      },
+      {
+        "label": "Structure",
+        "text": "The industries are grouped by pattern (flexible sectors, hands-on sectors, education in between) instead of being listed one by one."
+      },
+      {
+        "label": "Linking",
+        "text": "\"The reverse pattern can be seen in...\" and \"respectively\" let you compare several numbers in one clear sentence."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Varied ways to report data, such as \"accounted for\", \"a further 47%\", \"ranging from... to...\" and \"half of its staff\", avoid repetition."
+      },
+      {
+        "label": "Grammar",
+        "text": "The past simple is used throughout because the data describe one year, 2025, which is now finished."
+      }
+    ],
+    "keyPhrases": [
+      "By far the highest proportion of",
+      "a further 47% worked in a hybrid arrangement",
+      "showed a similar but less pronounced pattern",
+      "The reverse pattern can be seen in",
+      "fully on-site work remained the norm in"
+    ]
+  },
+  {
+    "id": "ma-t1g-s3",
+    "writingType": "ielts_task1_gt",
+    "stage": 3,
+    "promptId": "w3-t1g-01",
+    "paragraphs": [
+      "Dear Sir or Madam,",
+      "I am writing to express my dissatisfaction with my home internet service, which has failed repeatedly over the past month. In that time, the connection has dropped on at least seven occasions, usually during working hours, and on two of those days it was unavailable for more than four hours. Each time I contacted your helpline, I was told that the problem had been resolved, only for it to return a few days later.",
+      "As I work from home, this has had a significant impact on my job. I have been cut off in the middle of video calls with clients, missed a deadline because I could not upload files, and on one occasion had to rent a desk at a coworking space at my own expense.",
+      "I would therefore request that you send a technician to inspect my line and equipment within the next week, rather than running further remote checks. I would also expect a partial refund for the days when the service was unavailable. If the problem continues, I will have no choice but to consider changing providers.",
+      "I look forward to your prompt response.",
+      "Yours faithfully,",
+      "Sam Taylor"
+    ],
+    "wordCount": 196,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "Each bullet point has its own paragraph: the problem and how often, the effect on work, and what the company should do."
+      },
+      {
+        "label": "Tone",
+        "text": "The letter is firm but polite. It states facts and clear requests and never becomes rude or emotional."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Specific details (\"seven occasions\", \"more than four hours\", \"rent a desk\") make the complaint concrete and believable."
+      },
+      {
+        "label": "Grammar",
+        "text": "The present perfect (\"has failed\", \"I have been cut off\") links past problems to the present situation."
+      },
+      {
+        "label": "Structure",
+        "text": "\"Dear Sir or Madam\" correctly matches \"Yours faithfully\", which is the right formal close when you do not know the reader's name."
+      }
+    ],
+    "keyPhrases": [
+      "I am writing to express my dissatisfaction with",
+      "only for it to return a few days later",
+      "this has had a significant impact on",
+      "I would therefore request that",
+      "I will have no choice but to"
+    ]
+  }
+]

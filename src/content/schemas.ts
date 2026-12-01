@@ -129,6 +129,8 @@ export type SpeakingPrompt = z.infer<typeof SpeakingPrompt>;
 
 // ---------- Vocabulary ----------
 export const VOCAB_CATEGORIES = ["general", "academic", "client"] as const;
+export const VOCAB_KINDS = ["word", "collocation", "phrasal-verb", "idiom"] as const;
+export type VocabKind = (typeof VOCAB_KINDS)[number];
 export const Register = z.enum(["neutral", "formal", "informal", "academic", "business"]);
 export const VocabItem = z
   .object({
@@ -146,8 +148,34 @@ export const VocabItem = z
     register: Register,
     commonMistake: NonEmpty,
     tags: z.array(NonEmpty).min(1),
+    // Learner-dictionary fields. Optional so older packs stay valid; new packs fill them.
+    kind: z.enum(VOCAB_KINDS).optional(), // derived for older items (see vocabKind)
+    cefr: z.enum(["B2", "C1", "C2"]).optional(), // derived from stage for older items (see vocabCefr)
+    family: z.array(NonEmpty).max(8).optional(), // "decide (verb)", "decision (noun)", "decisive (adjective)"
+    synonyms: z.array(NonEmpty).max(6).optional(),
+    opposites: z.array(NonEmpty).max(4).optional(),
+  })
+  .superRefine((v, ctx) => {
+    if (v.kind === "word" && v.phrase.trim().includes(" ") && !/^(a|an|the|to) /i.test(v.phrase.trim()))
+      ctx.addIssue({ code: "custom", path: ["phrase"], message: 'a "word" item is one word (the partners go in collocations)' });
+    if (v.kind === "word" && (!v.family || v.family.length === 0))
+      ctx.addIssue({ code: "custom", path: ["family"], message: "core words need their word family" });
   });
 export type VocabItem = z.infer<typeof VocabItem>;
+
+/** Kind of item for older packs that do not say: from the part of speech and shape. */
+export function vocabKind(v: Pick<VocabItem, "kind" | "pos" | "phrase">): VocabKind {
+  if (v.kind) return v.kind;
+  if (/phrasal/i.test(v.pos)) return "phrasal-verb";
+  if (/idiom/i.test(v.pos)) return "idiom";
+  if (!v.phrase.trim().includes(" ")) return "word";
+  return "collocation";
+}
+
+/** CEFR level for older packs that do not say: stage 1 = B2, stages 2-3 = C1, stage 4 = C2. */
+export function vocabCefr(v: Pick<VocabItem, "cefr" | "stage">): "B2" | "C1" | "C2" {
+  return v.cefr ?? (v.stage === 1 ? "B2" : v.stage === 4 ? "C2" : "C1");
+}
 
 // ---------- Grammar ----------
 export const GrammarItem = z
@@ -300,8 +328,131 @@ export const ReadingArticle = z
     if (new Set(phrases).size !== phrases.length) {
       ctx.addIssue({ code: "custom", path: ["glossary"], message: "glossary phrases must be unique" });
     }
+    const text = article.body.join(" ").toLowerCase();
+    article.glossary.forEach((g, i) => {
+      if (!text.includes(g.phrase.toLowerCase())) {
+        ctx.addIssue({ code: "custom", path: ["glossary", i, "phrase"], message: `glossary phrase "${g.phrase}" must appear in the body exactly as written` });
+      }
+    });
   });
 export type ReadingArticle = z.infer<typeof ReadingArticle>;
+
+// ---------- Listening (in-app, read aloud by the browser's en-US voices) ----------
+export const ListeningItem = z
+  .object({
+    id: Id,
+    stage: Stage,
+    kind: z.enum(["dialogue", "talk"]),
+    topic: NonEmpty,
+    title: NonEmpty,
+    setting: NonEmpty, // one sentence: who is talking, where, why
+    speakers: z
+      .array(z.object({ id: z.string().regex(/^[A-Z]$/), name: NonEmpty, role: NonEmpty, voice: z.enum(["female", "male"]) }))
+      .min(1)
+      .max(3),
+    lines: z.array(z.object({ speaker: z.string().regex(/^[A-Z]$/), text: NonEmpty })).min(6).max(40),
+    glossary: z.array(z.object({ phrase: NonEmpty, meaning: NonEmpty, vocabId: Id.optional() })).min(4).max(10),
+    questions: z.array(ReadingQuestion).length(5),
+    dictation: z.array(NonEmpty).length(3), // sentences copied exactly from the lines
+  })
+  .superRefine((l, ctx) => {
+    const ids = new Set(l.speakers.map((s) => s.id));
+    if (l.kind === "talk" && l.speakers.length !== 1) ctx.addIssue({ code: "custom", path: ["speakers"], message: "a talk has exactly one speaker" });
+    if (l.kind === "dialogue" && l.speakers.length < 2) ctx.addIssue({ code: "custom", path: ["speakers"], message: "a dialogue has 2-3 speakers" });
+    l.lines.forEach((line, i) => {
+      if (!ids.has(line.speaker)) ctx.addIssue({ code: "custom", path: ["lines", i, "speaker"], message: `unknown speaker ${line.speaker}` });
+    });
+    const words = l.lines.map((x) => x.text).join(" ").trim().split(/\s+/).filter(Boolean).length;
+    const ranges: Record<Stage, readonly [number, number]> = { 1: [180, 380], 2: [280, 480], 3: [380, 620], 4: [480, 780] };
+    const [min, max] = ranges[l.stage];
+    if (words < min || words > max) ctx.addIssue({ code: "custom", path: ["lines"], message: `stage ${l.stage} listening needs ${min}-${max} words; has ${words}` });
+    const all = l.lines.map((x) => x.text).join(" ");
+    l.dictation.forEach((d, i) => {
+      if (!all.includes(d)) ctx.addIssue({ code: "custom", path: ["dictation", i], message: "dictation sentence must be copied exactly from a line" });
+    });
+    l.glossary.forEach((g, i) => {
+      if (!all.toLowerCase().includes(g.phrase.toLowerCase()))
+        ctx.addIssue({ code: "custom", path: ["glossary", i, "phrase"], message: `glossary phrase "${g.phrase}" must appear in the lines` });
+    });
+  });
+export type ListeningItem = z.infer<typeof ListeningItem>;
+
+// ---------- Sentence bank ----------
+export const SENTENCE_FUNCTIONS = [
+  "giving-opinion",
+  "agreeing",
+  "disagreeing",
+  "conceding",
+  "contrasting",
+  "adding",
+  "cause",
+  "result",
+  "examples",
+  "emphasis",
+  "hedging",
+  "sequencing",
+  "describing-trends",
+  "comparing-data",
+  "describing-a-process",
+  "concluding",
+  "email-opening",
+  "email-requests",
+  "email-follow-up",
+  "email-closing",
+  "bad-news",
+  "meetings-and-calls",
+  "clarifying",
+  "persuading",
+] as const;
+export const SentenceFunction = z.enum(SENTENCE_FUNCTIONS);
+export type SentenceFunction = z.infer<typeof SentenceFunction>;
+
+export const SentencePattern = z.object({
+  id: Id,
+  function: SentenceFunction,
+  stage: Stage,
+  register: Register,
+  pattern: NonEmpty, // reusable frame with ___ for the slots, e.g. "Not only ___, but ___ as well."
+  use: NonEmpty, // when to use it, simple English
+  examples: z.array(NonEmpty).length(3),
+  note: NonEmpty, // common mistake or usage note
+  drill: z.object({
+    unscramble: NonEmpty, // one natural sentence using the pattern, 6-16 words; the app shuffles its words
+    gap: z.object({ prompt: z.string().includes("____"), answer: NonEmpty, accept: z.array(NonEmpty).default([]) }),
+    transform: z.object({
+      instruction: NonEmpty, // e.g. "Make it more formal using the pattern."
+      prompt: NonEmpty, // the plain sentence to rewrite
+      answer: NonEmpty,
+      accept: z.array(NonEmpty).default([]),
+    }),
+  }),
+});
+export type SentencePattern = z.infer<typeof SentencePattern>;
+
+// ---------- Model answers ----------
+export const ModelAnswer = z
+  .object({
+    id: Id,
+    writingType: WritingType,
+    stage: Stage,
+    promptId: Id, // the WritingPrompt this answers
+    paragraphs: z.array(NonEmpty).min(1).max(8),
+    wordCount: z.number().int().positive(),
+    notes: z
+      .array(z.object({ label: z.enum(["Structure", "Linking", "Vocabulary", "Grammar", "Tone", "Task"]), text: NonEmpty }))
+      .min(4)
+      .max(6),
+    keyPhrases: z.array(NonEmpty).length(5),
+  })
+  .superRefine((m, ctx) => {
+    const actual = m.paragraphs.join(" ").trim().split(/\s+/).filter(Boolean).length;
+    if (m.wordCount !== actual) ctx.addIssue({ code: "custom", path: ["wordCount"], message: `wordCount is ${m.wordCount}; paragraphs contain ${actual}` });
+    const text = m.paragraphs.join(" ").toLowerCase();
+    m.keyPhrases.forEach((k, i) => {
+      if (!text.includes(k.toLowerCase())) ctx.addIssue({ code: "custom", path: ["keyPhrases", i], message: `key phrase "${k}" must appear in the answer` });
+    });
+  });
+export type ModelAnswer = z.infer<typeof ModelAnswer>;
 
 // ---------- Sources and tips ----------
 export const Source = z.object({

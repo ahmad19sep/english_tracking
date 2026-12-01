@@ -1,0 +1,1994 @@
+[
+  {
+    "id": "sp-contrasting-01",
+    "function": "contrasting",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___, whereas ___.",
+    "use": "Use it to show a clear difference between two facts in the same sentence.",
+    "examples": [
+      "The old website was built for desktop users, whereas the new one works well on phones.",
+      "Some students learn best by reading, whereas others need to practice out loud.",
+      "Rents in the city center have doubled, whereas wages have barely moved."
+    ],
+    "note": "Use whereas for a direct contrast between two things, not for a surprising result. Say \"Although it rained, we went out,\" not \"Whereas it rained, we went out.\" Put a comma before whereas in the middle of a sentence.",
+    "drill": {
+      "unscramble": "I prefer bold colors, whereas the client wants a minimal look.",
+      "gap": {
+        "prompt": "Freelancers can choose their projects, ____ employees usually work on whatever is assigned to them.",
+        "answer": "whereas",
+        "accept": [
+          "while"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the two sentences into one using the pattern.",
+        "prompt": "Email is good for detailed requests. A quick call is better for solving urgent problems.",
+        "answer": "Email is good for detailed requests, whereas a quick call is better for solving urgent problems.",
+        "accept": [
+          "Whereas email is good for detailed requests, a quick call is better for solving urgent problems.",
+          "A quick call is better for solving urgent problems, whereas email is good for detailed requests."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-02",
+    "function": "contrasting",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___. However, ___.",
+    "use": "Use it to start a new sentence that contrasts with the one before.",
+    "examples": [
+      "The design looks great on desktop. However, several buttons are too small on mobile.",
+      "Online courses are flexible. However, many learners find it hard to stay motivated without a teacher.",
+      "The city has built new bike lanes. However, most residents still drive to work."
+    ],
+    "note": "However usually starts a new sentence and is followed by a comma. Do not join two full sentences with only a comma before it: \"The plan is good, however it is expensive\" is wrong. Use a period or a semicolon instead.",
+    "drill": {
+      "unscramble": "The prototype impressed everyone. However, the client rejected it because of the cost.",
+      "gap": {
+        "prompt": "The new tool saves time. ____, it costs three times as much as the old one.",
+        "answer": "However",
+        "accept": [
+          "Nevertheless",
+          "Even so",
+          "Still",
+          "On the other hand"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more formal written style using the pattern.",
+        "prompt": "The app is popular with young people, but older users find it confusing.",
+        "answer": "The app is popular with young people. However, older users find it confusing.",
+        "accept": [
+          "The app is popular with young people; however, older users find it confusing.",
+          "The app is popular with young people. Older users, however, find it confusing."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-03",
+    "function": "contrasting",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Unlike ___, ___.",
+    "use": "Use it to compare two people or things and show how one is different.",
+    "examples": [
+      "Unlike most agencies, we give every client a fixed price before work begins.",
+      "Unlike paper books, e-books can be updated after they are published.",
+      "Unlike her manager, she prefers to deal with problems by phone."
+    ],
+    "note": "Unlike is followed by a noun or pronoun, not a full clause. Say \"Unlike my old job, this one...\", not \"Unlike I worked before...\". Compare like with like: \"Unlike Paris, London is...\", not \"Unlike Paris, London's weather is...\".",
+    "drill": {
+      "unscramble": "Unlike our competitors, we answer every support ticket within an hour.",
+      "gap": {
+        "prompt": "____ the previous version, the new app works without an internet connection.",
+        "answer": "Unlike",
+        "accept": [
+          "In contrast to",
+          "Compared with",
+          "Compared to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "My brother enjoys public speaking, but I don't.",
+        "answer": "Unlike my brother, I don't enjoy public speaking.",
+        "accept": [
+          "Unlike my brother, I do not enjoy public speaking.",
+          "I don't enjoy public speaking, unlike my brother.",
+          "I do not enjoy public speaking, unlike my brother.",
+          "Unlike my brother, I dislike public speaking."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-04",
+    "function": "contrasting",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "On the one hand, ___. On the other hand, ___.",
+    "use": "Use it to compare two sides of a situation, often before you give your own view.",
+    "examples": [
+      "On the one hand, working from home saves time. On the other hand, it can feel lonely.",
+      "On the one hand, a lower price would win the project. On the other hand, it would leave us with almost no profit.",
+      "On the one hand, social media helps small businesses find customers. On the other hand, it takes hours every week to manage."
+    ],
+    "note": "On the other hand introduces an opposite point, not an extra one, so do not use it to mean \"also.\" You can use it without \"on the one hand,\" but never say \"on the another hand\" or \"in the other hand.\"",
+    "drill": {
+      "unscramble": "On the one hand, a fixed price feels safe. On the other hand, it limits flexibility.",
+      "gap": {
+        "prompt": "On the one hand, the new office is closer to home. ____, the rent is much higher.",
+        "answer": "On the other hand",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern to show both sides.",
+        "prompt": "Freelancing gives you freedom, but your income is not stable.",
+        "answer": "On the one hand, freelancing gives you freedom. On the other hand, your income is not stable.",
+        "accept": [
+          "On the one hand, freelancing gives you freedom; on the other hand, your income is not stable.",
+          "On the one hand, freelancing gives you freedom, but on the other hand, your income is not stable.",
+          "On the one hand, freelancing gives you freedom. On the other hand, your income isn't stable.",
+          "On the one hand, freelancing gives you freedom; on the other hand, your income isn't stable.",
+          "On the one hand freelancing gives you freedom. On the other hand your income is not stable."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-05",
+    "function": "contrasting",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "In contrast to ___, ___.",
+    "use": "Use it in formal writing to compare two things and stress how different they are.",
+    "examples": [
+      "In contrast to last year's campaign, this year's ads focus on video rather than images.",
+      "In contrast to traditional classrooms, online programs let students set their own pace.",
+      "In contrast to the rest of the team, the designers favored a slower, more careful launch."
+    ],
+    "note": "In contrast to is followed by a noun, not a full clause. Do not mix it up with \"By contrast,\" or \"In contrast,\" which start a new sentence and are followed by a comma.",
+    "drill": {
+      "unscramble": "In contrast to large firms, freelancers rarely have a dedicated legal team.",
+      "gap": {
+        "prompt": "____ the first draft, the final report is clear and well organized.",
+        "answer": "In contrast to",
+        "accept": [
+          "Unlike",
+          "Compared with",
+          "Compared to",
+          "As opposed to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "Our old supplier was always late, but the new one delivers on time.",
+        "answer": "In contrast to our old supplier, the new one delivers on time.",
+        "accept": [
+          "In contrast to our old supplier, the new one always delivers on time.",
+          "In contrast to the old supplier, the new one delivers on time.",
+          "In contrast to our old supplier, our new supplier delivers on time.",
+          "In contrast to our old supplier, the new supplier delivers on time.",
+          "In contrast to our old supplier, our new one delivers on time."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-06",
+    "function": "contrasting",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "While ___, ___.",
+    "use": "Use it to put two contrasting facts side by side in one sentence.",
+    "examples": [
+      "While the first version focused on speed, the second puts security first.",
+      "While some managers want daily updates, others are happy with a weekly summary.",
+      "While the population of the capital is growing, many rural towns are getting smaller."
+    ],
+    "note": "While can mean \"at the same time\" or \"but in contrast,\" so make the meaning clear. Do not add \"but\" after the while-clause: \"While I like it, but it is expensive\" is wrong.",
+    "drill": {
+      "unscramble": "While I enjoy writing code, I find client calls quite stressful.",
+      "gap": {
+        "prompt": "____ email is fine for routine updates, a call works better for sensitive issues.",
+        "answer": "While",
+        "accept": [
+          "Whereas",
+          "Although",
+          "Though"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the two sentences into one using the pattern.",
+        "prompt": "Junior staff want more training. Senior staff want more flexibility.",
+        "answer": "While junior staff want more training, senior staff want more flexibility.",
+        "accept": [
+          "While senior staff want more flexibility, junior staff want more training.",
+          "While junior staff want more training, senior staff want more flexibility instead."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-07",
+    "function": "contrasting",
+    "stage": 2,
+    "register": "business",
+    "pattern": "The main difference between ___ is that ___.",
+    "use": "Use it to explain clearly how two options are different, for example when a client must choose.",
+    "examples": [
+      "The main difference between the two packages is that the premium one includes monthly reports.",
+      "The main difference between a template site and a custom site is that a custom site is built around your exact needs.",
+      "The main difference between the two candidates is that one has managed a team before."
+    ],
+    "note": "Say \"the difference between A and B,\" not \"the difference of A and B\" or \"between A with B.\" Follow \"is that\" with a full clause; \"the difference is because\" is wrong.",
+    "drill": {
+      "unscramble": "The main difference between the two plans is that one includes hosting.",
+      "gap": {
+        "prompt": "The main ____ the two offers is that the second one includes training.",
+        "answer": "difference between",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "Both laptops are similar, but the cheaper one has less memory.",
+        "answer": "The main difference between the two laptops is that the cheaper one has less memory.",
+        "accept": [
+          "The main difference between the laptops is that the cheaper one has less memory.",
+          "The main difference between the two laptops is that the cheaper laptop has less memory."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-08",
+    "function": "contrasting",
+    "stage": 2,
+    "register": "business",
+    "pattern": "___, as opposed to ___.",
+    "use": "Use it to make clear which of two things you mean, and which you do not mean.",
+    "examples": [
+      "We need a full redesign, as opposed to a few quick fixes.",
+      "The course focuses on practical skills, as opposed to theory.",
+      "Most of our traffic comes from search, as opposed to social media."
+    ],
+    "note": "As opposed to is followed by a noun, an -ing form or a phrase that matches the first part (\"per project, as opposed to by the hour\"). Do not confuse it with \"opposite to,\" which is about physical position. It is common in speech and business writing but sounds heavy if you use it too often.",
+    "drill": {
+      "unscramble": "We charge per project, as opposed to by the hour.",
+      "gap": {
+        "prompt": "The client wants a long-term partner, ____ a one-off contractor.",
+        "answer": "as opposed to",
+        "accept": [
+          "rather than",
+          "instead of",
+          "not"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one sentence using the pattern.",
+        "prompt": "We want to fix the cause of the problem. We don't just want to treat the symptoms.",
+        "answer": "We want to fix the cause of the problem, as opposed to just treating the symptoms.",
+        "accept": [
+          "We want to fix the cause of the problem as opposed to just treating the symptoms.",
+          "We want to fix the cause of the problem, as opposed to treating the symptoms.",
+          "We want to fix the cause of the problem as opposed to treating the symptoms.",
+          "We want to fix the cause of the problem, as opposed to simply treating the symptoms.",
+          "We want to fix the cause of the problem as opposed to simply treating the symptoms.",
+          "We want to fix the cause of the problem, as opposed to only treating the symptoms."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-09",
+    "function": "contrasting",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "___. By contrast, ___.",
+    "use": "Use it in formal writing to start a sentence that describes something very different from what you just said.",
+    "examples": [
+      "Sales in the first quarter were flat. By contrast, the second quarter saw strong growth.",
+      "The old process required five approvals. By contrast, the new one needs only two.",
+      "Large cities often struggle with housing costs. By contrast, many small towns struggle to keep young people."
+    ],
+    "note": "By contrast compares two different things. Do not use it for a surprising result in the same situation; use \"however\" or \"nevertheless\" for that. \"In contrast\" is also correct; \"on contrast\" is not.",
+    "drill": {
+      "unscramble": "Most of our clients pay promptly. By contrast, this one ignores every invoice.",
+      "gap": {
+        "prompt": "Demand for print ads has fallen. ____, spending on video keeps rising.",
+        "answer": "By contrast",
+        "accept": [
+          "In contrast",
+          "However",
+          "On the other hand",
+          "Meanwhile"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as two formal sentences using the pattern.",
+        "prompt": "Older employees mostly prefer meetings in person, but younger ones are comfortable with video calls.",
+        "answer": "Older employees mostly prefer meetings in person. By contrast, younger ones are comfortable with video calls.",
+        "accept": [
+          "Older employees mostly prefer meetings in person. In contrast, younger ones are comfortable with video calls.",
+          "Older employees mostly prefer meetings in person; by contrast, younger ones are comfortable with video calls.",
+          "Older employees mostly prefer meetings in person. By contrast, younger employees are comfortable with video calls.",
+          "Older employees mostly prefer in-person meetings. By contrast, younger ones are comfortable with video calls.",
+          "Older employees mostly prefer in-person meetings. By contrast, younger employees are comfortable with video calls."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-10",
+    "function": "contrasting",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "___ differs from ___ in that ___.",
+    "use": "Use it in careful writing to name one exact way in which two things are different.",
+    "examples": [
+      "This approach differs from earlier ones in that it puts users at the center of every decision.",
+      "Remote teams differ from office teams in that most communication happens in writing.",
+      "A proposal differs from a quote in that it explains not only the price but also the plan."
+    ],
+    "note": "Use \"differ from,\" not \"differ than.\" \"Differ with\" someone means to disagree with them. After \"in that,\" use a full clause with a subject and a verb.",
+    "drill": {
+      "unscramble": "Our service differs from theirs in that we offer unlimited revisions.",
+      "gap": {
+        "prompt": "Coaching differs from mentoring ____ it usually focuses on one specific skill.",
+        "answer": "in that",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more academic style using the pattern.",
+        "prompt": "Podcasts and radio are different because you can listen to podcasts whenever you want.",
+        "answer": "Podcasts differ from radio in that listeners can choose when to listen.",
+        "accept": [
+          "Podcasts differ from radio in that listeners can choose when to listen to them.",
+          "Podcasts differ from radio in that they can be heard at any time.",
+          "Podcasts differ from radio in that they can be played at any time.",
+          "Podcasts differ from radio in that you can listen to them whenever you want.",
+          "Podcasts differ from radio in that you can listen to podcasts whenever you want.",
+          "Podcasts differ from radio in that you can listen to them at any time.",
+          "Podcasts differ from radio in that they can be heard whenever you want."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-11",
+    "function": "contrasting",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Where ___, ___.",
+    "use": "Use it in formal writing to set two contrasting situations, views or ways of acting side by side.",
+    "examples": [
+      "Where one manager sees a risk, another sees an opportunity.",
+      "Where earlier websites relied on heavy text, modern ones rely on images and white space.",
+      "Where some students panic before exams, others become more focused."
+    ],
+    "note": "Here \"where\" means \"whereas\"; it is not about a place. It works best with two parallel clauses of similar length. Avoid it in casual speech, where it can sound confusing.",
+    "drill": {
+      "unscramble": "Where my old laptop took minutes to start, this one is ready in seconds.",
+      "gap": {
+        "prompt": "____ the first proposal was vague about costs, the second lists every item in detail.",
+        "answer": "Where",
+        "accept": [
+          "Whereas",
+          "While"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a formal style using the pattern.",
+        "prompt": "Some clients want a lot of updates, but others just want the final result.",
+        "answer": "Where some clients want a lot of updates, others just want the final result.",
+        "accept": [
+          "Where some clients want a lot of updates, others want only the final result.",
+          "Where some clients want frequent updates, others just want the final result.",
+          "Where some clients want frequent updates, others want only the final result.",
+          "Where some clients want many updates, others just want the final result.",
+          "Where some clients want regular updates, others just want the final result."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-12",
+    "function": "contrasting",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "___ is one thing; ___ is quite another.",
+    "use": "Use it to say that two things that seem similar are very different, usually that the second is much harder.",
+    "examples": [
+      "Writing a good plan is one thing; getting the whole team to follow it is quite another.",
+      "Getting a client to say yes is one thing; getting them to pay on time is quite another.",
+      "Passing a grammar test is one thing; speaking naturally in a meeting is quite another."
+    ],
+    "note": "Use the same grammar on both sides, usually two -ing forms or two nouns. You can also say \"...is something else entirely.\" Do not say \"is one thing and another thing.\"",
+    "drill": {
+      "unscramble": "Winning a new client is one thing; keeping them is quite another.",
+      "gap": {
+        "prompt": "Having great ideas is one thing; turning them into a working product is ____.",
+        "answer": "quite another",
+        "accept": [
+          "quite another thing",
+          "quite another matter",
+          "another thing entirely",
+          "another thing altogether",
+          "another matter",
+          "another matter entirely",
+          "something else entirely",
+          "something else altogether",
+          "a different matter",
+          "a different matter entirely"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern to stress the contrast.",
+        "prompt": "Learning the rules of grammar is easy, but using them correctly when you speak is much harder.",
+        "answer": "Learning the rules of grammar is one thing; using them correctly when you speak is quite another.",
+        "accept": [
+          "Learning the rules of grammar is one thing, using them correctly when you speak is quite another.",
+          "Learning the rules of grammar is one thing. Using them correctly when you speak is quite another.",
+          "Learning the rules of grammar is one thing, but using them correctly when you speak is quite another.",
+          "Learning the rules of grammar is one thing; using them correctly when you speak is quite another thing.",
+          "Learning the rules of grammar is one thing; using them correctly when you speak is another thing entirely.",
+          "Learning the rules of grammar is one thing; using them correctly when you speak is something else entirely.",
+          "Learning grammar rules is one thing; using them correctly when you speak is quite another."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-contrasting-13",
+    "function": "contrasting",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "It's not so much ___ as ___.",
+    "use": "Use it to correct a simple explanation and replace it with a more accurate one.",
+    "examples": [
+      "It's not so much the price that worries the client as the long timeline.",
+      "It's not so much that the team lacks talent as that it lacks direction.",
+      "For many learners, it's not so much grammar that holds them back as the fear of making mistakes."
+    ],
+    "note": "Keep both parts parallel: two nouns, two clauses or two -ing forms. Use \"as\" in the second part, not \"but\" or \"than\": \"not so much X but Y\" is a common mistake.",
+    "drill": {
+      "unscramble": "It's not so much the cost that bothers me as the delay.",
+      "gap": {
+        "prompt": "It's not ____ the money that matters to her as the chance to learn.",
+        "answer": "so much",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern to make the point more precise.",
+        "prompt": "The team isn't really lazy. The real issue is that they're tired.",
+        "answer": "It's not so much that the team is lazy as that they're tired.",
+        "accept": [
+          "It's not so much that the team is lazy as that they are tired.",
+          "It is not so much that the team is lazy as that they are tired.",
+          "It is not so much that the team is lazy as that they're tired.",
+          "It isn't so much that the team is lazy as that they're tired.",
+          "It isn't so much that the team is lazy as that they are tired.",
+          "The team is not so much lazy as tired.",
+          "The team isn't so much lazy as tired."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-01",
+    "function": "adding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___. In addition, ___.",
+    "use": "Use it to add another point that supports what you just said.",
+    "examples": [
+      "The new layout is easier to read. In addition, it loads faster on mobile.",
+      "Regular exercise improves your mood. In addition, it helps you sleep better.",
+      "We will redesign your home page. In addition, we will set up basic analytics."
+    ],
+    "note": "In addition is followed by a comma and a full sentence. Before a noun or an -ing form, use \"in addition to\": \"In addition to the design, we...\".",
+    "drill": {
+      "unscramble": "The course is free. In addition, students receive a certificate at the end.",
+      "gap": {
+        "prompt": "The hotel is close to the conference center. ____, it offers free airport transfers.",
+        "answer": "In addition",
+        "accept": [
+          "Also",
+          "Additionally",
+          "Furthermore",
+          "Moreover",
+          "What's more",
+          "What is more",
+          "Besides",
+          "On top of that",
+          "Plus"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as two sentences using the pattern.",
+        "prompt": "The software is cheap, and it is also easy to learn.",
+        "answer": "The software is cheap. In addition, it is easy to learn.",
+        "accept": [
+          "The software is cheap. In addition, it's easy to learn.",
+          "The software is cheap; in addition, it is easy to learn.",
+          "The software is inexpensive. In addition, it is easy to learn."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-02",
+    "function": "adding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "As well as ___, ___.",
+    "use": "Use it to mention one thing and then add a second, often more important, one.",
+    "examples": [
+      "As well as building websites, we offer monthly maintenance.",
+      "As well as improving your vocabulary, reading helps you understand how arguments are built.",
+      "As well as being cheaper, public transportation is better for the environment."
+    ],
+    "note": "At the start of a sentence, follow \"as well as\" with a noun or an -ing form: \"As well as designing logos, she...\", not \"As well as she designs logos, ...\".",
+    "drill": {
+      "unscramble": "As well as writing the code, she tested every feature herself.",
+      "gap": {
+        "prompt": "____ managing the budget, she is responsible for hiring new staff.",
+        "answer": "As well as",
+        "accept": [
+          "In addition to",
+          "Besides",
+          "Apart from",
+          "Aside from"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "He speaks Spanish, and he speaks French too.",
+        "answer": "As well as Spanish, he speaks French.",
+        "accept": [
+          "As well as speaking Spanish, he speaks French.",
+          "As well as French, he speaks Spanish.",
+          "He speaks French as well as Spanish.",
+          "He speaks Spanish as well as French."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-03",
+    "function": "adding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___. What's more, ___.",
+    "use": "Use it in speech or friendly writing to add a stronger point.",
+    "examples": [
+      "The new tool is easy to use. What's more, it's completely free.",
+      "She finished the project early. What's more, she came in under budget.",
+      "Cycling to work saves money. What's more, it keeps you fit."
+    ],
+    "note": "What's more often adds the strongest point in your argument. It is fine in emails and conversation but too casual for a formal essay; use \"furthermore\" there.",
+    "drill": {
+      "unscramble": "The apartment is close to work. What's more, the rent is very reasonable.",
+      "gap": {
+        "prompt": "The workshop was really useful. ____, the speakers stayed afterward to answer questions.",
+        "answer": "What's more",
+        "accept": [
+          "What is more",
+          "In addition",
+          "Also",
+          "Plus",
+          "On top of that",
+          "Besides",
+          "Furthermore",
+          "Moreover",
+          "Additionally"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern to add the second point more strongly.",
+        "prompt": "This hosting plan is cheap, and it also includes daily backups.",
+        "answer": "This hosting plan is cheap. What's more, it includes daily backups.",
+        "accept": [
+          "This hosting plan is cheap. What is more, it includes daily backups.",
+          "This hosting plan is cheap. What's more, it also includes daily backups.",
+          "This hosting plan is cheap; what's more, it includes daily backups.",
+          "This hosting plan is cheap, and what's more, it includes daily backups."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-04",
+    "function": "adding",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Besides ___, ___.",
+    "use": "Use it to add something to a point that you have already mentioned.",
+    "examples": [
+      "Besides the cost, we need to think about how long the project will take.",
+      "Besides working full time, he is studying for an MBA.",
+      "Besides being fun, group projects teach students how to share responsibility."
+    ],
+    "note": "Besides (with s) means \"in addition to.\" Beside (no s) means \"next to.\" After besides, use a noun or an -ing form, not a full clause.",
+    "drill": {
+      "unscramble": "Besides teaching English, she runs a small translation business.",
+      "gap": {
+        "prompt": "____ the price, what else should we consider before we choose a supplier?",
+        "answer": "Besides",
+        "accept": [
+          "Apart from",
+          "Aside from",
+          "Other than",
+          "As well as",
+          "In addition to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one sentence using the pattern.",
+        "prompt": "He designs websites. He also writes the content for them.",
+        "answer": "Besides designing websites, he writes the content for them.",
+        "accept": [
+          "Besides designing websites, he also writes the content for them.",
+          "Besides designing websites, he writes their content.",
+          "Besides designing websites, he also writes their content.",
+          "Besides designing the websites, he writes the content for them.",
+          "Besides designing the websites, he also writes the content for them."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-05",
+    "function": "adding",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "In addition to ___, ___.",
+    "use": "Use it to add a new point to one that the reader already knows about.",
+    "examples": [
+      "In addition to the website, the package includes a set of social media templates.",
+      "In addition to improving efficiency, automation reduces human error.",
+      "In addition to their regular classes, students must complete a research project."
+    ],
+    "note": "The \"to\" here is a preposition, not part of an infinitive, so use a noun or an -ing form after it: \"In addition to improving...\", not \"In addition to improve...\".",
+    "drill": {
+      "unscramble": "In addition to fixing the bugs, we improved the loading speed.",
+      "gap": {
+        "prompt": "____ writing the proposal, I prepared a short presentation for the client.",
+        "answer": "In addition to",
+        "accept": [
+          "As well as",
+          "Besides",
+          "Apart from",
+          "Aside from"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "We'll build the app, and we'll also train your staff to use it.",
+        "answer": "In addition to building the app, we will train your staff to use it.",
+        "accept": [
+          "In addition to building the app, we'll train your staff to use it.",
+          "In addition to building the app, we will also train your staff to use it.",
+          "In addition to building the app, we'll also train your staff to use it.",
+          "In addition to building the app, we will train your staff in how to use it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-06",
+    "function": "adding",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "___. Furthermore, ___.",
+    "use": "Use it in formal writing to add another point that makes your argument stronger.",
+    "examples": [
+      "The current system is slow. Furthermore, it no longer receives security updates.",
+      "Flexible hours can improve staff morale. Furthermore, they may reduce the number of sick days.",
+      "The proposal is within budget. Furthermore, it can be delivered in six weeks."
+    ],
+    "note": "Furthermore is formal. It suits essays, reports and proposals but sounds stiff in a chat. Use it to add a new point, not to repeat the same point in different words.",
+    "drill": {
+      "unscramble": "The plan is affordable. Furthermore, it can be completed within a month.",
+      "gap": {
+        "prompt": "Online learning allows students to study at their own pace. ____, it removes the cost of travel.",
+        "answer": "Furthermore",
+        "accept": [
+          "Moreover",
+          "In addition",
+          "Additionally",
+          "Also",
+          "What's more",
+          "What is more",
+          "Besides",
+          "On top of that"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally as two sentences using the pattern.",
+        "prompt": "The building is old, and on top of that it's really expensive to heat.",
+        "answer": "The building is old. Furthermore, it is very expensive to heat.",
+        "accept": [
+          "The building is old. Furthermore, it is extremely expensive to heat.",
+          "The building is old. Furthermore, it is expensive to heat.",
+          "The building is old. Furthermore, it is very costly to heat.",
+          "The building is old. Furthermore, it is costly to heat.",
+          "The building is old. Furthermore, it's very expensive to heat.",
+          "The building is old; furthermore, it is very expensive to heat.",
+          "The building is old; furthermore, it is extremely expensive to heat."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-07",
+    "function": "adding",
+    "stage": 2,
+    "register": "informal",
+    "pattern": "___. On top of that, ___.",
+    "use": "Use it in conversation and chats to add one more point, often one more problem.",
+    "examples": [
+      "The deadline has moved forward. On top of that, two of our developers are on vacation.",
+      "The course is cheap. On top of that, you can take it at your own pace.",
+      "Housing is expensive in the city. On top of that, commuting takes hours."
+    ],
+    "note": "On top of that is informal to neutral. It is great in calls and chats, but in a formal report choose \"in addition\" or \"furthermore.\" It often adds a second problem to a first one.",
+    "drill": {
+      "unscramble": "The flight was delayed. On top of that, my luggage was lost.",
+      "gap": {
+        "prompt": "The client changed the brief twice. ____, they asked us to finish a week early.",
+        "answer": "On top of that",
+        "accept": [
+          "What's more",
+          "What is more",
+          "In addition",
+          "Besides",
+          "Also",
+          "Furthermore",
+          "Moreover",
+          "Plus"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in natural spoken English using the pattern.",
+        "prompt": "The supplier is late again, and it has also raised its prices.",
+        "answer": "The supplier is late again. On top of that, it has raised its prices.",
+        "accept": [
+          "The supplier is late again. On top of that, it has also raised its prices.",
+          "The supplier is late again. On top of that, it's raised its prices.",
+          "The supplier is late again. On top of that, they've raised their prices.",
+          "The supplier is late again. On top of that, they have raised their prices.",
+          "The supplier is late again, and on top of that, it has raised its prices.",
+          "The supplier is late again, and on top of that, they've raised their prices."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-08",
+    "function": "adding",
+    "stage": 2,
+    "register": "business",
+    "pattern": "Just to add to that, ___.",
+    "use": "Use it in meetings and calls to add a point to what the last speaker said.",
+    "examples": [
+      "Just to add to that, the client has asked for weekly progress reports.",
+      "Just to add to what Maria said, server costs will go up when we add more users.",
+      "Just to add to that, we should test the new checkout on older phones too."
+    ],
+    "note": "This is a natural spoken phrase for meetings and calls. Use it only when your point connects to what was just said. In writing, \"In addition\" or \"I would also add that\" sounds better.",
+    "drill": {
+      "unscramble": "Just to add to that, the client wants a mobile version too.",
+      "gap": {
+        "prompt": "Just to ____ that, we should also check the site on older browsers.",
+        "answer": "add to",
+        "accept": [
+          "build on"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as a natural way to add to a colleague's point in a meeting, using the pattern.",
+        "prompt": "And another thing about that: the deadline is also very tight.",
+        "answer": "Just to add to that, the deadline is also very tight.",
+        "accept": [
+          "Just to add to that, the deadline is very tight.",
+          "Just to add to that, the deadline is very tight too.",
+          "Just to add to that, the deadline is also really tight.",
+          "Just to add to that, the deadline is really tight too.",
+          "Just to add to that the deadline is also very tight."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-09",
+    "function": "adding",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Not only does ___, but ___ also ___.",
+    "use": "Use it to add a second point and make the whole statement sound more impressive.",
+    "examples": [
+      "Not only does the new system save time, but it also reduces errors.",
+      "Not only did she finish the project early, but she also came in under budget.",
+      "Not only is the course affordable, but it is also recognized by employers."
+    ],
+    "note": "When a sentence starts with \"Not only,\" invert the subject and the verb: \"Not only does it save...\", not \"Not only it saves...\". Remember \"also\" in the second part.",
+    "drill": {
+      "unscramble": "Not only does the app track spending, but it also suggests savings.",
+      "gap": {
+        "prompt": "Not only ____ the agency miss the deadline, but it also ignored our emails.",
+        "answer": "did",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern to add emphasis.",
+        "prompt": "The new design looks better, and it also loads faster.",
+        "answer": "Not only does the new design look better, but it also loads faster.",
+        "accept": [
+          "Not only does the new design look better but it also loads faster.",
+          "Not only does the new design look better, it also loads faster.",
+          "Not only does the new design look better, but it loads faster too.",
+          "Not only does the new design look better, but it also loads more quickly."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-10",
+    "function": "adding",
+    "stage": 3,
+    "register": "neutral",
+    "pattern": "___, not to mention ___.",
+    "use": "Use it to add a final point that makes your argument even stronger.",
+    "examples": [
+      "Hiring a full-time developer is expensive, not to mention the cost of training them.",
+      "The commute takes two hours, not to mention the stress of crowded trains.",
+      "The redesign should improve sales, not to mention the boost to our brand image."
+    ],
+    "note": "Not to mention is usually followed by a noun or an -ing form, and sometimes by \"that\" plus a clause. In writing, it adds to the point before it, so do not start a new sentence with it.",
+    "drill": {
+      "unscramble": "The job pays well, not to mention the excellent health benefits.",
+      "gap": {
+        "prompt": "Moving the whole site would take weeks, ____ the risk of losing data.",
+        "answer": "not to mention",
+        "accept": [
+          "to say nothing of",
+          "as well as",
+          "plus"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one sentence using the pattern.",
+        "prompt": "A custom app takes a long time to build. It is also expensive to maintain.",
+        "answer": "A custom app takes a long time to build, not to mention the cost of maintaining it.",
+        "accept": [
+          "A custom app takes a long time to build, not to mention the cost of maintenance.",
+          "A custom app takes a long time to build, not to mention the expense of maintaining it.",
+          "A custom app takes a long time to build, not to mention being expensive to maintain.",
+          "A custom app takes a long time to build, not to mention that it is expensive to maintain.",
+          "A custom app takes a long time to build, not to mention that it's expensive to maintain.",
+          "A custom app takes a long time to build, not to mention the high cost of maintaining it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-11",
+    "function": "adding",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "Added to this is the fact that ___.",
+    "use": "Use it in formal writing to add another fact that makes a situation more serious.",
+    "examples": [
+      "The project is already behind schedule. Added to this is the fact that the lead designer has resigned.",
+      "Housing costs have risen sharply. Added to this is the fact that wages have stayed almost flat.",
+      "Many students work part-time. Added to this is the fact that course fees keep increasing."
+    ],
+    "note": "This is an inverted structure: the subject (\"the fact that...\") comes after the verb \"is.\" Do not write \"Added to this the fact is that.\" A slightly less formal option is \"Add to this the fact that...\".",
+    "drill": {
+      "unscramble": "Added to this is the fact that the client keeps changing the brief.",
+      "gap": {
+        "prompt": "Our server costs are rising. ____ the fact that traffic has dropped this quarter.",
+        "answer": "Added to this is",
+        "accept": [
+          "Added to that is",
+          "Add to this",
+          "Add to that"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence formally using the pattern.",
+        "prompt": "Fuel prices are high. Also, the company's trucks are getting old.",
+        "answer": "Fuel prices are high. Added to this is the fact that the company's trucks are getting old.",
+        "accept": [
+          "Fuel prices are high. Added to that is the fact that the company's trucks are getting old.",
+          "Fuel prices are high; added to this is the fact that the company's trucks are getting old.",
+          "Fuel prices are high. Added to this is the fact that the company's trucks are aging.",
+          "Fuel prices are high. Added to this is the fact that the company's trucks are getting older."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-12",
+    "function": "adding",
+    "stage": 4,
+    "register": "neutral",
+    "pattern": "___ (negative idea), let alone ___.",
+    "use": "Use it after a negative idea to say that a second, bigger thing is even less possible.",
+    "examples": [
+      "We don't have time to fix the bugs, let alone add new features.",
+      "Many small businesses can't afford a website, let alone a full marketing team.",
+      "He could barely follow the meeting, let alone take notes in English."
+    ],
+    "note": "Use let alone only after a negative or limiting idea (not, can't, barely, hardly). The second item is the bigger or less likely one. \"We can build the site, let alone the app\" is wrong.",
+    "drill": {
+      "unscramble": "She can barely afford rent, let alone a new car.",
+      "gap": {
+        "prompt": "The team can hardly manage the current workload, ____ take on a second client.",
+        "answer": "let alone",
+        "accept": [
+          "never mind",
+          "much less",
+          "still less"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more concisely using the pattern.",
+        "prompt": "He can't write a short email in English, so he certainly can't write a full proposal.",
+        "answer": "He can't write a short email in English, let alone a full proposal.",
+        "accept": [
+          "He cannot write a short email in English, let alone a full proposal.",
+          "He can't write a short email in English, let alone write a full proposal.",
+          "He cannot write a short email in English, let alone write a full proposal.",
+          "He can't even write a short email in English, let alone a full proposal.",
+          "He can't even write a short email in English, let alone write a full proposal."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-adding-13",
+    "function": "adding",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "___. By the same token, ___.",
+    "use": "Use it in a formal argument to add a second point that follows the same logic as the first.",
+    "examples": [
+      "Clients should pay invoices on time. By the same token, we should deliver work when we promise.",
+      "Students are expected to meet deadlines. By the same token, teachers should return graded work promptly.",
+      "A good manager praises success. By the same token, a good manager deals with problems early and honestly."
+    ],
+    "note": "By the same token means \"for the same reason\" or \"in the same way.\" Use it only when the second point really follows the same logic as the first; otherwise, use \"in addition.\"",
+    "drill": {
+      "unscramble": "We expect honesty from clients. By the same token, we owe them honesty.",
+      "gap": {
+        "prompt": "We expect the team to work late before a big launch. ____, we should give them time off afterward.",
+        "answer": "By the same token",
+        "accept": [
+          "In the same way",
+          "Equally",
+          "Likewise",
+          "Similarly"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern.",
+        "prompt": "Teachers should listen to students. And for the same reason, students should listen to teachers.",
+        "answer": "Teachers should listen to students. By the same token, students should listen to teachers.",
+        "accept": [
+          "Teachers should listen to students; by the same token, students should listen to teachers.",
+          "Teachers should listen to students. By the same token, students should listen to their teachers.",
+          "Teachers should listen to students. By the same token, students should listen to them."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-01",
+    "function": "cause",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ because of ___.",
+    "use": "Use it to give the reason for something when the reason is a noun.",
+    "examples": [
+      "The launch was delayed because of a problem with the payment system.",
+      "Many people moved out of the city because of high rents.",
+      "We lost the contract because of a misunderstanding about the price."
+    ],
+    "note": "Use \"because of\" before a noun and \"because\" before a clause: \"because of the rain\" but \"because it rained.\" Do not say \"because of it rained.\"",
+    "drill": {
+      "unscramble": "The meeting was canceled because of a power outage.",
+      "gap": {
+        "prompt": "The flight was delayed ____ bad weather.",
+        "answer": "because of",
+        "accept": [
+          "due to",
+          "owing to",
+          "on account of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern.",
+        "prompt": "The traffic was heavy, so I was late.",
+        "answer": "I was late because of the heavy traffic.",
+        "accept": [
+          "I was late because of heavy traffic.",
+          "Because of the heavy traffic, I was late.",
+          "Because of heavy traffic, I was late.",
+          "Because of the heavy traffic I was late."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-02",
+    "function": "cause",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "Since ___, ___.",
+    "use": "Use it to give a reason that the listener probably already knows, before your main point.",
+    "examples": [
+      "Since the client is in New York, let's schedule the call for our afternoon.",
+      "Since you have more experience with the platform, could you lead the training?",
+      "Since most students work during the day, classes are held in the evening."
+    ],
+    "note": "Since can mean \"because\" or \"from a time in the past,\" so make the meaning clear. When it means \"because,\" it usually comes at the start of the sentence.",
+    "drill": {
+      "unscramble": "Since the budget is tight, we should start with the home page.",
+      "gap": {
+        "prompt": "____ everyone is here, let's start the meeting.",
+        "answer": "Since",
+        "accept": [
+          "As",
+          "Now that",
+          "Because",
+          "Seeing as",
+          "Given that"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern, with the reason first.",
+        "prompt": "We should hire a translator because none of us speaks Japanese.",
+        "answer": "Since none of us speaks Japanese, we should hire a translator.",
+        "accept": [
+          "Since none of us speak Japanese, we should hire a translator.",
+          "Since none of us speaks Japanese we should hire a translator.",
+          "Since none of us speak Japanese we should hire a translator."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-03",
+    "function": "cause",
+    "stage": 1,
+    "register": "formal",
+    "pattern": "Due to ___, ___.",
+    "use": "Use it in emails and announcements to explain the reason for a problem or a change.",
+    "examples": [
+      "Due to a technical issue, the website will be unavailable until 6 p.m.",
+      "Due to high demand, our response times are longer than usual.",
+      "Due to the holiday, the office will be closed on Monday."
+    ],
+    "note": "Due to is followed by a noun. Do not write \"due to it was late\"; write \"due to the delay\" or \"because it was late.\" \"Due to the fact that\" is correct but wordy.",
+    "drill": {
+      "unscramble": "Due to a scheduling conflict, the workshop has moved to Friday.",
+      "gap": {
+        "prompt": "____ unexpected server problems, the update will be released next week.",
+        "answer": "Due to",
+        "accept": [
+          "Because of",
+          "Owing to",
+          "As a result of",
+          "On account of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a more formal style using the pattern.",
+        "prompt": "The train workers are on strike, so the conference will start an hour late.",
+        "answer": "Due to the train strike, the conference will start an hour late.",
+        "accept": [
+          "Due to the train strike the conference will start an hour late.",
+          "Due to a train strike, the conference will start an hour late.",
+          "Due to the rail strike, the conference will start an hour late.",
+          "Due to the strike, the conference will start an hour late.",
+          "Due to the train strike, the conference will begin an hour late.",
+          "Due to the train strike, the conference will start one hour late."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-04",
+    "function": "cause",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "The main reason ___ is that ___.",
+    "use": "Use it to explain the most important cause of something clearly.",
+    "examples": [
+      "The main reason clients leave is that they feel ignored after the sale.",
+      "The main reason I chose this course is that it includes real projects.",
+      "The main reason the town built more bike lanes is that traffic had become unbearable."
+    ],
+    "note": "Say \"The reason is that...\", not \"The reason is because...\". The second form is common in speech but is considered poor style in careful writing.",
+    "drill": {
+      "unscramble": "The main reason for the delay is that the files arrived late.",
+      "gap": {
+        "prompt": "The main reason we lost the client ____ we missed two deadlines.",
+        "answer": "is that",
+        "accept": [
+          "was that"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one sentence using the pattern.",
+        "prompt": "Why did the project fail? Mostly because nobody owned the timeline.",
+        "answer": "The main reason the project failed is that nobody owned the timeline.",
+        "accept": [
+          "The main reason the project failed was that nobody owned the timeline.",
+          "The main reason why the project failed is that nobody owned the timeline.",
+          "The main reason why the project failed was that nobody owned the timeline.",
+          "The main reason for the project's failure is that nobody owned the timeline.",
+          "The main reason for the project's failure was that nobody owned the timeline."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-05",
+    "function": "cause",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___. This is mainly because ___.",
+    "use": "Use it after you describe a situation, to explain its main cause.",
+    "examples": [
+      "Our costs went up this year. This is mainly because we hired two new developers.",
+      "Many students struggle with listening tests. This is mainly because they rarely hear natural, fast speech.",
+      "The landing page converts poorly. This is mainly because the sign-up form is too long."
+    ],
+    "note": "Follow \"because\" with a clause, or use \"This is mainly due to\" plus a noun. Do not say \"This is mainly because of they...\". Swap \"mainly\" for \"largely\" or \"partly\" to show how strong the cause is.",
+    "drill": {
+      "unscramble": "Our support tickets have doubled. This is mainly because the update confused users.",
+      "gap": {
+        "prompt": "Fewer people visit the store now. This is ____ because most customers shop online.",
+        "answer": "mainly",
+        "accept": [
+          "largely",
+          "mostly",
+          "partly",
+          "primarily",
+          "chiefly",
+          "probably",
+          "simply"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite the second sentence using the pattern.",
+        "prompt": "The app gets bad reviews. The main cause is that it crashes on older phones.",
+        "answer": "The app gets bad reviews. This is mainly because it crashes on older phones.",
+        "accept": [
+          "The app gets bad reviews. This is largely because it crashes on older phones.",
+          "The app gets bad reviews. This is mostly because it crashes on older phones.",
+          "The app gets bad reviews. This is primarily because it crashes on older phones.",
+          "The app gets bad reviews; this is mainly because it crashes on older phones."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-06",
+    "function": "cause",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "Owing to ___, ___.",
+    "use": "Use it in formal writing to give the reason for a situation or a decision.",
+    "examples": [
+      "Owing to rising costs, we will adjust our rates from next month.",
+      "Owing to a lack of funding, the research project was put on hold.",
+      "Owing to the time difference, replies from our partners may take a day."
+    ],
+    "note": "Owing to is followed by a noun, like \"due to,\" and is more formal than \"because of.\" After the verb \"be,\" prefer \"due to\": \"The delay was due to...\" sounds more natural than \"The delay was owing to...\".",
+    "drill": {
+      "unscramble": "Owing to staff shortages, some orders may arrive later than usual.",
+      "gap": {
+        "prompt": "____ a family emergency, Ms. Lee will not attend today's meeting.",
+        "answer": "Owing to",
+        "accept": [
+          "Due to",
+          "Because of",
+          "On account of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more formally using the pattern.",
+        "prompt": "Lots of people complained, so the company changed its policy.",
+        "answer": "Owing to the large number of complaints, the company changed its policy.",
+        "accept": [
+          "Owing to a large number of complaints, the company changed its policy.",
+          "Owing to the number of complaints, the company changed its policy.",
+          "Owing to numerous complaints, the company changed its policy.",
+          "Owing to many complaints, the company changed its policy.",
+          "Owing to the many complaints, the company changed its policy.",
+          "Owing to widespread complaints, the company changed its policy.",
+          "Owing to customer complaints, the company changed its policy."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-07",
+    "function": "cause",
+    "stage": 2,
+    "register": "informal",
+    "pattern": "It all comes down to ___.",
+    "use": "Use it in conversation to name the one basic cause or deciding factor.",
+    "examples": [
+      "Why do some freelancers earn more? It all comes down to how they price their work.",
+      "Whether the launch succeeds really comes down to the quality of the onboarding.",
+      "In the end, it all comes down to trust between the client and the team."
+    ],
+    "note": "\"Come down to\" is followed by a noun or a wh-clause (what, how, whether). Before a full clause, use \"the fact that\": say \"It comes down to the fact that we were late,\" not \"It comes down to that we were late.\"",
+    "drill": {
+      "unscramble": "In the end, it all comes down to clear communication.",
+      "gap": {
+        "prompt": "Why do some projects run smoothly? It all ____ good planning.",
+        "answer": "comes down to",
+        "accept": [
+          "boils down to",
+          "depends on"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in natural spoken English using the pattern.",
+        "prompt": "Ultimately, the most important factor is the price.",
+        "answer": "It all comes down to price.",
+        "accept": [
+          "It all comes down to the price.",
+          "Ultimately, it all comes down to price.",
+          "Ultimately, it all comes down to the price.",
+          "In the end, it all comes down to price.",
+          "In the end, it all comes down to the price.",
+          "It comes down to price.",
+          "It comes down to the price."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-08",
+    "function": "cause",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "Given that ___, ___.",
+    "use": "Use it to give a known fact as the reason for a conclusion, suggestion or decision.",
+    "examples": [
+      "Given that the deadline is next Friday, we should freeze the design today.",
+      "Given that most users are on mobile, the site should be designed for small screens first.",
+      "Given that she had no management experience, her promotion surprised everyone."
+    ],
+    "note": "Use \"given that\" plus a clause, or \"given\" plus a noun (\"Given the deadline, ...\"). It introduces a fact that everyone accepts, not a new or doubtful one.",
+    "drill": {
+      "unscramble": "Given that the client is in a hurry, we should skip the long workshop.",
+      "gap": {
+        "prompt": "____ most of our users speak Spanish, we should translate the help pages.",
+        "answer": "Given that",
+        "accept": [
+          "Since",
+          "As",
+          "Because",
+          "Seeing that",
+          "Seeing as",
+          "Considering that"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern, with the reason first.",
+        "prompt": "We should keep the design simple because the budget is small.",
+        "answer": "Given that the budget is small, we should keep the design simple.",
+        "accept": [
+          "Given that the budget is small we should keep the design simple.",
+          "Given the small budget, we should keep the design simple.",
+          "Given the small budget we should keep the design simple."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-09",
+    "function": "cause",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "___ can be attributed to ___.",
+    "use": "Use it in reports and essays to state the cause of a result in a careful, formal way.",
+    "examples": [
+      "The rise in sales can be attributed to the new referral program.",
+      "Much of the project's success can be attributed to early user testing.",
+      "The drop in complaints can partly be attributed to clearer instructions."
+    ],
+    "note": "The result comes first and the cause comes after \"to\": \"The drop can be attributed to the price change.\" Do not reverse them. Add \"largely,\" \"partly\" or \"in part\" to show how sure you are.",
+    "drill": {
+      "unscramble": "The drop in traffic can be attributed to a search algorithm update.",
+      "gap": {
+        "prompt": "The improvement in exam scores can be ____ the new tutoring program.",
+        "answer": "attributed to",
+        "accept": [
+          "put down to",
+          "traced to",
+          "traced back to",
+          "credited to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in an academic style using the pattern.",
+        "prompt": "The campaign succeeded mainly because of its clear message.",
+        "answer": "The success of the campaign can be attributed mainly to its clear message.",
+        "accept": [
+          "The success of the campaign can mainly be attributed to its clear message.",
+          "The success of the campaign can be mainly attributed to its clear message.",
+          "The success of the campaign can be attributed largely to its clear message.",
+          "The success of the campaign can largely be attributed to its clear message.",
+          "The success of the campaign can be attributed primarily to its clear message.",
+          "The campaign's success can be attributed mainly to its clear message.",
+          "The campaign's success can mainly be attributed to its clear message.",
+          "The campaign's success can be attributed largely to its clear message.",
+          "The campaign's success can largely be attributed to its clear message."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-10",
+    "function": "cause",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "___ stems from ___.",
+    "use": "Use it to say where a problem, feeling or idea originally comes from.",
+    "examples": [
+      "Most of the confusion stems from an unclear project brief.",
+      "Her interest in design stems from years of drawing as a child.",
+      "Much public distrust stems from a lack of transparency."
+    ],
+    "note": "Put the origin after \"stem from,\" often a deeper cause. Do not use it in the passive: \"is stemmed from\" is wrong.",
+    "drill": {
+      "unscramble": "The problem stems from poor communication between the two teams.",
+      "gap": {
+        "prompt": "Much of the client's frustration ____ a lack of regular updates.",
+        "answer": "stems from",
+        "accept": [
+          "comes from",
+          "arises from",
+          "results from",
+          "springs from",
+          "derives from",
+          "is due to",
+          "is caused by"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more concisely using the pattern.",
+        "prompt": "The real cause of the delay is that the approval process is too slow.",
+        "answer": "The delay stems from a slow approval process.",
+        "accept": [
+          "The delay stems from the slow approval process.",
+          "The delay really stems from a slow approval process.",
+          "The delay really stems from the slow approval process.",
+          "The delay stems from an approval process that is too slow.",
+          "The delay stems from the approval process being too slow.",
+          "The delay stems from the fact that the approval process is too slow."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-11",
+    "function": "cause",
+    "stage": 3,
+    "register": "business",
+    "pattern": "In light of ___, ___.",
+    "use": "Use it in professional emails and reports to show that a new fact has led to a decision.",
+    "examples": [
+      "In light of your feedback, we have simplified the checkout page.",
+      "In light of the recent security issues, all staff must now use two-factor login.",
+      "In light of the budget cuts, the second phase will start next year."
+    ],
+    "note": "In light of means \"because of\" a new fact that changes your plans, and it is followed by a noun. \"In the light of\" is more common in British English; American English usually says \"in light of.\"",
+    "drill": {
+      "unscramble": "In light of your comments, we have revised the proposal.",
+      "gap": {
+        "prompt": "____ the new regulations, we need to update our privacy policy.",
+        "answer": "In light of",
+        "accept": [
+          "In view of",
+          "Given",
+          "Because of",
+          "Due to",
+          "Owing to",
+          "As a result of"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a professional email style using the pattern.",
+        "prompt": "You told us about the bug, so we've delayed the release.",
+        "answer": "In light of the bug you reported, we have delayed the release.",
+        "accept": [
+          "In light of the bug you reported, we've delayed the release.",
+          "In light of your bug report, we have delayed the release.",
+          "In light of your bug report, we've delayed the release.",
+          "In light of the bug you told us about, we have delayed the release.",
+          "In light of the bug you told us about, we've delayed the release.",
+          "In light of the reported bug, we have delayed the release."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-12",
+    "function": "cause",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "___, not least because ___.",
+    "use": "Use it to give one important reason among several, in a polished way.",
+    "examples": [
+      "The proposal was rejected, not least because it ignored the client's main concern.",
+      "Remote work has become popular, not least because it saves people hours of commuting.",
+      "We should keep the old domain, not least because it already ranks well in search."
+    ],
+    "note": "\"Not least because\" means \"especially because.\" It is positive, so do not read it as \"not at all.\" Before a noun, drop \"because\": \"not least the cost.\"",
+    "drill": {
+      "unscramble": "The change was welcome, not least because it reduced overtime.",
+      "gap": {
+        "prompt": "The new policy is unpopular, ____ because it was introduced without warning.",
+        "answer": "not least",
+        "accept": [
+          "mainly",
+          "largely",
+          "partly",
+          "mostly",
+          "especially",
+          "particularly",
+          "chiefly"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one polished sentence using the pattern.",
+        "prompt": "The plan is risky. One important reason is that we have never tested it.",
+        "answer": "The plan is risky, not least because we have never tested it.",
+        "accept": [
+          "The plan is risky, not least because we've never tested it.",
+          "The plan is risky not least because we have never tested it.",
+          "The plan is risky, not least because it has never been tested.",
+          "The plan is risky, not least because we have not tested it."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-cause-13",
+    "function": "cause",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "At the root of ___ lies ___.",
+    "use": "Use it to name the deep, underlying cause of a problem, with strong emphasis.",
+    "examples": [
+      "At the root of most missed deadlines lies a vague agreement about scope.",
+      "At the root of the dispute lies a simple misunderstanding about payment terms.",
+      "At the root of many learners' anxiety lies a fear of being judged."
+    ],
+    "note": "This is an inverted structure: the verb \"lies\" comes before its subject. Use \"lies,\" not \"lays\" (lay needs an object). In plain style, say \"The root cause of ___ is ___.\"",
+    "drill": {
+      "unscramble": "At the root of the conflict lies a lack of trust.",
+      "gap": {
+        "prompt": "At the root of most failed projects ____ poor communication.",
+        "answer": "lies",
+        "accept": [
+          "is"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it using the pattern for emphasis.",
+        "prompt": "The real cause of the team's low morale is a lack of recognition.",
+        "answer": "At the root of the team's low morale lies a lack of recognition.",
+        "accept": [
+          "At the root of the team's low morale is a lack of recognition.",
+          "At the root of the low morale in the team lies a lack of recognition."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-01",
+    "function": "result",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___, so ___.",
+    "use": "Use it in speech and simple writing to show the result of something.",
+    "examples": [
+      "The client approved the design, so we can start building next week.",
+      "The library was closed, so I studied at a cafe.",
+      "Prices went up, so many families started cooking at home more often."
+    ],
+    "note": "Put a comma before \"so\" when it joins two full clauses. Avoid starting a sentence in a formal essay with \"So\"; use \"Therefore\" or \"As a result\" instead.",
+    "drill": {
+      "unscramble": "It rained all weekend, so we moved the team event indoors.",
+      "gap": {
+        "prompt": "The meeting ran late, ____ I missed my train.",
+        "answer": "so",
+        "accept": [
+          "and so",
+          "which meant",
+          "which meant that"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the two sentences using the pattern.",
+        "prompt": "Our main developer was sick. The release was delayed.",
+        "answer": "Our main developer was sick, so the release was delayed.",
+        "accept": [
+          "Our main developer was sick so the release was delayed."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-02",
+    "function": "result",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___. As a result, ___.",
+    "use": "Use it to start a sentence that shows what happened because of the situation before.",
+    "examples": [
+      "We simplified the sign-up form. As a result, more visitors completed it.",
+      "The factory closed last year. As a result, many local shops lost customers.",
+      "She practiced speaking every day. As a result, she felt much more confident in interviews."
+    ],
+    "note": "\"As a result\" is followed by a comma and the result. \"As a result of\" is different: it is followed by a noun that names the cause. Do not write \"As a result of, sales fell.\"",
+    "drill": {
+      "unscramble": "We improved the search feature. As a result, customers find products faster.",
+      "gap": {
+        "prompt": "The company cut its marketing budget. ____, fewer people heard about the new product.",
+        "answer": "As a result",
+        "accept": [
+          "Consequently",
+          "As a consequence",
+          "Therefore",
+          "Thus",
+          "Because of this",
+          "Because of that"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as two sentences using the pattern.",
+        "prompt": "Because the instructions were unclear, many users made mistakes.",
+        "answer": "The instructions were unclear. As a result, many users made mistakes.",
+        "accept": [
+          "The instructions were unclear; as a result, many users made mistakes.",
+          "The instructions were not clear. As a result, many users made mistakes.",
+          "The instructions weren't clear. As a result, many users made mistakes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-03",
+    "function": "result",
+    "stage": 1,
+    "register": "formal",
+    "pattern": "___. Therefore, ___.",
+    "use": "Use it in formal writing to state a logical conclusion or result.",
+    "examples": [
+      "The current server cannot handle more traffic. Therefore, we recommend moving to a cloud plan.",
+      "The sample in our survey was very small. Therefore, the results should be treated with caution.",
+      "Most of our clients are in Europe. Therefore, our support hours follow European time."
+    ],
+    "note": "Therefore introduces a logical conclusion, not just the next event. Use a period or a semicolon before it, not only a comma: \"It was late, therefore we left\" is wrong.",
+    "drill": {
+      "unscramble": "The data is incomplete. Therefore, we cannot draw firm conclusions yet.",
+      "gap": {
+        "prompt": "The two systems are not compatible. ____, we will need to build a custom connector.",
+        "answer": "Therefore",
+        "accept": [
+          "As a result",
+          "Consequently",
+          "Thus",
+          "For this reason",
+          "Because of this"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a formal style using the pattern.",
+        "prompt": "The budget is limited, so we have to prioritize the most important features.",
+        "answer": "The budget is limited. Therefore, we have to prioritize the most important features.",
+        "accept": [
+          "The budget is limited. Therefore, we must prioritize the most important features.",
+          "The budget is limited. Therefore, we need to prioritize the most important features.",
+          "The budget is limited; therefore, we have to prioritize the most important features.",
+          "The budget is limited; therefore, we must prioritize the most important features."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-04",
+    "function": "result",
+    "stage": 1,
+    "register": "neutral",
+    "pattern": "___ means that ___.",
+    "use": "Use it to explain what a fact or a change will lead to.",
+    "examples": [
+      "Working with clients in different time zones means that I often take calls at night.",
+      "A shorter deadline means that we will have less time for testing.",
+      "Living close to the university means that she can walk to her classes."
+    ],
+    "note": "The subject is the cause, and the that-clause is the result. You can drop \"that\" in speech. Do not confuse it with \"mean to,\" which means \"intend to\": \"I didn't mean to delay the project.\"",
+    "drill": {
+      "unscramble": "The holiday means that the office will close early on Friday.",
+      "gap": {
+        "prompt": "Moving the launch to March ____ we will miss the holiday season.",
+        "answer": "means that",
+        "accept": [
+          "means",
+          "will mean that",
+          "will mean"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one sentence using the pattern.",
+        "prompt": "The client has cut the budget. Because of this, we can't hire a photographer.",
+        "answer": "The budget cut means that we can't hire a photographer.",
+        "accept": [
+          "The budget cut means that we cannot hire a photographer.",
+          "The budget cut means we can't hire a photographer.",
+          "The budget cut means we cannot hire a photographer.",
+          "The client's budget cut means that we can't hire a photographer.",
+          "The client's budget cut means that we cannot hire a photographer.",
+          "The client's budget cut means we can't hire a photographer.",
+          "The client's budget cut means we cannot hire a photographer."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-05",
+    "function": "result",
+    "stage": 2,
+    "register": "formal",
+    "pattern": "___. Consequently, ___.",
+    "use": "Use it in formal writing to show a direct result of a situation.",
+    "examples": [
+      "The supplier failed to deliver the parts. Consequently, production stopped for three days.",
+      "The course was poorly advertised. Consequently, only a few students enrolled.",
+      "Interest rates rose sharply. Consequently, many people delayed buying a home."
+    ],
+    "note": "Consequently means \"as a result.\" Do not confuse it with \"subsequently,\" which only means \"later.\" It is formal, so in a quick chat \"so\" sounds more natural.",
+    "drill": {
+      "unscramble": "The tests were skipped. Consequently, several serious bugs reached our users.",
+      "gap": {
+        "prompt": "The project manager left halfway through. ____, nobody was sure who should approve the changes.",
+        "answer": "Consequently",
+        "accept": [
+          "As a result",
+          "As a consequence",
+          "Therefore",
+          "Thus",
+          "Because of this"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it in a formal style using the pattern.",
+        "prompt": "We didn't back up the files, so we lost a week of work.",
+        "answer": "We did not back up the files. Consequently, we lost a week of work.",
+        "accept": [
+          "We didn't back up the files. Consequently, we lost a week of work.",
+          "We did not back up the files; consequently, we lost a week of work.",
+          "We failed to back up the files. Consequently, we lost a week of work.",
+          "We did not back up the files. Consequently, a week of work was lost.",
+          "The files were not backed up. Consequently, we lost a week of work.",
+          "The files were not backed up. Consequently, a week of work was lost."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-06",
+    "function": "result",
+    "stage": 2,
+    "register": "business",
+    "pattern": "___, which means ___.",
+    "use": "Use it in calls and emails to explain the practical result of what you just said.",
+    "examples": [
+      "The developer is out until Monday, which means the fix will go live next week.",
+      "The venue holds only 50 people, which means we need to limit registrations.",
+      "Our contract ends in June, which means we should start talking about renewal now."
+    ],
+    "note": "Here \"which\" refers to the whole previous clause, so put a comma before it. Do not use \"that\" or \"what\" instead: \"..., what means...\" is wrong.",
+    "drill": {
+      "unscramble": "The client approved the budget, which means we can start on Monday.",
+      "gap": {
+        "prompt": "Two designers are out sick this week, ____ the mockups will be a little late.",
+        "answer": "which means",
+        "accept": [
+          "which means that",
+          "so",
+          "meaning",
+          "meaning that"
+        ]
+      },
+      "transform": {
+        "instruction": "Join the two sentences using the pattern.",
+        "prompt": "The payment hasn't arrived. Because of that, we can't release the files yet.",
+        "answer": "The payment hasn't arrived, which means we can't release the files yet.",
+        "accept": [
+          "The payment hasn't arrived, which means that we can't release the files yet.",
+          "The payment hasn't arrived, which means we cannot release the files yet.",
+          "The payment has not arrived, which means we cannot release the files yet.",
+          "The payment has not arrived, which means that we cannot release the files yet.",
+          "The payment has not arrived, which means we can't release the files yet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-07",
+    "function": "result",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___ has led to ___.",
+    "use": "Use it to connect a cause with a result that developed over time.",
+    "examples": [
+      "The move to remote work has led to a big rise in video calls.",
+      "Better tracking has led to fewer lost orders.",
+      "Our focus on small clients has led to a steady flow of referrals."
+    ],
+    "note": "\"Lead to\" is followed by a noun or an -ing form, not a base verb: \"led to more sales\" or \"led to people buying more,\" not \"led to buy.\" The past form is \"led,\" not \"lead.\"",
+    "drill": {
+      "unscramble": "The new pricing has led to a sharp increase in sign-ups.",
+      "gap": {
+        "prompt": "Poor communication between departments has ____ several costly mistakes.",
+        "answer": "led to",
+        "accept": [
+          "resulted in",
+          "caused",
+          "contributed to"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more concisely using the pattern.",
+        "prompt": "We started offering live chat, and because of that, customers are more satisfied.",
+        "answer": "Offering live chat has led to higher customer satisfaction.",
+        "accept": [
+          "Offering live chat has led to greater customer satisfaction.",
+          "Offering live chat has led to more satisfied customers.",
+          "Introducing live chat has led to higher customer satisfaction.",
+          "Introducing live chat has led to greater customer satisfaction.",
+          "Introducing live chat has led to more satisfied customers.",
+          "The introduction of live chat has led to higher customer satisfaction.",
+          "The introduction of live chat has led to greater customer satisfaction.",
+          "The introduction of live chat has led to more satisfied customers.",
+          "Live chat has led to higher customer satisfaction.",
+          "Live chat has led to greater customer satisfaction.",
+          "Live chat has led to more satisfied customers."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-08",
+    "function": "result",
+    "stage": 2,
+    "register": "neutral",
+    "pattern": "___ so ___ that ___.",
+    "use": "Use it to show that something was so strong or extreme that it caused a result.",
+    "examples": [
+      "The instructions were so confusing that nobody could install the software.",
+      "The demo went so well that the client signed the contract the same day.",
+      "There were so many applicants that the hiring process took two months."
+    ],
+    "note": "Use \"so\" before an adjective or adverb and \"such (a)\" before a noun: \"so busy that...\" but \"such a busy week that...\". Do not say \"too busy that.\"",
+    "drill": {
+      "unscramble": "The talk was so interesting that nobody checked their phones.",
+      "gap": {
+        "prompt": "The website loaded ____ slowly that many visitors gave up.",
+        "answer": "so",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Join the two sentences using the pattern.",
+        "prompt": "The meeting was very long. Several people left early.",
+        "answer": "The meeting was so long that several people left early.",
+        "accept": [
+          "The meeting was so long several people left early.",
+          "The meeting went on so long that several people left early.",
+          "The meeting lasted so long that several people left early.",
+          "It was such a long meeting that several people left early."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-09",
+    "function": "result",
+    "stage": 3,
+    "register": "formal",
+    "pattern": "___, resulting in ___.",
+    "use": "Use it in reports to add a result at the end of a sentence without starting a new one.",
+    "examples": [
+      "The update removed several old features, resulting in many complaints from loyal users.",
+      "Heavy rain flooded the main road, resulting in long delays across the city.",
+      "The team automated its testing, resulting in faster and more reliable releases."
+    ],
+    "note": "Follow \"resulting in\" with a noun or an -ing form, not a clause: not \"resulting in sales fell.\" Remember: a cause \"results in\" an effect, and an effect \"results from\" a cause.",
+    "drill": {
+      "unscramble": "The server crashed overnight, resulting in the loss of several orders.",
+      "gap": {
+        "prompt": "The company moved its support team overseas, ____ longer response times.",
+        "answer": "resulting in",
+        "accept": [
+          "leading to",
+          "which led to",
+          "which resulted in",
+          "causing",
+          "which caused"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one formal sentence using the pattern.",
+        "prompt": "The bank redesigned its app. Because of this, many older customers got confused.",
+        "answer": "The bank redesigned its app, resulting in confusion among many older customers.",
+        "accept": [
+          "The bank redesigned its app, resulting in confusion for many older customers.",
+          "The bank redesigned its app, resulting in confusion among many of its older customers.",
+          "The bank redesigned its app, resulting in many older customers getting confused.",
+          "The bank redesigned its app, resulting in many older customers becoming confused.",
+          "The bank redesigned its app, resulting in many confused older customers."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-10",
+    "function": "result",
+    "stage": 3,
+    "register": "academic",
+    "pattern": "___; hence ___.",
+    "use": "Use it in formal or academic writing to show a result very briefly, often with just a noun phrase.",
+    "examples": [
+      "The material is light and strong; hence its use in sports equipment.",
+      "The tool is free and easy to learn, hence its popularity among students.",
+      "The meeting clashed with a public holiday; hence the low attendance."
+    ],
+    "note": "Hence is often followed by a noun phrase with no verb: \"hence the delay.\" It is formal, so avoid it in casual speech. Do not write \"hence why,\" which many editors consider wrong.",
+    "drill": {
+      "unscramble": "The deadline was moved forward; hence the long hours this week.",
+      "gap": {
+        "prompt": "The two files used different date formats, ____ the errors in the report.",
+        "answer": "hence",
+        "accept": [
+          "which explains",
+          "which caused",
+          "which led to",
+          "causing",
+          "resulting in"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it more concisely using the pattern.",
+        "prompt": "The new phone has a great camera, and that is why it is so popular.",
+        "answer": "The new phone has a great camera; hence its popularity.",
+        "accept": [
+          "The new phone has a great camera, hence its popularity.",
+          "The new phone has a great camera. Hence its popularity.",
+          "The new phone has a great camera; hence its great popularity.",
+          "The new phone has a great camera, hence its great popularity."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-11",
+    "function": "result",
+    "stage": 3,
+    "register": "business",
+    "pattern": "___ has a ripple effect on ___.",
+    "use": "Use it to describe a result that spreads and affects other people, teams or areas.",
+    "examples": [
+      "A late design approval has a ripple effect on every later stage of the project.",
+      "When a major employer closes, it has a ripple effect on local shops and restaurants.",
+      "Clear onboarding has a ripple effect on customer satisfaction and retention."
+    ],
+    "note": "A ripple effect is an indirect result that spreads, like rings in water. Say \"a ripple effect on something,\" not \"to something.\" A \"domino effect\" is similar but suggests one failure causing the next.",
+    "drill": {
+      "unscramble": "One missed deadline can have a ripple effect on the whole schedule.",
+      "gap": {
+        "prompt": "Delays at the port had a ripple ____ retailers across the region.",
+        "answer": "effect on",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it more concisely using the pattern.",
+        "prompt": "When the lead developer left, it affected many other parts of the project, one after another.",
+        "answer": "The lead developer's departure had a ripple effect on many other parts of the project.",
+        "accept": [
+          "The lead developer's departure had a ripple effect on many parts of the project.",
+          "The departure of the lead developer had a ripple effect on many other parts of the project.",
+          "The departure of the lead developer had a ripple effect on many parts of the project.",
+          "When the lead developer left, it had a ripple effect on many other parts of the project.",
+          "When the lead developer left, it had a ripple effect on many parts of the project.",
+          "The lead developer leaving had a ripple effect on many other parts of the project."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-12",
+    "function": "result",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "___, thereby ___.",
+    "use": "Use it in formal writing to show a result that comes directly from the action in the main clause.",
+    "examples": [
+      "We moved all files to a shared drive, thereby removing the need for email attachments.",
+      "The new policy lets staff choose their hours, thereby improving retention.",
+      "The town added late-night buses, thereby making it easier for shift workers to get home."
+    ],
+    "note": "Thereby is followed by an -ing form, and the action must come from the subject of the main clause. Do not use it for a loose or distant result; use \"as a result\" for that.",
+    "drill": {
+      "unscramble": "The company automated invoicing, thereby saving its staff hours every week.",
+      "gap": {
+        "prompt": "The team reused existing components, ____ cutting development time in half.",
+        "answer": "thereby",
+        "accept": [
+          "thus"
+        ]
+      },
+      "transform": {
+        "instruction": "Rewrite it as one formal sentence using the pattern.",
+        "prompt": "We simplified the checkout. Because of this, fewer customers left their carts.",
+        "answer": "We simplified the checkout, thereby reducing the number of abandoned carts.",
+        "accept": [
+          "We simplified the checkout, thereby reducing cart abandonment.",
+          "We simplified the checkout, thereby reducing the number of customers who left their carts.",
+          "We simplified the checkout, thereby reducing the number of customers leaving their carts.",
+          "We simplified the checkout process, thereby reducing the number of abandoned carts.",
+          "We simplified the checkout process, thereby reducing cart abandonment."
+        ]
+      }
+    }
+  },
+  {
+    "id": "sp-result-13",
+    "function": "result",
+    "stage": 4,
+    "register": "formal",
+    "pattern": "Such is ___ that ___.",
+    "use": "Use it in formal writing to stress that something was so great or strong that it caused a result.",
+    "examples": [
+      "Such is the demand for the course that a second class has been added.",
+      "Such was the pressure on the team that two people asked for a transfer.",
+      "Such is the pace of change in technology that skills can become outdated within a few years."
+    ],
+    "note": "This is an inverted structure: \"such\" + be + noun phrase + \"that.\" The verb agrees with the noun after it: \"Such were the costs that...\". Do not write \"Such the demand is that...\".",
+    "drill": {
+      "unscramble": "Such was the response that we had to hire extra staff.",
+      "gap": {
+        "prompt": "____ the popularity of the new feature that our servers struggled to cope.",
+        "answer": "Such was",
+        "accept": []
+      },
+      "transform": {
+        "instruction": "Rewrite it in a formal, emphatic style using the pattern.",
+        "prompt": "The noise was so loud that nobody could concentrate.",
+        "answer": "Such was the noise that nobody could concentrate.",
+        "accept": [
+          "Such was the noise that no one could concentrate.",
+          "Such was the level of noise that nobody could concentrate.",
+          "Such was the level of noise that no one could concentrate."
+        ]
+      }
+    }
+  }
+]

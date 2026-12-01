@@ -78,12 +78,15 @@ export function WritingTask(p: WritingTaskProps) {
         }}
         spellCheck={false}
         autoCorrect="off"
+        data-gramm="false"
+        data-gramm_editor="false"
+        data-enable-grammarly="false"
         autoCapitalize="sentences"
         placeholder={p.placeholder ?? "Start writing here. Your draft saves on this device as you type."}
         className="ruled min-h-[50dvh] w-full resize-y rounded-2xl border bg-card px-5 py-0 font-serif text-[17px] outline-none placeholder:text-muted-foreground/70 focus-visible:ring-3 focus-visible:ring-ring/40"
       />
       <p className="-mt-2 text-xs text-muted-foreground">
-        Spell check is off, so the check sees your real spelling. Draft saved on this device.
+        Spell check and writing assistants are off here, so the check sees your own writing. Draft saved on this device.
       </p>
 
       <CheckFlow

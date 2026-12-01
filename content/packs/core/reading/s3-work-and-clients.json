@@ -1,0 +1,796 @@
+[
+  {
+    "id": "r3-01",
+    "stage": 3,
+    "topic": "work-and-clients",
+    "title": "How scope creep sinks projects",
+    "dek": "Projects rarely collapse in one dramatic moment; they drift off course one reasonable request at a time, and the cure has less to do with contracts than with conversation.",
+    "body": [
+      "Few projects fail in a single dramatic moment. Far more often, they drift off course one reasonable request at a time. A client asks whether the contact form could also send a confirmation text. A stakeholder wonders if the dashboard might include one more chart. Each addition seems small, even trivial, and saying no feels petty. Yet months later the team is exhausted, the budget is gone, and nobody can quite remember when the project stopped being the one everyone agreed to build. This slow, cumulative expansion has a name that anyone in client work learns sooner or later: scope creep.",
+      "What makes scope creep so dangerous is not the size of any individual change but the way changes compound. A new feature rarely arrives alone. It needs design time, testing, documentation and, often, adjustments to parts of the system that were already finished. A request that sounds like an afternoon's work can ripple outward into a week of rework. Because the true cost is hidden at the moment the request is made, both sides tend to underestimate it, and the gap between what was promised and what is possible widens quietly.",
+      "It is tempting to blame clients for this, but that explanation is too convenient. Clients ask for more because they are learning. At the start of a project, most people have only a rough picture of what they need, and seeing a working prototype is often the first time they can judge what is missing. In that sense, new ideas can be a sign that the project is succeeding at its deeper purpose, which is to clarify the problem. The difficulty is that the contract was written before that learning took place, and it rarely says what should happen when understanding improves.",
+      "Service providers, for their part, are frequently complicit. Consider a freelance developer who has just landed an important client. Eager to impress, he agrees to a handful of small extras without mentioning time or cost. Each favor feels like an investment in the relationship. But generosity without boundaries sets a precedent: the client reasonably concludes that extras are free, and the next request arrives with even less hesitation. When the developer finally objects, the client feels the rules have changed halfway through, and the relationship suffers more than it would have if the boundary had been drawn at the outset.",
+      "There is also a subtler, internal version of the problem. Teams sometimes expand their own scope, adding polish no one asked for or rebuilding a component because a more elegant approach occurred to someone in the middle of the work. This kind of creep is harder to spot because it feels like craftsmanship rather than indiscipline. It is still creep, however, and it consumes the same limited supply of time and attention as any request from outside.",
+      "The conventional remedy is a detailed scope of work, and a clear document certainly helps. But no document can anticipate every question, and an overly rigid contract can turn every conversation into an argument over clauses. The more durable solution lies less in the paperwork than in the process around it. Projects that resist scope creep usually share a few habits: they make the cost of change visible, they keep a single list of agreed work, and they treat new ideas as decisions rather than as favors.",
+      "Making cost visible is the crucial step. When a client asks for an addition, the most useful response is neither yes nor no but a question in return: if this goes in, what comes out? A simple change request that states the extra time, the extra cost and the effect on the launch date turns a vague wish into a concrete trade-off. Some requests survive that scrutiny and are well worth paying for. Many quietly disappear once the client sees the price, which is exactly the point. The goal is not to refuse change but to make sure that change is chosen deliberately.",
+      "A shared backlog serves a similar purpose. When every idea, however small, goes into one visible list with an owner and a priority, it stops living in scattered emails and half-remembered calls. Ideas that do not fit the current phase are not rejected; they are parked for later. This reassures clients that they have been heard while protecting the work in progress. It also creates a natural home for a follow-on project, which is often where the best late ideas belong.",
+      "None of this works without candor about expectations. Early in a project, it is worth explaining plainly how changes will be handled, before anyone has a reason to feel defensive. Saying 'We expect your ideas to evolve, and here is how we will handle that' is far easier than introducing a process only after tensions have surfaced. Clients rarely resent clear rules. What they resent is discovering the rules late.",
+      "Ultimately, scope creep is less a technical failure than a communication failure. It thrives in the space between what people assume and what they actually say aloud. The projects that finish on time are not necessarily the ones with the least change, but the ones in which every change was discussed, priced and agreed upon in the open. Flexibility and discipline, in other words, are not opposites. The best teams manage to offer both."
+    ],
+    "wordCount": 886,
+    "glossary": [
+      {
+        "phrase": "scope creep",
+        "meaning": "The slow growth of a project beyond what was first agreed, usually through many small extra requests.",
+        "vocabId": "v-c-011"
+      },
+      {
+        "phrase": "drift off course",
+        "meaning": "Slowly move away from the original plan or direction without anyone deciding to."
+      },
+      {
+        "phrase": "compound",
+        "meaning": "Add to each other so that the total effect becomes much bigger."
+      },
+      {
+        "phrase": "complicit",
+        "meaning": "Partly responsible for something bad because you helped it happen."
+      },
+      {
+        "phrase": "sets a precedent",
+        "meaning": "Creates an example that people will expect to be followed in the future.",
+        "vocabId": "v-c-155"
+      },
+      {
+        "phrase": "at the outset",
+        "meaning": "At the very beginning of something."
+      },
+      {
+        "phrase": "scope of work",
+        "meaning": "A document that describes exactly what work will be done in a project.",
+        "vocabId": "v-c-093"
+      },
+      {
+        "phrase": "change request",
+        "meaning": "A formal request to change the agreed work, usually with the new cost and time.",
+        "vocabId": "v-c-092"
+      },
+      {
+        "phrase": "a follow-on project",
+        "meaning": "A new project that continues the work of an earlier one.",
+        "vocabId": "v-c-183"
+      },
+      {
+        "phrase": "candor",
+        "meaning": "Honesty and openness, especially about difficult things."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the writer's main argument about scope creep?",
+        "options": [
+          "It is mainly a communication problem that can be managed by making every change visible and deliberate.",
+          "It is mainly caused by clients who do not respect the agreed contract.",
+          "It can only be prevented by writing a very detailed and strict contract.",
+          "It is unavoidable, so teams should simply add extra time to every estimate."
+        ],
+        "answer": "It is mainly a communication problem that can be managed by making every change visible and deliberate.",
+        "explanation": "The writer says scope creep is 'less a technical failure than a communication failure' and recommends making changes visible and chosen on purpose."
+      },
+      {
+        "q": "Why does the writer say that new client ideas can be 'a sign that the project is succeeding'?",
+        "options": [
+          "They show that the client is understanding the real problem more clearly.",
+          "They mean the agency will be able to charge much more money.",
+          "They prove that the first prototype had no mistakes in it.",
+          "They show that the client is happy with the price of the project."
+        ],
+        "answer": "They show that the client is understanding the real problem more clearly.",
+        "explanation": "The writer explains that a project's deeper purpose is to clarify the problem, and new ideas show that this learning is happening."
+      },
+      {
+        "q": "What does the example of the freelance developer mainly show?",
+        "options": [
+          "Doing small extras for free early on can teach a client to expect free work later.",
+          "Freelancers should never do anything that is not written in the contract.",
+          "Important clients are usually more demanding than smaller ones.",
+          "Clients are rarely grateful when a freelancer works extra hours."
+        ],
+        "answer": "Doing small extras for free early on can teach a client to expect free work later.",
+        "explanation": "The writer says his generosity 'sets a precedent', so the client concludes that extras are free."
+      },
+      {
+        "q": "Why does the writer describe internal scope creep as 'harder to spot'?",
+        "options": [
+          "Because it looks like good craftsmanship rather than a problem.",
+          "Because it only happens on very large projects.",
+          "Because clients usually hide it from the team.",
+          "Because it does not use any real time or money."
+        ],
+        "answer": "Because it looks like good craftsmanship rather than a problem.",
+        "explanation": "The text says this kind of creep 'feels like craftsmanship rather than indiscipline', so teams do not notice it."
+      },
+      {
+        "q": "What is the writer's attitude toward detailed contracts?",
+        "options": [
+          "They are helpful, but they cannot replace a good process for handling change.",
+          "They are a waste of time because clients never read them.",
+          "They are the single most important defense against scope creep.",
+          "They should be avoided because they always damage client relationships."
+        ],
+        "answer": "They are helpful, but they cannot replace a good process for handling change.",
+        "explanation": "The writer says a clear document 'certainly helps' but that the more durable solution 'lies less in the paperwork than in the process around it'."
+      }
+    ],
+    "discussion": [
+      "Think of a project you worked on that grew beyond its original plan. How did it happen, and what would you do differently now?",
+      "How would you explain your process for handling changes to a new client at the start of a project, without sounding defensive?",
+      "Do you agree that doing small favors for a client can damage the relationship? When is a free extra a good idea?"
+    ],
+    "usefulPhrases": [
+      "drift off course one reasonable request at a time",
+      "the most useful response is neither yes nor no but a question in return",
+      "turns a vague wish into a concrete trade-off",
+      "treat new ideas as decisions rather than as favors",
+      "Flexibility and discipline, in other words, are not opposites."
+    ]
+  },
+  {
+    "id": "r3-02",
+    "stage": 3,
+    "topic": "work-and-clients",
+    "title": "The awkward art of talking about price",
+    "dek": "For many professionals the hardest moment with a client is not a technical problem but a simple question about cost, yet, handled well, that question can be the most useful conversation of the whole project.",
+    "body": [
+      "Ask a group of freelancers which part of their job they find hardest, and many will not name a technical skill at all. They will name the moment on a call when the client leans in and asks, 'So, what would something like this cost?' Even experienced professionals feel a flicker of panic. The number they had prepared suddenly seems too high, or perhaps too low, and the temptation to soften it, qualify it or rush past it is almost overwhelming.",
+      "Part of the discomfort is cultural. In many societies, talking openly about money is considered slightly impolite, and people who do it too eagerly risk seeming greedy. Part of it is personal: a price can feel like a verdict on one's own worth, so a client's hesitation stings in a way that feedback on a design rarely does. But much of the difficulty comes from a simple misunderstanding about what a price conversation is for. It is not a test the provider must pass. It is one of the most useful exchanges of information in the entire relationship.",
+      "Consider what each side learns. When a client reacts to a figure, the provider discovers how the client sees the project: as a minor expense, a strategic investment or something in between. When the provider explains how the figure was reached, the client learns what is actually involved in the work, which is often far more than they had imagined. Handled well, the conversation narrows the gap in understanding before any work begins. Handled badly, or avoided altogether, it leaves that gap to widen until it finally surfaces as a dispute over an invoice.",
+      "The first common mistake is apologizing for the number. Phrases such as 'I know this might sound like a lot' or 'I can probably be flexible' signal that the provider does not fully believe in the price, and clients notice. A figure stated calmly, followed by a brief explanation and then silence, tends to be taken more seriously than the same figure wrapped in nervous qualifications. The silence matters. Many people instinctively fill a pause with a discount, effectively negotiating against themselves before the client has said a word.",
+      "The second mistake is pricing purely by the hour. An hourly rate is easy to calculate and easy to understand, but it quietly punishes efficiency: the faster and more skilled the provider becomes, the less they earn for the same result. It also invites the client to focus on effort rather than outcomes, and to question every line on the invoice. This is why many experienced providers move toward value-based pricing, in which the fee reflects what the work is worth to the client's business rather than how long it takes. A website that will bring in a steady stream of sales is worth more than one that merely exists, even if both take a similar number of hours to build.",
+      "Value-based pricing is not without its own risks, however. It requires a genuine understanding of the client's goals, which means asking probing questions early, sometimes questions that feel intrusive. What happens if this project does not go ahead? How will you measure success? What is the current problem costing you? Clients are not always willing or able to answer, and a provider who claims to price by value without doing this homework is simply guessing at a larger number.",
+      "A practical middle ground is to offer options rather than a single figure. Imagine a small design agency presenting three packages: a basic version that meets the core need, a recommended version that solves the problem properly, and a premium version with extra support. The conversation shifts from 'yes or no' to 'which one', and the client gains a sense of control. The structure also makes trade-offs explicit. If the client wants a lower price, the obvious question becomes what they are prepared to give up, rather than how much the provider is prepared to sacrifice.",
+      "Negotiation itself deserves a word. It is entirely reasonable for clients to push back, and a skilled provider can often meet them halfway without damaging the project, perhaps by reducing the scope, extending the timeline or adjusting the payment schedule. What a provider should avoid is cutting the price while leaving the work unchanged. That teaches the client that the original figure was inflated, and it quietly undermines every future quote. Knowing one's walk-away point before the conversation starts makes it far easier to stay calm when the pressure rises.",
+      "There is also a cost to undercharging that is rarely discussed. A provider who wins work with a low price often ends up resentful, overstretched and unable to give the project the attention it deserves. Ironically, the client suffers too. Underpricing is not generosity; it is a form of risk that both sides share, usually without realizing it. Providers who consistently quote too low are not just leaving money on the table. They may be compromising the quality of the very work they are trying to win.",
+      "None of this makes price conversations painless. They will probably always carry a small charge of tension. But that tension becomes manageable once the conversation is reframed as a joint attempt to match a budget to a goal. Clients who feel they have been listened to, given clear options and treated as partners are far more likely to accept a fair price, and far more likely to come back."
+    ],
+    "wordCount": 904,
+    "glossary": [
+      {
+        "phrase": "a flicker of panic",
+        "meaning": "A very short, sudden feeling of fear."
+      },
+      {
+        "phrase": "a verdict on",
+        "meaning": "A judgment or decision about the value or quality of something."
+      },
+      {
+        "phrase": "negotiating against themselves",
+        "meaning": "Lowering their own price before the other person has even asked for a lower one."
+      },
+      {
+        "phrase": "value-based pricing",
+        "meaning": "Setting a price by how much the work is worth to the client, not by how long it takes.",
+        "vocabId": "v-c-160"
+      },
+      {
+        "phrase": "probing questions",
+        "meaning": "Careful questions that try to find out deeper or hidden information."
+      },
+      {
+        "phrase": "meet them halfway",
+        "meaning": "Agree to give up part of what you want so that both sides can reach an agreement.",
+        "vocabId": "v-c-090"
+      },
+      {
+        "phrase": "walk-away point",
+        "meaning": "The lowest offer you will accept before you stop negotiating.",
+        "vocabId": "v-c-159"
+      },
+      {
+        "phrase": "leaving money on the table",
+        "meaning": "Getting less money than you could have got from a deal.",
+        "vocabId": "v-c-158"
+      },
+      {
+        "phrase": "a small charge of tension",
+        "meaning": "A little feeling of stress or nervousness that stays in a situation."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the writer, what is the real purpose of a conversation about price?",
+        "options": [
+          "To share useful information so that both sides understand the project better.",
+          "To test whether the provider is confident enough to win the work.",
+          "To find out how much the client is willing to pay as quickly as possible.",
+          "To agree on a final figure before any details of the project are discussed."
+        ],
+        "answer": "To share useful information so that both sides understand the project better.",
+        "explanation": "The writer says it is 'not a test' but 'one of the most useful exchanges of information in the entire relationship'."
+      },
+      {
+        "q": "Why does the writer think silence after stating a price is important?",
+        "options": [
+          "Because people who rush to fill the pause often offer a discount nobody asked for.",
+          "Because clients need a long time to calculate whether they can afford the work.",
+          "Because talking about money too much seems greedy in many cultures.",
+          "Because the client might want to ask for a different package."
+        ],
+        "answer": "Because people who rush to fill the pause often offer a discount nobody asked for.",
+        "explanation": "The text says many people 'fill a pause with a discount', negotiating against themselves."
+      },
+      {
+        "q": "What is the main weakness of hourly pricing, according to the article?",
+        "options": [
+          "Skilled, efficient providers earn less for producing the same result.",
+          "Clients find hourly rates too difficult to understand.",
+          "It makes projects take longer than they need to.",
+          "It is only suitable for very small projects."
+        ],
+        "answer": "Skilled, efficient providers earn less for producing the same result.",
+        "explanation": "The writer says an hourly rate 'quietly punishes efficiency', because faster work means less pay."
+      },
+      {
+        "q": "What does the writer suggest about a provider who claims to use value-based pricing but asks the client very few questions?",
+        "options": [
+          "They are not really pricing by value; they are just choosing a higher number.",
+          "They respect the client's privacy and should be trusted more.",
+          "They will usually charge less than providers who use hourly rates.",
+          "They have probably worked with the same client many times before."
+        ],
+        "answer": "They are not really pricing by value; they are just choosing a higher number.",
+        "explanation": "The writer says such a provider 'is simply guessing at a larger number'."
+      },
+      {
+        "q": "Why does the writer warn against cutting the price while keeping the work the same?",
+        "options": [
+          "It suggests the first price was too high and weakens the provider's future quotes.",
+          "It always makes the client feel guilty about asking for a discount.",
+          "It is against the rules of most written contracts.",
+          "It means the project will need a longer timeline."
+        ],
+        "answer": "It suggests the first price was too high and weakens the provider's future quotes.",
+        "explanation": "The text says this 'teaches the client that the original figure was inflated' and 'undermines every future quote'."
+      }
+    ],
+    "discussion": [
+      "How do you usually feel when a client asks about price, and how do you present your figure?",
+      "Do you think value-based pricing is fair to clients? What questions would you need to ask before using it?",
+      "Describe a time when you or someone you know charged too little. What were the consequences for the work and the relationship?"
+    ],
+    "usefulPhrases": [
+      "It is not a test the provider must pass.",
+      "Handled well, the conversation narrows the gap in understanding before any work begins.",
+      "The conversation shifts from 'yes or no' to 'which one'.",
+      "a skilled provider can often meet them halfway without damaging the project",
+      "a joint attempt to match a budget to a goal"
+    ]
+  },
+  {
+    "id": "r3-03",
+    "stage": 3,
+    "topic": "work-and-clients",
+    "title": "Teams across time zones: making distance work",
+    "dek": "When colleagues and clients are rarely awake at the same time, the skills that matter most are no longer quick conversation and constant availability, but clear writing, careful handoffs and good judgment about when to talk.",
+    "body": [
+      "There is a particular kind of tiredness that belongs to people who work across time zones. It comes from taking a call at ten at night because that is the only hour that overlaps with a client's morning, then waking up to forty unread messages that arrived while you slept. For a growing number of teams, especially in digital services, this is simply how work is done. A designer in one country, a developer in another and a client in a third may never share an office, and some of them will rarely be awake at the same time.",
+      "The usual response is to protect a window of overlap: a few hours each day when everyone is online and real-time conversation is possible. This is sensible, but it hides a question of fairness that teams seldom discuss openly. Overlap rarely costs everyone equally. Very often, it is the smaller partner, the freelancer or the offshore team, who bends their day around the client's office hours. Over months, the person taking calls at midnight absorbs a quiet tax on their sleep and family life, and the client may not even know it is being paid.",
+      "Some teams address this by rotating meeting times so that the inconvenience is shared. Others go further and question whether so many meetings are needed at all. This second approach, often described as working asynchronously, treats real-time conversation as the exception rather than the default. Instead of discussing a problem live, a team member writes it up clearly, records a short screen video if necessary, and lets colleagues respond when their own day begins.",
+      "Asynchronous work is sometimes presented as a simple productivity trick, but it is better understood as a shift in which skills matter most. In a shared office, a vague question can be clarified in seconds. Across time zones, a vague question can cost a full day, because the answer arrives overnight and raises a second question, which then waits another night. Clear writing therefore becomes the central professional skill. A good asynchronous message anticipates the reader's questions, states what decision is needed and by when, and includes enough context that someone opening it eight hours later, with no chance to ask, can act on it.",
+      "The handoff is where this matters most. Imagine a developer who finishes her day just as a colleague on the other side of the world begins his. If she leaves a quick note saying 'Mostly done, a few issues left,' he may spend his first hour working out what she meant. If instead she lists what was completed, what is blocked, which tests failed and what she would try next, he can continue almost as if no time had passed. Teams that handle handoffs well can turn the time difference into an advantage, keeping work moving around the clock. Teams that handle them badly simply create delays twice a day.",
+      "Documentation plays a similar role. When decisions are scattered across calls, chat threads and personal notes, colleagues in other time zones are constantly working from outdated information. A single source of truth, whether a shared document, a project board or a well-maintained wiki, reduces the number of questions that need an answer from someone who is asleep. It also protects against a subtle problem of distributed teams: the people who happen to share hours with the decision-makers gradually become better informed than everyone else, and an invisible inner circle forms.",
+      "None of this means real-time contact should disappear. Some conversations are too sensitive or too complex for text. A difficult piece of feedback, a disagreement about direction or the first conversation with a new client usually goes better when people can hear each other's tone and respond in the moment. Relationships also need a degree of informal contact that written updates cannot provide. Teams that abandon calls entirely often find that trust erodes slowly, and misunderstandings that could have been settled in two minutes on a call grow into long, tense email threads.",
+      "The real skill, then, is judgment: knowing which conversations deserve a shared hour and which can travel across the globe in writing. A useful rule of thumb is to keep live time for anything that involves emotion, negotiation or rapid back-and-forth, and to use writing for updates, decisions that can be explained in a paragraph, and anything that someone might need to refer back to later.",
+      "There is a human dimension, too. Working across time zones can blur the line between work and home in ways that are hard to notice until they cause damage. When a colleague somewhere is always online, it can feel as though the working day never truly ends. Healthy distributed teams set clear expectations about response times, and then they respect them. A message sent at someone's midnight should not require an answer before their breakfast.",
+      "Handled thoughtfully, the time difference need not be an obstacle at all. It forces teams to write more clearly, document more carefully and think harder about why they meet. Those habits would improve almost any team, even one that shares a single room. The distributed teams that thrive are rarely the ones that have eliminated distance. They are the ones that have learned to work with it."
+    ],
+    "wordCount": 874,
+    "glossary": [
+      {
+        "phrase": "work across time zones",
+        "meaning": "Work with people who live in places where the local time is different.",
+        "vocabId": "v-c-057"
+      },
+      {
+        "phrase": "bends their day around",
+        "meaning": "Changes their daily schedule to fit somebody else's needs."
+      },
+      {
+        "phrase": "absorbs a quiet tax",
+        "meaning": "Pays a hidden personal cost that other people do not notice."
+      },
+      {
+        "phrase": "asynchronously",
+        "meaning": "Not at the same time; people reply when it suits them instead of talking live."
+      },
+      {
+        "phrase": "anticipates",
+        "meaning": "Expects something and prepares for it before it happens."
+      },
+      {
+        "phrase": "around the clock",
+        "meaning": "All day and all night without stopping."
+      },
+      {
+        "phrase": "a single source of truth",
+        "meaning": "One shared place where everyone finds the latest, correct information.",
+        "vocabId": "v-c-164"
+      },
+      {
+        "phrase": "an invisible inner circle",
+        "meaning": "A small group of people who have more information or influence, though nobody officially says so."
+      },
+      {
+        "phrase": "a useful rule of thumb",
+        "meaning": "A simple practical guide based on experience, not an exact rule.",
+        "vocabId": "v-g-127"
+      },
+      {
+        "phrase": "blur the line between work and home",
+        "meaning": "Make it hard to tell where working time ends and private life begins.",
+        "vocabId": "v-g-450"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What 'question of fairness' does the writer raise about overlap hours?",
+        "options": [
+          "The smaller or less powerful partner often gives up evening or night time so the client does not have to.",
+          "Clients usually pay more for meetings that take place outside office hours.",
+          "Team members in the same time zone as the client get paid more than the others.",
+          "Some team members refuse to join any meetings at all."
+        ],
+        "answer": "The smaller or less powerful partner often gives up evening or night time so the client does not have to.",
+        "explanation": "The writer says it is 'the smaller partner' who 'bends their day around the client's office hours' and pays a quiet tax on sleep and family life."
+      },
+      {
+        "q": "Why does clear writing become 'the central professional skill' in teams spread across time zones?",
+        "options": [
+          "Because an unclear message can delay work by a whole day when people cannot quickly ask questions.",
+          "Because clients judge a team mainly by the grammar in its emails.",
+          "Because written messages are cheaper than phone calls.",
+          "Because most team members do not speak the same first language."
+        ],
+        "answer": "Because an unclear message can delay work by a whole day when people cannot quickly ask questions.",
+        "explanation": "The text explains that 'a vague question can cost a full day' when the answer only arrives overnight."
+      },
+      {
+        "q": "What does the example of the two developers mainly illustrate?",
+        "options": [
+          "A detailed handoff lets work continue smoothly, while a vague one creates delay.",
+          "Developers should always finish their tasks before their working day ends.",
+          "Time differences always slow down software projects.",
+          "Short notes are more efficient than long explanations."
+        ],
+        "answer": "A detailed handoff lets work continue smoothly, while a vague one creates delay.",
+        "explanation": "With a clear list he 'can continue almost as if no time had passed', but a vague note wastes his first hour."
+      },
+      {
+        "q": "What hidden risk of poor documentation does the writer describe?",
+        "options": [
+          "People who share hours with decision-makers become better informed, forming an unofficial inner group.",
+          "Clients may lose important files and blame the team.",
+          "Team members may copy each other's work without permission.",
+          "Projects may become too expensive to finish on time."
+        ],
+        "answer": "People who share hours with decision-makers become better informed, forming an unofficial inner group.",
+        "explanation": "The writer warns that 'an invisible inner circle forms' among people who share hours with decision-makers."
+      },
+      {
+        "q": "What is the writer's overall view of real-time calls?",
+        "options": [
+          "They are still needed for sensitive or complex matters, but should be used selectively.",
+          "They should be replaced completely by written updates.",
+          "They are the best way to share routine project updates.",
+          "They are only useful during the first week of a project."
+        ],
+        "answer": "They are still needed for sensitive or complex matters, but should be used selectively.",
+        "explanation": "The writer says real-time contact should not disappear and that 'the real skill, then, is judgment' about when to use it."
+      }
+    ],
+    "discussion": [
+      "If you work with clients in other time zones, who usually adjusts their hours, and do you think that is fair?",
+      "Describe what a good handoff or status update looks like in your own work. What information must it include?",
+      "Which conversations with clients do you prefer to have live, and which do you prefer to handle in writing? Why?"
+    ],
+    "usefulPhrases": [
+      "treats real-time conversation as the exception rather than the default",
+      "it is better understood as a shift in which skills matter most",
+      "states what decision is needed and by when",
+      "knowing which conversations deserve a shared hour and which can travel across the globe in writing",
+      "They are the ones that have learned to work with it."
+    ]
+  },
+  {
+    "id": "r3-04",
+    "stage": 3,
+    "topic": "work-and-clients",
+    "title": "The hidden cost of meetings",
+    "dek": "A meeting invitation takes seconds to send, but its true price is paid in broken afternoons, unfinished work and decisions that never quite get made.",
+    "body": [
+      "A meeting invitation is one of the cheapest things in modern working life to send and one of the most expensive to accept. It takes a few seconds to choose a time, add six names and type a vague title such as 'Quick sync on the redesign.' The cost, however, is paid by everyone who clicks 'accept', and most of it never appears on any budget. Because that cost is invisible, organizations tend to produce far more meetings than anyone would knowingly choose to pay for.",
+      "Start with the obvious arithmetic. A one-hour meeting with eight people does not consume one hour; it consumes eight. If several of those people are senior, the meeting may well cost more than the problem it was called to discuss. Yet few people ever do this calculation, because time spent in meetings is treated as a fixed background condition of work rather than as a resource that, once spent, is gone. An agency would hesitate before spending a day's budget on software nobody uses, but it may spend the equivalent every week on a status meeting that could have been an email.",
+      "The less obvious cost is fragmentation. Many kinds of work, from writing code to designing an interface to drafting a proposal, require long, uninterrupted stretches of attention. A single meeting placed in the middle of an afternoon does not take away just one hour. It cuts the afternoon into two shorter pieces, neither of which may be long enough to get absorbed in anything difficult. Most people recognize the useless half hour before a call, too short to start serious work and too long to waste comfortably, which they fill with email and small tasks. Over a week, a calendar dotted with meetings can leave a person busy all day and still unable to point to anything substantial they produced.",
+      "Meetings also have a curious tendency to outlive their purpose. A weekly check-in is created during a crisis, when frequent coordination genuinely matters. The crisis passes, but the meeting remains, protected by habit and by the mild social awkwardness of being the one to cancel it. New recurring meetings are added for new problems, while old ones are rarely removed. The result is a calendar that reflects the organization's history more than its current needs.",
+      "Why do people keep calling meetings that are not needed? Part of the answer is that meetings serve purposes beyond the official agenda. They are a way to share responsibility: a decision taken in a room full of people feels safer than one taken alone. They are a way to signal importance and involvement, since being invited suggests that one matters. And they can be a substitute for clear thinking. It is often easier to gather people and talk around a problem than to sit alone and write a clear proposal that others can respond to. Seen this way, many unnecessary meetings are not failures of scheduling but symptoms of deeper uncertainty.",
+      "None of this means meetings are inherently wasteful. Some work truly requires people to be together, whether in the same room or on a screen. A tense negotiation, a creative session in which ideas build on one another, or a conversation that needs to repair trust all depend on tone, timing and the ability to respond in the moment. Meetings also maintain relationships in ways that are hard to measure. A team that never talks face to face may be efficient on paper while slowly losing the goodwill that makes difficult conversations possible.",
+      "The aim, then, is not to abolish meetings but to make their cost visible enough that people choose them deliberately. A few simple practices go a long way. Every meeting should have a stated purpose, ideally phrased as a decision or an outcome rather than a topic: not 'homepage discussion' but 'agree on the homepage layout.' If nobody can name the outcome, that is a strong sign the meeting is not ready to happen. The invitation list should include only those who must contribute, with everyone else receiving a short written summary of the action items afterward.",
+      "Defaults matter as well. Many calendar tools suggest thirty or sixty minutes automatically, and meetings have a way of expanding to fill whatever time they are given. Shorter default lengths, a firm end time and a habit of finishing early when the work is done can quietly return hours to a team every week. Some teams also protect blocks of time, perhaps several mornings a week, in which no meetings may be scheduled at all, giving people a genuine chance to do focused work.",
+      "Perhaps the most effective change is cultural: making it acceptable to decline. When an invitation arrives without a clear purpose, a polite question such as 'What would you like me to contribute?' is not rude; it is a sign of respect for everyone's time. Leaders set the tone here. If a manager cancels a recurring meeting that has outlived its purpose, others feel free to do the same.",
+      "For anyone who works with clients, the lesson applies in both directions. Clients also pay the hidden cost of meetings, and they notice when a provider respects their time. A brief, well-prepared call with a clear agenda and a written summary afterward often impresses more than a long conversation that wanders. In the end, the value of a meeting lies not in how many people attended or how long it lasted, but in what was different once it was over."
+    ],
+    "wordCount": 917,
+    "glossary": [
+      {
+        "phrase": "quick sync",
+        "meaning": "A short meeting to make sure everyone has the same information.",
+        "vocabId": "v-c-137"
+      },
+      {
+        "phrase": "fragmentation",
+        "meaning": "The breaking of something into many small, separate pieces."
+      },
+      {
+        "phrase": "get absorbed in",
+        "meaning": "Become so interested in a task that you give it all your attention."
+      },
+      {
+        "phrase": "dotted with",
+        "meaning": "Having many small things spread across it."
+      },
+      {
+        "phrase": "outlive their purpose",
+        "meaning": "Continue to exist after the reason for them has gone."
+      },
+      {
+        "phrase": "symptoms of",
+        "meaning": "Signs that show a deeper problem exists."
+      },
+      {
+        "phrase": "inherently",
+        "meaning": "Because of its basic nature, not because of the situation."
+      },
+      {
+        "phrase": "go a long way",
+        "meaning": "Help a lot or make a big difference."
+      },
+      {
+        "phrase": "action items",
+        "meaning": "Specific tasks that people agree to do after a meeting.",
+        "vocabId": "v-c-042"
+      },
+      {
+        "phrase": "set the tone",
+        "meaning": "Show by example what kind of behavior or mood is expected."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer say a meeting invitation is cheap to send but expensive to accept?",
+        "options": [
+          "Sending it takes almost no effort, while everyone who attends pays a large cost in time that nobody measures.",
+          "Meeting software is free, but the rooms used for meetings are expensive to rent.",
+          "The person who sends the invitation usually earns less than the people who accept it.",
+          "Accepting an invitation means you must pay for part of the meeting."
+        ],
+        "answer": "Sending it takes almost no effort, while everyone who attends pays a large cost in time that nobody measures.",
+        "explanation": "The writer says the cost is paid by everyone who accepts, and most of it 'never appears on any budget'."
+      },
+      {
+        "q": "What does the writer mean by 'fragmentation'?",
+        "options": [
+          "Meetings break the working day into pieces that are too short for difficult, focused work.",
+          "Team members disagree and split into small groups during meetings.",
+          "Meeting notes are stored in too many different places.",
+          "People join meetings from many different locations."
+        ],
+        "answer": "Meetings break the working day into pieces that are too short for difficult, focused work.",
+        "explanation": "The text says a meeting 'cuts the afternoon into two shorter pieces', neither long enough for serious work."
+      },
+      {
+        "q": "According to the article, why do recurring meetings often continue after they stop being useful?",
+        "options": [
+          "Habit keeps them going, and people feel awkward about being the one to cancel.",
+          "Managers are required to hold a certain number of meetings each week.",
+          "Clients insist on keeping every meeting in the calendar.",
+          "The meetings are needed to fill empty time in people's schedules."
+        ],
+        "answer": "Habit keeps them going, and people feel awkward about being the one to cancel.",
+        "explanation": "The writer says the meeting is 'protected by habit and by the mild social awkwardness of being the one to cancel it'."
+      },
+      {
+        "q": "In the fifth paragraph, what does the writer suggest about many unnecessary meetings?",
+        "options": [
+          "They often hide uncertainty or a reluctance to think a problem through alone.",
+          "They are caused mainly by poor calendar software.",
+          "They are usually called by junior staff who want attention.",
+          "They are the best way to make difficult decisions quickly."
+        ],
+        "answer": "They often hide uncertainty or a reluctance to think a problem through alone.",
+        "explanation": "The writer calls them 'symptoms of deeper uncertainty' and 'a substitute for clear thinking'."
+      },
+      {
+        "q": "What is the writer's overall attitude toward meetings?",
+        "options": [
+          "They can be valuable, but people should choose them deliberately and with their cost in mind.",
+          "They are always a waste of time and should be replaced by email.",
+          "They matter more than focused individual work.",
+          "They are only useful when clients are present."
+        ],
+        "answer": "They can be valuable, but people should choose them deliberately and with their cost in mind.",
+        "explanation": "The writer says the aim is 'not to abolish meetings but to make their cost visible enough that people choose them deliberately'."
+      }
+    ],
+    "discussion": [
+      "Look at your own calendar for a typical week. Which meetings are truly useful, and which could be replaced by a written update?",
+      "How would you politely decline a meeting invitation from a client or colleague that has no clear purpose?",
+      "The writer says meetings can be 'a substitute for clear thinking.' Do you agree? Give an example from your experience."
+    ],
+    "usefulPhrases": [
+      "the meeting may well cost more than the problem it was called to discuss",
+      "a status meeting that could have been an email",
+      "not failures of scheduling but symptoms of deeper uncertainty",
+      "ideally phrased as a decision or an outcome rather than a topic",
+      "the value of a meeting lies not in how many people attended or how long it lasted, but in what was different once it was over"
+    ]
+  },
+  {
+    "id": "r3-05",
+    "stage": 3,
+    "topic": "work-and-clients",
+    "title": "Building a culture of honest feedback",
+    "dek": "Almost every organization says it values honesty, but whether people actually speak up depends less on their courage than on what happens to the last person who did.",
+    "body": [
+      "Most workplaces claim to value honest feedback. It appears in company values, in onboarding documents and in the speeches managers give at the start of a new year. Yet ask people privately whether they could tell their manager that a decision was a mistake, or tell a respected colleague that a presentation fell flat, and many will hesitate. The gap between what organizations say about feedback and what people actually feel safe saying is one of the most persistent problems in working life.",
+      "The reasons are not hard to find. Honest criticism carries social risk. It can damage a relationship, make the speaker look difficult or, if it is directed upward, harm a career. Silence, by contrast, feels safe in the short term. A designer who notices a flaw in a colleague's work can say nothing and avoid an awkward conversation. A developer who doubts an aggressive timeline can nod along in a planning meeting and hope for the best. Each individual choice is understandable. Added together, they produce an organization in which problems are known by many and mentioned by none.",
+      "The cost of that silence is often paid much later and at a much higher price. A flawed design that could have been fixed in an afternoon is discovered after launch. A timeline everyone privately doubted collapses in front of a client. Teams then hold post-mortems and conclude, with some embarrassment, that several people saw the problem coming. The issue was never a lack of information. It was a lack of permission to share it.",
+      "It is tempting to treat this as a matter of individual courage, as though people simply need to be braver. But feedback cultures are shaped far more by how criticism is received than by how bravely it is given. If the first person who raises a concern is brushed aside, interrupted or quietly left off the next project, everyone watching learns the lesson immediately. On the other hand, if a manager thanks someone for pointing out a mistake, especially a mistake the manager made, the signal is equally clear. People calibrate their honesty to what they see happen to others.",
+      "This is why the most important feedback in any team may be the feedback that flows upward. Leaders who want honesty have to go first, not by giving more criticism but by asking for it and responding well when they get it. A vague question such as 'Any thoughts?' at the end of a meeting rarely produces anything useful. A specific question works far better: 'What is one thing about this plan that worries you?' or 'If you were running this project, what would you change first?' Questions like these signal that criticism is expected rather than merely tolerated.",
+      "Specificity matters in the feedback itself, too. Vague praise such as 'great job' is pleasant but almost useless, because it does not tell the person what to repeat. Vague criticism is worse, because it creates anxiety without direction. Effective feedback describes a concrete behavior, its effect and, where possible, an alternative. 'The proposal was too long' invites defensiveness. 'The pricing section doesn't appear until page nine, and I suspect the client stopped reading before then' gives the writer something to act on.",
+      "Honest feedback is sometimes confused with bluntness, and some people use the language of honesty as a license to be harsh. But honesty and cruelty are not the same thing, and a culture that rewards harshness will soon find that people stop listening. The aim is to be clear about the work while remaining respectful of the person. A useful test is to ask whether a comment is meant to help the other person improve or merely to show that the speaker noticed something. Feedback given to help tends to sound different, and people can usually tell.",
+      "Timing also plays a role. Feedback saved for a formal annual review arrives too late to be useful and too heavy to be heard calmly. Small, frequent comments, given soon after the event and in private when they are critical, feel less like judgments and more like a normal part of working together. Over time, they make feedback ordinary, which is exactly what a healthy culture needs. When criticism is routine, nobody has to walk on eggshells, and nobody has to gather their courage for weeks before saying something obvious.",
+      "The same principles apply to relationships with clients. A provider who never questions a client's decisions may seem agreeable, but is not necessarily serving the client well. Many clients value a partner who can say, respectfully and with reasons, 'I think this approach will cause problems later.' Building that kind of trust takes time, and it depends on the provider showing that criticism comes from genuine concern for the project's success rather than from a wish to be right.",
+      "A culture of honest feedback is not built through slogans or annual surveys. It is built in small moments: how a manager reacts to bad news, whether a quiet team member's concern is taken seriously, whether a mistake is treated as a lesson or as a weapon. Each of those moments teaches people what is safe to say. Over time, the lessons add up to a culture, for better or worse."
+    ],
+    "wordCount": 875,
+    "glossary": [
+      {
+        "phrase": "fell flat",
+        "meaning": "Failed to have the effect that was hoped for."
+      },
+      {
+        "phrase": "hope for the best",
+        "meaning": "Wait and hope that things will go well without doing anything to make sure they do."
+      },
+      {
+        "phrase": "post-mortems",
+        "meaning": "Meetings after a project or problem to discuss what went wrong and why.",
+        "vocabId": "v-c-100"
+      },
+      {
+        "phrase": "brushed aside",
+        "meaning": "Treated as unimportant and ignored."
+      },
+      {
+        "phrase": "calibrate",
+        "meaning": "Carefully adjust something so that it fits a situation."
+      },
+      {
+        "phrase": "merely tolerated",
+        "meaning": "Only accepted without enthusiasm, not really welcomed."
+      },
+      {
+        "phrase": "invites defensiveness",
+        "meaning": "Makes the other person likely to protect themselves instead of listening."
+      },
+      {
+        "phrase": "walk on eggshells",
+        "meaning": "Be very careful about what you say or do because you are afraid of upsetting someone.",
+        "vocabId": "v-g-169"
+      },
+      {
+        "phrase": "for better or worse",
+        "meaning": "Whether the result is good or bad."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What main problem does the writer identify in the first paragraph?",
+        "options": [
+          "Organizations say they value honest feedback, but people often do not feel safe giving it.",
+          "Most managers do not know how to give useful feedback to their teams.",
+          "Company values documents are usually too long for employees to read.",
+          "Employees give too much negative feedback to their colleagues."
+        ],
+        "answer": "Organizations say they value honest feedback, but people often do not feel safe giving it.",
+        "explanation": "The writer points to 'the gap between what organizations say about feedback and what people actually feel safe saying'."
+      },
+      {
+        "q": "What does the writer mean by saying that the issue was 'never a lack of information' but 'a lack of permission to share it'?",
+        "options": [
+          "People knew about the problem but did not feel able to speak up about it.",
+          "The team did not have access to the documents they needed.",
+          "Managers kept important information secret from the team.",
+          "Clients refused to let the team discuss the project with others."
+        ],
+        "answer": "People knew about the problem but did not feel able to speak up about it.",
+        "explanation": "Several people 'saw the problem coming', so the knowledge existed but was not shared."
+      },
+      {
+        "q": "According to the writer, what shapes a feedback culture most strongly?",
+        "options": [
+          "The way criticism is received when someone gives it.",
+          "The personal courage of each individual employee.",
+          "The number of formal feedback reviews each year.",
+          "The written values of the organization."
+        ],
+        "answer": "The way criticism is received when someone gives it.",
+        "explanation": "The writer says cultures are shaped 'far more by how criticism is received than by how bravely it is given'."
+      },
+      {
+        "q": "Why is the comment about the pricing section on page nine better than 'The proposal was too long'?",
+        "options": [
+          "It describes a specific problem and its likely effect, so the writer knows what to change.",
+          "It is shorter and therefore easier for the writer to accept.",
+          "It avoids mentioning any problem with the proposal at all.",
+          "It shows that the reviewer read the whole proposal carefully."
+        ],
+        "answer": "It describes a specific problem and its likely effect, so the writer knows what to change.",
+        "explanation": "The writer says effective feedback describes 'a concrete behavior, its effect' and gives the person 'something to act on'."
+      },
+      {
+        "q": "What is the writer's attitude toward people who are harsh in the name of honesty?",
+        "options": [
+          "Disapproving, because harshness makes people stop listening and is not the same as honesty.",
+          "Admiring, because they are brave enough to say what others will not.",
+          "Neutral, because the writer thinks style does not matter as long as the message is true.",
+          "Sympathetic, because they are often misunderstood by their colleagues."
+        ],
+        "answer": "Disapproving, because harshness makes people stop listening and is not the same as honesty.",
+        "explanation": "The writer says 'honesty and cruelty are not the same thing' and a culture that rewards harshness finds 'people stop listening'."
+      }
+    ],
+    "discussion": [
+      "Think of a time when you saw a problem at work but did not mention it. What stopped you, and what happened later?",
+      "How would you tell a client, politely and with reasons, that you think their chosen approach will cause problems?",
+      "What could a manager do in the first month of a new project to show the team that honest criticism is welcome?"
+    ],
+    "usefulPhrases": [
+      "problems are known by many and mentioned by none",
+      "The issue was never a lack of information. It was a lack of permission to share it.",
+      "criticism is expected rather than merely tolerated",
+      "The aim is to be clear about the work while remaining respectful of the person.",
+      "whether a mistake is treated as a lesson or as a weapon"
+    ]
+  },
+  {
+    "id": "r3-06",
+    "stage": 3,
+    "topic": "work-and-clients",
+    "title": "Burnout and the long road back",
+    "dek": "Burnout is not ordinary tiredness or a personal weakness but a response to working conditions, and recovery usually means changing those conditions as well as resting.",
+    "body": [
+      "Burnout rarely announces itself. It tends to arrive the way darkness comes on a winter afternoon: so slowly that nobody notices the light fading until it is time to switch on the lamps. For months, a person may feel slightly more tired than usual, slightly less interested in work they once enjoyed, slightly quicker to irritation. Each change seems minor and easy to explain. Then one morning, the prospect of opening a laptop produces a heaviness that a weekend of sleep cannot shift, and they realize that something has gone badly wrong.",
+      "The word is used so casually that it risks losing its meaning. People say they are 'burned out' after a long week, much as they might say they are 'starving' before lunch. In its fuller sense, however, burnout describes something more serious and more specific. The World Health Organization describes it as an occupational phenomenon resulting from chronic workplace stress that has not been successfully managed, rather than as a medical condition in its own right. It is usually characterized by three features: deep exhaustion; a growing mental distance from one's job, often experienced as cynicism; and a sense of reduced effectiveness at work.",
+      "That last feature may be the cruelest. People who suffer from burnout are frequently those who cared most about their work in the first place. Their commitment is what led them to take on more, to answer messages late at night and to treat every project as personal. When the exhaustion finally arrives, it attacks the very thing that defined them: their sense of being good at what they do. Many describe the experience less as tiredness than as a loss of identity.",
+      "It is important to understand that burnout is not simply a failure of individual resilience. Advice that focuses only on personal habits, such as sleeping more, exercising or meditating, can be helpful, but it can also imply that the person has failed to cope with conditions that were never reasonable. Burnout tends to grow from a mismatch between a person and their working environment: too much work, too little control, too little recognition, values that clash with what the job demands, or a persistent sense of unfairness. Rest can relieve the symptoms, but if those underlying conditions remain unchanged, the exhaustion will often return.",
+      "Freelancers and small business owners face a particular version of this risk. They have no manager to notice that they are struggling and no human resources department to adjust their workload. Every hour not worked can feel like income lost, and every client request can feel too important to refuse. Consider a solo designer who accepts every project for fear that the work will dry up. For a while, the strategy seems to succeed. Then the projects overlap, deadlines collide, and she finds herself working seven days a week with no clear end in sight. Nobody forced her into this position, which makes it harder, not easier, to recognize as a problem.",
+      "Recovery, when it comes, is rarely a straight line. Many people expect to rest for a couple of weeks and then return to normal. Instead, they find that progress comes in uneven waves, with good days followed by unexpectedly bad ones. This can be discouraging, but it is a common pattern rather than a sign of failure. The first step is usually to acknowledge the problem honestly, including to oneself, and to speak to a doctor or a mental health professional, partly because exhaustion and low mood can also have other causes that deserve proper attention.",
+      "Practical changes follow. For someone employed by an organization, this may mean an honest conversation with a manager about workload, a temporary reduction in responsibilities, or time away from work. For a freelancer, it may mean raising rates so that fewer projects are needed, building gaps between contracts, or learning to say no to work that is poorly paid or poorly defined. These changes can feel risky, even irresponsible, to someone used to saying yes to everything. In reality, they are usually what makes a sustainable career possible.",
+      "Boundaries are central to this process, but they are easier to describe than to keep. It is one thing to decide not to check email after seven in the evening; it is quite another to resist when a message from an important client arrives at eight. Recovery often depends on small, repeated acts of self-protection: turning off notifications, setting clear expectations with clients about response times, and treating rest as a commitment rather than a reward to be earned. Over time, these habits make it possible to switch off from work without guilt.",
+      "Perhaps the most valuable outcome of recovery is a changed relationship with work itself. Many people who have been through burnout describe coming out of it with clearer priorities. They still care about doing good work, but they no longer confuse their worth as a person with their productivity. They become better at noticing early warning signs, both in themselves and in colleagues, and more willing to speak up before a difficult situation becomes a crisis.",
+      "Burnout is not a personal weakness, and it is not inevitable. It is a predictable response to conditions that can, in most cases, be changed. The road back is often long and uneven, but it can lead somewhere better than the starting point: a way of working that leaves room for a life outside it."
+    ],
+    "wordCount": 903,
+    "glossary": [
+      {
+        "phrase": "an occupational phenomenon",
+        "meaning": "Something connected to a person's job, not an illness in itself."
+      },
+      {
+        "phrase": "cynicism",
+        "meaning": "A negative, distrustful attitude in which you doubt that anything is worth the effort."
+      },
+      {
+        "phrase": "suffer from burnout",
+        "meaning": "Feel extremely tired and negative because of too much stress at work over a long time.",
+        "vocabId": "v-g-444"
+      },
+      {
+        "phrase": "resilience",
+        "meaning": "The ability to recover quickly from difficult situations."
+      },
+      {
+        "phrase": "a mismatch between",
+        "meaning": "A situation where two things do not fit or suit each other."
+      },
+      {
+        "phrase": "dry up",
+        "meaning": "Stop coming or become much less available."
+      },
+      {
+        "phrase": "raising rates",
+        "meaning": "Increasing the price you charge for your work.",
+        "vocabId": "v-c-108"
+      },
+      {
+        "phrase": "switch off from work",
+        "meaning": "Stop thinking about work and relax.",
+        "vocabId": "v-g-448"
+      },
+      {
+        "phrase": "early warning signs",
+        "meaning": "Small signals that show a problem may be starting."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer call the third feature of burnout possibly 'the cruelest'?",
+        "options": [
+          "It destroys the sense of being good at work, which often matters most to people who cared deeply about their jobs.",
+          "It is the only feature that cannot be treated by a doctor.",
+          "It usually causes people to lose their jobs immediately.",
+          "It affects people who never cared much about their work."
+        ],
+        "answer": "It destroys the sense of being good at work, which often matters most to people who cared deeply about their jobs.",
+        "explanation": "The writer says burnout 'attacks the very thing that defined them: their sense of being good at what they do'."
+      },
+      {
+        "q": "What is the writer's view of advice that focuses only on personal habits like sleep and exercise?",
+        "options": [
+          "It can help, but it may wrongly suggest the person failed and ignore unreasonable working conditions.",
+          "It is completely useless and should never be given.",
+          "It is the most effective way to recover from burnout.",
+          "It works for employees but not for freelancers."
+        ],
+        "answer": "It can help, but it may wrongly suggest the person failed and ignore unreasonable working conditions.",
+        "explanation": "The writer says such advice 'can be helpful' but 'can also imply that the person has failed to cope with conditions that were never reasonable'."
+      },
+      {
+        "q": "Why is the solo designer's situation 'harder, not easier, to recognize as a problem'?",
+        "options": [
+          "Because she chose the workload herself, so there is no outside cause that is easy to see.",
+          "Because her clients hide the true size of each project.",
+          "Because designers rarely work long hours.",
+          "Because she earns more money than employees do."
+        ],
+        "answer": "Because she chose the workload herself, so there is no outside cause that is easy to see.",
+        "explanation": "The text says 'Nobody forced her into this position', which makes the danger less obvious."
+      },
+      {
+        "q": "What does the writer say about the process of recovery?",
+        "options": [
+          "It is usually uneven, and bad days along the way are normal rather than a sign of failure.",
+          "It normally takes about two weeks of complete rest.",
+          "It depends only on the person's willpower.",
+          "It is fastest when the person keeps working at the same pace."
+        ],
+        "answer": "It is usually uneven, and bad days along the way are normal rather than a sign of failure.",
+        "explanation": "The writer says progress comes 'in uneven waves' and that this is 'a common pattern rather than a sign of failure'."
+      },
+      {
+        "q": "What can we infer from the final paragraph about the writer's overall position?",
+        "options": [
+          "Burnout can usually be prevented or reduced by changing the conditions that cause it.",
+          "Burnout is mostly a sign that a person has chosen the wrong career.",
+          "Most people never fully recover from burnout.",
+          "Burnout only affects people who work for large organizations."
+        ],
+        "answer": "Burnout can usually be prevented or reduced by changing the conditions that cause it.",
+        "explanation": "The writer calls burnout 'a predictable response to conditions that can, in most cases, be changed'."
+      }
+    ],
+    "discussion": [
+      "What early warning signs of burnout do you think people in client work should watch for, in themselves and in others?",
+      "How do you set boundaries with clients about when you reply to messages? Is it easy or difficult for you, and why?",
+      "Do you agree that burnout is caused more by working conditions than by personal weakness? Explain your view with examples."
+    ],
+    "usefulPhrases": [
+      "Burnout rarely announces itself.",
+      "it is a common pattern rather than a sign of failure",
+      "It is one thing to decide ...; it is quite another to ...",
+      "treating rest as a commitment rather than a reward to be earned",
+      "they no longer confuse their worth as a person with their productivity"
+    ]
+  }
+]

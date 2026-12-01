@@ -103,7 +103,14 @@ export type PlanContent = {
   scenarios: ClientScenario[];
   baselineWriting: WritingPrompt;
   baselineSpeaking: SpeakingPrompt;
+  /** In-app library. Optional so older callers and tests still work. */
+  reading?: Array<{ id: string; stage: 1 | 2 | 3 | 4; title: string }>;
+  listening?: Array<{ id: string; stage: 1 | 2 | 3 | 4; title: string }>;
 };
+
+/** In-app reading on Mon/Wed/Fri, in-app listening on Tue/Thu/Sat; real native sources on the other days. */
+export const IN_APP_READING_DAYS = new Set([1, 3, 5]);
+export const IN_APP_LISTENING_DAYS = new Set([2, 4, 6]);
 
 export type PlanInput = {
   date: LocalDate;
@@ -192,6 +199,18 @@ function writingPromptKind(type: WritingType): string {
     default:
       return "writing_general";
   }
+}
+
+/** Next unread library piece: the learner's stage first, then harder stages, then easier ones. Never repeats. */
+export function pickUnread<T extends { id: string; stage: number }>(pool: T[], stage: number, used: ReadonlySet<string>, exclude: ReadonlySet<string>): T | null {
+  const order = [stage, ...[1, 2, 3, 4].filter((x) => x > stage), ...[1, 2, 3, 4].filter((x) => x < stage).reverse()];
+  for (const st of order) {
+    const next = pool
+      .filter((p) => p.stage === st && !used.has(p.id) && !exclude.has(p.id))
+      .sort((a, b) => (a.id < b.id ? -1 : 1))[0];
+    if (next) return next;
+  }
+  return null;
 }
 
 export function generatePlan(input: PlanInput): PlanOutput {
@@ -406,27 +425,33 @@ export function generatePlan(input: PlanInput): PlanOutput {
     alloc.listening += accent;
   }
 
-  // ---- 7. Input ----
-  if (alloc.listening > 0)
+  // ---- 7. Input: in-app pieces on alternate days, real native sources on the others ----
+  if (alloc.listening > 0) {
+    const item = !isBaseline && IN_APP_LISTENING_DAYS.has(td) ? pickUnread(content.listening ?? [], stages.speaking, input.used, picked) : null;
+    if (item) picked.add(item.id);
     tasks.push({
       track: "listening",
       task_type: "listening",
-      content_id: null,
-      title: "Listen to native speakers",
+      content_id: item?.id ?? null,
+      title: item ? item.title : "Listen to native speakers",
       context: "anywhere",
       est_minutes: alloc.listening,
-      meta: { label: "Podcast or video" },
+      meta: { label: item ? "In-app listening" : "Podcast or video", inApp: !!item },
     });
-  if (alloc.reading > 0)
+  }
+  if (alloc.reading > 0) {
+    const item = IN_APP_READING_DAYS.has(td) || isBaseline ? pickUnread(content.reading ?? [], stages.writing, input.used, picked) : null;
+    if (item) picked.add(item.id);
     tasks.push({
       track: "reading",
       task_type: "reading",
-      content_id: null,
-      title: "Read a long article",
+      content_id: item?.id ?? null,
+      title: item ? item.title : "Read a long article",
       context: "anywhere",
       est_minutes: alloc.reading,
-      meta: { label: "Long-form article" },
+      meta: { label: item ? "In-app article" : "Long-form article", inApp: !!item },
     });
+  }
 
   const withOrder = tasks.filter((t) => t.est_minutes > 0).map((t, i) => ({ ...t, sort_order: i }));
   return {

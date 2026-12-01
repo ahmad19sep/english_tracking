@@ -1,0 +1,219 @@
+[
+  {
+    "id": "ma-op-s2",
+    "writingType": "opinion",
+    "stage": 2,
+    "promptId": "w2-op-01",
+    "paragraphs": [
+      "In digital services, where new tools appear almost every month, it is tempting to try to learn a little of everything. In my view, however, the stronger position is to become a genuine expert in one narrow skill, provided that this expertise rests on a working knowledge of the fields around it.",
+      "The first reason is commercial. Clients rarely go looking for someone who can do \"a bit of everything\"; they look for someone who can solve their particular problem. A good example of this is a developer who specializes in making online stores load faster. Because her offer is so specific, she is easy to remember and recommend, and she can charge considerably more than a generalist who competes mainly on price.",
+      "The second reason is that depth is far harder to replace. Routine jobs, such as building a simple landing page from a template, are increasingly handled by automated tools. Working out why customers abandon a checkout page halfway through, on the other hand, still calls for years of focused experience and sound judgment, and that is exactly the kind of work clients will continue to pay for.",
+      "That said, I accept that breadth has real value. A specialist who knows nothing about design or marketing will struggle to communicate with the rest of a project team. On balance, though, I believe a broad range of skills should support a specialty rather than replace it."
+    ],
+    "wordCount": 237,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "The opinion comes first, then one paragraph for each reason, then a fair concession and a clear final position."
+      },
+      {
+        "label": "Task",
+        "text": "Each reason has its own concrete example from digital services, so the answer stays close to the writer's own field, as the task asks."
+      },
+      {
+        "label": "Linking",
+        "text": "\"The first reason\", \"The second reason\", \"on the other hand\" and \"On balance, though\" make the line of argument easy to follow."
+      },
+      {
+        "label": "Grammar",
+        "text": "\"provided that this expertise rests on...\" adds a condition to the opinion, which makes the position more precise and less extreme."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Phrases such as \"competes mainly on price\", \"calls for\" and \"sound judgment\" are natural business collocations at C1 level."
+      }
+    ],
+    "keyPhrases": [
+      "the stronger position is to",
+      "provided that this expertise rests on",
+      "competes mainly on price",
+      "still calls for years of focused experience",
+      "should support a specialty rather than replace it"
+    ]
+  },
+  {
+    "id": "ma-ce-s2",
+    "writingType": "client_email",
+    "stage": 2,
+    "promptId": "w2-ce-01",
+    "paragraphs": [
+      "Hi Rachel,",
+      "I'm afraid I have some unwelcome news about Monday's launch. This morning, the payment provider told us that approving your account will take another five business days. Without that approval, the store cannot take payments, so we will not be able to go live on Monday as planned.",
+      "To be clear about where things stand: the store itself is built and fully tested, so our side of the launch is ready. The approval timeline, however, is entirely in the provider's hands. This is outside our control, but what we can do is make sure your advertising budget is not wasted. I see two realistic options:",
+      "1. Launch a \"coming soon\" page on Monday. Visitors from your ads would see a preview of your best pieces and could sign up with their email address for a launch-day discount.",
+      "2. Pause the campaign and restart it once the payment account is approved.",
+      "My recommendation would be to go with the first option. It turns the traffic you have already paid for into a list of interested buyers, and I can have the page ready by Friday. Could you let me know which option you prefer by tomorrow afternoon? In the meantime, I will keep pressing the provider and update you the moment anything changes.",
+      "Best regards,",
+      "Sam"
+    ],
+    "wordCount": 217,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "The email moves in a clear order: the bad news, what is and is not under control, the options, a recommendation and a request for a decision."
+      },
+      {
+        "label": "Tone",
+        "text": "The opening is honest but calm, and the writer quickly turns from the problem to what can be done, which keeps the client's trust."
+      },
+      {
+        "label": "Task",
+        "text": "Numbered options make the choice easy to see, and the deadline \"by tomorrow afternoon\" makes the next step clear."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "\"Where things stand\", \"entirely in the provider's hands\" and \"keep pressing\" are natural phrases for managing a client relationship."
+      },
+      {
+        "label": "Grammar",
+        "text": "\"would\" in the options (\"Visitors... would see\") presents them as possibilities, not decisions already made."
+      }
+    ],
+    "keyPhrases": [
+      "I'm afraid I have some unwelcome news about",
+      "To be clear about where things stand",
+      "is entirely in the provider's hands",
+      "My recommendation would be to",
+      "update you the moment anything changes"
+    ]
+  },
+  {
+    "id": "ma-t2-s2",
+    "writingType": "ielts_task2",
+    "stage": 2,
+    "promptId": "w2-t2-01",
+    "paragraphs": [
+      "The rapid spread of artificial intelligence has divided opinion about the future of work. While some believe it will generate more jobs than it eliminates, others fear widespread unemployment. In my view, the outcome will largely depend on how quickly workers and institutions adapt.",
+      "Optimists argue that AI will follow the pattern of earlier technologies. The personal computer, for instance, made many typing and filing jobs unnecessary, yet it also gave rise to entire industries, from desktop publishing to IT support. In the same way, AI is already creating demand for people who can build, supervise and check these systems, and by lowering the cost of starting a business, it may indirectly create further employment.",
+      "Those who are more pessimistic point to the speed and breadth of the current change. Unlike most earlier machines, which mainly took over physical or highly routine work, AI can handle tasks that involve language and judgment, such as drafting reports, answering customer questions and translating documents. If such roles disappear faster than new ones emerge, many office workers could find their skills outdated almost overnight.",
+      "Personally, I believe AI is likely to create more jobs than it destroys in the long run, but the transition could be painful for many. Governments and employers therefore have a responsibility to invest in retraining, so that displaced workers can move into the roles that the technology makes possible. Without such support, the benefits of AI may be enjoyed only by a small, highly skilled minority."
+    ],
+    "wordCount": 248,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "The introduction gives the writer's view early, the body discusses each side in its own paragraph, and the conclusion develops the opinion."
+      },
+      {
+        "label": "Task",
+        "text": "Both views get a fair hearing with a clear example, and the final opinion answers the question directly while adding a condition."
+      },
+      {
+        "label": "Linking",
+        "text": "\"for instance\", \"In the same way\", \"Unlike most earlier machines\" and \"therefore\" connect ideas smoothly without overusing \"also\"."
+      },
+      {
+        "label": "Grammar",
+        "text": "The conditional \"If such roles disappear faster than new ones emerge, many office workers could...\" expresses a careful prediction."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "Precise phrases such as \"gave rise to\", \"speed and breadth\" and \"displaced workers\" show band 9 range."
+      }
+    ],
+    "keyPhrases": [
+      "has divided opinion about",
+      "the outcome will largely depend on",
+      "gave rise to entire industries",
+      "point to the speed and breadth of",
+      "have a responsibility to invest in"
+    ]
+  },
+  {
+    "id": "ma-t1a-s2",
+    "writingType": "ielts_task1_academic",
+    "stage": 2,
+    "promptId": "w2-t1a-01",
+    "paragraphs": [
+      "The bar chart compares the percentage of small businesses in the United Kingdom, Brazil and Japan that used four types of digital tools in 2024.",
+      "Overall, video calls were the most widely used tool in all three countries, while British firms led in three of the four categories. Brazil, however, led the way in social media advertising.",
+      "Video calls were used by 88% of small businesses in the UK, the highest figure on the chart, compared with 80% in Brazil and 62% in Japan. There was also a wide gap in cloud accounting: 71% of British firms used it, while the figures for Japan and Brazil were only 48% and 35% respectively.",
+      "Brazilian firms stood out for their use of social media ads, at 72%, ahead of the UK at 64%. Japan, by contrast, recorded the lowest figure for this tool, and indeed on the whole chart, at just 33%. Online stores were relatively uncommon in all three countries, ranging from 38% in Brazil to 52% in the UK, with Japan in between at 41%."
+    ],
+    "wordCount": 175,
+    "notes": [
+      {
+        "label": "Structure",
+        "text": "A one-sentence introduction, a clear overview, and two body paragraphs that group related figures together."
+      },
+      {
+        "label": "Task",
+        "text": "The overview gives the main trends without numbers, and every number in the body matches the chart exactly."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "\"stood out for\", \"relatively uncommon\" and \"ranging from... to...\" let the writer compare data without repeating \"used\" again and again."
+      },
+      {
+        "label": "Grammar",
+        "text": "\"respectively\" links two figures to two countries in one compact sentence."
+      },
+      {
+        "label": "Linking",
+        "text": "\"compared with\", \"while\", \"by contrast\" and \"in between\" make comparisons clear, as the task asks."
+      }
+    ],
+    "keyPhrases": [
+      "video calls were the most widely used tool in all three countries",
+      "the highest figure on the chart",
+      "There was also a wide gap in",
+      "stood out for their use of",
+      "ranging from 38% in Brazil to 52% in the UK"
+    ]
+  },
+  {
+    "id": "ma-t1g-s2",
+    "writingType": "ielts_task1_gt",
+    "stage": 2,
+    "promptId": "w2-t1g-01",
+    "paragraphs": [
+      "Dear Sir or Madam,",
+      "I am writing to express my concern about the internet connection at your coworking space, where I have rented a desk for the past year. Over the last month, the connection has dropped almost every day, usually for ten to fifteen minutes at a time.",
+      "These outages have had a serious impact on my work. On at least five occasions, the connection failed during video calls with clients. In one case, I was cut off while presenting a proposal to a potential new client, and the meeting had to be rescheduled. I have also had to use my mobile data as a backup, which has increased my phone bill.",
+      "I would therefore be grateful if you could have the network inspected as soon as possible and let me know what steps you will take to prevent further problems. In light of the disruption, I believe a partial refund would be appropriate, equivalent to half of this month's desk fee.",
+      "I look forward to your prompt reply.",
+      "Yours faithfully,",
+      "Sam Carter"
+    ],
+    "wordCount": 174,
+    "notes": [
+      {
+        "label": "Task",
+        "text": "All three bullet points are covered in order: the problem and how often it happens, the effect on work, and the requested action and compensation."
+      },
+      {
+        "label": "Tone",
+        "text": "The letter is firm but polite: it states facts, avoids angry language and makes a reasonable request."
+      },
+      {
+        "label": "Vocabulary",
+        "text": "\"had a serious impact on\", \"cut off\" and \"rescheduled\" describe the problem precisely and naturally."
+      },
+      {
+        "label": "Grammar",
+        "text": "\"have the network inspected\" uses the causative form to ask for a service without saying who will do it."
+      },
+      {
+        "label": "Structure",
+        "text": "The opening, the body paragraphs and the formal closing follow the standard shape of a formal letter."
+      }
+    ],
+    "keyPhrases": [
+      "I am writing to express my concern about",
+      "On at least five occasions, the connection failed during",
+      "have had a serious impact on my work",
+      "I would therefore be grateful if you could",
+      "In light of the disruption, I believe a partial refund would be appropriate"
+    ]
+  }
+]

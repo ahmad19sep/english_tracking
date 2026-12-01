@@ -50,3 +50,4 @@ supabase/.temp/
 .env*
 ascend-setup.sql
 ascend-fix-grants.sql
+ascend-update.sql

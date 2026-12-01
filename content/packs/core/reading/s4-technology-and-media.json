@@ -1,0 +1,780 @@
+[
+  {
+    "id": "r4-07",
+    "stage": 4,
+    "topic": "technology-and-media",
+    "title": "Privacy as a public good",
+    "dek": "We tend to treat privacy as a personal possession we are free to trade away, but it behaves far more like clean air: shared, fragile and impossible to protect alone.",
+    "body": [
+      "There is a sentence that ends more conversations about privacy than any other: \"I have nothing to hide.\" It is usually delivered with a shrug, and it carries a certain weary logic. If you are not doing anything wrong, why should you care who knows where you shop, what you search for at two in the morning or which articles you abandon halfway through? The data is going to be collected anyway. Resisting it feels like shouting at the weather.",
+      "The trouble with this line of reasoning is not that it is selfish, but that it rests on a category mistake. It treats privacy as a private possession, something each of us owns and may spend or save as we see fit, like money in a wallet. On that view, if I choose to give mine away in exchange for a free app or a discount code, that is my business and nobody else's. Yet privacy behaves much less like money in a wallet and much more like the air in a city. It is shared, it is degraded by the choices of others, and once it has been polluted, no single person can clean it up alone.",
+      "Consider how personal data actually works. When you give an app access to your contacts, you are not only disclosing your own information; you are disclosing the names, numbers and sometimes the photos of everyone you know, none of whom were asked. When a person mails a saliva sample to a consumer genetics service, they reveal something about parents, siblings and cousins who may never have heard of the company. Even a photo posted to a public profile can place other people at a particular party, on a particular night, in a particular state of cheerfulness. The decision is individual; the consequences are not.",
+      "There is a subtler effect, too, and it is arguably the more important one. Modern data analysis does not need to know everything about you in order to draw conclusions about you. It needs only to know a great deal about people who resemble you. If enough people of your age, in your zip code, with your shopping habits and your late-night reading patterns have revealed that they are pregnant, anxious or about to change jobs, a model can make a reasonable guess about you without your saying a word. Your silence, in other words, offers less protection than it seems. The privacy you enjoy depends heavily on how much privacy everyone else has already surrendered.",
+      "This is precisely the structure economists have in mind when they talk about public goods and their close cousins, the shared resources that tend to be overused. Clean air, a quiet street at night, a trustworthy currency: each benefits everyone, each can be eroded by individuals acting in their own short-term interest, and none can be reliably secured by personal choice alone. Nobody seriously proposes that we solve air pollution by asking each resident to negotiate privately with each factory. Yet that, more or less, is how we have chosen to handle data.",
+      "The prevailing model goes by the comfortable name of \"notice and consent.\" Companies tell us what they intend to do, we agree, and the bargain is considered fair. In practice, the notice is a document written by lawyers for other lawyers, and the consent is a button that stands between us and whatever we were trying to do. Few people read these agreements, and it would be odd to expect them to; reading every policy we accept would be a part-time job with no salary. To call the result a free choice is a little like calling a toll road optional because you could, in theory, walk.",
+      "None of this means that individuals are powerless or that personal habits are pointless. Using a password manager, switching off location tracking and hesitating before installing yet another free utility are all sensible. But we should be honest about what such measures can achieve. They are the digital equivalent of wearing a mask on a smoggy day: worth doing, but no substitute for cleaning up the air. Treating privacy as a purely personal responsibility quietly shifts the burden from those who profit from data onto those least equipped to resist its collection. It also makes the erosion of privacy look like the fault of millions of careless users rather than the predictable outcome of a system built to gather as much as it can.",
+      "Seeing privacy as a public good changes the questions we ask. Instead of \"Did the user agree?\" we might ask \"Should this data be collected at all?\" Instead of expecting each person to opt out, we might expect organizations to collect the minimum they need, keep it for the shortest sensible time and delete it once its purpose has been served. Rules along these lines already exist in some places, and how well they work is still debated. But the principle behind them is sound: when a harm is collective, the response must be collective too.",
+      "It is worth acknowledging the strongest objection. Data, pooled and analyzed, also does a great deal of good. It helps researchers spot patterns of disease, allows banks to flag fraud before it empties an account, and lets a small online store understand which products its customers actually want. A world of total informational secrecy would be poorer and, in some respects, more dangerous. The public-good argument does not deny any of this. People who campaign for clean air do not want to ban fire; they want chimneys with filters. The aim is not to stop data from flowing but to decide, together, which flows are worth their cost.",
+      "For anyone who builds digital products for a living, this way of thinking has a practical edge. Imagine a small agency designing a booking system for a local clinic. The easy path is to collect everything the tools allow, on the theory that it might prove useful later. The more responsible path is to ask what the clinic genuinely needs and to leave the rest uncollected. Information that is never gathered cannot be exposed in a data breach, cannot be sold when the company changes hands and cannot be misread by some future algorithm. Restraint, in this sense, is not a limitation on good design but one of its quieter signs.",
+      "Which brings us back to the shrug. \"I have nothing to hide\" may be perfectly true of the person who says it. But privacy was never only about hiding. It is about the conditions under which people can think, experiment, change their minds and associate with one another without being permanently recorded and sorted. Those conditions belong to all of us, and they are maintained, or slowly worn away, by the sum of countless small decisions. You may personally have nothing to hide. Your neighbors, your clients and your future self may feel differently, and they are all breathing the same air."
+    ],
+    "wordCount": 1159,
+    "glossary": [
+      {
+        "phrase": "shouting at the weather",
+        "meaning": "Complaining about or fighting something you have no power to change."
+      },
+      {
+        "phrase": "a category mistake",
+        "meaning": "An error in thinking where you treat one kind of thing as if it belonged to a completely different kind."
+      },
+      {
+        "phrase": "close cousins",
+        "meaning": "Things that are very similar to each other or closely related."
+      },
+      {
+        "phrase": "the prevailing model",
+        "meaning": "The system or approach that is most common or accepted at the moment."
+      },
+      {
+        "phrase": "shifts the burden",
+        "meaning": "Moves a responsibility or cost from one person or group to another."
+      },
+      {
+        "phrase": "the erosion of privacy",
+        "meaning": "The slow loss of people's ability to keep their personal information to themselves.",
+        "vocabId": "v-g-244"
+      },
+      {
+        "phrase": "a data breach",
+        "meaning": "An event in which private information is stolen or exposed to people who should not see it.",
+        "vocabId": "v-g-235"
+      },
+      {
+        "phrase": "has a practical edge",
+        "meaning": "Has a clear and useful application in real life, not only in theory."
+      },
+      {
+        "phrase": "worn away",
+        "meaning": "Slowly reduced or destroyed over time, like stone by water."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the writer's central argument?",
+        "options": [
+          "Privacy is better understood as a shared resource than as something each person owns and trades alone.",
+          "People who say they have nothing to hide are usually hiding something.",
+          "Companies should stop collecting personal data of any kind.",
+          "Individual privacy habits, such as using a password manager, are a waste of effort."
+        ],
+        "answer": "Privacy is better understood as a shared resource than as something each person owns and trades alone.",
+        "explanation": "The whole article compares privacy to clean air and argues that it is collective, not purely personal."
+      },
+      {
+        "q": "Why does the writer mention a consumer genetics service?",
+        "options": [
+          "To show that one person's decision can reveal information about relatives who never agreed to share it.",
+          "To warn readers that genetic tests are usually inaccurate.",
+          "To give an example of a company that breaks privacy laws.",
+          "To prove that most people now share their DNA online."
+        ],
+        "answer": "To show that one person's decision can reveal information about relatives who never agreed to share it.",
+        "explanation": "The example supports the point that \"the decision is individual; the consequences are not.\""
+      },
+      {
+        "q": "What does the writer mean by \"Your silence, in other words, offers less protection than it seems\"?",
+        "options": [
+          "Data models can guess things about you from information shared by people similar to you.",
+          "If you do not complain about data collection, companies will collect more.",
+          "Staying off social media completely is the only way to stay private.",
+          "People who say little online are more likely to be targeted by advertisers."
+        ],
+        "answer": "Data models can guess things about you from information shared by people similar to you.",
+        "explanation": "The paragraph explains that analysis only needs data about people who resemble you to draw conclusions about you."
+      },
+      {
+        "q": "What attitude does the toll road comparison show toward \"notice and consent\"?",
+        "options": [
+          "Skepticism: the writer thinks the choice it offers is mostly an illusion.",
+          "Approval: the writer thinks it gives users a fair and real choice.",
+          "Indifference: the writer thinks it makes little difference either way.",
+          "Confusion: the writer is unsure how the system works in practice."
+        ],
+        "answer": "Skepticism: the writer thinks the choice it offers is mostly an illusion.",
+        "explanation": "Saying a toll road is optional because you could walk is an ironic way of calling the choice unrealistic."
+      },
+      {
+        "q": "How does the writer deal with the objection that data does a great deal of good?",
+        "options": [
+          "The writer accepts it, then argues that the real task is to decide together which uses of data are worth the cost.",
+          "The writer rejects it as an argument invented by technology companies.",
+          "The writer agrees that it proves the public-good argument is wrong.",
+          "The writer ignores it and returns to the example of the shrug."
+        ],
+        "answer": "The writer accepts it, then argues that the real task is to decide together which uses of data are worth the cost.",
+        "explanation": "The \"chimneys with filters\" image shows the writer wants to control data flows, not stop them."
+      }
+    ],
+    "discussion": [
+      "Do you agree that privacy is more like clean air than money in a wallet? Where does the comparison work, and where does it break down?",
+      "When you build or design something for a client, how do you decide what user data to collect and what to leave out?",
+      "Should governments set strict limits on data collection, or should people be free to trade their data for free services? Explain your view."
+    ],
+    "usefulPhrases": [
+      "The trouble with this line of reasoning is not that..., but that...",
+      "Consider how ... actually works.",
+      "None of this means that...",
+      "It is worth acknowledging the strongest objection.",
+      "Which brings us back to..."
+    ]
+  },
+  {
+    "id": "r4-08",
+    "stage": 4,
+    "topic": "technology-and-media",
+    "title": "Automation and the search for meaningful work",
+    "dek": "The usual fear about automation is that machines will take our jobs; the quieter risk is that they will take the parts of our jobs that made them worth doing.",
+    "body": [
+      "Every wave of automation arrives with two stories attached. The first is a story of loss: the machines are coming, and when they arrive there will be nothing left for us to do. The second is a story of liberation: the machines are coming, and when they arrive they will take the drudgery off our hands, leaving us free for the creative, human work we were always meant to do. Both stories are told with great confidence. Both are, at best, half true.",
+      "The story of loss deserves to be taken seriously, but history suggests it is usually told too early and too simply. Technologies have repeatedly wiped out particular tasks without wiping out work as such. Jobs change shape, new roles appear around new tools, and the people who once did one thing find themselves doing something adjacent to it. This is cold comfort to anyone whose skills are suddenly worth less, and the transition can be brutal for individuals and whole regions. Still, the question of whether there will be work turns out to be less interesting than the question of what that work will feel like.",
+      "Here the story of liberation runs into trouble. It assumes that machines will take the dull tasks and leave us the interesting ones. In practice, automation takes whatever is easiest to automate, which is not the same thing at all. Sometimes the easiest part to automate is the tedious part, and everyone is better off. But often it is the part that required skill and judgment, because that part can be broken into rules, while the messy, repetitive work of checking, correcting and cleaning up after the machine is left for people.",
+      "Consider a graphic designer whose studio adopts a tool that can generate dozens of layout options in seconds. On paper, this is a gift. The designer no longer has to produce rough drafts by hand and can spend more time on refinement. Yet the drafting was where much of the thinking happened. Sketching a dozen bad ideas is how you arrive at a good one, and it is also, for many designers, the part of the job they actually love. What remains is a kind of curation: scrolling through options, picking the least wrong one and adjusting it until the client is satisfied. The output may be faster and perfectly competent. Whether the work is still meaningful is a different matter.",
+      "It helps to ask what makes work feel meaningful in the first place. The answers people give are remarkably consistent, even if they are rarely written into job descriptions. We want some control over how we do things. We want to get better at something and to notice that we are getting better. We want to see that what we do makes a difference to someone. None of these depends on the absence of machines. A carpenter with power tools can enjoy all three. But each can be quietly undermined when a system decides the method, measures the speed and hides the person at the other end.",
+      "This is why the most important question about automation is not \"Which jobs will disappear?\" but \"Who decides what gets automated, and on what basis?\" In most organizations, the answer is people who are rewarded for reducing costs and increasing output. That is not sinister; it is simply what they are asked to do. But cost and output are only two of the things work produces. It also produces skill, pride, relationships and a sense of being useful. These do not appear on any balance sheet, and so they tend to be treated as free, which is to say, as expendable.",
+      "There is an obvious and fair objection to all of this. Much of the work that automation replaces was never meaningful to begin with. Nobody mourns the loss of manually copying figures from one ledger to another, and it is easy for comfortable professionals to romanticize labor they never had to do. A person who spent years on an assembly line may be less moved by talk of craft and dignity than by the prospect of fewer injuries and shorter shifts. Any argument about meaningful work that ignores this risks becoming a luxury belief: a value held most sincerely by those who pay least for it.",
+      "Granting that point, the argument still stands in a narrower form. The problem is not automation itself but automation designed without any reference to the people who will work alongside it. The same tool can deskill a job or enrich it, depending on how it is introduced. A system that handles routine customer questions can free support staff to solve genuinely difficult problems, or it can turn them into anonymous reviewers of the machine's mistakes, measured by how quickly they click \"approve.\" The technology is identical. The difference lies in choices about workflow, training and trust.",
+      "For freelancers and small agencies, these choices are often personal rather than institutional, which makes them both easier and harder. Easier, because nobody else is deciding for you. Harder, because the market rewards speed, and clients rarely pay extra for the satisfaction you took in doing something the slow way. Imagine a developer who can now produce in an afternoon what once took a week. The temptation is to fill the reclaimed time with more of the same, taking on more projects at lower margins until the work becomes a blur. The alternative is to treat the saved time as an opportunity to move up the value chain: to spend longer understanding the client's problem, to offer better advice, to do the parts of the job that no tool currently does well.",
+      "That last phrase matters, of course, because \"currently\" is doing a lot of work. The boundary between what machines can and cannot do keeps moving, and anyone who builds a career on the assumption that it will stay put is likely to be disappointed. But the shifting boundary also points to something durable. Judgment, taste, trust and the ability to understand what another person actually needs are not fixed tasks to be completed. They are relationships, and they have to be renewed with every client and every project.",
+      "In the end, meaning is not a property that sits inside a task, waiting to be either preserved or destroyed. It emerges from the relationship between a person, the work and the people the work is for. Automation can strengthen that relationship or hollow it out. Which one happens is not decided by the machine. It is decided, usually without much discussion, by whoever designs the workflow. Perhaps the most useful thing any of us can do is to make sure that discussion happens, and that the people who will live with the answer are in the room."
+    ],
+    "wordCount": 1130,
+    "glossary": [
+      {
+        "phrase": "drudgery",
+        "meaning": "Hard, boring work that has to be done but gives no satisfaction."
+      },
+      {
+        "phrase": "cold comfort",
+        "meaning": "Something meant to make you feel better that does not really help."
+      },
+      {
+        "phrase": "runs into trouble",
+        "meaning": "Starts to have problems or stops working well.",
+        "vocabId": "v-g-012"
+      },
+      {
+        "phrase": "quietly undermined",
+        "meaning": "Slowly weakened in a way that people do not easily notice."
+      },
+      {
+        "phrase": "expendable",
+        "meaning": "Not considered important, so it can be removed or sacrificed without concern."
+      },
+      {
+        "phrase": "a luxury belief",
+        "meaning": "An opinion that costs the people who hold it very little, while others pay the price."
+      },
+      {
+        "phrase": "deskill a job",
+        "meaning": "Change a job so that it needs less skill and gives the worker less control."
+      },
+      {
+        "phrase": "move up the value chain",
+        "meaning": "Shift to more valuable, higher-level work that needs more expertise."
+      },
+      {
+        "phrase": "is doing a lot of work",
+        "meaning": "Carries much more of the meaning or argument than it first appears to."
+      },
+      {
+        "phrase": "hollow it out",
+        "meaning": "Remove the important inside part of something so only an empty shell is left."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer mean by saying both stories about automation are \"at best, half true\"?",
+        "options": [
+          "Each story captures something real but leaves out important complications.",
+          "Both stories are completely false and invented by the media.",
+          "The story of loss is true, but the story of liberation is false.",
+          "Nobody can know anything about the effects of automation."
+        ],
+        "answer": "Each story captures something real but leaves out important complications.",
+        "explanation": "The writer goes on to take parts of both stories seriously while showing where each one is too simple."
+      },
+      {
+        "q": "According to the writer, why does the \"story of liberation\" run into trouble?",
+        "options": [
+          "Automation takes over whatever is easiest to automate, which is often the skilled part rather than the dull part.",
+          "Machines are not yet powerful enough to do creative work.",
+          "Workers refuse to use new tools, so nothing changes.",
+          "Companies always choose to automate the most boring tasks first."
+        ],
+        "answer": "Automation takes over whatever is easiest to automate, which is often the skilled part rather than the dull part.",
+        "explanation": "The third paragraph says easy-to-automate work is \"not the same thing at all\" as dull work."
+      },
+      {
+        "q": "What is the main purpose of the graphic designer example?",
+        "options": [
+          "To show how a useful tool can remove the part of a job where the thinking and enjoyment happened.",
+          "To prove that design tools produce poor-quality work.",
+          "To argue that designers should refuse to use new software.",
+          "To show that clients prefer work made entirely by hand."
+        ],
+        "answer": "To show how a useful tool can remove the part of a job where the thinking and enjoyment happened.",
+        "explanation": "The output stays competent, but the drafting stage, which the designer loved, is gone."
+      },
+      {
+        "q": "How does the writer respond to the objection that much automated work was never meaningful?",
+        "options": [
+          "The writer accepts it and then restates the argument in a more limited form about how automation is designed.",
+          "The writer rejects it as a view held only by comfortable professionals.",
+          "The writer admits that it destroys the whole argument of the article.",
+          "The writer says assembly line work was actually very meaningful."
+        ],
+        "answer": "The writer accepts it and then restates the argument in a more limited form about how automation is designed.",
+        "explanation": "\"Granting that point, the argument still stands in a narrower form\" shows a concession followed by a narrower claim."
+      },
+      {
+        "q": "Why does the writer say the word \"currently\" is \"doing a lot of work\"?",
+        "options": [
+          "Because what machines cannot do today may change, so the advice depends heavily on that one word.",
+          "Because the writer thinks machines will never improve.",
+          "Because freelancers are working too many hours.",
+          "Because the word is used too often in job descriptions."
+        ],
+        "answer": "Because what machines cannot do today may change, so the advice depends heavily on that one word.",
+        "explanation": "The next sentence explains that the boundary between human and machine work keeps moving."
+      }
+    ],
+    "discussion": [
+      "Which parts of your own work would you be happy to automate, and which parts would you want to keep doing yourself? Why?",
+      "Do you think the idea of \"meaningful work\" is a luxury, or is it something everyone deserves? Give reasons.",
+      "If a tool let you finish projects twice as fast, would you take on more clients or use the time differently? Explain your choice."
+    ],
+    "usefulPhrases": [
+      "Both stories are told with great confidence.",
+      "This is cold comfort to anyone whose...",
+      "Whether ... is a different matter.",
+      "Granting that point, the argument still stands in a narrower form.",
+      "The difference lies in..."
+    ]
+  },
+  {
+    "id": "r4-09",
+    "stage": 4,
+    "topic": "technology-and-media",
+    "title": "In praise of the slow web",
+    "dek": "Speed has become the internet's highest virtue, but some of the most rewarding corners of the web are the ones that refuse to hurry.",
+    "body": [
+      "Say the words \"slow web\" to most people and they will assume you are complaining. Slowness, online, is a fault to be fixed: a page that hangs, a video that buffers, a spinning wheel that tests the patience of anyone over the age of six. Entire industries exist to shave fractions of a second off loading times, and for good reason. Nobody wants to wait for a checkout page. Yet there is another kind of slowness worth defending, one that has nothing to do with bandwidth and everything to do with how information reaches us and how long it is allowed to stay.",
+      "The modern web is built around the feed. Content arrives in an endless vertical stream, ranked by systems that guess what will hold our attention, and it is replaced almost as quickly as it appears. A post that was everywhere at breakfast is forgotten by lunch. This arrangement is extraordinarily efficient at one thing: keeping us looking. It is far less good at helping us understand, remember or return to anything we have seen. The feed has no shelves, only a conveyor belt.",
+      "The slow web, by contrast, is less a technology than a temperament. It is the personal site that its owner updates when there is something worth saying, rather than when an algorithm demands fresh material. It is the newsletter that arrives once a month and is read in full, the long essay that assumes you have twenty minutes to spare, the online forum where a thread from several years ago is still being answered because the question has not gone away. What these things share is not age but pace. They are made to be finished, not merely consumed.",
+      "It would be easy to dress this up as nostalgia, and some of it undoubtedly is. People who remember the early web tend to describe it in rosy terms: the quirky homemade pages, the sense of wandering through a strange library with no librarian. It is worth remembering what that web was also like. It was slow in the literal, unlovable sense, accessed through screeching modems that tied up the family phone line. It was dominated by people with the money, time and technical confidence to build things, and it was frequently ugly, broken and hard to search. Anyone who romanticizes it without qualification has probably forgotten a great deal.",
+      "And yet the nostalgia points at something real. The early web, for all its flaws, was organized around places rather than streams. You went to a site; it did not come to you. You bookmarked it, visited again and built up a sense of the person or community behind it. That relationship encouraged a certain kind of care on both sides. A writer who expected readers to come back had reason to write something worth coming back to. A reader who had chosen to visit was more inclined to read to the end.",
+      "The feed reverses these incentives. When content reaches us without our asking, the creator's job is no longer to be worth seeking out but to be impossible to scroll past. Headlines become louder, opinions become sharper and everything is optimized for the first three seconds. It is not that the people producing this material are cynical; most are simply responding to the signals the system sends them. But the cumulative effect is a web that feels busy and oddly weightless at the same time, full of things we have glanced at and almost nothing we have actually read.",
+      "There is an irony here that is hard to miss. The tools for building a slower web have never been better or cheaper. Anyone can set up a simple site, publish a newsletter or subscribe to a handful of sources through a feed reader that shows posts in the order they were written, with no ranking at all. What is scarce is not the technology but the habit. Slowness requires us to choose what we follow, to accept that we will miss things and to tolerate the faint anxiety of not being up to date. Those are small costs, but the fast web has trained us to find them unbearable.",
+      "None of this means abandoning the fast web altogether. Breaking news, live conversation and quick questions have their place, and a feed is a perfectly good way to discover something new. The point is balance, and a willingness to notice which parts of our online lives leave us better informed and which merely leave us tired. A useful test is to ask, at the end of a day, what you can actually remember reading. For many people, the honest answer is very little, and almost none of it came from a feed.",
+      "For those who design websites for a living, the slow web also offers a quiet professional lesson. Clients often ask for constant updates, pop-ups, autoplaying video and a homepage that changes every week, on the theory that activity signals life. Sometimes it does. But a lean, fast-loading site with clear writing, stable page addresses and content that remains accurate for years can be far more valuable, both to the people who use it and to the business behind it. It is cheaper to maintain, kinder to visitors on poor connections and more likely to be trusted. Building such a site is not a failure of ambition. It is an act of respect for the reader's time.",
+      "The case for the slow web, in the end, is not a case against speed. It is a case for proportion. Some things should arrive instantly. Others deserve to be made carefully, published without fanfare and left alone long enough to be found. A web that has room for both would be richer than the one we have now, in which everything competes to be new and very little is allowed to become old. The good news is that nobody needs permission to start. A bookmark, a feed reader and an unhurried afternoon are enough to begin."
+    ],
+    "wordCount": 1001,
+    "glossary": [
+      {
+        "phrase": "a temperament",
+        "meaning": "A typical way of behaving or feeling; here, a general attitude rather than a tool."
+      },
+      {
+        "phrase": "in rosy terms",
+        "meaning": "In a way that makes something sound better than it really was."
+      },
+      {
+        "phrase": "without qualification",
+        "meaning": "Completely, without adding any limits or exceptions."
+      },
+      {
+        "phrase": "reverses these incentives",
+        "meaning": "Changes the rewards so that people are pushed to behave in the opposite way."
+      },
+      {
+        "phrase": "the cumulative effect",
+        "meaning": "The total result of many small things added together over time."
+      },
+      {
+        "phrase": "oddly weightless",
+        "meaning": "Strangely lacking in importance or lasting value."
+      },
+      {
+        "phrase": "without fanfare",
+        "meaning": "Quietly, without a lot of public attention or celebration."
+      },
+      {
+        "phrase": "a case for proportion",
+        "meaning": "An argument that things should be kept in a sensible balance."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer mean by the \"slow web\"?",
+        "options": [
+          "Online material made at a careful pace and meant to be read in full and returned to.",
+          "Websites that take a long time to load because of poor connections.",
+          "The early internet, which the writer wants to bring back exactly as it was.",
+          "Social media platforms that limit how many posts users can see."
+        ],
+        "answer": "Online material made at a careful pace and meant to be read in full and returned to.",
+        "explanation": "The writer says the slow web is \"less a technology than a temperament\" and that its things are \"made to be finished.\""
+      },
+      {
+        "q": "What is the writer's attitude toward nostalgia for the early web?",
+        "options": [
+          "Partly sympathetic but critical: it was flawed, yet it shows something real about how people related to sites.",
+          "Fully supportive: the early web was better than today's web in every way.",
+          "Completely dismissive: the early web has nothing to teach us.",
+          "Neutral: the writer refuses to say anything about it."
+        ],
+        "answer": "Partly sympathetic but critical: it was flawed, yet it shows something real about how people related to sites.",
+        "explanation": "The writer lists the early web's problems and then says, \"And yet the nostalgia points at something real.\""
+      },
+      {
+        "q": "What does the image \"The feed has no shelves, only a conveyor belt\" suggest?",
+        "options": [
+          "Content in a feed keeps moving past us and is not kept in a place where we can find it again.",
+          "Feeds are better organized than traditional websites.",
+          "Online stores are replacing libraries.",
+          "People prefer to read on paper rather than on screens."
+        ],
+        "answer": "Content in a feed keeps moving past us and is not kept in a place where we can find it again.",
+        "explanation": "Shelves store things for later, while a conveyor belt only carries them past and away."
+      },
+      {
+        "q": "According to the writer, what is the irony about building a slower web?",
+        "options": [
+          "The tools are cheap and easy, but the habits needed to use them have become rare.",
+          "Slow websites are actually more expensive to build than fast ones.",
+          "People who want a slow web spend all day on social media.",
+          "Feed readers were invented by the companies that run the feeds."
+        ],
+        "answer": "The tools are cheap and easy, but the habits needed to use them have become rare.",
+        "explanation": "The writer says, \"What is scarce is not the technology but the habit.\""
+      },
+      {
+        "q": "What professional lesson does the writer draw for website designers?",
+        "options": [
+          "A simple, stable, fast site can be more valuable than one that changes constantly to look busy.",
+          "Designers should always give clients exactly what they ask for.",
+          "Homepages should change every week to show the business is active.",
+          "Video and pop-ups are the best way to keep visitors on a site."
+        ],
+        "answer": "A simple, stable, fast site can be more valuable than one that changes constantly to look busy.",
+        "explanation": "The writer calls such a site cheaper to maintain, more trusted and \"an act of respect for the reader's time.\""
+      }
+    ],
+    "discussion": [
+      "Think about the last week. What did you read online that you still remember, and where did you find it?",
+      "Would you advise a client to choose a simple, stable website over one with constant updates and pop-ups? How would you explain your advice?",
+      "Is it possible to enjoy the speed of the modern web without being controlled by it? What habits would help?"
+    ],
+    "usefulPhrases": [
+      "It would be easy to dress this up as..., and some of it undoubtedly is.",
+      "And yet ... points at something real.",
+      "There is an irony here that is hard to miss.",
+      "What is scarce is not ... but...",
+      "The case for ..., in the end, is not a case against..."
+    ]
+  },
+  {
+    "id": "r4-10",
+    "stage": 4,
+    "topic": "technology-and-media",
+    "title": "Why old technology feels comforting",
+    "dek": "Record players, film cameras and paper notebooks keep finding new fans, many of them too young to be nostalgic. What are they really looking for?",
+    "body": [
+      "Walk into almost any bookstore or design shop in a large city and you will find objects that would have looked old-fashioned a generation ago: leather-bound notebooks, fountain pens, instant cameras, turntables in wooden cases. They sit beside the latest phones and headphones without any apparent embarrassment. Some of their buyers are old enough to remember these things the first time around. Many are not. It is not unusual to see someone in their early twenties carefully lowering a needle onto a record they could have streamed in seconds at no extra cost.",
+      "The easy explanation is nostalgia, and it is not entirely wrong. Old technology carries the memory of particular rooms, people and periods of life. The click of a cassette player can return someone to a childhood bedroom more vividly than any photograph. But nostalgia cannot explain why people are drawn to objects from decades they never lived through. You cannot miss what you never had, at least not in the usual sense. Something else is going on, and it says less about the past than about the peculiar texture of the present.",
+      "Start with the most obvious quality of old technology: you can understand it. A mechanical watch, a film camera or a bicycle reveals its workings to anyone patient enough to look. Its parts have purposes you can see, and when something goes wrong, the fault is often visible and sometimes fixable with ordinary tools. Modern devices are astonishingly capable, but they are also sealed. Their intelligence lives in software we cannot inspect, on servers we will never see, governed by terms we did not really read. We use them constantly and understand them barely at all. There is a quiet unease in that arrangement, and objects that can be taken apart offer relief from it.",
+      "Then there is the matter of limits. A roll of film holds a fixed number of pictures. An album has a first track and a last one. A notebook eventually runs out of pages. These constraints were once simply facts of life, mildly annoying and easily taken for granted. Today they feel almost luxurious. When every phone can store tens of thousands of photographs and every streaming service offers more music than anyone could hear in a lifetime, the problem is no longer access but abundance. Limits force choices, and choices give things weight. A photograph taken with one of thirty-six frames is a decision; a photograph taken with a phone is often just a reflex.",
+      "Closely related is the question of ownership. A record on a shelf belongs to you in a way that a song in a streaming library does not. It cannot vanish because a licensing agreement has expired, and it will not change because a company has updated its terms. Many digital purchases are, strictly speaking, licenses to use something rather than outright possessions, a distinction that most people discover only when something they thought they owned becomes unavailable. Physical objects offer a simpler bargain. They may wear out, but they do not log you out.",
+      "There is also the pleasure of friction. For most of the past few decades, the guiding principle of consumer technology has been to remove effort wherever possible: fewer clicks, faster loading, instant everything. This has made life easier in countless ways. But effort is not always the enemy of enjoyment. Choosing a record, sliding it from its sleeve and turning it over halfway through turns listening into a small ritual. Writing by hand slows thought down to a pace at which it can sometimes be examined. Friction, in the right dose, does not get in the way of experience. It is part of what makes it an experience at all.",
+      "It would be dishonest to leave the argument there, because the comfort of old technology rests partly on a convenient kind of forgetting. Film was expensive and unforgiving; you discovered your mistakes days later, at the photo lab. Cassettes tangled. Records skipped. Paper maps sent people confidently in the wrong direction. The rosy glow that surrounds these objects today owes a great deal to the fact that we now choose them, rather than depending on them. A turntable is charming when you also have a phone in your pocket. It is less charming when it is the only way to hear music.",
+      "There is a further irony that the revival's enthusiasts rarely dwell on. Much of the renewed interest in analog objects is discovered, purchased and displayed through digital platforms. The film photograph is scanned and posted online. The handwritten journal appears in a carefully lit video. The vinyl collection becomes content. In this light, old technology is not so much an escape from the digital world as an aesthetic within it, a way of signaling taste and care in an environment that rewards both with attention. That does not make the pleasure fake, but it does make it more complicated than a simple rejection of the screen.",
+      "Still, it would be a mistake to dismiss the trend as mere fashion. The appeal of old technology is a kind of commentary on new technology, and it is worth listening to. It suggests that people want tools they can understand, things they can genuinely own, limits that help them choose and rituals that make ordinary activities feel deliberate. None of these desires is backward-looking. They are design requirements that the newest products often fail to meet.",
+      "For anyone who builds digital products, that is a useful challenge. Imagine an app that tells users plainly what it does with their data, works offline when it can, lets people export everything they have created and does not pretend that more is always better. Such an app would not need to look old-fashioned. It would simply have absorbed some of the virtues that make old objects comforting. The goal is not to bring back the cassette. It is to build new things that people can trust as easily as they once trusted a pencil.",
+      "The comfort of old technology, then, is not really about the past. It is about a longing for a relationship with our tools that feels clear, bounded and our own. The past just happens to be where many people first find an example of it."
+    ],
+    "wordCount": 1045,
+    "glossary": [
+      {
+        "phrase": "the peculiar texture of the present",
+        "meaning": "The particular, slightly strange feeling of life as it is today."
+      },
+      {
+        "phrase": "a quiet unease",
+        "meaning": "A low, steady feeling of worry that is not strong but does not go away."
+      },
+      {
+        "phrase": "taken for granted",
+        "meaning": "Accepted without thinking about it or valuing it, because it is always there.",
+        "vocabId": "v-g-143"
+      },
+      {
+        "phrase": "outright possessions",
+        "meaning": "Things that belong to you completely, with no conditions."
+      },
+      {
+        "phrase": "in the right dose",
+        "meaning": "In the correct amount; not too much and not too little."
+      },
+      {
+        "phrase": "unforgiving",
+        "meaning": "Harsh about mistakes; even small errors cause real problems."
+      },
+      {
+        "phrase": "a convenient kind of forgetting",
+        "meaning": "Remembering the good parts of something and forgetting the bad parts, because that feels nicer."
+      },
+      {
+        "phrase": "rarely dwell on",
+        "meaning": "Seldom think or talk about something for very long."
+      },
+      {
+        "phrase": "backward-looking",
+        "meaning": "Focused on the past instead of the future."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer say nostalgia is not a full explanation for the popularity of old technology?",
+        "options": [
+          "Many of the people buying these objects are too young to remember them.",
+          "Old technology is too expensive for most nostalgic people.",
+          "Nostalgia is a feeling that only older people experience.",
+          "People who remember old technology usually dislike it."
+        ],
+        "answer": "Many of the people buying these objects are too young to remember them.",
+        "explanation": "The writer notes that \"you cannot miss what you never had,\" so something besides nostalgia must be involved."
+      },
+      {
+        "q": "What does the writer suggest about limits, such as a roll of film with a fixed number of pictures?",
+        "options": [
+          "They force people to choose, and choosing makes the result feel more meaningful.",
+          "They were a serious problem that modern technology has rightly solved.",
+          "They make people take worse photographs than they would with a phone.",
+          "They are only attractive to professional photographers."
+        ],
+        "answer": "They force people to choose, and choosing makes the result feel more meaningful.",
+        "explanation": "The writer says \"Limits force choices, and choices give things weight.\""
+      },
+      {
+        "q": "What is the meaning of \"They may wear out, but they do not log you out\"?",
+        "options": [
+          "Physical objects can break down over time, but no company can suddenly take away your access to them.",
+          "Physical objects last forever, unlike digital devices.",
+          "Old devices do not need passwords, so they are less secure.",
+          "Digital products are more reliable than physical ones."
+        ],
+        "answer": "Physical objects can break down over time, but no company can suddenly take away your access to them.",
+        "explanation": "The sentence contrasts physical aging with the way digital licenses and accounts can be removed."
+      },
+      {
+        "q": "In the paragraph beginning \"It would be dishonest to leave the argument there,\" what is the writer doing?",
+        "options": [
+          "Admitting the weaknesses of old technology and the selective memory behind its appeal.",
+          "Arguing that old technology was better in every practical way.",
+          "Criticizing young people for being dishonest about their tastes.",
+          "Explaining how to repair broken records and cassettes."
+        ],
+        "answer": "Admitting the weaknesses of old technology and the selective memory behind its appeal.",
+        "explanation": "The writer lists real frustrations and says the comfort relies on \"a convenient kind of forgetting.\""
+      },
+      {
+        "q": "What is the writer's final view of the trend?",
+        "options": [
+          "It is more than fashion, because it reveals what people want from all their tools, including new ones.",
+          "It is a passing fashion that designers can safely ignore.",
+          "It proves that people should stop using smartphones.",
+          "It is entirely fake, because it is shared on social media."
+        ],
+        "answer": "It is more than fashion, because it reveals what people want from all their tools, including new ones.",
+        "explanation": "The writer calls the trend \"a kind of commentary on new technology\" that contains useful design requirements."
+      }
+    ],
+    "discussion": [
+      "Do you own or use any \"old\" technology by choice? What does it give you that a newer version does not?",
+      "The writer says friction can make an activity more enjoyable. Can you think of an example from your own work or life?",
+      "If you were designing an app, which of the virtues of old technology described in the article would you try to build in, and how?"
+    ],
+    "usefulPhrases": [
+      "The easy explanation is..., and it is not entirely wrong.",
+      "Something else is going on.",
+      "Closely related is the question of...",
+      "It would be dishonest to leave the argument there.",
+      "Still, it would be a mistake to dismiss ... as mere..."
+    ]
+  },
+  {
+    "id": "r4-11",
+    "stage": 4,
+    "topic": "technology-and-media",
+    "title": "What happens to our digital lives when we die",
+    "dek": "We have spent years building vast archives of messages, photos and accounts, yet few of us have thought about who will hold the keys when we are gone.",
+    "body": [
+      "When a person dies, the people they leave behind are traditionally faced with a house to clear. There are drawers of letters, boxes of photographs, a closet full of clothes and a desk full of papers that need sorting, keeping, giving away or throwing out. The work is painful, but it is at least physical. You can open a drawer. You can hold a letter. You can decide, object by object, what to keep.",
+      "Increasingly, the most important part of that inheritance cannot be held at all. The letters are emails. The photographs are in a cloud account. The diary, if there is one, is a notes app on a locked phone. The record collection is a streaming playlist, the bank statements arrive only online, and the person's friendships are scattered across half a dozen messaging services, each protected by a password that nobody else knows. We have built, without quite noticing, an enormous private archive of our lives. We have also made it remarkably hard to pass on.",
+      "Part of the difficulty is legal. Laws about inheritance were written for houses, money and objects, and they have struggled to keep up with accounts and files. Many of the things we think of as ours online are, strictly speaking, not owned at all. A music library or a shelf of e-books is often a license to use content under certain conditions, not a collection that can be handed down like a box of records. Even photographs and messages we created ourselves are stored on someone else's servers, under terms of service that most people have never read and that may not anticipate death at all.",
+      "Part of the difficulty is technical. Modern security is designed, quite rightly, to keep strangers out. Strong encryption, two-factor authentication and biometric locks make it very difficult for anyone other than the owner to get in. The trouble is that a grieving spouse, from the system's point of view, looks exactly like a stranger. The same protections that prevent a thief from emptying an account can prevent a family from recovering a decade of photographs. Security and inheritance pull in opposite directions, and so far security has mostly won.",
+      "Some large platforms have begun to respond. A few now let users name a trusted contact who can access or download certain data after their death, or turn a profile into a memorial page where friends can leave messages. These are welcome steps, but they depend on people setting them up in advance, and most people do not. Thinking about one's own death is unpleasant at the best of times. Thinking about it in the form of an account settings page is something few of us get around to.",
+      "Beyond the practical problems lie stranger questions. What should happen to a social media profile when its owner dies? For some families, a profile left online is a comfort: a place to return to, where the person's voice can still be heard in old posts and comments. For others, it is a source of fresh pain every time a birthday reminder appears or an algorithm suggests reconnecting with someone who is no longer alive. There is no single right answer, and it is not obvious who should decide. The person who died may have had views, but rarely wrote them down.",
+      "The newest twist is the arrival of software that can imitate the dead. With enough messages, emails and voice recordings, it is now possible to build a program that responds in something like a particular person's style. Some people find the idea moving; others find it deeply unsettling. Supporters argue that it is a modern version of rereading old letters, a way to keep a voice close. Critics worry that it could make grief harder to work through, and point out that the dead cannot consent to being reproduced. Both sides have a point, and the jury is still out on what such tools do to the people who use them. What seems clear is that the question of consent ought to be settled while people are still alive to answer it.",
+      "There is a certain irony in all this. For much of history, the fear was that the record of an ordinary life would simply disappear: letters burned, photographs lost, memories fading within a generation or two. Digital technology seemed to promise the opposite, a world in which nothing is forgotten. In one sense it has delivered. Our digital footprint is vast, detailed and, in principle, permanent. Yet permanence turns out to be useless without access. A life recorded in perfect detail and locked behind a forgotten password is, for the people who loved it, almost as lost as one that was never recorded at all.",
+      "The practical answer is unglamorous. It involves making a list of important accounts, using a password manager that offers some form of emergency access, deciding which accounts should be closed and which preserved, and telling someone you trust where to find this information. Some people include these wishes in a will; others simply leave clear written instructions. None of it is complicated. All of it is easy to put off.",
+      "For freelancers and small business owners, the stakes are higher than they might first appear. Consider a web developer who manages hosting, domain names and administrator logins for a dozen clients, all through accounts in his own name. If he were suddenly unable to work, those clients could find themselves locked out of their own websites, unable to renew a domain or fix a broken page. Nobody would be at fault, exactly, but the damage would be real. Keeping clear records, sharing access responsibly and making sure clients ultimately own their own accounts is not only good professional practice. It is a kindness to everyone who depends on you.",
+      "We are, as a society, still learning how to grieve in a world where the dead leave so much of themselves behind in places we cannot easily reach. The habits and laws will catch up eventually, as they always do. In the meantime, the most useful thing any of us can do is to treat our digital lives the way earlier generations treated their important papers: as something to be put in order, not for our own sake, but for the sake of those who will one day have to open the drawer."
+    ],
+    "wordCount": 1063,
+    "glossary": [
+      {
+        "phrase": "handed down",
+        "meaning": "Given to a younger person or the next generation, usually after the owner dies."
+      },
+      {
+        "phrase": "pull in opposite directions",
+        "meaning": "Have aims or effects that work against each other."
+      },
+      {
+        "phrase": "get around to",
+        "meaning": "Finally do something that you have been planning or meaning to do."
+      },
+      {
+        "phrase": "deeply unsettling",
+        "meaning": "Making you feel very uncomfortable, worried or disturbed."
+      },
+      {
+        "phrase": "the jury is still out",
+        "meaning": "People have not yet decided or found out whether something is good or true.",
+        "vocabId": "v-g-207"
+      },
+      {
+        "phrase": "digital footprint",
+        "meaning": "All the information about a person that exists online because of what they have done there.",
+        "vocabId": "v-g-243"
+      },
+      {
+        "phrase": "unglamorous",
+        "meaning": "Ordinary and not exciting, even if it is useful."
+      },
+      {
+        "phrase": "put off",
+        "meaning": "Delay doing something until a later time.",
+        "vocabId": "v-g-123"
+      },
+      {
+        "phrase": "put in order",
+        "meaning": "Organized properly so that everything is clear and easy to deal with."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer begin with the image of clearing a house?",
+        "options": [
+          "To contrast physical belongings, which can be sorted by hand, with digital ones that are hard to reach.",
+          "To argue that people should keep fewer physical objects.",
+          "To suggest that physical inheritance is more painful than digital inheritance.",
+          "To give practical advice on how to sort a relative's papers."
+        ],
+        "answer": "To contrast physical belongings, which can be sorted by hand, with digital ones that are hard to reach.",
+        "explanation": "The next paragraph says the most important part of the inheritance \"cannot be held at all.\""
+      },
+      {
+        "q": "What does the writer mean by \"a grieving spouse, from the system's point of view, looks exactly like a stranger\"?",
+        "options": [
+          "Security systems cannot tell the difference between a family member and an unauthorized person.",
+          "Families often do not know their relatives very well.",
+          "Tech companies treat grieving customers badly on purpose.",
+          "Spouses usually share all their passwords with each other."
+        ],
+        "answer": "Security systems cannot tell the difference between a family member and an unauthorized person.",
+        "explanation": "Protections built to stop thieves also stop relatives who do not have the password."
+      },
+      {
+        "q": "What is the writer's attitude toward software that imitates people who have died?",
+        "options": [
+          "Cautious and balanced: both sides have a point, but consent should be settled while people are alive.",
+          "Strongly in favor: it is simply a modern way of rereading letters.",
+          "Completely opposed: such software should be banned.",
+          "Uninterested: the writer thinks it will never be popular."
+        ],
+        "answer": "Cautious and balanced: both sides have a point, but consent should be settled while people are alive.",
+        "explanation": "The writer presents both views and concludes only that consent \"ought to be settled while people are still alive.\""
+      },
+      {
+        "q": "What is the irony the writer describes about digital records?",
+        "options": [
+          "Technology keeps our records permanently, but that permanence is useless if no one can access them.",
+          "Digital records are more easily lost than paper letters.",
+          "People now write fewer letters than in the past.",
+          "Old photographs last longer than digital ones."
+        ],
+        "answer": "Technology keeps our records permanently, but that permanence is useless if no one can access them.",
+        "explanation": "The writer says a life recorded in detail but locked away is \"almost as lost as one that was never recorded.\""
+      },
+      {
+        "q": "Why does the writer include the example of a web developer?",
+        "options": [
+          "To show that poor planning can harm clients, not just family, if a professional suddenly cannot work.",
+          "To warn developers that clients often steal their passwords.",
+          "To argue that freelancers should never manage client accounts.",
+          "To show that web developers are more careless than other professionals."
+        ],
+        "answer": "To show that poor planning can harm clients, not just family, if a professional suddenly cannot work.",
+        "explanation": "The example shows clients being locked out of their own websites, so good records are \"a kindness to everyone who depends on you.\""
+      }
+    ],
+    "discussion": [
+      "If something happened to you tomorrow, would anyone be able to access your important accounts? What would you want them to do?",
+      "Should social media profiles of people who have died stay online, be turned into memorials or be deleted? Who should decide?",
+      "How do you, or how should you, protect your clients if you manage their websites, domains or logins?"
+    ],
+    "usefulPhrases": [
+      "Part of the difficulty is legal. Part of the difficulty is technical.",
+      "These are welcome steps, but they depend on...",
+      "Beyond the practical problems lie stranger questions.",
+      "Both sides have a point.",
+      "The stakes are higher than they might first appear."
+    ]
+  },
+  {
+    "id": "r4-12",
+    "stage": 4,
+    "topic": "technology-and-media",
+    "title": "Who decides what can be said online?",
+    "dek": "Arguments about online speech usually cast governments and tech companies as the only players, but the real answer involves a far longer and less visible chain of decisions.",
+    "body": [
+      "Public arguments about online speech tend to follow a familiar script. One side complains that powerful platforms are silencing legitimate opinions. The other complains that the same platforms are allowing lies, harassment and hatred to spread unchecked. Both sides are angry, both are frequently right about particular cases, and both tend to assume that the question \"Who decides what can be said online?\" has a simple answer: the companies that run the biggest sites. That answer is not wrong, exactly. It is just radically incomplete.",
+      "Start with the law. In almost every country, some kinds of speech are illegal whether they appear online or off: certain threats, fraud, the sharing of material that exploits children, and so on. Beyond that core, the rules vary enormously from one country to another. What counts as protected political opinion in one place may be a criminal offense in another. A platform that operates globally therefore has to navigate dozens of legal systems at once, many of which contradict one another. The first layer of decision-making, then, is not one authority but a patchwork.",
+      "In the United States, a further complication is often misunderstood. The constitutional protection for free speech restricts what the government may do; it does not require a private company to host any particular message. When a platform removes a post, it may be making a poor decision, an inconsistent one or even an unfair one, but it is not, in the legal sense, censoring anyone. This distinction frustrates people who feel that a handful of large companies now control the modern public square. They have a point. Yet the alternative, forcing private businesses to carry every lawful message, raises difficult questions of its own.",
+      "The next layer is the platforms' own rules, usually called community guidelines or content policies. These go far beyond what the law requires, banning or restricting material that is legal but unwelcome: graphic violence, spam, certain kinds of insults, misleading health claims. Writing such rules is hard. Applying them is harder still. A policy against glorifying violence must somehow distinguish between a threat, a news report, a war documentary, a historical photograph and a dark joke between friends. Context is everything, and context is exactly what is most difficult to judge at speed.",
+      "Speed and scale are the heart of the problem. The largest platforms handle such vast quantities of content that no team of humans could review it all. Much of the first pass is therefore done by automated systems, with human moderators handling appeals and borderline cases. Any system operating at this scale will make mistakes in both directions, removing things that should stay and leaving things that should go. The question is never whether errors will occur but which kinds of error a platform is more willing to tolerate. Every policy, in practice, is a decision about which mistakes to prefer.",
+      "It is also worth noticing that removal is only the bluntest tool available. Far more speech is shaped by what platforms choose to promote than by what they choose to delete. A post that is technically allowed but never shown to anyone has, for most practical purposes, not been said. Ranking systems, recommendation engines and trending lists decide which voices are amplified and which fade into silence. Such decisions are rarely announced and almost never explained, which makes them easy to overlook and hard to challenge.",
+      "Further along the chain sit actors most users never think about. App stores can decide whether an application is available on most phones at all. Hosting companies and domain registrars can refuse to serve a website. Payment processors can make it impossible for a site to earn money. Each of these businesses has its own terms of service and its own appetite for controversy. A site that survives every argument about its content can still disappear because a company several steps removed from the conversation decides it would rather not be associated with it.",
+      "And then there are ordinary users. Millions of people make speech decisions every day, reporting posts, blocking accounts and volunteering as moderators of forums, groups and comment sections. In smaller online communities, these volunteers often do the most thoughtful work of all, because they know their members, understand the context and can explain their choices in person. Their power is local, but it is real. The person who runs a hobby forum decides what can be said there just as surely as any executive in a distant headquarters.",
+      "Seen in full, the answer to the question in the title is therefore not \"the platforms\" or \"the government\" but \"a long, tangled chain of people and systems, most of them invisible.\" That is less satisfying than a single villain, but it is more useful, because it changes the argument. If no single actor decides, then the most important question is not who holds the power but how that power is exercised. Are the rules published and written in plain language? Are decisions explained? Is there a fair way to appeal? Are the people affected given any voice in how the rules are made?",
+      "These questions are not glamorous, and they do not settle the deeper disagreements about where the limits of acceptable speech should lie. Reasonable people will continue to draw those lines in different places. But procedures matter precisely because the disagreements are permanent. A system that cannot guarantee correct decisions can at least guarantee transparent ones, and transparency is what allows mistakes to be noticed, challenged and corrected.",
+      "For anyone who builds online spaces for clients, this is not an abstract debate. Imagine a small company that asks a developer to add a comment section or community forum to its website. Sooner or later, someone will post something unpleasant, and the company will discover that it has become, in a modest way, a publisher with decisions to make. The sensible time to write the rules, decide who enforces them and explain how people can complain is before launch, not after the first crisis. Freedom of expression online is shaped by countless such small decisions. It is worth making ours carefully."
+    ],
+    "wordCount": 1019,
+    "glossary": [
+      {
+        "phrase": "spread unchecked",
+        "meaning": "Grow or move around freely because nobody stops or controls it."
+      },
+      {
+        "phrase": "radically incomplete",
+        "meaning": "Missing a very large and important part."
+      },
+      {
+        "phrase": "a patchwork",
+        "meaning": "A mix of many different parts that do not fit together neatly."
+      },
+      {
+        "phrase": "the modern public square",
+        "meaning": "The main place where people meet to share news and debate ideas today."
+      },
+      {
+        "phrase": "borderline cases",
+        "meaning": "Situations that are not clearly on one side of a rule or the other."
+      },
+      {
+        "phrase": "the bluntest tool",
+        "meaning": "The simplest and least precise method available."
+      },
+      {
+        "phrase": "fade into silence",
+        "meaning": "Slowly become less noticed until they are not heard at all."
+      },
+      {
+        "phrase": "appetite for controversy",
+        "meaning": "How willing a person or company is to be involved in public disagreement."
+      },
+      {
+        "phrase": "several steps removed from",
+        "meaning": "Far away from something because there are many links in between."
+      },
+      {
+        "phrase": "freedom of expression",
+        "meaning": "The right to say, write and share opinions without being punished for it."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer mean by calling the usual answer \"radically incomplete\"?",
+        "options": [
+          "Large platforms do make decisions, but many other people and systems also shape what can be said.",
+          "Large platforms have no real influence over online speech.",
+          "Governments alone decide what can be said online.",
+          "The question cannot be answered at all."
+        ],
+        "answer": "Large platforms do make decisions, but many other people and systems also shape what can be said.",
+        "explanation": "The writer says the answer is \"not wrong, exactly\" and then describes many other layers of decision-making."
+      },
+      {
+        "q": "According to the writer, why is content moderation so difficult?",
+        "options": [
+          "Context matters greatly, yet decisions must be made very quickly and at enormous scale.",
+          "Moderators are usually not trained in the law.",
+          "Most users never report harmful content.",
+          "Platforms are not allowed to remove legal content."
+        ],
+        "answer": "Context matters greatly, yet decisions must be made very quickly and at enormous scale.",
+        "explanation": "The writer says \"Context is everything\" and calls speed and scale \"the heart of the problem.\""
+      },
+      {
+        "q": "What does the writer suggest with the sentence \"Every policy, in practice, is a decision about which mistakes to prefer\"?",
+        "options": [
+          "Since errors are unavoidable, platforms must choose whether to risk removing too much or leaving too much.",
+          "Platforms make mistakes on purpose to avoid criticism.",
+          "Good policies can eliminate all moderation errors.",
+          "Users prefer platforms that make more mistakes."
+        ],
+        "answer": "Since errors are unavoidable, platforms must choose whether to risk removing too much or leaving too much.",
+        "explanation": "The previous sentences explain that mistakes will happen \"in both directions.\""
+      },
+      {
+        "q": "Why does the writer say removal is \"only the bluntest tool available\"?",
+        "options": [
+          "Deciding what to promote or hide in rankings shapes speech more widely and less visibly than deleting posts.",
+          "Deleting posts is the most effective way to control speech.",
+          "Platforms rarely remove any content at all.",
+          "Users can easily recover posts that have been removed."
+        ],
+        "answer": "Deciding what to promote or hide in rankings shapes speech more widely and less visibly than deleting posts.",
+        "explanation": "The writer says a post that is allowed but never shown \"has, for most practical purposes, not been said.\""
+      },
+      {
+        "q": "What is the writer's main recommendation in the final part of the article?",
+        "options": [
+          "Focus on fair, transparent procedures, because disagreements about the limits of speech will never fully disappear.",
+          "Let governments take full control of online speech.",
+          "Remove all comment sections from business websites.",
+          "Allow every lawful message on every platform."
+        ],
+        "answer": "Focus on fair, transparent procedures, because disagreements about the limits of speech will never fully disappear.",
+        "explanation": "The writer argues that \"procedures matter precisely because the disagreements are permanent.\""
+      }
+    ],
+    "discussion": [
+      "Should private companies be free to remove any content they want, or should large platforms be treated more like public spaces? Explain your view.",
+      "If a client asked you to add a comment section to their website, what rules would you suggest and who should enforce them?",
+      "Do you think it is more harmful for a platform to remove too much content or too little? Give examples."
+    ],
+    "usefulPhrases": [
+      "That answer is not wrong, exactly. It is just radically incomplete.",
+      "Start with...",
+      "It is also worth noticing that...",
+      "Seen in full, the answer is therefore not ... but...",
+      "These questions are not glamorous, and they do not settle..."
+    ]
+  }
+]

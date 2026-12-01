@@ -1,0 +1,769 @@
+[
+  {
+    "id": "r2-01",
+    "stage": 2,
+    "topic": "work-and-clients",
+    "title": "Do open-plan offices really work?",
+    "dek": "Knocking down walls was supposed to spark conversation and creativity, but for many workers the open office has delivered noise, distraction and a strange new kind of silence.",
+    "body": [
+      "Walk into almost any modern office and you will see the same scene: long rows of desks, no partitions, a few glass-walled meeting rooms along the edge, and dozens of people wearing headphones. The open-plan office has become so common that it is easy to forget it was once a bold idea. Its promise was simple. Remove the walls, and people will talk more, share ideas more freely and work together as a genuine team.",
+      "That promise deserves to be taken seriously, because it was not purely a cost-cutting exercise dressed up in the language of collaboration. Supporters argued that private offices reinforced hierarchy, with senior staff hidden behind closed doors and junior employees reluctant to knock. An open floor, they said, would flatten the organization. A new hire could overhear how an experienced colleague handled a difficult phone call and learn more in an afternoon than in a week of formal training. Problems that might have festered for days could be solved with a quick question across the desk.",
+      "Some of this does happen. In small teams working toward a shared deadline, an open space can create real energy. Imagine a five-person design studio preparing a pitch: the copywriter can glance at the designer's screen, the account manager can hear which ideas are gaining momentum, and nobody needs to schedule a meeting to ask a simple question. In that setting, the lack of walls is not a burden but an advantage.",
+      "The trouble starts when the model is scaled up and applied to everyone, regardless of the work they actually do. Many jobs depend on long stretches of uninterrupted concentration. A developer tracking down a tricky bug, an analyst building a financial model or a writer drafting a proposal needs to hold a complex structure in mind, and every interruption knocks part of it down. Rebuilding that focus takes time, and in a busy open office the next interruption often arrives before the work has been rebuilt.",
+      "Noise is the most obvious culprit, but it is not the only one. People in open offices often describe a constant, low-level feeling of being watched. They become self-conscious about taking a personal call, eating at their desk or simply staring into space while they think, which is, after all, part of thinking. Ironically, this can make people less likely to talk, not more. When every conversation can be overheard by twenty colleagues, many employees retreat into email and chat, even to message the person sitting next to them. The walls come down, and the headphones go on.",
+      "There is also a question of fairness. Open offices tend to suit extroverts, people whose work is mostly conversational, and people who simply find it easy to block out distraction. Those who need quiet are often left to find their own solutions: arriving early, staying late, booking meeting rooms they do not really need, or working from home whenever they can. In effect, they are doing their real work around the edges of an office that was supposedly designed for them.",
+      "So are open-plan offices a failure? That would be a sweeping generalization. The more honest answer is that they work well for some tasks and some people, and badly for others. The mistake was treating a single layout as the solution for everyone. A growing number of organizations now favor a mixed approach, sometimes called activity-based working, in which the office offers different spaces for different kinds of work: open areas for collaboration, quiet zones where talking is discouraged, small rooms for calls, and a few places where a person can simply close a door.",
+      "This approach is not perfect either. It only works if the rules are respected, if there are enough quiet spaces to go around, and if managers do not quietly judge people who spend the day out of sight. But it starts from a more realistic idea of what work is like. Collaboration matters, but so does concentration, and a good office should make room for both.",
+      "For anyone who works with clients, the lesson is a familiar one. Just as no single proposal suits every client, no single office suits every employee. The best workplaces, like the best services, begin by asking what people actually need in order to do their work well, rather than assuming that one bold idea will fit them all."
+    ],
+    "wordCount": 726,
+    "glossary": [
+      {
+        "phrase": "dressed up in the language of",
+        "meaning": "Made to sound better or nobler than it really is by using attractive words."
+      },
+      {
+        "phrase": "festered",
+        "meaning": "Slowly got worse because nobody dealt with them."
+      },
+      {
+        "phrase": "gaining momentum",
+        "meaning": "Becoming stronger, more popular or more likely to succeed.",
+        "vocabId": "v-g-117"
+      },
+      {
+        "phrase": "tracking down",
+        "meaning": "Finding something after searching for it carefully."
+      },
+      {
+        "phrase": "the most obvious culprit",
+        "meaning": "The cause of a problem that people notice and blame first."
+      },
+      {
+        "phrase": "block out distraction",
+        "meaning": "Stop yourself from noticing things that take your attention away from your work."
+      },
+      {
+        "phrase": "a sweeping generalization",
+        "meaning": "A statement that is too broad and ignores important exceptions.",
+        "vocabId": "v-g-084"
+      },
+      {
+        "phrase": "make room for",
+        "meaning": "Give enough space, time or attention to something."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the article, why did supporters believe open-plan offices would help junior employees?",
+        "options": [
+          "Junior staff could learn by overhearing experienced colleagues and ask questions without knocking on a door.",
+          "Junior staff would no longer need any formal training once the walls were removed.",
+          "Junior staff would be given the private offices that senior managers no longer used.",
+          "Junior staff would be able to work from home more often and avoid office hierarchy."
+        ],
+        "answer": "Junior staff could learn by overhearing experienced colleagues and ask questions without knocking on a door.",
+        "explanation": "The second paragraph says a new hire could learn by overhearing colleagues and that open floors would remove the barrier of closed doors."
+      },
+      {
+        "q": "What does the writer mean by \"The walls come down, and the headphones go on\"?",
+        "options": [
+          "When physical barriers are removed, people often create other ways of cutting themselves off.",
+          "Open offices are so noisy that companies must buy headphones for every employee.",
+          "People prefer listening to music to talking with their colleagues about work.",
+          "Removing walls makes people more willing to talk, so they need headphones less often."
+        ],
+        "answer": "When physical barriers are removed, people often create other ways of cutting themselves off.",
+        "explanation": "The writer is pointing out the irony that open offices can make people retreat into headphones, email and chat instead of talking."
+      },
+      {
+        "q": "Which worker would the writer most likely say is poorly served by a fully open office?",
+        "options": [
+          "A developer who needs several quiet hours to solve a complex technical problem.",
+          "A copywriter in a small studio who is preparing a pitch with the designer.",
+          "An account manager who wants to hear which ideas the team likes best.",
+          "A new hire who wants to learn how colleagues handle difficult phone calls."
+        ],
+        "answer": "A developer who needs several quiet hours to solve a complex technical problem.",
+        "explanation": "The writer says work that needs long stretches of concentration suffers most from constant interruptions, while the other examples are presented as benefits."
+      },
+      {
+        "q": "In the second paragraph, \"Problems that might have festered for days\" suggests that the problems would have",
+        "options": [
+          "become worse over time because nobody dealt with them.",
+          "been solved more carefully because people had more time.",
+          "been passed to senior staff behind closed doors.",
+          "disappeared on their own after a few days."
+        ],
+        "answer": "become worse over time because nobody dealt with them.",
+        "explanation": "To fester means to get slowly worse when a problem is left alone."
+      },
+      {
+        "q": "What is the writer's attitude toward activity-based working?",
+        "options": [
+          "Cautiously positive: it is more realistic, but it only works if it is managed well.",
+          "Strongly negative: it repeats all the mistakes of the open-plan office.",
+          "Completely enthusiastic: it solves every problem that open offices created.",
+          "Indifferent: the writer describes it but gives no opinion about it."
+        ],
+        "answer": "Cautiously positive: it is more realistic, but it only works if it is managed well.",
+        "explanation": "The writer says it \"starts from a more realistic idea\" of work but also that it \"is not perfect either\" and depends on rules and enough quiet spaces."
+      }
+    ],
+    "discussion": [
+      "Where do you do your best focused work, and what kind of space helps you concentrate?",
+      "Do you think removing physical barriers really makes people communicate better? Why or why not?",
+      "If you could design the workspace for a small digital agency, what kinds of spaces would you include and why?"
+    ],
+    "usefulPhrases": [
+      "That promise deserves to be taken seriously, because...",
+      "The trouble starts when...",
+      "That would be a sweeping generalization.",
+      "The more honest answer is that...",
+      "It starts from a more realistic idea of..."
+    ]
+  },
+  {
+    "id": "r2-02",
+    "stage": 2,
+    "topic": "work-and-clients",
+    "title": "The four-day work week: progress or wishful thinking?",
+    "dek": "Working one day less for the same pay sounds too good to be true, and whether it is depends very much on the kind of work you do.",
+    "body": [
+      "Few workplace ideas have traveled as quickly in recent years as the four-day week. What once sounded like a fantasy, or a perk reserved for a handful of unusual startups, is now discussed seriously by managers, unions and politicians in many countries. The basic proposal is easy to state: employees work four days instead of five, usually for the same pay, and are expected to produce roughly the same results. What is much harder to settle is whether it works, and for whom.",
+      "The case in favor starts with a simple observation that most office workers will recognize. A great deal of the standard working week is not spent working. It disappears into meetings that could have been emails, status updates nobody reads, and the slow drift of an afternoon when energy has run out. If that is true, the argument goes, then cutting a day need not cut output. It simply forces organizations to get rid of the waste they have learned to tolerate.",
+      "Supporters also point to the human benefits, which are easier to see. A three-day weekend gives people time to rest properly, deal with the practical business of life, care for children or older relatives, and come back to work with a clearer head. People who are less exhausted tend to make fewer mistakes and are less likely to suffer from burnout. For employers competing for skilled staff, a shorter week can also be a powerful recruiting tool, and often a cheaper one than a large salary increase.",
+      "Those are attractive arguments, but the skeptics raise points that deserve more than a polite nod. The first is that the model fits some jobs far better than others. In knowledge work, where output is hard to measure and time is often wasted, there may be plenty of fat to trim. In a hospital, a school or a customer support center, the work is tied to hours. Patients do not stop being sick on Fridays, and clients in other time zones do not stop sending messages. For these roles, a four-day week either means hiring more people or asking the existing staff to cover more ground in less time.",
+      "That second possibility points to a deeper risk. Squeezing five days of work into four can produce longer, more intense days, with fewer breaks and less of the informal conversation that keeps a team connected. Some people thrive under that kind of pressure; others find that the extra day off is spent recovering from the four that came before it. The promise of a better work-life balance can quietly turn into its opposite.",
+      "There is also the question of evidence. Many of the trials reported so far have been voluntary and relatively short, and they have often involved organizations that were already enthusiastic about the idea. That does not make their positive results meaningless, but it should make us cautious about assuming they would hold everywhere. A team that knows it is being watched, and badly wants the experiment to succeed, may behave differently from the same team two years later, when the novelty has worn off.",
+      "For freelancers and small agencies, the debate looks slightly different. Imagine a two-person web studio that decides to close on Fridays. Its clients may not mind, as long as deadlines are met and urgent problems are answered. But the studio will need clear boundaries, honest communication about availability and probably some kind of emergency arrangement. Without those, the day off becomes a day of anxiously checking messages, which is arguably worse than simply working.",
+      "Where does that leave us? On balance, the four-day week looks less like a universal solution and more like a useful challenge. It forces organizations to ask an uncomfortable question: how much of our time is actually productive, and how much is simply habit? Even companies that never adopt a shorter week can benefit from asking it. Fewer and shorter meetings, clearer priorities and more respect for focused work would improve a five-day week too.",
+      "The jury is still out on whether the four-day week will become the norm or remain an attractive exception. What already seems clear is that hours alone are a poor measure of contribution. The real shift, if it comes, will be in how we define a good day's work."
+    ],
+    "wordCount": 716,
+    "glossary": [
+      {
+        "phrase": "a perk",
+        "meaning": "An extra benefit you get from your job in addition to your pay."
+      },
+      {
+        "phrase": "suffer from burnout",
+        "meaning": "Become extremely tired and unable to work well because of too much stress over a long time.",
+        "vocabId": "v-g-444"
+      },
+      {
+        "phrase": "deserve more than a polite nod",
+        "meaning": "Should be considered seriously, not just briefly accepted and then ignored."
+      },
+      {
+        "phrase": "plenty of fat to trim",
+        "meaning": "A lot of unnecessary work, time or cost that could be removed."
+      },
+      {
+        "phrase": "cover more ground",
+        "meaning": "Deal with more tasks or a larger amount of work."
+      },
+      {
+        "phrase": "work-life balance",
+        "meaning": "A healthy division of your time and energy between your job and your personal life.",
+        "vocabId": "v-g-440"
+      },
+      {
+        "phrase": "the novelty has worn off",
+        "meaning": "Something is no longer new and exciting, so people feel less enthusiastic about it."
+      },
+      {
+        "phrase": "on balance",
+        "meaning": "After considering all the arguments on both sides.",
+        "vocabId": "v-a-182"
+      },
+      {
+        "phrase": "the jury is still out",
+        "meaning": "People have not yet decided, because there is not enough evidence.",
+        "vocabId": "v-g-207"
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the main argument that supporters make about productivity?",
+        "options": [
+          "So much of the normal week is wasted that removing a day can force companies to cut that waste without losing output.",
+          "Employees always work faster when they know they will be paid more for fewer hours.",
+          "Companies that adopt a four-day week can reduce salaries and still keep their best staff.",
+          "Productivity does not matter as long as employees feel happier and more rested."
+        ],
+        "answer": "So much of the normal week is wasted that removing a day can force companies to cut that waste without losing output.",
+        "explanation": "The second paragraph says much of the week \"is not spent working,\" so cutting a day \"need not cut output.\""
+      },
+      {
+        "q": "Why does the writer mention hospitals, schools and customer support centers?",
+        "options": [
+          "To show that the model is harder to apply where the work is tied to fixed hours.",
+          "To prove that these workplaces waste more time than offices do.",
+          "To suggest that these workers deserve a shorter week more than office workers.",
+          "To give examples of organizations that have already adopted a four-day week."
+        ],
+        "answer": "To show that the model is harder to apply where the work is tied to fixed hours.",
+        "explanation": "The writer uses them to contrast with knowledge work, saying that in these jobs \"the work is tied to hours.\""
+      },
+      {
+        "q": "What does the writer suggest about the positive results of four-day week trials?",
+        "options": [
+          "They may not apply everywhere, because the trials were often short and involved enthusiastic organizations.",
+          "They are meaningless, because the companies involved invented their results.",
+          "They prove beyond doubt that a four-day week works in every industry.",
+          "They are less reliable than results from longer trials in hospitals and schools."
+        ],
+        "answer": "They may not apply everywhere, because the trials were often short and involved enthusiastic organizations.",
+        "explanation": "The writer says the results are not meaningless but that we should be \"cautious about assuming they would hold everywhere.\""
+      },
+      {
+        "q": "In the sixth paragraph, \"when the novelty has worn off\" refers to a time when",
+        "options": [
+          "the four-day week no longer feels new and exciting to the team.",
+          "the team has finally finished the experiment and returned to five days.",
+          "the employees have become too tired to continue working well.",
+          "the managers have stopped measuring the team's results."
+        ],
+        "answer": "the four-day week no longer feels new and exciting to the team.",
+        "explanation": "When the novelty wears off, something stops feeling new, so people may stop making a special effort."
+      },
+      {
+        "q": "Which statement best summarizes the writer's overall view?",
+        "options": [
+          "The four-day week is not a solution for everyone, but it raises a valuable question about how time is used.",
+          "The four-day week is a fashionable idea that will soon be forgotten.",
+          "The four-day week should be introduced by law in every country as soon as possible.",
+          "The four-day week works only for freelancers and very small agencies."
+        ],
+        "answer": "The four-day week is not a solution for everyone, but it raises a valuable question about how time is used.",
+        "explanation": "The writer calls it \"less like a universal solution and more like a useful challenge\" that makes organizations question their habits."
+      }
+    ],
+    "discussion": [
+      "Would you prefer a four-day week with longer days or a five-day week with shorter days? Explain your reasons.",
+      "How much of a typical working week do you think is truly productive, and what wastes the most time?",
+      "If you closed your business one day a week, how would you explain this to international clients and keep them satisfied?"
+    ],
+    "usefulPhrases": [
+      "The case in favor starts with a simple observation...",
+      "Those are attractive arguments, but...",
+      "That second possibility points to a deeper risk.",
+      "It should make us cautious about assuming...",
+      "Where does that leave us?"
+    ]
+  },
+  {
+    "id": "r2-03",
+    "stage": 2,
+    "topic": "work-and-clients",
+    "title": "The rise of the side hustle",
+    "dek": "A second source of income used to be a quiet necessity; now it is often sold as a lifestyle, and the truth lies somewhere in between.",
+    "body": [
+      "Not long ago, a second job was usually a sign that something had gone wrong. People took on evening shifts or weekend work because their main income did not stretch far enough, and few of them talked about it with pride. Today the picture is more complicated. The side hustle has acquired a glossy, almost heroic image. Social media is full of people who design logos after dinner, sell handmade goods online, tutor students over video calls or run small newsletters, and many of them present it as a path to freedom rather than a burden.",
+      "Several forces lie behind this shift. The first is technology. Online marketplaces, payment apps and social platforms have made it remarkably cheap to start something small. A person with a laptop, a useful skill and a reliable internet connection can find customers on another continent without renting an office or hiring anyone. The second is insecurity. In an economy where job security can no longer be taken for granted, a second stream of income feels less like ambition and more like insurance.",
+      "There is a third reason, which is less often admitted. For many people, the main job simply does not use everything they have to offer. A project manager who loves illustration, or an accountant who writes well, may find that the side project is where they feel most like themselves. In that sense, the side hustle can be a form of self-expression as much as a source of money.",
+      "The benefits can be real. A side project lets people test an idea without risking everything on it. If the business grows, it can eventually replace the day job; if it fails, the lessons are cheap compared with quitting a stable position to start a company. Side work also builds skills that employers value, such as selling, negotiating and managing clients, and it can produce a portfolio that opens doors later on. Consider a junior developer who builds small websites for local businesses on weekends. Within a year, she may have a proven track record, a handful of references and far more confidence in client meetings than her colleagues.",
+      "Yet the cheerful version of the story leaves a lot out. For every side hustle that becomes a thriving business, many others earn very little once the hours are honestly counted. Selling online often means competing with countless others on price, and the work that customers never see, such as answering messages, handling refunds and doing the bookkeeping, eats into the evenings. What looks like freedom can become a second shift with no paid vacation and no clear end.",
+      "Then there is the question of energy. A person can only do so much in a day before quality begins to suffer, both in the main job and in the side project. Some employers worry, not unreasonably, that staff who spend their nights building their own business will bring less to their daytime work. Others fear conflicts of interest, particularly when the side work is in the same field. These concerns are not always fair, but they explain why many employment contracts include clauses about outside work, and why anyone starting a side project should read theirs carefully.",
+      "Perhaps the most troubling aspect of the trend is the way it has been turned into a moral message. The constant celebration of hustle can make rest look like laziness and hobbies look like wasted opportunities. If every skill must be monetized, nothing is done purely for pleasure, and that is a quiet but genuine loss. Not every talent needs a price tag.",
+      "None of this means that side hustles are a bad idea. For the right person, with clear goals and realistic expectations, they can be one of the most practical ways to learn, earn and change direction. The key is to treat a side project as a choice rather than an obligation, and to be honest about what it costs as well as what it pays. A good side hustle should make life larger, not simply busier."
+    ],
+    "wordCount": 672,
+    "glossary": [
+      {
+        "phrase": "stretch far enough",
+        "meaning": "Be enough to pay for everything you need."
+      },
+      {
+        "phrase": "job security",
+        "meaning": "Confidence that you will keep your job and will not lose it suddenly.",
+        "vocabId": "v-g-446"
+      },
+      {
+        "phrase": "taken for granted",
+        "meaning": "Expected to always be there, without being valued or questioned.",
+        "vocabId": "v-g-143"
+      },
+      {
+        "phrase": "opens doors",
+        "meaning": "Creates new opportunities, especially in your career."
+      },
+      {
+        "phrase": "a proven track record",
+        "meaning": "A history of past success that shows you can do something well.",
+        "vocabId": "v-c-105"
+      },
+      {
+        "phrase": "eats into",
+        "meaning": "Slowly uses up part of something, such as your time or money."
+      },
+      {
+        "phrase": "not unreasonably",
+        "meaning": "With some good reason; in a way that is easy to understand."
+      },
+      {
+        "phrase": "conflicts of interest",
+        "meaning": "Situations where a person's own business could stop them from acting fairly for their employer or client."
+      },
+      {
+        "phrase": "monetized",
+        "meaning": "Turned into a way of making money."
+      }
+    ],
+    "questions": [
+      {
+        "q": "According to the writer, how has the image of having a second job changed?",
+        "options": [
+          "It used to suggest financial difficulty, but it is now often presented as a path to freedom.",
+          "It used to be admired, but it is now seen as a sign of failure in your main career.",
+          "It has always been seen as heroic, and social media has simply made it more visible.",
+          "It used to be illegal in many jobs, but employers now encourage it."
+        ],
+        "answer": "It used to suggest financial difficulty, but it is now often presented as a path to freedom.",
+        "explanation": "The first paragraph contrasts a second job as \"a sign that something had gone wrong\" with today's \"glossy, almost heroic image.\""
+      },
+      {
+        "q": "What is the \"third reason\" the writer gives for the popularity of side hustles?",
+        "options": [
+          "Many people's main jobs do not make full use of their talents and interests.",
+          "Online tools have made it very cheap to start a small business.",
+          "People fear losing their main job and want a second source of income.",
+          "Employers now require staff to develop new skills in their free time."
+        ],
+        "answer": "Many people's main jobs do not make full use of their talents and interests.",
+        "explanation": "The third paragraph says the main job \"does not use everything they have to offer,\" so the side project becomes a form of self-expression."
+      },
+      {
+        "q": "Why does the writer describe the junior developer who builds websites on weekends?",
+        "options": [
+          "To show how side work can build experience and confidence that help a person's career.",
+          "To warn that side projects usually make people less confident in client meetings.",
+          "To prove that most side hustles eventually replace the main job.",
+          "To criticize employers who do not allow staff to work for local businesses."
+        ],
+        "answer": "To show how side work can build experience and confidence that help a person's career.",
+        "explanation": "The example illustrates the benefits paragraph: she gains a track record, references and more confidence."
+      },
+      {
+        "q": "In the fifth paragraph, the hidden work \"eats into the evenings.\" This means the work",
+        "options": [
+          "gradually uses up time that would otherwise be free.",
+          "is usually done while eating dinner.",
+          "is more enjoyable than the visible part of the business.",
+          "makes the evenings feel shorter because the work is exciting."
+        ],
+        "answer": "gradually uses up time that would otherwise be free.",
+        "explanation": "If something eats into your time, it slowly takes away part of it."
+      },
+      {
+        "q": "What does the writer find most troubling about the side hustle trend?",
+        "options": [
+          "The message that every skill should earn money, which makes rest and hobbies seem worthless.",
+          "The fact that side hustles rarely teach people any useful business skills.",
+          "The way employers use contracts to stop staff from having outside work.",
+          "The large number of people who quit stable jobs to start risky companies."
+        ],
+        "answer": "The message that every skill should earn money, which makes rest and hobbies seem worthless.",
+        "explanation": "The seventh paragraph calls this \"the most troubling aspect\" and warns that rest can start to look like laziness."
+      }
+    ],
+    "discussion": [
+      "Do you think a side project helps or harms a person's performance in their main job? Give examples.",
+      "Is it a loss when people turn their hobbies into a source of income? Why or why not?",
+      "If you started a small side business related to digital services, what would it be, and how would you manage the extra workload?"
+    ],
+    "usefulPhrases": [
+      "Several forces lie behind this shift.",
+      "There is a third reason, which is less often admitted.",
+      "Yet the cheerful version of the story leaves a lot out.",
+      "These concerns are not always fair, but they explain why...",
+      "None of this means that..."
+    ]
+  },
+  {
+    "id": "r2-04",
+    "stage": 2,
+    "topic": "work-and-clients",
+    "title": "Why mentoring matters",
+    "dek": "Skills can be learned from courses, but judgment, confidence and the unwritten rules of a profession are usually learned from other people.",
+    "body": [
+      "Most people who have done well in their careers can name someone who helped them along the way. It might have been a manager who took a chance on them, a senior colleague who explained how things really worked, or an older friend in the same field who listened patiently to their doubts. Those relationships rarely appear on a resume, yet they often shape a career more than any course or qualification.",
+      "This is what mentoring, at its best, provides. A mentor is not simply a teacher or a boss. A teacher passes on knowledge; a manager directs work and judges results. A mentor does something more personal and less formal: they help another person make sense of their own situation. They offer perspective, share the mistakes they have made and give honest feedback without the pressure of an annual review.",
+      "The value of that perspective is easiest to see early in a career, when almost everything is unfamiliar. A new employee has to learn the ropes not only of the job itself but of the organization: who really makes decisions, which rules are flexible, how to disagree without causing offense. Very little of this is written down. Picking it up alone can take years and a fair amount of painful trial and error. A good mentor can shorten that process considerably, simply by explaining what they wish someone had explained to them.",
+      "Mentoring also matters later on, when the questions become harder. Should I specialize or broaden my skills? Is it time to leave a secure job and go freelance? How do I handle a client who keeps moving the goalposts? These are not questions with textbook answers. What helps is talking them through with someone who has faced similar choices and can see the situation from a little further away.",
+      "It would be a mistake, however, to imagine that the benefits flow in only one direction. Mentors often say they learn as much as they teach. Explaining your own decisions forces you to examine them, and younger colleagues tend to bring fresh questions, new tools and an uncomfortable honesty about outdated habits. Some organizations have formalized this through reverse mentoring, in which junior staff advise senior leaders on areas such as new technology or social media.",
+      "Formal programs, though, have a mixed record. When a company assigns mentors and mentees as if it were matching names on a spreadsheet, the result can be a series of polite, slightly awkward coffees that fade away after a few months. Mentoring depends on trust, and trust cannot be ordered from above. The most successful programs tend to give people some choice about whom they work with, set clear expectations about how often they will meet, and then step back.",
+      "There is a fairness issue here as well. Informal mentoring tends to happen naturally between people who already feel comfortable with each other, which often means people with similar backgrounds. Those who do not fit the usual mold can be left without anyone to guide them, not because anyone intends to exclude them but because nobody thinks to include them. Deliberate mentoring programs, imperfect as they are, can help to close that gap.",
+      "For people working independently, such as freelancers serving international clients, mentoring may be harder to find but is arguably even more important. There is no senior colleague at the next desk to ask. The answer is often to build a small network of peers instead: people a few steps ahead who are willing to look over a proposal, discuss pricing or offer a reality check before a difficult call.",
+      "In the end, mentoring matters because careers are not built on skill alone. They are built on judgment, confidence and an understanding of unwritten rules, and these are learned most effectively from other people. Anyone who has benefited from that kind of help is also in a position to offer it. Passing it on may be one of the most useful things a professional ever does."
+    ],
+    "wordCount": 666,
+    "glossary": [
+      {
+        "phrase": "took a chance on",
+        "meaning": "Gave someone an opportunity even though there was a risk they might not succeed."
+      },
+      {
+        "phrase": "learn the ropes",
+        "meaning": "Learn how a job or organization works, especially the practical details.",
+        "vocabId": "v-g-133"
+      },
+      {
+        "phrase": "trial and error",
+        "meaning": "Learning by trying different things and making mistakes until something works.",
+        "vocabId": "v-g-134"
+      },
+      {
+        "phrase": "moving the goalposts",
+        "meaning": "Changing the rules or targets after work has already started, usually unfairly.",
+        "vocabId": "v-g-212"
+      },
+      {
+        "phrase": "a mixed record",
+        "meaning": "A history that includes both successes and failures."
+      },
+      {
+        "phrase": "ordered from above",
+        "meaning": "Created simply because people in charge say it must happen."
+      },
+      {
+        "phrase": "fit the usual mold",
+        "meaning": "Be like the typical person in a particular group or role."
+      },
+      {
+        "phrase": "a reality check",
+        "meaning": "Something that makes you look honestly at a situation as it really is."
+      },
+      {
+        "phrase": "unwritten rules",
+        "meaning": "Ways of behaving that everyone is expected to follow even though nobody has officially stated them."
+      }
+    ],
+    "questions": [
+      {
+        "q": "How does the writer distinguish a mentor from a manager?",
+        "options": [
+          "A mentor helps a person understand their own situation, while a manager directs work and judges results.",
+          "A mentor is always more senior than a manager and has more authority.",
+          "A mentor teaches technical knowledge, while a manager gives emotional support.",
+          "A mentor is paid to give feedback, while a manager gives it for free."
+        ],
+        "answer": "A mentor helps a person understand their own situation, while a manager directs work and judges results.",
+        "explanation": "The second paragraph says a manager \"directs work and judges results,\" while a mentor helps someone \"make sense of their own situation.\""
+      },
+      {
+        "q": "Why does the writer say the questions in the fourth paragraph are hard to answer?",
+        "options": [
+          "They depend on judgment and experience rather than on facts that can be looked up.",
+          "They are too personal to discuss with anyone at work.",
+          "They can only be answered by a manager during an annual review.",
+          "They are mainly technical questions that require formal training."
+        ],
+        "answer": "They depend on judgment and experience rather than on facts that can be looked up.",
+        "explanation": "The writer says they are \"not questions with textbook answers\" and are best discussed with someone who has faced similar choices."
+      },
+      {
+        "q": "What point does the writer make by mentioning reverse mentoring?",
+        "options": [
+          "Mentoring can benefit the more experienced person as well as the less experienced one.",
+          "Junior staff usually understand the business better than senior leaders.",
+          "Senior leaders should stop mentoring and let younger staff lead instead.",
+          "Formal mentoring programs are always more successful than informal ones."
+        ],
+        "answer": "Mentoring can benefit the more experienced person as well as the less experienced one.",
+        "explanation": "The example supports the paragraph's point that the benefits do not flow in only one direction."
+      },
+      {
+        "q": "According to the article, why do some formal mentoring programs fail?",
+        "options": [
+          "Pairs are assigned without choice, and real trust cannot be created by instruction.",
+          "Mentors are not given enough training in how to give feedback.",
+          "Mentees meet their mentors too often and become dependent on them.",
+          "Companies stop paying for the coffee meetings after a few months."
+        ],
+        "answer": "Pairs are assigned without choice, and real trust cannot be created by instruction.",
+        "explanation": "The sixth paragraph says mentoring depends on trust and that \"trust cannot be ordered from above.\""
+      },
+      {
+        "q": "What does the writer imply about informal mentoring?",
+        "options": [
+          "It can unintentionally leave out people whose backgrounds differ from those of potential mentors.",
+          "It is deliberately used by some managers to exclude certain employees.",
+          "It is always fairer than formal mentoring because people choose each other freely.",
+          "It no longer happens in modern organizations because of formal programs."
+        ],
+        "answer": "It can unintentionally leave out people whose backgrounds differ from those of potential mentors.",
+        "explanation": "The writer says people are left out \"not because anyone intends to exclude them but because nobody thinks to include them.\""
+      }
+    ],
+    "discussion": [
+      "Describe someone who helped you in your career or studies. What did you learn from them?",
+      "Do you think formal mentoring programs can work as well as relationships that develop naturally? Why?",
+      "As someone who works independently with clients, where could you find advice and support, and what could you offer others in return?"
+    ],
+    "usefulPhrases": [
+      "This is what..., at its best, provides.",
+      "These are not questions with textbook answers.",
+      "It would be a mistake, however, to imagine that...",
+      "There is a fairness issue here as well.",
+      "In the end, ... matters because..."
+    ]
+  },
+  {
+    "id": "r2-05",
+    "stage": 2,
+    "topic": "work-and-clients",
+    "title": "Is hybrid work fair to everyone?",
+    "dek": "Splitting the week between home and office looked like the perfect compromise, but more choice does not automatically mean equal treatment.",
+    "body": [
+      "When offices reopened after the pandemic, many organizations settled on what looked like a sensible compromise. Instead of forcing everyone back full-time or letting everyone stay home forever, they adopted hybrid work: a few days in the office, a few days at home, and plenty of flexibility in between. For a lot of employees, it seemed to offer the best of both worlds. Yet as hybrid arrangements have become routine, an awkward question has emerged. Does a system that gives people more choice also treat them equally?",
+      "The benefits are easy to list. Hybrid work saves time and money on commuting, gives people more control over their day and makes it easier to combine a career with family responsibilities. Parents can be home when school ends. People with long journeys or health conditions can avoid the most exhausting part of their week. Many workers say they get more focused work done at home, then use their office days for meetings, training and the kind of casual conversation that is hard to reproduce on a screen.",
+      "The problems are less visible, which is exactly why they deserve attention. The first is often called proximity bias: the tendency, usually unconscious, to favor the people we see in person. A manager who shares a coffee with one team member every Tuesday may simply know that person better than a colleague who mostly appears as a small square on a video call. When it comes to interesting projects, promotions or a quiet word of praise, familiarity can count for more than it should.",
+      "This matters because the people who choose to spend more time at home are not a random group. They often include parents, especially mothers, people with disabilities, and those who cannot afford to live near expensive city centers. If working from home quietly harms careers, the burden will fall unevenly. A policy designed to make work more inclusive could end up reinforcing the very inequalities it was meant to reduce.",
+      "A second issue concerns the nature of the job itself. Hybrid work is a choice only for people whose work can be done on a laptop. Receptionists, technicians, warehouse staff and cleaners rarely have that option, and they may feel, with some justification, that flexibility has become a privilege of the already comfortable. Within the same company, two groups of employees can end up with very different relationships to their own time.",
+      "There are also subtler gaps among the people who do work remotely. A spacious home with a quiet study is a very different workplace from a shared apartment where the only desk is the kitchen table. Junior employees, who most need to watch and learn from experienced colleagues, may find themselves at home alone, picking things up slowly from messages, while their senior colleagues, who already have the skills and the networks, enjoy the flexibility most.",
+      "None of this is a reason to abandon hybrid work. The old office-only model had its own unfairness, from punishing commutes to a culture that rewarded people for looking busy. The point is that fairness does not happen automatically; it has to be designed. That might mean judging people on the quality of their results rather than their visibility, making sure that meetings work equally well for people in the room and on the screen, and agreeing on shared team days so that the office is not half-empty when someone makes the effort to come in.",
+      "Managers carry a particular responsibility here. They need to notice whom they talk to, whom they recommend and whose ideas they remember. A useful habit is to ask, before any important decision about assignments or promotions, whether a remote colleague has been given the same chance to be seen and heard.",
+      "For anyone working with distant clients, these lessons will sound familiar. Building trust with someone you rarely meet takes deliberate effort: clear updates, reliable follow-through and the occasional conversation that is not strictly about work. Hybrid teams are learning the same thing. Flexibility is a genuine gift, but it is only fair when the people who use it are not quietly penalized for doing so."
+    ],
+    "wordCount": 689,
+    "glossary": [
+      {
+        "phrase": "the best of both worlds",
+        "meaning": "A situation where you get the advantages of two different things at the same time."
+      },
+      {
+        "phrase": "proximity bias",
+        "meaning": "The habit of treating people better because you see them in person more often."
+      },
+      {
+        "phrase": "count for more than it should",
+        "meaning": "Have a bigger influence on a decision than is fair or sensible."
+      },
+      {
+        "phrase": "working from home",
+        "meaning": "Doing your job at home instead of at an office.",
+        "vocabId": "v-g-435"
+      },
+      {
+        "phrase": "the burden will fall unevenly",
+        "meaning": "Some groups of people will suffer the costs much more than others."
+      },
+      {
+        "phrase": "with some justification",
+        "meaning": "With at least partly good reasons."
+      },
+      {
+        "phrase": "punishing commutes",
+        "meaning": "Long, tiring journeys to and from work."
+      },
+      {
+        "phrase": "follow-through",
+        "meaning": "The act of actually completing what you promised or started."
+      },
+      {
+        "phrase": "penalized",
+        "meaning": "Treated unfairly or put at a disadvantage because of something you did."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does the writer mean by \"proximity bias\"?",
+        "options": [
+          "The tendency to favor people we see in person over those we mostly see on a screen.",
+          "The preference of some employees for working close to their homes.",
+          "The habit of managers to give remote workers more interesting projects.",
+          "The tendency of people in the office to work harder than people at home."
+        ],
+        "answer": "The tendency to favor people we see in person over those we mostly see on a screen.",
+        "explanation": "The third paragraph defines it as \"the tendency, usually unconscious, to favor the people we see in person.\""
+      },
+      {
+        "q": "Why does the writer stress that people who work more from home \"are not a random group\"?",
+        "options": [
+          "Because any career harm from remote work would fall mainly on certain groups and deepen existing inequality.",
+          "Because these people have usually been chosen by managers for their excellent results.",
+          "Because they are mostly young employees who prefer working alone.",
+          "Because remote work is only allowed for senior staff with private offices."
+        ],
+        "answer": "Because any career harm from remote work would fall mainly on certain groups and deepen existing inequality.",
+        "explanation": "The writer warns that the burden \"will fall unevenly\" and could reinforce \"the very inequalities\" hybrid work was meant to reduce."
+      },
+      {
+        "q": "According to the article, why might junior employees be at a disadvantage in hybrid work?",
+        "options": [
+          "They need to learn from experienced colleagues but may spend much of their time working alone.",
+          "They are usually required to come to the office more often than senior staff.",
+          "They are not allowed to join video calls with clients.",
+          "They usually have larger homes, which makes it harder to focus."
+        ],
+        "answer": "They need to learn from experienced colleagues but may spend much of their time working alone.",
+        "explanation": "The sixth paragraph says juniors \"most need to watch and learn\" yet may end up \"at home alone, picking things up slowly.\""
+      },
+      {
+        "q": "Workers who cannot work remotely may feel \"with some justification\" that flexibility is a privilege. This shows that the writer thinks their feeling is",
+        "options": [
+          "at least partly reasonable.",
+          "completely wrong and unfair to employers.",
+          "based on false information about hybrid work.",
+          "more important than any other issue in the article."
+        ],
+        "answer": "at least partly reasonable.",
+        "explanation": "\"With some justification\" means there are some good reasons for the feeling."
+      },
+      {
+        "q": "What is the writer's main conclusion about hybrid work?",
+        "options": [
+          "It can be fair, but only if organizations deliberately design it to be.",
+          "It is so unfair that companies should return to the office full-time.",
+          "It is already fair because everyone can choose where to work.",
+          "It only works for companies whose employees all live near the city center."
+        ],
+        "answer": "It can be fair, but only if organizations deliberately design it to be.",
+        "explanation": "The writer says it is not a reason to abandon hybrid work and that \"fairness does not happen automatically; it has to be designed.\""
+      }
+    ],
+    "discussion": [
+      "Do you think people who work in an office are noticed and rewarded more than remote workers? Give reasons or examples.",
+      "What could a manager do to make sure remote and office-based colleagues are treated equally?",
+      "How do you build trust with clients you have never met in person, and which of these methods could also work inside a hybrid team?"
+    ],
+    "usefulPhrases": [
+      "It seemed to offer the best of both worlds.",
+      "The problems are less visible, which is exactly why they deserve attention.",
+      "When it comes to..., familiarity can count for more than it should.",
+      "None of this is a reason to abandon...",
+      "The point is that fairness does not happen automatically; it has to be designed."
+    ]
+  },
+  {
+    "id": "r2-06",
+    "stage": 2,
+    "topic": "work-and-clients",
+    "title": "How to ask for a raise",
+    "dek": "Asking for more money makes even confident professionals nervous, but careful preparation can turn an awkward request into an ordinary business conversation.",
+    "body": [
+      "Few workplace conversations cause as much anxiety as asking for more money. People who negotiate confidently with suppliers or argue firmly with clients often freeze when the subject is their own salary. They worry about sounding greedy, damaging a good relationship or hearing a flat no. As a result, many wait for a raise to be offered, and some wait for years. The uncomfortable truth is that raises often go to the people who ask for them.",
+      "The first step happens long before the conversation itself. A request for a raise is much stronger when it rests on evidence rather than feeling. That means keeping a simple record of what you have achieved: projects delivered, problems solved, clients retained and responsibilities you have taken on since your salary was last set. Memory is unreliable, and managers have their own work to worry about. If you do not keep track of your contributions, nobody else will.",
+      "It also helps to understand the market. Job postings, published salary guides and honest conversations with trusted peers can give you a sense of what similar roles pay. The aim is not to find the highest figure anyone has ever earned, but a reasonable range that you can defend. A request that is grounded in research sounds professional; a number pulled from the air sounds like a guess.",
+      "Timing matters more than many people realize. Asking soon after a major success, when your value is fresh in everyone's mind, is generally wiser than asking during a crisis or in the middle of company-wide cost cuts. It is also worth finding out how your organization makes pay decisions. If budgets are set months in advance, a request made after they are fixed may be received sympathetically and still go nowhere.",
+      "When the conversation comes, the tone should be calm and constructive rather than defensive. A useful structure is to describe what you have contributed, explain how your role has grown, and then state clearly what you are asking for. Many people weaken their case by apologizing, hinting or burying the request in a long speech. It is perfectly polite to say, \"Based on the results I've delivered this year, I'd like to discuss raising my salary by ten percent.\" Then stop talking and let the other person respond.",
+      "Threats are a different matter. Mentioning an outside offer you do not intend to accept, or suggesting you will leave if you do not get your way, can backfire badly. Even if it works in the short term, it can do lasting damage to trust. If you genuinely have another offer and would take it, it is fair to say so, but calmly, and only if you are prepared for your manager to wish you well.",
+      "It is also wise to think in advance about what you will do if the answer is no, or not yet. Money is not the only thing that can be negotiated. A manager who cannot increase your salary right away may be able to offer a clear timeline for review, a new title, training, more flexible hours or responsibility for a project that would strengthen your case next time. Ask what you would need to achieve to earn the raise, and agree on when you will revisit the conversation. A specific plan is far more useful than a vague promise.",
+      "Freelancers face a version of the same problem when they need to raise their rates with long-standing clients. The principles are similar: give plenty of notice, explain the value you provide, and present the new rate as a confident business decision rather than a nervous request. Some clients may leave, but many will stay, and those who do often respect a freelancer who values their own work.",
+      "Asking for a raise will probably never feel entirely comfortable. But it helps to remember that it is a normal part of professional life, not a personal favor or an act of disloyalty. Prepared carefully and delivered with respect, the request is simply a conversation about the value you bring. Avoiding it may feel safer in the moment, but over a whole career it can mean leaving money on the table year after year."
+    ],
+    "wordCount": 699,
+    "glossary": [
+      {
+        "phrase": "a flat no",
+        "meaning": "A direct and complete refusal, with no discussion."
+      },
+      {
+        "phrase": "keep track of",
+        "meaning": "Keep a record of something so that you know about it and do not forget it.",
+        "vocabId": "v-g-075"
+      },
+      {
+        "phrase": "grounded in research",
+        "meaning": "Based on facts that you have found out and checked."
+      },
+      {
+        "phrase": "pulled from the air",
+        "meaning": "Chosen without any real reason or evidence."
+      },
+      {
+        "phrase": "fresh in everyone's mind",
+        "meaning": "Recent enough that people still remember it clearly."
+      },
+      {
+        "phrase": "go nowhere",
+        "meaning": "Produce no result or progress."
+      },
+      {
+        "phrase": "backfire",
+        "meaning": "Have the opposite effect to the one you wanted."
+      },
+      {
+        "phrase": "raise their rates",
+        "meaning": "Increase the price they charge for their work.",
+        "vocabId": "v-c-108"
+      },
+      {
+        "phrase": "leaving money on the table",
+        "meaning": "Failing to get money or value that you could easily have had.",
+        "vocabId": "v-c-158"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the writer recommend keeping a record of your achievements?",
+        "options": [
+          "Because memory is unreliable and your manager is unlikely to track your contributions for you.",
+          "Because most companies require a written list before they will consider a raise.",
+          "Because it allows you to compare your work with your colleagues' mistakes.",
+          "Because it proves that you deserve the highest salary in the market."
+        ],
+        "answer": "Because memory is unreliable and your manager is unlikely to track your contributions for you.",
+        "explanation": "The second paragraph says \"Memory is unreliable\" and \"If you do not keep track of your contributions, nobody else will.\""
+      },
+      {
+        "q": "According to the writer, what is the purpose of researching the market?",
+        "options": [
+          "To find a reasonable salary range that you can justify in the conversation.",
+          "To discover the highest salary anyone in your field has ever received.",
+          "To find a better job offer that you can use to threaten your manager.",
+          "To show your manager that the company pays less than its competitors."
+        ],
+        "answer": "To find a reasonable salary range that you can justify in the conversation.",
+        "explanation": "The writer says the aim is \"a reasonable range that you can defend,\" not the highest figure."
+      },
+      {
+        "q": "Why might a request that is \"received sympathetically\" still \"go nowhere\"?",
+        "options": [
+          "The budget may already be fixed, so the manager cannot approve it even if they agree.",
+          "The manager may be secretly offended by the request.",
+          "The employee may have apologized too much during the conversation.",
+          "The company may have just had a major success and need to save money."
+        ],
+        "answer": "The budget may already be fixed, so the manager cannot approve it even if they agree.",
+        "explanation": "The fourth paragraph links this outcome to budgets that \"are set months in advance.\""
+      },
+      {
+        "q": "What is the writer's attitude toward mentioning an outside job offer?",
+        "options": [
+          "It is acceptable only if the offer is real and you would actually accept it.",
+          "It is the most effective way to get a raise and should always be used.",
+          "It should never be mentioned under any circumstances.",
+          "It is only acceptable when the outside offer pays much less."
+        ],
+        "answer": "It is acceptable only if the offer is real and you would actually accept it.",
+        "explanation": "The writer warns against bluffing but says that if you \"genuinely have another offer and would take it, it is fair to say so.\""
+      },
+      {
+        "q": "In the sixth paragraph, the writer says threats \"can backfire badly.\" This means they can",
+        "options": [
+          "produce the opposite result to what the employee wanted.",
+          "make the manager feel guilty and offer a larger raise.",
+          "lead to a faster decision than usual.",
+          "be repeated many times before they stop working."
+        ],
+        "answer": "produce the opposite result to what the employee wanted.",
+        "explanation": "When a plan backfires, it has the opposite effect to the one intended, such as damaging trust instead of winning a raise."
+      }
+    ],
+    "discussion": [
+      "Why do you think many people find it harder to negotiate their own pay than to negotiate for their company or clients?",
+      "Apart from money, what could an employer or client offer you that would make you feel your work is valued?",
+      "Imagine you need to tell a long-term client that your rates will increase next quarter. How would you explain the change?"
+    ],
+    "usefulPhrases": [
+      "The uncomfortable truth is that...",
+      "A request that is grounded in research sounds professional.",
+      "Timing matters more than many people realize.",
+      "Based on the results I've delivered this year, I'd like to discuss...",
+      "A specific plan is far more useful than a vague promise."
+    ]
+  }
+]
