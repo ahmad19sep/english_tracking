@@ -211,6 +211,55 @@ export const GrammarUnit = z.object({
 });
 export type GrammarUnit = z.infer<typeof GrammarUnit>;
 
+// ---------- Course: the daily lesson ----------
+/** Each lesson has one focus. A week of five lessons covers all five. */
+export const LESSON_FOCUS = ["grammar", "function", "vocabulary", "ielts", "speech"] as const;
+export type LessonFocus = (typeof LESSON_FOCUS)[number];
+
+/**
+ * Outside resources are structured, and the app builds the link. A lesson can never carry a
+ * made-up URL: YouTube and YouGlish links are searches, dictionary links are entries, and
+ * `source` points at a vetted entry in sources.json.
+ */
+export const LessonResource = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("youtube"), label: NonEmpty, query: NonEmpty }),
+  z.object({ type: z.literal("dictionary"), label: NonEmpty, word: NonEmpty }),
+  z.object({ type: z.literal("youglish"), label: NonEmpty, phrase: NonEmpty }),
+  z.object({ type: z.literal("source"), label: NonEmpty, id: Id }),
+]);
+export type LessonResource = z.infer<typeof LessonResource>;
+
+export const Lesson = z
+  .object({
+    id: Id, // "lesson-001"
+    number: z.number().int().min(1),
+    week: z.number().int().min(1),
+    stage: Stage,
+    focus: z.enum(LESSON_FOCUS),
+    title: NonEmpty,
+    objective: NonEmpty, // "By the end of this lesson you can ..."
+    why: NonEmpty, // why it matters at C1-C2, in IELTS or with clients
+    warmup: NonEmpty, // a question to think about before the lesson
+    teach: z
+      .array(z.object({ heading: NonEmpty, body: z.string().trim().min(40).max(900) }))
+      .min(2)
+      .max(4),
+    examples: z.array(z.object({ text: NonEmpty, note: NonEmpty.optional() })).min(4).max(6),
+    language: z.array(z.object({ phrase: NonEmpty, meaning: NonEmpty, example: NonEmpty })).min(5).max(8),
+    mistakes: z.array(z.object({ wrong: NonEmpty, right: NonEmpty, why: NonEmpty })).min(2).max(3),
+    practice: z.array(GrammarItem).length(8),
+    produce: z.object({ mode: z.enum(["write", "say"]), task: NonEmpty, sentences: z.number().int().min(3).max(6) }),
+    exit: z.array(GrammarItem).length(3), // the exit ticket; tomorrow's revision asks these again
+    resources: z.array(LessonResource).min(2).max(3),
+    homework: NonEmpty, // one small real-world task for the rest of the day
+  })
+  .superRefine((l, ctx) => {
+    if (l.id !== `lesson-${String(l.number).padStart(3, "0")}`) ctx.addIssue({ code: "custom", message: "id must be lesson-NNN matching number" });
+    const ids = [...l.practice, ...l.exit].map((i) => i.id);
+    if (new Set(ids).size !== ids.length) ctx.addIssue({ code: "custom", message: "item ids must be unique within a lesson" });
+  });
+export type Lesson = z.infer<typeof Lesson>;
+
 // ---------- Accent ----------
 export const AccentUnit = z.object({
   id: Id,

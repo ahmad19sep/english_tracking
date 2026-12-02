@@ -1,0 +1,1517 @@
+[
+  {
+    "id": "lesson-091",
+    "number": 91,
+    "week": 19,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Modals of deduction: present and past",
+    "objective": "By the end of this lesson you can make logical guesses about the present and past with must, might, could and can't.",
+    "why": "At work you constantly reason from evidence: a missing reply, a late shipment, a quiet client. Modals of deduction show exactly how sure you are in one word, and IELTS examiners notice must have and can't have as signs of C1 grammar.",
+    "warmup": "A client usually replies within an hour, but today there's been nothing for six hours. What are three possible reasons, and how sure are you about each one?",
+    "teach": [
+      {
+        "heading": "Present guesses: must, might, can't",
+        "body": "When you guess about now from evidence, choose the modal by how sure you are.\n\n- must = I'm almost sure it's true: 'The lights are off. They must be closed.'\n- might, may, could = it's possible: 'She might be in a meeting.'\n- can't or couldn't = I'm almost sure it's NOT true: 'That can't be right. We paid that invoice.'\n\nThe opposite of must here is can't, not mustn't. Mustn't means 'it is not allowed', so 'He mustn't be at home' sounds like a rule, not a guess.\n\nFor actions in progress right now, use the continuous: must be waiting, might be driving, can't be working."
+      },
+      {
+        "heading": "Past guesses: modal + have + past participle",
+        "body": "To guess about the past, keep the same modals and add have + past participle.\n\n- must have + past participle: 'The file isn't here. I must have deleted it.'\n- might have / may have / could have: 'They might have missed the email.'\n- can't have / couldn't have: 'He can't have read the whole contract in ten minutes.'\n\nHave never changes: not 'must had' or 'must has'. In speech it shrinks to a weak sound: must've, might've. Don't write 'must of'. That is a common spelling mistake, even among native speakers.\n\nFor a past action in progress, use have been + -ing: 'She must have been working late, because she replied at midnight.'"
+      },
+      {
+        "heading": "Should: what you expect to happen",
+        "body": "Should is different. It doesn't come from evidence about something that already happened. It comes from a plan or a normal process.\n\n- 'The package should arrive tomorrow.' (That's the normal delivery time.)\n- 'The update shouldn't take more than ten minutes.'\n- 'It should have arrived by now.' (We expected it, but it hasn't come, so something may be wrong.)\n\nWith clients, should is useful: it sounds confident but is not a promise. 'It will arrive Tuesday' is a promise. 'It should arrive Tuesday' is an honest expectation.\n\nB2 learners often say 'Maybe he forgot' for everything. At C1, choose the modal that shows your level of certainty: 'He must have forgotten' or 'He might have forgotten.'"
+      }
+    ],
+    "examples": [
+      { "text": "Sarah isn't answering. She must be on another call.", "note": "must: almost sure, based on evidence" },
+      { "text": "That can't be the final price. It doesn't include shipping.", "note": "can't: almost sure it isn't true" },
+      { "text": "They might have missed the invite, so let's resend it." },
+      { "text": "The client must have forgotten about our call. He's usually five minutes early." },
+      { "text": "It can't have been easy to rebuild the whole system in a week.", "note": "can't have + past participle" },
+      { "text": "The parts should arrive on Thursday, but I'll confirm once they ship.", "note": "should: expectation from a normal schedule" }
+    ],
+    "language": [
+      { "phrase": "it must be", "meaning": "I'm almost sure it is; a logical conclusion", "example": "Nobody's answering at their office. It must be a holiday there." },
+      { "phrase": "it can't have been", "meaning": "I'm almost sure it wasn't (about the past)", "example": "It can't have been the courier. He always calls before he comes." },
+      { "phrase": "they might have missed", "meaning": "maybe they didn't see, hear or catch it", "example": "They might have missed my email, so I'll call them this afternoon." },
+      { "phrase": "she could be", "meaning": "it's possible that she is", "example": "She could be stuck in traffic. Let's give her ten more minutes." },
+      { "phrase": "it should arrive", "meaning": "I expect it to arrive, based on the normal schedule", "example": "If you order today, it should arrive by Friday." },
+      { "phrase": "they must have forgotten", "meaning": "I'm almost sure they forgot", "example": "The room is empty. They must have forgotten to book it." },
+      { "phrase": "must be waiting", "meaning": "I'm almost sure they are waiting right now", "example": "We're twenty minutes late. The client must be waiting in the lobby." }
+    ],
+    "mistakes": [
+      { "wrong": "He mustn't be at work today; his car isn't here.", "right": "He can't be at work today; his car isn't here.", "why": "For a negative guess, use can't. Mustn't means something is not allowed." },
+      { "wrong": "She must forgot the password.", "right": "She must have forgotten the password.", "why": "For guesses about the past, use modal + have + past participle." },
+      { "wrong": "They might have miss the deadline.", "right": "They might have missed the deadline.", "why": "After have, always use the past participle." }
+    ],
+    "practice": [
+      {
+        "id": "l091-p1",
+        "kind": "mc",
+        "prompt": "Her light is still on at 11 p.m. She ____ be working late.",
+        "options": ["must", "can't", "mustn't"],
+        "answer": "must",
+        "explanation": "The light is evidence, so you're almost sure: must be working."
+      },
+      {
+        "id": "l091-p2",
+        "kind": "mc",
+        "prompt": "That ____ be Daniel on the phone. He's on a flight to Tokyo right now.",
+        "options": ["must", "can't", "should", "mustn't"],
+        "answer": "can't",
+        "explanation": "You're almost sure it's impossible, so use can't. Mustn't means 'not allowed'."
+      },
+      {
+        "id": "l091-p3",
+        "kind": "mc",
+        "prompt": "I can't find my badge anywhere. I ____ it at the office yesterday.",
+        "options": ["must leave", "must have left", "must had left", "must be leaving"],
+        "answer": "must have left",
+        "explanation": "A guess about the past: must have + past participle."
+      },
+      {
+        "id": "l091-p4",
+        "kind": "gap",
+        "prompt": "Nobody answered the door. They ____ out. (must / go)",
+        "answer": "must have gone",
+        "accept": ["must've gone"],
+        "explanation": "A confident guess about the past: must have + past participle."
+      },
+      {
+        "id": "l091-p5",
+        "kind": "gap",
+        "prompt": "He ____ the contract already. He got it ten minutes ago, and it's forty pages long. (can't / read)",
+        "answer": "can't have read",
+        "accept": ["couldn't have read", "cannot have read", "could not have read"],
+        "explanation": "You're almost sure something didn't happen: can't have + past participle."
+      },
+      {
+        "id": "l091-p6",
+        "kind": "gap",
+        "prompt": "The package left the warehouse on Monday, so it ____ by Thursday. (should / arrive)",
+        "answer": "should arrive",
+        "accept": [],
+        "explanation": "An expectation based on the normal schedule: should + base verb."
+      },
+      {
+        "id": "l091-p7",
+        "kind": "correct",
+        "prompt": "She mustn't be at home; her car isn't in the driveway.",
+        "answer": "She can't be at home; her car isn't in the driveway.",
+        "accept": ["She cannot be at home; her car isn't in the driveway.", "She couldn't be at home; her car isn't in the driveway."],
+        "explanation": "For a negative deduction, use can't, not mustn't."
+      },
+      {
+        "id": "l091-p8",
+        "kind": "correct",
+        "prompt": "They might have miss the train; that's why they're late.",
+        "answer": "They might have missed the train; that's why they're late.",
+        "accept": [],
+        "explanation": "Might have is followed by the past participle: missed."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write about a small mystery at work this week: a late reply, a missing file or a change in a client's mood. Give your guesses about what is happening now and what happened before, using must, might, can't and should in present and past forms.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l091-e1",
+        "kind": "mc",
+        "prompt": "You ____ be hungry already. You just had a huge lunch!",
+        "options": ["can't", "must", "mustn't", "should"],
+        "answer": "can't",
+        "explanation": "You're almost sure it isn't true, so use can't."
+      },
+      {
+        "id": "l091-e2",
+        "kind": "gap",
+        "prompt": "Ben didn't come to the meeting. He ____ about it. (must / forget)",
+        "answer": "must have forgotten",
+        "accept": ["must've forgotten"],
+        "explanation": "A confident guess about the past: must have + past participle."
+      },
+      {
+        "id": "l091-e3",
+        "kind": "correct",
+        "prompt": "It can't have be the client who called; she's on vacation this week.",
+        "answer": "It can't have been the client who called; she's on vacation this week.",
+        "accept": ["It couldn't have been the client who called; she's on vacation this week.", "It cannot have been the client who called; she's on vacation this week."],
+        "explanation": "After can't have, use the past participle: been."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: modals of deduction, present and past", "query": "modals of deduction must might can't have past english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: must have forgotten", "phrase": "must have forgotten" },
+      { "type": "dictionary", "label": "Look up: deduction", "word": "deduction" }
+    ],
+    "homework": "The next time something unexpected happens today (a late reply, a canceled call, an empty office), say one sentence to yourself with must have, might have or can't have."
+  },
+  {
+    "id": "lesson-092",
+    "number": 92,
+    "week": 19,
+    "stage": 2,
+    "focus": "function",
+    "title": "Flagging risks and managing expectations",
+    "objective": "By the end of this lesson you can warn a client about risks early and set realistic expectations.",
+    "why": "Bad news delivered early sounds professional; the same news delivered late sounds like failure. At C1 you can raise a risk calmly, show that you have a plan, and set expectations a client can trust.",
+    "warmup": "Think of a project where something went wrong. When did the client first hear about the problem, and how did they react?",
+    "teach": [
+      {
+        "heading": "Raise it early, in four steps",
+        "body": "A good risk message has four parts: a signal, the risk, the impact and your plan.\n\n- Signal: 'I want to flag something early.' / 'I want to manage expectations on the timeline.'\n- Risk: 'There's a risk that the supplier will ship late.'\n- Impact: 'If that happens, installation would move back about a week.'\n- Plan: 'To be on the safe side, we've already asked a second supplier for a quote.'\n\nThe signal phrase tells the client: this is important, but it's under control. B2 speakers often hide a risk until it becomes a problem, or mention it at the very end of a call. Say it early and plainly."
+      },
+      {
+        "heading": "Likelihood and impact",
+        "body": "Clients want to know two things: how likely is it, and how bad would it be?\n\nLikelihood, from low to high:\n- 'It's unlikely, but it's possible.'\n- 'There's a small chance that...'\n- 'There's a real risk that...'\n- 'It's very likely that...'\n\nImpact: describe the range.\n- 'Best case, we lose a day.'\n- 'Worst-case scenario, we'd need to push the launch back two weeks.'\n- 'Most likely, it won't affect the final date.'\n\nAfter there's a risk or there's a chance, use that + a full clause: 'There's a risk that the permit will be delayed.'"
+      },
+      {
+        "heading": "Offer a plan, and don't promise too much",
+        "body": "Mitigation means what you will do to make the risk smaller. Always pair a risk with a plan:\n\n- 'To be on the safe side, I'd suggest we build in a buffer of a week.'\n- 'As a backup, we can use the older version.'\n\nThen be honest about what you can't control. 'Don't worry, it will be 100 percent fine' sounds friendly, but if it fails, you lose trust. Use these instead:\n\n- 'I can't guarantee it, but we're doing everything we can.'\n- 'Realistically speaking, the earliest date is the 15th.'\n\nRealistically speaking introduces the honest version of a plan, which is usually less exciting than what the client hoped for."
+      }
+    ],
+    "examples": [
+      { "text": "I want to flag something early: the client's legal team hasn't reviewed the contract yet.", "note": "signal phrase first" },
+      { "text": "There's a risk that the shipment will be held at customs, which could add three or four days." },
+      { "text": "Worst-case scenario, we'd have to delay the launch to the first week of May.", "note": "the worst outcome that is still realistic" },
+      { "text": "To be on the safe side, I've booked the venue for both dates." },
+      { "text": "I can't guarantee we'll hit Friday, but I'll update you on Wednesday either way.", "note": "honest, with a clear next step" },
+      { "text": "Realistically speaking, a full redesign will take six weeks, not three." }
+    ],
+    "language": [
+      { "phrase": "I want to manage expectations", "meaning": "I want you to have a realistic idea of what will happen", "example": "I want to manage expectations here: the first draft will be quite rough." },
+      { "phrase": "there's a risk that", "meaning": "something bad could happen", "example": "There's a risk that the vendor won't deliver on time." },
+      { "phrase": "worst-case scenario", "meaning": "the worst outcome that could realistically happen", "example": "Worst-case scenario, we lose a week, not the whole project." },
+      { "phrase": "to be on the safe side", "meaning": "to be careful and avoid problems, even unlikely ones", "example": "To be on the safe side, let's get the approval in writing." },
+      { "phrase": "I can't guarantee", "meaning": "I can't promise this for certain", "example": "I can't guarantee the price will stay the same after June." },
+      { "phrase": "realistically speaking", "meaning": "if we're honest and practical about it", "example": "Realistically speaking, we won't finish before the holidays." },
+      { "phrase": "as a backup", "meaning": "as a second plan, ready if the first one fails", "example": "As a backup, we've reserved a second delivery slot on Monday." }
+    ],
+    "mistakes": [
+      { "wrong": "There's a risk the supplier delay the parts.", "right": "There's a risk that the supplier will delay the parts.", "why": "After there's a risk that, use a full clause with a correct verb form, often will or could." },
+      { "wrong": "Don't worry, I promise it will be 100 percent no problem.", "right": "I can't guarantee it, but we're doing everything we can to finish on time.", "why": "Big promises sound friendly, but they damage trust if something goes wrong." },
+      { "wrong": "To be in the safe side, I ordered extra cables.", "right": "To be on the safe side, I ordered extra cables.", "why": "The fixed phrase uses on: to be on the safe side." }
+    ],
+    "practice": [
+      {
+        "id": "l092-p1",
+        "kind": "mc",
+        "prompt": "____, the earliest we can deliver is March 10, not March 1.",
+        "options": ["Realistically speaking", "Worst-case speaking", "On the safe side", "Guaranteed"],
+        "answer": "Realistically speaking",
+        "explanation": "Realistically speaking introduces the honest, practical version of the plan."
+      },
+      {
+        "id": "l092-p2",
+        "kind": "mc",
+        "prompt": "In the ____ scenario, the permit is delayed and we lose two weeks.",
+        "options": ["worst-case", "worse-case", "most bad", "baddest"],
+        "answer": "worst-case",
+        "explanation": "The fixed expression is worst-case scenario."
+      },
+      {
+        "id": "l092-p3",
+        "kind": "mc",
+        "prompt": "I ____ that the parts will arrive by Friday, but I'll update you on Wednesday either way.",
+        "options": ["can't guarantee", "am not guarantee", "don't guaranteeing", "can't to guarantee"],
+        "answer": "can't guarantee",
+        "explanation": "Can't + base verb: I can't guarantee. It's honest and still gives a next step."
+      },
+      {
+        "id": "l092-p4",
+        "kind": "gap",
+        "prompt": "To be on the ____ side, let's book the room for two hours instead of one.",
+        "answer": "safe",
+        "accept": [],
+        "explanation": "To be on the safe side = to be careful, just in case."
+      },
+      {
+        "id": "l092-p5",
+        "kind": "gap",
+        "prompt": "There's a ____ that the client will ask for late changes, so let's keep some money in reserve. (noun: a possible danger)",
+        "answer": "risk",
+        "accept": ["chance", "possibility", "danger"],
+        "explanation": "There's a risk that + clause flags a possible problem."
+      },
+      {
+        "id": "l092-p6",
+        "kind": "gap",
+        "prompt": "I want to manage ____ on the timeline: phase two will probably take six weeks, not four.",
+        "answer": "expectations",
+        "accept": [],
+        "explanation": "Manage expectations = help someone have a realistic idea of what will happen."
+      },
+      {
+        "id": "l092-p7",
+        "kind": "correct",
+        "prompt": "We should build on a buffer of two weeks in case the permits take longer.",
+        "answer": "We should build in a buffer of two weeks in case the permits take longer.",
+        "accept": [],
+        "explanation": "The phrase is build in a buffer: add extra time inside the plan."
+      },
+      {
+        "id": "l092-p8",
+        "kind": "correct",
+        "prompt": "Realistic speaking, we won't finish before the end of the month.",
+        "answer": "Realistically speaking, we won't finish before the end of the month.",
+        "accept": [],
+        "explanation": "The fixed phrase uses the adverb: realistically speaking."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short email to a client flagging a real or likely risk on one of your current projects. Include the risk, how likely it is, the worst-case scenario, your backup plan and an honest expectation.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l092-e1",
+        "kind": "mc",
+        "prompt": "There's a small ____ that the shipment will be held at customs.",
+        "options": ["risk", "risky", "risked", "risking"],
+        "answer": "risk",
+        "explanation": "After a small, you need the noun: there's a small risk that."
+      },
+      {
+        "id": "l092-e2",
+        "kind": "gap",
+        "prompt": "I can't ____ it'll be ready by Friday, but we're doing everything we can. (promise for certain)",
+        "answer": "guarantee",
+        "accept": ["promise"],
+        "explanation": "I can't guarantee sets an honest expectation without a false promise."
+      },
+      {
+        "id": "l092-e3",
+        "kind": "correct",
+        "prompt": "To be at the safe side, let's add a one-week buffer to the schedule.",
+        "answer": "To be on the safe side, let's add a one-week buffer to the schedule.",
+        "accept": [],
+        "explanation": "The fixed phrase is to be on the safe side."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: managing client expectations", "query": "how to manage client expectations business english" },
+      { "type": "youglish", "label": "Hear it: to be on the safe side", "phrase": "on the safe side" },
+      { "type": "dictionary", "label": "Look up: mitigate", "word": "mitigate" }
+    ],
+    "homework": "Look at one project you're working on and write its biggest risk in one sentence starting with 'There's a risk that'. If it's real, flag it to the client or your manager today."
+  },
+  {
+    "id": "lesson-093",
+    "number": 93,
+    "week": 19,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Hedging vocabulary",
+    "objective": "By the end of this lesson you can soften claims with hedging words so you sound careful and credible.",
+    "why": "Strong claims without evidence sound naive to clients and cost marks in IELTS Task 2. Careful hedging makes you sound like an expert who knows the limits of the data, which is the tone of C1-C2 English.",
+    "warmup": "Compare 'Remote work makes people lazy' with 'Remote work may make some people less productive.' Which speaker do you trust more, and why?",
+    "teach": [
+      {
+        "heading": "Why hedge?",
+        "body": "Hedging means making a claim a little softer so it matches the evidence. It is not weakness. It shows that you think carefully.\n\nCompare:\n- 'Young people don't read books.' (too strong, and easy to attack)\n- 'Young people tend to read fewer printed books than older generations.' (careful and believable)\n\nIn IELTS Task 2, sweeping claims with all, always and never often lower your score. With clients, a hedge protects you: 'The issue appears to be with the server' leaves room if you find a different cause later."
+      },
+      {
+        "heading": "Hedging verbs: tend to, appear, seem",
+        "body": "- tend to + verb: what is usually true. 'Clients tend to reply faster in the morning.'\n- appear to / seem to + verb: what looks true from what you can see. 'The problem appears to be fixed.' 'He seems to prefer email.'\n- It appears that / It seems that + clause: the same idea, a little more formal. 'It appears that the payment failed.'\n\nThe adverb seemingly means 'it looks like this, but maybe it isn't': 'a seemingly small change' (it looked small, but it caused big problems).\n\nThese verbs take to + base verb, never -ing: tend to spend, not tend spending."
+      },
+      {
+        "heading": "Probability phrases",
+        "body": "Use these to show how sure you are, from strong to weak:\n\n- in all likelihood = very probably: 'In all likelihood, prices will rise again.'\n- be likely to: 'Demand is likely to fall in winter.'\n- arguably = you could make a good case for it: 'This is arguably the best option.'\n- to some extent / to a certain extent = partly true: 'I agree to some extent.'\n- there is some evidence that = data supports it, but it isn't proven: 'There is some evidence that short breaks improve focus.'\n\nThese are excellent in IELTS essays and in reports, because they show that you understand the evidence."
+      },
+      {
+        "heading": "Don't hedge too much",
+        "body": "One hedge per claim is enough. 'It might possibly seem that perhaps some people may tend to...' sounds unsure and is hard to follow.\n\nAlso, don't hedge facts you know. If the invoice was paid, say 'The invoice was paid', not 'It appears that the invoice was perhaps paid.' Hedge opinions, predictions and conclusions from incomplete data. State checked facts directly."
+      }
+    ],
+    "examples": [
+      { "text": "Customers tend to cancel when the setup takes more than a week." },
+      { "text": "It appears that the error was caused by an old browser version.", "note": "formal, and leaves room for a different cause" },
+      { "text": "I agree with this view to some extent, but it ignores the cost to small businesses." },
+      { "text": "It was a seemingly minor bug, but it stopped all payments for a day.", "note": "seemingly: it looked minor, but it wasn't" },
+      { "text": "In all likelihood, the client will sign once their lawyers approve it." },
+      { "text": "There is some evidence that flexible hours reduce staff turnover.", "note": "IELTS Task 2: supported, not overstated" }
+    ],
+    "language": [
+      { "phrase": "tend to", "meaning": "usually do or be something", "example": "Our clients in Germany tend to want very detailed estimates." },
+      { "phrase": "it appears that", "meaning": "from what we can see, it seems that (formal)", "example": "It appears that the payment was sent to the wrong account." },
+      { "phrase": "to some extent", "meaning": "partly, but not completely", "example": "I agree to some extent, but price isn't the only factor." },
+      { "phrase": "seemingly", "meaning": "it looks this way, but it may not be true", "example": "It was a seemingly simple request that took a whole week." },
+      { "phrase": "in all likelihood", "meaning": "very probably", "example": "In all likelihood, we'll need a second phase next year." },
+      { "phrase": "there is some evidence", "meaning": "some data supports this, but it isn't proven", "example": "There is some evidence that remote teams communicate more in writing." },
+      { "phrase": "arguably", "meaning": "you could make a good case that this is true", "example": "This is arguably our most important client." }
+    ],
+    "mistakes": [
+      { "wrong": "People tend spending too much on their phones.", "right": "People tend to spend too much on their phones.", "why": "Tend is followed by to + base verb." },
+      { "wrong": "All young people are addicted to social media.", "right": "Many young people appear to spend too much time on social media.", "why": "Sweeping claims are easy to attack. Hedge so the claim matches the evidence." },
+      { "wrong": "It seems that the problem is maybe possibly with the network.", "right": "It seems that the problem is with the network.", "why": "One hedge is enough. Stacking them makes you sound unsure." }
+    ],
+    "practice": [
+      {
+        "id": "l093-p1",
+        "kind": "mc",
+        "prompt": "Older customers ____ prefer phone calls to email.",
+        "options": ["tend to", "tend", "are tending", "tend for"],
+        "answer": "tend to",
+        "explanation": "Tend to + base verb describes what is usually true."
+      },
+      {
+        "id": "l093-p2",
+        "kind": "mc",
+        "prompt": "____ the delay was caused by a software update, but we're still checking.",
+        "options": ["It appears that", "It is appearing that", "Appears that", "It appears as"],
+        "answer": "It appears that",
+        "explanation": "It appears that + clause is the formal hedge; appear is not used in the continuous here."
+      },
+      {
+        "id": "l093-p3",
+        "kind": "mc",
+        "prompt": "I agree with this view ____, but it ignores the cost to small businesses.",
+        "options": ["to some extent", "to some extents", "in some extent", "at some extent"],
+        "answer": "to some extent",
+        "explanation": "The fixed phrase is to some extent, meaning partly."
+      },
+      {
+        "id": "l093-p4",
+        "kind": "gap",
+        "prompt": "It started as a ____ simple request, but it took the whole week. (adverb from 'seem')",
+        "answer": "seemingly",
+        "accept": [],
+        "explanation": "Seemingly = it looked simple, but it wasn't."
+      },
+      {
+        "id": "l093-p5",
+        "kind": "gap",
+        "prompt": "In all ____, the price will go up again next year. (very probably)",
+        "answer": "likelihood",
+        "accept": [],
+        "explanation": "In all likelihood means very probably."
+      },
+      {
+        "id": "l093-p6",
+        "kind": "gap",
+        "prompt": "There is some ____ that remote workers are more productive, but the data is mixed. (noun: facts that show something)",
+        "answer": "evidence",
+        "accept": [],
+        "explanation": "There is some evidence that = data supports it, but it isn't proven."
+      },
+      {
+        "id": "l093-p7",
+        "kind": "correct",
+        "prompt": "Young people tend spending more time online than older adults.",
+        "answer": "Young people tend to spend more time online than older adults.",
+        "accept": [],
+        "explanation": "Tend is followed by to + base verb, not -ing."
+      },
+      {
+        "id": "l093-p8",
+        "kind": "correct",
+        "prompt": "The problem seems being with the payment system.",
+        "answer": "The problem seems to be with the payment system.",
+        "accept": [],
+        "explanation": "Seem is followed by to + base verb: seems to be."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short paragraph giving your opinion on whether remote work is good for companies, as you would in IELTS Task 2. Use at least four different hedges, but never more than one in the same claim.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l093-e1",
+        "kind": "mc",
+        "prompt": "The results ____ to support our original idea, although the sample was small.",
+        "options": ["appear", "appears", "are appearing", "appearing"],
+        "answer": "appear",
+        "explanation": "Plural subject (results) + appear to + base verb."
+      },
+      {
+        "id": "l093-e2",
+        "kind": "gap",
+        "prompt": "Small companies ____ be more flexible than large ones. (use 'tend')",
+        "answer": "tend to",
+        "accept": [],
+        "explanation": "Tend to + base verb describes a general pattern without claiming it's always true."
+      },
+      {
+        "id": "l093-e3",
+        "kind": "correct",
+        "prompt": "In all likelihoods, the meeting will be moved to next week.",
+        "answer": "In all likelihood, the meeting will be moved to next week.",
+        "accept": [],
+        "explanation": "The fixed phrase is in all likelihood, with no -s."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: hedging in academic writing", "query": "hedging language academic writing ielts task 2" },
+      { "type": "youglish", "label": "Hear it: to some extent", "phrase": "to some extent" },
+      { "type": "dictionary", "label": "Look up: hedge", "word": "hedge" }
+    ],
+    "homework": "Read one news article today and find two hedges, such as appears, likely or tend to. Then look at your next work email and soften one claim that is stronger than your evidence."
+  },
+  {
+    "id": "lesson-094",
+    "number": 94,
+    "week": 19,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Reading: matching headings and paragraph information",
+    "objective": "By the end of this lesson you can match headings and find information in paragraphs quickly and accurately.",
+    "why": "Matching headings and paragraph information tasks appear in most IELTS Reading tests, and many strong candidates lose time on them. The same skill, finding the main idea fast, helps you read long client documents and reports.",
+    "warmup": "When you open a long report at work, how do you decide which parts to read carefully and which to skip?",
+    "teach": [
+      {
+        "heading": "Two tasks, two skills",
+        "body": "Matching headings: you get a list of headings (always more than the number of paragraphs) and choose the best one for each paragraph. It tests the main idea of the whole paragraph.\n\nMatching information: the question says 'Which paragraph contains...?' followed by things like 'an example of', 'a reason for' or 'a comparison between'. It tests whether you can find one specific detail. The answers are not in order, and you may use a paragraph more than once.\n\nSo for headings, read for the big picture. For matching information, scan for one small piece."
+      },
+      {
+        "heading": "Finding the main idea fast",
+        "body": "Most paragraphs have a topic sentence, usually the first or second sentence, that states the main point. The last sentence often sums up or links to the next paragraph.\n\nA fast method:\n- Read the first and last sentences.\n- Skim the middle for the general direction, not the details.\n- Say the main idea to yourself in five words or fewer.\n- Then find the heading that matches your summary.\n\nCorrect headings almost always paraphrase the paragraph. If the paragraph says 'costs have doubled', the heading may say 'a rising price'."
+      },
+      {
+        "heading": "Beating the distractors",
+        "body": "Distractor headings are wrong answers designed to look right. They usually:\n- repeat a word that appears in the paragraph, or\n- match one detail or example, not the whole paragraph.\n\nIf a heading fits only one sentence, it is probably a distractor. Ask yourself: 'Does this heading cover the whole paragraph?'\n\nUse elimination. Do the paragraphs you're sure about first, cross out headings once you use them, and cross out the heading used in the example. Each time you eliminate options, the hard paragraphs get easier."
+      },
+      {
+        "heading": "Matching information: scan for paraphrase",
+        "body": "For 'Which paragraph contains...' questions:\n- Underline the type of information: an example, a reason, a description, a reference to a number.\n- Predict paraphrases: 'a decline' could appear as fewer, fell, dropped or shrank.\n- Scan the text for those ideas, not the exact words.\n\nBecause the answers are not in order and you must search the whole text, many test takers do this task after the other questions on the passage, when they already know the text better."
+      }
+    ],
+    "examples": [
+      { "text": "Paragraph B is mainly about why small firms are willing to pay more for insurance.", "note": "a main idea in one short sentence" },
+      { "text": "The topic sentence is the first one: 'Many cities are now rethinking their flood defenses.'" },
+      { "text": "Heading iv repeats the word 'budget', but it only matches one example, so it's a distractor." },
+      { "text": "'A decline in sales' is paraphrased in paragraph D as 'fewer customers bought the product'.", "note": "matching information depends on paraphrase" },
+      { "text": "I'll eliminate options i and vi, because I've already used them." }
+    ],
+    "language": [
+      { "phrase": "main idea of the paragraph", "meaning": "what the whole paragraph is about, not one detail", "example": "Before you look at the headings, say the main idea of the paragraph in five words." },
+      { "phrase": "topic sentence", "meaning": "the sentence that states a paragraph's main point, often the first one", "example": "The topic sentence tells you the paragraph is about cost, not safety." },
+      { "phrase": "distractor headings", "meaning": "wrong headings designed to look correct", "example": "Distractor headings often repeat a word from the text." },
+      { "phrase": "which paragraph contains", "meaning": "the instruction for a matching information task", "example": "Which paragraph contains a reference to a government study?" },
+      { "phrase": "eliminate options", "meaning": "remove answers you know are wrong or already used", "example": "If you eliminate options early, the last paragraphs go much faster." },
+      { "phrase": "read the first and last sentences", "meaning": "a fast way to find a paragraph's main idea", "example": "Read the first and last sentences, then skim the middle." }
+    ],
+    "mistakes": [
+      { "wrong": "Heading iii has the word 'budget', and paragraph C mentions a budget, so the answer is C.", "right": "Paragraph C mentions a budget only once; its main idea is staff training, so heading ii fits better.", "why": "Matching one word is the classic distractor. Match the main idea of the whole paragraph." },
+      { "wrong": "I read every word of the paragraph before I look at the headings.", "right": "I read the first and last sentences, skim the middle, and then check the headings.", "why": "Reading every word wastes time. You need the main idea, not every detail." }
+    ],
+    "practice": [
+      {
+        "id": "l094-p1",
+        "kind": "mc",
+        "prompt": "In most IELTS paragraphs, the main idea is usually found in the ____.",
+        "options": ["first or second sentence", "middle sentences", "examples", "numbers"],
+        "answer": "first or second sentence",
+        "explanation": "The topic sentence usually comes at the start of the paragraph."
+      },
+      {
+        "id": "l094-p2",
+        "kind": "mc",
+        "prompt": "Paragraph: 'Many small firms now buy cyber insurance. Premiums have doubled in three years, yet owners say the cost is small compared with the losses from a single attack.' The best heading is ____.",
+        "options": ["Protection that firms find worth the price", "The rising number of cyber attacks", "How insurers calculate premiums"],
+        "answer": "Protection that firms find worth the price",
+        "explanation": "The whole paragraph is about firms paying for insurance because it's worth it. The other headings match single words or ideas not covered."
+      },
+      {
+        "id": "l094-p3",
+        "kind": "mc",
+        "prompt": "Paragraph: 'Flood barriers were first tested in the Netherlands in the 1950s, and engineers later adapted the design for coastal cities in Asia.' This paragraph contains ____.",
+        "options": ["an example of a design being used in a new place", "a criticism of an engineering method", "a comparison of costs in two countries"],
+        "answer": "an example of a design being used in a new place",
+        "explanation": "'Adapted the design for coastal cities in Asia' paraphrases 'used in a new place'. Nothing is criticized or costed."
+      },
+      {
+        "id": "l094-p4",
+        "kind": "mc",
+        "prompt": "A heading that repeats a word from just one example in the paragraph is often a ____.",
+        "options": ["distractor", "topic sentence", "main idea", "summary"],
+        "answer": "distractor",
+        "explanation": "Distractors match a word or a detail, not the whole paragraph."
+      },
+      {
+        "id": "l094-p5",
+        "kind": "gap",
+        "prompt": "The sentence that states the main point of a paragraph is called the ____ sentence.",
+        "answer": "topic",
+        "accept": [],
+        "explanation": "The topic sentence carries the main idea, usually at the start."
+      },
+      {
+        "id": "l094-p6",
+        "kind": "gap",
+        "prompt": "The question asks for 'an explanation of why a plan failed'. Paragraph C says: 'The scheme collapsed because funding ran out.' Here, 'collapsed' is a paraphrase of '____'.",
+        "answer": "failed",
+        "accept": [],
+        "explanation": "Correct answers use synonyms: collapsed = failed."
+      },
+      {
+        "id": "l094-p7",
+        "kind": "gap",
+        "prompt": "A good heading covers the whole paragraph, not just one ____. (a small piece of information)",
+        "answer": "detail",
+        "accept": ["example", "fact"],
+        "explanation": "If a heading fits only one detail, it's probably a distractor."
+      },
+      {
+        "id": "l094-p8",
+        "kind": "correct",
+        "prompt": "Which paragraph contain a description of an early warning system?",
+        "answer": "Which paragraph contains a description of an early warning system?",
+        "accept": [],
+        "explanation": "Paragraph is singular, so the verb is contains."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language with an article you read this week. For three of its paragraphs, write the main idea as a short heading, and for one of them, write a tempting distractor heading and explain why it is wrong.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l094-e1",
+        "kind": "mc",
+        "prompt": "Paragraph: 'Earthquakes cannot yet be predicted. Scientists can say which regions are at risk, but not when a quake will strike. Some early warning systems give a few seconds of notice, which is too little to evacuate a city.' The best heading is ____.",
+        "options": ["The limits of current prediction", "How early warning systems save cities", "The regions most at risk"],
+        "answer": "The limits of current prediction",
+        "explanation": "Every sentence shows what science cannot yet do. The other headings match one detail only."
+      },
+      {
+        "id": "l094-e2",
+        "kind": "gap",
+        "prompt": "To find the main idea fast, read the first and ____ sentences of the paragraph.",
+        "answer": "last",
+        "accept": ["final"],
+        "explanation": "The topic sentence is usually first, and the last sentence often sums up."
+      },
+      {
+        "id": "l094-e3",
+        "kind": "gap",
+        "prompt": "The question says 'a reason for a decline in sales'. Paragraph B says: 'Fewer people ____ the product after a rival cut its price.' (the verb that matches 'sales')",
+        "answer": "bought",
+        "accept": ["purchased"],
+        "explanation": "'Fewer people bought' paraphrases 'a decline in sales'. Scan for the idea, not the same words."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: official IELTS Reading sample questions", "id": "src-27" },
+      { "type": "source", "label": "Read: IDP free practice tests", "id": "src-29" },
+      { "type": "youtube", "label": "Watch: matching headings strategy", "query": "ielts reading matching headings strategy" }
+    ],
+    "homework": "Do one matching headings task from an official practice test. Time yourself, aiming for about 90 seconds per paragraph, and note which distractor fooled you, if any."
+  },
+  {
+    "id": "lesson-095",
+    "number": 95,
+    "week": 19,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Approximation and vague language",
+    "objective": "By the end of this lesson you can use vague language naturally when exact numbers or details are not needed.",
+    "why": "Native speakers rarely give exact numbers in casual talk, and too much precision can sound robotic. Knowing when to be vague, and when not to be, is a mark of C1-C2 speaking, including in IELTS Speaking.",
+    "warmup": "If a colleague asks how long your commute is, do you give an exact number? What would an American probably say?",
+    "teach": [
+      {
+        "heading": "Approximate numbers and times",
+        "body": "- about / around / roughly + number: 'about fifty people'.\n- number + or so: 'an hour or so', 'twenty or so clients'. Or so goes after the number or the noun.\n- give or take + amount: 'two weeks, give or take a few days'. It can also end the sentence: 'It's 300 miles, give or take.'\n- more or less = almost, basically: 'We're more or less done.' 'It costs more or less the same.'\n\nThese all mean 'not exactly'. Use one at a time. 'About twenty or so' is common in speech, but one is cleaner."
+      },
+      {
+        "heading": "-ish: casual and very American",
+        "body": "Add -ish to a number or time to mean 'around': 'Let's meet at sixish.' 'He's fortyish.'\n\nYou can also add it to adjectives to mean 'a bit' or 'kind of': 'It's reddish.' 'I'm hungry-ish.' Some people even use it alone as a reply:\n- 'Are you ready?' 'Ish.' (meaning: almost, not really)\n\nWrite it as one word (sixish) or with a hyphen (six-ish). It's for speech and friendly messages only, never for a formal email or an IELTS essay."
+      },
+      {
+        "heading": "Vague endings for lists",
+        "body": "When you give examples and don't want to list everything, end with a vague category:\n\n- and stuff like that / and things like that (casual): 'We sell cables, chargers and stuff like that.'\n- and so on (more neutral): 'invoices, receipts and so on'\n- or something like that: when you're not sure of the exact word, name or number: 'His name was Mark, or something like that.'\n\nUse these in moderation. One per answer in IELTS Speaking sounds natural; one per sentence sounds lazy."
+      },
+      {
+        "heading": "When not to be vague",
+        "body": "Vague language is for conversation. Be exact when the number matters to someone's decision or money:\n\n- estimates, quotes, invoices and contracts\n- deadlines a client is planning around\n- IELTS Writing, especially Task 1 data\n\nIf a client asks 'When will it be ready?', 'Friday or so' sounds careless. Say 'by Friday at noon' or, if you're unsure, 'by Friday at the latest, and I'll confirm on Wednesday.'"
+      }
+    ],
+    "examples": [
+      { "text": "The drive is forty minutes or so, depending on traffic." },
+      { "text": "The whole renovation came to about twenty thousand dollars, give or take." },
+      { "text": "Let's grab lunch at twelvish, after my call.", "note": "-ish: a casual time" },
+      { "text": "We're more or less finished; we just need to check the last section." },
+      { "text": "I mostly deal with estimates, change orders and stuff like that.", "note": "a casual vague ending" },
+      { "text": "She said it would take a month, or something like that." }
+    ],
+    "language": [
+      { "phrase": "or so", "meaning": "approximately (after a number or time)", "example": "The call should take twenty minutes or so." },
+      { "phrase": "give or take", "meaning": "plus or minus a little", "example": "It's a three-hour drive, give or take." },
+      { "phrase": "sixish", "meaning": "around six o'clock (casual)", "example": "I'll be home at sixish, so let's eat at seven." },
+      { "phrase": "and stuff like that", "meaning": "and similar things (casual)", "example": "We handle permits, inspections and stuff like that." },
+      { "phrase": "more or less", "meaning": "almost; basically", "example": "The design is more or less final; we just need to pick the colors." },
+      { "phrase": "something like that", "meaning": "roughly this, but I'm not sure of the exact detail", "example": "The meeting is on the 12th, or something like that. I'll check." }
+    ],
+    "mistakes": [
+      { "wrong": "It takes an hour and so to get there.", "right": "It takes an hour or so to get there.", "why": "The phrase is or so, not and so." },
+      { "wrong": "Your quote is $4,000 or so, give or take.", "right": "Your quote is $4,120, including tax.", "why": "In a quote, invoice or contract, give an exact figure, not a vague one." },
+      { "wrong": "We're less or more ready.", "right": "We're more or less ready.", "why": "The word order is fixed: more or less." }
+    ],
+    "practice": [
+      {
+        "id": "l095-p1",
+        "kind": "mc",
+        "prompt": "The drive takes forty minutes ____, depending on traffic.",
+        "options": ["or so", "or such", "and so", "so on"],
+        "answer": "or so",
+        "explanation": "Or so after a number means approximately."
+      },
+      {
+        "id": "l095-p2",
+        "kind": "mc",
+        "prompt": "We'll need ten people, ____ one or two.",
+        "options": ["give or take", "give and take", "take or give", "give or get"],
+        "answer": "give or take",
+        "explanation": "Give or take + amount = plus or minus that amount. Give and take means compromise."
+      },
+      {
+        "id": "l095-p3",
+        "kind": "mc",
+        "prompt": "Vague numbers are fine in a chat, but not in ____.",
+        "options": ["a signed price quote", "a coffee break chat", "a quick catch-up call"],
+        "answer": "a signed price quote",
+        "explanation": "When money or decisions depend on the number, be exact."
+      },
+      {
+        "id": "l095-p4",
+        "kind": "gap",
+        "prompt": "They were selling phone cases, chargers, cables and ____ like that. (informal word for 'things')",
+        "answer": "stuff",
+        "accept": ["things"],
+        "explanation": "And stuff like that is a casual way to end a list."
+      },
+      {
+        "id": "l095-p5",
+        "kind": "gap",
+        "prompt": "I'll be there at ____, so start without me if you need to. (seven + a suffix meaning 'around')",
+        "answer": "sevenish",
+        "accept": ["seven-ish"],
+        "explanation": "-ish after a time means around that time."
+      },
+      {
+        "id": "l095-p6",
+        "kind": "gap",
+        "prompt": "Her name was Anna or Hannah, ____ like that.",
+        "answer": "something",
+        "accept": ["or something"],
+        "explanation": "Or something like that shows you aren't sure of the exact name."
+      },
+      {
+        "id": "l095-p7",
+        "kind": "correct",
+        "prompt": "We're more and less ready for the launch.",
+        "answer": "We're more or less ready for the launch.",
+        "accept": ["We are more or less ready for the launch."],
+        "explanation": "The fixed phrase is more or less, meaning almost."
+      },
+      {
+        "id": "l095-p8",
+        "kind": "correct",
+        "prompt": "It'll take an hour and so to get there.",
+        "answer": "It'll take an hour or so to get there.",
+        "accept": ["It will take an hour or so to get there."],
+        "explanation": "The phrase is or so, not and so."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer this out loud, as in IELTS Speaking Part 1: 'Tell me about a typical working day.' Mention times, numbers and the kinds of tasks you do, using at least four vague expressions, and give one exact detail where it really matters.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l095-e1",
+        "kind": "mc",
+        "prompt": "The renovation will cost $20,000, ____ a couple of thousand.",
+        "options": ["give or take", "give and take", "more and less", "or so"],
+        "answer": "give or take",
+        "explanation": "Give or take + an amount = plus or minus that amount."
+      },
+      {
+        "id": "l095-e2",
+        "kind": "gap",
+        "prompt": "Let's start at ____, once everyone has had lunch. (two + a suffix meaning 'around')",
+        "answer": "twoish",
+        "accept": ["two-ish"],
+        "explanation": "-ish after a time means around that time; it's casual."
+      },
+      {
+        "id": "l095-e3",
+        "kind": "correct",
+        "prompt": "We need about twenty chairs, or something like this.",
+        "answer": "We need about twenty chairs, or something like that.",
+        "accept": [],
+        "explanation": "The fixed vague ending is or something like that."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: vague language in natural English", "query": "vague language english or so ish give or take" },
+      { "type": "youglish", "label": "Hear it: give or take", "phrase": "give or take" },
+      { "type": "source", "label": "Listen: real, unscripted American conversation", "id": "src-12" }
+    ],
+    "homework": "Listen to an unscripted podcast or conversation today and count how many times you hear or so, -ish, give or take or stuff like that. Use one of them yourself in a casual chat."
+  },
+  {
+    "id": "lesson-096",
+    "number": 96,
+    "week": 20,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Impersonal passive: it is said, he is believed",
+    "objective": "By the end of this lesson you can report opinions and expectations formally with impersonal passive structures.",
+    "why": "Impersonal passives let you report what people believe or expect without naming a source and without giving your own opinion. They are typical of news, reports and band 8-9 IELTS essays.",
+    "warmup": "How would a news reporter say 'People think the company is planning layoffs' without saying who thinks it?",
+    "teach": [
+      {
+        "heading": "Pattern 1: It is said that...",
+        "body": "Start with It + passive reporting verb + that + clause:\n\n- 'It is said that the new law will cut traffic.'\n- 'It is believed that the fire started in the kitchen.'\n- 'It is expected that prices will rise.'\n- 'It has been reported that two executives resigned.'\n\nCommon verbs: say, believe, think, expect, report, know, estimate, claim, consider, argue.\n\nThis pattern hides who said it. Compare 'People say...' or 'They say...' (casual) with 'It is said that...' (formal and neutral)."
+      },
+      {
+        "heading": "Pattern 2: He is believed to be...",
+        "body": "You can also make the person or thing the subject: subject + passive verb + to + infinitive.\n\n- 'It is believed that the company is in trouble.' becomes 'The company is believed to be in trouble.'\n- 'It is expected that the CEO will resign.' becomes 'The CEO is expected to resign.'\n- 'Coffee is known to improve focus for a short time.'\n\nThis version is shorter and very common in the news. Don't mix the two patterns: not 'It is said him to be...' and not 'He is said that he is...'. Use either It ... that, or Subject ... to."
+      },
+      {
+        "heading": "Past and continuous: to have done, to be doing",
+        "body": "In Pattern 2, the infinitive changes to show time:\n\n- Same time as now: to be / to + verb: 'He is said to be very rich.'\n- Earlier than the believing: to have + past participle: 'The fire is thought to have started in the kitchen.' 'The company is believed to have lost millions.'\n- In progress now: to be + -ing: 'They are believed to be working on a new model.'\n\nAsk yourself: did the action happen before people started saying or believing it? If yes, use to have + past participle."
+      },
+      {
+        "heading": "When to use it",
+        "body": "Use impersonal passives in reports, formal emails and IELTS Task 2, especially to present views you don't share: 'It is often argued that technology isolates people. However...'\n\nDon't overuse them. One or two in an essay is enough; more sounds heavy. In a normal client email, 'We expect the price to rise' is clearer than 'It is expected that the price will rise.' Choose the impersonal form when you want distance, neutrality or a reporting tone."
+      }
+    ],
+    "examples": [
+      { "text": "It is said that the new airport will create ten thousand jobs." },
+      { "text": "The founder is believed to be planning a second company.", "note": "to be + -ing: in progress now" },
+      { "text": "It is expected that interest rates will stay high until next year." },
+      { "text": "The bridge is thought to have been built in the 1920s.", "note": "to have been + past participle: past and passive" },
+      { "text": "It has been reported that several suppliers raised their prices." },
+      { "text": "Regular exercise is known to reduce stress." }
+    ],
+    "language": [
+      { "phrase": "it is said that", "meaning": "people say (formal, with no source named)", "example": "It is said that the best ideas come from customers." },
+      { "phrase": "is believed to be", "meaning": "many people believe that it is", "example": "The painting is believed to be worth over a million dollars." },
+      { "phrase": "it is expected that", "meaning": "people predict that", "example": "It is expected that demand will double by 2030." },
+      { "phrase": "is thought to have", "meaning": "people think that it did something in the past", "example": "The leak is thought to have started on the third floor." },
+      { "phrase": "it has been reported", "meaning": "news or official sources have said", "example": "It has been reported that the merger is off." },
+      { "phrase": "is known to", "meaning": "it is generally accepted that it does", "example": "Poor sleep is known to affect memory." }
+    ],
+    "mistakes": [
+      { "wrong": "He is said that he is the best engineer in the company.", "right": "He is said to be the best engineer in the company.", "why": "Use either It is said that he is..., or He is said to be..., not a mix of both." },
+      { "wrong": "The fire is thought to start in the kitchen last night.", "right": "The fire is thought to have started in the kitchen last night.", "why": "For an action earlier than the thinking, use to have + past participle." },
+      { "wrong": "It is believed the price rising next year.", "right": "It is believed that the price will rise next year.", "why": "After It is believed (that), you need a full clause with a subject and a verb." }
+    ],
+    "practice": [
+      {
+        "id": "l096-p1",
+        "kind": "mc",
+        "prompt": "It ____ that the merger will be announced next week.",
+        "options": ["is expected", "expects", "is expecting", "has expected"],
+        "answer": "is expected",
+        "explanation": "Impersonal passive: It + is + past participle + that."
+      },
+      {
+        "id": "l096-p2",
+        "kind": "mc",
+        "prompt": "The CEO is believed ____ the company next year.",
+        "options": ["to leave", "leaving", "that he leaves", "to have leave"],
+        "answer": "to leave",
+        "explanation": "Subject + is believed + to + infinitive."
+      },
+      {
+        "id": "l096-p3",
+        "kind": "mc",
+        "prompt": "The building is thought ____ in the 1890s.",
+        "options": ["to have been built", "to be built", "to have built", "that was built"],
+        "answer": "to have been built",
+        "explanation": "A past action that is also passive: to have been + past participle."
+      },
+      {
+        "id": "l096-p4",
+        "kind": "gap",
+        "prompt": "____ that more than half of the staff now work from home. (It / report, present perfect passive)",
+        "answer": "It has been reported",
+        "accept": ["It's been reported"],
+        "explanation": "Present perfect impersonal passive: It has been + past participle + that."
+      },
+      {
+        "id": "l096-p5",
+        "kind": "gap",
+        "prompt": "Coffee is known ____ concentration for a short time. (improve)",
+        "answer": "to improve",
+        "accept": [],
+        "explanation": "Subject + is known + to + infinitive."
+      },
+      {
+        "id": "l096-p6",
+        "kind": "gap",
+        "prompt": "The thieves are thought ____ the building through a back window. (enter, past)",
+        "answer": "to have entered",
+        "accept": [],
+        "explanation": "The entering happened before the thinking: to have + past participle."
+      },
+      {
+        "id": "l096-p7",
+        "kind": "correct",
+        "prompt": "The new law is said reducing traffic in the city.",
+        "answer": "The new law is said to reduce traffic in the city.",
+        "accept": [],
+        "explanation": "After is said, use to + infinitive, not -ing."
+      },
+      {
+        "id": "l096-p8",
+        "kind": "correct",
+        "prompt": "The company is believed to have lose millions last year.",
+        "answer": "The company is believed to have lost millions last year.",
+        "accept": [],
+        "explanation": "To have is followed by the past participle: lost."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write the opening of an IELTS Task 2 essay or a short industry report about a change in your field, such as AI tools, remote work or rising costs. Report what is said, believed and expected, using both patterns and one past form.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l096-e1",
+        "kind": "mc",
+        "prompt": "It ____ that the project will cost twice the original estimate.",
+        "options": ["is believed", "believes", "is believing", "has believe"],
+        "answer": "is believed",
+        "explanation": "Impersonal passive: It is believed that + clause."
+      },
+      {
+        "id": "l096-e2",
+        "kind": "gap",
+        "prompt": "The suspect is believed ____ the country last week. (leave)",
+        "answer": "to have left",
+        "accept": [],
+        "explanation": "Last week is earlier than the believing, so use to have + past participle."
+      },
+      {
+        "id": "l096-e3",
+        "kind": "correct",
+        "prompt": "The new model is expected selling well in Asia.",
+        "answer": "The new model is expected to sell well in Asia.",
+        "accept": [],
+        "explanation": "Subject + is expected + to + infinitive."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: impersonal passive structures", "query": "impersonal passive it is said that he is believed to english grammar" },
+      { "type": "youglish", "label": "Hear it: is believed to be", "phrase": "is believed to be" },
+      { "type": "source", "label": "Read: spot impersonal passives in The Economist", "id": "src-26" }
+    ],
+    "homework": "Read one news article today and find two impersonal passives. Rewrite one of them in the other pattern: It is believed that... or X is believed to..."
+  },
+  {
+    "id": "lesson-097",
+    "number": 97,
+    "week": 20,
+    "stage": 2,
+    "focus": "function",
+    "title": "Giving and receiving feedback",
+    "objective": "By the end of this lesson you can give useful, specific feedback and respond to criticism professionally.",
+    "why": "At C1 you give feedback people can act on, and you take criticism without sounding defensive. Both build trust with clients and colleagues, and feedback is a common topic in interviews and IELTS Speaking Part 3.",
+    "warmup": "Think of the last time someone criticized your work. What did they say, and what did you say back?",
+    "teach": [
+      {
+        "heading": "Start with what worked, and be specific",
+        "body": "'Good job' is kind, but it teaches nothing. Specific praise tells people what to repeat:\n\n- 'What worked really well was the way you summarized the client's concerns at the start.'\n- 'I really liked how you handled the price question.'\n\nNotice the structure: What worked really well was + a noun phrase, or + the way / how + a clause. Starting with real strengths also makes your suggestion easier to hear."
+      },
+      {
+        "heading": "Make suggestions specific and soft",
+        "body": "Talk about the work, not the person. Instead of 'Your report is confusing', say:\n\n- 'One thing I'd change is the order of the sections.'\n- 'Next time, it might be worth adding a short summary at the top.'\n\nI'd (I would) softens it: it sounds like advice, not an order.\n\nBetter still, ask a question so the other person finds the answer:\n- 'Have you considered putting the pricing first?' (Have you considered + -ing or a noun)\n- 'What if we cut the intro to one slide?'\n- 'How would you feel about sending it a day earlier?'"
+      },
+      {
+        "heading": "Receiving feedback without getting defensive",
+        "body": "When someone criticizes your work, your first words matter. B2 speakers often say 'Yes, but...' and explain why it wasn't their fault. That sounds defensive, even when the explanation is true.\n\nTry this order:\n- Thank them: 'I appreciate the feedback.'\n- Accept what's true: 'That's fair.'\n- Ask for detail if you need it: 'Could you give me an example?'\n- Commit to a change: 'Going forward, I'll send the agenda the day before.'\n\nGoing forward means 'from now on'. It's very common in American workplaces."
+      }
+    ],
+    "examples": [
+      { "text": "What worked really well was how calmly you handled the client's complaint." },
+      { "text": "One thing I'd change is the length of the intro. It takes three slides to get to the point." },
+      { "text": "Have you considered adding a short demo at the end?", "note": "a question, not an order" },
+      { "text": "I appreciate the feedback. I hadn't noticed I was speaking that fast." },
+      { "text": "That's fair. I should have checked the numbers before I sent it.", "note": "accepting criticism without excuses" },
+      { "text": "Going forward, I'll copy you on every email to the client." }
+    ],
+    "language": [
+      { "phrase": "what worked really well was", "meaning": "the specific thing that was successful", "example": "What worked really well was your opening question." },
+      { "phrase": "one thing I'd change", "meaning": "a soft way to introduce one suggestion", "example": "One thing I'd change is the subject line. It's a bit vague." },
+      { "phrase": "have you considered", "meaning": "a polite way to suggest something, as a question", "example": "Have you considered offering a monthly payment option?" },
+      { "phrase": "I appreciate the feedback", "meaning": "thank you for your comments (professional)", "example": "I appreciate the feedback. I'll revise the draft tonight." },
+      { "phrase": "that's fair", "meaning": "I accept that your criticism is reasonable", "example": "That's fair. The estimate should have included delivery." },
+      { "phrase": "going forward", "meaning": "from now on; in the future", "example": "Going forward, we'll send weekly updates on Fridays." },
+      { "phrase": "could you give me an example", "meaning": "please show me a specific case", "example": "Could you give me an example of where the tone felt too formal?" }
+    ],
+    "mistakes": [
+      { "wrong": "You must change the slides; they are bad.", "right": "One thing I'd change is the slide design. Have you considered using fewer words?", "why": "Orders and judging words sound harsh. Be specific, and use I'd or a question." },
+      { "wrong": "Have you considered to add a summary?", "right": "Have you considered adding a summary?", "why": "Consider is followed by -ing, not to + verb." },
+      { "wrong": "Yes, but it wasn't my fault. The client changed the brief.", "right": "That's fair. Going forward, I'll confirm the brief in writing.", "why": "Accept first, then focus on what you'll do next." }
+    ],
+    "practice": [
+      {
+        "id": "l097-p1",
+        "kind": "mc",
+        "prompt": "Have you considered ____ the summary at the top of the email?",
+        "options": ["putting", "to put", "put", "you put"],
+        "answer": "putting",
+        "explanation": "Have you considered + -ing."
+      },
+      {
+        "id": "l097-p2",
+        "kind": "mc",
+        "prompt": "Your manager says your agenda arrived too late. The best reply is: '____ Going forward, I'll send it a day early.'",
+        "options": ["That's fair.", "Yes, but it wasn't my fault.", "Whatever you say.", "That's not true."],
+        "answer": "That's fair.",
+        "explanation": "That's fair accepts the point without getting defensive."
+      },
+      {
+        "id": "l097-p3",
+        "kind": "mc",
+        "prompt": "What worked really well ____ the way you handled the price question.",
+        "options": ["was", "were", "it was", "has"],
+        "answer": "was",
+        "explanation": "What worked really well is a singular subject: What worked really well was..."
+      },
+      {
+        "id": "l097-p4",
+        "kind": "gap",
+        "prompt": "One thing I'd ____ is the length of the introduction; it's a little long. (alter)",
+        "answer": "change",
+        "accept": ["adjust"],
+        "explanation": "One thing I'd change introduces one specific, soft suggestion."
+      },
+      {
+        "id": "l097-p5",
+        "kind": "gap",
+        "prompt": "I appreciate the ____. I hadn't noticed how fast I was speaking.",
+        "answer": "feedback",
+        "accept": ["comments", "input"],
+        "explanation": "I appreciate the feedback is the professional way to thank someone for criticism."
+      },
+      {
+        "id": "l097-p6",
+        "kind": "gap",
+        "prompt": "____ forward, I'll share the slides a day before the meeting.",
+        "answer": "Going",
+        "accept": [],
+        "explanation": "Going forward = from now on."
+      },
+      {
+        "id": "l097-p7",
+        "kind": "correct",
+        "prompt": "What it worked really well was your opening question.",
+        "answer": "What worked really well was your opening question.",
+        "accept": [],
+        "explanation": "What is already the subject of worked, so don't add it."
+      },
+      {
+        "id": "l097-p8",
+        "kind": "correct",
+        "prompt": "I appreciate for the feedback; I'll work on my timing.",
+        "answer": "I appreciate the feedback; I'll work on my timing.",
+        "accept": ["Thanks for the feedback; I'll work on my timing.", "Thank you for the feedback; I'll work on my timing."],
+        "explanation": "Appreciate takes a direct object: appreciate the feedback, not appreciate for."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write feedback for a colleague or supplier on a recent piece of work, such as a report, a call or an estimate. Start with what worked, give one specific suggestion as a question, then write how you would reply if they gave you feedback in return.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l097-e1",
+        "kind": "mc",
+        "prompt": "Instead of 'Change the font', a softer suggestion is: '____ using a larger font?'",
+        "options": ["Have you considered", "You must consider", "Did you consider to", "Why don't consider"],
+        "answer": "Have you considered",
+        "explanation": "Have you considered + -ing turns an order into a respectful question."
+      },
+      {
+        "id": "l097-e2",
+        "kind": "gap",
+        "prompt": "What ____ really well was how clearly you explained the timeline. (work, past)",
+        "answer": "worked",
+        "accept": [],
+        "explanation": "What worked really well was... starts specific, positive feedback."
+      },
+      {
+        "id": "l097-e3",
+        "kind": "correct",
+        "prompt": "Have you considered to call the client instead of emailing?",
+        "answer": "Have you considered calling the client instead of emailing?",
+        "accept": [],
+        "explanation": "Consider is followed by -ing: considered calling."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: giving constructive feedback at work", "query": "how to give constructive feedback at work business english" },
+      { "type": "youglish", "label": "Hear it: that's fair", "phrase": "that's fair" },
+      { "type": "source", "label": "Listen: HBR IdeaCast on management and feedback", "id": "src-07" }
+    ],
+    "homework": "Give one piece of specific feedback to someone today, starting with 'What worked really well was...'. If you receive feedback, reply first with 'I appreciate the feedback' or 'That's fair'."
+  },
+  {
+    "id": "lesson-098",
+    "number": 98,
+    "week": 20,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Feedback vocabulary",
+    "objective": "By the end of this lesson you can describe strengths and weaknesses in performance with natural collocations.",
+    "why": "Performance reviews, client satisfaction calls and IELTS questions about work all need precise words for strengths and weaknesses. The right collocation lets you be honest without sounding harsh.",
+    "warmup": "How would you tell a colleague that their work is good but not good enough yet, without upsetting them?",
+    "teach": [
+      {
+        "heading": "Talking about strengths",
+        "body": "- exceed expectations = do better than people expected: 'Your first quarter exceeded expectations.'\n- a strong point / one of your strong points = something you're very good at: 'Attention to detail is one of her strong points.' (Also: a strength, a strong suit.)\n- go above and beyond = do more than your job requires: 'He went above and beyond to fix it over the weekend.'\n- a real asset = a very valuable person: 'She's a real asset to the team.'\n\nBe specific: 'You exceeded expectations on the Miller project' is stronger than 'You're great.'"
+      },
+      {
+        "heading": "Weaknesses, said diplomatically",
+        "body": "In American workplaces, people rarely say 'This is bad.' They use softer, professional words:\n\n- room for improvement = it's OK, but it could be better: 'There's still some room for improvement in the reporting.'\n- fall short (of) = not reach a standard: 'The results fell short of our target.' 'It fell short in a few areas.'\n- an area to work on = a skill to develop: 'Time management is an area to work on.'\n- constructive criticism = criticism meant to help: 'Thanks for the constructive criticism.'\n\nThese words are polite, but the message is still clear."
+      },
+      {
+        "heading": "Progress and expectations",
+        "body": "Progress language:\n- on the right track = going in a good direction: 'You're on the right track with the new format.'\n- come a long way = improved a lot: 'Your presentations have come a long way.'\n- make steady progress = keep improving.\n\nExpectations collocations (watch the prepositions):\n- meet expectations / exceed expectations (no preposition)\n- fall short of expectations\n- live up to expectations = be as good as expected: 'The hotel didn't live up to the reviews.'\n- beyond expectations: 'The launch went beyond expectations.'"
+      }
+    ],
+    "examples": [
+      { "text": "Your client presentation really exceeded expectations." },
+      { "text": "Clear writing is definitely one of your strong points." },
+      { "text": "There's still some room for improvement in how we handle complaints.", "note": "polite, but the message is clear" },
+      { "text": "Unfortunately, the new software fell short of what the vendor promised.", "note": "fall short of + a standard" },
+      { "text": "You're on the right track. Just tighten the conclusion." },
+      { "text": "Your English has come a long way since last year." }
+    ],
+    "language": [
+      { "phrase": "constructive criticism", "meaning": "criticism given to help someone improve", "example": "I'm always open to constructive criticism on my estimates." },
+      { "phrase": "room for improvement", "meaning": "it's acceptable, but it could be better", "example": "The new process works, but there's room for improvement." },
+      { "phrase": "exceed expectations", "meaning": "be better than people expected", "example": "The new hire has exceeded expectations in her first month." },
+      { "phrase": "a strong point", "meaning": "something a person or product is very good at", "example": "Speed is a strong point of this software, but reporting isn't." },
+      { "phrase": "fall short", "meaning": "fail to reach a standard or target", "example": "Sales fell short of our target by about 8 percent." },
+      { "phrase": "on the right track", "meaning": "doing things in a way that will lead to success", "example": "The draft is on the right track; just add more data." },
+      { "phrase": "live up to", "meaning": "be as good as people expected", "example": "The new office really lived up to the hype." },
+      { "phrase": "come a long way", "meaning": "improve or progress a lot", "example": "The product has come a long way since the first version." }
+    ],
+    "mistakes": [
+      { "wrong": "The results fell short from our target.", "right": "The results fell short of our target.", "why": "The collocation is fall short of." },
+      { "wrong": "Your report has many room for improvement.", "right": "There's some room for improvement in your report.", "why": "Room is uncountable here: some room, a lot of room, not many room." },
+      { "wrong": "She has made a long way since she joined.", "right": "She has come a long way since she joined.", "why": "The idiom uses come: come a long way." }
+    ],
+    "practice": [
+      {
+        "id": "l098-p1",
+        "kind": "mc",
+        "prompt": "Sales this quarter ____ our expectations: we hit 130 percent of the target.",
+        "options": ["exceeded", "overcame", "passed over", "outdid on"],
+        "answer": "exceeded",
+        "explanation": "The collocation is exceed expectations."
+      },
+      {
+        "id": "l098-p2",
+        "kind": "mc",
+        "prompt": "There's still some ____ for improvement in your written reports.",
+        "options": ["room", "place", "way"],
+        "answer": "room",
+        "explanation": "The fixed phrase is room for improvement."
+      },
+      {
+        "id": "l098-p3",
+        "kind": "mc",
+        "prompt": "The results fell ____ of our target by about 10 percent.",
+        "options": ["short", "low", "down", "behind"],
+        "answer": "short",
+        "explanation": "Fall short of = not reach a target or standard."
+      },
+      {
+        "id": "l098-p4",
+        "kind": "gap",
+        "prompt": "Thanks for the ____ criticism. It helped me rewrite the proposal. (helpful, meant to improve something)",
+        "answer": "constructive",
+        "accept": [],
+        "explanation": "Constructive criticism is criticism that helps you improve."
+      },
+      {
+        "id": "l098-p5",
+        "kind": "gap",
+        "prompt": "You're on the right ____. Keep doing what you're doing.",
+        "answer": "track",
+        "accept": [],
+        "explanation": "On the right track = going in a direction that will lead to success."
+      },
+      {
+        "id": "l098-p6",
+        "kind": "gap",
+        "prompt": "Attention to detail is definitely one of your strong ____.",
+        "answer": "points",
+        "accept": ["suits"],
+        "explanation": "One of your strong points = one of the things you're best at."
+      },
+      {
+        "id": "l098-p7",
+        "kind": "correct",
+        "prompt": "The new hire has really lived up our expectations.",
+        "answer": "The new hire has really lived up to our expectations.",
+        "accept": [],
+        "explanation": "The phrasal verb is live up to: lived up to our expectations."
+      },
+      {
+        "id": "l098-p8",
+        "kind": "correct",
+        "prompt": "Thanks for the constructing criticism; I've already updated the plan.",
+        "answer": "Thanks for the constructive criticism; I've already updated the plan.",
+        "accept": ["Thank you for the constructive criticism; I've already updated the plan."],
+        "explanation": "The adjective is constructive: constructive criticism."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short self-review of your work or your English over the last three months, as in a performance review: your strong points, where there's room for improvement, where you fell short, and how you'll stay on the right track.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l098-e1",
+        "kind": "mc",
+        "prompt": "The final product didn't quite meet the brief; it ____ in a few key areas.",
+        "options": ["fell short", "fell down short", "fell shortly", "short fell"],
+        "answer": "fell short",
+        "explanation": "Fall short = not reach the required standard."
+      },
+      {
+        "id": "l098-e2",
+        "kind": "gap",
+        "prompt": "Your presentation was good, but there's still ____ for improvement in the Q&A part.",
+        "answer": "room",
+        "accept": ["some room"],
+        "explanation": "Room for improvement = it's fine, but it could be better."
+      },
+      {
+        "id": "l098-e3",
+        "kind": "correct",
+        "prompt": "The team exceeded over expectations this quarter.",
+        "answer": "The team exceeded expectations this quarter.",
+        "accept": ["The team exceeded our expectations this quarter.", "The team exceeded all expectations this quarter."],
+        "explanation": "Exceed already means go over, so don't add over."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: constructive", "word": "constructive" },
+      { "type": "youglish", "label": "Hear it: room for improvement", "phrase": "room for improvement" },
+      { "type": "youtube", "label": "Watch: performance review vocabulary", "query": "performance review vocabulary business english" }
+    ],
+    "homework": "Think of one supplier, tool or service you used recently. Describe it to someone, or write it down, in three sentences using exceeded expectations, fell short or room for improvement."
+  },
+  {
+    "id": "lesson-099",
+    "number": 99,
+    "week": 20,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Speaking Part 2: range and detail",
+    "objective": "By the end of this lesson you can make your Part 2 story vivid and show a wider range of tenses and vocabulary.",
+    "why": "In Part 2 you speak alone for up to two minutes, so it's where the examiner hears your full range. Vivid detail, a natural mix of tenses and a thoughtful ending can move a story from band 6-7 to band 8.",
+    "warmup": "Think of an experience you'll never forget. What did you see, hear and feel at that moment?",
+    "teach": [
+      {
+        "heading": "Add detail: senses, feelings, reasons",
+        "body": "A band 6 story lists events: 'I went to New York. It was big. I liked it.' A band 8 story adds detail to each point. After each event, add one of these:\n\n- a sense, what you saw, heard or felt: 'The streets were packed, and there were car horns everywhere.'\n- a feeling: 'I was nervous and excited at the same time.'\n- a reason: 'because I'd never been that far from home.'\n\nUse precise adjectives instead of good, nice and bad: breathtaking, chaotic, overwhelming, rewarding."
+      },
+      {
+        "heading": "Mix tenses naturally",
+        "body": "A story told only in the past simple sounds flat. Good storytellers mix:\n\n- past simple for the main events: 'I got the call at 6 a.m.'\n- past continuous for background: 'It was raining, and I was waiting for a taxi.'\n- past perfect for something earlier: 'It was the first time I'd spoken to such a big audience.'\n- would for past habits: 'Every summer we would drive to the coast.'\n- present perfect for the link to now: 'I've been back three times since.'\n\nNote the fixed pattern: It was the first time + past perfect. It's the first time + present perfect: 'It's the first time I've been here.'"
+      },
+      {
+        "heading": "Reflect, and use the last 30 seconds",
+        "body": "The last line on the cue card is usually 'and explain why...' or 'how you felt'. Save it for the end and use it to reflect. This is where you can show complex grammar:\n\n- 'What struck me most was how kind strangers were.'\n- 'I'll never forget the moment they called my name.'\n- 'In hindsight, I should have prepared more.'\n- 'It taught me that preparation matters more than talent.'\n- 'If I had the chance again, I'd stay longer.' (second conditional)\n\nDon't stop at one minute twenty. If you run out of story, reflect: what you learned, what you'd do differently, how it changed you."
+      }
+    ],
+    "examples": [
+      { "text": "What struck me most was how quiet the city was at five in the morning." },
+      { "text": "I'll never forget the look on my manager's face when we won the contract." },
+      { "text": "It was the first time I'd ever presented to a board, so my hands were shaking.", "note": "It was the first time + past perfect" },
+      { "text": "While I was waiting for the results, I kept checking my phone every two minutes.", "note": "past continuous for background" },
+      { "text": "In hindsight, I'm glad it was difficult, because it taught me that feedback is a gift." },
+      { "text": "If I had the chance again, I'd ask for feedback much earlier.", "note": "second conditional to reflect" }
+    ],
+    "language": [
+      { "phrase": "what struck me most", "meaning": "the thing that impressed or surprised me most", "example": "What struck me most was how organized the whole team was." },
+      { "phrase": "I'll never forget", "meaning": "this memory will always stay with me", "example": "I'll never forget my first client meeting in English." },
+      { "phrase": "it was the first time I'd", "meaning": "this experience was new for me at that time (past perfect)", "example": "It was the first time I'd negotiated a contract on my own." },
+      { "phrase": "in hindsight", "meaning": "looking back now, with what I know today", "example": "In hindsight, we should have hired a second designer." },
+      { "phrase": "it taught me that", "meaning": "the lesson I learned was", "example": "It taught me that small details matter to clients." },
+      { "phrase": "if I had the chance again", "meaning": "if I could repeat this experience", "example": "If I had the chance again, I'd take more time to enjoy it." }
+    ],
+    "mistakes": [
+      { "wrong": "It was the first time I have flown alone.", "right": "It was the first time I'd flown alone.", "why": "It was the first time is followed by the past perfect." },
+      { "wrong": "If I had the chance again, I will do it differently.", "right": "If I had the chance again, I'd do it differently.", "why": "Second conditional: if + past simple, then would + base verb." },
+      { "wrong": "It was very good and I was very happy.", "right": "The view was breathtaking, and I felt completely relaxed for the first time in months.", "why": "General words like good and happy keep you at band 6. Add precise, vivid detail." }
+    ],
+    "practice": [
+      {
+        "id": "l099-p1",
+        "kind": "mc",
+        "prompt": "It was the first time I ____ on a plane, so I was pretty nervous.",
+        "options": ["had ever been", "have ever been", "was ever", "ever was"],
+        "answer": "had ever been",
+        "explanation": "It was the first time + past perfect."
+      },
+      {
+        "id": "l099-p2",
+        "kind": "mc",
+        "prompt": "What struck me most ____ how quiet the city was at night.",
+        "options": ["was", "were", "it was", "is that"],
+        "answer": "was",
+        "explanation": "What struck me most is a singular subject: What struck me most was..."
+      },
+      {
+        "id": "l099-p3",
+        "kind": "mc",
+        "prompt": "If I had the chance again, I ____ spend more time talking to the local people.",
+        "options": ["would", "will", "had", "would have"],
+        "answer": "would",
+        "explanation": "Second conditional: if + past simple, would + base verb."
+      },
+      {
+        "id": "l099-p4",
+        "kind": "gap",
+        "prompt": "I'll never ____ the look on her face when she opened the letter.",
+        "answer": "forget",
+        "accept": [],
+        "explanation": "I'll never forget introduces a strong, vivid memory."
+      },
+      {
+        "id": "l099-p5",
+        "kind": "gap",
+        "prompt": "In ____, I should have asked more questions before I accepted the job. (looking back)",
+        "answer": "hindsight",
+        "accept": [],
+        "explanation": "In hindsight = looking back with what I know now."
+      },
+      {
+        "id": "l099-p6",
+        "kind": "gap",
+        "prompt": "While I ____ for the bus, it suddenly started to pour. (wait, background action)",
+        "answer": "was waiting",
+        "accept": [],
+        "explanation": "Past continuous sets the background for a sudden past event."
+      },
+      {
+        "id": "l099-p7",
+        "kind": "correct",
+        "prompt": "It was the first time I have seen snow, so I couldn't stop taking photos.",
+        "answer": "It was the first time I had seen snow, so I couldn't stop taking photos.",
+        "accept": ["It was the first time I'd seen snow, so I couldn't stop taking photos.", "It was the first time I had ever seen snow, so I couldn't stop taking photos.", "It was the first time I'd ever seen snow, so I couldn't stop taking photos."],
+        "explanation": "It was the first time is followed by the past perfect: I had seen."
+      },
+      {
+        "id": "l099-p8",
+        "kind": "correct",
+        "prompt": "What struck me most were the friendliness of the people.",
+        "answer": "What struck me most was the friendliness of the people.",
+        "accept": [],
+        "explanation": "What struck me most takes a singular verb: was."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer this cue card out loud for two minutes, and record it: 'Describe a time you received useful feedback. You should say who gave it, what they said and how you reacted, and explain how it changed you.' Use at least three different tenses and finish with reflection.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l099-e1",
+        "kind": "mc",
+        "prompt": "It was the first time I ____ such a big audience, and my hands were shaking.",
+        "options": ["had spoken to", "have spoken to", "speak to", "was speaking to"],
+        "answer": "had spoken to",
+        "explanation": "It was the first time + past perfect."
+      },
+      {
+        "id": "l099-e2",
+        "kind": "gap",
+        "prompt": "In ____, taking that job was the best decision I've ever made. (looking back)",
+        "answer": "hindsight",
+        "accept": [],
+        "explanation": "In hindsight introduces reflection, which is ideal for the end of Part 2."
+      },
+      {
+        "id": "l099-e3",
+        "kind": "correct",
+        "prompt": "If I had the chance again, I will choose a different university.",
+        "answer": "If I had the chance again, I would choose a different university.",
+        "accept": ["If I had the chance again, I'd choose a different university."],
+        "explanation": "Second conditional: if + past simple, would + base verb."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: official Speaking Part 2 sample tasks", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: a band 9 Part 2 answer", "query": "ielts speaking part 2 band 9 sample answer" },
+      { "type": "youglish", "label": "Hear it: in hindsight", "phrase": "in hindsight" }
+    ],
+    "homework": "Listen back to your Part 2 recording. Count the tenses you used and write down one place where you could add a sense, a feeling or a reason. Then record it once more."
+  },
+  {
+    "id": "lesson-100",
+    "number": 100,
+    "week": 20,
+    "stage": 2,
+    "focus": "speech",
+    "title": "The American T",
+    "objective": "By the end of this lesson you can pronounce T the American way: the flap, the glottal stop and the dropped T.",
+    "why": "The American T is one of the biggest differences between textbook English and how Americans really speak. Learning it helps you understand fast speech on client calls and sound more natural yourself.",
+    "warmup": "Say 'water', 'button' and 'twenty' out loud. Do you pronounce the T the same way in all three?",
+    "teach": [
+      {
+        "heading": "The flap T: water, better",
+        "body": "When T comes between two vowel sounds and the syllable after it is weak, Americans turn it into a flap: a very quick, soft sound like a D. The tongue just taps the ridge behind your top teeth.\n\n- water sounds like 'wadder'\n- better sounds like 'bedder'\n- city, party, matter, meeting, a little bit\n\nIt happens across words too: 'get it' (ge-dit), 'a lot of' (a-lodda), 'what about' (wha-dabout).\n\nThe T stays strong when it starts a stressed syllable: hoTEL, aTTACK, reTURN."
+      },
+      {
+        "heading": "The stop T: button, important",
+        "body": "Before an N sound, as in button, certain, written and important, Americans usually stop the air in the throat instead of releasing a T. This is called a glottal stop. Then the N comes out through the nose.\n\n- button: 'buh' + a short stop + 'n'\n- important: 'impor' + a short stop + 'nt'\n\nDon't add a vowel between the T and the N ('but-ton'). The stop T also happens at the end of a word before a consonant: 'that guy', 'get back', 'not bad'. You hear a small break, not a clear T."
+      },
+      {
+        "heading": "The dropped T: twenty, internet",
+        "body": "After N, in casual speech, many Americans drop the T completely, especially before a weak syllable:\n\n- twenty sounds like 'twenny'\n- internet sounds like 'innernet'\n- interview sounds like 'innerview'\n- wanted sounds like 'wanned'\n\nIn careful or formal speech, people may keep the T. You don't have to drop it yourself, but you need to recognize it, or 'twenny' will sound like a word you don't know."
+      },
+      {
+        "heading": "Hearing it in fast speech",
+        "body": "Because the flap T sounds like D, some pairs sound almost the same in American speech: writer and rider, latter and ladder, metal and medal. Context tells you which word it is.\n\nWhen a word on a call seems unfamiliar, try replacing the D sound with a T in your head: 'a lodda work' is 'a lot of work'; 'whaddaya think' is 'what do you think'.\n\nPractice by shadowing: play a short clip, pause, and copy the rhythm, not just the words."
+      }
+    ],
+    "examples": [
+      { "text": "Could I get a glass of water, please?", "note": "flap T: wadder" },
+      { "text": "That's much better, thanks.", "note": "flap T: bedder" },
+      { "text": "We've had a lot of calls this week.", "note": "a lodda" },
+      { "text": "Just click the blue button at the bottom.", "note": "stop T before N" },
+      { "text": "We need twenty more units by Friday.", "note": "dropped T: twenny" },
+      { "text": "I see what you mean. I get it now.", "note": "flap across words: ge-dit" }
+    ],
+    "language": [
+      { "phrase": "water", "meaning": "flap T: sounds like 'wadder'", "example": "Can I get some water before we start?" },
+      { "phrase": "better", "meaning": "flap T: sounds like 'bedder'", "example": "The new version works much better." },
+      { "phrase": "a lot of", "meaning": "flap T across words: sounds like 'a lodda'", "example": "There's a lot of interest in the new model." },
+      { "phrase": "button", "meaning": "stop T before N: 'buh' + stop + 'n'", "example": "Press the green button to join the call." },
+      { "phrase": "twenty", "meaning": "dropped T after N: sounds like 'twenny'", "example": "The delivery is twenty minutes away." },
+      { "phrase": "get it", "meaning": "flap T across words: sounds like 'ge-dit'", "example": "Okay, I get it. Let's move the date." },
+      { "phrase": "important", "meaning": "stop T before N: 'impor' + stop + 'nt'", "example": "It's important that we sign by Friday." }
+    ],
+    "mistakes": [
+      { "wrong": "wa-TER, with a strong, released T", "right": "WA-der, with a quick flap", "why": "Between vowels before a weak syllable, Americans flap the T." },
+      { "wrong": "but-TON, with a full T and an extra vowel", "right": "buh-n, with a short stop in the throat before the N", "why": "Before N, Americans stop the air instead of releasing the T." },
+      { "wrong": "Hearing 'twenny' on a call and thinking it's an unknown word", "right": "twenny = twenty", "why": "After N, the T is often dropped in casual American speech." }
+    ],
+    "practice": [
+      {
+        "id": "l100-p1",
+        "kind": "mc",
+        "prompt": "In American English, the T in 'better' sounds most like ____.",
+        "options": ["a quick, soft D", "a strong T with a puff of air", "a short stop in the throat", "silence"],
+        "answer": "a quick, soft D",
+        "explanation": "Between vowel sounds before a weak syllable, the T becomes a flap, like a quick D."
+      },
+      {
+        "id": "l100-p2",
+        "kind": "mc",
+        "prompt": "The T is a stop T, a short catch in the throat, in the word ____.",
+        "options": ["button", "water", "hotel", "party"],
+        "answer": "button",
+        "explanation": "Before an N sound, the T becomes a stop: buh-n."
+      },
+      {
+        "id": "l100-p3",
+        "kind": "mc",
+        "prompt": "In fast American speech, the T is often dropped completely in ____.",
+        "options": ["twenty", "attack", "hotel", "stop"],
+        "answer": "twenty",
+        "explanation": "After N, before a weak syllable, the T is often dropped: twenny."
+      },
+      {
+        "id": "l100-p4",
+        "kind": "mc",
+        "prompt": "The T stays a clear, strong T in ____, because it starts a stressed syllable.",
+        "options": ["hotel", "city", "party", "matter"],
+        "answer": "hotel",
+        "explanation": "In hoTEL the T starts the stressed syllable, so it is not flapped."
+      },
+      {
+        "id": "l100-p5",
+        "kind": "gap",
+        "prompt": "In 'get it', the T between the two words sounds like a quick ____. (one letter)",
+        "answer": "d",
+        "accept": ["d sound"],
+        "explanation": "The flap T works across words too: ge-dit."
+      },
+      {
+        "id": "l100-p6",
+        "kind": "gap",
+        "prompt": "The flap T happens when T comes between two ____ sounds. (one word)",
+        "answer": "vowel",
+        "accept": ["vowels"],
+        "explanation": "Water, city, better: the T sits between vowel sounds."
+      },
+      {
+        "id": "l100-p7",
+        "kind": "gap",
+        "prompt": "In casual speech, 'internet' often sounds like 'innernet', because the T after the letter ____ is dropped. (one letter)",
+        "answer": "n",
+        "accept": [],
+        "explanation": "After N, the T is often dropped: twenty, internet, interview."
+      },
+      {
+        "id": "l100-p8",
+        "kind": "correct",
+        "prompt": "Can you hold the latter while I climb up to fix the light?",
+        "answer": "Can you hold the ladder while I climb up to fix the light?",
+        "accept": [],
+        "explanation": "With the flap T, latter and ladder sound almost the same; context shows it's a ladder."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to talk about your workday out loud for one minute, and record it. Include water, better, a lot of, button, twenty, important and get it. Then listen back and check each T: flap, stop or dropped.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l100-e1",
+        "kind": "mc",
+        "prompt": "The T in 'city' and 'party' is pronounced as ____.",
+        "options": ["a flap, like a quick D", "a stop in the throat", "a strong T with a puff of air", "nothing at all"],
+        "answer": "a flap, like a quick D",
+        "explanation": "Between vowel sounds before a weak syllable, the American T is a flap."
+      },
+      {
+        "id": "l100-e2",
+        "kind": "mc",
+        "prompt": "You hear a stop T, not a flap, in ____.",
+        "options": ["certain", "water", "better", "city"],
+        "answer": "certain",
+        "explanation": "Before the N sound in certain, the T becomes a stop in the throat."
+      },
+      {
+        "id": "l100-e3",
+        "kind": "gap",
+        "prompt": "In casual American speech, the T in 'twenty' and 'interview' is often ____. (one word: what happens to it?)",
+        "answer": "dropped",
+        "accept": ["silent", "deleted", "lost", "omitted"],
+        "explanation": "After N, the T often disappears: twenny, innerview."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: the flap T and the stop T", "query": "american english t pronunciation flap t stop t lesson" },
+      { "type": "youglish", "label": "Hear it: a lot of", "phrase": "a lot of" },
+      { "type": "dictionary", "label": "Look up: button (play the US audio)", "word": "button" }
+    ],
+    "homework": "Watch a two-minute clip of an American TV show or podcast. Write down five words where you hear a flap, stop or dropped T, then shadow those lines three times."
+  }
+]

@@ -1,0 +1,761 @@
+[
+  {
+    "id": "lesson-001",
+    "number": 1,
+    "week": 1,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Present simple and continuous for work life",
+    "objective": "By the end of this lesson you can describe your job, your routines and your current projects with the right present tense, including stative verbs.",
+    "why": "At C1 the tense itself carries meaning: 'I work in sales' is your job, 'I'm working in sales' sounds temporary. Clients and IELTS examiners also notice stative verbs with -ing ('I'm knowing'), a classic intermediate error.",
+    "warmup": "How would you describe your job to a new client in two sentences: one about what you always do, and one about what you are doing this month?",
+    "teach": [
+      {
+        "heading": "Present simple: what is generally true",
+        "body": "Use the present simple for things that are true in general: your job, your routines, facts about your company and fixed schedules.\n\n- I manage a team of six.\n- We usually handle estimates on Mondays.\n- Our office opens at 8.\n\nFrequency words like usually, always, often and rarely go before the main verb but after be: We usually handle..., I'm rarely late.\n\nThis is the tense of your job description. When a client asks 'What do you do?', they want the present simple: I manage..., I'm in charge of..., What I mainly do is..."
+      },
+      {
+        "heading": "Present continuous: what is happening around now",
+        "body": "Use the present continuous (am/is/are + -ing) for actions in progress right now, temporary situations and current projects. The situation has a beginning and an end.\n\n- I'm currently working on a big proposal for a client in Dubai.\n- These days I'm focusing on new accounts.\n- Sarah is covering for me while I'm on vacation.\n\nA quick test: if you could add 'at the moment' or 'this month', and the situation will change, use the continuous. If it is your normal working life, use the simple. Compare: I work in the Chicago office (permanent) vs I'm working in the Chicago office this month (temporary)."
+      },
+      {
+        "heading": "Stative verbs: states, not actions",
+        "body": "Some verbs describe states (what you know, think, own, need or like), not actions. They normally stay in the simple form, even when you mean right now.\n\n- know, understand, believe, mean, remember\n- want, need, prefer, like\n- own, belong, include, depend on, cost\n\nSay 'I know what you mean', not 'I'm knowing'. Say 'The price includes support', not 'is including'.\n\nB2 learners often add -ing because the situation is happening now. Ask yourself: is this an action someone is doing, or a state that simply is? States take the simple form."
+      },
+      {
+        "heading": "Verbs with two meanings: think, have, see",
+        "body": "A few verbs are stative with one meaning and active with another.\n\n- I think it's a good idea. (opinion, a state)\n- I'm thinking about switching teams. (considering, an action)\n- We have three offices. (own, a state)\n- We're having a meeting at 3. (have = do or experience)\n- I see what you mean. (understand)\n- I'm seeing the client tomorrow. (meeting, a plan)\n\nSo 'I'm thinking about switching' is correct and natural. For an opinion, say 'I think': I think you're right. (In casual American speech you will hear 'I'm thinking we should...' for a tentative idea, but 'I think' is the safe choice for opinions, in IELTS and in writing.)"
+      }
+    ],
+    "examples": [
+      { "text": "What I mainly do is prepare estimates and manage the client relationship.", "note": "present simple: the job in general" },
+      { "text": "I'm currently working on a rollout for a retail chain in Toronto.", "note": "present continuous: a temporary project" },
+      { "text": "We usually handle small requests within 24 hours." },
+      { "text": "These days I'm focusing more on new business than on existing accounts.", "note": "'these days' marks a temporary trend" },
+      { "text": "I'm in charge of the European accounts, so I know most of the buyers personally.", "note": "'know' is stative: no -ing" },
+      { "text": "I'm thinking about switching to a project management role next year.", "note": "think = consider, so -ing is correct" }
+    ],
+    "language": [
+      { "phrase": "I'm currently working on", "meaning": "introduces a project you are busy with now", "example": "I'm currently working on the budget for the new warehouse." },
+      { "phrase": "we usually handle", "meaning": "describes what your team normally takes care of", "example": "We usually handle the design and the permits, and the client manages construction." },
+      { "phrase": "these days I'm focusing on", "meaning": "describes your main priority in this period", "example": "These days I'm focusing on clients in the Middle East." },
+      { "phrase": "I'm in charge of", "meaning": "I am responsible for and manage this", "example": "I'm in charge of quality control for all our projects." },
+      { "phrase": "what I mainly do is", "meaning": "a natural way to start describing the core of your job", "example": "What I mainly do is turn client requirements into clear cost estimates." },
+      { "phrase": "I'm thinking about switching", "meaning": "I am considering a change, but I have not decided", "example": "I'm thinking about switching to different scheduling software." }
+    ],
+    "mistakes": [
+      { "wrong": "I'm needing more time for the estimate.", "right": "I need more time for the estimate.", "why": "need is a stative verb, so it stays in the simple form even for right now." },
+      { "wrong": "I work on a big proposal this week.", "right": "I'm working on a big proposal this week.", "why": "'this week' shows a temporary situation in progress, so use the present continuous." },
+      { "wrong": "Our package is including onboarding and support.", "right": "Our package includes onboarding and support.", "why": "include describes what something contains, a state, so use the present simple." }
+    ],
+    "practice": [
+      { "id": "l001-p1", "kind": "mc", "prompt": "Right now our team ____ on a new pricing model for the Asian market.", "options": ["works", "is working", "work"], "answer": "is working", "explanation": "'Right now' and a temporary project: use the present continuous." },
+      { "id": "l001-p2", "kind": "mc", "prompt": "I ____ what you mean, but the deadline is fixed.", "options": ["understand", "am understanding", "understands"], "answer": "understand", "explanation": "understand is stative, so it stays simple even in the moment of speaking." },
+      { "id": "l001-p3", "kind": "mc", "prompt": "We ____ invoices at the end of every month.", "options": ["send", "are sending", "sends"], "answer": "send", "explanation": "'Every month' is a routine: use the present simple." },
+      { "id": "l001-p4", "kind": "mc", "prompt": "Sorry, can I call you back? I ____ lunch with a client.", "options": ["have", "am having", "has"], "answer": "am having", "explanation": "have = eat or experience is an action here, happening now, so the continuous is correct." },
+      { "id": "l001-p5", "kind": "gap", "prompt": "The final price ____ on the size of the order. (depend)", "answer": "depends", "accept": [], "explanation": "depend on is stative, so use the present simple: depends." },
+      { "id": "l001-p6", "kind": "gap", "prompt": "This quarter I ____ on new clients while my colleague is on leave. (focus)", "answer": "am focusing", "accept": ["'m focusing"], "explanation": "A temporary situation ('this quarter', 'while my colleague is on leave') takes the present continuous." },
+      { "id": "l001-p7", "kind": "correct", "prompt": "We are owning two warehouses in Texas.", "answer": "We own two warehouses in Texas.", "accept": [], "explanation": "own is stative: use the present simple, not -ing." },
+      { "id": "l001-p8", "kind": "correct", "prompt": "I'm thinking that the second option is cheaper.", "answer": "I think that the second option is cheaper.", "accept": ["I think the second option is cheaper."], "explanation": "For an opinion, think is stative: say 'I think', not 'I'm thinking'." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe your job: one sentence about what you mainly do, one about a routine, one about a current project, one about what you're focusing on these days, and one about a change you're thinking about.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l001-e1", "kind": "mc", "prompt": "My sister ____ for a logistics company. She's been there for ten years.", "options": ["works", "is working", "work"], "answer": "works", "explanation": "A permanent job is a general fact: use the present simple." },
+      { "id": "l001-e2", "kind": "gap", "prompt": "Can you call back later? We ____ a team meeting right now. (have)", "answer": "are having", "accept": ["'re having"], "explanation": "have = hold a meeting is an action in progress now, so use the present continuous." },
+      { "id": "l001-e3", "kind": "correct", "prompt": "This price is including shipping and installation.", "answer": "This price includes shipping and installation.", "accept": [], "explanation": "include is stative, so use the present simple." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: present simple vs continuous and stative verbs", "query": "present simple vs present continuous stative verbs english lesson" },
+      { "type": "youglish", "label": "Hear it: I'm currently working", "phrase": "I'm currently working" },
+      { "type": "dictionary", "label": "Look up: currently", "word": "currently" }
+    ],
+    "homework": "In your next work email or call, describe one current project with 'I'm currently working on...' and one routine with 'We usually handle...'. Afterward, check: did you use any stative verb (know, need, include) with -ing?"
+  },
+  {
+    "id": "lesson-002",
+    "number": 2,
+    "week": 1,
+    "stage": 1,
+    "focus": "function",
+    "title": "Opening a client call with confidence",
+    "objective": "By the end of this lesson you can open a call with a client, make thirty seconds of small talk and move smoothly to the agenda.",
+    "why": "The first minute of a call sets the tone for the rest. A warm, smooth opening makes you sound confident and senior, and a clear agenda keeps the call short and focused.",
+    "warmup": "Think of your last client call. What exactly did you say in the first 30 seconds, and how did you move to business?",
+    "teach": [
+      {
+        "heading": "Step 1: greet, thank and check the line",
+        "body": "Start warm and short. Thank the person for their time, then check the audio and how much time they have.\n\n- Hi Mark, thanks for making the time today.\n- Can you hear me okay? (or: Am I coming through okay?)\n- Is now still a good time?\n- We have about 30 minutes. Does that still work for you?\n\nChecking the time is polite and practical. If they only have 15 minutes, you can change your plan now, not at minute 25."
+      },
+      {
+        "heading": "Step 2: thirty seconds of safe small talk",
+        "body": "Small talk is not wasted time. It builds trust. Keep it light, positive and short, and ask one open question.\n\nSafe topics: their week, the weather where they are, the time difference, a recent trip or vacation, how their busy season is going.\n\nAvoid: politics, religion, salaries, personal appearance and complaints about other clients.\n\n- How's your week going so far?\n- It must be getting late over there. Thanks for staying on.\n\nListen to the answer and react briefly (Oh nice. Glad to hear it.) before you move on."
+      },
+      {
+        "heading": "Step 3: state the purpose and the plan",
+        "body": "Now give the call a shape in one or two sentences. Say why you are talking and what you will cover, then invite the client to add something.\n\n- The main thing I'd like to cover today is the revised estimate.\n- I thought we could start with the timeline, then look at pricing, and leave a few minutes for questions.\n- Is there anything you'd like to add?\n\nThis is called setting the agenda. It shows you are organized and that you respect their time."
+      },
+      {
+        "heading": "Step 4: move from small talk to business",
+        "body": "Use a clear signal so the change does not feel sudden. A short word like Great, Okay or Alright, plus a small pause, tells the listener the business part starts now.\n\n- Great. Well, shall we get started?\n- Okay, let's get started.\n- Before we dive in, I just want to check we still have until 3.\n\n'Shall we get started?' and 'Should we get started?' are both common in American offices. B2 speakers often jump straight from 'How are you?' to numbers, which can feel cold. Thirty seconds of warmth, then a clear signal, is the professional balance."
+      }
+    ],
+    "examples": [
+      { "text": "Hi Priya, thanks for making the time. Can you hear me okay?" },
+      { "text": "Is now still a good time, or would you prefer to push it to tomorrow?", "note": "gives the client an easy way out" },
+      { "text": "How was the trade show last week? It looked busy from the photos.", "note": "small talk based on something you know about them" },
+      { "text": "Before we dive in, I just want to check: we have until 10:30, right?" },
+      { "text": "The main thing I'd like to cover today is the delivery schedule for phase two." },
+      { "text": "Great. Well, shall we get started?", "note": "Great + pause = moving to business" }
+    ],
+    "language": [
+      { "phrase": "thanks for making the time", "meaning": "thank you for agreeing to meet; a warm, polite opener", "example": "Thanks for making the time. I know this week is busy for you." },
+      { "phrase": "can you hear me okay", "meaning": "a quick audio check at the start of a call", "example": "Hi Tom, can you hear me okay? My connection was a bit slow earlier." },
+      { "phrase": "is now still a good time", "meaning": "checks that the person is still free to talk", "example": "Is now still a good time, or should we move this to the afternoon?" },
+      { "phrase": "the main thing I'd like to cover today", "meaning": "introduces the main purpose of the call", "example": "The main thing I'd like to cover today is the updated timeline." },
+      { "phrase": "before we dive in", "meaning": "before we start the main discussion", "example": "Before we dive in, is anyone else joining us?" },
+      { "phrase": "shall we get started", "meaning": "a polite signal to begin the business part", "example": "Okay, everyone's here. Shall we get started?" }
+    ],
+    "mistakes": [
+      { "wrong": "Can you listen to me?", "right": "Can you hear me okay?", "why": "hear is about sound reaching you; listen means paying attention. For an audio check, use hear." },
+      { "wrong": "Thank you for your precious time.", "right": "Thanks for making the time.", "why": "'Precious time' sounds overly formal and translated. 'Thanks for making the time' is warm and natural." },
+      { "wrong": "Today we will discuss about the estimate.", "right": "Today we'll discuss the estimate.", "why": "discuss takes a direct object, with no 'about'." }
+    ],
+    "practice": [
+      { "id": "l002-p1", "kind": "mc", "prompt": "Hi Anna, can you ____ me okay? The connection seems a little slow.", "options": ["hear", "listen", "listen to"], "answer": "hear", "explanation": "For an audio check, use hear: sound reaching the listener." },
+      { "id": "l002-p2", "kind": "mc", "prompt": "Thanks for ____ the time, I know you're busy this week.", "options": ["making", "doing", "giving"], "answer": "making", "explanation": "The fixed phrase is 'thanks for making the time' (or 'taking the time')." },
+      { "id": "l002-p3", "kind": "mc", "prompt": "____ we dive in, I'd like to check how much time we have.", "options": ["Before", "After", "Until"], "answer": "Before", "explanation": "'Before we dive in' introduces a quick check before the main discussion." },
+      { "id": "l002-p4", "kind": "mc", "prompt": "Okay, everyone's here. ____ we get started?", "options": ["Shall", "Will", "Do"], "answer": "Shall", "explanation": "'Shall we...?' is a polite suggestion to begin." },
+      { "id": "l002-p5", "kind": "gap", "prompt": "The main thing I'd like to ____ today is the revised budget. (today's phrase; the verb means 'deal with a topic' and starts with c)", "answer": "cover", "accept": [], "explanation": "'cover' means deal with a topic in a meeting or call: the main thing I'd like to cover today." },
+      { "id": "l002-p6", "kind": "gap", "prompt": "Is now ____ a good time, or should we talk tomorrow? (one word: as before, as planned)", "answer": "still", "accept": [], "explanation": "'still' checks that the plan you made is still okay for them." },
+      { "id": "l002-p7", "kind": "correct", "prompt": "Today I would like to discuss about the new timeline.", "answer": "Today I would like to discuss the new timeline.", "accept": ["Today I'd like to discuss the new timeline."], "explanation": "discuss takes a direct object: no 'about'." },
+      { "id": "l002-p8", "kind": "correct", "prompt": "Before we dive on, can I check we have thirty minutes?", "answer": "Before we dive in, can I check we have thirty minutes?", "accept": [], "explanation": "The phrase is 'dive in', meaning start the main discussion." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to open a real call you have this week, out loud: thank the client, check the audio and the time, ask one small-talk question, state the main thing you want to cover, and move to business.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l002-e1", "kind": "mc", "prompt": "Before we ____ in, can I just check we still have until 3?", "options": ["dive", "fall", "drop"], "answer": "dive", "explanation": "'Before we dive in' = before we start the main discussion." },
+      { "id": "l002-e2", "kind": "gap", "prompt": "Hi Sam, thanks for ____ the time today.", "answer": "making", "accept": ["taking"], "explanation": "'Thanks for making the time' is the warm, natural opener." },
+      { "id": "l002-e3", "kind": "correct", "prompt": "Can you listen me okay?", "answer": "Can you hear me okay?", "accept": ["Can you hear me ok?"], "explanation": "For an audio check, use hear, not listen." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: how to start a business call", "query": "how to start a business call in english small talk" },
+      { "type": "youglish", "label": "Hear it: before we dive in", "phrase": "before we dive in" },
+      { "type": "dictionary", "label": "Look up: agenda", "word": "agenda" }
+    ],
+    "homework": "Before your next call, write your first three sentences on a sticky note (thanks, audio and time check, main purpose) and use them word for word."
+  },
+  {
+    "id": "lesson-003",
+    "number": 3,
+    "week": 1,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Make, do, take and other work collocations",
+    "objective": "By the end of this lesson you can use the right verb with common work nouns so your English sounds natural, not translated.",
+    "why": "Wrong verb + noun pairs rarely block understanding, but they are the fastest way to sound translated. Natural collocation is one of the clearest differences between IELTS band 7 and band 8 in Lexical Resource.",
+    "warmup": "Do you say 'make a decision' or 'take a decision'? 'Make research' or 'do research'? How do you decide?",
+    "teach": [
+      {
+        "heading": "What a collocation is",
+        "body": "A collocation is a pair of words that native speakers put together by habit, not by logic. You 'make a decision' but 'do research'. Nothing in the meaning explains this. You just learn the pair. (British speakers also say 'take a decision', but 'make a decision' is the standard American pair.)\n\nThat is why translating word by word from your first language often gives the wrong verb. The fix is simple: never learn a work noun alone. Learn it with the verb that goes with it."
+      },
+      {
+        "heading": "make vs do: a working guide",
+        "body": "There is no perfect rule, but this guide works most of the time.\n\nmake = create, produce or cause something: make a decision, make a call, make a mistake, make progress, make an offer, make changes, make a profit, make sure.\n\ndo = perform an activity or task: do research, do business with, do a good job, do the paperwork, do someone a favor, do your best.\n\nWith general words like work, things, something, nothing and anything, use do: do some work, do something about it. Activities ending in -ing also take do: do the invoicing, do the scheduling."
+      },
+      {
+        "heading": "take and have",
+        "body": "take is used for actions you choose to do or accept: take notes, take the lead, take a break, take action, take part in, take a look.\n\nhave is used for experiences and conversations: have a meeting, have a quick word, have a chat, have a problem, have an idea.\n\n- Jenna will take the lead on the new account.\n- Do you have a minute? I'd like to have a quick word about the estimate.\n\n'Have a quick word' is polite and a little indirect. It often means: I need to talk to you privately about something."
+      },
+      {
+        "heading": "Start a collocation notebook",
+        "body": "Stop collecting single words. When you see a useful noun, write it with its verb and a full example.\n\n- Not: decision\n- But: make a decision: We need to make a decision by Friday.\n\nGroup the pairs by verb (make, do, take, have) or by topic (meetings, money, projects). Review the list once a week and try to use two pairs in real emails. The flashcards from this lesson are the first page of that notebook."
+      }
+    ],
+    "examples": [
+      { "text": "Could you do me a favor and send the file again? It didn't come through." },
+      { "text": "We've made good progress on the design, but the budget is still open." },
+      { "text": "Jenna will take the lead on the Chicago account starting next month." },
+      { "text": "Do you have a minute? I'd like to have a quick word about the estimate.", "note": "often signals a private or slightly sensitive topic" },
+      { "text": "We've done business with them for years, so I trust their numbers." },
+      { "text": "I need to make a call to the supplier before we confirm the date." }
+    ],
+    "language": [
+      { "phrase": "make a call", "meaning": "phone someone; also, make a decision on something ('make the call')", "example": "Let me make a call to the warehouse and check the stock." },
+      { "phrase": "do someone a favor", "meaning": "help someone with something small", "example": "Could you do me a favor and forward this to the finance team?" },
+      { "phrase": "take the lead", "meaning": "be the person who directs or manages something", "example": "I'm happy to take the lead on the client presentation." },
+      { "phrase": "have a quick word", "meaning": "talk briefly, often privately", "example": "Can I have a quick word with you after the meeting?" },
+      { "phrase": "make progress", "meaning": "move forward and improve toward a goal", "example": "We're making good progress, but we still need the final drawings." },
+      { "phrase": "do business with", "meaning": "work with a company as a client or partner", "example": "We've done business with them since 2018 and they always pay on time." }
+    ],
+    "mistakes": [
+      { "wrong": "We need to do a decision today.", "right": "We need to make a decision today.", "why": "The fixed pair is make a decision." },
+      { "wrong": "I will make some research before the call.", "right": "I will do some research before the call.", "why": "Research is an activity you perform: do research." },
+      { "wrong": "Can you make me a favor?", "right": "Can you do me a favor?", "why": "The fixed phrase is do someone a favor." }
+    ],
+    "practice": [
+      { "id": "l003-p1", "kind": "mc", "prompt": "We need to ____ a decision on the supplier by Friday.", "options": ["make", "do", "have"], "answer": "make", "explanation": "The pair is make a decision." },
+      { "id": "l003-p2", "kind": "mc", "prompt": "Before the meeting, I'll ____ some research on their competitors.", "options": ["do", "make", "take"], "answer": "do", "explanation": "Research is an activity: do research." },
+      { "id": "l003-p3", "kind": "mc", "prompt": "Could you ____ the lead on this project while I'm away?", "options": ["take", "make", "do"], "answer": "take", "explanation": "The pair is take the lead." },
+      { "id": "l003-p4", "kind": "mc", "prompt": "Do you have a minute? I'd like to ____ a quick word about the invoice.", "options": ["have", "make", "do", "take"], "answer": "have", "explanation": "The pair is have a word." },
+      { "id": "l003-p5", "kind": "gap", "prompt": "We've ____ a lot of progress since the last meeting. (make, do or take: use the right form)", "answer": "made", "accept": [], "explanation": "The pair is make progress; after 'we've' use the past participle made." },
+      { "id": "l003-p6", "kind": "gap", "prompt": "Could you ____ me a favor and check these numbers? (make, do or take)", "answer": "do", "accept": [], "explanation": "The fixed phrase is do someone a favor." },
+      { "id": "l003-p7", "kind": "correct", "prompt": "I made a mistake, so I made some research to fix it.", "answer": "I made a mistake, so I did some research to fix it.", "accept": [], "explanation": "make a mistake is right, but research takes do." },
+      { "id": "l003-p8", "kind": "correct", "prompt": "Can I make a quick word with you after the meeting?", "answer": "Can I have a quick word with you after the meeting?", "accept": [], "explanation": "The pair is have a word." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's collocations to write a short update to your manager about this week: the progress you made, a decision you need to make, who will take the lead on something, and a favor you need.",
+      "sentences": 4
+    },
+    "exit": [
+      { "id": "l003-e1", "kind": "mc", "prompt": "I'll ____ a call to the warehouse and confirm the date.", "options": ["make", "do", "take"], "answer": "make", "explanation": "The pair is make a call." },
+      { "id": "l003-e2", "kind": "gap", "prompt": "We're happy to ____ business with companies outside the US. (make, do or take)", "answer": "do", "accept": [], "explanation": "The pair is do business with." },
+      { "id": "l003-e3", "kind": "correct", "prompt": "Can you make me a favor and send the slides?", "answer": "Can you do me a favor and send the slides?", "accept": [], "explanation": "The fixed phrase is do someone a favor." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: make vs do collocations", "query": "make vs do collocations english lesson" },
+      { "type": "dictionary", "label": "Look up: collocation", "word": "collocation" },
+      { "type": "youglish", "label": "Hear it: take the lead", "phrase": "take the lead" }
+    ],
+    "homework": "Start your collocation notebook today: write down five verb + noun pairs from your work emails or one article you read, each with a full example sentence."
+  },
+  {
+    "id": "lesson-004",
+    "number": 4,
+    "week": 1,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Know the test: IELTS format and band 8",
+    "objective": "By the end of this lesson you can explain how the four IELTS papers work and what separates a band 7 from a band 8.",
+    "why": "You cannot aim for band 8 without knowing exactly what band 8 means. When you understand how each paper is scored, you know where to spend your study time.",
+    "warmup": "Which part of IELTS do you think will be hardest for you, and why?",
+    "teach": [
+      {
+        "heading": "The four papers",
+        "body": "IELTS has four papers. Listening, Reading and Writing are taken together on one day with no breaks. Speaking is on the same day or within about a week before or after.\n\n- Listening: about 30 minutes, 4 parts, 40 questions.\n- Reading: 60 minutes, 3 passages, 40 questions.\n- Writing: 60 minutes, 2 tasks. Task 1 needs at least 150 words, Task 2 at least 250 words.\n- Speaking: 11 to 14 minutes, a face-to-face interview in 3 parts.\n\nThe Academic and General Training versions have the same Listening and Speaking papers. Reading and Writing are different: for example, Writing Task 1 is a graph or diagram in Academic but a letter in General Training."
+      },
+      {
+        "heading": "How the band score works",
+        "body": "Each paper gets a band from 0 to 9, in whole or half bands (7, 7.5, 8). Your overall band score is the average of the four, rounded to the nearest half band.\n\n- An average ending in .25 rounds up to the next half band: 7.25 becomes 7.5.\n- An average ending in .75 rounds up to the next whole band: 7.75 becomes 8.\n- Other averages go to the nearest half band: 7.125 becomes 7.\n\nExample: Listening 8.5, Reading 8, Writing 7, Speaking 7.5. The total is 31, the average is 7.75, so the overall band is 8.\n\nIn Listening and Reading, your number of correct answers out of 40 is converted to a band. Band 8 usually needs about 35 correct answers in Listening and in Academic Reading."
+      },
+      {
+        "heading": "Four criteria for Writing and Speaking",
+        "body": "Examiners mark Writing and Speaking against public band descriptors, using four criteria of equal weight.\n\nWriting:\n- Task Achievement (Task 1) or Task Response (Task 2): do you answer the question fully?\n- Coherence and Cohesion: is it logical and well linked?\n- Lexical Resource: the range and accuracy of your vocabulary.\n- Grammatical Range and Accuracy.\n\nSpeaking:\n- Fluency and Coherence: do you speak at length, without long pauses, in a clear order?\n- Lexical Resource.\n- Grammatical Range and Accuracy.\n- Pronunciation.\n\nIn Writing, Task 2 counts twice as much as Task 1."
+      },
+      {
+        "heading": "What band 8 really looks like",
+        "body": "The difference between 7 and 8 is mostly control and precision, not fancy words.\n\n- Band 7: many error-free sentences, some less common vocabulary, but occasional errors in word choice, collocation or word form.\n- Band 8: most sentences are error-free, vocabulary is wide and used precisely and flexibly, and mistakes are rare and small.\n\nIn practice, band 8 means you answer every part of the task, develop your ideas clearly, use natural collocations and make very few slips. That is what this course trains: accuracy first, then range."
+      }
+    ],
+    "examples": [
+      { "text": "My target is an overall band score of 8, with at least 7.5 in each paper." },
+      { "text": "I read the band descriptors to see exactly what examiners look for at band 8." },
+      { "text": "My task achievement score was low because I didn't include an overview in Task 1." },
+      { "text": "My lexical resource is fairly strong, but my grammatical range and accuracy needs work." },
+      { "text": "If you average 7.75 across the four papers, your overall band is 8.", "note": ".75 rounds up to the next whole band" }
+    ],
+    "language": [
+      { "phrase": "band descriptors", "meaning": "the official public descriptions of what each band level looks like", "example": "The band descriptors for Speaking explain what fluency means at each level." },
+      { "phrase": "task achievement", "meaning": "in Writing Task 1, how fully and accurately you cover what the task asks", "example": "I lost marks for task achievement because I didn't compare the main trends." },
+      { "phrase": "lexical resource", "meaning": "the range, accuracy and natural use of your vocabulary", "example": "Using precise collocations is one of the quickest ways to improve your lexical resource." },
+      { "phrase": "grammatical range and accuracy", "meaning": "how many structures you can use and how correctly you use them", "example": "Grammatical range and accuracy is a quarter of your Writing score." },
+      { "phrase": "fluency and coherence", "meaning": "speaking at length without long pauses, with ideas in a clear, linked order", "example": "My fluency and coherence improved once I stopped translating in my head." },
+      { "phrase": "an overall band score", "meaning": "your final IELTS result: the average of the four papers, rounded", "example": "The university requires an overall band score of 7.5." }
+    ],
+    "mistakes": [
+      { "wrong": "I took 7 on the IELTS last year.", "right": "I got a 7 on the IELTS last year.", "why": "You take the test, but you get or score a band." },
+      { "wrong": "I need to improve my lexical.", "right": "I need to improve my lexical resource.", "why": "lexical is an adjective; it needs a noun after it." },
+      { "wrong": "Task 1 and Task 2 count the same in Writing.", "right": "Task 2 counts twice as much as Task 1 in Writing.", "why": "Task 2 is longer and carries double weight, so give it about 40 of your 60 minutes." }
+    ],
+    "practice": [
+      { "id": "l004-p1", "kind": "mc", "prompt": "The IELTS Reading paper lasts ____.", "options": ["60 minutes", "30 minutes", "90 minutes"], "answer": "60 minutes", "explanation": "Reading is 60 minutes for 3 passages and 40 questions." },
+      { "id": "l004-p2", "kind": "mc", "prompt": "In Writing, Task 2 counts ____ Task 1.", "options": ["twice as much as", "the same as", "half as much as"], "answer": "twice as much as", "explanation": "Task 2 carries double weight in the Writing band." },
+      { "id": "l004-p3", "kind": "mc", "prompt": "Pronunciation is one of the four criteria for ____.", "options": ["Speaking", "Writing", "Reading"], "answer": "Speaking", "explanation": "Pronunciation is only marked in Speaking." },
+      { "id": "l004-p4", "kind": "mc", "prompt": "Listening 8, Reading 8.5, Writing 7 and Speaking 7.5 give an average of 7.75, so the overall band is ____.", "options": ["8", "7.5", "7.75"], "answer": "8", "explanation": "An average ending in .75 rounds up to the next whole band." },
+      { "id": "l004-p5", "kind": "gap", "prompt": "In Writing and Speaking, vocabulary is marked under lexical ____.", "answer": "resource", "accept": [], "explanation": "The criterion is called Lexical Resource." },
+      { "id": "l004-p6", "kind": "gap", "prompt": "In Speaking, fluency and ____ means speaking at length with ideas in a clear order.", "answer": "coherence", "accept": [], "explanation": "The Speaking criterion is Fluency and Coherence." },
+      { "id": "l004-p7", "kind": "gap", "prompt": "An average of 6.25 is rounded ____ to 6.5. (one word)", "answer": "up", "accept": [], "explanation": ".25 rounds up to the next half band." },
+      { "id": "l004-p8", "kind": "correct", "prompt": "I took a band 8 in the Listening paper last year.", "answer": "I got a band 8 in the Listening paper last year.", "accept": ["I scored a band 8 in the Listening paper last year.", "I achieved a band 8 in the Listening paper last year.", "I got band 8 in the Listening paper last year.", "I scored band 8 in the Listening paper last year.", "I received a band 8 in the Listening paper last year."], "explanation": "You take a test, but you get, score or achieve a band." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write your IELTS plan: your target overall band score, the paper you expect to be strongest and weakest, and the criterion you most need to improve and why.",
+      "sentences": 4
+    },
+    "exit": [
+      { "id": "l004-e1", "kind": "mc", "prompt": "Writing and Speaking are each marked on ____ criteria of equal weight.", "options": ["four", "three", "five"], "answer": "four", "explanation": "Both papers use four criteria, each worth a quarter of the band." },
+      { "id": "l004-e2", "kind": "gap", "prompt": "Your overall band ____ is the average of the four papers, rounded to the nearest half band. (one word)", "answer": "score", "accept": [], "explanation": "The term is 'overall band score'." },
+      { "id": "l004-e3", "kind": "mc", "prompt": "To move from band 7 to band 8, the main change is ____.", "options": ["far fewer errors and more precise vocabulary", "longer answers with more idioms", "a rare, complex word in every sentence"], "answer": "far fewer errors and more precise vocabulary", "explanation": "Band 8 is about control: most sentences error-free and vocabulary used precisely." }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: IELTS scoring in detail", "id": "src-28" },
+      { "type": "source", "label": "Try: IELTS sample test questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: band 7 vs band 8 explained", "query": "IELTS band 7 vs band 8 difference explained" }
+    ],
+    "homework": "Open 'IELTS scoring in detail' and read the band 7 and band 8 rows for Lexical Resource in Writing. Write down one difference between them in your own words."
+  },
+  {
+    "id": "lesson-005",
+    "number": 5,
+    "week": 1,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Natural greetings and quick reactions",
+    "objective": "By the end of this lesson you can greet people and react in the short, natural ways American speakers use every day.",
+    "why": "Greetings and reactions are the first thing people hear from you. Short, natural replies make you sound relaxed and fluent before you say anything important.",
+    "warmup": "When an American colleague says 'How's it going?', what do you usually answer? Does it feel natural?",
+    "teach": [
+      {
+        "heading": "Casual vs neutral greetings",
+        "body": "American speakers change their greeting with the relationship.\n\n- Neutral (new clients, senior people): Hi, nice to meet you. / Good to see you again. / How are you doing?\n- Casual (colleagues, people you know well): Hey, how's it going? / How've you been? / What's up?\n\n'How's it going?' and 'How are you?' are greetings, not real questions. The expected answer is short and positive, and then you ask back. A long, honest answer about your health or problems surprises people.\n\nUse 'nice to meet you' only the first time. After that, say 'good to see you again'."
+      },
+      {
+        "heading": "Short replies that keep it going",
+        "body": "The standard pattern is: short answer, then ask back.\n\n- How's it going? Not too bad, you?\n- How are you? Good, thanks. How about you?\n- How was your weekend? Pretty good, actually. We went hiking. How about yours?\n\n'Not too bad' can sound negative to learners, but in American English it simply means 'fine'. 'Pretty good' is very common too.\n\nAvoid textbook replies like 'I am fine, thank you, and you?' They are correct, but they sound robotic."
+      },
+      {
+        "heading": "Reacting with interest",
+        "body": "When someone tells you something, react before you say anything else. One or two words are enough, said in a warm voice.\n\n- Good news: Oh nice! / That's great! / Congrats!\n- Surprising news: Oh really? / No way! / Huh, interesting.\n- Bad news: Oh no. / Oh, I'm sorry to hear that. / That's rough.\n\nThen add one follow-up question: Oh nice, how was it? Without a reaction, your next question can sound like an interview."
+      },
+      {
+        "heading": "Ending a short chat politely",
+        "body": "Americans usually signal the end before they leave, and they make it about the other person.\n\n- Well, I'll let you go. (= I know you're busy)\n- I should get back to work, but it was good talking to you.\n- Catch you later. / Talk soon. / Have a good one. (casual)\n\nWith clients, choose the neutral versions: It was great talking to you. Talk soon. With colleagues you see every day, 'Catch you later' is perfect."
+      }
+    ],
+    "examples": [
+      { "text": "A: Hey Dan, how's it going? B: Not too bad, you?" },
+      { "text": "Good to see you again, Lisa. How was the trip to Denver?", "note": "second meeting: see, not meet" },
+      { "text": "A: I just got back from Mexico. B: Oh nice, how was it?" },
+      { "text": "A: Our flight got canceled. B: Oh no, that's rough. Did you get home okay?" },
+      { "text": "Anyway, I'll let you go. Good luck with the launch!" },
+      { "text": "Thanks, Sam. Catch you later." }
+    ],
+    "language": [
+      { "phrase": "how's it going", "meaning": "a casual greeting, like 'how are you'", "example": "Hey Maria, how's it going? Busy week?" },
+      { "phrase": "not too bad, you?", "meaning": "a relaxed reply meaning 'I'm fine, and you?'", "example": "A: How's it going? B: Not too bad, you?" },
+      { "phrase": "good to see you again", "meaning": "a greeting for someone you have met before", "example": "Good to see you again, Ahmed. It's been a while." },
+      { "phrase": "oh nice, how was it", "meaning": "reacts to good news and asks for more", "example": "A: We went to the coast for the weekend. B: Oh nice, how was it?" },
+      { "phrase": "I'll let you go", "meaning": "a polite way to end a chat; I know you're busy", "example": "Anyway, I'll let you go. Talk to you on Monday." },
+      { "phrase": "catch you later", "meaning": "a casual goodbye to someone you will see again soon", "example": "I'm heading to my next meeting. Catch you later!" }
+    ],
+    "mistakes": [
+      { "wrong": "A: How are you? B: I am fine, thank you, and you?", "right": "A: How are you? B: Good, thanks. How about you?", "why": "The textbook reply is correct but sounds robotic. Short, relaxed replies sound natural." },
+      { "wrong": "Nice to meet you again.", "right": "Good to see you again.", "why": "Use meet only the first time. After that, use see." },
+      { "wrong": "A: I got promoted! B: Okay. What is your new role?", "right": "A: I got promoted! B: Oh, congrats! What's your new role?", "why": "React to the news first, then ask your question." }
+    ],
+    "practice": [
+      { "id": "l005-p1", "kind": "mc", "prompt": "You meet a client for the second time. You say: ____", "options": ["Good to see you again.", "Nice to meet you again.", "Nice to meet you."], "answer": "Good to see you again.", "explanation": "After the first meeting, use see, not meet." },
+      { "id": "l005-p2", "kind": "mc", "prompt": "A: How's it going? B: ____", "options": ["Not too bad, you?", "I am going well to the office.", "Yes, it's going."], "answer": "Not too bad, you?", "explanation": "Give a short answer, then ask back." },
+      { "id": "l005-p3", "kind": "mc", "prompt": "A: I just got back from Lisbon. B: ____", "options": ["Oh nice, how was it?", "Okay. Why?", "I know."], "answer": "Oh nice, how was it?", "explanation": "React with interest, then ask a follow-up question." },
+      { "id": "l005-p4", "kind": "mc", "prompt": "A: My laptop died right before the demo. B: ____", "options": ["Oh no, that's rough.", "Oh nice!", "Congrats!"], "answer": "Oh no, that's rough.", "explanation": "Bad news needs a sympathetic reaction." },
+      { "id": "l005-p5", "kind": "gap", "prompt": "Well, I'll ____ you go. I know you've got a busy afternoon.", "answer": "let", "accept": [], "explanation": "'I'll let you go' politely ends a chat." },
+      { "id": "l005-p6", "kind": "gap", "prompt": "Thanks, Mike. Catch you ____!", "answer": "later", "accept": [], "explanation": "'Catch you later' is a casual goodbye." },
+      { "id": "l005-p7", "kind": "correct", "prompt": "Oh nice, how it was?", "answer": "Oh nice, how was it?", "accept": [], "explanation": "In a question, the verb comes before the subject: how was it." },
+      { "id": "l005-p8", "kind": "correct", "prompt": "Hey, how's it go?", "answer": "Hey, how's it going?", "accept": ["Hey, how is it going?"], "explanation": "The fixed greeting is 'how's it going', with -ing." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to act out two short chats out loud: one with a colleague you see every day (casual) and one with a client you have met before (neutral). Greet, reply, react to one piece of news and end politely.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l005-e1", "kind": "mc", "prompt": "You want to end a chat with a busy colleague politely: ____", "options": ["Well, I'll let you go.", "Okay, go now.", "I finish now."], "answer": "Well, I'll let you go.", "explanation": "'I'll let you go' ends the chat and shows you respect their time." },
+      { "id": "l005-e2", "kind": "gap", "prompt": "A: We just moved into a new office. B: Oh ____, how is it? (today's reaction word)", "answer": "nice", "accept": ["cool", "great"], "explanation": "React to good news first: Oh nice." },
+      { "id": "l005-e3", "kind": "correct", "prompt": "Nice to meet you again, how have you been?", "answer": "Good to see you again, how have you been?", "accept": ["Nice to see you again, how have you been?", "Great to see you again, how have you been?"], "explanation": "When you have met before, use see, not meet." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: natural American greetings and replies", "query": "natural american english greetings and responses how's it going" },
+      { "type": "youglish", "label": "Hear it: how's it going", "phrase": "how's it going" },
+      { "type": "youglish", "label": "Hear it: I'll let you go", "phrase": "I'll let you go" }
+    ],
+    "homework": "Today, answer every 'How are you?' with a short reply and ask back, and react with 'Oh nice' or 'Oh really?' at least twice before asking a follow-up question."
+  },
+  {
+    "id": "lesson-006",
+    "number": 6,
+    "week": 2,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Present perfect vs past simple",
+    "objective": "By the end of this lesson you can talk about your experience and achievements, choosing correctly between the present perfect and the past simple.",
+    "why": "Talking about experience is at the center of client introductions, job interviews and IELTS Speaking. Mixing 'I have done' with a finished time ('in 2021') is one of the most noticeable B2 errors.",
+    "warmup": "How would you tell a new client how long you've been in your field and what you've achieved so far?",
+    "teach": [
+      {
+        "heading": "Past simple: finished time",
+        "body": "Use the past simple when the time is finished and is stated or clear: yesterday, last year, in 2021, two weeks ago, when I was at my old company.\n\n- We launched the app back in 2022.\n- I met the client last Tuesday.\n\nIf you say when, or the listener already knows when, use the past simple. Questions with 'when' or 'what time' about the past also take the past simple: When did you start? (not When have you started?)"
+      },
+      {
+        "heading": "Present perfect: experience and results now",
+        "body": "Use the present perfect (have/has + past participle) when there is no finished time and the past connects to now.\n\n- Life experience up to now: I've worked with clients in Japan and Brazil.\n- A result that matters now: We've delivered the first two phases.\n- A period that is not finished: this year, so far, over the past few years, lately.\n\nCompare: I've visited their factory (experience, no time) vs I visited their factory in May (finished time). You cannot say 'I've visited it in May'."
+      },
+      {
+        "heading": "Present perfect continuous: ongoing activity",
+        "body": "Use have/has been + -ing for an activity that started in the past and is still going on, especially with for and since.\n\n- I've been doing this for eight years.\n- We've been waiting for their reply since Monday.\n\nThe simple form focuses on the result or the number: We've sent 40 quotes this month. The continuous focuses on the activity and how long: We've been sending quotes all week.\n\nStative verbs stay simple: I've known her for years, not I've been knowing her."
+      },
+      {
+        "heading": "for, since, already, yet, just, so far",
+        "body": "- for + a length of time: for three years, for a long time\n- since + a starting point: since 2019, since I joined, since Monday\n- already (earlier than expected): We've already signed the contract.\n- yet (questions and negatives, at the end): I haven't had a chance to read it yet.\n- just (very recently): I've just sent it.\n- so far (up to now, more may come): So far we've delivered six projects.\n\nWith just, already and yet, Americans often use the past simple too: 'I just sent it', 'Did you send it yet?' This is normal American English, but the present perfect is the safer choice in IELTS and formal writing."
+      }
+    ],
+    "examples": [
+      { "text": "I've worked with clients in the Gulf, Europe and North America.", "note": "experience, no finished time" },
+      { "text": "We launched the platform back in 2021, and so far we've onboarded 300 users.", "note": "finished time vs up to now" },
+      { "text": "I've been doing this for about nine years, mostly in construction." },
+      { "text": "Over the past few years, we've moved most of our work to fixed-price contracts." },
+      { "text": "Sorry, I haven't had a chance to review the drawings yet. I'll do it this afternoon." },
+      { "text": "A: When did you join the company? B: I joined in 2019.", "note": "'when' questions take the past simple" }
+    ],
+    "language": [
+      { "phrase": "I've worked with clients in", "meaning": "presents your experience with a region or industry", "example": "I've worked with clients in retail, healthcare and logistics." },
+      { "phrase": "so far we've delivered", "meaning": "the results up to now, with more to come", "example": "So far we've delivered four of the six modules." },
+      { "phrase": "I've been doing this for", "meaning": "says how long you have been in a job or activity", "example": "I've been doing this for over ten years, so I know the common problems." },
+      { "phrase": "we launched it back in", "meaning": "gives a past date; 'back' stresses it was some time ago", "example": "We launched it back in 2020, just before the market changed." },
+      { "phrase": "I haven't had a chance to ... yet", "meaning": "a polite way to say you have not done something so far", "example": "I haven't had a chance to look at the contract yet, but I will tonight." },
+      { "phrase": "over the past few years", "meaning": "the period from a few years ago until now (use the present perfect)", "example": "Over the past few years, our client base has doubled." }
+    ],
+    "mistakes": [
+      { "wrong": "I have met the client last week.", "right": "I met the client last week.", "why": "'last week' is a finished time, so use the past simple." },
+      { "wrong": "I work here since 2020.", "right": "I've worked here since 2020.", "why": "With since or for, for a situation that continues to now, use the present perfect (or present perfect continuous)." },
+      { "wrong": "I've been knowing him for years.", "right": "I've known him for years.", "why": "know is stative, so it does not take the continuous form." }
+    ],
+    "practice": [
+      { "id": "l006-p1", "kind": "mc", "prompt": "We ____ the new system in March.", "options": ["launched", "have launched", "have been launching"], "answer": "launched", "explanation": "'In March' is a finished time: past simple." },
+      { "id": "l006-p2", "kind": "mc", "prompt": "In my career so far, I ____ with clients in more than fifteen countries.", "options": ["have worked", "worked", "am working"], "answer": "have worked", "explanation": "'So far' means up to now: present perfect for experience." },
+      { "id": "l006-p3", "kind": "mc", "prompt": "She ____ here since 2018.", "options": ["has worked", "works", "worked"], "answer": "has worked", "explanation": "since + a starting point, still true now: present perfect." },
+      { "id": "l006-p4", "kind": "mc", "prompt": "So far this year, we ____ twelve projects.", "options": ["have completed", "have been completing", "complete"], "answer": "have completed", "explanation": "A number of finished results up to now takes the present perfect simple." },
+      { "id": "l006-p5", "kind": "gap", "prompt": "I ____ this job for about eight years, and I still enjoy it. (do)", "answer": "have been doing", "accept": ["'ve been doing", "have done", "'ve done"], "explanation": "An activity from the past until now, with 'for': present perfect continuous (or simple)." },
+      { "id": "l006-p6", "kind": "gap", "prompt": "When ____ you start working with them? (do)", "answer": "did", "accept": [], "explanation": "Questions with 'when' ask about a finished time: past simple." },
+      { "id": "l006-p7", "kind": "gap", "prompt": "We've been waiting for their reply ____ Monday. (for or since)", "answer": "since", "accept": [], "explanation": "since + a starting point (Monday); for + a length of time." },
+      { "id": "l006-p8", "kind": "correct", "prompt": "I have met the client last Tuesday.", "answer": "I met the client last Tuesday.", "accept": [], "explanation": "'Last Tuesday' is a finished time: use the past simple." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write the experience part of a client introduction or a LinkedIn summary: how long you've been doing this, who you've worked with, what you've delivered so far, and one thing you launched or finished at a specific time.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l006-e1", "kind": "mc", "prompt": "We ____ it back in 2020, and it's still our best-selling product.", "options": ["launched", "have launched", "have been launching"], "answer": "launched", "explanation": "'Back in 2020' is a finished time: past simple." },
+      { "id": "l006-e2", "kind": "gap", "prompt": "I ____ Daniel for over ten years. (know)", "answer": "have known", "accept": ["'ve known"], "explanation": "for + a period up to now, and know is stative: present perfect simple." },
+      { "id": "l006-e3", "kind": "correct", "prompt": "I work for this company since 2017.", "answer": "I have worked for this company since 2017.", "accept": ["I've worked for this company since 2017.", "I have been working for this company since 2017.", "I've been working for this company since 2017."], "explanation": "A situation from 2017 until now needs the present perfect, not the present simple." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: present perfect vs past simple", "query": "present perfect vs past simple english lesson" },
+      { "type": "youglish", "label": "Hear it: over the past few years", "phrase": "over the past few years" },
+      { "type": "dictionary", "label": "Look up: experience", "word": "experience" }
+    ],
+    "homework": "Write three true sentences about your career: one with 'since', one with 'for' and one with a past date. Use one of them in a conversation or email today."
+  },
+  {
+    "id": "lesson-007",
+    "number": 7,
+    "week": 2,
+    "stage": 1,
+    "focus": "function",
+    "title": "Introducing yourself and your company",
+    "objective": "By the end of this lesson you can give a clear 60-second introduction of yourself, your company and your relevant experience to a new client.",
+    "why": "New clients decide in the first minute whether you understand their world. A short, client-focused introduction sounds confident and opens the real conversation about their needs.",
+    "warmup": "If a new client said 'Tell me about yourself and your company', what would you say in the first three sentences?",
+    "teach": [
+      {
+        "heading": "A simple three-part structure",
+        "body": "A good 60-second introduction answers three questions in this order:\n\n- Who are you? Your name and role. (one sentence)\n- What do you do? What your company does and for whom. (two sentences)\n- Why should they care? What it means for them, plus relevant experience. (two or three sentences)\n\nThen stop and hand over with a question.\n\nB2 speakers often talk for three minutes about company history. Clients want the short version and a reason to keep listening."
+      },
+      {
+        "heading": "Mention past projects briefly",
+        "body": "One relevant example is more convincing than a long list. Choose a project close to the client's situation and give the result in one sentence.\n\n- We've helped companies like yours cut their estimating time by about a third.\n- Last year we did something similar for a hotel group in Miami.\n\nUse the present perfect for general experience (We've helped...) and the past simple for one project with a time (Last year we did...). This is lesson 6 in action."
+      },
+      {
+        "heading": "Turn features into benefits",
+        "body": "A feature is what you do or have. A benefit is what the client gets. Clients buy benefits.\n\n- Feature: We have a team in three time zones.\n- Benefit: What that means for you is that someone can answer your questions during your working day.\n\nUseful bridges: what that means for you is..., so you get..., which helps you...\n\nAfter every feature, ask yourself 'So what?' and then say the answer out loud."
+      },
+      {
+        "heading": "Hand over to the client",
+        "body": "End your introduction by inviting the client to talk. It shows interest, and you learn what to focus on.\n\n- But that's enough about us. Tell me a little about your goals for this year.\n- What's the biggest challenge you're facing with this right now?\n\nWhen they describe a need that matches your strength, say so: That's very much our sweet spot. A 'sweet spot' is the area where you are strongest."
+      }
+    ],
+    "examples": [
+      { "text": "A bit about us: we're a twelve-person engineering firm based in Austin, and we specialize in design for commercial buildings." },
+      { "text": "We specialize in cost estimates for mid-size construction projects.", "note": "specialize in + noun" },
+      { "text": "We've helped companies like yours move from spreadsheets to a proper estimating system." },
+      { "text": "We work in your time zone, so what that means for you is faster answers and no overnight delays.", "note": "feature, then benefit" },
+      { "text": "That's enough from me. Tell me a little about your goals for the next quarter." },
+      { "text": "Fast turnaround on detailed estimates? That's very much our sweet spot." }
+    ],
+    "language": [
+      { "phrase": "a bit about us", "meaning": "a relaxed way to start describing your company", "example": "A bit about us: we've been in business for 15 years and work mainly with architects." },
+      { "phrase": "we specialize in", "meaning": "the main area where you have expert skills (+ noun or -ing)", "example": "We specialize in renovation projects for restaurants and hotels." },
+      { "phrase": "we've helped companies like yours", "meaning": "shows relevant experience with similar clients", "example": "We've helped companies like yours open new locations on time and on budget." },
+      { "phrase": "what that means for you is", "meaning": "turns a feature into a benefit for the client", "example": "We test everything in-house. What that means for you is fewer problems after launch." },
+      { "phrase": "tell me a little about your goals", "meaning": "invites the client to share what they want to achieve", "example": "Before I go any further, tell me a little about your goals for this project." },
+      { "phrase": "that's very much our sweet spot", "meaning": "this is exactly the kind of work we are best at", "example": "Small, fast-moving retail projects? That's very much our sweet spot." }
+    ],
+    "mistakes": [
+      { "wrong": "We are specialized on residential projects.", "right": "We specialize in residential projects.", "why": "Use the active verb specialize with in. 'Specialized on' is wrong, and 'we are specialized' sounds unnatural for a company." },
+      { "wrong": "We have helped to companies like yours.", "right": "We have helped companies like yours.", "why": "help takes a direct object, with no preposition." },
+      { "wrong": "Let me introduce about our company.", "right": "Let me tell you a bit about our company.", "why": "introduce takes a direct object, so 'introduce about' is wrong. 'Tell you a bit about' sounds more natural." }
+    ],
+    "practice": [
+      { "id": "l007-p1", "kind": "mc", "prompt": "We ____ in cost estimation for commercial buildings.", "options": ["specialize", "specializing", "specialty"], "answer": "specialize", "explanation": "The verb is specialize, followed by in." },
+      { "id": "l007-p2", "kind": "mc", "prompt": "We have a 24-hour support team. What that ____ for you is that problems get fixed overnight.", "options": ["means", "says", "shows"], "answer": "means", "explanation": "The bridge from feature to benefit is 'what that means for you is'." },
+      { "id": "l007-p3", "kind": "mc", "prompt": "Feature: Our software is cloud-based. Benefit: ____", "options": ["You can check progress from anywhere, at any time.", "We use the cloud for everything.", "We bought the software in 2020."], "answer": "You can check progress from anywhere, at any time.", "explanation": "A benefit says what the client gets, not what you have." },
+      { "id": "l007-p4", "kind": "mc", "prompt": "That's enough about us. Tell me a ____ about your goals for this year.", "options": ["little", "few", "small"], "answer": "little", "explanation": "'Tell me a little about' is the natural, friendly invitation." },
+      { "id": "l007-p5", "kind": "gap", "prompt": "We've ____ companies like yours reduce their delivery times. (help)", "answer": "helped", "accept": [], "explanation": "Present perfect for general experience: we've helped." },
+      { "id": "l007-p6", "kind": "gap", "prompt": "Large renovation projects? That's very much our sweet ____.", "answer": "spot", "accept": [], "explanation": "A 'sweet spot' is the area where you are strongest." },
+      { "id": "l007-p7", "kind": "correct", "prompt": "We specialize on kitchen and bathroom design.", "answer": "We specialize in kitchen and bathroom design.", "accept": [], "explanation": "specialize takes the preposition in." },
+      { "id": "l007-p8", "kind": "correct", "prompt": "Let me introduce about our company and what we do.", "answer": "Let me tell you about our company and what we do.", "accept": ["Let me introduce our company and what we do.", "Let me tell you a bit about our company and what we do.", "Let me tell you a little about our company and what we do."], "explanation": "introduce takes a direct object, so drop 'about' or use 'tell you about'." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record a 60-second introduction of yourself and your company for a new client: who you are, what you specialize in, a client like theirs you've helped, one feature turned into a benefit, and a question about their goals.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l007-e1", "kind": "mc", "prompt": "Fast-turnaround projects are exactly what we're best at. They're very much our ____.", "options": ["sweet spot", "hot point", "sweet point"], "answer": "sweet spot", "explanation": "A 'sweet spot' is the kind of work you do best." },
+      { "id": "l007-e2", "kind": "gap", "prompt": "We have offices in three time zones. What that ____ for you is faster replies.", "answer": "means", "accept": [], "explanation": "'What that means for you is' turns a feature into a benefit." },
+      { "id": "l007-e3", "kind": "correct", "prompt": "We specialize on helping small hotels manage their bookings.", "answer": "We specialize in helping small hotels manage their bookings.", "accept": [], "explanation": "specialize takes in, followed by a noun or -ing." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: introducing your company to a client", "query": "how to introduce your company to a client in english" },
+      { "type": "youglish", "label": "Hear it: we specialize in", "phrase": "we specialize in" },
+      { "type": "dictionary", "label": "Look up: specialize", "word": "specialize" }
+    ],
+    "homework": "Write your 60-second introduction on one card. Read it aloud twice, then say it once without looking. Use it at your next call with a new client."
+  },
+  {
+    "id": "lesson-008",
+    "number": 8,
+    "week": 2,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Word families for skills and abilities",
+    "objective": "By the end of this lesson you can build the noun, verb, adjective and adverb forms of key skill words and use each one accurately.",
+    "why": "Many B2 errors are the right idea in the wrong form ('I have the able to'). Controlling word forms is part of Lexical Resource in IELTS and makes proposals and resumes sound precise.",
+    "warmup": "What is the difference between 'able', 'ability' and 'enable'? Can you use each one in a sentence about your work?",
+    "teach": [
+      {
+        "heading": "Choose the form by its position",
+        "body": "Learning a word as a family (verb, noun, adjective, adverb) lets you say the same idea in several ways and fixes many form errors. To choose the right form, look at where the gap is in the sentence.\n\n- After a, the, my or an adjective: a noun (a proven ability, full responsibility)\n- Before a noun or after be: an adjective (a capable manager, she is responsible)\n- After a subject or after to: a verb (it enables us, to enable)\n- Describing a verb: an adverb (act responsibly)"
+      },
+      {
+        "heading": "able, ability, enable, capable, capability",
+        "body": "- able (adjective): be able to do something. She's able to work under pressure.\n- ability (noun): the ability to do something. He has a proven ability to win new clients.\n- enable (verb): make something possible. The new software enables us to quote faster. Pattern: enable + person + to + verb.\n- capable (adjective): having the skill. She's highly capable. Pattern: capable of + noun or -ing, never 'capable to'.\n- capability (noun): what a person, team or system can do, often plural: our technical capabilities.\n- Negatives: unable, inability, incapable."
+      },
+      {
+        "heading": "responsible, responsibility, responsibly",
+        "body": "- responsible (adjective): responsible for + noun or -ing. I'm responsible for managing the budget.\n- responsibility (noun): a duty. Managing suppliers is my responsibility. Collocations: take full responsibility for, share responsibility, have a responsibility to.\n- responsibly (adverb): in a sensible, careful way. We source our materials responsibly.\n- irresponsible (adjective): the opposite.\n\nWatch the preposition: responsible for, not responsible of."
+      },
+      {
+        "heading": "Suffixes that tell you the form",
+        "body": "Word endings help you recognize and build forms.\n\n- -ity makes nouns from adjectives: able to ability, flexible to flexibility, reliable to reliability\n- -ment makes nouns from verbs: manage to management, develop to development, achieve to achievement\n- -ness makes nouns from adjectives: aware to awareness, effective to effectiveness\n- -ive makes adjectives: create to creative, decide to decisive\n- -ly makes adverbs: effective to effectively, responsible to responsibly\n\nWhen you learn a new skill word, write its whole family in your notebook."
+      }
+    ],
+    "examples": [
+      { "text": "She's a highly capable project manager who rarely misses a deadline." },
+      { "text": "He has a proven ability to turn unhappy clients into loyal ones.", "note": "ability to + verb" },
+      { "text": "As team lead, I take full responsibility for the delay, and here's how we'll fix it." },
+      { "text": "Our new tracking system enables us to update clients in real time.", "note": "enable + person + to + verb" },
+      { "text": "We have a strong track record of delivering on time and on budget." },
+      { "text": "I have hands-on experience with both the design and the installation side." }
+    ],
+    "language": [
+      { "phrase": "highly capable", "meaning": "very skilled and competent", "example": "We need a highly capable engineer to lead the site work." },
+      { "phrase": "a proven ability to", "meaning": "a skill that past results clearly show", "example": "She has a proven ability to manage difficult clients." },
+      { "phrase": "take full responsibility for", "meaning": "accept that something is completely your duty or your fault", "example": "I take full responsibility for the mistake in the invoice." },
+      { "phrase": "enables us to", "meaning": "makes it possible for us to", "example": "Our size enables us to respond to changes very quickly." },
+      { "phrase": "a strong track record", "meaning": "a history of good results over time", "example": "The firm has a strong track record in healthcare projects." },
+      { "phrase": "hands-on experience", "meaning": "practical experience from doing the work yourself", "example": "I have hands-on experience with every stage of the installation." }
+    ],
+    "mistakes": [
+      { "wrong": "I have the ability of working under pressure.", "right": "I have the ability to work under pressure.", "why": "The pattern is ability + to + verb." },
+      { "wrong": "She is capable to manage large teams.", "right": "She is capable of managing large teams.", "why": "The pattern is capable of + -ing. (Or use: able to manage.)" },
+      { "wrong": "I am responsible of the budget.", "right": "I am responsible for the budget.", "why": "responsible takes the preposition for." }
+    ],
+    "practice": [
+      { "id": "l008-p1", "kind": "mc", "prompt": "She has a proven ____ to win back unhappy clients.", "options": ["ability", "able", "capable"], "answer": "ability", "explanation": "After 'a proven' you need a noun: ability." },
+      { "id": "l008-p2", "kind": "mc", "prompt": "The new software ____ us to send estimates in half the time.", "options": ["enables", "is able", "capable"], "answer": "enables", "explanation": "enable + person + to + verb: it enables us to." },
+      { "id": "l008-p3", "kind": "mc", "prompt": "He is highly ____ of running the project on his own.", "options": ["capable", "able", "ability"], "answer": "capable", "explanation": "capable of + -ing; 'able of' is wrong." },
+      { "id": "l008-p4", "kind": "mc", "prompt": "Please dispose of the old equipment ____.", "options": ["responsibly", "responsible", "responsibility"], "answer": "responsibly", "explanation": "An adverb describes how you dispose of it." },
+      { "id": "l008-p5", "kind": "gap", "prompt": "Managing the supplier contracts is my ____. (responsible)", "answer": "responsibility", "accept": [], "explanation": "After 'my' you need a noun: responsibility." },
+      { "id": "l008-p6", "kind": "gap", "prompt": "Our team has the technical ____ to handle projects of this size. (capable)", "answer": "capability", "accept": ["capabilities"], "explanation": "After 'the technical' you need a noun: capability or capabilities." },
+      { "id": "l008-p7", "kind": "gap", "prompt": "The client was impressed by the ____ of our team. (flexible)", "answer": "flexibility", "accept": [], "explanation": "-ity turns the adjective flexible into a noun." },
+      { "id": "l008-p8", "kind": "correct", "prompt": "She is capable to manage teams across three countries.", "answer": "She is capable of managing teams across three countries.", "accept": ["She is able to manage teams across three countries."], "explanation": "capable takes of + -ing, not to + verb." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short skills paragraph about yourself, as if for a client proposal or resume. Use at least four of: highly capable, a proven ability to, take full responsibility for, enables us to, a strong track record, hands-on experience.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l008-e1", "kind": "mc", "prompt": "I'm ____ for all communication with the client.", "options": ["responsible", "responsibility", "responsibly"], "answer": "responsible", "explanation": "After be you need the adjective: responsible for." },
+      { "id": "l008-e2", "kind": "gap", "prompt": "This tool ____ us to track every order in real time. (able)", "answer": "enables", "accept": [], "explanation": "The verb from able is enable: it enables us to." },
+      { "id": "l008-e3", "kind": "correct", "prompt": "He has a proven ability of solving difficult technical problems.", "answer": "He has a proven ability to solve difficult technical problems.", "accept": [], "explanation": "The pattern is ability + to + verb." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: word families and suffixes", "query": "word families suffixes ity ment ness english vocabulary lesson" },
+      { "type": "dictionary", "label": "Look up: capability", "word": "capability" },
+      { "type": "youglish", "label": "Hear it: track record", "phrase": "track record" }
+    ],
+    "homework": "Choose three skill words from your own job (for example manage, analyze, deliver) and write each family in your notebook: verb, noun, adjective and adverb, with one example sentence each."
+  },
+  {
+    "id": "lesson-009",
+    "number": 9,
+    "week": 2,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Speaking Part 1: extending your answers",
+    "objective": "By the end of this lesson you can answer Part 1 questions with two or three natural sentences that add a reason, an example or a contrast.",
+    "why": "Part 1 is the examiner's first impression of your fluency. Short answers give nothing to mark, and memorized speeches are penalized, so band 8 needs natural, extended answers.",
+    "warmup": "If the examiner asks 'Do you enjoy your job?', what would you say? Count your sentences.",
+    "teach": [
+      {
+        "heading": "What Part 1 tests",
+        "body": "Part 1 lasts 4 to 5 minutes. The examiner asks simple questions about you: your work or studies, your home, and two or three everyday topics such as music, weather or weekends.\n\nThe questions are easy on purpose. The examiner is listening for whether you can answer naturally, with a little detail and good control of grammar and vocabulary.\n\nA one-word answer gives them nothing to mark. A long speech wastes time and sounds rehearsed. Aim for two or three sentences, about 15 to 20 seconds."
+      },
+      {
+        "heading": "The pattern: answer, reason, detail",
+        "body": "Use a simple three-step pattern.\n\n- Answer the question directly.\n- Give a reason: because, mainly because, since.\n- Add a detail: an example, a contrast with the past, or a 'but'.\n\nQ: Do you enjoy your work?\nA: Yeah, I really do. I'd say it's mainly because I deal with people from lots of different countries. For example, just last week I had calls with clients in Canada and Qatar.\n\nThis pattern feels natural, and it shows range: present tense, a reason, a past example."
+      },
+      {
+        "heading": "Sounding natural, not memorized",
+        "body": "Examiners are trained to spot memorized answers, and memorized answers do not show your real fluency. Warning signs: very formal words, a long speech with no pauses, and an answer that does not quite fit the question.\n\nInstead:\n- Start with a short, natural opener: Well..., Yeah, definitely. To be honest, not really.\n- Use spoken words, not essay words: 'plus' and 'a lot of' are fine here, 'furthermore' is not.\n- A mixed or negative answer is fine: It depends on the day.\n- Use real details from your life. They are easier to say fluently."
+      },
+      {
+        "heading": "Questions about work and studies",
+        "body": "You will almost always get a question about work or studies. Prepare the facts, not a script.\n\n- What do you do? Present simple for the job, present continuous for current projects (lesson 1).\n- Why did you choose this job? Past simple for the decision.\n- Has your job changed? Use 'these days, more than before'.\n- Do you still...? Use 'I used to, but not anymore'.\n\n'Used to + verb' describes past habits that stopped: I used to work weekends, but not anymore. Do not confuse it with 'be used to + noun or -ing', which means 'be familiar with': I'm used to working late."
+      }
+    ],
+    "examples": [
+      { "text": "Q: Do you work or study? A: I work. I'm an estimator for a construction company, so most of my day is pricing projects for clients." },
+      { "text": "Q: Do you like reading? A: To be honest, not really. I read a lot for work, so in the evening I'd rather watch something.", "note": "a negative answer is fine if you extend it" },
+      { "text": "Q: Do you use your phone a lot? A: Yeah, these days, more than before. I handle most client emails on it now." },
+      { "text": "Q: How do you usually spend your weekends? A: It depends on the day, really. Saturdays are for family, but on Sundays I usually catch up on work." },
+      { "text": "Q: Do you play any sports? A: I used to, but not anymore. I played soccer in college, but I just don't have the time now." },
+      { "text": "Q: Why did you choose your job? A: I'd say it's mainly because I've always liked numbers. For example, just last week I found a pricing error that saved a client a lot of money." }
+    ],
+    "language": [
+      { "phrase": "I'd say it's mainly because", "meaning": "introduces your main reason in a relaxed, spoken way", "example": "I'd say it's mainly because I like solving practical problems." },
+      { "phrase": "to be honest, not really", "meaning": "a natural, polite way to give a negative answer", "example": "Q: Do you watch much TV? A: To be honest, not really. I prefer podcasts." },
+      { "phrase": "it depends on the day", "meaning": "the answer changes; a good start for a mixed answer", "example": "Q: Do you work long hours? A: It depends on the day. Before a deadline, definitely." },
+      { "phrase": "for example, just last week", "meaning": "introduces a recent, real example", "example": "I travel quite a lot. For example, just last week I was in Riyadh for two days." },
+      { "phrase": "these days, more than before", "meaning": "shows a change between the past and now", "example": "Q: Do you shop online? A: Yeah, these days, more than before. It saves me a lot of time." },
+      { "phrase": "I used to, but not anymore", "meaning": "a past habit that has stopped", "example": "Q: Do you play video games? A: I used to, but not anymore. I just don't have the time." }
+    ],
+    "mistakes": [
+      { "wrong": "Q: Do you like cooking? A: Yes.", "right": "Q: Do you like cooking? A: Yes, I do, actually. I find it relaxing after work, especially on weekends.", "why": "A one-word answer gives the examiner nothing to assess. Add a reason and a detail." },
+      { "wrong": "I am used to play tennis, but not anymore.", "right": "I used to play tennis, but not anymore.", "why": "used to + verb = a past habit. 'Be used to' means 'be familiar with'." },
+      { "wrong": "Furthermore, reading enhances my cognitive abilities.", "right": "Plus, it helps me switch off after work.", "why": "Essay words sound memorized in Part 1. Use natural spoken language." }
+    ],
+    "practice": [
+      { "id": "l009-p1", "kind": "mc", "prompt": "Q: Do you like your job? The best answer is: ____", "options": ["Yes, I do, mostly. I'd say it's mainly because I get to work with people from all over the world.", "Yes.", "Yes, I like my job very much and furthermore my job is very good and interesting and I like it."], "answer": "Yes, I do, mostly. I'd say it's mainly because I get to work with people from all over the world.", "explanation": "Answer, then a reason: natural and the right length." },
+      { "id": "l009-p2", "kind": "mc", "prompt": "A good Part 1 answer is usually about ____.", "options": ["two or three sentences", "one word", "two minutes"], "answer": "two or three sentences", "explanation": "Two or three sentences, about 15 to 20 seconds, is the right length." },
+      { "id": "l009-p3", "kind": "mc", "prompt": "I ____ play tennis every week, but not anymore.", "options": ["used to", "am used to", "use to"], "answer": "used to", "explanation": "used to + verb describes a past habit that stopped." },
+      { "id": "l009-p4", "kind": "mc", "prompt": "Q: Do you read much? A: To be ____, not really. I prefer podcasts.", "options": ["honest", "true", "real"], "answer": "honest", "explanation": "The fixed phrase is 'to be honest'." },
+      { "id": "l009-p5", "kind": "gap", "prompt": "Q: Do you work from home? A: It ____ on the day. Usually I go to the office, but on Fridays I stay home. (one word)", "answer": "depends", "accept": [], "explanation": "'It depends on the day' introduces a mixed answer." },
+      { "id": "l009-p6", "kind": "gap", "prompt": "I'd say it's ____ because I like solving problems. (one word meaning 'mostly')", "answer": "mainly", "accept": ["mostly", "largely", "chiefly", "primarily"], "explanation": "'Mainly because' gives your main reason." },
+      { "id": "l009-p7", "kind": "gap", "prompt": "Q: Do you use social media? A: Yes, these days, ____ than before. I started using it for work last year, so I'm on it every day now. (one word)", "answer": "more", "accept": [], "explanation": "'These days, more than before' shows a change from the past." },
+      { "id": "l009-p8", "kind": "correct", "prompt": "I am used to play the guitar, but not anymore.", "answer": "I used to play the guitar, but not anymore.", "accept": [], "explanation": "For a past habit, use 'used to + verb', not 'be used to'." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer five Part 1 questions out loud and record yourself: Do you work or study? What do you like about your job? How do you usually spend your evenings? Do you read much? Has the way you work changed recently? Use answer, reason, detail each time.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l009-e1", "kind": "mc", "prompt": "In Part 1, after a direct answer, the best next step is to ____.", "options": ["give a reason or an example", "stop and wait for the next question", "give a long memorized speech on the topic"], "answer": "give a reason or an example", "explanation": "The pattern is answer, reason, detail." },
+      { "id": "l009-e2", "kind": "gap", "prompt": "Q: Do you still play soccer? A: I ____ to, but not anymore.", "answer": "used", "accept": [], "explanation": "'I used to, but not anymore' describes a past habit that stopped." },
+      { "id": "l009-e3", "kind": "gap", "prompt": "Q: Do you cook a lot? A: To be ____, not really. I'm usually too tired after work.", "answer": "honest", "accept": [], "explanation": "'To be honest, not really' is a natural way to give a negative answer." }
+    ],
+    "resources": [
+      { "type": "source", "label": "Try: IELTS sample Speaking questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: extending Part 1 answers", "query": "IELTS speaking part 1 how to extend your answers" },
+      { "type": "youglish", "label": "Hear it: to be honest", "phrase": "to be honest" }
+    ],
+    "homework": "Record yourself answering three Part 1 questions about your work. Listen back: did each answer have a reason and a detail, and was it under 25 seconds?"
+  },
+  {
+    "id": "lesson-010",
+    "number": 10,
+    "week": 2,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Sentence stress: which words to hit",
+    "objective": "By the end of this lesson you can stress the important words in a sentence so your meaning is clear and your speech has a natural beat.",
+    "why": "Listeners understand English by its stressed words. Clear stress makes you easier to follow on calls, even with an accent, and it is part of the Pronunciation score in IELTS Speaking.",
+    "warmup": "Say 'I'll get back to you on that' out loud. Which words did you make longer and louder?",
+    "teach": [
+      {
+        "heading": "Content words and function words",
+        "body": "English has a beat. In each sentence some words are stressed (longer, louder, higher) and others are reduced (short and quick).\n\n- Content words carry the meaning and are usually stressed: nouns, main verbs, adjectives, adverbs, numbers, negatives (can't, don't, never) and question words (what, where).\n- Function words hold the grammar and are usually reduced: a, the, to, of, for, and, at, is, are, can, you, it.\n\nI'll GET BACK to you on THAT. / We NEED it by FRIday.\n\nMany B2 speakers give every word the same weight. That sounds flat and makes the key words harder to hear."
+      },
+      {
+        "heading": "Hearing the beat",
+        "body": "In English, stressed syllables come at fairly regular intervals, and the small words in between are squeezed to fit.\n\nTap the table on each capital word:\n- CATS CHASE MICE.\n- The CATS will CHASE the MICE.\n- The CATS have been CHASing the MICE.\n\nThe second and third sentences have more words, but they take only a little longer, because there are still just three beats. The extra words get faster and weaker: to sounds like 'tuh', for like 'fer', and like 'n'.\n\nReduced words are not lazy speech. They are how native speakers make the important words stand out."
+      },
+      {
+        "heading": "Stressing new information",
+        "body": "Normally the last content word in a phrase gets the strongest stress. But when you correct something or give new information, move the stress to that word.\n\n- A: Is it due on Thursday? B: No, we need it by FRIday.\n- A: Is the file in your email? B: No, it's on the SHARED drive.\n- I didn't say the PRICE was wrong. I said the DATE was wrong.\n\nMoving the stress is a powerful tool with clients: it highlights exactly what changed, without extra words."
+      },
+      {
+        "heading": "A daily practice routine",
+        "body": "Use this routine with any work sentence.\n\n- Write the sentence and put the content words in capitals.\n- Say only the stressed words with a steady beat: GET BACK THAT.\n- Add the small words without changing the beat: I'll GET BACK to you on THAT.\n- Listen to native speakers say the same phrase on YouGlish and copy the rhythm.\n\nDo this with five sentences a day, and within a couple of weeks your speech will start to sound more natural."
+      }
+    ],
+    "examples": [
+      { "text": "I'll GET BACK to you on THAT.", "note": "reduced: I'll, to, you, on" },
+      { "text": "WHAT TIME WORKS for you?", "note": "'for you' is quick: fer-ya" },
+      { "text": "We NEED it by FRIday.", "note": "by is reduced" },
+      { "text": "Let me CHECK with the TEAM." },
+      { "text": "That SOUNDS about RIGHT." },
+      { "text": "A: Is the meeting on Monday? B: No, it's on TUESday.", "note": "the correction gets the strongest stress" }
+    ],
+    "language": [
+      { "phrase": "I'll get back to you on that", "meaning": "I'll reply later when I have the answer (stress: GET BACK, THAT)", "example": "Good question. I'll get back to you on that by the end of the day." },
+      { "phrase": "what time works for you", "meaning": "a polite way to ask someone to choose a time", "example": "I'd like to go through the drawings together. What time works for you tomorrow?" },
+      { "phrase": "we need it by Friday", "meaning": "gives a deadline; 'by' means 'no later than'", "example": "We need it by Friday so we can send the final version to the client on Monday." },
+      { "phrase": "it's on the shared drive", "meaning": "the file is in the team's shared online folder", "example": "The latest estimate? It's on the shared drive, in the March folder." },
+      { "phrase": "let me check with the team", "meaning": "I need to ask my colleagues before I can answer", "example": "I think we can do that, but let me check with the team first." },
+      { "phrase": "that sounds about right", "meaning": "that seems correct, approximately", "example": "A: So around six weeks for delivery? B: Yeah, that sounds about right." }
+    ],
+    "mistakes": [
+      { "wrong": "I WILL GET BACK TO YOU ON THAT. (every word stressed equally)", "right": "I'll GET BACK to you on THAT.", "why": "Stress only the content words and reduce the rest; equal stress sounds flat and robotic." },
+      { "wrong": "We need it BY Friday. (stress on 'by')", "right": "We NEED it by FRIday.", "why": "by is a function word, so it is reduced. The meaning is in NEED and FRIday." },
+      { "wrong": "I didn't say the price was WRONG. I said the date was WRONG. (correcting which item was wrong)", "right": "I didn't say the PRICE was wrong. I said the DATE was wrong.", "why": "Stress the word that carries the new or contrasting information (price vs date), not the word that stays the same." }
+    ],
+    "practice": [
+      { "id": "l010-p1", "kind": "mc", "prompt": "Which kind of word is usually stressed? ____", "options": ["nouns and main verbs", "articles like a and the", "prepositions like to and for"], "answer": "nouns and main verbs", "explanation": "Content words such as nouns and main verbs carry the meaning, so they are stressed." },
+      { "id": "l010-p2", "kind": "mc", "prompt": "Which group of words is usually reduced? ____", "options": ["a, the, to, for", "client, budget, Friday", "never, can't, don't"], "answer": "a, the, to, for", "explanation": "Function words like articles and prepositions are short and quick." },
+      { "id": "l010-p3", "kind": "mc", "prompt": "In 'What time works for you?', the word ____ is usually reduced, not stressed.", "options": ["for", "time", "works"], "answer": "for", "explanation": "for is a function word; time and works are content words." },
+      { "id": "l010-p4", "kind": "mc", "prompt": "A: Do we need it by Thursday? B: No, we need it by Friday. In B's answer, the strongest stress is on ____.", "options": ["Friday", "need", "by", "we"], "answer": "Friday", "explanation": "Friday is the new, corrected information." },
+      { "id": "l010-p5", "kind": "mc", "prompt": "'I didn't say the PRICE was wrong.' With stress on PRICE, this means: ____", "options": ["something else was wrong, not the price", "the price was definitely wrong", "I didn't say anything at all"], "answer": "something else was wrong, not the price", "explanation": "Contrastive stress points to the word being corrected." },
+      { "id": "l010-p6", "kind": "gap", "prompt": "Nouns, main verbs and adjectives are called ____ words, and they are usually stressed. (one word)", "answer": "content", "accept": [], "explanation": "Content words carry the meaning of the sentence." },
+      { "id": "l010-p7", "kind": "gap", "prompt": "In 'We need it by Friday', the two stressed words are 'need' and '____'.", "answer": "Friday", "accept": [], "explanation": "need and Friday are content words; we, it and by are reduced." },
+      { "id": "l010-p8", "kind": "correct", "prompt": "I'll get back to you in that.", "answer": "I'll get back to you on that.", "accept": ["I will get back to you on that."], "explanation": "The fixed phrase is 'get back to you on that'." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to say three sentences of your own about a real deadline, file or meeting at work. Say each one first as stressed words only, with a steady beat, and then as a full sentence with the small words reduced.",
+      "sentences": 3
+    },
+    "exit": [
+      { "id": "l010-e1", "kind": "mc", "prompt": "Which words are usually stressed in a sentence? ____", "options": ["content words such as nouns, main verbs and adjectives", "function words such as a, to and for", "every word equally"], "answer": "content words such as nouns, main verbs and adjectives", "explanation": "Content words carry the meaning, so they get the stress." },
+      { "id": "l010-e2", "kind": "mc", "prompt": "A: Is the meeting on Monday? B: No, it's on Tuesday. B stresses ____ most strongly.", "options": ["Tuesday", "it's", "on"], "answer": "Tuesday", "explanation": "Stress the word that carries the new or corrected information." },
+      { "id": "l010-e3", "kind": "gap", "prompt": "Function words like 'to', 'for' and 'the' are usually ____, which means short and quick. (one word, starts with r)", "answer": "reduced", "accept": [], "explanation": "Function words are reduced so the content words stand out." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: sentence stress in English", "query": "sentence stress content words function words english pronunciation" },
+      { "type": "youglish", "label": "Hear it: I'll get back to you", "phrase": "I'll get back to you" },
+      { "type": "youglish", "label": "Hear it: sounds about right", "phrase": "sounds about right" }
+    ],
+    "homework": "In your next call, say 'I'll get back to you on that' or 'Let me check with the team' with clear stress on the key words. Afterward, record one sentence from the call and check the beat."
+  }
+]

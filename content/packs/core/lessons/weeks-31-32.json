@@ -1,0 +1,2223 @@
+[
+  {
+    "id": "lesson-151",
+    "number": 151,
+    "week": 31,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Stance adverbs",
+    "objective": "By the end of this lesson you can show your attitude to what you say with sentence adverbs like admittedly and arguably.",
+    "why": "C2 speakers rarely state bare facts; they signal how sure they are and how they feel with one well-placed word. In IELTS this is a quick way to show precise stance, and with clients it lets you be honest without sounding blunt.",
+    "warmup": "Compare 'The price is high, but the quality is excellent' with 'Admittedly, the price is high, but the quality is excellent.' What does the word admittedly add?",
+    "teach": [
+      {
+        "heading": "What stance adverbs do",
+        "body": "Most adverbs describe how an action happens: She spoke frankly. A stance adverb is different. It comments on the whole sentence and tells the listener your attitude to it: Frankly, the plan won't work.\n\nThink of it as a short label you stick on your sentence: this is a guess, this is my honest view, this is a point I'm giving you. One word does the job of a whole clause:\n\n- Admittedly = I accept this point, even though it goes against my view.\n- Frankly = I'm going to be direct with you.\n\nB2 learners usually say I think or I have to say every time. Stance adverbs are shorter, more precise and sound more educated."
+      },
+      {
+        "heading": "Certainty and doubt",
+        "body": "These adverbs show how sure you are.\n\n- clearly, obviously, undoubtedly: you are sure. Clearly, we need more staff.\n- presumably: you are assuming, based on what you know. The client hasn't replied, so presumably they're still reviewing it.\n- apparently: you heard it from someone else. Apparently, the CEO is leaving.\n- arguably: you are making a claim that you think can be defended, but others might disagree. It often goes with a superlative or comparative: This is arguably our best product.\n\nArguably is a softener. Do not combine it with definitely or certainly; that cancels it out. Also, do not use presumably about your own plans. You know your plans, so you don't need to assume them."
+      },
+      {
+        "heading": "Attitude and honesty",
+        "body": "These adverbs show how you feel or how you want your words to be taken.\n\n- admittedly: you concede a point against your own argument. It is almost always followed by but: Admittedly, it's expensive, but it will last ten years.\n- frankly, honestly: you are about to be direct. Frankly, I don't think the design is ready.\n- understandably: the reaction makes sense. Understandably, the client was upset. A very natural pattern is and understandably so: The client was upset, and understandably so.\n- ideally: this is the best case, which may not happen. Ideally, we'd have two more weeks.\n- surprisingly, fortunately, unfortunately: your feeling about the fact."
+      },
+      {
+        "heading": "Position and punctuation",
+        "body": "Stance adverbs can go in three places.\n\n- At the start, followed by a comma. This is the most common and the strongest position: Admittedly, we were late.\n- In the middle, after be or the first auxiliary, usually without commas: The plan is arguably too ambitious. They have presumably seen the report.\n- At the end, after a comma, mostly in speech: We were late, admittedly.\n\nWatch out: moving the adverb can change the meaning. Frankly, he answered the question means I'm being frank about him. He answered the question frankly means he was the one being frank.\n\nUse one stance adverb per sentence. Two or three in one sentence sound nervous, not nuanced."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Admittedly, the first version had some bugs, but the update fixed all of them.",
+        "note": "concession followed by but"
+      },
+      {
+        "text": "This is arguably the most important hire we'll make this year.",
+        "note": "arguably + superlative, mid position"
+      },
+      {
+        "text": "They haven't called back, so presumably they went with another vendor.",
+        "note": "a reasonable assumption"
+      },
+      {
+        "text": "Frankly, I don't think we can deliver this by Friday without cutting corners."
+      },
+      {
+        "text": "The client was frustrated by the delay, and understandably so.",
+        "note": "and understandably so = their reaction makes sense"
+      },
+      {
+        "text": "Ideally, we'd sign the contract this week, but next Monday is fine too.",
+        "note": "best case, not a demand"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "admittedly",
+        "meaning": "I accept this point, even though it weakens my argument; usually followed by but",
+        "example": "Admittedly, our price is higher, but our support is available around the clock."
+      },
+      {
+        "phrase": "arguably",
+        "meaning": "one could reasonably claim this, though not everyone would agree",
+        "example": "Arguably, the biggest risk is not the cost but the timeline."
+      },
+      {
+        "phrase": "presumably",
+        "meaning": "I assume this is true, based on what I know",
+        "example": "Presumably, they'll want to see a demo before they sign."
+      },
+      {
+        "phrase": "frankly",
+        "meaning": "I'm going to be honest and direct with you",
+        "example": "Frankly, I think we're trying to do too much in one quarter."
+      },
+      {
+        "phrase": "and understandably so",
+        "meaning": "added after a reaction to say it makes sense",
+        "example": "The team was disappointed with the decision, and understandably so."
+      },
+      {
+        "phrase": "ideally",
+        "meaning": "in the best possible situation, which may not happen",
+        "example": "Ideally, I'd like the final draft by Thursday."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Admittedly, the price is high, so you should definitely buy it.",
+        "right": "Admittedly, the price is high, but the quality is excellent.",
+        "why": "Admittedly concedes a point against your view, so the next part should turn back with but."
+      },
+      {
+        "wrong": "Presumably, I will send you the report tomorrow.",
+        "right": "I'll send you the report tomorrow.",
+        "why": "Presumably means you are assuming. You don't need to assume your own plans."
+      },
+      {
+        "wrong": "This is arguably definitely the best option.",
+        "right": "This is arguably the best option.",
+        "why": "Arguably softens a claim; definitely makes it absolute. Using both cancels the meaning."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l151-p1",
+        "kind": "mc",
+        "prompt": "____, we should have caught the error earlier, but the data we received was incomplete.",
+        "options": ["Admittedly", "Presumably", "Hopefully", "Surprisingly"],
+        "answer": "Admittedly",
+        "accept": [],
+        "explanation": "Admittedly accepts a point against yourself and is followed by but."
+      },
+      {
+        "id": "l151-p2",
+        "kind": "mc",
+        "prompt": "The client hasn't replied, so ____ they're still reviewing the contract.",
+        "options": ["presumably", "frankly", "admittedly", "ideally"],
+        "answer": "presumably",
+        "accept": [],
+        "explanation": "Presumably signals a reasonable assumption based on what you know."
+      },
+      {
+        "id": "l151-p3",
+        "kind": "mc",
+        "prompt": "____, I don't think this design is good enough to show the client yet.",
+        "options": ["Frankly", "Presumably", "Ideally", "Understandably"],
+        "answer": "Frankly",
+        "accept": [],
+        "explanation": "Frankly introduces a direct, honest opinion."
+      },
+      {
+        "id": "l151-p4",
+        "kind": "gap",
+        "prompt": "____, we'd have two more weeks, but the launch date is fixed. (in the best possible situation)",
+        "answer": "ideally",
+        "accept": [],
+        "explanation": "Ideally describes the best case, which may not happen."
+      },
+      {
+        "id": "l151-p5",
+        "kind": "gap",
+        "prompt": "The client was upset about the delay, and ____ so: it was the second one this month. (it is easy to see why)",
+        "answer": "understandably",
+        "accept": [],
+        "explanation": "And understandably so says that the reaction makes sense."
+      },
+      {
+        "id": "l151-p6",
+        "kind": "gap",
+        "prompt": "This is ____ the most important decision we'll make this year. (one could reasonably claim)",
+        "answer": "arguably",
+        "accept": [],
+        "explanation": "Arguably makes a defensible claim and often goes with a superlative."
+      },
+      {
+        "id": "l151-p7",
+        "kind": "correct",
+        "prompt": "Admittedly, the price is high, and the quality is excellent.",
+        "answer": "Admittedly, the price is high, but the quality is excellent.",
+        "accept": [],
+        "explanation": "After admittedly, the second part turns back to your argument with but."
+      },
+      {
+        "id": "l151-p8",
+        "kind": "correct",
+        "prompt": "Presumable, the shipment will arrive on Monday.",
+        "answer": "Presumably, the shipment will arrive on Monday.",
+        "accept": ["Presumably the shipment will arrive on Monday."],
+        "explanation": "A stance adverb needs the -ly form: presumably."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short update to your manager about a current project. Use at least four different stance adverbs (for example admittedly, arguably, presumably, frankly, ideally) to show where you are sure, where you are guessing and where you are being honest.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l151-e1",
+        "kind": "mc",
+        "prompt": "The price is high, ____, but you get two years of free support.",
+        "options": ["admittedly", "presumably", "ideally"],
+        "answer": "admittedly",
+        "accept": [],
+        "explanation": "Admittedly concedes a weak point before you turn back with but."
+      },
+      {
+        "id": "l151-e2",
+        "kind": "gap",
+        "prompt": "The team was disappointed, and ____ so, after working all weekend. (it is easy to see why)",
+        "answer": "understandably",
+        "accept": [],
+        "explanation": "And understandably so says that a reaction makes sense."
+      },
+      {
+        "id": "l151-e3",
+        "kind": "correct",
+        "prompt": "This is arguable the best offer we've received.",
+        "answer": "This is arguably the best offer we've received.",
+        "accept": ["This is arguably the best offer we have received."],
+        "explanation": "The stance adverb is arguably; arguable is an adjective."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: sentence adverbs for opinion and stance",
+        "query": "sentence adverbs admittedly arguably presumably advanced english lesson"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: admittedly",
+        "phrase": "admittedly"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: arguably",
+        "word": "arguably"
+      }
+    ],
+    "homework": "In your next work email or message, use one stance adverb on purpose (for example admittedly or presumably). Before you send it, check the position and the comma."
+  },
+  {
+    "id": "lesson-152",
+    "number": 152,
+    "week": 31,
+    "stage": 4,
+    "focus": "function",
+    "title": "Disagreeing diplomatically with senior people",
+    "objective": "By the end of this lesson you can disagree with senior clients and managers respectfully while still making your point.",
+    "why": "Silence in front of a senior client can cost a project; bluntness can cost the relationship. C1-C2 professionals have a toolkit for saying 'I think you're wrong' in a way that senior people actually listen to.",
+    "warmup": "Think of the last time you disagreed with a manager or an important client. What exactly did you say, and how did they react?",
+    "teach": [
+      {
+        "heading": "Respect first, then the disagreement",
+        "body": "Before you disagree with a senior person, show that you have heard them. Name their point specifically, not with a general 'good idea'.\n\n- I take your point about speed, and I agree it matters.\n- I see why you want to launch in March.\n\nThen move to your view with a soft bridge: I see it slightly differently. The word slightly is doing real work: it says the gap between you is small, even when it isn't.\n\nWith respect can open a disagreement, but use it once and in a calm voice. With all due respect is different: in American English it often signals that the speaker is annoyed, and many listeners hear it as the start of an insult."
+      },
+      {
+        "heading": "Questions that challenge gently",
+        "body": "Questions are the safest way to challenge someone senior, because they let the other person find the problem themselves.\n\n- Help me understand how we'd cover the cost if sales are slow.\n- Have we considered the risk of losing our biggest client?\n- I wonder if we might test this with one team first.\n\nNotice the grammar: the risk of + -ing (the risk of losing), and I wonder if we might / could + base verb. Help me understand sounds curious, not aggressive, which is why American managers use it so often. Say it with interest, not with a sharp tone."
+      },
+      {
+        "heading": "Offering a different view",
+        "body": "When you state your own view, keep it about the plan, not the person, and support it with a fact.\n\n- I'd be cautious about promising a date we can't control. Our vendor has been late twice this year.\n- My concern is the budget. We're already 10 percent over.\n- One alternative might be a smaller pilot in June.\n\nI'd be cautious about + -ing is excellent with senior people: it sounds like professional advice, not opposition. Avoid You're wrong, That won't work and No. They make a senior person defend their status instead of thinking about your point."
+      },
+      {
+        "heading": "Knowing when to stop pushing",
+        "body": "Make your point clearly, maybe twice. If the senior person still disagrees, accept the decision and protect yourself in writing.\n\n- I've shared my concern. It's your call.\n- Understood. Let's go with your approach, and I'll flag it early if the timeline slips.\n\nThen send a short follow-up email that records the decision. This is not giving up. In American workplaces, people respect someone who disagrees clearly, then commits fully to the final decision. The phrase for this is disagree and commit."
+      }
+    ],
+    "examples": [
+      {
+        "text": "I take your point about cost. With respect, I see it slightly differently: cheaper materials could mean more returns.",
+        "note": "acknowledge, then disagree softly"
+      },
+      {
+        "text": "Help me understand how the team would manage two launches in the same week.",
+        "note": "a question that challenges"
+      },
+      {
+        "text": "Have we considered the risk of the client walking away if we raise prices now?"
+      },
+      {
+        "text": "I'd be cautious about committing to that date before we hear from the supplier.",
+        "note": "cautious about + -ing"
+      },
+      {
+        "text": "I wonder if we might run a small pilot first and decide after that.",
+        "note": "a very soft suggestion"
+      },
+      {
+        "text": "I've shared my concern, so it's your call. I'll make it work either way.",
+        "note": "knowing when to stop"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "with respect",
+        "meaning": "a polite way to start disagreeing with someone senior; use it once and calmly",
+        "example": "With respect, I don't think the numbers support a second office yet."
+      },
+      {
+        "phrase": "I see it slightly differently",
+        "meaning": "a soft way to say I disagree",
+        "example": "I see it slightly differently. I think the real problem is the onboarding, not the price."
+      },
+      {
+        "phrase": "I wonder if we might",
+        "meaning": "a very gentle way to suggest a different action",
+        "example": "I wonder if we might hold off on the announcement until the contract is signed."
+      },
+      {
+        "phrase": "have we considered the risk of",
+        "meaning": "a question that points to a danger without saying the plan is wrong; followed by -ing",
+        "example": "Have we considered the risk of overloading the support team during the launch?"
+      },
+      {
+        "phrase": "I'd be cautious about",
+        "meaning": "I advise care with this; followed by -ing",
+        "example": "I'd be cautious about offering a discount this early in the negotiation."
+      },
+      {
+        "phrase": "help me understand",
+        "meaning": "a curious, non-aggressive way to ask someone to explain or justify a plan",
+        "example": "Help me understand how this timeline works if the vendor delivers late."
+      },
+      {
+        "phrase": "it's your call",
+        "meaning": "you have the right to decide; I accept your decision",
+        "example": "I've shared my concerns, but it's your call."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "With all due respect, your plan is terrible.",
+        "right": "I see it slightly differently. My concern is the cost of the second phase.",
+        "why": "With all due respect followed by a harsh judgment sounds hostile. Focus on a specific concern instead."
+      },
+      {
+        "wrong": "You are wrong about the timeline.",
+        "right": "Help me understand how the timeline works if testing takes longer than expected.",
+        "why": "A direct accusation makes a senior person defend themselves. A question invites them to rethink."
+      },
+      {
+        "wrong": "I'd be cautious about to sign the contract this week.",
+        "right": "I'd be cautious about signing the contract this week.",
+        "why": "About is a preposition, so the verb after it takes the -ing form."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l152-p1",
+        "kind": "mc",
+        "prompt": "Your CEO wants to cut the testing phase. You say: '____ I see it slightly differently. Without testing, we could ship bugs to the client.'",
+        "options": ["With respect,", "You're wrong.", "No way.", "Listen,"],
+        "answer": "With respect,",
+        "accept": [],
+        "explanation": "With respect opens a disagreement politely; the others sound rude to a senior person."
+      },
+      {
+        "id": "l152-p2",
+        "kind": "mc",
+        "prompt": "I'd be cautious about ____ the price before we know their budget.",
+        "options": ["lowering", "lower", "to lower", "lowered"],
+        "answer": "lowering",
+        "accept": [],
+        "explanation": "Cautious about is followed by the -ing form."
+      },
+      {
+        "id": "l152-p3",
+        "kind": "mc",
+        "prompt": "____ how this timeline works if the vendor delivers late.",
+        "options": ["Help me understand", "Explain me", "Make me understand", "Tell me why you think how"],
+        "answer": "Help me understand",
+        "accept": [],
+        "explanation": "Help me understand is the natural, non-aggressive way to ask for a justification."
+      },
+      {
+        "id": "l152-p4",
+        "kind": "gap",
+        "prompt": "I wonder if we ____ delay the announcement by a week. (use a soft modal verb)",
+        "answer": "might",
+        "accept": ["could"],
+        "explanation": "I wonder if we might (or could) + base verb is a very gentle suggestion."
+      },
+      {
+        "id": "l152-p5",
+        "kind": "gap",
+        "prompt": "Have we considered the risk ____ losing our biggest client?",
+        "answer": "of",
+        "accept": [],
+        "explanation": "The fixed pattern is the risk of + -ing."
+      },
+      {
+        "id": "l152-p6",
+        "kind": "gap",
+        "prompt": "I'd be cautious ____ promising a date we can't control.",
+        "answer": "about",
+        "accept": [],
+        "explanation": "The phrase is cautious about + -ing."
+      },
+      {
+        "id": "l152-p7",
+        "kind": "correct",
+        "prompt": "I see it slightly different: the data points the other way.",
+        "answer": "I see it slightly differently: the data points the other way.",
+        "accept": [],
+        "explanation": "See is a verb, so it needs the adverb differently."
+      },
+      {
+        "id": "l152-p8",
+        "kind": "correct",
+        "prompt": "Have we considered the risk to lose the contract?",
+        "answer": "Have we considered the risk of losing the contract?",
+        "accept": [],
+        "explanation": "Use the risk of + -ing, not the risk to + verb."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to role-play a real disagreement from your work. Imagine a senior client or manager has proposed something you think is risky. Say out loud how you would acknowledge their point, ask one challenging question, give your view with a reason and, finally, accept their decision.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l152-e1",
+        "kind": "mc",
+        "prompt": "Your manager proposes a risky plan. The most diplomatic response is: '____ how we'd cover the cost if sales are slow.'",
+        "options": ["Help me understand", "You need to tell me", "Obviously you haven't thought about", "That's a bad idea, so explain"],
+        "answer": "Help me understand",
+        "accept": [],
+        "explanation": "Help me understand challenges the plan with curiosity, not attack."
+      },
+      {
+        "id": "l152-e2",
+        "kind": "gap",
+        "prompt": "With respect, I see it ____ differently. (a little)",
+        "answer": "slightly",
+        "accept": ["a little", "a bit", "somewhat"],
+        "explanation": "Slightly makes the disagreement sound small and polite."
+      },
+      {
+        "id": "l152-e3",
+        "kind": "correct",
+        "prompt": "Have we considered the risk to miss the deadline?",
+        "answer": "Have we considered the risk of missing the deadline?",
+        "accept": [],
+        "explanation": "The pattern is the risk of + -ing."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to disagree politely with your boss",
+        "query": "how to disagree politely with your boss in english business phrases"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: help me understand",
+        "phrase": "help me understand"
+      },
+      {
+        "type": "source",
+        "label": "Listen: HBR IdeaCast on workplace conversations",
+        "id": "src-07"
+      }
+    ],
+    "homework": "Think of one decision at work you quietly disagree with. Write the two sentences you would say to the decision-maker using I'd be cautious about and help me understand. If it's appropriate, actually say them this week."
+  },
+  {
+    "id": "lesson-153",
+    "number": 153,
+    "week": 31,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "Evaluative adjectives",
+    "objective": "By the end of this lesson you can judge ideas, arguments and plans with precise evaluative adjectives.",
+    "why": "Good and bad are B1 words. At C1-C2, and in IELTS essays, you show judgment by saying exactly how an idea is good or bad: convincing, logical, strong under pressure, or built on a mistake.",
+    "warmup": "A colleague shows you a plan that looks fine on the surface but depends on one unrealistic assumption. What word would you use to describe the plan?",
+    "teach": [
+      {
+        "heading": "Positive evaluation: compelling, sound, robust",
+        "body": "Each of these words praises a different quality.\n\n- compelling: so convincing that you want to agree. A compelling case, a compelling argument, compelling evidence, a compelling reason.\n- sound: logical, sensible and reliable. Sound reasoning, sound advice, sound judgment, a sound investment. Note: sound here has nothing to do with noise.\n- robust: strong enough to handle pressure, tests or criticism. Robust evidence, a robust system, a robust process, robust data.\n\nSo a plan can be sound (logical) but not compelling (it doesn't excite anyone), or compelling but not robust (it breaks under pressure)."
+      },
+      {
+        "heading": "Negative evaluation: flawed, questionable, dubious",
+        "body": "These words criticize, and they differ in strength.\n\n- questionable: there are good reasons to doubt it. It's polite and professional: a questionable assumption, a questionable decision, highly questionable.\n- flawed: it contains a mistake in its logic or design. A flawed argument, a flawed assumption, a flawed study. Fundamentally flawed means the mistake is at the base, so the whole thing fails.\n- dubious: probably not true, honest or valuable. It's stronger and can suggest dishonesty: dubious claims, of dubious value, a dubious source.\n\nCareful: I'm dubious about the plan means I doubt it. The plan is dubious means the plan itself looks suspicious."
+      },
+      {
+        "heading": "Collocations to learn as chunks",
+        "body": "These adjectives sound natural with certain nouns and adverbs. Learn the whole chunk.\n\n- a compelling case, compelling evidence\n- a sound argument, sound judgment\n- robust evidence, a robust system\n- a flawed assumption, fundamentally flawed, seriously flawed\n- highly questionable, a questionable decision\n- dubious claims, of dubious value\n\nNotice the adverbs: we say highly questionable, not very high questionable, and fundamentally flawed is more natural than highly flawed."
+      },
+      {
+        "heading": "Match the strength to your view",
+        "body": "Choose the word that matches how strongly you feel, and who you are talking to.\n\nFrom mild to strong criticism:\n- slightly questionable, questionable, highly questionable, dubious, fundamentally flawed\n\nWith a client or a senior person, stay in the mild part of the scale and focus on one point: One assumption here seems questionable to me. Calling a client's proposal dubious can sound like you think they're lying.\n\nIn an IELTS essay, these words make your evaluation precise: This argument is compelling at first, but it rests on a flawed assumption."
+      }
+    ],
+    "examples": [
+      {
+        "text": "She made a compelling case for hiring two more engineers, and the board agreed on the spot."
+      },
+      {
+        "text": "The reasoning behind the price increase is sound: our costs went up 18 percent.",
+        "note": "sound = logical"
+      },
+      {
+        "text": "We need a robust process for approving refunds, one that still works when we're busy.",
+        "note": "robust = holds up under pressure"
+      },
+      {
+        "text": "The forecast is fundamentally flawed because it assumes demand will never drop."
+      },
+      {
+        "text": "One or two of the figures in the report look highly questionable to me.",
+        "note": "professional, not aggressive"
+      },
+      {
+        "text": "The website makes some dubious claims about curing back pain in a week.",
+        "note": "dubious = probably not true"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "a compelling case",
+        "meaning": "an argument so convincing that people want to agree",
+        "example": "The sales team made a compelling case for expanding into Canada."
+      },
+      {
+        "phrase": "sound judgment",
+        "meaning": "the ability to make sensible, reliable decisions",
+        "example": "We trust her sound judgment, so we'll go with her recommendation."
+      },
+      {
+        "phrase": "robust evidence",
+        "meaning": "strong, reliable evidence that holds up when tested",
+        "example": "There's robust evidence that shorter meetings improve productivity."
+      },
+      {
+        "phrase": "fundamentally flawed",
+        "meaning": "wrong at its most basic level, so the whole thing fails",
+        "example": "The survey was fundamentally flawed because only managers answered it."
+      },
+      {
+        "phrase": "highly questionable",
+        "meaning": "there are strong reasons to doubt it",
+        "example": "Their claim that the software never crashes is highly questionable."
+      },
+      {
+        "phrase": "dubious claims",
+        "meaning": "statements that are probably not true or honest",
+        "example": "The ad was full of dubious claims about instant results."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Her argument was very compelled.",
+        "right": "Her argument was very compelling.",
+        "why": "The adjective is compelling. Compelled means forced to do something."
+      },
+      {
+        "wrong": "This decision is high questionable.",
+        "right": "This decision is highly questionable.",
+        "why": "Use the adverb highly before an adjective, not the adjective high."
+      },
+      {
+        "wrong": "Thank you for your proposal. Your figures are dubious.",
+        "right": "Thank you for your proposal. A couple of the figures seem questionable to me.",
+        "why": "Dubious can suggest dishonesty. With clients, choose a milder word and soften it."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l153-p1",
+        "kind": "mc",
+        "prompt": "The study used only twelve participants, so its conclusions are ____.",
+        "options": ["questionable", "robust", "compelling", "sound"],
+        "answer": "questionable",
+        "accept": [],
+        "explanation": "A tiny sample gives good reason to doubt the conclusions."
+      },
+      {
+        "id": "l153-p2",
+        "kind": "mc",
+        "prompt": "They made a ____ case for switching suppliers, and the board approved it the same day.",
+        "options": ["compelling", "dubious", "flawed", "questionable"],
+        "answer": "compelling",
+        "accept": [],
+        "explanation": "A compelling case is so convincing that people agree quickly."
+      },
+      {
+        "id": "l153-p3",
+        "kind": "mc",
+        "prompt": "We need a ____ backup system that keeps working even if the main server fails.",
+        "options": ["robust", "dubious", "compelling", "flawed"],
+        "answer": "robust",
+        "accept": [],
+        "explanation": "Robust describes something strong enough to handle pressure or failure."
+      },
+      {
+        "id": "l153-p4",
+        "kind": "gap",
+        "prompt": "The whole plan rests on a ____ assumption: that prices will never rise. (containing a basic mistake)",
+        "answer": "flawed",
+        "accept": ["fundamentally flawed", "faulty", "mistaken"],
+        "explanation": "A flawed assumption contains a mistake in its logic."
+      },
+      {
+        "id": "l153-p5",
+        "kind": "gap",
+        "prompt": "She gave me ____ advice: get everything in writing before you start. (logical and reliable)",
+        "answer": "sound",
+        "accept": ["good", "solid", "wise"],
+        "explanation": "Sound advice is sensible and reliable."
+      },
+      {
+        "id": "l153-p6",
+        "kind": "gap",
+        "prompt": "The model is ____ flawed: it ignores the biggest cost in the business. (at its most basic level)",
+        "answer": "fundamentally",
+        "accept": ["deeply", "seriously"],
+        "explanation": "Fundamentally flawed means the mistake is at the base of the idea."
+      },
+      {
+        "id": "l153-p7",
+        "kind": "correct",
+        "prompt": "Their reasoning was sound, so we rejected the proposal.",
+        "answer": "Their reasoning was flawed, so we rejected the proposal.",
+        "accept": ["Their reasoning was questionable, so we rejected the proposal.", "Their reasoning was dubious, so we rejected the proposal."],
+        "explanation": "You reject a proposal because its reasoning is flawed, not because it is sound."
+      },
+      {
+        "id": "l153-p8",
+        "kind": "correct",
+        "prompt": "This is a high questionable decision.",
+        "answer": "This is a highly questionable decision.",
+        "accept": [],
+        "explanation": "Use the adverb highly to make questionable stronger."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to evaluate a real plan, proposal or decision from your work or the news. Say what is strong about it and what is weak, using at least four of today's chunks, and keep the criticism professional.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l153-e1",
+        "kind": "mc",
+        "prompt": "The argument is ____: it assumes all customers behave exactly the same way.",
+        "options": ["fundamentally flawed", "highly compelling", "entirely sound"],
+        "answer": "fundamentally flawed",
+        "accept": [],
+        "explanation": "An argument built on an unrealistic base assumption is fundamentally flawed."
+      },
+      {
+        "id": "l153-e2",
+        "kind": "gap",
+        "prompt": "They presented ____ evidence: three years of data from 40 countries. (strong and reliable)",
+        "answer": "robust",
+        "accept": ["strong", "solid", "compelling"],
+        "explanation": "Robust evidence is strong and holds up when tested."
+      },
+      {
+        "id": "l153-e3",
+        "kind": "correct",
+        "prompt": "He made a compelled case for the merger.",
+        "answer": "He made a compelling case for the merger.",
+        "accept": [],
+        "explanation": "The collocation is a compelling case; compelled means forced."
+      }
+    ],
+    "resources": [
+      {
+        "type": "dictionary",
+        "label": "Look up: compelling",
+        "word": "compelling"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: fundamentally flawed",
+        "phrase": "fundamentally flawed"
+      },
+      {
+        "type": "youtube",
+        "label": "Watch: adjectives for evaluating arguments",
+        "query": "advanced english adjectives to evaluate arguments compelling flawed robust"
+      }
+    ],
+    "homework": "Read one opinion article or business post today. Write one sentence about it with a positive evaluative adjective and one with a negative one, for example: The main point is compelling, but the statistics are highly questionable."
+  },
+  {
+    "id": "lesson-154",
+    "number": 154,
+    "week": 31,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Writing: Task Response at band 9",
+    "objective": "By the end of this lesson you can meet the band 9 task response descriptor by answering the exact question asked, not the general topic, from start to finish.",
+    "why": "Task Response is a quarter of your Task 2 score, and it is where strong writers most often lose a band: their English is excellent, but they answer the topic instead of the question.",
+    "warmup": "The prompt says: 'Should employers allow staff to work from home?' If your essay explains why working from home is good for families, have you answered the question?",
+    "teach": [
+      {
+        "heading": "Band 7, 8 and 9 compared",
+        "body": "The public band descriptors move in small, important steps. In plain words:\n\n- Band 7: you address the main parts of the question, you have a clear position, and your ideas are supported, but some support is too general or loses focus.\n- Band 8: you sufficiently address all parts of the task, with a well-developed position and relevant, extended and supported ideas. There may be small gaps.\n- Band 9: you fully address all parts of the task with a fully developed position. Ideas are relevant, fully extended and well-supported, and lapses are extremely rare.\n\nThe difference between 7 and 9 is not fancy vocabulary. It is depth and precision: every part answered, every idea explained and supported, nothing off target."
+      },
+      {
+        "heading": "Fully addressing every part of the question",
+        "body": "Many prompts have two or three parts. Missing one caps your score.\n\n- Two questions: Why do people work longer hours today? Is this a positive or negative development? You must answer both.\n- Discuss both views and give your opinion: you need both views and your opinion.\n- To what extent do you agree? You need a clear degree: completely, mostly or only partly.\n\nRoutine: before you plan, underline every question word and every instruction. Number them. Your plan should have a place for each number, and your introduction should already show your answer to each one."
+      },
+      {
+        "heading": "Narrow prompts: the exact question, not the topic",
+        "body": "Examiners check whether you answer this question, not a similar one. Look for words that narrow the topic: who, where, when, which group, compared with what.\n\nPrompt: Should children start learning a foreign language in primary school?\n- Off target: Learning languages is useful for travel and careers.\n- On target: Starting a language at age six or seven gives children an accent and confidence that older learners rarely achieve.\n\nThe narrow words here are children, start and primary school. Every paragraph should mention or clearly connect to them. A quick test: if a sentence could appear in any essay about languages, it is too general."
+      },
+      {
+        "heading": "Relevance from start to finish",
+        "body": "Band 9 requires a clear position throughout the response. That means the same position in the introduction, in each topic sentence and in the conclusion. Don't write I agree in the introduction and it depends on the situation in the conclusion.\n\nAvoid memorized material. Examiners are trained to spot memorized introductions and general sentences, and they do not give credit for them. Lines like This is a controversial issue that has been debated for years waste words and show you are not answering the question.\n\nSentence check: for each sentence, ask: does this help answer the exact question? If not, delete it or connect it."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Prompt: Why do young people leave rural areas, and what can be done about it? Thesis: Young people mainly leave for jobs and education, so the most effective response is to bring remote work and college programs to rural towns.",
+        "note": "both parts answered in one sentence"
+      },
+      {
+        "text": "While remote work saves employers money on office space, I would argue that it weakens the training of junior staff.",
+        "note": "about employers, as the prompt asks"
+      },
+      {
+        "text": "This essay fully addresses all parts of the task: it explains the causes and then evaluates whether the trend is positive.",
+        "note": "how to describe a band 9 response"
+      },
+      {
+        "text": "The writer presents a fully developed position, supported by specific examples from healthcare and education."
+      },
+      {
+        "text": "The second body paragraph is relevant but not sufficiently developed: it gives a reason without an example.",
+        "note": "a typical band 7 problem"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "fully addresses all parts",
+        "meaning": "answers every part of the question completely; band 9 wording",
+        "example": "To reach band 9, the essay must fully address all parts of the task, not just the first question."
+      },
+      {
+        "phrase": "a fully developed position",
+        "meaning": "a clear opinion that is explained and supported in depth",
+        "example": "Her essay presents a fully developed position on public transport funding."
+      },
+      {
+        "phrase": "relevant, extended and supported ideas",
+        "meaning": "ideas that answer the question, are explained and are backed with reasons or examples",
+        "example": "Each body paragraph needs relevant, extended and supported ideas, not a list of points."
+      },
+      {
+        "phrase": "well-supported",
+        "meaning": "backed up with clear reasons, evidence or examples",
+        "example": "The argument about costs is well-supported by the example of New York's subway."
+      },
+      {
+        "phrase": "sufficiently developed",
+        "meaning": "explained in enough detail to be convincing",
+        "example": "The idea is good, but it is not sufficiently developed in the second paragraph."
+      },
+      {
+        "phrase": "a clear position throughout the response",
+        "meaning": "the same opinion from the introduction to the conclusion",
+        "example": "Keep a clear position throughout the response; don't change your mind in the conclusion."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Prompt about the effects of tourism on local residents. Body: Tourism brings many benefits to tourists, such as relaxation and new experiences.",
+        "right": "Tourism affects local residents in two main ways: it creates jobs, but it also pushes up housing costs.",
+        "why": "The prompt is about local residents, not tourists. Answer the narrow question."
+      },
+      {
+        "wrong": "Introduction: This is a controversial issue, and people have different opinions about it.",
+        "right": "Introduction: I would argue that the benefits of a four-day week for employees outweigh the costs to employers.",
+        "why": "Memorized, general openings get no credit. State your position on the exact question."
+      },
+      {
+        "wrong": "Prompt: Why is this happening, and is it positive or negative? The essay only explains the causes.",
+        "right": "One paragraph explains the causes; another clearly evaluates whether the trend is positive or negative.",
+        "why": "Missing one part of a two-part question means the task is not fully addressed."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l154-p1",
+        "kind": "mc",
+        "prompt": "The prompt asks: 'Why do people work longer hours today, and is this a positive or negative development?' An essay that only explains the causes ____.",
+        "options": ["does not fully address all parts of the task", "fully addresses all parts of the task", "presents a fully developed position"],
+        "answer": "does not fully address all parts of the task",
+        "accept": [],
+        "explanation": "A two-part question needs both parts answered."
+      },
+      {
+        "id": "l154-p2",
+        "kind": "mc",
+        "prompt": "Prompt: 'Should employers allow staff to work from home?' The best topic sentence is: '____'",
+        "options": ["Employers who allow remote work can cut office costs significantly.", "Technology has changed our lives in many ways.", "Working from home is a popular topic today."],
+        "answer": "Employers who allow remote work can cut office costs significantly.",
+        "accept": [],
+        "explanation": "It answers the exact question from the employer's point of view; the others are general."
+      },
+      {
+        "id": "l154-p3",
+        "kind": "mc",
+        "prompt": "At band 9, the writer must keep a clear position ____.",
+        "options": ["throughout the response", "only in the conclusion", "only in the introduction"],
+        "answer": "throughout the response",
+        "accept": [],
+        "explanation": "The position must be clear and consistent from start to finish."
+      },
+      {
+        "id": "l154-p4",
+        "kind": "gap",
+        "prompt": "At band 9, ideas are relevant, fully extended and well-____. (backed up with reasons and examples)",
+        "answer": "supported",
+        "accept": [],
+        "explanation": "Well-supported ideas are backed up with reasons, evidence or examples."
+      },
+      {
+        "id": "l154-p5",
+        "kind": "gap",
+        "prompt": "A band 8 response ____ addresses all parts of the task, while a band 9 response fully addresses them. (enough, but not completely)",
+        "answer": "sufficiently",
+        "accept": [],
+        "explanation": "Band 8 uses the word sufficiently; band 9 uses fully."
+      },
+      {
+        "id": "l154-p6",
+        "kind": "gap",
+        "prompt": "An essay that says 'I agree' in the introduction and 'it depends' in the conclusion does not keep a clear position ____ the response.",
+        "answer": "throughout",
+        "accept": [],
+        "explanation": "A clear position throughout means the same view from start to finish."
+      },
+      {
+        "id": "l154-p7",
+        "kind": "correct",
+        "prompt": "A band 9 essay presents a partly developed position.",
+        "answer": "A band 9 essay presents a fully developed position.",
+        "accept": [],
+        "explanation": "Band 9 requires a fully developed position."
+      },
+      {
+        "id": "l154-p8",
+        "kind": "correct",
+        "prompt": "Examiners give extra credit for memorized material that is not related to the question.",
+        "answer": "Examiners give no credit for memorized material that is not related to the question.",
+        "accept": ["Examiners do not give credit for memorized material that is not related to the question.", "Examiners don't give credit for memorized material that is not related to the question."],
+        "explanation": "Memorized, unrelated material earns no credit and shows you are not answering the question."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language and method on this prompt: 'Some people think that companies should pay for their employees' further education. To what extent do you agree?' First list the narrow words in the prompt. Then write a thesis statement and two topic sentences that answer the exact question.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l154-e1",
+        "kind": "mc",
+        "prompt": "Prompt: 'Do the advantages of online selling for small businesses outweigh the disadvantages?' The best essay plan is: ____",
+        "options": ["advantages and disadvantages for small businesses, then a clear judgment", "the history of online shopping and its effect on society", "advantages for customers, then a conclusion that says it depends"],
+        "answer": "advantages and disadvantages for small businesses, then a clear judgment",
+        "accept": [],
+        "explanation": "It answers the exact question (small businesses) and gives a clear position."
+      },
+      {
+        "id": "l154-e2",
+        "kind": "gap",
+        "prompt": "A band 9 essay ____ addresses all parts of the task. (completely)",
+        "answer": "fully",
+        "accept": [],
+        "explanation": "Band 9 wording: fully addresses all parts of the task."
+      },
+      {
+        "id": "l154-e3",
+        "kind": "correct",
+        "prompt": "To be relevant, every paragraph should discuss the general topic, not the exact question.",
+        "answer": "To be relevant, every paragraph should discuss the exact question, not the general topic.",
+        "accept": [],
+        "explanation": "Relevance means answering the exact question, not writing about the general topic."
+      }
+    ],
+    "resources": [
+      {
+        "type": "source",
+        "label": "Read: IELTS scoring in detail",
+        "id": "src-28"
+      },
+      {
+        "type": "youtube",
+        "label": "Watch: task response for a high band",
+        "query": "ielts writing task 2 task response band 9 answer the exact question"
+      },
+      {
+        "type": "source",
+        "label": "Read: IELTS sample test questions",
+        "id": "src-27"
+      }
+    ],
+    "homework": "Take one Task 2 prompt from the IELTS sample questions. Underline the narrow words and number every part of the question. Then write only your thesis sentence and check that it answers every numbered part."
+  },
+  {
+    "id": "lesson-155",
+    "number": 155,
+    "week": 31,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Understatement and irony",
+    "objective": "By the end of this lesson you can recognize and use understatement and light irony the way Americans do in conversation.",
+    "why": "Americans often say less than they mean, or the opposite of what they mean. If you take these phrases literally, you miss the real message; if you use them well, you sound relaxed and native-like in small talk.",
+    "warmup": "After a terrible meeting, your American colleague says, 'Well, that went well.' What does she really mean, and how would you reply?",
+    "teach": [
+      {
+        "heading": "Understatement: saying less than you mean",
+        "body": "Understatement makes a bad situation sound smaller. It keeps the mood calm and often adds a little humor.\n\n- not the best = bad. That wasn't the best presentation I've given.\n- not ideal = a real problem. The timing is not ideal.\n- it's been a bit of a week = this week was hard and tiring.\n- I've had better days = today is bad.\n- could be worse = it's bad, but I'm staying positive.\n\nIt also works for good things. In American English, not bad at all said with a smile means pretty good, even impressive.\n\nThe listener is expected to understand the real size of the problem. So when someone says it's been a bit of a week, a kind response is: Oh no, what happened?"
+      },
+      {
+        "heading": "Irony and sarcasm: tone tells you",
+        "body": "Irony means saying the opposite of what you mean. Sarcasm is irony used to criticize or complain.\n\n- Well, that went well. (after a disaster) = that went badly.\n- Great. Just great. (when the printer breaks) = this is annoying.\n- Oh, perfect timing. (the fire alarm during a demo) = terrible timing.\n\nHow do you know? Context first: the words don't match the situation. Then tone: ironic phrases are often said flat and slow, or with exaggerated stress on the key word, sometimes with a sigh, a pause or a small laugh. Written down, the same words are easy to misread, which is why irony is risky in email."
+      },
+      {
+        "heading": "Responding to irony and understatement",
+        "body": "Play along lightly. You don't need to explain the joke.\n\n- A: Well, that went well. B: Yeah, not our finest moment.\n- A: It's been a bit of a week. B: Tell me about it. (= I feel the same; I agree completely)\n- A: Could be worse. B: True. At least we have the backup.\n\nThen, if it's work, move to action: Let's figure out what went wrong. If you're not sure whether someone is being ironic, ask a light question instead of guessing: Rough meeting?"
+      },
+      {
+        "heading": "When to avoid irony with international clients",
+        "body": "Use irony only with people who know you well and share your context. Avoid it:\n\n- in emails and chat, where there is no tone of voice;\n- with clients whose first language is not English, who may take it literally;\n- when someone is upset or the stakes are high.\n\nUnderstatement is safer, but don't let it hide important information. Telling a client the delivery date is not ideal may sound like a small issue. Add the facts: The shipment is three days late. Here's what we're doing about it."
+      }
+    ],
+    "examples": [
+      {
+        "text": "It's been a bit of a week: two server crashes and a client audit.",
+        "note": "understatement: a very hard week"
+      },
+      {
+        "text": "Not bad at all! You put this deck together in one afternoon?",
+        "note": "sincere praise"
+      },
+      {
+        "text": "Well, that went well. Okay, let's figure out what to fix before Thursday.",
+        "note": "irony, then action"
+      },
+      {
+        "text": "We lost a day, but we didn't lose the client. Could be worse."
+      },
+      {
+        "text": "A: How's your Monday? B: I've had better days, honestly.",
+        "note": "understatement: today is bad"
+      },
+      {
+        "text": "A: These deadlines are crazy. B: Tell me about it.",
+        "note": "strong agreement"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "not the best",
+        "meaning": "understatement for bad or poor",
+        "example": "That wasn't the best call I've ever had with a client."
+      },
+      {
+        "phrase": "it's been a bit of a week",
+        "meaning": "understatement: this week has been hard and stressful",
+        "example": "Sorry for the slow reply. It's been a bit of a week."
+      },
+      {
+        "phrase": "that went well",
+        "meaning": "often ironic, said after something went badly",
+        "example": "The demo crashed twice. Well, that went well."
+      },
+      {
+        "phrase": "not bad at all",
+        "meaning": "in American English, pretty good or impressive",
+        "example": "A 20 percent increase in one quarter? Not bad at all."
+      },
+      {
+        "phrase": "could be worse",
+        "meaning": "it's bad, but I'm staying positive",
+        "example": "We missed the flight but got seats on the next one. Could be worse."
+      },
+      {
+        "phrase": "I've had better days",
+        "meaning": "understatement: today is going badly",
+        "example": "How am I? Well, I've had better days, but I'll survive."
+      },
+      {
+        "phrase": "tell me about it",
+        "meaning": "I completely agree; I've had the same experience",
+        "example": "A: This traffic is unbelievable. B: Tell me about it."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Manager, after a failed demo: Well, that went well. You: Yes, I'm glad you liked it!",
+        "right": "Manager: Well, that went well. You: Yeah, not our finest moment. Let's look at what went wrong.",
+        "why": "After a disaster, that went well is ironic. Taking it literally sounds like you missed the situation."
+      },
+      {
+        "wrong": "Email to a client: Thanks so much for the urgent request at 6 p.m. on a Friday. Perfect timing.",
+        "right": "Thanks for sending this. I can get it to you by noon on Monday.",
+        "why": "Sarcasm in writing has no tone to soften it and can damage the relationship."
+      },
+      {
+        "wrong": "To a client: The delivery date is not ideal.",
+        "right": "The delivery will be three days late. Here's our plan to make up the time.",
+        "why": "With clients, understatement can hide how serious a problem is. Add the facts."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l155-p1",
+        "kind": "mc",
+        "prompt": "A colleague says, 'It's been a bit of a week.' She means her week has been ____.",
+        "options": ["hard and tiring", "relaxing", "short", "boring"],
+        "answer": "hard and tiring",
+        "accept": [],
+        "explanation": "It's been a bit of a week is understatement for a difficult week."
+      },
+      {
+        "id": "l155-p2",
+        "kind": "mc",
+        "prompt": "After a meeting where the client shouted and canceled the order, your manager says flatly, 'Well, that went well.' She means the meeting went ____.",
+        "options": ["badly", "well", "quickly"],
+        "answer": "badly",
+        "accept": [],
+        "explanation": "The words don't match the situation, so they are ironic."
+      },
+      {
+        "id": "l155-p3",
+        "kind": "mc",
+        "prompt": "Your client tries your new app and says, 'Not bad at all!' with a smile. In American English, this means the app is ____.",
+        "options": ["pretty good", "terrible", "barely acceptable"],
+        "answer": "pretty good",
+        "accept": [],
+        "explanation": "Not bad at all, said warmly, is understated praise."
+      },
+      {
+        "id": "l155-p4",
+        "kind": "gap",
+        "prompt": "A: How are you holding up? B: Honestly, I've had ____ days. (understatement: today is bad)",
+        "answer": "better",
+        "accept": [],
+        "explanation": "I've had better days means today is going badly."
+      },
+      {
+        "id": "l155-p5",
+        "kind": "gap",
+        "prompt": "A: We lost the files, but we still have last week's backup. B: Well, it ____ be worse.",
+        "answer": "could",
+        "accept": [],
+        "explanation": "Could be worse means it's bad, but there's a positive side."
+      },
+      {
+        "id": "l155-p6",
+        "kind": "gap",
+        "prompt": "A: These deadlines are crazy. B: Tell me ____ it. (I completely agree)",
+        "answer": "about",
+        "accept": [],
+        "explanation": "Tell me about it means I've had the same experience; I agree."
+      },
+      {
+        "id": "l155-p7",
+        "kind": "correct",
+        "prompt": "I've had more good days.",
+        "answer": "I've had better days.",
+        "accept": ["I have had better days."],
+        "explanation": "The fixed phrase is I've had better days."
+      },
+      {
+        "id": "l155-p8",
+        "kind": "correct",
+        "prompt": "It's been a bit of week.",
+        "answer": "It's been a bit of a week.",
+        "accept": ["It has been a bit of a week."],
+        "explanation": "The fixed phrase needs the article: a bit of a week."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to describe out loud a recent bad day or week at work, the way an American would in small talk with a colleague. Use understatement, then add one ironic comment and one positive line (for example could be worse).",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l155-e1",
+        "kind": "mc",
+        "prompt": "Your colleague looks at the long line of angry customers and says, 'Great. This is going to be fun.' She is being ____.",
+        "options": ["ironic", "sincere", "enthusiastic"],
+        "answer": "ironic",
+        "accept": [],
+        "explanation": "She says the opposite of what she means: the situation will not be fun."
+      },
+      {
+        "id": "l155-e2",
+        "kind": "gap",
+        "prompt": "The server is down and the client is waiting, so today is not the ____ day. (understatement: a bad day)",
+        "answer": "best",
+        "accept": ["greatest"],
+        "explanation": "Not the best is understatement for bad."
+      },
+      {
+        "id": "l155-e3",
+        "kind": "correct",
+        "prompt": "Not bad in all, your presentation was really clear.",
+        "answer": "Not bad at all, your presentation was really clear.",
+        "accept": [],
+        "explanation": "The phrase is not bad at all, which means pretty good."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: American sarcasm and understatement",
+        "query": "american sarcasm and understatement english conversation lesson"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: could be worse",
+        "phrase": "could be worse"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: understatement",
+        "word": "understatement"
+      }
+    ],
+    "homework": "Watch ten minutes of an American sitcom or talk show and note one example of understatement or irony. Write down the exact words, what the person really meant and what told you (context or tone)."
+  },
+  {
+    "id": "lesson-156",
+    "number": 156,
+    "week": 32,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Advanced relative structures",
+    "objective": "By the end of this lesson you can write sophisticated sentences with whereby, in which case, some of whom and the extent to which.",
+    "why": "These structures let you join ideas in one precise, elegant sentence instead of two short ones. They are a clear marker of C1-C2 grammatical range in IELTS and make formal reports and proposals read smoothly.",
+    "warmup": "How would you join these two sentences into one? 'We interviewed ten candidates. Some of them had no experience.'",
+    "teach": [
+      {
+        "heading": "Preposition + which or whom",
+        "body": "In formal writing, a preposition can move to the front of a relative clause.\n\n- Informal: the client we sent the proposal to\n- Formal: the client to whom we sent the proposal\n- Informal: the system we rely on\n- Formal: the system on which we rely\n\nTwo rules. After a preposition, use whom for people and which for things. Never use who or that directly after a preposition: to who and on that are wrong.\n\nIn conversation, Americans almost always use the informal version. Use the formal one in reports, proposals and IELTS essays."
+      },
+      {
+        "heading": "whereby for methods and systems",
+        "body": "Whereby means by which or under which. It introduces how a system, arrangement or agreement works.\n\n- We use a system whereby clients pay in three installments.\n- They reached an agreement whereby the supplier covers shipping costs.\n\nIt follows nouns like system, arrangement, agreement, process, scheme and method. It is formal, so it suits contracts, proposals and essays, not chat.\n\nDon't confuse it with whereas, which shows contrast: Our prices are fixed, whereas theirs change monthly."
+      },
+      {
+        "heading": "Quantifier + of whom or of which",
+        "body": "To say something about part of a group you just mentioned, use a quantifier + of whom (people) or of which (things), after a comma.\n\n- We interviewed ten candidates, some of whom had no experience.\n- We received five bids, none of which met our budget.\n- I sent three reminders, all of which were ignored.\n\nCommon quantifiers: some, many, most, all, none, both, neither, a few, two, half, the majority.\n\nThe classic B2 error is a comma followed by of them: We have many clients, most of them are in Texas. That joins two full sentences with only a comma. Use most of whom, or start a new sentence."
+      },
+      {
+        "heading": "Sentence relatives: in which case, at which point, by which time",
+        "body": "These refer back to the whole situation in the first part of the sentence.\n\n- in which case = if that happens: The client may reject the design, in which case we'll start again.\n- at which point = at that moment: The talks went on until midnight, at which point everyone agreed to stop.\n- by which time = before or at that later time, often with will have or had: The parts arrive in May, by which time the busy season will have started.\n\nThe extent to which is a noun phrase meaning how much: We don't know the extent to which the delay affected sales. It is very common in IELTS questions and academic writing."
+      }
+    ],
+    "examples": [
+      {
+        "text": "We set up an arrangement whereby the client approves each phase before we invoice.",
+        "note": "whereby = under which"
+      },
+      {
+        "text": "We contacted twelve former clients, most of whom agreed to give a reference.",
+        "note": "quantifier + of whom"
+      },
+      {
+        "text": "The vendor may miss the deadline, in which case we'll switch to our backup supplier."
+      },
+      {
+        "text": "The call ran for two hours, at which point the client finally agreed to the price."
+      },
+      {
+        "text": "The new office opens in October, by which time we will have hired twenty people.",
+        "note": "often with the future perfect"
+      },
+      {
+        "text": "The survey measured the extent to which remote work affects productivity."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "whereby",
+        "meaning": "by which or under which; explains how a system or agreement works",
+        "example": "We introduced a policy whereby every project has one named owner."
+      },
+      {
+        "phrase": "in which case",
+        "meaning": "if that happens",
+        "example": "The flight may be delayed, in which case I'll join the call from the airport."
+      },
+      {
+        "phrase": "by which time",
+        "meaning": "before or at that later point",
+        "example": "The report will be ready on Friday, by which time the client will have left for vacation."
+      },
+      {
+        "phrase": "some of whom",
+        "meaning": "a part of the group of people just mentioned",
+        "example": "We hired six interns, some of whom stayed on as full-time staff."
+      },
+      {
+        "phrase": "the extent to which",
+        "meaning": "how much; to what degree",
+        "example": "We need to understand the extent to which price affects customer loyalty."
+      },
+      {
+        "phrase": "at which point",
+        "meaning": "at that moment; and then",
+        "example": "The client asked for a third revision, at which point we raised the fee."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We invited forty guests, some of who were clients.",
+        "right": "We invited forty guests, some of whom were clients.",
+        "why": "After a preposition like of, use whom, not who."
+      },
+      {
+        "wrong": "We have many clients, most of them are in Texas.",
+        "right": "We have many clients, most of whom are in Texas.",
+        "why": "Of them after a comma creates two sentences joined by a comma. Use of whom or of which."
+      },
+      {
+        "wrong": "This is the platform on that we built the app.",
+        "right": "This is the platform on which we built the app.",
+        "why": "Never use that directly after a preposition. Use which for things."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l156-p1",
+        "kind": "mc",
+        "prompt": "We met three suppliers, two of ____ offered a discount.",
+        "options": ["whom", "who", "them", "which"],
+        "answer": "whom",
+        "accept": [],
+        "explanation": "For people after of in a relative clause, use whom."
+      },
+      {
+        "id": "l156-p2",
+        "kind": "mc",
+        "prompt": "We introduced a system ____ clients can track their orders online.",
+        "options": ["whereby", "whereas", "wherever", "which"],
+        "answer": "whereby",
+        "accept": [],
+        "explanation": "Whereby means by which and explains how a system works."
+      },
+      {
+        "id": "l156-p3",
+        "kind": "mc",
+        "prompt": "The client might reject the design, in ____ case we'll start again.",
+        "options": ["which", "that", "what", "whose"],
+        "answer": "which",
+        "accept": [],
+        "explanation": "In which case is a fixed phrase meaning if that happens."
+      },
+      {
+        "id": "l156-p4",
+        "kind": "gap",
+        "prompt": "The talks went on until midnight, at ____ point everyone agreed to stop.",
+        "answer": "which",
+        "accept": [],
+        "explanation": "At which point refers back to the moment just described."
+      },
+      {
+        "id": "l156-p5",
+        "kind": "gap",
+        "prompt": "The parts will arrive in June, by ____ time the busy season will be over.",
+        "answer": "which",
+        "accept": [],
+        "explanation": "By which time means by that later point."
+      },
+      {
+        "id": "l156-p6",
+        "kind": "gap",
+        "prompt": "We need to measure the ____ to which the new process saves time.",
+        "answer": "extent",
+        "accept": [],
+        "explanation": "The extent to which means how much."
+      },
+      {
+        "id": "l156-p7",
+        "kind": "correct",
+        "prompt": "We received five bids, none of them met our budget.",
+        "answer": "We received five bids, none of which met our budget.",
+        "accept": [],
+        "explanation": "After a comma, use none of which for things to make one correct sentence."
+      },
+      {
+        "id": "l156-p8",
+        "kind": "correct",
+        "prompt": "This is the manager to who you should send the invoice.",
+        "answer": "This is the manager to whom you should send the invoice.",
+        "accept": [],
+        "explanation": "Directly after a preposition, use whom for people."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short, formal paragraph describing how your team or company works with clients: payment terms, approvals or what happens if something goes wrong. Use at least four of today's structures (whereby, in which case, some of whom, by which time, at which point, the extent to which).",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l156-e1",
+        "kind": "mc",
+        "prompt": "We hired four contractors, all of ____ had worked with us before.",
+        "options": ["whom", "who", "them"],
+        "answer": "whom",
+        "accept": [],
+        "explanation": "Quantifier + of + whom for people."
+      },
+      {
+        "id": "l156-e2",
+        "kind": "gap",
+        "prompt": "They might cancel the order, in ____ case we'll keep the deposit.",
+        "answer": "which",
+        "accept": [],
+        "explanation": "In which case means if that happens."
+      },
+      {
+        "id": "l156-e3",
+        "kind": "correct",
+        "prompt": "We agreed on an arrangement whereas the client pays in three installments.",
+        "answer": "We agreed on an arrangement whereby the client pays in three installments.",
+        "accept": ["We agreed on an arrangement under which the client pays in three installments.", "We agreed on an arrangement in which the client pays in three installments."],
+        "explanation": "Whereby explains how an arrangement works; whereas shows contrast."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: advanced relative clauses",
+        "query": "advanced relative clauses preposition whom whereby in which case english grammar"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: whereby",
+        "word": "whereby"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: the extent to which",
+        "phrase": "the extent to which"
+      }
+    ],
+    "homework": "Find two short, related sentences in an email or report you wrote recently and combine them with one of today's structures, for example some of whom or in which case. Read both versions aloud and decide which suits the reader better."
+  },
+  {
+    "id": "lesson-157",
+    "number": 157,
+    "week": 32,
+    "stage": 4,
+    "focus": "function",
+    "title": "Writing persuasive proposals",
+    "objective": "By the end of this lesson you can write a client proposal that is clear, persuasive and easy to approve.",
+    "why": "A proposal is often the one document a client reads before saying yes or no. Clear structure and client-focused language win work even when your price is not the lowest.",
+    "warmup": "Think of the last estimate or proposal you sent a client. What did the first paragraph talk about: your company or the client's problem?",
+    "teach": [
+      {
+        "heading": "The structure of a winning proposal",
+        "body": "American clients expect a proposal they can scan in two minutes. Use clear headings in this order:\n\n- The opportunity: the client's problem or goal, in their words.\n- Our proposed approach: what you will do, in phases with dates.\n- Why us: two or three reasons you are the right choice, with proof.\n- Investment required: the price and what it includes.\n- Expected outcomes: measurable results.\n- Next steps: one clear action and a date.\n\nPut a short summary of all of this at the top. Busy decision-makers may read only that part."
+      },
+      {
+        "heading": "Show you understand the client's problem",
+        "body": "Start with the client, not with your company. B2 writers often open with We are a leading company founded in 2005. The client doesn't care yet.\n\nInstead, restate their situation with specific details from your conversations:\n\n- You told us that new hires take ten days to become productive, and that this is slowing your growth.\n- The opportunity is to cut that to four days before your spring hiring wave.\n\nUse their words and their numbers. Write you more than we. When clients see their own problem described accurately, they trust that you can solve it."
+      },
+      {
+        "heading": "Approach, cost and outcomes",
+        "body": "Our proposed approach should be concrete: phases, what happens in each, and dates. Phase 1 (weeks 1-2): discovery interviews with your team.\n\nFor the price, many American proposals use the heading investment required rather than cost or price. It frames the money as something that pays back. Say what it covers: Investment required: $24,000, including training and three months of support. Offering two or three options (basic, standard, premium) lets the client choose instead of deciding yes or no.\n\nExpected outcomes must be measurable: reduce response time from 48 hours to 12, not improve customer service."
+      },
+      {
+        "heading": "End with confidence and a next step",
+        "body": "Weak proposals end with hope: We hope you will consider our proposal. Strong ones end with confidence and an action.\n\n- We're confident that this approach will cut your onboarding time in half.\n- The next step is a 30-minute call this week to confirm the scope. If we agree by March 3, we can start on March 17.\n\nWe're confident that + a specific result sounds professional, not arrogant, because it is tied to a promise you can measure. Always give a date: proposals without a next step tend to sit in an inbox."
+      }
+    ],
+    "examples": [
+      {
+        "text": "The opportunity: your support team spends about 30 hours a week answering the same five questions.",
+        "note": "the client's problem, with a number"
+      },
+      {
+        "text": "Our proposed approach has three phases: discovery, build and launch, over eight weeks."
+      },
+      {
+        "text": "Why us: we've built similar systems for two logistics companies, and both cut call volume by over 25 percent.",
+        "note": "proof, not adjectives"
+      },
+      {
+        "text": "Investment required: $18,500, including setup, training and 90 days of support."
+      },
+      {
+        "text": "Expected outcomes: a 40 percent drop in repeat tickets within three months of launch.",
+        "note": "measurable"
+      },
+      {
+        "text": "We're confident that this plan will pay for itself within a year. The next step is a short call to agree on the start date.",
+        "note": "confident close + next step"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "the opportunity",
+        "meaning": "proposal heading for the client's problem and what they could gain",
+        "example": "The opportunity is to reduce shipping errors before your peak season."
+      },
+      {
+        "phrase": "our proposed approach",
+        "meaning": "the plan you recommend, usually in phases",
+        "example": "Our proposed approach starts with a two-week audit of your current process."
+      },
+      {
+        "phrase": "why us",
+        "meaning": "proposal heading for the reasons you are the best choice",
+        "example": "Under Why us, list two recent projects with similar clients."
+      },
+      {
+        "phrase": "investment required",
+        "meaning": "the price, framed as something that will pay back",
+        "example": "The investment required is $32,000, payable in two installments."
+      },
+      {
+        "phrase": "expected outcomes",
+        "meaning": "the measurable results the client can expect",
+        "example": "Expected outcomes include a 20 percent reduction in processing time."
+      },
+      {
+        "phrase": "we're confident that",
+        "meaning": "a professional way to state a promise or strong belief",
+        "example": "We're confident that the new system will be live before your holiday rush."
+      },
+      {
+        "phrase": "the next step is",
+        "meaning": "introduces the single action needed to move forward",
+        "example": "The next step is a 30-minute call on Thursday to confirm the scope."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We are a leading company with 20 years of experience and a passionate team.",
+        "right": "You told us that late deliveries are costing you repeat customers. The opportunity is to fix that before spring.",
+        "why": "Open with the client's problem, not your company. Save your credentials for Why us."
+      },
+      {
+        "wrong": "Cost: $40,000.",
+        "right": "Investment required: $40,000, which covers design, development and six months of support.",
+        "why": "Frame the price as an investment and say what it includes."
+      },
+      {
+        "wrong": "We hope you will consider our proposal and hear from you soon.",
+        "right": "We're confident that this plan meets your goals. The next step is a short call this week to agree on a start date.",
+        "why": "End with confidence and a specific next step, not with hope."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l157-p1",
+        "kind": "mc",
+        "prompt": "In a proposal, the price usually goes under the heading '____'.",
+        "options": ["Investment required", "Why us", "The opportunity", "Expected outcomes"],
+        "answer": "Investment required",
+        "accept": [],
+        "explanation": "Investment required frames the price as something that pays back."
+      },
+      {
+        "id": "l157-p2",
+        "kind": "mc",
+        "prompt": "The most confident close is: '____ this approach will cut your response time in half.'",
+        "options": ["We're confident that", "We hope that maybe", "We think it's possible", "It might be that"],
+        "answer": "We're confident that",
+        "accept": [],
+        "explanation": "We're confident that + a specific result sounds professional and sure."
+      },
+      {
+        "id": "l157-p3",
+        "kind": "mc",
+        "prompt": "The best opening line for a proposal is: '____'",
+        "options": ["You told us that new hires take ten days to become productive, and that this is slowing your growth.", "We are a leading company with 20 years of experience.", "Our team is very excited to work with you."],
+        "answer": "You told us that new hires take ten days to become productive, and that this is slowing your growth.",
+        "accept": [],
+        "explanation": "Start with the client's specific problem, in their words."
+      },
+      {
+        "id": "l157-p4",
+        "kind": "gap",
+        "prompt": "Under the heading ____ outcomes, list measurable results, such as a 30 percent drop in support tickets.",
+        "answer": "expected",
+        "accept": [],
+        "explanation": "Expected outcomes are the measurable results the client can expect."
+      },
+      {
+        "id": "l157-p5",
+        "kind": "gap",
+        "prompt": "Our ____ approach has three phases: discovery, build and launch. (the plan we suggest)",
+        "answer": "proposed",
+        "accept": ["recommended", "suggested"],
+        "explanation": "Our proposed approach is the standard heading for the plan you recommend."
+      },
+      {
+        "id": "l157-p6",
+        "kind": "gap",
+        "prompt": "The next ____ is a 30-minute call on Thursday to confirm the scope.",
+        "answer": "step",
+        "accept": [],
+        "explanation": "The next step is introduces the one action needed to move forward."
+      },
+      {
+        "id": "l157-p7",
+        "kind": "correct",
+        "prompt": "The investment requiring is $24,000, payable in two installments.",
+        "answer": "The investment required is $24,000, payable in two installments.",
+        "accept": [],
+        "explanation": "The fixed phrase is investment required (past participle)."
+      },
+      {
+        "id": "l157-p8",
+        "kind": "correct",
+        "prompt": "We're confident of this approach will reduce your costs.",
+        "answer": "We're confident that this approach will reduce your costs.",
+        "accept": ["We are confident that this approach will reduce your costs."],
+        "explanation": "Before a full clause, use confident that, not confident of."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a one-page proposal outline for a real or likely client of yours. Write one or two sentences under each heading: The opportunity, Our proposed approach, Why us, Investment required, Expected outcomes, and finish with we're confident that and the next step is.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l157-e1",
+        "kind": "mc",
+        "prompt": "The proposal section that explains the client's problem and what they could gain is called '____'.",
+        "options": ["The opportunity", "Investment required", "Why us"],
+        "answer": "The opportunity",
+        "accept": [],
+        "explanation": "The opportunity describes the client's problem and the possible gain."
+      },
+      {
+        "id": "l157-e2",
+        "kind": "gap",
+        "prompt": "Our ____ approach is to start with a two-week pilot in one office. (the plan we suggest)",
+        "answer": "proposed",
+        "accept": ["recommended", "suggested"],
+        "explanation": "Our proposed approach introduces the plan you recommend."
+      },
+      {
+        "id": "l157-e3",
+        "kind": "correct",
+        "prompt": "We're confident than the new system will save your team ten hours a week.",
+        "answer": "We're confident that the new system will save your team ten hours a week.",
+        "accept": ["We are confident that the new system will save your team ten hours a week."],
+        "explanation": "The phrase is we're confident that + clause."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to write a winning business proposal",
+        "query": "how to write a business proposal that wins clients structure"
+      },
+      {
+        "type": "source",
+        "label": "Read: Harvard Business Review",
+        "id": "src-18"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: the next step is",
+        "phrase": "the next step is"
+      }
+    ],
+    "homework": "Open the last estimate or proposal you sent. Rewrite only its first two sentences so they describe the client's problem in their words, and its last sentence so it ends with we're confident that and a dated next step."
+  },
+  {
+    "id": "lesson-158",
+    "number": 158,
+    "week": 32,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "Confusable words",
+    "objective": "By the end of this lesson you can choose correctly between commonly confused word pairs that even advanced writers mix up.",
+    "why": "Spell-checkers don't catch these errors because both words are real. In a client email or an IELTS essay, writing effect for affect or principal for principle makes an otherwise excellent text look careless.",
+    "warmup": "Which is correct: 'The delay will affect our sales' or 'The delay will effect our sales'? How do you decide?",
+    "teach": [
+      {
+        "heading": "affect and effect",
+        "body": "In almost every case:\n\n- affect is a verb: to influence or change something. The delay affected our sales.\n- effect is a noun: a result. The delay had a big effect on our sales.\n\nMemory trick: Affect is the Action; Effect is the End result. A quick test: if you can put the before it, or it follows have an / had a big, you need effect.\n\nRare exception: effect can be a formal verb meaning to bring about, as in effect change. You don't need to use it; just know it exists so it doesn't confuse you."
+      },
+      {
+        "heading": "economic and economical, continual and continuous",
+        "body": "economic is about the economy, trade or money in general: economic growth, an economic crisis, economic policy.\n\neconomical means it saves money or uses resources well: an economical car, an economical way to ship. Economical with words means using few words.\n\ncontinual means happening again and again, with breaks, and it's often annoying: continual interruptions, continual complaints.\n\ncontinuous means without any stop or break: continuous power, a continuous line, 24 hours of continuous operation. Continuous improvement is a fixed phrase in business.\n\nTest: if it stops and starts, continual; if it never stops, continuous."
+      },
+      {
+        "heading": "principal and principle",
+        "body": "principal is usually an adjective meaning main or most important: the principal reason, our principal client. As a noun, it means the head of a school or, in finance, the original amount of a loan.\n\nprinciple is always a noun: a rule, a basic truth or a moral belief. The principles of good design, a matter of principle, in principle (= in theory, generally).\n\nMemory trick: a principle is a rule; both end in -le."
+      },
+      {
+        "heading": "complement and compliment, ensure and insure",
+        "body": "complement means to complete something or go well with it: Her design skills complement his technical skills. Complementary skills are different skills that work well together.\n\ncompliment means to praise: The client complimented us on the report. A compliment is a piece of praise. Complimentary can also mean free: complimentary breakfast.\n\nMemory trick: complEment Completes; complIment says nice things about I.\n\nensure means to make sure something happens: Please ensure the invoice is signed.\ninsure means to buy insurance against risk: We insure all shipments over $5,000.\n\nIn American English, insure is sometimes used for ensure, but in professional writing keep them separate."
+      }
+    ],
+    "examples": [
+      {
+        "text": "The new tariffs will affect our prices, but the effect on demand should be small.",
+        "note": "verb, then noun"
+      },
+      {
+        "text": "Economic uncertainty has made clients look for more economical options.",
+        "note": "the economy vs saving money"
+      },
+      {
+        "text": "We had continual interruptions from the phone, but the server ran continuously all week."
+      },
+      {
+        "text": "The principal reason we chose them is that they share our principles on data privacy."
+      },
+      {
+        "text": "Our two teams complement each other, and the client complimented both on the launch.",
+        "note": "go well together vs praise"
+      },
+      {
+        "text": "To ensure the shipment arrives safely, we insure it for its full value."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "affect vs effect",
+        "meaning": "affect is the verb (to influence); effect is the noun (a result)",
+        "example": "The storm affected our deliveries, and the effect was a two-day delay."
+      },
+      {
+        "phrase": "economic vs economical",
+        "meaning": "economic is about the economy; economical means saving money",
+        "example": "In an economic downturn, many firms switch to more economical suppliers."
+      },
+      {
+        "phrase": "continual vs continuous",
+        "meaning": "continual repeats with breaks; continuous never stops",
+        "example": "The continual emails distracted me from the continuous flow of work."
+      },
+      {
+        "phrase": "principal vs principle",
+        "meaning": "principal means main (or a school head); principle is a rule or belief",
+        "example": "Our principal concern is cost, but in principle we like the plan."
+      },
+      {
+        "phrase": "complement vs compliment",
+        "meaning": "complement means to go well with; compliment means to praise",
+        "example": "The new hire's skills complement the team, and the client complimented her work."
+      },
+      {
+        "phrase": "ensure vs insure",
+        "meaning": "ensure means to make sure; insure means to protect with insurance",
+        "example": "Please ensure the equipment is insured before it leaves the warehouse."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The new rules will effect everyone in the department.",
+        "right": "The new rules will affect everyone in the department.",
+        "why": "You need the verb meaning to influence, which is affect."
+      },
+      {
+        "wrong": "This car is very economic to run.",
+        "right": "This car is very economical to run.",
+        "why": "Economical means saving money; economic is about the economy."
+      },
+      {
+        "wrong": "We need to insure the data in the report is accurate.",
+        "right": "We need to ensure the data in the report is accurate.",
+        "why": "Ensure means make sure. Insure is about insurance."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l158-p1",
+        "kind": "mc",
+        "prompt": "The new tariffs will ____ our prices next quarter.",
+        "options": ["affect", "effect", "affection"],
+        "answer": "affect",
+        "accept": [],
+        "explanation": "You need a verb meaning to influence: affect."
+      },
+      {
+        "id": "l158-p2",
+        "kind": "mc",
+        "prompt": "We had ____ interruptions all afternoon, so I couldn't finish the report.",
+        "options": ["continual", "continuous", "contiguous"],
+        "answer": "continual",
+        "accept": [],
+        "explanation": "Interruptions happen again and again with breaks, so they are continual."
+      },
+      {
+        "id": "l158-p3",
+        "kind": "mc",
+        "prompt": "The country's ____ growth slowed to 1 percent last year.",
+        "options": ["economic", "economical", "economy's"],
+        "answer": "economic",
+        "accept": [],
+        "explanation": "Growth of the economy is economic growth."
+      },
+      {
+        "id": "l158-p4",
+        "kind": "gap",
+        "prompt": "The new policy had a big ____ on staff morale. (affect / effect)",
+        "answer": "effect",
+        "accept": [],
+        "explanation": "After a big, you need the noun: effect."
+      },
+      {
+        "id": "l158-p5",
+        "kind": "gap",
+        "prompt": "Her design and his writing ____ each other perfectly. (complement / compliment)",
+        "answer": "complement",
+        "accept": [],
+        "explanation": "Complement means to go well together."
+      },
+      {
+        "id": "l158-p6",
+        "kind": "gap",
+        "prompt": "Please ____ that all invoices are signed before Friday. (ensure / insure)",
+        "answer": "ensure",
+        "accept": [],
+        "explanation": "Ensure means make sure."
+      },
+      {
+        "id": "l158-p7",
+        "kind": "correct",
+        "prompt": "In principal, we agree with the terms, but we need to check the price.",
+        "answer": "In principle, we agree with the terms, but we need to check the price.",
+        "accept": [],
+        "explanation": "In principle (in theory) uses principle, the noun meaning a rule or idea."
+      },
+      {
+        "id": "l158-p8",
+        "kind": "correct",
+        "prompt": "Our main server has run continually for 400 days without a restart.",
+        "answer": "Our main server has run continuously for 400 days without a restart.",
+        "accept": [],
+        "explanation": "Without any break means continuously."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short update to a client or your manager about a current project. Use at least five words from today's pairs correctly (for example affect, effect, principal, in principle, complement, ensure).",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l158-e1",
+        "kind": "mc",
+        "prompt": "The ____ reason we lost the deal was price.",
+        "options": ["principal", "principle", "principled"],
+        "answer": "principal",
+        "accept": [],
+        "explanation": "Principal means main; principle is a rule or belief."
+      },
+      {
+        "id": "l158-e2",
+        "kind": "gap",
+        "prompt": "How will the delay ____ the launch date? (affect / effect)",
+        "answer": "affect",
+        "accept": [],
+        "explanation": "After will, you need the verb meaning to influence: affect."
+      },
+      {
+        "id": "l158-e3",
+        "kind": "correct",
+        "prompt": "The client complemented us on the quality of the report.",
+        "answer": "The client complimented us on the quality of the report.",
+        "accept": [],
+        "explanation": "To praise someone is to compliment them."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: commonly confused words",
+        "query": "affect vs effect principal vs principle complement vs compliment commonly confused words"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: complement",
+        "word": "complement"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: in principle",
+        "phrase": "in principle"
+      }
+    ],
+    "homework": "Search your sent emails for affect, effect, principal, principle and ensure. Check each one against today's rules and fix any you got wrong. Note which pair you confuse most."
+  },
+  {
+    "id": "lesson-159",
+    "number": 159,
+    "week": 32,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Introductions and conclusions at band 9",
+    "objective": "By the end of this lesson you can write short, precise Task 2 introductions and conclusions that frame your argument.",
+    "why": "The introduction is the first thing the examiner reads and the conclusion is the last. Short, precise versions show a clear position and save you minutes for the body paragraphs, where most of your score is earned.",
+    "warmup": "How many sentences do you usually write in a Task 2 introduction? Do any of them copy words straight from the question?",
+    "teach": [
+      {
+        "heading": "Paraphrasing the question without copying",
+        "body": "Your first sentence restates the topic in your own words. Change the words and the structure, but keep the exact meaning.\n\nPrompt: Some people believe that university education should be free for everyone.\nParaphrase: It is often argued that the state should pay the full cost of a university degree.\n\nWhat changed: some people believe became it is often argued; free for everyone became the state should pay the full cost.\n\nCareful: don't change the meaning. Some people is not everyone, and should is not must. Copying long strings from the prompt doesn't count toward your word total and shows limited range. A few key nouns, like university, are fine to keep."
+      },
+      {
+        "heading": "Stating your position in the introduction",
+        "body": "Your second sentence gives your answer to the exact question. At band 9, the examiner should know your position after two sentences.\n\n- I would contend that, while there is some merit in this view, free tuition for all is neither affordable nor fair.\n\nI would contend that is a formal, confident way to say I think. While there is some merit in this view shows you can see the other side, then you state your own position.\n\nIf the question has two parts, answer both here: The main cause is X, and I believe this is largely a positive trend."
+      },
+      {
+        "heading": "Outlining without listing every point",
+        "body": "You can add a short outline, but don't list every point with firstly, secondly, thirdly. Combine it with your position, or keep it to one short clause.\n\n- Weak: In this essay, firstly I will talk about cost, secondly about fairness, and thirdly about quality, and then I will give my opinion.\n- Strong: This essay will examine the cost to taxpayers and the question of fairness before reaching a conclusion.\n\nThis essay will examine works well in discussion essays, but in an opinion essay it must sit next to your position, not replace it. A whole introduction of two or three sentences, about 40 to 60 words, is enough."
+      },
+      {
+        "heading": "Concluding without new ideas",
+        "body": "A conclusion does two things: restates your position in new words and summarizes your main reasons. Two or three sentences.\n\n- To sum up, although free tuition would widen access, its cost and its unfairness to non-graduates make it the wrong choice. It seems clear, therefore, that targeted grants are a better solution.\n\nDon't add a new argument or a new example. If an idea is important, it belongs in a body paragraph. Don't copy your introduction word for word.\n\nIn conclusion is fine, but to sum up or overall are less overused. It seems clear, therefore, that is a strong final line because it shows your conclusion follows from your argument."
+      }
+    ],
+    "examples": [
+      {
+        "text": "It is often argued that governments should invest in public transport rather than new roads.",
+        "note": "paraphrase of the prompt"
+      },
+      {
+        "text": "While there is some merit in this view, I would contend that a mix of both is more realistic for rural areas.",
+        "note": "concession + position"
+      },
+      {
+        "text": "This essay will examine the environmental and economic arguments before taking a clear position.",
+        "note": "a short outline"
+      },
+      {
+        "text": "To sum up, the environmental benefits of public transport clearly outweigh the short-term costs."
+      },
+      {
+        "text": "It seems clear, therefore, that cities should make public transport their first priority.",
+        "note": "final line that follows from the argument"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "it is often argued that",
+        "meaning": "a formal way to introduce a common opinion when paraphrasing the question",
+        "example": "It is often argued that children spend too much time on screens."
+      },
+      {
+        "phrase": "this essay will examine",
+        "meaning": "a brief, formal outline of what the essay discusses",
+        "example": "This essay will examine both views before reaching a conclusion."
+      },
+      {
+        "phrase": "while there is some merit in",
+        "meaning": "a concession: this view has some value, but I disagree overall",
+        "example": "While there is some merit in this argument, the costs are simply too high."
+      },
+      {
+        "phrase": "I would contend that",
+        "meaning": "a formal, confident way to state your position",
+        "example": "I would contend that remote work benefits employers as much as employees."
+      },
+      {
+        "phrase": "to sum up",
+        "meaning": "introduces a short summary at the end",
+        "example": "To sum up, the advantages of a shorter workweek outweigh the risks."
+      },
+      {
+        "phrase": "it seems clear, therefore, that",
+        "meaning": "a final statement showing your conclusion follows from your argument",
+        "example": "It seems clear, therefore, that investment in teachers must come first."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Some people believe that university education should be free for everyone. I agree.",
+        "right": "It is often argued that the state should cover the full cost of a degree. I would contend that this is neither affordable nor fair.",
+        "why": "The first version copies the prompt and gives a bare opinion. Paraphrase, then state a precise position."
+      },
+      {
+        "wrong": "Firstly, I will talk about cost, secondly about fairness, and thirdly about quality.",
+        "right": "This essay will examine the cost to taxpayers and the question of fairness.",
+        "why": "A mechanical list wastes words. A short outline is enough."
+      },
+      {
+        "wrong": "To sum up, free tuition is not fair. Another problem is that graduates may move abroad.",
+        "right": "To sum up, free tuition is neither affordable nor fair, so targeted grants are the better option.",
+        "why": "Never add a new argument in the conclusion. Restate and summarize."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l159-p1",
+        "kind": "mc",
+        "prompt": "Prompt: 'Many companies now let employees work from home.' The best paraphrase is: '____'",
+        "options": ["A growing number of firms allow staff to work remotely.", "Many companies now let employees work from home.", "All companies force their employees to stay at home.", "Working is important for everyone."],
+        "answer": "A growing number of firms allow staff to work remotely.",
+        "accept": [],
+        "explanation": "It keeps the meaning but changes the words and structure."
+      },
+      {
+        "id": "l159-p2",
+        "kind": "mc",
+        "prompt": "The best final sentence for a conclusion is: '____'",
+        "options": ["It seems clear, therefore, that the benefits outweigh the costs.", "Another important example is the case of Singapore.", "Firstly, I will discuss the costs of the policy."],
+        "answer": "It seems clear, therefore, that the benefits outweigh the costs.",
+        "accept": [],
+        "explanation": "A conclusion restates the position; it doesn't add examples or outline."
+      },
+      {
+        "id": "l159-p3",
+        "kind": "mc",
+        "prompt": "While there is some ____ in this view, I would contend that free tuition is unfair to taxpayers.",
+        "options": ["merit", "merits", "meriting"],
+        "answer": "merit",
+        "accept": [],
+        "explanation": "The fixed phrase is there is some merit in, with uncountable merit."
+      },
+      {
+        "id": "l159-p4",
+        "kind": "gap",
+        "prompt": "It is often ____ that social media has made people less sociable. (claimed in debates)",
+        "answer": "argued",
+        "accept": ["claimed", "said", "suggested", "believed", "thought"],
+        "explanation": "It is often argued that is a formal way to introduce a common view."
+      },
+      {
+        "id": "l159-p5",
+        "kind": "gap",
+        "prompt": "I would ____ that governments should invest in public transport rather than roads. (argue, formally)",
+        "answer": "contend",
+        "accept": ["argue"],
+        "explanation": "I would contend that is a formal, confident way to give your position."
+      },
+      {
+        "id": "l159-p6",
+        "kind": "gap",
+        "prompt": "To ____ up, the advantages of remote work clearly outweigh the drawbacks.",
+        "answer": "sum",
+        "accept": [],
+        "explanation": "To sum up introduces a short summary."
+      },
+      {
+        "id": "l159-p7",
+        "kind": "correct",
+        "prompt": "This essay will examines both views before giving my opinion.",
+        "answer": "This essay will examine both views before giving my opinion.",
+        "accept": [],
+        "explanation": "After will, use the base form: examine."
+      },
+      {
+        "id": "l159-p8",
+        "kind": "correct",
+        "prompt": "It seems clear, therefore, than the benefits outweigh the costs.",
+        "answer": "It seems clear, therefore, that the benefits outweigh the costs.",
+        "accept": [],
+        "explanation": "The phrase is it seems clear that, not than."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language on this prompt: 'Some people think that all employees should be allowed to work a four-day week. To what extent do you agree?' Write a two-sentence introduction (paraphrase and position) and a two-sentence conclusion with no new ideas.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l159-e1",
+        "kind": "mc",
+        "prompt": "In a Task 2 conclusion, you should ____.",
+        "options": ["restate your position in new words", "introduce a new example", "copy your introduction word for word", "raise a new argument"],
+        "answer": "restate your position in new words",
+        "accept": [],
+        "explanation": "A conclusion restates and summarizes; it never adds new ideas or copies the introduction."
+      },
+      {
+        "id": "l159-e2",
+        "kind": "gap",
+        "prompt": "While there is some ____ in this view, I believe the costs are too high. (value, a good point)",
+        "answer": "merit",
+        "accept": ["truth", "validity", "value"],
+        "explanation": "There is some merit in this view concedes a point before your own position."
+      },
+      {
+        "id": "l159-e3",
+        "kind": "correct",
+        "prompt": "It is often argue that cities should ban cars from their centers.",
+        "answer": "It is often argued that cities should ban cars from their centers.",
+        "accept": [],
+        "explanation": "The passive pattern needs the past participle: it is often argued that."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: band 9 introductions and conclusions",
+        "query": "ielts writing task 2 introduction and conclusion band 9 paraphrase position"
+      },
+      {
+        "type": "source",
+        "label": "Read: IELTS sample test questions",
+        "id": "src-27"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: contend",
+        "word": "contend"
+      }
+    ],
+    "homework": "Take three Task 2 prompts and, for each, write only the first sentence: a paraphrase that changes both words and structure without changing the meaning. Time yourself; aim for under two minutes each."
+  },
+  {
+    "id": "lesson-160",
+    "number": 160,
+    "week": 32,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Stress in phrasal verbs and compound nouns",
+    "objective": "By the end of this lesson you can use stress to tell a phrasal verb from its noun form.",
+    "why": "Native speakers hear the difference between 'set UP' and 'SETup' instantly; using the wrong stress makes your sentence harder to follow. In writing, the same difference decides whether you write set up or setup, a very common error in work emails.",
+    "warmup": "Say these two sentences out loud: 'I'll set up the call.' and 'The setup took an hour.' Do you stress the two words the same way?",
+    "teach": [
+      {
+        "heading": "Phrasal verbs: stress on the particle",
+        "body": "When a phrasal verb is the verb of the sentence, the particle (up, in, down, out) usually gets the stronger stress.\n\n- Can you set it UP?\n- Please log IN with your new password.\n- The car broke DOWN on the highway.\n- We need to work OUT the details.\n- Remember to back UP your files.\n\nWith a pronoun object, the pronoun is weak and sits in the middle: set it UP, back them UP, work it OUT. Say the verb clearly, but let your voice rise and get louder on the particle."
+      },
+      {
+        "heading": "Compound nouns: stress on the first part",
+        "body": "Many phrasal verbs have a noun form. In the noun, the stress moves to the first part.\n\n- the SETup, a LOGin, a BREAKdown, a WORKout, a BACKup, the CHECK-in\n\nSo the pattern is a simple switch:\n- verb: set UP / noun: SETup\n- verb: break DOWN / noun: BREAKdown\n- verb: follow UP / noun: FOLLOW-up\n\nThe same rule works for many business words: TAKEover (take OVER), ROLLout (roll OUT), KICKoff (kick OFF), STARTup (start UP). When the noun is used like an adjective, stress stays on the first part: a BACKup plan, the LOGin page, a FOLLOW-up email."
+      },
+      {
+        "heading": "Spelling: setup vs set up",
+        "body": "The written form follows the same split.\n\n- Verb: two words. I need to set up my account. Please log in. Back up the files.\n- Noun or adjective: one word or hyphenated. The setup is easy. Your login details. A backup plan. Hotel check-in. A follow-up email.\n\nQuick test: if you can put a, an or the in front of it, or it describes another noun, it's the noun form, so write it as one word. If it has a subject and changes for tense (set up, sets up, setting up), it's the verb, so write two words.\n\nSome nouns are always hyphenated (check-in, follow-up). Others are usually one word (setup, login, backup, breakdown, workout). When in doubt, check a dictionary."
+      },
+      {
+        "heading": "Practice in work sentences",
+        "body": "Put both forms in one sentence and feel the stress move.\n\n- I'll set UP the room. The SETup takes ten minutes.\n- Please back UP your laptop. The BACKup runs at midnight.\n- If you can't log IN, reset your LOGin.\n- Let's work OUT a plan. I need a WORKout after this week.\n- We'll check IN at noon. CHECK-in closes at six.\n\nRead each line slowly, then at normal speed. Record yourself and listen: the stressed syllable should be clearly louder and longer."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Can you set UP a call with the client for Monday?",
+        "note": "phrasal verb: stress on up"
+      },
+      {
+        "text": "The SETup for the new software only takes five minutes.",
+        "note": "noun: stress on set"
+      },
+      {
+        "text": "Make sure you back UP the files before the update.",
+        "note": "verb"
+      },
+      {
+        "text": "We always keep a BACKup on an external drive.",
+        "note": "noun"
+      },
+      {
+        "text": "The talks broke DOWN after the client asked for a 40 percent discount."
+      },
+      {
+        "text": "Can you give me a BREAKdown of the costs by month?",
+        "note": "breakdown = a detailed list of the parts"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "set up vs setup",
+        "meaning": "set UP is the verb (arrange or prepare); SETup is the noun (the arrangement)",
+        "example": "I'll set up the projector; the setup only takes a minute."
+      },
+      {
+        "phrase": "log in vs login",
+        "meaning": "log IN is the verb (enter a system); LOGin is the noun or adjective (your details)",
+        "example": "You can't log in until IT sends your login details."
+      },
+      {
+        "phrase": "break down vs breakdown",
+        "meaning": "break DOWN is the verb (stop working, or split into parts); BREAKdown is the noun",
+        "example": "Can you break down the costs? I need a breakdown by month."
+      },
+      {
+        "phrase": "work out vs workout",
+        "meaning": "work OUT is the verb (solve, or exercise); WORKout is the noun (an exercise session)",
+        "example": "We'll work out the details after my morning workout."
+      },
+      {
+        "phrase": "back up vs backup",
+        "meaning": "back UP is the verb (make a copy); BACKup is the noun or adjective (the copy)",
+        "example": "Back up your files tonight; the last backup was a week ago."
+      },
+      {
+        "phrase": "check in vs check-in",
+        "meaning": "check IN is the verb (register on arrival); CHECK-in is the noun",
+        "example": "We can check in at 3 p.m., but online check-in opens tomorrow."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I need to setup my account before the meeting.",
+        "right": "I need to set up my account before the meeting.",
+        "why": "After to, you need the verb, which is two words, with stress on up."
+      },
+      {
+        "wrong": "We need a back up plan in case the vendor is late.",
+        "right": "We need a backup plan in case the vendor is late.",
+        "why": "Here it describes a noun, so it's one word, with stress on back."
+      },
+      {
+        "wrong": "Please login to the portal and upload the file.",
+        "right": "Please log in to the portal and upload the file.",
+        "why": "This is the verb, so write two words and stress in."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l160-p1",
+        "kind": "mc",
+        "prompt": "In 'Can you set it up?', the stronger stress falls on ____.",
+        "options": ["up", "set", "it"],
+        "answer": "up",
+        "accept": [],
+        "explanation": "In a phrasal verb, the particle gets the stronger stress."
+      },
+      {
+        "id": "l160-p2",
+        "kind": "mc",
+        "prompt": "In 'The setup took two hours,' the stress in setup falls on ____.",
+        "options": ["set", "up", "both parts equally"],
+        "answer": "set",
+        "accept": [],
+        "explanation": "In a compound noun, the first part is stressed: SETup."
+      },
+      {
+        "id": "l160-p3",
+        "kind": "mc",
+        "prompt": "Please ____ with your new password.",
+        "options": ["log in", "login", "log-in"],
+        "answer": "log in",
+        "accept": [],
+        "explanation": "This is the verb, so it's two words."
+      },
+      {
+        "id": "l160-p4",
+        "kind": "gap",
+        "prompt": "Always keep a ____ of your files on an external drive. (back up / backup)",
+        "answer": "backup",
+        "accept": [],
+        "explanation": "After a, you need the noun: backup, stressed on back."
+      },
+      {
+        "id": "l160-p5",
+        "kind": "gap",
+        "prompt": "We need to ____ the details before we sign. (work out / workout)",
+        "answer": "work out",
+        "accept": [],
+        "explanation": "After to, you need the verb: work out, stressed on out."
+      },
+      {
+        "id": "l160-p6",
+        "kind": "gap",
+        "prompt": "The car had a ____ on the highway, so I missed the meeting. (break down / breakdown)",
+        "answer": "breakdown",
+        "accept": [],
+        "explanation": "After a, you need the noun: breakdown, stressed on break."
+      },
+      {
+        "id": "l160-p7",
+        "kind": "correct",
+        "prompt": "Hotel check in starts at 3 p.m.",
+        "answer": "Hotel check-in starts at 3 p.m.",
+        "accept": [],
+        "explanation": "The noun is hyphenated: check-in."
+      },
+      {
+        "id": "l160-p8",
+        "kind": "correct",
+        "prompt": "Can you send me the log in details for the new system?",
+        "answer": "Can you send me the login details for the new system?",
+        "accept": [],
+        "explanation": "Before a noun, use the compound form: login details."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to say five sentences about your work week out loud, each with both forms of one pair, for example: I need to set UP the demo, and the SETup takes ten minutes. Record yourself and check that the stress clearly moves.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l160-e1",
+        "kind": "mc",
+        "prompt": "In the noun 'backup' (as in 'We need a backup'), the stress falls on ____.",
+        "options": ["back", "up", "both parts equally"],
+        "answer": "back",
+        "accept": [],
+        "explanation": "Compound nouns are stressed on the first part: BACKup."
+      },
+      {
+        "id": "l160-e2",
+        "kind": "gap",
+        "prompt": "Our server will ____ all the files automatically every night. (back up / backup)",
+        "answer": "back up",
+        "accept": [],
+        "explanation": "After will, you need the verb: back up, two words, stressed on up."
+      },
+      {
+        "id": "l160-e3",
+        "kind": "correct",
+        "prompt": "I'll setup the meeting room before the client arrives.",
+        "answer": "I'll set up the meeting room before the client arrives.",
+        "accept": ["I will set up the meeting room before the client arrives."],
+        "explanation": "The verb is two words: set up."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: stress in phrasal verbs and compound nouns",
+        "query": "word stress phrasal verbs vs compound nouns setup set up pronunciation"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: set it up",
+        "phrase": "set it up"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: setup",
+        "word": "setup"
+      }
+    ],
+    "homework": "Look through your last five work emails for setup, set up, login, log in, backup, back up and follow-up. Fix any spelling errors, then read the corrected sentences aloud with the right stress."
+  }
+]

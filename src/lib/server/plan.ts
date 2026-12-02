@@ -7,6 +7,7 @@ import { generatePlan, type PlanOutput } from "@/lib/domain/plan";
 import { accentUnitForWeek, chooseGrammarUnit } from "@/lib/domain/weekly-units";
 import type { Database, Tables } from "@/lib/supabase/database.types";
 import type { Profile } from "./auth";
+import { lessonPlanInput } from "./lessons";
 import { getCurrentStages } from "./stages";
 
 type DB = SupabaseClient<Database>;
@@ -51,10 +52,12 @@ export async function grammarUnitForWeek(supabase: DB, userId: string, startDate
 }
 
 async function loadPlan(supabase: DB, userId: string, date: LocalDate) {
-  const { data: plan } = await supabase.from("daily_plans").select("*").eq("user_id", userId).eq("local_date", date).maybeSingle();
-  if (!plan) return null;
-  const { data: tasks } = await supabase.from("tasks").select("*").eq("plan_id", plan.id).order("sort_order");
-  return { plan, tasks: tasks ?? [] };
+  const { data } = await supabase.from("daily_plans").select("*, tasks(*)")
+    .eq("user_id", userId).eq("local_date", date)
+    .order("sort_order", { referencedTable: "tasks" }).maybeSingle();
+  if (!data) return null;
+  const { tasks, ...plan } = data;
+  return { plan, tasks };
 }
 
 /** Builds the generator input from stored rows. Used for saving today and previewing tomorrow. */
@@ -62,17 +65,48 @@ export async function buildPlan(supabase: DB, userId: string, profile: Profile, 
   const startDate = profile.start_date ?? date;
   const dayNum = Math.max(1, dayNumber(startDate, date));
   const wIdx = Math.max(0, weekIndex(startDate, date));
-  const stages = await getCurrentStages(supabase, userId);
+  const [
+    stages,
+    { data: doneRows },
+    { count: activeMistakes },
+    grammar,
+    { data: writings },
+    { data: olderRewrites },
+    lesson,
+  ] = await Promise.all([
+    getCurrentStages(supabase, userId),
+    supabase
+      .from("tasks")
+      .select("content_id, local_date")
+      .eq("user_id", userId)
+      .eq("status", "done")
+      .in("track", ["writing", "speaking", "client", "reading", "listening"])
+      .not("content_id", "is", null)
+      .order("local_date"),
+    supabase
+      .from("mistakes")
+      .select("id", { count: "exact", head: true })
+      .eq("user_id", userId)
+      .eq("state", "active"),
+    grammarUnitForWeek(supabase, userId, startDate, date),
+    supabase
+      .from("tasks")
+      .select("id, title, content_id")
+      .eq("user_id", userId)
+      .eq("track", "writing")
+      .eq("status", "done")
+      .lt("local_date", date)
+      .order("local_date", { ascending: false })
+      .limit(15),
+    supabase
+      .from("tasks")
+      .select("content_id")
+      .eq("user_id", userId)
+      .like("content_id", "rewrite:%"),
+    lessonPlanInput(supabase, userId, date),
+  ]);
 
   // Prompts already completed are "used". Unfinished prompts return to the pool.
-  const { data: doneRows } = await supabase
-    .from("tasks")
-    .select("content_id, local_date")
-    .eq("user_id", userId)
-    .eq("status", "done")
-    .in("track", ["writing", "speaking", "client", "reading", "listening"])
-    .not("content_id", "is", null)
-    .order("local_date");
   const used = new Set<string>();
   const lastUsed = new Map<string, LocalDate>();
   for (const r of doneRows ?? []) {
@@ -80,34 +114,14 @@ export async function buildPlan(supabase: DB, userId: string, profile: Profile, 
     lastUsed.set(r.content_id!, r.local_date);
   }
 
-  const { count: activeMistakes } = await supabase
-    .from("mistakes")
-    .select("id", { count: "exact", head: true })
-    .eq("user_id", userId)
-    .eq("state", "active");
 
-  const grammar = await grammarUnitForWeek(supabase, userId, startDate, date);
   const accent = accentUnitForWeek(ACCENT, wIdx);
 
   // Thursday rewrite: the latest checked writing that has not been rewritten yet.
   let rewriteSource: { taskId: string; title: string } | null = null;
-  const { data: writings } = await supabase
-    .from("tasks")
-    .select("id, title, content_id")
-    .eq("user_id", userId)
-    .eq("track", "writing")
-    .eq("status", "done")
-    .lt("local_date", date)
-    .order("local_date", { ascending: false })
-    .limit(15);
   const rewrittenIds = new Set(
     (writings ?? []).filter((w) => w.content_id?.startsWith("rewrite:")).map((w) => w.content_id!.slice(8)),
   );
-  const { data: olderRewrites } = await supabase
-    .from("tasks")
-    .select("content_id")
-    .eq("user_id", userId)
-    .like("content_id", "rewrite:%");
   for (const r of olderRewrites ?? []) rewrittenIds.add(r.content_id!.slice(8));
   const candidate = (writings ?? []).find((w) => !w.content_id?.startsWith("rewrite:") && !rewrittenIds.has(w.id));
   if (candidate) rewriteSource = { taskId: candidate.id, title: candidate.title };
@@ -132,6 +146,7 @@ export async function buildPlan(supabase: DB, userId: string, profile: Profile, 
     accentUnitTitle: accent.title,
     rewriteSource,
     content: PLAN_CONTENT,
+    lesson,
   });
   const meta = {
     grammarUnitId: grammar.id,

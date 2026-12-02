@@ -1,0 +1,2469 @@
+[
+  {
+    "id": "lesson-101",
+    "number": 101,
+    "week": 21,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Cleft sentences",
+    "objective": "By the end of this lesson you can highlight the most important information with it-clefts and what-clefts.",
+    "why": "Clefts put a spotlight on one piece of information, which is how fluent speakers correct a mistake, contrast two ideas or build up to their main point. Examiners count them as a sign of grammatical range at band 8.",
+    "warmup": "A colleague says, 'Tom broke the build.' In fact it was Sara. How would you correct them so that the name really stands out?",
+    "teach": [
+      {
+        "heading": "It-clefts: one part in the spotlight",
+        "body": "A normal sentence: Tom sent the invoice on Monday. An it-cleft splits it in two so one part gets the focus:\n\n- It was Tom who sent the invoice. (Tom, not someone else)\n- It was the invoice that Tom sent. (the invoice, not the contract)\n- It was on Monday that Tom sent it. (Monday, not Friday)\n\nThe pattern is: It + be + focus + who/that + the rest. Use who for people and that for everything else (that is also fine for people). The verb be is always singular: it is, it was, never it were. The rest of the sentence is information the listener already knows. The new or surprising part goes right after it was."
+      },
+      {
+        "heading": "What-clefts: building up to the point",
+        "body": "A what-cleft makes the listener wait for the important part. We need more time becomes: What we need is more time.\n\nThe pattern is: What + subject + verb + is/was + focus. The what-part counts as singular, so the safe choice is is or was: What we need is two more engineers. With a plural focus, are is also common in speech, but with a singular focus it is always is: What we need is a plan.\n\nWhen the focus is an action, use do and a base verb: What we did was call the client directly. What I'd suggest is (that) we move the launch.\n\nIn speech, a few what-clefts are extremely common: What happened was..., What I mean is..., What I'd like to do is... They give you a second to think and tell the listener the main point is coming."
+      },
+      {
+        "heading": "All-clefts and the reason clefts",
+        "body": "Other words can start a cleft too:\n\n- All we need is your signature. (all = the only thing; no what after all)\n- The reason I'm calling is to confirm Thursday.\n- The thing that worries me is the testing time.\n- The person who really helped was Ana.\n\nThese are polite and clear in calls and emails. The reason I'm calling is... is the classic way to open a business call. All we need is... makes a request sound small and easy."
+      },
+      {
+        "heading": "Clefts to correct and contrast",
+        "body": "Clefts are perfect for correcting a wrong idea without arguing: It wasn't the design that caused the delay; it was the approval process. The structure does the emphasis for you, so you don't need to raise your voice.\n\nB2 learners usually add really or very to sound emphatic. At C1, you change the structure instead. Don't overuse clefts, though: one or two in a meeting sound sharp and confident, ten sound like a speech."
+      }
+    ],
+    "examples": [
+      {
+        "text": "It was the client who asked to move the deadline, not us.",
+        "note": "it-cleft: corrects who did it"
+      },
+      {
+        "text": "What we need is a clear sign-off before we start building.",
+        "note": "what-cleft: the key need comes last"
+      },
+      {
+        "text": "What happened was the payment went to their old account.",
+        "note": "a common way to start explaining a problem"
+      },
+      {
+        "text": "All we need is your approval on the final draft.",
+        "note": "all = only this; makes the request sound small"
+      },
+      {
+        "text": "The reason I'm calling is to check the delivery date for next week."
+      },
+      {
+        "text": "The thing that worries me is the testing time, not the budget."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "what we need is",
+        "meaning": "introduces the most important need, saved for the end",
+        "example": "What we need is one person who owns the whole project."
+      },
+      {
+        "phrase": "it was the client who",
+        "meaning": "puts the focus on who did something, often to correct someone",
+        "example": "It was the client who changed the scope, so the extra cost is on their side."
+      },
+      {
+        "phrase": "what happened was",
+        "meaning": "a natural spoken way to start explaining a problem or story",
+        "example": "What happened was the courier delivered to the wrong building."
+      },
+      {
+        "phrase": "all we need is",
+        "meaning": "the only thing we need; makes a request sound small",
+        "example": "All we need is the login details and we can start today."
+      },
+      {
+        "phrase": "the reason I'm calling is",
+        "meaning": "a clear, polite way to state the purpose of a call",
+        "example": "Hi Mark, the reason I'm calling is to go over the revised estimate."
+      },
+      {
+        "phrase": "the thing that worries me",
+        "meaning": "points to your main concern",
+        "example": "The thing that worries me is how little time we have for testing."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "What we need it is more time.",
+        "right": "What we need is more time.",
+        "why": "The what-clause is already the subject. Don't add it."
+      },
+      {
+        "wrong": "All what we need is a signature.",
+        "right": "All we need is a signature.",
+        "why": "After all, go straight to the subject. Don't add what."
+      },
+      {
+        "wrong": "It were the engineers who found the problem.",
+        "right": "It was the engineers who found the problem.",
+        "why": "In an it-cleft, be agrees with it, so it is always is or was."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l101-p1",
+        "kind": "mc",
+        "prompt": "____ caused the delay was the late approval, not the design.",
+        "options": [
+          "What",
+          "That",
+          "It",
+          "Which"
+        ],
+        "answer": "What",
+        "explanation": "A what-cleft: What + clause + was + focus."
+      },
+      {
+        "id": "l101-p2",
+        "kind": "mc",
+        "prompt": "It was the client ____ asked for the change, not our team.",
+        "options": [
+          "who",
+          "what",
+          "whom he",
+          "where"
+        ],
+        "answer": "who",
+        "explanation": "In an it-cleft about a person, use who (or that) after the focus."
+      },
+      {
+        "id": "l101-p3",
+        "kind": "mc",
+        "prompt": "All we need ____ your signature on page three.",
+        "options": [
+          "is",
+          "are",
+          "be",
+          "it is"
+        ],
+        "answer": "is",
+        "explanation": "The all-clause is singular: All we need is..."
+      },
+      {
+        "id": "l101-p4",
+        "kind": "gap",
+        "prompt": "____ I'm calling is to confirm Thursday's meeting. (use 'reason')",
+        "answer": "The reason",
+        "accept": [
+          "The reason why",
+          "The reason that"
+        ],
+        "explanation": "The reason I'm calling is... is the standard way to state the purpose of a call."
+      },
+      {
+        "id": "l101-p5",
+        "kind": "gap",
+        "prompt": "We didn't email them. What we ____ was call them directly. (do)",
+        "answer": "did",
+        "accept": [],
+        "explanation": "When the focus is an action, use do: What we did was + base verb."
+      },
+      {
+        "id": "l101-p6",
+        "kind": "gap",
+        "prompt": "It wasn't the price ____ worried them; it was the timeline. (one word)",
+        "answer": "that",
+        "accept": [
+          "which"
+        ],
+        "explanation": "It-cleft pattern: It + be + focus + that + the rest."
+      },
+      {
+        "id": "l101-p7",
+        "kind": "correct",
+        "prompt": "What we need are a clear plan before we start.",
+        "answer": "What we need is a clear plan before we start.",
+        "accept": [],
+        "explanation": "The what-clause is singular and the focus is a plan, so use is."
+      },
+      {
+        "id": "l101-p8",
+        "kind": "correct",
+        "prompt": "It were the engineers who found the problem.",
+        "answer": "It was the engineers who found the problem.",
+        "accept": [
+          "It was the engineers that found the problem."
+        ],
+        "explanation": "In an it-cleft, be agrees with it: It was, never It were."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write about a recent problem at work: what happened, what really caused it (use an it-cleft to correct a wrong idea), and what you need now. Use at least one it-cleft, one what-cleft and one all-cleft or reason-cleft.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l101-e1",
+        "kind": "mc",
+        "prompt": "Honestly, ____ we need is a quick decision, not another meeting.",
+        "options": [
+          "what",
+          "that",
+          "it",
+          "which"
+        ],
+        "answer": "what",
+        "explanation": "A what-cleft: what we need is + focus."
+      },
+      {
+        "id": "l101-e2",
+        "kind": "gap",
+        "prompt": "It was Maria ____ found the mistake in the estimate. (one word)",
+        "answer": "who",
+        "accept": [
+          "that"
+        ],
+        "explanation": "It-cleft about a person: It was + person + who/that."
+      },
+      {
+        "id": "l101-e3",
+        "kind": "correct",
+        "prompt": "All we need are one more day to finish the report.",
+        "answer": "All we need is one more day to finish the report.",
+        "accept": [],
+        "explanation": "The all-clause is singular, so use is: All we need is..."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: it-clefts and what-clefts",
+        "query": "cleft sentences it cleft what cleft english grammar lesson"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: what we need is",
+        "phrase": "what we need is"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: the reason I'm calling",
+        "phrase": "the reason I'm calling"
+      }
+    ],
+    "homework": "In your next work call or email, use one cleft on purpose: open with 'The reason I'm calling is...' or 'All we need is...'. Write the sentence down afterward."
+  },
+  {
+    "id": "lesson-102",
+    "number": 102,
+    "week": 21,
+    "stage": 3,
+    "focus": "function",
+    "title": "Highlighting key points in presentations",
+    "objective": "By the end of this lesson you can make your key messages stand out in a presentation or a long explanation.",
+    "why": "Listeners can't scroll back. If you don't flag your key points, clients remember the wrong things. Clear signposting also earns coherence marks in IELTS Speaking Part 2 and 3.",
+    "warmup": "Think of the last presentation or long explanation you heard. What is the one thing you remember from it, and why that thing?",
+    "teach": [
+      {
+        "heading": "Point to the message before you say it",
+        "body": "In writing, bold text shows what matters. In speech, you use signal phrases. Say the signal, pause for a second, then give the point:\n\n- I want to draw your attention to the second line.\n- The key point here is that we bill only for finished work.\n- This is crucial: nothing goes live without a final test.\n- Let me stress that these dates depend on your data.\n\nGrammar to get right: draw attention to + noun. Stress is a normal verb: stress that + clause, or stress + noun (stress the deadline). Don't say stress on; on goes only with the noun: put stress on."
+      },
+      {
+        "heading": "Say it again in new words",
+        "body": "Good speakers repeat their key message two or three times, but never in exactly the same words. Use a phrase that tells people you are restating:\n\n- In other words, the client pays in three stages.\n- To put it another way, we can't start without the data.\n- So again, the main thing is the test date.\n\nA simple plan for any talk: say the key message at the start, connect back to it in the middle, and repeat it at the end."
+      },
+      {
+        "heading": "Move between sections",
+        "body": "When you close one section and open another, tell people. Otherwise they are still thinking about the last slide.\n\n- That covers the timeline. This brings me to the budget.\n- Moving on to the risks...\n- Now let's turn to next steps.\n\nThis brings me to + noun is especially smooth because it connects the two parts: This brings me to my last point."
+      },
+      {
+        "heading": "End with one thing to remember",
+        "body": "Many B2 speakers end with 'That's all' or 'That's it. Any questions?' It sounds like the talk just stopped. Instead, finish with your message:\n\n- If you remember one thing from today, make it this: test early.\n- So the one takeaway is...\n\nThen invite questions: Thanks, I'm happy to take any questions. The last thing people hear is the thing they are most likely to repeat to their boss."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Before we look at the numbers, I want to draw your attention to one line: shipping costs."
+      },
+      {
+        "text": "The key point here is that you approve each phase before we send an invoice."
+      },
+      {
+        "text": "This is crucial: nothing goes live until your team signs off.",
+        "note": "short statement, then a pause"
+      },
+      {
+        "text": "Let me stress that these dates depend on getting the data by Monday."
+      },
+      {
+        "text": "That covers the scope. This brings me to the budget.",
+        "note": "close one section, open the next"
+      },
+      {
+        "text": "If you remember one thing from today, make it this: ask before you assume."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "I want to draw your attention to",
+        "meaning": "I want you to notice this specific thing",
+        "example": "I want to draw your attention to the delivery dates in red."
+      },
+      {
+        "phrase": "the key point here is",
+        "meaning": "this is the most important idea in this part",
+        "example": "The key point here is that the price includes support for a year."
+      },
+      {
+        "phrase": "if you remember one thing",
+        "meaning": "introduces the single message you want people to keep",
+        "example": "If you remember one thing from this call, it's that the portal closes on Friday."
+      },
+      {
+        "phrase": "this is crucial",
+        "meaning": "this is extremely important; don't miss it",
+        "example": "This is crucial: please back up your files before the update."
+      },
+      {
+        "phrase": "let me stress that",
+        "meaning": "I want to make this point strongly and clearly",
+        "example": "Let me stress that this offer is only valid until the end of the month."
+      },
+      {
+        "phrase": "this brings me to",
+        "meaning": "a smooth way to move to the next topic or section",
+        "example": "So the design is approved. This brings me to the build schedule."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I want to draw your attention on the second chart.",
+        "right": "I want to draw your attention to the second chart.",
+        "why": "The fixed phrase is draw attention to something."
+      },
+      {
+        "wrong": "Let me stress on the deadline.",
+        "right": "Let me stress the deadline.",
+        "why": "Stress as a verb takes a direct object. On goes with the noun: put stress on."
+      },
+      {
+        "wrong": "This brings me on my next point.",
+        "right": "This brings me to my next point.",
+        "why": "You bring someone to a place or point, so use to."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l102-p1",
+        "kind": "mc",
+        "prompt": "I want to draw your attention ____ the numbers in the third column.",
+        "options": [
+          "to",
+          "on",
+          "at",
+          "for"
+        ],
+        "answer": "to",
+        "explanation": "The fixed phrase is draw someone's attention to something."
+      },
+      {
+        "id": "l102-p2",
+        "kind": "mc",
+        "prompt": "Let me ____ that this price is only valid until Friday.",
+        "options": [
+          "stress",
+          "stress on",
+          "emphasize on",
+          "put stress"
+        ],
+        "answer": "stress",
+        "explanation": "Stress is followed directly by that + clause, with no on."
+      },
+      {
+        "id": "l102-p3",
+        "kind": "mc",
+        "prompt": "That covers the timeline. This ____ me to the budget.",
+        "options": [
+          "brings",
+          "takes off",
+          "puts",
+          "moves on"
+        ],
+        "answer": "brings",
+        "explanation": "This brings me to... is the standard phrase for moving to a new section."
+      },
+      {
+        "id": "l102-p4",
+        "kind": "gap",
+        "prompt": "If you remember ____ thing from today, make it this: test early. (one word)",
+        "answer": "one",
+        "accept": [],
+        "explanation": "If you remember one thing... introduces the single takeaway."
+      },
+      {
+        "id": "l102-p5",
+        "kind": "gap",
+        "prompt": "The key point ____ is that the client pays only for finished work. (one word)",
+        "answer": "here",
+        "accept": [],
+        "explanation": "The key point here is... points to the main idea of this part."
+      },
+      {
+        "id": "l102-p6",
+        "kind": "gap",
+        "prompt": "To put it ____ way, we can't start until we get the data. (one word)",
+        "answer": "another",
+        "accept": [],
+        "explanation": "To put it another way... tells listeners you are restating the key point in new words."
+      },
+      {
+        "id": "l102-p7",
+        "kind": "correct",
+        "prompt": "I'd like to draw your attention at the risks on this slide.",
+        "answer": "I'd like to draw your attention to the risks on this slide.",
+        "accept": [
+          "I would like to draw your attention to the risks on this slide."
+        ],
+        "explanation": "Draw attention takes to, not at."
+      },
+      {
+        "id": "l102-p8",
+        "kind": "correct",
+        "prompt": "This is crucial point, so please write it down.",
+        "answer": "This is a crucial point, so please write it down.",
+        "accept": [
+          "This is crucial, so please write it down.",
+          "This is the crucial point, so please write it down."
+        ],
+        "explanation": "Point is a countable noun, so it needs a: a crucial point."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to give a one-minute spoken summary of a project, proposal or estimate you are working on. Point to the key message, move between two sections with 'this brings me to', and end with the one thing to remember. Record it and listen back.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l102-e1",
+        "kind": "mc",
+        "prompt": "Let me ____ that the deadline cannot move.",
+        "options": [
+          "stress",
+          "stress on",
+          "draw",
+          "attention"
+        ],
+        "answer": "stress",
+        "explanation": "Stress + that + clause, with no preposition."
+      },
+      {
+        "id": "l102-e2",
+        "kind": "gap",
+        "prompt": "That's everything on costs. This ____ me to the schedule. (bring)",
+        "answer": "brings",
+        "accept": [],
+        "explanation": "This brings me to + the next topic moves smoothly between sections."
+      },
+      {
+        "id": "l102-e3",
+        "kind": "correct",
+        "prompt": "I want to draw your attention on the payment terms.",
+        "answer": "I want to draw your attention to the payment terms.",
+        "accept": [],
+        "explanation": "The fixed phrase is draw attention to something."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: signposting language for presentations",
+        "query": "signposting language presentations english phrases"
+      },
+      {
+        "type": "source",
+        "label": "Watch: a TED talk and note how the speaker flags the key point",
+        "id": "src-17"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: this brings me to",
+        "phrase": "this brings me to"
+      }
+    ],
+    "homework": "Before your next meeting or client call, write down the one thing you want people to remember. Say it near the start and again at the end with 'If you remember one thing...'."
+  },
+  {
+    "id": "lesson-103",
+    "number": 103,
+    "week": 21,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Intensifiers and emphasis",
+    "objective": "By the end of this lesson you can strengthen your meaning with intensifiers that collocate correctly.",
+    "why": "Very and really in every sentence sound like B2. Choosing the right intensifier for the right adjective sounds precise and natural, and IELTS examiners reward exactly this kind of collocation.",
+    "warmup": "Which sounds right to you: 'very excellent' or 'absolutely excellent'? 'very important' or 'absolutely important'? Why?",
+    "teach": [
+      {
+        "heading": "Two kinds of adjectives",
+        "body": "Gradable adjectives can be more or less: good, tired, big, important, expensive, difficult. Something can be a little expensive or very expensive.\n\nNon-gradable adjectives are already at the limit: excellent, exhausted, huge, essential, impossible, perfect, terrible, enormous. Something can't be a little essential.\n\nThe rule:\n- very, extremely, really + gradable: very good, extremely difficult\n- absolutely, completely, totally, utterly + non-gradable: absolutely essential, completely impossible\n\nSo avoid very excellent and absolutely important. Really works with both, but it is casual."
+      },
+      {
+        "heading": "Strong pairs to learn as chunks",
+        "body": "Some intensifiers have favorite partners. Learn them as one unit:\n\n- utterly: mostly negative ideas: utterly unacceptable, utterly ridiculous, utterly exhausted\n- entirely: entirely different, entirely possible, entirely up to you\n- highly: highly likely, highly unlikely, highly recommended, highly qualified\n- deeply: deeply concerned, deeply grateful\n- fully: fully aware, fully booked\n- completely: completely wrong, completely different\n\nYou can say highly unlikely, but not highly cheap or highly big. If you're not sure, choose a safer word like very or extremely."
+      },
+      {
+        "heading": "Formal intensifiers for writing",
+        "body": "These three sound educated and work well in reports, emails to clients and IELTS essays:\n\n- decidedly = clearly, without doubt. Often with comparisons or mild criticism: decidedly better, decidedly unhelpful.\n- remarkably = surprisingly much: The team was remarkably quick. Costs stayed remarkably stable.\n- exceptionally = much more than usual: exceptionally well organized, an exceptionally strong year.\n\nThey go with gradable adjectives, like very does."
+      },
+      {
+        "heading": "Stop leaning on really and very",
+        "body": "Three better choices:\n\n1. Use a stronger adjective: very tired becomes exhausted, very big becomes huge, very bad becomes terrible.\n2. Use a precise intensifier: highly unlikely, entirely different.\n3. Cut it. Often the sentence is stronger without it: The results were clear.\n\nIn writing, use one intensifier per sentence at most. Too many and nothing sounds important."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Signing the contract before we start is absolutely essential.",
+        "note": "absolutely + non-gradable"
+      },
+      {
+        "text": "Missing the deadline twice in a row would be utterly unacceptable.",
+        "note": "utterly + a negative idea"
+      },
+      {
+        "text": "Their second proposal is entirely different from the first."
+      },
+      {
+        "text": "The new version is decidedly better than the old one."
+      },
+      {
+        "text": "The team was remarkably calm during the outage.",
+        "note": "remarkably = surprisingly"
+      },
+      {
+        "text": "It's highly unlikely that they'll cancel at this stage."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "utterly unacceptable",
+        "meaning": "completely not acceptable; very strong and formal",
+        "example": "A three-week delay without any warning is utterly unacceptable."
+      },
+      {
+        "phrase": "entirely different",
+        "meaning": "completely different in every way",
+        "example": "Working with a startup is entirely different from working with a bank."
+      },
+      {
+        "phrase": "decidedly better",
+        "meaning": "clearly and definitely better",
+        "example": "The second draft is decidedly better; the structure is much clearer."
+      },
+      {
+        "phrase": "remarkably quick",
+        "meaning": "surprisingly fast",
+        "example": "Their support team was remarkably quick to fix the issue."
+      },
+      {
+        "phrase": "absolutely essential",
+        "meaning": "completely necessary; you cannot do without it",
+        "example": "A signed change order is absolutely essential before we add new features."
+      },
+      {
+        "phrase": "exceptionally well",
+        "meaning": "much better than usual",
+        "example": "The launch went exceptionally well, and the client sent a thank-you note."
+      },
+      {
+        "phrase": "highly unlikely",
+        "meaning": "almost certainly not going to happen",
+        "example": "It's highly unlikely that prices will fall before the summer."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The results were very excellent.",
+        "right": "The results were absolutely excellent.",
+        "why": "Excellent is already extreme, so use absolutely, not very. Or just say excellent."
+      },
+      {
+        "wrong": "This step is absolutely important.",
+        "right": "This step is extremely important.",
+        "why": "Important is gradable, so use very or extremely. Or use a non-gradable word: absolutely essential."
+      },
+      {
+        "wrong": "That outcome is high likely.",
+        "right": "That outcome is highly likely.",
+        "why": "Use the adverb highly before an adjective."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l103-p1",
+        "kind": "mc",
+        "prompt": "Clear communication is ____ essential on a remote team.",
+        "options": [
+          "absolutely",
+          "very",
+          "fairly",
+          "a bit"
+        ],
+        "answer": "absolutely",
+        "explanation": "Essential is non-gradable, so it takes absolutely."
+      },
+      {
+        "id": "l103-p2",
+        "kind": "mc",
+        "prompt": "That's a ____ big file, so it may take a while to upload.",
+        "options": [
+          "very",
+          "absolutely",
+          "utterly",
+          "completely"
+        ],
+        "answer": "very",
+        "explanation": "Big is gradable, so use very. Absolutely goes with huge or enormous."
+      },
+      {
+        "id": "l103-p3",
+        "kind": "mc",
+        "prompt": "I think it's ____ unlikely that they'll cancel the order now.",
+        "options": [
+          "highly",
+          "deeply",
+          "utterly",
+          "fully"
+        ],
+        "answer": "highly",
+        "explanation": "Highly unlikely is a fixed collocation."
+      },
+      {
+        "id": "l103-p4",
+        "kind": "gap",
+        "prompt": "The two plans are ____ different, so we need to choose one. (entire)",
+        "answer": "entirely",
+        "accept": [],
+        "explanation": "Entirely different is a strong, natural collocation."
+      },
+      {
+        "id": "l103-p5",
+        "kind": "gap",
+        "prompt": "The response time was ____ quick for such a small team. (remarkable)",
+        "answer": "remarkably",
+        "accept": [],
+        "explanation": "Remarkably = surprisingly; it goes with gradable adjectives like quick."
+      },
+      {
+        "id": "l103-p6",
+        "kind": "gap",
+        "prompt": "Missing the deadline again would be ____ unacceptable. (utter)",
+        "answer": "utterly",
+        "accept": [],
+        "explanation": "Utterly goes with strong negative words like unacceptable."
+      },
+      {
+        "id": "l103-p7",
+        "kind": "correct",
+        "prompt": "The view from the new office is very magnificent.",
+        "answer": "The view from the new office is absolutely magnificent.",
+        "accept": [
+          "The view from the new office is magnificent.",
+          "The view from the new office is truly magnificent.",
+          "The view from the new office is really magnificent."
+        ],
+        "explanation": "Magnificent is non-gradable, so very doesn't fit. Use absolutely or nothing."
+      },
+      {
+        "id": "l103-p8",
+        "kind": "correct",
+        "prompt": "Your feedback was absolutely useful for our team.",
+        "answer": "Your feedback was very useful for our team.",
+        "accept": [
+          "Your feedback was extremely useful for our team.",
+          "Your feedback was really useful for our team.",
+          "Your feedback was useful for our team.",
+          "Your feedback was incredibly useful for our team.",
+          "Your feedback was exceptionally useful for our team.",
+          "Your feedback was remarkably useful for our team.",
+          "Your feedback was highly useful for our team."
+        ],
+        "explanation": "Useful is gradable, so use very or extremely, not absolutely."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short review of a recent project, supplier or tool you used at work. Say what went exceptionally well, what was decidedly better than before, and what would be utterly unacceptable next time. Use at least four of today's phrases and no more than one very.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l103-e1",
+        "kind": "mc",
+        "prompt": "A signed contract before we start is ____ essential.",
+        "options": [
+          "absolutely",
+          "very",
+          "quite a",
+          "highly"
+        ],
+        "answer": "absolutely",
+        "explanation": "Essential is non-gradable, so it takes absolutely."
+      },
+      {
+        "id": "l103-e2",
+        "kind": "gap",
+        "prompt": "This version is ____ better than the last one; the client noticed at once. (decided)",
+        "answer": "decidedly",
+        "accept": [],
+        "explanation": "Decidedly = clearly; it often goes with comparatives like better."
+      },
+      {
+        "id": "l103-e3",
+        "kind": "correct",
+        "prompt": "The hotel was very enormous, with three pools.",
+        "answer": "The hotel was absolutely enormous, with three pools.",
+        "accept": [
+          "The hotel was enormous, with three pools.",
+          "The hotel was truly enormous, with three pools.",
+          "The hotel was really enormous, with three pools."
+        ],
+        "explanation": "Enormous is non-gradable, so use absolutely, not very."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: gradable and non-gradable adjectives",
+        "query": "gradable and non gradable adjectives very absolutely english"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: utterly",
+        "word": "utterly"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: absolutely essential",
+        "phrase": "absolutely essential"
+      }
+    ],
+    "homework": "Read through the last three emails you sent. Find every very and really. Replace two of them with a stronger adjective or a precise intensifier from today."
+  },
+  {
+    "id": "lesson-104",
+    "number": 104,
+    "week": 21,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Lexical resource: from band 7 to band 8",
+    "objective": "By the end of this lesson you can understand what band 8 vocabulary looks like and how to show it without forcing rare words.",
+    "why": "Lexical resource is a quarter of your Writing and Speaking score. Many band 7 candidates try to jump to 8 with rare words and lose marks for wrong collocations; band 8 comes from precision, not rarity.",
+    "warmup": "Which sounds better to you: 'There is big evidence that...' or 'There is strong evidence that...'? Can you say why?",
+    "teach": [
+      {
+        "heading": "What changes between band 7 and band 8",
+        "body": "The public band descriptors say, in short:\n\n- Band 7: enough range to be flexible; some less common words, with some awareness of style and collocation; some wrong word choices.\n- Band 8: a wide range used fluently and flexibly to give precise meaning; less common words used skillfully; only occasional inaccuracies.\n\nNotice the key words: precise, skillfully, occasional. The jump is not about knowing rarer words. It is about using the words you know exactly right, in the right combinations, for the right situation."
+      },
+      {
+        "heading": "Collocation is the real key",
+        "body": "A collocation is a pair of words that naturally go together. Examiners notice them immediately.\n\n- strong evidence (not big evidence)\n- take measures, take steps (not make measures)\n- make a decision (not do a decision)\n- raise awareness, pose a threat, meet demand\n- a sharp rise, a steady decline, a significant impact\n\nOne fancy word with a wrong partner costs more than a simple word used correctly. So learn new words in pairs: verb + noun, adjective + noun. Write the pair, not the single word, in your notebook."
+      },
+      {
+        "heading": "Style, topic words and paraphrase",
+        "body": "Awareness of style means choosing the right register. In Task 2, use children, not kids; a considerable number of, not loads of. In Speaking, a few natural idioms are good, because it is a conversation.\n\nTopic-specific vocabulary shows you can discuss a subject in depth: for the environment, carbon emissions, renewable energy; for cities, urban sprawl, public transportation, affordable housing.\n\nParaphrase means saying the same idea in new words. Don't copy the question. People who live in cities becomes urban residents. Young people becomes the younger generation."
+      },
+      {
+        "heading": "Occasional errors and what they cost",
+        "body": "Band 8 allows occasional slips. What pulls you down is a pattern of errors, or rare words used in the wrong place. Rule of thumb: use a less common word only when you know its partner words and its register. If you aren't sure, choose the simpler precise word. Precise and natural beats rare and risky every time."
+      }
+    ],
+    "examples": [
+      {
+        "text": "There is strong evidence that regular exercise improves memory.",
+        "note": "strong evidence: a natural collocation"
+      },
+      {
+        "text": "Governments need to take decisive measures to cut carbon emissions.",
+        "note": "take measures + topic vocabulary"
+      },
+      {
+        "text": "Urban residents often face long commutes and high housing costs.",
+        "note": "paraphrase of 'people who live in cities'"
+      },
+      {
+        "text": "Campaigns like this help raise awareness of mental health."
+      },
+      {
+        "text": "Rising sea levels pose a serious threat to coastal communities."
+      },
+      {
+        "text": "A considerable number of young people now work remotely.",
+        "note": "academic style instead of 'loads of'"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "less common lexical items",
+        "meaning": "words and phrases that are not basic, used correctly; band 8 shows these naturally",
+        "example": "Instead of 'very big problem', she used less common lexical items like 'a pressing concern'."
+      },
+      {
+        "phrase": "collocation",
+        "meaning": "words that naturally go together, like strong evidence or make a decision",
+        "example": "Learn every new word with one collocation, for example 'pose a threat'."
+      },
+      {
+        "phrase": "topic-specific vocabulary",
+        "meaning": "words that belong to one subject, such as health or the environment",
+        "example": "Before the exam, I review topic-specific vocabulary for education, health and technology."
+      },
+      {
+        "phrase": "awareness of style",
+        "meaning": "choosing words that fit the formality of the situation",
+        "example": "Writing 'children' instead of 'kids' in an essay shows awareness of style."
+      },
+      {
+        "phrase": "occasional inaccuracies",
+        "meaning": "a few small errors that band 8 still allows",
+        "example": "Band 8 allows occasional inaccuracies, but not a pattern of wrong collocations."
+      },
+      {
+        "phrase": "paraphrase effectively",
+        "meaning": "say the same idea clearly in different words",
+        "example": "To paraphrase effectively, change both the words and the structure of the question."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "There is big evidence that diet affects mood.",
+        "right": "There is strong evidence that diet affects mood.",
+        "why": "Evidence collocates with strong, clear or compelling, not big."
+      },
+      {
+        "wrong": "The government should do a decision on this quickly.",
+        "right": "The government should make a decision on this quickly.",
+        "why": "The collocation is make a decision."
+      },
+      {
+        "wrong": "Loads of kids spend hours online every day.",
+        "right": "A considerable number of children spend hours online every day.",
+        "why": "Loads of and kids are too informal for a Task 2 essay."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l104-p1",
+        "kind": "mc",
+        "prompt": "Governments should ____ measures to reduce traffic in city centers.",
+        "options": [
+          "take",
+          "do",
+          "make",
+          "give"
+        ],
+        "answer": "take",
+        "explanation": "The collocation is take measures."
+      },
+      {
+        "id": "l104-p2",
+        "kind": "mc",
+        "prompt": "There has been a ____ rise in housing costs over the past decade.",
+        "options": [
+          "sharp",
+          "high",
+          "tall",
+          "hard"
+        ],
+        "answer": "sharp",
+        "explanation": "A sharp rise is the natural collocation for a quick, large increase."
+      },
+      {
+        "id": "l104-p3",
+        "kind": "mc",
+        "prompt": "In a Task 2 essay: ____ young people now spend most of their free time online.",
+        "options": [
+          "A considerable number of",
+          "Loads of",
+          "Tons of",
+          "Lots and lots of"
+        ],
+        "answer": "A considerable number of",
+        "explanation": "Only this option fits the formal style of an academic essay."
+      },
+      {
+        "id": "l104-p4",
+        "kind": "gap",
+        "prompt": "Public campaigns can ____ awareness of mental health. (one word, starts with r)",
+        "answer": "raise",
+        "accept": [],
+        "explanation": "The collocation is raise awareness."
+      },
+      {
+        "id": "l104-p5",
+        "kind": "gap",
+        "prompt": "The new law poses a serious ____ to small businesses. (one word, starts with t)",
+        "answer": "threat",
+        "accept": [],
+        "explanation": "The collocation is pose a threat."
+      },
+      {
+        "id": "l104-p6",
+        "kind": "gap",
+        "prompt": "Paraphrase 'people who live in cities': urban ____ (one word)",
+        "answer": "residents",
+        "accept": [
+          "dwellers",
+          "inhabitants"
+        ],
+        "explanation": "Urban residents is a precise, formal paraphrase."
+      },
+      {
+        "id": "l104-p7",
+        "kind": "correct",
+        "prompt": "There is big evidence that exercise improves memory.",
+        "answer": "There is strong evidence that exercise improves memory.",
+        "accept": [
+          "There is clear evidence that exercise improves memory.",
+          "There is compelling evidence that exercise improves memory.",
+          "There is considerable evidence that exercise improves memory.",
+          "There is substantial evidence that exercise improves memory.",
+          "There is solid evidence that exercise improves memory.",
+          "There is convincing evidence that exercise improves memory.",
+          "There is overwhelming evidence that exercise improves memory.",
+          "There is ample evidence that exercise improves memory."
+        ],
+        "explanation": "Evidence collocates with strong, clear or compelling, not big."
+      },
+      {
+        "id": "l104-p8",
+        "kind": "correct",
+        "prompt": "The government has done a decision to tax sugary drinks.",
+        "answer": "The government has made a decision to tax sugary drinks.",
+        "accept": [
+          "The government has taken a decision to tax sugary drinks."
+        ],
+        "explanation": "The collocation is make a decision, not do a decision."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short Task 2 paragraph on this question: 'Some people think cities should ban private cars from their centers. Do you agree?' Use at least three strong collocations and two topic-specific terms, and paraphrase the question instead of copying it.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l104-e1",
+        "kind": "mc",
+        "prompt": "The biggest difference between band 7 and band 8 vocabulary is ____.",
+        "options": [
+          "using less common words precisely, with natural collocations",
+          "using as many rare words as possible",
+          "never repeating any word",
+          "using an idiom in every sentence"
+        ],
+        "answer": "using less common words precisely, with natural collocations",
+        "explanation": "Band 8 is about precision and natural use, not rarity."
+      },
+      {
+        "id": "l104-e2",
+        "kind": "gap",
+        "prompt": "Governments need to ____ steps to protect endangered species. (one word)",
+        "answer": "take",
+        "accept": [],
+        "explanation": "The collocation is take steps."
+      },
+      {
+        "id": "l104-e3",
+        "kind": "correct",
+        "prompt": "Governments should do more effort to protect wildlife.",
+        "answer": "Governments should make more effort to protect wildlife.",
+        "accept": [
+          "Governments should make more efforts to protect wildlife.",
+          "Governments should make more of an effort to protect wildlife."
+        ],
+        "explanation": "The collocation is make an effort, not do an effort."
+      }
+    ],
+    "resources": [
+      {
+        "type": "source",
+        "label": "Read: the official IELTS band descriptors",
+        "id": "src-28"
+      },
+      {
+        "type": "youtube",
+        "label": "Watch: band 8 vocabulary and collocations",
+        "query": "ielts lexical resource band 8 collocations"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: collocation",
+        "word": "collocation"
+      }
+    ],
+    "homework": "Pick one IELTS topic (health, environment or technology). Write down eight collocations for it, for example 'pose a threat' or 'a sharp rise', and use two of them in a sentence about your own country."
+  },
+  {
+    "id": "lesson-105",
+    "number": 105,
+    "week": 21,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Emphatic do and contrastive stress",
+    "objective": "By the end of this lesson you can use emphatic do and contrastive stress to correct, insist and contrast in speech.",
+    "why": "When a client says you didn't send something, or mixes up two dates, you need to correct them clearly without sounding rude. Native speakers do this with grammar and stress, not with a louder voice.",
+    "warmup": "A client says, 'You never sent the invoice.' You did. What exactly would you say, and which word would you say most strongly?",
+    "teach": [
+      {
+        "heading": "Emphatic do: insisting it's true",
+        "body": "To insist something is true when someone doubts it, add do, does or did before the base verb and stress it:\n\n- I sent it. becomes I DID send it.\n- We care about quality. becomes We DO care about quality.\n- She knows the system. becomes She DOES know the system.\n\nThe main verb goes back to its base form: did send, not did sent; does know, not does knows. This is the same form as a question or negative, but in a positive sentence, so it sounds strong."
+      },
+      {
+        "heading": "Emphatic do to agree partly",
+        "body": "Emphatic do is also polite. It shows you accept part of what someone said before adding your view:\n\n- You do have a point, but the budget is fixed.\n- That does help, thanks.\n- I do understand the pressure you're under.\n\nHere it sounds warm and sincere, not argumentative. It tells the other person: I really mean this."
+      },
+      {
+        "heading": "Contrastive stress: stress the word that corrects",
+        "body": "In English, you can change the meaning of a sentence just by stressing one word. When you correct someone, put the strongest stress on the new or corrected word, and say the repeated words quietly:\n\n- It was TUESDAY, not Thursday.\n- I said the REPORT, not the invoice.\n- Do you want the BASIC plan or the PREMIUM plan?\n\nThe stressed word is louder, a little longer and higher in pitch. The words that are already known, like not Thursday, are lower and quicker."
+      },
+      {
+        "heading": "Firm, not angry",
+        "body": "Stressing one word sounds clear and confident. Stressing every word sounds angry. Three tips:\n\n- Stress only the word that matters, then let your voice fall at the end.\n- Add a soft word: Actually, I did send it on Monday.\n- Follow with help: Let me resend it now.\n\nThe result: you correct the facts and keep the relationship."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Actually, I did send it on Monday. Let me forward it again.",
+        "note": "stress: did"
+      },
+      {
+        "text": "We do care about your feedback; that's why we changed the process.",
+        "note": "stress: do"
+      },
+      {
+        "text": "The call is on Tuesday, not Thursday.",
+        "note": "stress: Tuesday"
+      },
+      {
+        "text": "I said the report, not the invoice.",
+        "note": "stress: report"
+      },
+      {
+        "text": "You do have a point, but we can't change the price this year.",
+        "note": "partial agreement"
+      },
+      {
+        "text": "Did you say fifteen or fifty?",
+        "note": "stress the contrast: fifTEEN, FIFty"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "I did send it",
+        "meaning": "I really sent it (said when someone thinks you didn't)",
+        "example": "I did send it this morning; could you check your spam folder?"
+      },
+      {
+        "phrase": "we do care",
+        "meaning": "we really care (insisting on it)",
+        "example": "We do care about the delay, and we're adding a second team."
+      },
+      {
+        "phrase": "it was Tuesday, not Thursday",
+        "meaning": "a model for correcting a detail with stress on the right word",
+        "example": "Just to clarify, the delivery was Tuesday, not Thursday."
+      },
+      {
+        "phrase": "I said the report, not the invoice",
+        "meaning": "a model for correcting a misunderstanding about which thing",
+        "example": "Sorry, I said the report, not the invoice. The invoice comes next week."
+      },
+      {
+        "phrase": "you do have a point",
+        "meaning": "I accept part of what you said",
+        "example": "You do have a point about the cost, but the quality is much higher."
+      },
+      {
+        "phrase": "that does help",
+        "meaning": "that really helps (warm thanks)",
+        "example": "Thanks for the extra details. That does help a lot."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I did sent the file yesterday.",
+        "right": "I did send the file yesterday.",
+        "why": "After emphatic did, use the base verb: did send."
+      },
+      {
+        "wrong": "She does knows the client well.",
+        "right": "She does know the client well.",
+        "why": "Does already shows the third person, so the main verb is the base form."
+      },
+      {
+        "wrong": "I SAID THE REPORT, NOT THE INVOICE. (every word stressed)",
+        "right": "I said the REPORT, not the invoice.",
+        "why": "Stress only the word that corrects. Stressing everything sounds angry."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l105-p1",
+        "kind": "mc",
+        "prompt": "A: You didn't call them, did you? B: I ____ call them. They didn't answer.",
+        "options": [
+          "did",
+          "do",
+          "was",
+          "had"
+        ],
+        "answer": "did",
+        "explanation": "Emphatic did + base verb insists that a past action happened."
+      },
+      {
+        "id": "l105-p2",
+        "kind": "mc",
+        "prompt": "She ____ know the system well; she's just new to this project.",
+        "options": [
+          "does",
+          "do",
+          "is",
+          "has"
+        ],
+        "answer": "does",
+        "explanation": "Emphatic does + base verb for he, she or it in the present."
+      },
+      {
+        "id": "l105-p3",
+        "kind": "mc",
+        "prompt": "A: So the call is on Thursday? B: It's on Tuesday, not Thursday. In B's reply, the strongest stress is on ____.",
+        "options": [
+          "Tuesday",
+          "It's",
+          "on",
+          "not"
+        ],
+        "answer": "Tuesday",
+        "explanation": "Stress the word that corrects the mistake."
+      },
+      {
+        "id": "l105-p4",
+        "kind": "mc",
+        "prompt": "A: Do you need the invoice? B: I said the report, not the invoice. The strongest stress is on ____.",
+        "options": [
+          "report",
+          "said",
+          "I",
+          "the"
+        ],
+        "answer": "report",
+        "explanation": "The new, contrasting information gets the main stress."
+      },
+      {
+        "id": "l105-p5",
+        "kind": "gap",
+        "prompt": "I know you're busy, but we ____ need your answer by Friday. (emphatic, present)",
+        "answer": "do",
+        "accept": [],
+        "explanation": "Emphatic do + base verb for we in the present."
+      },
+      {
+        "id": "l105-p6",
+        "kind": "gap",
+        "prompt": "A: You don't like the design, do you? B: I ____ like it. I just think the colors are too bright. (emphatic)",
+        "answer": "do",
+        "accept": [],
+        "explanation": "Emphatic do contradicts a negative idea politely."
+      },
+      {
+        "id": "l105-p7",
+        "kind": "correct",
+        "prompt": "I did sent the file this morning, so please check your spam folder.",
+        "answer": "I did send the file this morning, so please check your spam folder.",
+        "accept": [],
+        "explanation": "After emphatic did, use the base verb: send."
+      },
+      {
+        "id": "l105-p8",
+        "kind": "correct",
+        "prompt": "Your suggestion do help, so thank you.",
+        "answer": "Your suggestion does help, so thank you.",
+        "accept": [
+          "Your suggestion did help, so thank you."
+        ],
+        "explanation": "Suggestion is singular, so the emphatic form is does help."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record yourself handling three short misunderstandings at work: a client says you never sent a file, someone mixes up a date, and someone mixes up two documents. Correct each one calmly with emphatic do or contrastive stress, then offer help.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l105-e1",
+        "kind": "mc",
+        "prompt": "A: Did you even read my email? B: I ____ read it. I just haven't replied yet.",
+        "options": [
+          "did",
+          "do",
+          "was",
+          "done"
+        ],
+        "answer": "did",
+        "explanation": "Emphatic did + base verb insists that a past action happened."
+      },
+      {
+        "id": "l105-e2",
+        "kind": "gap",
+        "prompt": "He ____ have a point, but the budget is fixed. (emphatic, present)",
+        "answer": "does",
+        "accept": [],
+        "explanation": "Emphatic does + base verb, used here to agree partly before disagreeing."
+      },
+      {
+        "id": "l105-e3",
+        "kind": "mc",
+        "prompt": "A: Is the deadline the fifteenth? B: It's the fifth, not the fifteenth. The strongest stress is on ____.",
+        "options": [
+          "fifth",
+          "It's",
+          "the",
+          "not"
+        ],
+        "answer": "fifth",
+        "explanation": "Stress the word that corrects the detail."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: emphatic do",
+        "query": "emphatic do did does english grammar"
+      },
+      {
+        "type": "youtube",
+        "label": "Watch: contrastive stress",
+        "query": "contrastive stress american english pronunciation"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: you do have a point",
+        "phrase": "you do have a point"
+      }
+    ],
+    "homework": "Today, when someone thanks you or makes a fair point, answer once with emphatic do: 'That does help' or 'You do have a point'. Notice how it sounds warmer than a plain reply."
+  },
+  {
+    "id": "lesson-106",
+    "number": 106,
+    "week": 22,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Nominalization",
+    "objective": "By the end of this lesson you can turn verbs and adjectives into nouns to write in a formal, compact academic style.",
+    "why": "Formal reports, scope documents and IELTS essays are built around nouns: 'the introduction of', 'a reduction in'. This is what makes writing sound academic and lets you pack an idea into one phrase.",
+    "warmup": "Compare: 'Because prices rose quickly, fewer people bought homes.' and 'The rapid rise in prices led to a fall in home sales.' Which sounds more like a report? Why?",
+    "teach": [
+      {
+        "heading": "What nominalization is",
+        "body": "Nominalization means turning an action (a verb) or a quality (an adjective) into a noun.\n\n- implement becomes implementation, decide becomes decision, introduce becomes introduction\n- improve becomes improvement, develop becomes development\n- approve becomes approval, fail becomes failure\n- available becomes availability, accurate becomes accuracy, complex becomes complexity\n- succeed becomes success, reduce becomes reduction\n\nSome words don't change at all: increase, change, rise, delay. Learn the noun with the verb, because the endings are not always predictable."
+      },
+      {
+        "heading": "Building the sentence around the noun",
+        "body": "Once you have the noun, you need the right pattern:\n\n- the + noun + of + thing: the implementation of the system, the introduction of online booking\n- change nouns + in: a reduction in costs, an improvement in quality, an increase in demand\n- some nouns + to-infinitive: the decision to expand, our failure to respond, the ability to adapt\n\nOther words change too. Adverbs become adjectives: costs fell sharply becomes a sharp fall in costs. The person doing the action becomes a possessive: the company decided becomes the company's decision."
+      },
+      {
+        "heading": "Why it sounds formal",
+        "body": "Nominalization packs a whole clause into a noun phrase, so you can make it the subject of a new sentence:\n\n- Spoken: We implemented the new system, so we made fewer mistakes.\n- Written: The implementation of the new system led to a reduction in errors.\n\nThe second version is impersonal (no we), compact and focused on ideas. That is the style of IELTS Task 1 and 2, research and business reports."
+      },
+      {
+        "heading": "When to stop",
+        "body": "Too many nouns make writing heavy and hard to follow: The implementation of the introduction of a reduction in costs... is a nightmare to read.\n\nRules of thumb:\n- Keep a strong verb in every sentence (led to, caused, resulted in).\n- One or two nominalizations per sentence is enough.\n- In friendly client emails, verbs are warmer: We've cut your costs, not A reduction in your costs has been achieved."
+      }
+    ],
+    "examples": [
+      {
+        "text": "The implementation of the new software took three months.",
+        "note": "the + noun + of"
+      },
+      {
+        "text": "The new supplier has led to a significant reduction in costs.",
+        "note": "change noun + in"
+      },
+      {
+        "text": "The board's decision to expand into Mexico surprised many investors.",
+        "note": "decision + to-infinitive"
+      },
+      {
+        "text": "We apologize for our failure to respond sooner."
+      },
+      {
+        "text": "The introduction of online booking cut phone calls by half."
+      },
+      {
+        "text": "There has been a clear improvement in customer satisfaction this year."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "the implementation of",
+        "meaning": "the process of putting a plan or system into action",
+        "example": "The implementation of the new policy will begin in January."
+      },
+      {
+        "phrase": "a reduction in costs",
+        "meaning": "costs became lower",
+        "example": "Switching suppliers led to a 12% reduction in costs."
+      },
+      {
+        "phrase": "the decision to expand",
+        "meaning": "the choice to grow into new areas or markets",
+        "example": "The decision to expand was based on strong sales in the region."
+      },
+      {
+        "phrase": "our failure to respond",
+        "meaning": "the fact that we did not reply (formal apology)",
+        "example": "Please accept our apologies for our failure to respond to your earlier email."
+      },
+      {
+        "phrase": "the introduction of",
+        "meaning": "the start of something new being used",
+        "example": "The introduction of remote work changed how the team communicates."
+      },
+      {
+        "phrase": "an improvement in",
+        "meaning": "something became better",
+        "example": "We've seen a steady improvement in delivery times since March."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The implement of the new policy took six months.",
+        "right": "The implementation of the new policy took six months.",
+        "why": "After the, you need the noun form: implementation."
+      },
+      {
+        "wrong": "The decision of expanding was made in May.",
+        "right": "The decision to expand was made in May.",
+        "why": "Decision is followed by a to-infinitive, not of + -ing."
+      },
+      {
+        "wrong": "There was an improvement on quality after the training.",
+        "right": "There was an improvement in quality after the training.",
+        "why": "Nouns of change (improvement, increase, reduction) take in."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l106-p1",
+        "kind": "mc",
+        "prompt": "The ____ of the new software took three months.",
+        "options": [
+          "implementation",
+          "implement",
+          "implemented",
+          "implements"
+        ],
+        "answer": "implementation",
+        "explanation": "After the and before of, you need a noun."
+      },
+      {
+        "id": "l106-p2",
+        "kind": "mc",
+        "prompt": "There has been a steady increase ____ demand since the spring.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "for"
+        ],
+        "answer": "in",
+        "explanation": "Nouns of change take in: an increase in demand."
+      },
+      {
+        "id": "l106-p3",
+        "kind": "mc",
+        "prompt": "Their ____ to pay on time caused serious problems.",
+        "options": [
+          "failure",
+          "fail",
+          "failed",
+          "fault"
+        ],
+        "answer": "failure",
+        "explanation": "The noun failure + to-infinitive: their failure to pay."
+      },
+      {
+        "id": "l106-p4",
+        "kind": "gap",
+        "prompt": "The ____ of the project depends on funding. (succeed)",
+        "answer": "success",
+        "accept": [],
+        "explanation": "The noun of succeed is success."
+      },
+      {
+        "id": "l106-p5",
+        "kind": "gap",
+        "prompt": "The board made the ____ to expand into Mexico. (decide)",
+        "answer": "decision",
+        "accept": [],
+        "explanation": "The noun of decide is decision, followed by to-infinitive."
+      },
+      {
+        "id": "l106-p6",
+        "kind": "gap",
+        "prompt": "The ____ of online booking has reduced phone calls by half. (introduce)",
+        "answer": "introduction",
+        "accept": [],
+        "explanation": "The noun of introduce is introduction: the introduction of."
+      },
+      {
+        "id": "l106-p7",
+        "kind": "gap",
+        "prompt": "Costs fell dramatically. = There was a dramatic ____ in costs. (reduce)",
+        "answer": "reduction",
+        "accept": [],
+        "explanation": "The noun of reduce is reduction; the adverb dramatically becomes the adjective dramatic."
+      },
+      {
+        "id": "l106-p8",
+        "kind": "correct",
+        "prompt": "The available of spare parts is a problem in rural areas.",
+        "answer": "The availability of spare parts is a problem in rural areas.",
+        "accept": [],
+        "explanation": "After the and before of, use the noun availability."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short formal update about a change at your workplace, such as a new tool, a cost cut or a new client. Build at least four of your ideas around nouns, like 'the introduction of' or 'a reduction in', and keep one strong verb in each sentence.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l106-e1",
+        "kind": "mc",
+        "prompt": "There has been a significant ____ in customer satisfaction this year.",
+        "options": [
+          "improvement",
+          "improve",
+          "improving",
+          "improved"
+        ],
+        "answer": "improvement",
+        "explanation": "After a significant, you need a noun: an improvement in."
+      },
+      {
+        "id": "l106-e2",
+        "kind": "gap",
+        "prompt": "The ____ of the new rules will start in January. (implement)",
+        "answer": "implementation",
+        "accept": [],
+        "explanation": "The noun of implement is implementation: the implementation of."
+      },
+      {
+        "id": "l106-e3",
+        "kind": "correct",
+        "prompt": "Our fail to reply quickly cost us the contract.",
+        "answer": "Our failure to reply quickly cost us the contract.",
+        "accept": [],
+        "explanation": "After our, use the noun failure + to-infinitive."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: nominalization in academic writing",
+        "query": "nominalization academic writing english lesson"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: implementation",
+        "word": "implementation"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: the implementation of",
+        "phrase": "the implementation of"
+      }
+    ],
+    "homework": "Take two sentences from a recent work email that start with 'We'. Rewrite each one in report style around a noun, for example 'We reduced costs' becomes 'The reduction in costs...'."
+  },
+  {
+    "id": "lesson-107",
+    "number": 107,
+    "week": 22,
+    "stage": 3,
+    "focus": "function",
+    "title": "Writing formal documents: scope and requirements",
+    "objective": "By the end of this lesson you can write the key sections of a scope document or requirements summary for a client.",
+    "why": "A clear scope document protects you from scope creep and payment disputes. Clients judge your professionalism by how precise your written English is in exactly these documents.",
+    "warmup": "Think of a client job that grew bigger than planned. What sentence in the original agreement could have stopped that from happening?",
+    "teach": [
+      {
+        "heading": "Purpose and background",
+        "body": "Open with one sentence that says what the document is for:\n\nThe purpose of this document is to define the scope, deliverables and responsibilities for Phase 2 of the Northwind website project.\n\nNote the grammar: the purpose ... is to + verb. Then give two or three sentences of background: who the client is, what problem they have, and why the project exists.\n\nStyle: formal and neutral. No contractions (will not, not won't), no jokes, and short, clear sentences. Plain English is professional English."
+      },
+      {
+        "heading": "Deliverables: exactly what you hand over",
+        "body": "Introduce the list with a fixed phrase: The following deliverables will be provided: or The deliverables for this phase are as follows:\n\nThen use a numbered list. Each deliverable is a specific noun phrase that someone could count or check:\n\n- One responsive website with up to 10 pages\n- Two rounds of design revisions\n- A one-hour training session for client staff\n\nAvoid vague words like some, etc., and more, or various. If it isn't written, the client can argue it was included."
+      },
+      {
+        "heading": "Assumptions, dependencies and exclusions",
+        "body": "- Assumptions: what you believe is true. This estimate assumes that all content will be supplied in English.\n- Dependencies: what you need from others. The client will provide server access by June 1. Delivery dates depend on feedback within three business days.\n- Exclusions: what is not included. The following are not included: hosting, domain fees and translation.\n\nUse will for responsibilities: The client will provide... Shall sounds legal and old-fashioned; modern American business writing prefers will or must."
+      },
+      {
+        "heading": "Acceptance criteria and formal linking",
+        "body": "Acceptance criteria say how both sides will know a deliverable is finished. They must be measurable:\n\n- All pages load in under three seconds on a mobile connection.\n- The client can publish a new page without developer help.\n\nNot: The client is happy with the site. That can't be checked.\n\nUseful formal linking: in accordance with = following a rule, plan or agreement. Work will be carried out in accordance with the schedule in Section 4. Any changes to the scope will require a written change request."
+      }
+    ],
+    "examples": [
+      {
+        "text": "The purpose of this document is to define the scope and deliverables for the mobile app redesign."
+      },
+      {
+        "text": "The following deliverables will be provided at the end of Phase 1:",
+        "note": "introduces a numbered list"
+      },
+      {
+        "text": "The client will provide all product images and copy by May 15.",
+        "note": "a dependency"
+      },
+      {
+        "text": "This estimate assumes that no more than two rounds of revisions will be required.",
+        "note": "an assumption"
+      },
+      {
+        "text": "All testing will be carried out in accordance with the agreed test plan."
+      },
+      {
+        "text": "Acceptance criteria: the checkout process works on Chrome, Safari and Edge without errors."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "the purpose of this document",
+        "meaning": "the standard opening line that says what the document is for",
+        "example": "The purpose of this document is to summarize the requirements for the new booking system."
+      },
+      {
+        "phrase": "the following deliverables",
+        "meaning": "introduces the list of things you will hand over",
+        "example": "The following deliverables will be provided upon completion of Phase 2:"
+      },
+      {
+        "phrase": "the client will provide",
+        "meaning": "states what the client is responsible for supplying",
+        "example": "The client will provide access to the staging server by June 3."
+      },
+      {
+        "phrase": "acceptance criteria",
+        "meaning": "measurable conditions that show a deliverable is complete",
+        "example": "We agreed on clear acceptance criteria before any work began."
+      },
+      {
+        "phrase": "assumptions and dependencies",
+        "meaning": "what you believe is true and what you need from others",
+        "example": "Please review the assumptions and dependencies in Section 3 before signing."
+      },
+      {
+        "phrase": "in accordance with",
+        "meaning": "following a rule, plan or agreement",
+        "example": "Payments will be made in accordance with the schedule below."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The purpose of this document is defining the scope.",
+        "right": "The purpose of this document is to define the scope.",
+        "why": "The fixed pattern is the purpose ... is to + verb."
+      },
+      {
+        "wrong": "All work will be done in accordance to the schedule.",
+        "right": "All work will be done in accordance with the schedule.",
+        "why": "The phrase is in accordance with."
+      },
+      {
+        "wrong": "Deliverables: website, some graphics, etc.",
+        "right": "Deliverables: one five-page website and six custom icons.",
+        "why": "Deliverables must be specific and countable. Vague words like some and etc. invite disputes."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l107-p1",
+        "kind": "mc",
+        "prompt": "The purpose of this document ____ the scope of work for Phase 2.",
+        "options": [
+          "is to define",
+          "is defining",
+          "is for define",
+          "to define is"
+        ],
+        "answer": "is to define",
+        "explanation": "The pattern is the purpose ... is to + verb."
+      },
+      {
+        "id": "l107-p2",
+        "kind": "mc",
+        "prompt": "Invoices will be issued in accordance ____ the payment schedule in Section 5.",
+        "options": [
+          "with",
+          "to",
+          "of",
+          "by"
+        ],
+        "answer": "with",
+        "explanation": "The fixed phrase is in accordance with."
+      },
+      {
+        "id": "l107-p3",
+        "kind": "mc",
+        "prompt": "Under the heading 'Exclusions', you would write: ____",
+        "options": [
+          "Hosting and domain fees are not included.",
+          "The client will provide all images.",
+          "All pages will load in under three seconds.",
+          "The project began in March."
+        ],
+        "answer": "Hosting and domain fees are not included.",
+        "explanation": "Exclusions list what is not part of the work."
+      },
+      {
+        "id": "l107-p4",
+        "kind": "mc",
+        "prompt": "The best acceptance criterion is: The website will be accepted when ____.",
+        "options": [
+          "all pages load in under three seconds on mobile",
+          "the client feels happy with it",
+          "it looks modern",
+          "most things work"
+        ],
+        "answer": "all pages load in under three seconds on mobile",
+        "explanation": "Acceptance criteria must be measurable; the others can't be checked."
+      },
+      {
+        "id": "l107-p5",
+        "kind": "gap",
+        "prompt": "The ____ deliverables will be provided at the end of Phase 1: (one word)",
+        "answer": "following",
+        "accept": [],
+        "explanation": "The following deliverables... introduces the list."
+      },
+      {
+        "id": "l107-p6",
+        "kind": "gap",
+        "prompt": "The client ____ provide access to the test server by June 3. (one word, a firm future responsibility)",
+        "answer": "will",
+        "accept": [
+          "must",
+          "shall"
+        ],
+        "explanation": "Will states a clear responsibility in a scope document."
+      },
+      {
+        "id": "l107-p7",
+        "kind": "correct",
+        "prompt": "Work will be completed in accordance to the timeline in Section 4.",
+        "answer": "Work will be completed in accordance with the timeline in Section 4.",
+        "accept": [],
+        "explanation": "The fixed phrase is in accordance with."
+      },
+      {
+        "id": "l107-p8",
+        "kind": "correct",
+        "prompt": "The purpose of this document is describing the deliverables for the new app.",
+        "answer": "The purpose of this document is to describe the deliverables for the new app.",
+        "accept": [],
+        "explanation": "The pattern is the purpose ... is to + verb."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write the opening of a short scope document for a real or recent client job: the purpose, three specific deliverables, one assumption, one thing the client will provide and one acceptance criterion.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l107-e1",
+        "kind": "mc",
+        "prompt": "'Design work cannot start until the client sends the brand guidelines.' In a scope document, this is ____.",
+        "options": [
+          "a dependency",
+          "an exclusion",
+          "an acceptance criterion",
+          "a deliverable"
+        ],
+        "answer": "a dependency",
+        "explanation": "A dependency is something you need from others before you can do your part."
+      },
+      {
+        "id": "l107-e2",
+        "kind": "gap",
+        "prompt": "Work will be carried out in accordance ____ the agreed schedule. (one word)",
+        "answer": "with",
+        "accept": [],
+        "explanation": "The fixed phrase is in accordance with."
+      },
+      {
+        "id": "l107-e3",
+        "kind": "correct",
+        "prompt": "The purpose of this document is outlining the requirements for the new portal.",
+        "answer": "The purpose of this document is to outline the requirements for the new portal.",
+        "accept": [],
+        "explanation": "The pattern is the purpose ... is to + verb."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to write a project scope statement",
+        "query": "how to write a project scope statement deliverables exclusions"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: deliverable",
+        "word": "deliverable"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: in accordance with",
+        "phrase": "in accordance with"
+      }
+    ],
+    "homework": "Find the last estimate or proposal you sent a client. Add one clear exclusion and one measurable acceptance criterion to it, even if only for practice."
+  },
+  {
+    "id": "lesson-108",
+    "number": 108,
+    "week": 22,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Academic vocabulary: core words",
+    "objective": "By the end of this lesson you can use high-frequency academic words accurately in writing and formal speech.",
+    "why": "A small set of academic words appears in almost every IELTS reading text, Task 2 essay and business report. Knowing each word's family and partners lets you use them precisely instead of repeating basic words.",
+    "warmup": "How many forms of the word 'analyze' can you think of? Which one would you use after 'a detailed'?",
+    "teach": [
+      {
+        "heading": "What the Academic Word List is",
+        "body": "The Academic Word List (AWL) is a list of 570 word families that appear again and again in academic texts across all subjects. It leaves out the 2,000 most common everyday words, so it shows you the next layer: words like analyze, establish and approach.\n\nThe list is split into ten sublists by frequency. Today's six words are all from Sublist 1, the most frequent. You will meet them in IELTS reading passages, in reports and in formal meetings.\n\nLearn each one as a family (verb, noun, adjective) with its usual partner words."
+      },
+      {
+        "heading": "Core verbs and their families",
+        "body": "- analyze (v): analyze the data. analysis (n, plural analyses): carry out an analysis of. analyst (person). analytical (adj): analytical skills.\n- establish (v): establish a company, establish a link, establish that something is true. establishment (n). well-established (adj).\n- indicate (v): results indicate that... indication (n): an indication of. indicator (n): a key indicator. indicative of (adj, formal).\n- assess (v): assess the risk, assess the impact. assessment (n): a risk assessment. assessor (person).\n\nNote: these verbs take a direct object. Analyze the results, not analyze about the results."
+      },
+      {
+        "heading": "Core nouns: factor and approach",
+        "body": "factor = one of the things that influence a result. Common partners: a key factor, a major factor, a contributing factor. The preposition is in: Price was a key factor in our decision.\n\napproach (n) = a way of dealing with something. Partners: take an approach, a new approach, a different approach. The preposition is to: our approach to customer service.\n\napproach (v) = to start dealing with something, or to come near. No preposition: We need to approach this problem carefully. We approached the client in May."
+      },
+      {
+        "heading": "Using them accurately",
+        "body": "Most mistakes with these words are about prepositions and word form:\n\n- an analysis of, an assessment of, an indication of\n- a factor in, an approach to\n- analyze / assess / approach + object directly\n\nIn speech, these words make you sound measured and professional: Let's assess the options before we decide. The numbers indicate a slowdown. Use them where they add precision, not to sound clever."
+      }
+    ],
+    "examples": [
+      {
+        "text": "We need to analyze the data before we change the price.",
+        "note": "analyze + object, no preposition"
+      },
+      {
+        "text": "The study failed to establish a link between screen time and grades."
+      },
+      {
+        "text": "Early results indicate that the new process saves about two hours a week."
+      },
+      {
+        "text": "Location was a key factor in their decision to open a branch in Texas.",
+        "note": "factor in"
+      },
+      {
+        "text": "We're taking a completely different approach to onboarding this year.",
+        "note": "approach to"
+      },
+      {
+        "text": "Before we sign, we need to assess the risk carefully."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "analyze the data",
+        "meaning": "study information in detail to understand it",
+        "example": "Let's analyze the data from the last quarter before we set new targets."
+      },
+      {
+        "phrase": "establish a link",
+        "meaning": "show that two things are connected",
+        "example": "We couldn't establish a link between the price change and the drop in sales."
+      },
+      {
+        "phrase": "results indicate that",
+        "meaning": "the results show or suggest that",
+        "example": "Results indicate that customers prefer shorter onboarding calls."
+      },
+      {
+        "phrase": "a key factor in",
+        "meaning": "one of the most important causes or influences on something",
+        "example": "Fast replies were a key factor in winning the contract."
+      },
+      {
+        "phrase": "a new approach to",
+        "meaning": "a new way of dealing with something",
+        "example": "We're trying a new approach to estimates: fixed prices for small jobs."
+      },
+      {
+        "phrase": "assess the risk",
+        "meaning": "judge how likely and how serious a problem could be",
+        "example": "Before we accept the rush order, we need to assess the risk to other projects."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We need to analyze about the results.",
+        "right": "We need to analyze the results.",
+        "why": "Analyze takes a direct object. Don't add about."
+      },
+      {
+        "wrong": "Our approach for this problem is simple.",
+        "right": "Our approach to this problem is simple.",
+        "why": "The noun approach is followed by to."
+      },
+      {
+        "wrong": "Price was a key factor of our decision.",
+        "right": "Price was a key factor in our decision.",
+        "why": "We say a factor in something."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l108-p1",
+        "kind": "mc",
+        "prompt": "The team carried out a detailed ____ of last year's sales.",
+        "options": [
+          "analysis",
+          "analyze",
+          "analytical",
+          "analyzed"
+        ],
+        "answer": "analysis",
+        "explanation": "After a detailed you need a noun: analysis."
+      },
+      {
+        "id": "l108-p2",
+        "kind": "mc",
+        "prompt": "We need a completely new approach ____ customer support.",
+        "options": [
+          "to",
+          "of",
+          "at",
+          "on"
+        ],
+        "answer": "to",
+        "explanation": "The noun approach is followed by to."
+      },
+      {
+        "id": "l108-p3",
+        "kind": "mc",
+        "prompt": "Location was a key factor ____ their decision to open a branch in Texas.",
+        "options": [
+          "in",
+          "of",
+          "on",
+          "at"
+        ],
+        "answer": "in",
+        "explanation": "We say a factor in something."
+      },
+      {
+        "id": "l108-p4",
+        "kind": "gap",
+        "prompt": "There is no ____ that prices will fall soon. (indicate)",
+        "answer": "indication",
+        "accept": [],
+        "explanation": "After no you need the noun: indication."
+      },
+      {
+        "id": "l108-p5",
+        "kind": "gap",
+        "prompt": "Before we sign, we need a full risk ____. (assess)",
+        "answer": "assessment",
+        "accept": [],
+        "explanation": "The noun of assess is assessment: a risk assessment."
+      },
+      {
+        "id": "l108-p6",
+        "kind": "gap",
+        "prompt": "Researchers have not yet ____ a clear link between the two. (establish)",
+        "answer": "established",
+        "accept": [],
+        "explanation": "Present perfect: have established. Establish a link is a key collocation."
+      },
+      {
+        "id": "l108-p7",
+        "kind": "gap",
+        "prompt": "She has a very ____ mind and loves working with numbers. (analyze)",
+        "answer": "analytical",
+        "accept": [
+          "analytic"
+        ],
+        "explanation": "Before a noun you need the adjective: analytical."
+      },
+      {
+        "id": "l108-p8",
+        "kind": "correct",
+        "prompt": "We should approach to this problem from a different angle.",
+        "answer": "We should approach this problem from a different angle.",
+        "accept": [],
+        "explanation": "The verb approach takes a direct object, with no to."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write about a recent decision at your work: analyze what happened, name the key factor in the decision, describe your approach, and say how you will assess the result. Use at least four of today's six words, in different forms.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l108-e1",
+        "kind": "mc",
+        "prompt": "Falling sales are often an ____ of deeper problems.",
+        "options": [
+          "indication",
+          "indicate",
+          "indicative",
+          "indicated"
+        ],
+        "answer": "indication",
+        "explanation": "After an and before of, you need the noun: an indication of."
+      },
+      {
+        "id": "l108-e2",
+        "kind": "gap",
+        "prompt": "We will ____ the impact of the new policy after six months. (assessment, verb form)",
+        "answer": "assess",
+        "accept": [],
+        "explanation": "The verb form is assess; it takes a direct object: assess the impact."
+      },
+      {
+        "id": "l108-e3",
+        "kind": "correct",
+        "prompt": "Cost was the main factor of our choice of supplier.",
+        "answer": "Cost was the main factor in our choice of supplier.",
+        "accept": [],
+        "explanation": "We say a factor in something."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: Academic Word List sublist 1",
+        "query": "academic word list sublist 1 vocabulary"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: indicate",
+        "word": "indicate"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: a key factor",
+        "phrase": "a key factor"
+      }
+    ],
+    "homework": "Read one short article on Harvard Business Review or a similar site. Find three of today's six words in it, and copy each sentence with the partner words underlined in your notebook."
+  },
+  {
+    "id": "lesson-109",
+    "number": 109,
+    "week": 22,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Academic style in Task 2",
+    "objective": "By the end of this lesson you can write Task 2 essays in a consistent academic style without sounding stiff.",
+    "why": "A consistent academic register is part of what examiners mean by awareness of style. One chatty word or contraction in an otherwise formal essay is noticed, and it can hold you at band 7.",
+    "warmup": "Which words in this sentence would you change for an essay: 'Loads of kids can't focus 'cause they're on their phones a lot'?",
+    "teach": [
+      {
+        "heading": "What to leave out",
+        "body": "Task 2 is a formal essay. Remove these:\n\n- Contractions: do not, cannot, it is (not don't, can't, it's)\n- Direct questions to the reader: Why is this? becomes The reason for this is...\n- Chatty words: kids (children), stuff (things, issues), pretty (fairly), a lot of (many, a considerable number of), huge (substantial)\n- 'You' for people in general: you can see becomes it is clear, people can\n- Exclamation marks and very informal phrasal verbs: get rid of becomes eliminate\n\nThis doesn't mean using long words everywhere. It means staying in one register from start to finish."
+      },
+      {
+        "heading": "Impersonal language",
+        "body": "Impersonal phrases let you present views without writing I think in every sentence:\n\n- It could be argued that... (to present a view you may not hold)\n- It is often claimed that...\n- There is a growing tendency for people to... / There is a growing tendency among young people to...\n- There is little doubt that...\n\nIn an opinion essay, it's fine to say I believe or In my view once in the introduction and once in the conclusion. In the body paragraphs, impersonal language sounds more balanced."
+      },
+      {
+        "heading": "Precise quantity language",
+        "body": "Instead of a lot of, choose a phrase that fits the noun:\n\n- a considerable number of + plural countable noun: a considerable number of employees\n- a considerable amount of + uncountable noun: a considerable amount of time, money, research\n- a large proportion of + a group: a large proportion of the population, of students\n- the majority of, a growing number of\n\nThe most common mistake is amount with countable nouns: a considerable amount of people is wrong. People can be counted, so use number."
+      },
+      {
+        "heading": "Generalizing carefully",
+        "body": "Strong claims like all people, always or everyone are easy to attack. Academic writers soften them:\n\n- Many people, most young adults, in most cases\n- tend to: Older workers tend to prefer face-to-face meetings.\n- This is particularly true of / in / for: Remote work suits many employees. This is particularly true for parents of young children.\n\nThe last phrase is very useful: it narrows a general point to a specific group and makes your argument more precise. Keep sentences clear, though. Academic does not mean long."
+      }
+    ],
+    "examples": [
+      {
+        "text": "It could be argued that working from home reduces team creativity.",
+        "note": "impersonal opinion"
+      },
+      {
+        "text": "A considerable number of employees now work remotely at least two days a week.",
+        "note": "number + plural countable"
+      },
+      {
+        "text": "There is a growing tendency for young people to delay buying a home."
+      },
+      {
+        "text": "A large proportion of the population now lives in cities."
+      },
+      {
+        "text": "This is particularly true in large cities, where rents are highest.",
+        "note": "narrows the general point"
+      },
+      {
+        "text": "Governments cannot ignore the cost of housing.",
+        "note": "no contraction"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "it could be argued",
+        "meaning": "an impersonal way to present an opinion or one side of a debate",
+        "example": "It could be argued that online learning gives students more freedom."
+      },
+      {
+        "phrase": "a considerable number of",
+        "meaning": "many (with plural countable nouns), in a formal style",
+        "example": "A considerable number of small businesses closed during the crisis."
+      },
+      {
+        "phrase": "a considerable amount of",
+        "meaning": "a lot of (with uncountable nouns), in a formal style",
+        "example": "The project required a considerable amount of time and money."
+      },
+      {
+        "phrase": "there is a growing tendency",
+        "meaning": "more and more people are starting to do something",
+        "example": "There is a growing tendency for companies to hire freelancers instead of full-time staff."
+      },
+      {
+        "phrase": "a large proportion of",
+        "meaning": "a big part of a group or total",
+        "example": "A large proportion of our clients are based in the United States."
+      },
+      {
+        "phrase": "this is particularly true",
+        "meaning": "this applies especially to the case that follows",
+        "example": "Commutes are getting longer. This is particularly true in fast-growing cities."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "A considerable amount of people work from home.",
+        "right": "A considerable number of people work from home.",
+        "why": "People is countable, so use number. Amount is for uncountable nouns."
+      },
+      {
+        "wrong": "Governments can't ignore this issue.",
+        "right": "Governments cannot ignore this issue.",
+        "why": "Avoid contractions in a Task 2 essay."
+      },
+      {
+        "wrong": "Why do people move to cities? Because there are more jobs.",
+        "right": "One major reason people move to cities is the wider range of jobs.",
+        "why": "Don't ask the reader questions and answer them. State the point directly."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l109-p1",
+        "kind": "mc",
+        "prompt": "Choose the most academic option: ____ that working from home reduces productivity.",
+        "options": [
+          "It could be argued",
+          "You could say",
+          "I'd kind of argue",
+          "Some guys argue"
+        ],
+        "answer": "It could be argued",
+        "explanation": "It could be argued is impersonal and formal; the others are too informal."
+      },
+      {
+        "id": "l109-p2",
+        "kind": "mc",
+        "prompt": "A considerable ____ of money has been spent on the new stadium.",
+        "options": [
+          "amount",
+          "number",
+          "many",
+          "lot"
+        ],
+        "answer": "amount",
+        "explanation": "Money is uncountable, so use amount."
+      },
+      {
+        "id": "l109-p3",
+        "kind": "mc",
+        "prompt": "A large ____ of the population now lives in cities.",
+        "options": [
+          "proportion",
+          "amount",
+          "lot",
+          "deal"
+        ],
+        "answer": "proportion",
+        "explanation": "A large proportion of + a group is the precise academic phrase."
+      },
+      {
+        "id": "l109-p4",
+        "kind": "gap",
+        "prompt": "There is a growing ____ for young people to delay buying a home. (one word)",
+        "answer": "tendency",
+        "accept": [
+          "trend"
+        ],
+        "explanation": "There is a growing tendency for + people + to-infinitive."
+      },
+      {
+        "id": "l109-p5",
+        "kind": "gap",
+        "prompt": "Make it academic: 'Lots of students work part-time.' = A considerable ____ of students work part-time. (one word)",
+        "answer": "number",
+        "accept": [],
+        "explanation": "Students is plural countable, so use a considerable number of."
+      },
+      {
+        "id": "l109-p6",
+        "kind": "gap",
+        "prompt": "Remote work suits many employees. This is ____ true for parents of young children. (one word)",
+        "answer": "particularly",
+        "accept": [
+          "especially"
+        ],
+        "explanation": "This is particularly true for... narrows a general point to a specific group."
+      },
+      {
+        "id": "l109-p7",
+        "kind": "correct",
+        "prompt": "Many kids today spend several hours online every day.",
+        "answer": "Many children today spend several hours online every day.",
+        "accept": [
+          "Many young people today spend several hours online every day."
+        ],
+        "explanation": "Kids is too informal for Task 2; use children."
+      },
+      {
+        "id": "l109-p8",
+        "kind": "correct",
+        "prompt": "A considerable amount of employees now work remotely.",
+        "answer": "A considerable number of employees now work remotely.",
+        "accept": [],
+        "explanation": "Employees is countable, so use number, not amount."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write one Task 2 body paragraph for this question: 'More and more people are choosing to work from home. Is this a positive or negative development?' Use at least four of today's phrases, no contractions, no questions to the reader and no 'you'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l109-e1",
+        "kind": "mc",
+        "prompt": "The best sentence for a Task 2 essay is: ____",
+        "options": [
+          "It could be argued that tourism damages local culture.",
+          "Tourism totally ruins local culture, right?",
+          "I mean, tourism kind of hurts local culture.",
+          "Tourism is bad for culture and stuff."
+        ],
+        "answer": "It could be argued that tourism damages local culture.",
+        "explanation": "Only the first is impersonal, precise and formal."
+      },
+      {
+        "id": "l109-e2",
+        "kind": "gap",
+        "prompt": "A large ____ of young people now get their news from social media. (one word, starts with p)",
+        "answer": "proportion",
+        "accept": [
+          "percentage"
+        ],
+        "explanation": "A large proportion of + a group is precise academic quantity language."
+      },
+      {
+        "id": "l109-e3",
+        "kind": "correct",
+        "prompt": "Many people can't afford to live in city centers anymore.",
+        "answer": "Many people cannot afford to live in city centers anymore.",
+        "accept": [
+          "Many people cannot afford to live in city centers any more."
+        ],
+        "explanation": "Avoid contractions in academic writing: cannot, not can't."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: formal academic style in Task 2",
+        "query": "ielts writing task 2 academic style formal language"
+      },
+      {
+        "type": "source",
+        "label": "Read: sample Task 2 questions from ielts.org",
+        "id": "src-27"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: it could be argued",
+        "phrase": "it could be argued"
+      }
+    ],
+    "homework": "Take one Task 2 paragraph you wrote before. Circle every contraction, every 'a lot of' and every 'you', and rewrite the paragraph in consistent academic style."
+  },
+  {
+    "id": "lesson-110",
+    "number": 110,
+    "week": 22,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Shifting register in speech",
+    "objective": "By the end of this lesson you can move between casual and professional spoken English depending on the situation.",
+    "why": "Native speakers change register many times a day without thinking. Sounding too casual with a new client, or too formal with a teammate, sends the wrong message even when your grammar is perfect.",
+    "warmup": "How do you greet your closest colleague on a Monday morning? How would you greet a client's director on your first video call? What changes?",
+    "teach": [
+      {
+        "heading": "Same message, two registers",
+        "body": "Casual register is for friends, close teammates and quick chats. Professional register is for clients, senior people, first contacts and meetings with several people.\n\nGreetings:\n- Casual: Hey, what's up? Hey, how's it going?\n- Professional: Good morning, everyone. Hi Ms. Lee, thanks for making the time.\n\nNote: Hey, what's up? is not really a question about news. It means hello. The normal answer is Not much, you? or Hey, good to see you."
+      },
+      {
+        "heading": "Saying yes and agreeing",
+        "body": "Casual:\n- Yeah, totally. (strong agreement with an opinion)\n- Sure thing. Sounds good. No problem.\n\nProfessional:\n- Certainly. (a polite yes to a request)\n- I'd be happy to + base verb: I'd be happy to walk you through it.\n- Absolutely. That makes sense.\n\nYeah, totally agrees with an idea, so it doesn't fit as a reply to a request like Could you send the file? In American business English, No problem is fine with clients in most situations, but Certainly and I'd be happy to sound more polished."
+      },
+      {
+        "heading": "Signals that tell you which register to use",
+        "body": "Listen for these signals, and match the other person:\n\n- How they greet you and whether they use first names\n- How many people are on the call, and how senior they are\n- Whether the call is recorded or has a written agenda\n- The topic: money, contracts, complaints and bad news always need a professional register\n\nWith a new client, start professional. If they relax, joke and use first names, you can follow them a step toward casual. Let them move first."
+      },
+      {
+        "heading": "Switching inside one call",
+        "body": "Many calls change register twice. They start casual with small talk, become professional for the business part, and relax again at the end.\n\nUse a clear switch phrase:\n- Okay, shall we get started?\n- Alright, so let's look at the numbers.\n- Anyway, I know you're busy, so let's dive in.\n\nAnd at the end: Great, thanks, everyone. Have a good weekend! This shift shows control. Staying casual during a discussion about price, or stiff during small talk, both sound slightly off."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Hey, what's up? Did you catch the game last night?",
+        "note": "casual, with a teammate"
+      },
+      {
+        "text": "Good morning, everyone. Thanks for joining on short notice.",
+        "note": "professional opening"
+      },
+      {
+        "text": "Client: Could you send the revised estimate today? You: Certainly, you'll have it by three."
+      },
+      {
+        "text": "I'd be happy to walk you through the new dashboard."
+      },
+      {
+        "text": "Teammate: That meeting was way too long. You: Yeah, totally."
+      },
+      {
+        "text": "Okay, shall we get started? I'd like to begin with the timeline.",
+        "note": "switching from small talk to business"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "hey, what's up",
+        "meaning": "casual hello between friends or close teammates",
+        "example": "Hey, what's up? You got a minute to look at this bug?"
+      },
+      {
+        "phrase": "good morning, everyone",
+        "meaning": "a professional opening for a group meeting or call",
+        "example": "Good morning, everyone. Let's start with a quick update from each team."
+      },
+      {
+        "phrase": "no problem",
+        "meaning": "a relaxed yes to a request, or a reply to thanks",
+        "example": "No problem, I'll send it over after lunch."
+      },
+      {
+        "phrase": "certainly",
+        "meaning": "a polite, professional yes to a request",
+        "example": "Certainly, I'll update the figures and resend the file today."
+      },
+      {
+        "phrase": "yeah, totally",
+        "meaning": "casual strong agreement with someone's opinion",
+        "example": "Yeah, totally, that client always wants changes at the last minute."
+      },
+      {
+        "phrase": "I'd be happy to",
+        "meaning": "a warm, professional way to agree to help",
+        "example": "I'd be happy to set up a call with your technical team."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "To a new client's CEO: Hey, what's up? So what do you need?",
+        "right": "Good morning, thanks for making the time. How can I help?",
+        "why": "A first call with a senior client needs a professional greeting. Start formal and let them relax first."
+      },
+      {
+        "wrong": "I'd be happy to helping you with that.",
+        "right": "I'd be happy to help you with that.",
+        "why": "Happy to is followed by the base verb, not -ing."
+      },
+      {
+        "wrong": "Client: Could you send the contract today? You: Yeah, totally.",
+        "right": "Client: Could you send the contract today? You: Certainly, I'll send it this afternoon.",
+        "why": "Yeah, totally agrees with an opinion and is casual. For a client request, use Certainly or I'd be happy to."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l110-p1",
+        "kind": "mc",
+        "prompt": "First video call with a new client's leadership team. You say: ____",
+        "options": [
+          "Good morning, everyone. Thanks for joining.",
+          "Hey guys, what's up?",
+          "Yo, how's it going?"
+        ],
+        "answer": "Good morning, everyone. Thanks for joining.",
+        "explanation": "A first call with senior people needs a professional greeting."
+      },
+      {
+        "id": "l110-p2",
+        "kind": "mc",
+        "prompt": "Your teammate texts, 'Lunch at 12?' The most natural reply is: ____",
+        "options": [
+          "Sure thing, see you then.",
+          "Certainly. I would be delighted to attend.",
+          "I am pleased to confirm my attendance."
+        ],
+        "answer": "Sure thing, see you then.",
+        "explanation": "A casual message from a teammate needs a casual reply; the others sound strangely stiff."
+      },
+      {
+        "id": "l110-p3",
+        "kind": "mc",
+        "prompt": "A senior client asks, 'Could you resend the estimate?' The best reply is: ____",
+        "options": [
+          "Certainly, I'll send it right now.",
+          "Yeah, totally.",
+          "Whatever works.",
+          "No worries, dude."
+        ],
+        "answer": "Certainly, I'll send it right now.",
+        "explanation": "Certainly is the polite, professional yes to a request."
+      },
+      {
+        "id": "l110-p4",
+        "kind": "mc",
+        "prompt": "A friend says, 'Hey, what's up?' A natural reply is: ____",
+        "options": [
+          "Not much, you?",
+          "Good morning. I am fine, thank you.",
+          "The ceiling is up."
+        ],
+        "answer": "Not much, you?",
+        "explanation": "What's up? is a casual hello, so the normal answer is short and casual."
+      },
+      {
+        "id": "l110-p5",
+        "kind": "gap",
+        "prompt": "Client: 'Could you join the call on Friday?' You: 'Certainly, I'd be happy ____.' (to + verb)",
+        "answer": "to join",
+        "accept": [
+          "to join you",
+          "to join the call",
+          "to attend",
+          "to be there"
+        ],
+        "explanation": "I'd be happy to + base verb is a warm, professional yes."
+      },
+      {
+        "id": "l110-p6",
+        "kind": "gap",
+        "prompt": "Teammate: 'That meeting was way too long.' You (casual): 'Yeah, ____.' (one word, strong agreement)",
+        "answer": "totally",
+        "accept": [
+          "definitely",
+          "absolutely",
+          "exactly"
+        ],
+        "explanation": "Yeah, totally is casual strong agreement with an opinion."
+      },
+      {
+        "id": "l110-p7",
+        "kind": "gap",
+        "prompt": "After the small talk, you say: 'Okay, ____ we get started?' (one word)",
+        "answer": "shall",
+        "accept": [
+          "should",
+          "can"
+        ],
+        "explanation": "Shall we get started? is the classic switch from small talk to business."
+      },
+      {
+        "id": "l110-p8",
+        "kind": "correct",
+        "prompt": "Certainly, I'd be happy to updating the figures.",
+        "answer": "Certainly, I'd be happy to update the figures.",
+        "accept": [
+          "Certainly, I would be happy to update the figures."
+        ],
+        "explanation": "Happy to is followed by the base verb: update."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record two versions of the same message: first tell a close teammate, then a new client, that you can take on an extra task this week. Greet, agree and close in the right register for each, and include one switch phrase in the client version.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l110-e1",
+        "kind": "mc",
+        "prompt": "You're opening a meeting with eight people from a client company. You say: ____",
+        "options": [
+          "Good morning, everyone.",
+          "Hey, what's up?",
+          "Yo, guys!",
+          "Sup, everybody?"
+        ],
+        "answer": "Good morning, everyone.",
+        "explanation": "A group meeting with a client needs a professional opening."
+      },
+      {
+        "id": "l110-e2",
+        "kind": "gap",
+        "prompt": "A client asks you for a favor. Polite yes: '____, I'll take care of it today.' (one word, starts with c)",
+        "answer": "Certainly",
+        "accept": [],
+        "explanation": "Certainly is the professional yes to a request."
+      },
+      {
+        "id": "l110-e3",
+        "kind": "correct",
+        "prompt": "I'd be happy to helping with the onboarding.",
+        "answer": "I'd be happy to help with the onboarding.",
+        "accept": [
+          "I would be happy to help with the onboarding."
+        ],
+        "explanation": "Happy to is followed by the base verb: help."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: formal and informal spoken English",
+        "query": "formal vs informal spoken english phrases work"
+      },
+      {
+        "type": "source",
+        "label": "Listen: How I Built This, and notice how the host moves from chat to business",
+        "id": "src-08"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: I'd be happy to",
+        "phrase": "I'd be happy to"
+      }
+    ],
+    "homework": "Today, notice one moment when you switch register, for example from a chat with a teammate to a client call. Say one sentence from each register out loud and note the difference."
+  }
+]

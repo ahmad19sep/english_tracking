@@ -30,6 +30,10 @@ import { trackOf } from "@/lib/tracks";
 import { cn, formatScore } from "@/lib/utils";
 import { MetaChip, tintOf } from "@/components/task/bits";
 import { OtherTask } from "./other-task";
+import { getLesson } from "@/content";
+import { LessonView } from "@/components/lesson/lesson-view";
+import { RevisionView } from "@/components/lesson/revision-view";
+import { lessonResources, reviewFor, revisionFor } from "@/lib/server/lessons";
 
 export const metadata: Metadata = { title: "Task" };
 
@@ -413,6 +417,56 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
           kind: s.kind,
         }))}
         logged={l ? { title: l.title, url: l.url, minutes: l.minutes, summary: l.summary, noticed: l.noticed } : null}
+      />
+    );
+  } else if (task.task_type === "lesson") {
+    const lesson = task.content_id ? getLesson(task.content_id) : null;
+    if (!lesson) notFound();
+    lead = lesson.objective;
+    body = (
+      <LessonView
+        lesson={lesson}
+        resources={lessonResources(lesson)}
+        taskId={task.id}
+        alreadyDone={task.status === "done"}
+        level={level}
+        finishHref="/today"
+        finishLabel="Back to Today"
+      />
+    );
+  } else if (task.task_type === "revision") {
+    const rev = task.content_id ? revisionFor(task.content_id) : null;
+    if (!rev) notFound();
+    lead = meta.label === "Yesterday's lesson" ? "Start the day by pulling yesterday's lesson back out of memory." : "Start by pulling your last lesson back out of memory.";
+    body = (
+      <RevisionView
+        kind="revision"
+        logLessonId={rev.lesson.id}
+        lessons={[{ id: rev.lesson.id, number: rev.lesson.number, title: rev.lesson.title, objective: rev.lesson.objective }]}
+        cards={rev.cards}
+        items={rev.items}
+        taskId={task.id}
+        alreadyDone={task.status === "done"}
+        finishHref="/today"
+        finishLabel="Back to Today"
+      />
+    );
+  } else if (task.task_type === "lesson_review") {
+    const ids = Array.isArray(meta.lessonIds) ? (meta.lessonIds as string[]) : [];
+    const rv = reviewFor(ids);
+    if (!rv) notFound();
+    lead = "A teacher's Saturday: everything from this week's lessons, mixed together.";
+    body = (
+      <RevisionView
+        kind="review"
+        logLessonId={rv.lessons[0].id}
+        lessons={rv.lessons.map((l) => ({ id: l.id, number: l.number, title: l.title, objective: l.objective }))}
+        cards={rv.cards}
+        items={rv.items}
+        taskId={task.id}
+        alreadyDone={task.status === "done"}
+        finishHref="/today"
+        finishLabel="Back to Today"
       />
     );
   } else if (task.task_type === "accent_drill") {

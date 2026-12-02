@@ -20,8 +20,9 @@ import {
 } from "recharts";
 import { cn } from "@/lib/utils";
 
-/** Fixed stack order of the track hues, validated for CVD separation (DECISIONS D-023). */
+/** Fixed stack order of the track hues, validated for CVD separation (DECISIONS D-023, Lesson added in D-028). */
 export const CHART_TRACKS = [
+  { key: "lesson", label: "Lesson", color: "var(--chart-lesson)" },
   { key: "writing", label: "Writing", color: "var(--writing)" },
   { key: "client", label: "Client", color: "var(--client)" },
   { key: "speaking", label: "Speaking", color: "var(--speaking)" },

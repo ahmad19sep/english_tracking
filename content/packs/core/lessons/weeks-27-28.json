@@ -1,0 +1,768 @@
+[
+  {
+    "id": "lesson-131",
+    "number": 131,
+    "week": 27,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Advanced comparison structures",
+    "objective": "By the end of this lesson you can make precise comparisons with structures like nowhere near, every bit as and more of a ... than.",
+    "why": "B2 speakers compare with bigger, better and more. C1-C2 speakers say exactly how big the difference is, or correct how something is labeled, and that precision is what clients and IELTS examiners notice.",
+    "warmup": "Think of two tools, apps or suppliers you use at work. Is one a little better, much better, or about the same? How would you say that in one sentence?",
+    "teach": [
+      {
+        "heading": "Big gaps and no gap: nowhere near as, every bit as",
+        "body": "To say there is a big difference, put a strong word before as ... as:\n\n- The new laptop is nowhere near as fast as the old one. (a huge gap)\n- The new laptop is not nearly as fast as the old one. (a big gap)\n- The new laptop isn't quite as fast as the old one. (a small gap)\n\nTo say there is no difference at all, especially when people expect one, use every bit as or just as:\n\n- Our junior designer is every bit as talented as the senior team.\n- The cheaper plan is just as reliable.\n\nThe adjective stays in its basic form after as: nowhere near as cheap, never as cheaper. Every bit as is stronger than just as. It often answers a doubt: You might think she's too new, but she's every bit as capable."
+      },
+      {
+        "heading": "Correcting the label: not so much X as Y",
+        "body": "Sometimes the problem is not the size of something, but the word people use for it. Not so much X as Y says: X is not the best description; Y is better.\n\n- It wasn't so much a delay as a change of plan.\n- The meeting was not so much a negotiation as a friendly chat.\n- She's not so much strict as organized.\n\nThe second part always starts with as, not but or than. This structure is very useful with clients when you want to reframe bad news calmly: It's not so much a problem as a question of timing."
+      },
+      {
+        "heading": "Which word fits better: more of a X than a Y",
+        "body": "Use more of a + noun + than a + noun to say which of two labels fits better:\n\n- It's more of a guideline than a rule.\n- He's more of a consultant than a salesperson.\n- The call was more of an update than a real meeting.\n\nDon't forget a or an after of. More of guideline is a very common error.\n\nWith two adjectives about the same thing, use more + adjective + than, even with short adjectives: I was more surprised than angry. The client seemed more tired than upset. Here more tireder or tireder than upset is wrong, because you are comparing two qualities, not two people."
+      },
+      {
+        "heading": "Emphasis: all the more, none the wiser, as good as",
+        "body": "Three fixed patterns add strong, natural emphasis:\n\n- all the + comparative: even more, because of something. The client is unhappy, which is all the more reason to call today. Her success is all the more impressive because she started alone.\n- none the + comparative: not at all more. I read the whole manual and I'm none the wiser. (I still don't understand.) He was none the worse for the fall. (not hurt)\n- as good as + adjective or verb: almost completely. The project is as good as finished. The deal is as good as done.\n\nAll the more reason to is very common in American speech when you want to push for action."
+      }
+    ],
+    "examples": [
+      { "text": "Their quote is nowhere near as detailed as ours, so it's hard to compare.", "note": "a big difference" },
+      { "text": "Honestly, the online version is every bit as good as the in-person workshop.", "note": "no difference, against expectations" },
+      { "text": "It's not so much a delay as a chance to get the design right.", "note": "reframing bad news" },
+      { "text": "Think of the style guide as more of a guideline than a rule." },
+      { "text": "Costs are going up, which is all the more reason to lock in the price now." },
+      { "text": "The contract is as good as signed; legal just needs to check one clause.", "note": "as good as = almost" }
+    ],
+    "language": [
+      { "phrase": "nowhere near as", "meaning": "very much less, not even close", "example": "The second hotel was nowhere near as comfortable as the first." },
+      { "phrase": "every bit as", "meaning": "completely equal; just as much (often against expectations)", "example": "The remote team is every bit as productive as the office team." },
+      { "phrase": "not so much a delay as", "meaning": "the word delay is not right; something else describes it better", "example": "It's not so much a delay as a change in priorities." },
+      { "phrase": "all the more reason to", "meaning": "an even stronger reason to do something", "example": "The deadline is tight, which is all the more reason to start today." },
+      { "phrase": "more of a guideline than a rule", "meaning": "flexible advice, not something you must follow", "example": "The 30-minute limit is more of a guideline than a rule." },
+      { "phrase": "as good as finished", "meaning": "almost completely finished", "example": "The report is as good as finished; I just need to add the charts." },
+      { "phrase": "none the wiser", "meaning": "still not understanding, even after trying", "example": "I read their explanation twice and I'm still none the wiser." }
+    ],
+    "mistakes": [
+      { "wrong": "The new system is nowhere near as faster as the old one.", "right": "The new system is nowhere near as fast as the old one.", "why": "After as, use the basic adjective, not the comparative form." },
+      { "wrong": "She's more of leader than a manager.", "right": "She's more of a leader than a manager.", "why": "More of needs a or an before the noun." },
+      { "wrong": "It wasn't so much a delay but a change of plan.", "right": "It wasn't so much a delay as a change of plan.", "why": "Not so much X is always followed by as Y." }
+    ],
+    "practice": [
+      { "id": "l131-p1", "kind": "mc", "prompt": "The new app is ____ as fast as the old one; it takes twice as long to load.", "options": ["nowhere near", "every bit", "just", "much more"], "answer": "nowhere near", "accept": [], "explanation": "Twice as long to load shows a big gap, so nowhere near as is the right choice." },
+      { "id": "l131-p2", "kind": "mc", "prompt": "She's new, but she's ____ as capable as the senior team.", "options": ["every bit", "nowhere near", "not nearly", "much"], "answer": "every bit", "accept": [], "explanation": "But she's ... signals no difference against expectations: every bit as capable." },
+      { "id": "l131-p3", "kind": "mc", "prompt": "The dress code is ____ a guideline than a strict rule.", "options": ["more of", "much of", "rather of", "most of"], "answer": "more of", "accept": [], "explanation": "The pattern is more of a + noun + than a + noun." },
+      { "id": "l131-p4", "kind": "mc", "prompt": "The project is ____ finished; we just need the client's sign-off.", "options": ["as good as", "as well as", "so good as", "good as"], "answer": "as good as", "accept": [], "explanation": "As good as + adjective means almost completely." },
+      { "id": "l131-p5", "kind": "gap", "prompt": "It wasn't so much a delay ____ a change of plan.", "answer": "as", "accept": [], "explanation": "Not so much X is always completed with as Y." },
+      { "id": "l131-p6", "kind": "gap", "prompt": "The client is unhappy, which is all the ____ reason to call them today.", "answer": "more", "accept": [], "explanation": "All the more reason to means an even stronger reason." },
+      { "id": "l131-p7", "kind": "gap", "prompt": "I read the whole report, but I'm none the ____ about why sales fell. (wise)", "answer": "wiser", "accept": [], "explanation": "None the + comparative: none the wiser means I still don't understand." },
+      { "id": "l131-p8", "kind": "correct", "prompt": "The second hotel was nowhere near as cheaper as the first one.", "answer": "The second hotel was nowhere near as cheap as the first one.", "accept": [], "explanation": "Use the basic adjective after as: as cheap as, not as cheaper as." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to compare two things in your work life, for example two suppliers, two tools, two clients or two ways of working. Use nowhere near as or every bit as, not so much ... as, more of a ... than a, and all the more reason to.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l131-e1", "kind": "mc", "prompt": "Our data shows remote work is ____ productive as office work; the numbers are almost identical.", "options": ["every bit as", "nowhere near as", "not so much", "more of"], "answer": "every bit as", "accept": [], "explanation": "Almost identical numbers mean no difference: every bit as productive as." },
+      { "id": "l131-e2", "kind": "gap", "prompt": "It's not so much a problem ____ an opportunity.", "answer": "as", "accept": [], "explanation": "Not so much X as Y: the second part starts with as." },
+      { "id": "l131-e3", "kind": "correct", "prompt": "Honestly, he's more of consultant than a salesperson.", "answer": "Honestly, he's more of a consultant than a salesperson.", "accept": ["Honestly he's more of a consultant than a salesperson."], "explanation": "More of needs an article: more of a consultant." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: advanced comparative structures", "query": "advanced comparatives nowhere near as every bit as english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: every bit as", "phrase": "every bit as" },
+      { "type": "youglish", "label": "Hear it: all the more reason", "phrase": "all the more reason" }
+    ],
+    "homework": "In your next email or call, describe one difference precisely: use nowhere near as or every bit as instead of much better or the same. Note the sentence you used."
+  },
+  {
+    "id": "lesson-132",
+    "number": 132,
+    "week": 27,
+    "stage": 3,
+    "focus": "function",
+    "title": "Handling objections",
+    "objective": "By the end of this lesson you can respond to client objections calmly and turn them into a discussion of value.",
+    "why": "An objection is not a no; it is a question the client has not fully asked yet. Answering calmly, with questions and evidence, is what separates a trusted advisor from a nervous salesperson.",
+    "warmup": "Remember the last time a client said your price was too high or the timeline too long. What did you say first? How did the client react?",
+    "teach": [
+      {
+        "heading": "Step 1: welcome the objection",
+        "body": "Your first sentence should lower the temperature, not defend. If you argue right away, the client hears: you are wrong. If you welcome the concern, the client hears: I'm listening.\n\n- That's a fair concern.\n- I understand the hesitation. It's a big decision.\n- I'm glad you brought that up.\n\nWelcoming is not agreeing. You are saying the question is reasonable, not that the client is right. Avoid No, actually... or You get what you pay for as a first reply. They sound defensive, even when your point is good."
+      },
+      {
+        "heading": "Step 2: ask before you answer",
+        "body": "Many objections hide a different worry. Too expensive can mean: over budget this quarter, unsure of the value, or comparing with a cheaper quote. Ask one short question to find out which:\n\n- When you say it's expensive, what are you comparing it to?\n- Can I ask what's behind that?\n- Is it the total cost, or the timing of the payments?\n\nThen listen. The answer tells you what to address. Answering the wrong worry wastes your best evidence."
+      },
+      {
+        "heading": "Step 3: answer with evidence",
+        "body": "Now answer the real concern, with facts, not pressure.\n\n- Let me address that. The extra cost covers six months of support.\n- Compared to the cost of doing nothing, this is a small investment. Every month you wait, you lose about 20 hours to manual work.\n- Many of our clients felt the same at first. What they found was that the training paid for itself in three months.\n\nThat last pattern is called feel, felt, found: I understand how you feel, others felt the same, here is what they found. It works because it shows the client they are normal, then gives proof.\n\nWhat if I told you... can work to introduce a surprising fact, but use it lightly. Repeated, it sounds like a TV ad."
+      },
+      {
+        "heading": "Step 4: check that it's resolved",
+        "body": "Never assume your answer worked. Ask:\n\n- Does that address your concern?\n- Does that help?\n- Is there anything else holding you back?\n\nIf the client says Not really, go back to step 2 and ask another question. A calm second round builds more trust than a perfect first answer. Avoid So you agree now, right? It puts pressure on the client and often brings the objection back later."
+      }
+    ],
+    "examples": [
+      { "text": "That's a fair concern. Can I ask what the other quote includes?", "note": "welcome, then ask" },
+      { "text": "I understand the hesitation. Switching systems mid-year is never easy." },
+      { "text": "Let me address that. The setup fee is a one-time cost, and it includes all the data migration." },
+      { "text": "Compared to the cost of doing nothing, the upgrade pays for itself within a year." },
+      { "text": "Many of our clients felt the same at first. What they found was that support calls dropped by half.", "note": "feel, felt, found" },
+      { "text": "Does that address your concern, or is there anything else holding you back?", "note": "checking" }
+    ],
+    "language": [
+      { "phrase": "that's a fair concern", "meaning": "your worry is reasonable (without saying you are right)", "example": "That's a fair concern, and I'm glad you raised it." },
+      { "phrase": "I understand the hesitation", "meaning": "I see why you are not sure yet", "example": "I understand the hesitation; it's a big change for your team." },
+      { "phrase": "let me address that", "meaning": "let me answer that worry directly", "example": "You mentioned the timeline. Let me address that first." },
+      { "phrase": "what if I told you", "meaning": "introduces a surprising fact (use lightly)", "example": "What if I told you most clients recover the cost in four months?" },
+      { "phrase": "compared to the cost of doing nothing", "meaning": "if you don't act, you also lose money or time", "example": "Compared to the cost of doing nothing, the audit is very affordable." },
+      { "phrase": "many of our clients felt the same", "meaning": "your doubt is normal; others had it too", "example": "Many of our clients felt the same until they saw the first report." },
+      { "phrase": "does that address your concern", "meaning": "checks if your answer solved the worry", "example": "Does that address your concern about security?" }
+    ],
+    "mistakes": [
+      { "wrong": "I understand your hesitate, but the numbers are clear.", "right": "I understand your hesitation, but the numbers are clear.", "why": "After your, use the noun hesitation, not the verb hesitate." },
+      { "wrong": "Let me address to that point.", "right": "Let me address that point.", "why": "Address takes a direct object, with no to." },
+      { "wrong": "No, you are wrong, our price is normal.", "right": "That's a fair concern. Can I ask what you're comparing it to?", "why": "Arguing first makes the client defensive. Welcome the concern and ask a question." }
+    ],
+    "practice": [
+      { "id": "l132-p1", "kind": "mc", "prompt": "Client: 'Your price is much higher than the other quote we got.' You: '____'", "options": ["That's a fair concern. Can I ask what the other quote includes?", "No, our price is actually normal.", "Well, you get what you pay for.", "Then maybe you should go with them."], "answer": "That's a fair concern. Can I ask what the other quote includes?", "accept": [], "explanation": "Welcome the objection first, then ask a question to understand it." },
+      { "id": "l132-p2", "kind": "mc", "prompt": "I understand the ____. It's a big decision, and you want to be sure.", "options": ["hesitation", "hesitate", "hesitant", "hesitating"], "answer": "hesitation", "accept": [], "explanation": "After the, you need the noun: the hesitation." },
+      { "id": "l132-p3", "kind": "mc", "prompt": "Let me ____ that. The extra cost covers six months of support.", "options": ["address", "answer to", "reply", "discuss about"], "answer": "address", "accept": [], "explanation": "Address a concern means deal with it directly; it takes no preposition." },
+      { "id": "l132-p4", "kind": "gap", "prompt": "Compared to the cost of ____ nothing, the upgrade is a small investment.", "answer": "doing", "accept": [], "explanation": "The fixed phrase is the cost of doing nothing." },
+      { "id": "l132-p5", "kind": "gap", "prompt": "Many of our clients ____ the same at first, but they found the training paid for itself. (feel)", "answer": "felt", "accept": [], "explanation": "Feel, felt, found: others felt the same in the past." },
+      { "id": "l132-p6", "kind": "gap", "prompt": "Is there anything else ____ you back? (hold)", "answer": "holding", "accept": [], "explanation": "Hold someone back means stop them from deciding; after anything else, use the -ing form." },
+      { "id": "l132-p7", "kind": "correct", "prompt": "I understand your hesitate, but let me show you the numbers.", "answer": "I understand your hesitation, but let me show you the numbers.", "accept": ["I understand your hesitation but let me show you the numbers."], "explanation": "After your, use the noun hesitation." },
+      { "id": "l132-p8", "kind": "correct", "prompt": "Does that address to your concern?", "answer": "Does that address your concern?", "accept": [], "explanation": "Address takes a direct object: address your concern." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer a real objection you hear at work, such as price, timeline or switching cost. Say it aloud in four steps: welcome it, ask one question, answer with evidence (try feel, felt, found), and check that it's resolved.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l132-e1", "kind": "mc", "prompt": "After answering an objection, the best way to check it is resolved is: '____'", "options": ["Does that address your concern?", "So you agree now, right?", "Any other complaints?", "Great, so we can sign today."], "answer": "Does that address your concern?", "accept": [], "explanation": "Checking with a neutral question shows respect and reveals any remaining worry." },
+      { "id": "l132-e2", "kind": "gap", "prompt": "That's a fair concern. Let me ____ it directly. (verb meaning deal with, 7 letters)", "answer": "address", "accept": [], "explanation": "Address a concern means deal with it directly." },
+      { "id": "l132-e3", "kind": "correct", "prompt": "I'm understanding the hesitation, so let me share some numbers.", "answer": "I understand the hesitation, so let me share some numbers.", "accept": ["I understand the hesitation so let me share some numbers."], "explanation": "Understand is a state verb, so use the simple form, not the continuous." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: handling client objections", "query": "how to handle client objections professionally feel felt found" },
+      { "type": "youglish", "label": "Hear it: fair concern", "phrase": "fair concern" },
+      { "type": "dictionary", "label": "Look up: objection", "word": "objection" }
+    ],
+    "homework": "Write down the objection you hear most often from clients. Under it, write your four-step answer in full sentences, using at least three phrases from today. Keep it ready for your next call."
+  },
+  {
+    "id": "lesson-133",
+    "number": 133,
+    "week": 27,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Connotation: positive and negative shades",
+    "objective": "By the end of this lesson you can choose words with the right positive or negative feeling for the situation.",
+    "why": "Two words can mean the same thing but carry opposite feelings. Choosing stingy when you mean thrifty, or cheap when you mean affordable, can insult a colleague or undersell your own product.",
+    "warmup": "Your colleague never gives up and always pushes for her idea. Would you describe her as determined or stubborn? Does your answer depend on whether you agree with her?",
+    "teach": [
+      {
+        "heading": "Same meaning, different feeling",
+        "body": "Every word has a dictionary meaning (its denotation) and a feeling (its connotation). The feeling can be positive, neutral or negative.\n\n- positive: thrifty, determined, confident\n- neutral: careful with money, doesn't give up, sure of herself\n- negative: stingy, stubborn, arrogant\n\nThe facts are the same. The difference is your judgment. When you say stubborn, you are saying: I don't like it. Native speakers choose these words on purpose, and they hear your choice as your opinion, even if you didn't mean it."
+      },
+      {
+        "heading": "Words for character",
+        "body": "Learn these as pairs, positive first:\n\n- thrifty vs stingy: careful with money vs unwilling to spend even when you should\n- assertive vs pushy: speaks up clearly vs pushes too hard and annoys people\n- determined vs stubborn: doesn't give up vs refuses to change, even when wrong\n- curious vs nosy: wants to learn vs asks about things that are not their business\n- confident vs arrogant: believes in herself vs thinks she is better than others\n- detail-oriented vs picky: careful with details vs too critical about small things\n\nA useful test: would you say this word to the person's face in a meeting? If not, it's probably the negative one."
+      },
+      {
+        "heading": "Words for price",
+        "body": "Price words are where B2 learners most often hurt their own business.\n\n- inexpensive, affordable, reasonably priced, budget-friendly: low price, good value (positive)\n- cheap: low price, but often also low quality (risky)\n- pricey, expensive: high price (neutral to slightly negative)\n- premium, high-end: high price because of high quality (positive)\n- overpriced: the price is higher than it should be (negative)\n\nAmericans do say That was cheap! about a good deal in casual talk. But never describe your own product or service as cheap to a client. Say affordable or inexpensive. And don't call a client's product overpriced; say it's positioned at the premium end."
+      },
+      {
+        "heading": "Choosing words in feedback and reviews",
+        "body": "In performance reviews, references and client feedback, choose the positive or neutral word, then add a specific point to improve.\n\n- Not: He's stubborn. Better: He's very determined. Sometimes he could be more open to other options.\n- Not: She's pushy with clients. Better: She's assertive with clients, and she could give them a little more time to decide.\n\nIn writing reviews of suppliers, the opposite also matters: if something really was a problem, a neutral word can be too soft. Choose the word that matches your true judgment, not just the nicest one."
+      }
+    ],
+    "examples": [
+      { "text": "Our plans are affordable for small teams, and you can upgrade anytime.", "note": "not cheap" },
+      { "text": "Maria is very assertive in negotiations, which our clients respect." },
+      { "text": "He's not nosy; he's just curious about how other teams work.", "note": "correcting the connotation" },
+      { "text": "I'd call her determined rather than stubborn; she changes her mind when the data is clear." },
+      { "text": "The hotel was a bit pricey, but the location made it worth it." },
+      { "text": "The new manager is confident without being arrogant, which is rare." }
+    ],
+    "language": [
+      { "phrase": "thrifty vs stingy", "meaning": "both mean careful with money; thrifty is positive, stingy is negative", "example": "She's thrifty with the budget, but never stingy with the team." },
+      { "phrase": "assertive vs pushy", "meaning": "both mean pressing your point; assertive is positive, pushy is negative", "example": "Be assertive about the deadline, but don't get pushy with the client." },
+      { "phrase": "inexpensive vs cheap", "meaning": "both mean low price; cheap can also suggest low quality", "example": "We offer an inexpensive option, but it's not a cheap product." },
+      { "phrase": "determined vs stubborn", "meaning": "both mean not giving up; stubborn means refusing to change when you should", "example": "He's determined, not stubborn; he listens to good arguments." },
+      { "phrase": "curious vs nosy", "meaning": "both mean wanting to know; nosy means about things that aren't your business", "example": "Clients like a curious consultant, but nobody likes a nosy one." },
+      { "phrase": "confident vs arrogant", "meaning": "both mean sure of yourself; arrogant means thinking you are better than others", "example": "She sounded confident in the pitch, never arrogant." },
+      { "phrase": "detail-oriented vs picky", "meaning": "both mean focused on small things; picky means too critical", "example": "Our editor is detail-oriented, and honestly, a little picky too." }
+    ],
+    "mistakes": [
+      { "wrong": "Our service is very cheap, so it's perfect for startups.", "right": "Our service is very affordable, so it's perfect for startups.", "why": "Cheap can suggest low quality; use affordable or inexpensive for your own product." },
+      { "wrong": "I really admire how stingy she is with the budget.", "right": "I really admire how thrifty she is with the budget.", "why": "Stingy is negative, so it clashes with admire." },
+      { "wrong": "In the review, I wrote that he is arrogant in meetings, which is great.", "right": "In the review, I wrote that he is confident in meetings, which is great.", "why": "Arrogant is always negative; for praise, use confident." }
+    ],
+    "practice": [
+      { "id": "l133-p1", "kind": "mc", "prompt": "We're proud that our service is ____ without cutting corners on quality.", "options": ["inexpensive", "cheap", "stingy", "overpriced"], "answer": "inexpensive", "accept": [], "explanation": "Inexpensive means low price with no suggestion of low quality." },
+      { "id": "l133-p2", "kind": "mc", "prompt": "She's very ____; she asks great questions and always wants to learn how things work.", "options": ["curious", "nosy", "pushy", "stubborn"], "answer": "curious", "accept": [], "explanation": "Great questions and wanting to learn are positive: curious." },
+      { "id": "l133-p3", "kind": "mc", "prompt": "He called me every day to close the deal. Honestly, it felt a bit ____.", "options": ["pushy", "assertive", "determined", "confident"], "answer": "pushy", "accept": [], "explanation": "Calling every day annoyed the speaker, so the negative word pushy fits." },
+      { "id": "l133-p4", "kind": "mc", "prompt": "My grandfather never wasted a cent; he was ____ in the best possible way.", "options": ["thrifty", "stingy", "cheap", "nosy"], "answer": "thrifty", "accept": [], "explanation": "In the best possible way needs the positive word: thrifty." },
+      { "id": "l133-p5", "kind": "gap", "prompt": "In a performance review, don't call someone stubborn; call them ____. (positive word, starts with d)", "answer": "determined", "accept": [], "explanation": "Determined is the positive partner of stubborn." },
+      { "id": "l133-p6", "kind": "gap", "prompt": "In a reference letter, write confident, not ____, which means he thinks he is better than others. (starts with a)", "answer": "arrogant", "accept": [], "explanation": "Arrogant is the negative partner of confident." },
+      { "id": "l133-p7", "kind": "correct", "prompt": "Our pricing is very cheap, so it fits small business budgets.", "answer": "Our pricing is very affordable, so it fits small business budgets.", "accept": ["Our pricing is very affordable so it fits small business budgets.", "Our pricing is very reasonable, so it fits small business budgets.", "Our pricing is very reasonable so it fits small business budgets."], "explanation": "Never call your own pricing cheap; affordable sounds like good value." },
+      { "id": "l133-p8", "kind": "correct", "prompt": "I really admire how stingy she is with the company budget.", "answer": "I really admire how thrifty she is with the company budget.", "accept": ["I really admire how frugal she is with the company budget.", "I really admire how careful she is with the company budget."], "explanation": "Admire needs a positive word: thrifty, not stingy." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write short, honest feedback about two colleagues or suppliers you know. For each one, use a positive word from today's pairs, then add one point to improve in neutral language.",
+      "sentences": 4
+    },
+    "exit": [
+      { "id": "l133-e1", "kind": "mc", "prompt": "In a client email praising a manager who speaks up clearly for her team, write: She's very ____.", "options": ["assertive", "pushy", "bossy", "arrogant"], "answer": "assertive", "accept": [], "explanation": "Assertive is the positive word for speaking up clearly; the others are negative." },
+      { "id": "l133-e2", "kind": "gap", "prompt": "He isn't nosy; he's just ____ about how other teams work. (positive, starts with c)", "answer": "curious", "accept": [], "explanation": "Curious is the positive partner of nosy." },
+      { "id": "l133-e3", "kind": "correct", "prompt": "Our new manager is very arrogant, which is great for team morale.", "answer": "Our new manager is very confident, which is great for team morale.", "accept": ["Our new manager is very confident which is great for team morale."], "explanation": "Arrogant is always negative; for praise, use confident." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: connotation in English vocabulary", "query": "connotation positive and negative words english vocabulary lesson" },
+      { "type": "dictionary", "label": "Look up: thrifty", "word": "thrifty" },
+      { "type": "youglish", "label": "Hear it: assertive", "phrase": "assertive" }
+    ],
+    "homework": "Look at the last product description, proposal or review you wrote. Find one word with the wrong feeling (for example cheap, aggressive or strict) and replace it with a better-shaded word."
+  },
+  {
+    "id": "lesson-134",
+    "number": 134,
+    "week": 27,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Task 1: multiple charts",
+    "objective": "By the end of this lesson you can describe two or more charts together by finding links between them.",
+    "why": "When IELTS gives two or three charts, band 7+ answers connect them instead of describing each one in isolation. The same skill helps you explain a client dashboard with several graphs.",
+    "warmup": "Imagine a bar chart showing that online sales tripled and a pie chart showing that most customers are under 35. What is the one big story that links the two?",
+    "teach": [
+      {
+        "heading": "One overview for all the charts",
+        "body": "Write one overview, not one per chart. It should give the main feature of each chart and, if possible, the link between them.\n\n- Taken together, the charts show that car use rose sharply while spending on public transport fell.\n- Overall, the line graph shows a steady rise in tourism, and the pie chart illustrates that most visitors came for business.\n\nTaken together is the key phrase: it tells the examiner you see the charts as one picture. Keep the overview free of detailed numbers. Put it after the introduction or at the end, but always include it. Without a clear overview, Task Achievement is limited to band 5 or 6."
+      },
+      {
+        "heading": "Two ways to organize the body",
+        "body": "Option A: by chart. Body paragraph 1 describes the first chart; body paragraph 2 describes the second and links back to the first. This is safe and clear when the charts show different things (for example, a line graph of sales and a pie chart of sales by region).\n\nOption B: by theme. Each paragraph takes one idea and uses data from both charts. For example, paragraph 1 is about younger people, paragraph 2 about older people. This is stronger when both charts show the same groups or years.\n\nChoose one, and keep it. A clear plan helps your Coherence and Cohesion score."
+      },
+      {
+        "heading": "Linking information across charts",
+        "body": "The examiner wants to see connections. Use phrases like these:\n\n- The two charts both suggest that...\n- Meanwhile, the pie chart illustrates that...\n- This rise is reflected in the second chart, where...\n- In contrast, the table shows that...\n\nMeanwhile is very useful: it moves from one chart to another and means at the same time or on the other side of the picture. Put it at the start of the sentence, followed by a comma.\n\nDon't invent causes. You may say this may be linked to, but only if the data really suggests it."
+      },
+      {
+        "heading": "respectively and accounted for",
+        "body": "Respectively saves words when you give two or more numbers in order:\n\n- Men and women spent 3 and 2 hours online, respectively.\n\nThe first number goes with the first item, the second with the second. Put respectively at the end.\n\nAccount for means make up a part of a total. It always needs for, and it is active:\n\n- Coal accounted for 45% of electricity generation.\n- Housing accounted for the largest share of spending.\n\nCommon errors: accounted 45% (no for), and was accounted for 45% (wrong passive). Other useful verbs: made up, represented, comprised."
+      }
+    ],
+    "examples": [
+      { "text": "Taken together, the charts show that the city became wealthier but used far more energy.", "note": "overview linking two charts" },
+      { "text": "The line graph shows that tourist numbers doubled between 2000 and 2020." },
+      { "text": "Meanwhile, the pie chart illustrates that over half of visitors came for business.", "note": "moving to the second chart" },
+      { "text": "Rent and food accounted for 35% and 20% of household spending, respectively." },
+      { "text": "This sharp rise in online sales is reflected in the second chart, where delivery jobs grew by 40%." },
+      { "text": "The two charts both suggest that younger people are leading the change." }
+    ],
+    "language": [
+      { "phrase": "taken together", "meaning": "when you look at all the charts as one picture", "example": "Taken together, the charts show a clear shift toward renewable energy." },
+      { "phrase": "the two charts", "meaning": "a simple way to refer to both charts at once", "example": "The two charts both suggest that demand peaked in 2015." },
+      { "phrase": "the pie chart illustrates", "meaning": "the pie chart shows (formal and precise)", "example": "The pie chart illustrates how the budget was divided in 2023." },
+      { "phrase": "meanwhile", "meaning": "at the same time; used to move from one chart or trend to another", "example": "Meanwhile, the table shows that prices remained stable." },
+      { "phrase": "respectively", "meaning": "in the same order as the items just mentioned", "example": "Japan and Korea exported 12 and 9 million units, respectively." },
+      { "phrase": "accounted for", "meaning": "made up a part of a total", "example": "Online orders accounted for nearly 60% of sales." },
+      { "phrase": "this is reflected in", "meaning": "the same trend can also be seen in another place", "example": "This growth is reflected in the bar chart, where employment rose steadily." }
+    ],
+    "mistakes": [
+      { "wrong": "Rent and food accounted 30% and 20% respectively.", "right": "Rent and food accounted for 30% and 20%, respectively.", "why": "Account for always needs for." },
+      { "wrong": "Online sales were accounted for 60% of the total.", "right": "Online sales accounted for 60% of the total.", "why": "Account for is used in the active form when the subject is the part." },
+      { "wrong": "Overview 1: The first chart shows... Overview 2: The second chart shows...", "right": "Taken together, the charts show that...", "why": "Write one overview that links the charts, not a separate overview for each." }
+    ],
+    "practice": [
+      { "id": "l134-p1", "kind": "mc", "prompt": "Sales in 2010 and 2020 were 40 and 65 million, ____.", "options": ["respectively", "respectfully", "respective", "in respect"], "answer": "respectively", "accept": [], "explanation": "Respectively matches numbers to items in the same order." },
+      { "id": "l134-p2", "kind": "mc", "prompt": "Coal ____ 45% of electricity generation in 2020.", "options": ["accounted for", "accounted", "was accounted", "counted for"], "answer": "accounted for", "accept": [], "explanation": "Account for (active, with for) means make up a part of a total." },
+      { "id": "l134-p3", "kind": "mc", "prompt": "____, the charts show that while car use rose, spending on public transport fell.", "options": ["Taken together", "Taking together", "Took together", "Together taken"], "answer": "Taken together", "accept": [], "explanation": "The fixed phrase is taken together, with the past participle." },
+      { "id": "l134-p4", "kind": "mc", "prompt": "The bar chart shows rising sales. ____, the pie chart shows that most sales came from online orders.", "options": ["Meanwhile", "Respectively", "Whereas", "Accounted for"], "answer": "Meanwhile", "accept": [], "explanation": "Meanwhile, at the start of a sentence, moves the reader to the second chart." },
+      { "id": "l134-p5", "kind": "gap", "prompt": "Women and men spent 3 and 2 hours a day online, ____.", "answer": "respectively", "accept": [], "explanation": "Respectively shows that 3 goes with women and 2 with men." },
+      { "id": "l134-p6", "kind": "gap", "prompt": "Housing ____ for the largest share of spending, at 35%. (account, past)", "answer": "accounted", "accept": [], "explanation": "Accounted for the largest share means made up the biggest part." },
+      { "id": "l134-p7", "kind": "gap", "prompt": "____ together, the two charts suggest that the city became wealthier but less green. (take)", "answer": "taken", "accept": [], "explanation": "Taken together introduces an overview that links all the charts." },
+      { "id": "l134-p8", "kind": "correct", "prompt": "Rent and food accounted 30% and 20% of spending, respectively.", "answer": "Rent and food accounted for 30% and 20% of spending, respectively.", "accept": ["Rent and food accounted for 30% and 20% of spending respectively."], "explanation": "Account for always needs the preposition for." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe two real sets of numbers from your work, for example monthly revenue (a line) and revenue by client type (a pie). Write one overview with taken together, then link the charts with meanwhile, accounted for and respectively.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l134-e1", "kind": "mc", "prompt": "In a multiple-chart task, the overview should ____.", "options": ["give the main feature of each chart and the link between them", "describe only the first chart in detail", "list every number from both charts", "give your opinion about the data"], "answer": "give the main feature of each chart and the link between them", "accept": [], "explanation": "One overview covers all charts and shows how they connect, without detailed numbers." },
+      { "id": "l134-e2", "kind": "gap", "prompt": "France and Spain received 12 and 9 million visitors, ____.", "answer": "respectively", "accept": [], "explanation": "Respectively matches 12 to France and 9 to Spain." },
+      { "id": "l134-e3", "kind": "correct", "prompt": "Online sales were accounted for 60% of the total in 2022.", "answer": "Online sales accounted for 60% of the total in 2022.", "accept": [], "explanation": "Account for is active here: the part accounted for a share of the total." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: IELTS Task 1 with two charts", "query": "ielts writing task 1 multiple charts combined band 9 answer" },
+      { "type": "source", "label": "Read: official IELTS sample Task 1 questions", "id": "src-27" },
+      { "type": "youglish", "label": "Hear it: accounted for", "phrase": "accounted for" }
+    ],
+    "homework": "Find a news article or company report with two charts. Write just the overview, two sentences, starting with Taken together. Check that it mentions both charts and has no detailed numbers."
+  },
+  {
+    "id": "lesson-135",
+    "number": 135,
+    "week": 27,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Tag questions and echo questions",
+    "objective": "By the end of this lesson you can use tag questions and echo questions with the right intonation to check and react.",
+    "why": "Tags and echo questions keep a conversation warm and two-way. With the wrong tag or the wrong intonation, a friendly check can sound like an accusation, so this matters on every client call.",
+    "warmup": "When you want to check a fact you are almost sure about, like a deadline, what do you say to a client? Do you ask a full question or add something short at the end?",
+    "teach": [
+      {
+        "heading": "Forming tag questions",
+        "body": "A tag repeats the auxiliary and the subject as a pronoun. Positive sentence, negative tag; negative sentence, positive tag.\n\n- It's due Friday, isn't it?\n- You haven't sent it, have you?\n- She'll join the call, won't she?\n\nNo auxiliary? Use do, does or did: She works from home on Mondays, doesn't she? The client signed, didn't he?\n\nSpecial cases:\n- I'm right, aren't I? (not amn't I)\n- Let's start, shall we?\n- Nobody called, did they? (nobody, never, nothing are negative, so the tag is positive)\n- There's a problem, isn't there?"
+      },
+      {
+        "heading": "Falling or rising: confirm or ask",
+        "body": "The same tag means two different things, depending on your voice.\n\n- Falling tag (voice goes down): you are sure, and you want agreement. It's a great hotel, isn't it? This sounds like a friendly comment.\n- Rising tag (voice goes up): you are not sure, and you really want to know. You've sent the invoice, haven't you? (Maybe you haven't.)\n\nWith clients, a falling tag is good for small talk and checking known facts. A rising tag is good for polite real questions. Be careful: a falling tag on a negative, like You haven't read it, have you?, can sound like a complaint."
+      },
+      {
+        "heading": "Echo questions: showing interest",
+        "body": "An echo question is a short question in reply to news. It doesn't ask for information; it shows interest or surprise.\n\n- I just got back from Tokyo. Oh, did you? How was it?\n- The meeting's been canceled. Has it? Why?\n- We're hiring three people. Really, are you?\n\nUse the same auxiliary and tense as the speaker, with a pronoun. Don't change it: I got promoted gets Did you?, not Have you?\n\nSay it with rising, interested intonation, then add a follow-up question. A flat Oh, did you. sounds bored."
+      },
+      {
+        "heading": "Informal tags: right, okay",
+        "body": "In everyday American speech, people often use right? instead of a full tag. It works after any sentence and you don't need to match the auxiliary.\n\n- You're coming tonight, right?\n- The file's in the shared folder, right?\n- We'll start at nine, okay?\n\nRight? checks a fact. Okay? checks agreement with a plan. Both are fine with colleagues and most clients, but in a formal email or an IELTS essay, avoid tags completely. In IELTS Speaking, one or two natural tags can help you sound fluent."
+      }
+    ],
+    "examples": [
+      { "text": "The report's due Friday, isn't it?", "note": "falling: I'm checking what I already know" },
+      { "text": "You haven't had a chance to look at it yet, have you?", "note": "rising: a polite real question" },
+      { "text": "A: We just closed the deal with Apex. B: Oh, did you? That's great news!", "note": "echo question" },
+      { "text": "A: The price is going up in March. B: Really, is it? By how much?" },
+      { "text": "You're joining the call tomorrow, right?", "note": "informal American tag" },
+      { "text": "Let's go through the numbers first, shall we?" }
+    ],
+    "language": [
+      { "phrase": "it's due Friday, isn't it", "meaning": "checks a deadline you are almost sure about", "example": "The proposal's due Friday, isn't it?" },
+      { "phrase": "you haven't sent it, have you", "meaning": "polite check when you think something hasn't happened", "example": "You haven't sent the contract yet, have you?" },
+      { "phrase": "oh, did you", "meaning": "echo question showing interest in someone's news", "example": "A: I went to the conference in Denver. B: Oh, did you? How was it?" },
+      { "phrase": "really, is it", "meaning": "echo question showing surprise", "example": "A: The office is closing early. B: Really, is it? Why?" },
+      { "phrase": "you're coming, right", "meaning": "informal check of a fact or plan", "example": "You're coming to the team lunch, right?" },
+      { "phrase": "let's go, shall we", "meaning": "a friendly suggestion to start or move on", "example": "Let's go over the agenda, shall we?" },
+      { "phrase": "nobody called, did they", "meaning": "a tag after a negative word like nobody is positive", "example": "Nobody called while I was out, did they?" }
+    ],
+    "mistakes": [
+      { "wrong": "You haven't sent it yet, haven't you?", "right": "You haven't sent it yet, have you?", "why": "A negative sentence takes a positive tag." },
+      { "wrong": "She works on Mondays, isn't it?", "right": "She works on Mondays, doesn't she?", "why": "Use the matching auxiliary and pronoun; isn't it is not a universal tag in standard English." },
+      { "wrong": "A: I got a new job. B: Oh, have you?", "right": "A: I got a new job. B: Oh, did you?", "why": "The echo question repeats the speaker's tense: got (past simple) gets did you." }
+    ],
+    "practice": [
+      { "id": "l135-p1", "kind": "mc", "prompt": "It's due Friday, ____?", "options": ["isn't it", "is it", "doesn't it", "won't it"], "answer": "isn't it", "accept": [], "explanation": "Positive sentence with is, so the tag is negative: isn't it." },
+      { "id": "l135-p2", "kind": "mc", "prompt": "You haven't sent the invoice yet, ____?", "options": ["have you", "haven't you", "did you", "do you"], "answer": "have you", "accept": [], "explanation": "Negative sentence with have, so the tag is positive: have you." },
+      { "id": "l135-p3", "kind": "mc", "prompt": "Let's start with the budget, ____?", "options": ["shall we", "will we", "don't we", "let we"], "answer": "shall we", "accept": [], "explanation": "After let's, the tag is shall we." },
+      { "id": "l135-p4", "kind": "mc", "prompt": "A: I just got promoted. B: Oh, ____? Congratulations!", "options": ["did you", "have you", "do you", "were you"], "answer": "did you", "accept": [], "explanation": "Got is past simple, so the echo question uses did." },
+      { "id": "l135-p5", "kind": "gap", "prompt": "She works from home on Mondays, ____ she?", "answer": "doesn't", "accept": [], "explanation": "Present simple with no auxiliary: use does, and make the tag negative." },
+      { "id": "l135-p6", "kind": "gap", "prompt": "Nobody called while I was out, ____? (two words)", "answer": "did they", "accept": [], "explanation": "Nobody is negative, so the tag is positive, and it uses they." },
+      { "id": "l135-p7", "kind": "gap", "prompt": "I'm on the invite list, ____? (two words)", "answer": "aren't I", "accept": [], "explanation": "The tag for I am is aren't I." },
+      { "id": "l135-p8", "kind": "correct", "prompt": "The client signed the contract, hasn't he?", "answer": "The client signed the contract, didn't he?", "accept": ["The client signed the contract didn't he?"], "explanation": "Signed is past simple, so the tag uses did: didn't he." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to check four facts about your week out loud, as if talking to a colleague: two with falling tags (you're sure) and two with rising tags (you're not). Then react to two pieces of imagined news with echo questions and a follow-up.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l135-e1", "kind": "mc", "prompt": "You're sure and want agreement: 'It's a great hotel, isn't it?' On the tag, your voice should ____.", "options": ["go down", "go up", "stay flat on every word", "stop completely"], "answer": "go down", "accept": [], "explanation": "A falling tag confirms what you believe; a rising tag asks a real question." },
+      { "id": "l135-e2", "kind": "gap", "prompt": "You haven't met our new CFO, ____?", "answer": "have you", "accept": [], "explanation": "Negative sentence with have, so the tag is positive: have you." },
+      { "id": "l135-e3", "kind": "correct", "prompt": "We don't need to print the slides, don't we?", "answer": "We don't need to print the slides, do we?", "accept": ["We don't need to print the slides do we?"], "explanation": "A negative sentence takes a positive tag: do we." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: tag question intonation", "query": "tag questions rising and falling intonation american english" },
+      { "type": "youglish", "label": "Hear it: isn't it", "phrase": "isn't it" },
+      { "type": "youglish", "label": "Hear it: oh, did you", "phrase": "oh did you" }
+    ],
+    "homework": "In one conversation today, use at least one tag question to check a fact and one echo question (Oh, did you? Really, is it?) to react to someone's news. Notice how the other person responds."
+  },
+  {
+    "id": "lesson-136",
+    "number": 136,
+    "week": 28,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Subjunctive and unreal past",
+    "objective": "By the end of this lesson you can use the subjunctive and unreal past for urgent suggestions, preferences and imagined situations.",
+    "why": "It's time we, I'd rather you and we recommend that he be are everyday C1 structures in American business English. Getting the verb form right shows real control of grammar to clients and IELTS examiners.",
+    "warmup": "How would you tell a colleague, politely but firmly, that the team should have updated the website a long time ago?",
+    "teach": [
+      {
+        "heading": "It's time + past simple",
+        "body": "To say something should already be happening, use it's time + subject + past simple. The past form does not mean past time; it means this is not happening yet, and it should be.\n\n- It's time we updated the website.\n- It's high time you took a vacation.\n- It's about time they paid that invoice.\n\nHigh time and about time add urgency or mild annoyance. It's about time! alone means finally.\n\nWithout a subject, use to + verb: It's time to update the website. Don't mix the two: It's time we update and It's time we to update are both wrong in careful English."
+      },
+      {
+        "heading": "Would rather: same person or other person",
+        "body": "Would rather (I'd rather) means I prefer. The form depends on who does the action.\n\n- Same person: I'd rather + base verb. I'd rather work from home tomorrow.\n- Other person: I'd rather + subject + past simple. I'd rather you didn't share this yet. I'd rather we met in person.\n- Past regret about another person: past perfect. I'd rather you had told me earlier.\n\nAgain, the past form shows the situation is imagined or wished for, not real time. I'd rather you didn't is a very polite, very common way to say please don't."
+      },
+      {
+        "heading": "The subjunctive after suggest, recommend, essential",
+        "body": "After verbs like suggest, recommend, insist, request and demand, and after adjectives like essential, vital, important and necessary + that, American English uses the base form of the verb for every subject.\n\n- We recommend that he take a few days off. (not takes)\n- It's essential that she attend the meeting. (not attends)\n- The client insisted that the report be ready by Friday. (not is)\n- I suggest that he not sign yet. (negative: not + base form)\n\nShould + base form is also correct: We suggest that he should attend. But never use to after suggest or recommend with a person: We suggest him to attend is wrong. You can also use -ing: We suggest attending."
+      },
+      {
+        "heading": "As if and as though",
+        "body": "As if and as though mean in a way that suggests. Use a past form when the situation is not true or imagined:\n\n- He talks as if he were the CEO. (He isn't.)\n- She walked in as if nothing had happened. (Something did happen.)\n\nIn careful English, use were for all subjects; was is common in conversation.\n\nWhen something is probably true, use a normal tense: It looks as if the client is going to accept. It sounds as though they're happy."
+      }
+    ],
+    "examples": [
+      { "text": "It's high time we reviewed our pricing; it hasn't changed in five years.", "note": "past simple, present meaning" },
+      { "text": "I'd rather you didn't mention the discount to the other clients.", "note": "polite request" },
+      { "text": "We recommend that the client upgrade before the end of the year.", "note": "subjunctive: upgrade, not upgrades" },
+      { "text": "It's essential that everyone be on time for the audit." },
+      { "text": "He came to the meeting as if nothing had happened." },
+      { "text": "It's about time they replied; we sent the proposal three weeks ago." }
+    ],
+    "language": [
+      { "phrase": "it's high time we", "meaning": "we should have done this already; we must do it now", "example": "It's high time we hired another developer." },
+      { "phrase": "I'd rather you", "meaning": "I would prefer you to (followed by past simple)", "example": "I'd rather you sent me the draft before the client sees it." },
+      { "phrase": "we suggest that he be", "meaning": "formal suggestion with the base form be for any subject", "example": "We suggest that he be present when the contract is signed." },
+      { "phrase": "it's essential that she attend", "meaning": "she really must attend (subjunctive: base form)", "example": "It's essential that she attend the kickoff meeting." },
+      { "phrase": "as if nothing had happened", "meaning": "behaving normally after something important happened", "example": "After the argument, he joined the call as if nothing had happened." },
+      { "phrase": "it's about time", "meaning": "finally; this should have happened earlier", "example": "It's about time they fixed the Wi-Fi in the conference room." }
+    ],
+    "mistakes": [
+      { "wrong": "We suggest him to update the software.", "right": "We suggest that he update the software.", "why": "Suggest does not take person + to. Use that + subject + base form, or suggest + -ing." },
+      { "wrong": "I'd rather you don't share this yet.", "right": "I'd rather you didn't share this yet.", "why": "With another subject, would rather takes the past simple." },
+      { "wrong": "It's essential that she attends the meeting.", "right": "It's essential that she attend the meeting.", "why": "After essential that, American English uses the base form, with no -s." }
+    ],
+    "practice": [
+      { "id": "l136-p1", "kind": "mc", "prompt": "It's high time we ____ our pricing.", "options": ["reviewed", "review", "will review", "have reviewed"], "answer": "reviewed", "accept": [], "explanation": "It's high time + subject + past simple." },
+      { "id": "l136-p2", "kind": "mc", "prompt": "I'd rather you ____ the client directly; let me handle it.", "options": ["didn't call", "don't call", "not call", "won't call"], "answer": "didn't call", "accept": [], "explanation": "Would rather + another subject + past simple: you didn't call." },
+      { "id": "l136-p3", "kind": "mc", "prompt": "The doctor recommended that he ____ a few days off.", "options": ["take", "takes", "to take", "taking"], "answer": "take", "accept": [], "explanation": "Recommend that + subject + base form (subjunctive): he take." },
+      { "id": "l136-p4", "kind": "mc", "prompt": "He talks about the project as if he ____ in charge, but he isn't.", "options": ["were", "be", "has been", "will be"], "answer": "were", "accept": [], "explanation": "As if + past form for an unreal situation; were is the careful choice." },
+      { "id": "l136-p5", "kind": "gap", "prompt": "It's essential that every manager ____ the training. (attend)", "answer": "attend", "accept": ["should attend"], "explanation": "After essential that, use the base form for every subject." },
+      { "id": "l136-p6", "kind": "gap", "prompt": "It's about time you ____ a vacation. You look exhausted. (take)", "answer": "took", "accept": [], "explanation": "It's about time + subject + past simple." },
+      { "id": "l136-p7", "kind": "gap", "prompt": "I'd rather we ____ the meeting until Monday. (postpone)", "answer": "postponed", "accept": [], "explanation": "Would rather + another subject + past simple." },
+      { "id": "l136-p8", "kind": "correct", "prompt": "We suggest him to update the software before the demo.", "answer": "We suggest that he update the software before the demo.", "accept": ["We suggest he update the software before the demo.", "We suggest that he should update the software before the demo.", "We suggest he should update the software before the demo."], "explanation": "Suggest takes that + subject + base form, not person + to." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short message to your team about changes you want at work. Include it's high time we, I'd rather you, one recommendation with the subjunctive (we recommend that ... + base form), and one sentence with as if.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l136-e1", "kind": "mc", "prompt": "It's time we ____ a decision about the new supplier.", "options": ["made", "will make", "are making", "have made"], "answer": "made", "accept": [], "explanation": "It's time + subject + past simple: we made." },
+      { "id": "l136-e2", "kind": "gap", "prompt": "The client insisted that the report ____ ready by Friday. (be)", "answer": "be", "accept": ["should be"], "explanation": "After insist that, use the base form: be." },
+      { "id": "l136-e3", "kind": "correct", "prompt": "I'd rather you don't mention this to the team yet.", "answer": "I'd rather you didn't mention this to the team yet.", "accept": ["I would rather you didn't mention this to the team yet."], "explanation": "Would rather + another subject takes the past simple: didn't mention." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: the subjunctive in English", "query": "subjunctive mood english suggest recommend that he be grammar lesson" },
+      { "type": "youtube", "label": "Watch: it's time and would rather + past", "query": "it's time we would rather unreal past english grammar" },
+      { "type": "youglish", "label": "Hear it: it's about time", "phrase": "it's about time" }
+    ],
+    "homework": "Write one recommendation you would really make to a client this week, using we recommend that + subject + base form. Then write one polite request to a colleague starting with I'd rather you."
+  },
+  {
+    "id": "lesson-137",
+    "number": 137,
+    "week": 28,
+    "stage": 3,
+    "focus": "function",
+    "title": "Proposing changes to a client's process",
+    "objective": "By the end of this lesson you can suggest improvements to how a client works without making them feel criticized.",
+    "why": "Clients often hire you for your ideas, but they built their current process and may feel attached to it. Proposing change with respect, evidence and a small first step is how good consultants get a yes.",
+    "warmup": "Think of one thing a client does that slows down your work together. How could you suggest a change without sounding like you are telling them they are doing it wrong?",
+    "teach": [
+      {
+        "heading": "Start by respecting the current way",
+        "body": "People defend what they built. Before you suggest anything, show that you understand why the current process exists.\n\n- Your current process has clearly served you well.\n- I can see why you set it up this way; it gives you a lot of control.\n- The approval system makes sense for large orders.\n\nThis is not flattery if it's true. It tells the client: I'm not attacking your work. Avoid words like outdated, wrong, inefficient and nobody does it this way anymore. Talk about the process, never about the people."
+      },
+      {
+        "heading": "Propose the change with evidence",
+        "body": "Now make the proposal clearly, then give a reason the client can check.\n\n- I'd like to propose a small change to the approval step.\n- One option worth exploring is a shared tracker for all orders.\n- It might be worth automating the weekly report.\n- We've seen this work well with two other clients in your industry; their turnaround dropped from five days to two.\n\nGrammar to get right:\n- I'd like to propose + -ing or that we + base verb: I'd like to propose changing / that we change...\n- worth + -ing: worth exploring, worth trying\n- Have you thought about + -ing: Have you thought about using a template?"
+      },
+      {
+        "heading": "Make it small: suggest a pilot",
+        "body": "A big change feels risky. A small test feels safe. A pilot is a short trial with one team, one product or one month.\n\n- What if we ran a small pilot with one department first?\n- Let's try it for a month and compare the numbers.\n- If it doesn't work, we can easily go back to the current process.\n\nThe pilot gives the client a way to say yes without committing to everything. It also gives you real data from their business, which is much stronger than data from other clients."
+      },
+      {
+        "heading": "Invite their input",
+        "body": "End with questions, not a decision. The client knows their team, their politics and their limits better than you.\n\n- You know your team best. What do you think would work?\n- What would need to be true for this to work for you?\n- How does that sound as a starting point?\n\nIf they push back, go back to the objection steps from last week: welcome it, ask, answer with evidence, check. Have you thought about...? is a soft way to suggest, but use it once only. Repeated, it can sound like you think they haven't thought at all."
+      }
+    ],
+    "examples": [
+      { "text": "Your current setup has clearly worked well as you've grown, and I have one idea that might make it even faster.", "note": "respect first" },
+      { "text": "One option worth exploring is moving approvals for small orders to the team leads." },
+      { "text": "We've seen this work well with a logistics client; they cut their reporting time in half.", "note": "evidence" },
+      { "text": "What if we ran a small pilot with your Dallas office for one month?" },
+      { "text": "It might be worth trying a shorter checklist for repeat customers." },
+      { "text": "You know your team best, so I'd love your thoughts on what would work.", "note": "inviting input" }
+    ],
+    "language": [
+      { "phrase": "I'd like to propose", "meaning": "a clear, polite way to introduce a suggestion (+ -ing or that we...)", "example": "I'd like to propose changing how we handle urgent requests." },
+      { "phrase": "one option worth exploring", "meaning": "a soft way to present an idea for discussion", "example": "One option worth exploring is a monthly check-in call." },
+      { "phrase": "have you thought about", "meaning": "a gentle way to suggest an idea (+ -ing)", "example": "Have you thought about sending the forms digitally?" },
+      { "phrase": "we've seen this work well", "meaning": "we have real evidence this idea succeeds", "example": "We've seen this work well with teams of your size." },
+      { "phrase": "it might be worth", "meaning": "it could be useful to (+ -ing)", "example": "It might be worth testing the new layout with a few customers." },
+      { "phrase": "a small pilot", "meaning": "a short, limited trial before a full change", "example": "Let's start with a small pilot in one store." },
+      { "phrase": "you know your team best", "meaning": "respects the client's knowledge and invites their opinion", "example": "You know your team best, so tell me if this feels realistic." }
+    ],
+    "mistakes": [
+      { "wrong": "I'd like to propose to change the approval process.", "right": "I'd like to propose changing the approval process.", "why": "Propose (suggest) is followed by -ing or that + clause, not to + verb." },
+      { "wrong": "It might be worth to try a new template.", "right": "It might be worth trying a new template.", "why": "Worth is always followed by -ing." },
+      { "wrong": "Your process is outdated, so we need to change it.", "right": "Your process has served you well, and I have one idea that might make it faster.", "why": "Criticizing the current way makes the client defensive. Show respect first." }
+    ],
+    "practice": [
+      { "id": "l137-p1", "kind": "mc", "prompt": "It might be worth ____ the approval step for small orders.", "options": ["simplifying", "to simplify", "simplify", "simplified"], "answer": "simplifying", "accept": [], "explanation": "Worth is followed by the -ing form." },
+      { "id": "l137-p2", "kind": "mc", "prompt": "You want to suggest a change to a client's invoicing. The best opening is: '____'", "options": ["Your current process has clearly served you well, and I have one idea that might make it faster.", "Your process is outdated, so we need to change it.", "Honestly, nobody does it this way anymore.", "You should have fixed this years ago."], "answer": "Your current process has clearly served you well, and I have one idea that might make it faster.", "accept": [], "explanation": "Respect the current way before proposing a change." },
+      { "id": "l137-p3", "kind": "mc", "prompt": "One option worth ____ is a shared tracker for all orders.", "options": ["exploring", "to explore", "explore", "explored"], "answer": "exploring", "accept": [], "explanation": "Worth + -ing: worth exploring." },
+      { "id": "l137-p4", "kind": "gap", "prompt": "Have you thought about ____ the weekly report? (automate)", "answer": "automating", "accept": [], "explanation": "After the preposition about, use the -ing form." },
+      { "id": "l137-p5", "kind": "gap", "prompt": "We've seen this work ____ with two other clients in your industry.", "answer": "well", "accept": [], "explanation": "The fixed phrase is we've seen this work well." },
+      { "id": "l137-p6", "kind": "gap", "prompt": "Why don't we start with a small ____ in one department before rolling it out to everyone? (a short trial, 5 letters)", "answer": "pilot", "accept": ["trial"], "explanation": "A pilot is a short, limited trial before a full change." },
+      { "id": "l137-p7", "kind": "correct", "prompt": "I'd like to propose to change the approval process.", "answer": "I'd like to propose changing the approval process.", "accept": ["I'd like to propose that we change the approval process.", "I would like to propose changing the approval process.", "I would like to propose that we change the approval process."], "explanation": "Propose is followed by -ing or that + clause, not to + verb." },
+      { "id": "l137-p8", "kind": "correct", "prompt": "It might be worth to try a shorter checklist.", "answer": "It might be worth trying a shorter checklist.", "accept": [], "explanation": "Worth is always followed by -ing." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short email to a real client proposing one change to how you work together. Respect the current way, propose the change with evidence, suggest a small pilot and invite their input.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l137-e1", "kind": "mc", "prompt": "To invite the client's input after your proposal, say: 'Those are my thoughts, but you know your team best. ____'", "options": ["What do you think would work?", "So we'll do it my way.", "Any questions? No? Good.", "You agree, don't you?"], "answer": "What do you think would work?", "accept": [], "explanation": "An open question invites real input instead of pushing for agreement." },
+      { "id": "l137-e2", "kind": "gap", "prompt": "It might be worth ____ a small pilot first. (run)", "answer": "running", "accept": [], "explanation": "Worth + -ing: worth running." },
+      { "id": "l137-e3", "kind": "correct", "prompt": "Have you thought about use a shared calendar for bookings?", "answer": "Have you thought about using a shared calendar for bookings?", "accept": [], "explanation": "After the preposition about, use the -ing form." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: suggesting changes diplomatically", "query": "how to suggest changes diplomatically at work business english" },
+      { "type": "youglish", "label": "Hear it: it might be worth", "phrase": "it might be worth" },
+      { "type": "source", "label": "Listen: HBR IdeaCast on leading change", "id": "src-07" }
+    ],
+    "homework": "Choose one small process at work (yours or a client's) that could be better. Write the one sentence you would use to propose a pilot, starting with What if we ran a small pilot..."
+  },
+  {
+    "id": "lesson-138",
+    "number": 138,
+    "week": 28,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Advanced phrasal verbs",
+    "objective": "By the end of this lesson you can use less common phrasal verbs that make your business English sound native.",
+    "why": "Native business speakers say iron out the details and factor in the cost far more than resolve or include. These verbs make you sound natural on calls, and IELTS rewards less common, precise vocabulary.",
+    "warmup": "In your last project, were there small problems you had to solve before you could finish? What verb would you use to describe solving them?",
+    "teach": [
+      {
+        "heading": "Solving the details: iron out",
+        "body": "Iron out means solve the last small problems or differences, like removing wrinkles from a shirt.\n\n- We still need to iron out a few details in the contract.\n- Let's iron out the kinks before the launch. (kinks = small problems)\n\nIt is separable: you can say iron out the details or iron the details out. With a pronoun, the pronoun must go in the middle: iron them out, never iron out them.\n\nCompare: solve a problem (any size) vs iron out problems (small, final ones, usually through discussion)."
+      },
+      {
+        "heading": "Reducing and ending: scale back, wind down",
+        "body": "Scale back means make something smaller or less ambitious, usually because of money or time.\n\n- We had to scale back the marketing campaign.\n- They scaled back their plans for a second office.\n\nWind down means bring something slowly to an end, or relax after work.\n\n- The company is winding down its operations in Europe.\n- The project will wind down by March.\n- I need an hour to wind down after a long day of calls.\n\nScale back is separable (scale it back). Wind down is separable when it has an object (wind the business down) and also works with no object (the project is winding down)."
+      },
+      {
+        "heading": "Including and commenting: factor in, weigh in",
+        "body": "Factor in means include something when you calculate or decide.\n\n- Don't forget to factor in shipping costs.\n- Did you factor in the time difference?\n\nIt is separable: factor it in.\n\nWeigh in means give your opinion in a discussion, often with some authority. It has no object; add on to say the topic.\n\n- Can I weigh in here?\n- The CEO weighed in on the pricing debate.\n\nWrong: weighed in the discussion. Right: weighed in on the discussion."
+      },
+      {
+        "heading": "Avoiding: gloss over",
+        "body": "Gloss over means treat a problem quickly or lightly so that people don't notice how serious it is. It is always a little negative.\n\n- The report glossed over the safety issues.\n- Don't gloss over the risks when you present to the board.\n\nIt is not separable: gloss over it, never gloss it over.\n\nIn client work, saying We don't want to gloss over this shows honesty: you are choosing to face a problem directly."
+      }
+    ],
+    "examples": [
+      { "text": "We're close to a deal; we just need to iron out the payment terms.", "note": "iron out = solve small issues" },
+      { "text": "Did you factor in the exchange rate when you prepared the quote?" },
+      { "text": "Before we decide, I'd love for the design team to weigh in.", "note": "weigh in = give an opinion" },
+      { "text": "Because of the budget cut, we've had to scale back the event to one day." },
+      { "text": "The bank is winding down its consumer lending business." },
+      { "text": "I don't want to gloss over the delay; let me explain exactly what happened.", "note": "honest, direct" }
+    ],
+    "language": [
+      { "phrase": "iron out", "meaning": "solve the last small problems or differences", "example": "We'll iron out the final details on Thursday's call." },
+      { "phrase": "wind down", "meaning": "bring something slowly to an end; also relax after work", "example": "The old project is winding down, so I'll have more time next month." },
+      { "phrase": "factor in", "meaning": "include something in a calculation or decision", "example": "Make sure you factor in travel time when you plan the schedule." },
+      { "phrase": "weigh in", "meaning": "give your opinion in a discussion (weigh in on something)", "example": "Several senior partners weighed in on the hiring decision." },
+      { "phrase": "scale back", "meaning": "make something smaller or less ambitious", "example": "The client scaled back the project after their funding fell through." },
+      { "phrase": "gloss over", "meaning": "deal with a problem too quickly to hide how serious it is", "example": "The presentation glossed over the cost overruns." }
+    ],
+    "mistakes": [
+      { "wrong": "We need to iron out them before the launch.", "right": "We need to iron them out before the launch.", "why": "With a separable phrasal verb, a pronoun goes between the verb and the particle." },
+      { "wrong": "Everyone weighed in the discussion.", "right": "Everyone weighed in on the discussion.", "why": "Weigh in has no direct object; use weigh in on + topic." },
+      { "wrong": "The report glossed the problems over.", "right": "The report glossed over the problems.", "why": "Gloss over is not separable; the object always comes after over." }
+    ],
+    "practice": [
+      { "id": "l138-p1", "kind": "mc", "prompt": "We still need to ____ a few details before we sign.", "options": ["iron out", "wind down", "weigh in", "gloss over"], "answer": "iron out", "accept": [], "explanation": "Iron out means solve the last small problems." },
+      { "id": "l138-p2", "kind": "mc", "prompt": "The company is ____ its operations in Asia and will close the last office in June.", "options": ["winding down", "ironing out", "factoring in", "weighing in"], "answer": "winding down", "accept": [], "explanation": "Wind down means bring something slowly to an end." },
+      { "id": "l138-p3", "kind": "mc", "prompt": "Don't forget to ____ shipping costs when you calculate the price.", "options": ["factor in", "weigh in", "wind down", "gloss over"], "answer": "factor in", "accept": [], "explanation": "Factor in means include something in a calculation." },
+      { "id": "l138-p4", "kind": "gap", "prompt": "Can I ____ on this? I think the timeline is too tight. (two words)", "answer": "weigh in", "accept": [], "explanation": "Weigh in on something means give your opinion in a discussion." },
+      { "id": "l138-p5", "kind": "gap", "prompt": "After the budget cuts, we had to ____ our marketing plans. (reduce; two words)", "answer": "scale back", "accept": ["cut back"], "explanation": "Scale back means make something smaller or less ambitious." },
+      { "id": "l138-p6", "kind": "gap", "prompt": "The report ____ the safety problems, which made the board angry. (dealt with too lightly; past, two words)", "answer": "glossed over", "accept": ["skated over"], "explanation": "Gloss over means treat a problem too lightly to hide how serious it is." },
+      { "id": "l138-p7", "kind": "correct", "prompt": "We need to iron out them before the launch.", "answer": "We need to iron them out before the launch.", "accept": [], "explanation": "With a pronoun, a separable phrasal verb splits: iron them out." },
+      { "id": "l138-p8", "kind": "correct", "prompt": "Everyone weighed in the discussion except Tom.", "answer": "Everyone weighed in on the discussion except Tom.", "accept": [], "explanation": "Weigh in takes on before the topic." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to give a short spoken update on a real project: what you still need to iron out, what you must factor in, who should weigh in, and whether anything needs to be scaled back or is winding down.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l138-e1", "kind": "mc", "prompt": "The CEO ____ on the pricing debate and settled it in five minutes.", "options": ["weighed in", "factored in", "ironed out", "wound down"], "answer": "weighed in", "accept": [], "explanation": "Weigh in on a debate means give your opinion in it." },
+      { "id": "l138-e2", "kind": "gap", "prompt": "Make sure you ____ the exchange rate when you quote in euros. (include it in the calculation; two words)", "answer": "factor in", "accept": ["account for", "allow for"], "explanation": "Factor in means include something in a calculation or decision." },
+      { "id": "l138-e3", "kind": "correct", "prompt": "The presentation glossed the risks over, and the board noticed.", "answer": "The presentation glossed over the risks, and the board noticed.", "accept": ["The presentation glossed over the risks and the board noticed."], "explanation": "Gloss over is not separable: glossed over the risks." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: advanced business phrasal verbs", "query": "advanced business english phrasal verbs iron out factor in weigh in" },
+      { "type": "youglish", "label": "Hear it: iron out", "phrase": "iron out" },
+      { "type": "youglish", "label": "Hear it: weigh in", "phrase": "weigh in" }
+    ],
+    "homework": "In today's emails or calls, replace at least two plain verbs with today's phrasal verbs, for example solve with iron out or include with factor in. Write down the two sentences you used."
+  },
+  {
+    "id": "lesson-139",
+    "number": 139,
+    "week": 28,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Reading: summary and sentence completion",
+    "objective": "By the end of this lesson you can complete summaries and sentences with words that are correct in meaning and grammar.",
+    "why": "Summary and sentence completion appear in almost every IELTS Reading test, and many strong readers lose marks on grammar, spelling or word limits, not on understanding. A clear method turns these into easy points.",
+    "warmup": "Look at this gap: 'The farmers needed a more reliable ____ of water.' Before you see any text, what kind of word could go there?",
+    "teach": [
+      {
+        "heading": "Step 1: predict the word type",
+        "body": "Before you read the passage, look at the words around each gap and decide what type of word is missing.\n\n- After a, an or the, or before of: usually a noun. A more reliable ____ of water: a noun like supply or source.\n- After a, singular; after many, several or a number: plural. Several ____ were taken: samples.\n- After to or a modal (can, must): a base verb. Workers were forced to ____ to the cities: move.\n- Between an article and a noun: an adjective. A ____ increase: sharp, steady.\n\nAlso predict the meaning: is it positive or negative, a number, a person, a place? This tells you what to look for."
+      },
+      {
+        "heading": "Step 2: find the right part of the passage",
+        "body": "Summaries usually follow the order of the passage, often one section or a few paragraphs. Sentence completion questions also follow the passage order.\n\n- Scan for names, numbers, dates and specific terms from the summary.\n- Then read those sentences carefully.\n- Expect synonyms in the text: the summary says depended on, the passage says relied heavily on.\n\nThe words around the gap are almost always paraphrased. The answer word itself usually is not, when you must take it from the passage."
+      },
+      {
+        "heading": "Word bank vs words from the passage",
+        "body": "There are two versions of this task.\n\n- From the passage: you must copy the exact word or words. Spelling counts. Don't change the form (don't write grow if the passage says growth and the gap needs a noun).\n- From a word bank (a box of options A-H): the right option is often a synonym of a word in the passage, not the same word. The wrong options are traps: same word type, close meaning, or a word that appears in the passage in a different context.\n\nIn a word bank task, write only the letter if the instructions ask for letters."
+      },
+      {
+        "heading": "Step 4: check grammar and the word limit",
+        "body": "Read the full sentence with your answer in it. Ask: is it grammatically correct, and does it mean the same as the passage?\n\nThen check the limit:\n- ONE WORD ONLY: one word. Rapid growth is wrong if only rapid fits.\n- NO MORE THAN TWO WORDS: one or two words.\n- AND/OR A NUMBER: you may add a number; 2,000 counts as a number, not a word.\n- A hyphenated word like well-known counts as one word.\n\nGoing over the limit makes the answer wrong, even if it contains the right word. Spelling and plural -s also count."
+      }
+    ],
+    "examples": [
+      { "text": "Gap: 'a steady ____ in population'. Prediction: a singular noun like decline or rise.", "note": "a steady + noun" },
+      { "text": "Passage: 'Early settlers relied heavily on fishing.' Summary: 'The first settlers depended mainly on ____.' Answer: fishing.", "note": "synonyms around the gap" },
+      { "text": "Passage: 'There was simply not enough clean water.' Word bank answer: shortage.", "note": "the word bank uses a synonym" },
+      { "text": "ONE WORD ONLY: 'the rapid growth of cities' becomes 'Cities experienced ____ growth.' Answer: rapid." },
+      { "text": "Check: 'The scientists collected several samples' is correct; several sample is not." }
+    ],
+    "language": [
+      { "phrase": "grammatically correct", "meaning": "follows the rules of grammar in the full sentence", "example": "Your answer must make the summary grammatically correct." },
+      { "phrase": "from the passage", "meaning": "copied exactly from the reading text", "example": "Choose ONE WORD ONLY from the passage for each answer." },
+      { "phrase": "fits the gap", "meaning": "is right in both meaning and grammar for that space", "example": "Both words are nouns, but only one fits the gap in meaning." },
+      { "phrase": "the word bank", "meaning": "the box of possible answers you choose from", "example": "There are more words in the word bank than gaps." },
+      { "phrase": "one word only", "meaning": "the answer must be a single word", "example": "The instructions say one word only, so don't write rapid growth." },
+      { "phrase": "synonyms in the text", "meaning": "different words in the passage with the same meaning as the question", "example": "Look for synonyms in the text, not the exact words from the summary." },
+      { "phrase": "no more than two words", "meaning": "the answer can be one or two words, never three", "example": "Write no more than two words and/or a number for each answer." }
+    ],
+    "mistakes": [
+      { "wrong": "Instructions: ONE WORD ONLY. Answer: rapid growth.", "right": "Answer: rapid.", "why": "Going over the word limit makes the answer wrong, even if it contains the right word." },
+      { "wrong": "The scientists collected several sample from the river.", "right": "The scientists collected several samples from the river.", "why": "Several needs a plural noun. Always reread the sentence with your answer in it." },
+      { "wrong": "Passage says growth; gap needs a noun; answer: grow.", "right": "Answer: growth.", "why": "Copy the word exactly from the passage in the form the gap needs." }
+    ],
+    "practice": [
+      { "id": "l139-p1", "kind": "mc", "prompt": "Gap: 'The farmers needed a more reliable [gap] of water.' The missing word is most likely ____.", "options": ["a singular noun", "a plural noun", "a verb", "an adverb"], "answer": "a singular noun", "accept": [], "explanation": "A more reliable ... of points to a singular noun, such as supply or source." },
+      { "id": "l139-p2", "kind": "mc", "prompt": "Gap: 'Many workers were forced to [gap] to the cities.' The missing word is most likely ____.", "options": ["a base-form verb", "a noun", "an adverb", "a past participle"], "answer": "a base-form verb", "accept": [], "explanation": "After to (as part of an infinitive), use a base verb, such as move." },
+      { "id": "l139-p3", "kind": "mc", "prompt": "Instructions: ONE WORD ONLY. Passage: 'the rapid growth of cities'. Summary: 'Cities experienced [gap] growth.' Your answer: ____", "options": ["rapid", "rapid growth", "very rapid", "rapidly"], "answer": "rapid", "accept": [], "explanation": "Only one word is allowed, and an adjective is needed before growth." },
+      { "id": "l139-p4", "kind": "mc", "prompt": "Word bank: decline, declined, declining. Summary: 'The region saw a steady ____ in population.'", "options": ["decline", "declined", "declining"], "answer": "decline", "accept": [], "explanation": "A steady + noun: decline is the noun form." },
+      { "id": "l139-p5", "kind": "gap", "prompt": "Passage: 'The museum attracted roughly two million visitors in its first year.' Summary (ONE WORD ONLY from the passage): In its first year, the museum drew about two million ____.", "answer": "visitors", "accept": [], "explanation": "Drew about two million paraphrases attracted roughly two million; copy visitors exactly." },
+      { "id": "l139-p6", "kind": "gap", "prompt": "Passage: 'Early settlers relied heavily on fishing for food.' Summary (ONE WORD ONLY from the passage): The first settlers depended mainly on ____ to feed themselves.", "answer": "fishing", "accept": [], "explanation": "Depended mainly on is a synonym of relied heavily on; the answer is fishing." },
+      { "id": "l139-p7", "kind": "gap", "prompt": "Word bank: cost, shortage, surplus, benefit. Passage: 'There was simply not enough clean water to go around.' Summary: The town suffered a ____ of clean water.", "answer": "shortage", "accept": [], "explanation": "Not enough means a shortage; surplus is the opposite." },
+      { "id": "l139-p8", "kind": "correct", "prompt": "The scientists collected several sample from the river.", "answer": "The scientists collected several samples from the river.", "accept": [], "explanation": "Several needs a plural noun: samples." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short study plan for this task type: explain, in your own words, the four steps you will follow next time, and the one mistake you are most likely to make (word limit, spelling or grammar).",
+      "sentences": 4
+    },
+    "exit": [
+      { "id": "l139-e1", "kind": "mc", "prompt": "Gap: 'The new law led to a sharp [gap] in accidents.' The missing word is ____.", "options": ["a singular noun such as fall or drop", "a verb such as fell", "an adverb such as sharply", "a plural noun such as falls"], "answer": "a singular noun such as fall or drop", "accept": [], "explanation": "A sharp + noun: after a and an adjective, you need a singular noun." },
+      { "id": "l139-e2", "kind": "gap", "prompt": "Passage: 'Bees are essential for the pollination of many crops.' Summary (ONE WORD ONLY from the passage): Many crops need bees for ____.", "answer": "pollination", "accept": [], "explanation": "Need bees for paraphrases bees are essential for; copy pollination exactly." },
+      { "id": "l139-e3", "kind": "correct", "prompt": "Many farmers has switched to drought-resistant crops.", "answer": "Many farmers have switched to drought-resistant crops.", "accept": [], "explanation": "Farmers is plural, so the verb is have. Always check grammar in the full sentence." }
+    ],
+    "resources": [
+      { "type": "source", "label": "Practice: IDP IELTS free reading tests", "id": "src-29" },
+      { "type": "source", "label": "Read: official IELTS sample Reading questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: summary completion strategy", "query": "ielts reading summary completion strategy tips" }
+    ],
+    "homework": "Do one summary or sentence completion task from an official practice test. Before reading the passage, write your prediction (word type) next to each gap, then check how many predictions were right."
+  },
+  {
+    "id": "lesson-140",
+    "number": 140,
+    "week": 28,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Storytelling with timing and suspense",
+    "objective": "By the end of this lesson you can tell a story with suspense, the present tense for drama and well-timed pauses.",
+    "why": "Stories are how people remember you, in client dinners, team meetings and IELTS Speaking Part 2. A story told with drama and timing holds attention; the same story told flat is forgotten.",
+    "warmup": "Think of a funny or surprising thing that happened to you at work. How would you start telling it to a friend over dinner?",
+    "teach": [
+      {
+        "heading": "The present tense for drama",
+        "body": "In casual American storytelling, people often tell past events in the present tense. It makes the listener feel they are inside the moment.\n\n- So I'm sitting in the meeting, and the client walks in with his lawyer.\n- I open the email, and it says the whole order is canceled.\n\nUse the present continuous for the background (I'm sitting, it's raining) and the present simple for the events (he walks in, she says).\n\nThe key rule: once you start in the present, stay there. Mixing (I'm sitting there and the client asked me...) is the most common error. Switch to the past only at the end, to reflect: Looking back, it was the best thing that happened."
+      },
+      {
+        "heading": "Building up to the key moment",
+        "body": "Good stories have a shape: set the scene, add tension, then the key moment.\n\n- Set the scene: Picture this: a room full of investors, and my laptop dies. / So there I am, at the airport, at 2 a.m.\n- Add tension with details: the time, the clock, what you were thinking. And the demo is in ten minutes.\n- Signal the turn: And that's when... / Get this: / And you know what he said?\n\nGet this and picture this are informal; use them with colleagues and friendly clients, not in formal presentations. Keep the setup short. Two or three details are enough; too many and the listener gets lost."
+      },
+      {
+        "heading": "Pausing before the punchline",
+        "body": "The punchline is the surprising or funny moment. The pause before it is what makes it work.\n\n- And you know what he said? (pause, one or two seconds) Let's double the order.\n- So I open the box, and inside is... (pause) the wrong product. Again.\n\nHow to do it:\n- Slow down in the last sentence before the punchline.\n- Stop completely for a beat. Look at your listener.\n- Say the punchline clearly, a little slower, and stop. Don't explain it.\n\nB2 speakers often rush the end because they are nervous. The pause feels long to you, but to the listener it feels like suspense."
+      },
+      {
+        "heading": "Inviting the listener's reaction",
+        "body": "A story is a conversation, not a speech. After the punchline, give the listener space or invite them in:\n\n- Can you believe it?\n- I kid you not. (I'm not joking; this really happened)\n- What would you have done?\n\nAnd you know what he said? also invites the listener to guess for a second. When the listener reacts, react back: I know, right?\n\nIn IELTS Speaking Part 2, a clear story shape, a natural pause and one or two of these phrases make your answer more fluent and memorable. Just don't overdo it: one I kid you not per story is plenty."
+      }
+    ],
+    "examples": [
+      { "text": "So there I am, in the lobby, ten minutes before the biggest pitch of my career.", "note": "setting the scene" },
+      { "text": "Picture this: the CEO is about to sign, and the fire alarm goes off.", "note": "present tense for drama" },
+      { "text": "And you know what he said? ... 'Let's double the order.'", "note": "pause before the punchline" },
+      { "text": "Get this: they wanted the whole website redesigned by Monday." },
+      { "text": "We'd been waiting for an hour, and that's when the power went out." },
+      { "text": "The invoice was paid the same day. I kid you not." }
+    ],
+    "language": [
+      { "phrase": "so there I am", "meaning": "sets the scene and puts the listener in the moment", "example": "So there I am, stuck in traffic, and the client calls." },
+      { "phrase": "and you know what he said", "meaning": "builds suspense right before the key line", "example": "I asked for a small discount, and you know what he said? 'Make it twenty percent.'" },
+      { "phrase": "picture this", "meaning": "imagine this scene (introduces the setup)", "example": "Picture this: forty people on a call, and my mic is on mute the whole time." },
+      { "phrase": "get this", "meaning": "listen, this part is surprising (informal)", "example": "Get this: the client had never even opened the file." },
+      { "phrase": "and that's when", "meaning": "marks the moment everything changes", "example": "We were about to give up, and that's when the email arrived." },
+      { "phrase": "I kid you not", "meaning": "I'm not joking; this really happened", "example": "The meeting lasted four hours. I kid you not." }
+    ],
+    "mistakes": [
+      { "wrong": "So I'm walking into the office, and my boss stopped me at the door.", "right": "So I'm walking into the office, and my boss stops me at the door.", "why": "Once you start the story in the present tense, stay in the present tense." },
+      { "wrong": "I kid you no, the client paid early.", "right": "I kid you not, the client paid early.", "why": "I kid you not is a fixed, old-fashioned phrase; don't change not." },
+      { "wrong": "And you know what he said let's double the order.", "right": "And you know what he said? (pause) Let's double the order.", "why": "The question and a short pause create the suspense. Rushing kills the punchline." }
+    ],
+    "practice": [
+      { "id": "l140-p1", "kind": "mc", "prompt": "So there I ____, at the airport at 2 a.m., and my flight gets canceled.", "options": ["am", "was being", "have been", "be"], "answer": "am", "accept": [], "explanation": "So there I am sets the scene in the dramatic present, matching gets canceled." },
+      { "id": "l140-p2", "kind": "mc", "prompt": "Picture ____: a room full of investors, and my laptop dies.", "options": ["this", "that", "it", "here"], "answer": "this", "accept": [], "explanation": "The fixed phrase is picture this." },
+      { "id": "l140-p3", "kind": "mc", "prompt": "I'm presenting the numbers, and suddenly the CEO ____ up and leaves.", "options": ["stands", "stood", "has stood", "had stood"], "answer": "stands", "accept": [], "explanation": "The story is in the present tense (I'm presenting, leaves), so stay in the present: stands." },
+      { "id": "l140-p4", "kind": "gap", "prompt": "And you know what he ____? 'Let's double the order.' (say)", "answer": "said", "accept": ["says"], "explanation": "And you know what he said? builds suspense before the punchline; says also works in a present-tense story." },
+      { "id": "l140-p5", "kind": "gap", "prompt": "We'd been waiting for an hour, and that's ____ the power went out.", "answer": "when", "accept": [], "explanation": "And that's when marks the moment everything changes." },
+      { "id": "l140-p6", "kind": "gap", "prompt": "____ this: they wanted the whole thing redesigned by Monday. (3 letters)", "answer": "get", "accept": [], "explanation": "Get this introduces a surprising detail." },
+      { "id": "l140-p7", "kind": "correct", "prompt": "So I'm walking into the office, and my boss stopped me at the door.", "answer": "So I'm walking into the office, and my boss stops me at the door.", "accept": ["So I'm walking into the office and my boss stops me at the door.", "So I was walking into the office, and my boss stopped me at the door.", "So I was walking into the office and my boss stopped me at the door."], "explanation": "Keep one tense in the story: present (I'm walking, stops) or past (I was walking, stopped)." },
+      { "id": "l140-p8", "kind": "correct", "prompt": "I kid you no, the client paid the invoice early.", "answer": "I kid you not, the client paid the invoice early.", "accept": ["I kid you not. The client paid the invoice early."], "explanation": "The fixed phrase is I kid you not." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to tell a real story from your work or travels out loud, in the present tense. Start with so there I am or picture this, build up with one or two details, use and that's when or and you know what he said, pause before the punchline, and end with I kid you not or a question.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l140-e1", "kind": "mc", "prompt": "In 'And you know what he said? Let's double the order.', the best place for a pause is ____.", "options": ["after said, just before the punchline", "after And", "in the middle of double the order", "nowhere; speak quickly"], "answer": "after said, just before the punchline", "accept": [], "explanation": "A short pause right before the punchline creates suspense." },
+      { "id": "l140-e2", "kind": "gap", "prompt": "So ____ I am, standing in the rain with no umbrella.", "answer": "there", "accept": [], "explanation": "So there I am sets the scene in a dramatic story." },
+      { "id": "l140-e3", "kind": "correct", "prompt": "So I'm sitting in the meeting, and the client suddenly asked for a discount.", "answer": "So I'm sitting in the meeting, and the client suddenly asks for a discount.", "accept": ["So I'm sitting in the meeting and the client suddenly asks for a discount.", "So I was sitting in the meeting, and the client suddenly asked for a discount.", "So I was sitting in the meeting and the client suddenly asked for a discount."], "explanation": "Stay in one tense: I'm sitting ... asks, or I was sitting ... asked." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: telling stories in English", "query": "how to tell a story in english storytelling tips pauses suspense" },
+      { "type": "source", "label": "Listen: This American Life for storytelling", "id": "src-12" },
+      { "type": "youglish", "label": "Hear it: I kid you not", "phrase": "I kid you not" }
+    ],
+    "homework": "Tell one short story from your week to a friend, colleague or family member, in the present tense, with one clear pause before the key moment. Notice whether they reacted at the right moment."
+  }
+]

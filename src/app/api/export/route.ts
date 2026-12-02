@@ -18,6 +18,7 @@ const TABLES = [
   "grammar_attempts",
   "ielts_tests",
   "weekly_reviews",
+  "lesson_logs",
 ] as const;
 type Table = (typeof TABLES)[number];
 

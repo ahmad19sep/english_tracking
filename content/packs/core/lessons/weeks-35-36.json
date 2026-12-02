@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "lesson-171",
+    "number": 171,
+    "week": 35,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Advanced concession: albeit, much as, notwithstanding",
+    "objective": "By the end of this lesson you can concede a point elegantly with advanced concession structures.",
+    "why": "At C2 you rarely say a flat yes or no. You admit what is true and then hold your position, and these structures let you do that briefly and politely, in client emails, negotiations and IELTS essays.",
+    "warmup": "Think of a client request you had to refuse recently. How did you show that you understood their side before you said no?",
+    "teach": [
+      {
+        "heading": "albeit: a short way to say although",
+        "body": "Albeit means although, but it is followed by a word or a short phrase, not a full clause. It adds a small limit to what you just said.\n\n- The project was a success, albeit an expensive one.\n- They agreed, albeit reluctantly.\n- Sales grew, albeit slowly.\n\nAfter albeit use an adjective, an adverb or a noun phrase. Do not add a subject and verb: albeit it was expensive is wrong. If you need a full clause, use although: The project was a success, although it was expensive.\n\nAlbeit sounds neat and professional. It is common in business writing and reports, and you will also hear it from educated American speakers."
+      },
+      {
+        "heading": "much as + clause: a wish you cannot act on",
+        "body": "Much as means although I really, but only with verbs of feeling: like, love, want, respect, admire, appreciate, sympathize.\n\n- Much as I'd like to help, we can't move the deadline.\n- Much as we appreciate your loyalty, the price has to go up.\n\nThe first half shows real feeling, and the second half says what will actually happen. It is a very polite way to refuse.\n\nTwo rules:\n- Do not add but to the second half. Much as I'd like to, but we can't is wrong.\n- Use it with feelings, not facts. Much as it rained is wrong; say Although it rained."
+      },
+      {
+        "heading": "notwithstanding and be that as it may",
+        "body": "Notwithstanding means despite. It is very formal and appears in contracts, reports and formal letters. Use it with a noun phrase, before or after the noun.\n\n- Notwithstanding the delays, the supplier met the final deadline.\n- The delays notwithstanding, the supplier met the final deadline.\n\nDo not follow it with a subject and verb: Notwithstanding they were late is wrong.\n\nBe that as it may means even if that is true. It starts a new sentence that answers someone else's point.\n\n- You're right that costs have gone up. Be that as it may, the contract fixes the rate until June.\n\nIt is formal but common in meetings. It accepts the point and then moves past it."
+      },
+      {
+        "heading": "granted and while I accept that",
+        "body": "These two let you admit a point and then answer it. The pattern is always: concede, then counter.\n\n- Granted, the timeline is tight, but our team has done it before.\n- While I accept that the first draft had errors, the final version was correct.\n\nGranted is natural in speech and informal writing. Put it first, with a comma, then continue with but.\n\nWhile I accept that is more formal and careful. It is excellent in IELTS Writing Task 2 when you present the other side of an argument: While I accept that tourism brings money, it can also damage local communities.\n\nAt B2, learners usually only use although and but. Mixing in granted, much as and albeit makes your English sound far more mature."
+      }
+    ],
+    "examples": [
+      { "text": "The new system is faster, albeit harder to learn at first.", "note": "albeit + adjective phrase" },
+      { "text": "Much as I'd like to say yes, we're fully booked until March.", "note": "polite refusal" },
+      { "text": "Notwithstanding the recent price increase, we remain your most competitive option.", "note": "formal: despite + noun phrase" },
+      { "text": "I hear you on the budget. Be that as it may, we still need two more weeks of testing." },
+      { "text": "Granted, it's not the cheapest option, but it will save you time over the year." },
+      { "text": "While I accept that remote work can feel isolating, the benefits for most employees are clear.", "note": "IELTS Task 2 style" }
+    ],
+    "language": [
+      { "phrase": "albeit", "meaning": "although; followed by a word or short phrase, not a full clause", "example": "The client accepted the proposal, albeit with a few changes." },
+      { "phrase": "much as I'd like to", "meaning": "although I really want to; used to refuse politely", "example": "Much as I'd like to join the call, I'll be on a flight at that time." },
+      { "phrase": "notwithstanding", "meaning": "despite; very formal, used with a noun phrase", "example": "Notwithstanding the supply problems, we delivered every order on time." },
+      { "phrase": "be that as it may", "meaning": "even if that is true; used to accept a point and move past it", "example": "The software is old, I agree. Be that as it may, it still does the job." },
+      { "phrase": "while I accept that", "meaning": "I agree that this is true, but; formal way to concede before you argue", "example": "While I accept that the delay was our fault, we did offer a discount." },
+      { "phrase": "granted", "meaning": "I admit that this is true; used at the start of a sentence before a but", "example": "Granted, the first version had bugs, but the update fixed all of them." }
+    ],
+    "mistakes": [
+      { "wrong": "The meeting was useful, albeit it was too long.", "right": "The meeting was useful, albeit too long.", "why": "Albeit takes a word or phrase, not a subject and verb. For a full clause, use although." },
+      { "wrong": "Much as I'd like to help, but I'm out of the office.", "right": "Much as I'd like to help, I'm out of the office.", "why": "Much as already shows the contrast, so do not add but." },
+      { "wrong": "Notwithstanding the supplier was late, we finished on time.", "right": "Notwithstanding the supplier's delay, we finished on time.", "why": "Notwithstanding is followed by a noun phrase, not a clause." }
+    ],
+    "practice": [
+      {
+        "id": "l171-p1",
+        "kind": "mc",
+        "prompt": "The launch went well, ____ a little later than planned.",
+        "options": ["albeit", "much as", "despite", "however"],
+        "answer": "albeit",
+        "accept": [],
+        "explanation": "Albeit adds a short limit (a phrase) to what you just said."
+      },
+      {
+        "id": "l171-p2",
+        "kind": "mc",
+        "prompt": "____ I'd like to offer a discount, our margins won't allow it.",
+        "options": ["Much as", "Albeit", "Notwithstanding", "Despite"],
+        "answer": "Much as",
+        "accept": [],
+        "explanation": "Much as + a clause with a feeling verb (I'd like to) introduces a polite refusal."
+      },
+      {
+        "id": "l171-p3",
+        "kind": "mc",
+        "prompt": "____ the delays, the supplier met its final deadline.",
+        "options": ["Notwithstanding", "Albeit", "Much as", "Although"],
+        "answer": "Notwithstanding",
+        "accept": [],
+        "explanation": "Notwithstanding means despite and takes a noun phrase (the delays). Although needs a clause."
+      },
+      {
+        "id": "l171-p4",
+        "kind": "mc",
+        "prompt": "You make a fair point about the cost. ____, we still need the extra testing.",
+        "options": ["Be that as it may", "Albeit", "Much as", "Even though"],
+        "answer": "Be that as it may",
+        "accept": [],
+        "explanation": "Be that as it may starts a new sentence: it accepts the point and moves past it."
+      },
+      {
+        "id": "l171-p5",
+        "kind": "gap",
+        "prompt": "They accepted our terms, albeit ____. (reluctant)",
+        "answer": "reluctantly",
+        "accept": [],
+        "explanation": "Albeit + adverb describes how they accepted: reluctantly."
+      },
+      {
+        "id": "l171-p6",
+        "kind": "gap",
+        "prompt": "____, the timeline is tight, but I think we can make it. (one word meaning 'I admit this is true')",
+        "answer": "Granted",
+        "accept": ["Admittedly"],
+        "explanation": "Granted at the start of a sentence concedes a point before the but."
+      },
+      {
+        "id": "l171-p7",
+        "kind": "correct",
+        "prompt": "The project was a success, albeit it was expensive.",
+        "answer": "The project was a success, albeit an expensive one.",
+        "accept": ["The project was a success, albeit expensive.", "The project was a success, although it was expensive."],
+        "explanation": "Albeit is followed by a word or phrase, not by a subject and verb."
+      },
+      {
+        "id": "l171-p8",
+        "kind": "correct",
+        "prompt": "Much as I respect your opinion, but I can't agree with it.",
+        "answer": "Much as I respect your opinion, I can't agree with it.",
+        "accept": ["Much as I respect your opinion, I cannot agree with it."],
+        "explanation": "Much as already carries the contrast, so the second half has no but."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short, polite email to a client turning down a request (a discount, a faster deadline or extra work for free). Admit what is fair about their request, then hold your position. Use at least three of: albeit, much as I'd like to, notwithstanding, be that as it may, while I accept that, granted.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l171-e1",
+        "kind": "mc",
+        "prompt": "The new platform is faster, ____ more expensive to run.",
+        "options": ["albeit", "much as", "be that as it may", "while I accept"],
+        "answer": "albeit",
+        "accept": [],
+        "explanation": "Albeit + a short phrase (more expensive to run) adds a limit to the first idea."
+      },
+      {
+        "id": "l171-e2",
+        "kind": "gap",
+        "prompt": "____ I'd like to say yes, we're fully booked until March. (two words; the first is 'much')",
+        "answer": "Much as",
+        "accept": [],
+        "explanation": "Much as + feeling verb introduces something you want but cannot do."
+      },
+      {
+        "id": "l171-e3",
+        "kind": "correct",
+        "prompt": "Much as I would like to help, but the budget is closed.",
+        "answer": "Much as I would like to help, the budget is closed.",
+        "accept": ["Much as I'd like to help, the budget is closed."],
+        "explanation": "Do not add but after a much as clause; the contrast is already there."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: advanced concession with albeit and notwithstanding", "query": "albeit notwithstanding much as advanced english grammar concession" },
+      { "type": "dictionary", "label": "Look up: albeit", "word": "albeit" },
+      { "type": "youglish", "label": "Hear it: be that as it may", "phrase": "be that as it may" }
+    ],
+    "homework": "The next time you have to say no to someone today, in an email or a chat, open with much as I'd like to or granted, and then give your real answer. Save the sentence in your notes."
+  },
+  {
+    "id": "lesson-172",
+    "number": 172,
+    "week": 35,
+    "stage": 4,
+    "focus": "function",
+    "title": "Discussing contract terms",
+    "objective": "By the end of this lesson you can discuss liability, termination and payment terms with a client confidently.",
+    "why": "Contract conversations are where money and risk are decided. If you can explain a clause in plain English and propose a change calmly, clients see you as a serious partner, not just a supplier.",
+    "warmup": "Think of the last contract or agreement you signed with a client. Which part were you least sure about: payment, what was included, or what happens if things go wrong?",
+    "teach": [
+      {
+        "heading": "Four key terms in plain English",
+        "body": "Most client contracts turn on four ideas. Know them well enough to explain them in one sentence.\n\n- Scope of work: exactly what you will deliver, and by implication what you won't. Often written SOW.\n- Liability cap: the maximum amount one side must pay if something goes wrong. A common cap is the total fees paid in the last 12 months.\n- Termination clause: how and when either side can end the contract, for example with 30 days' written notice.\n- Payment terms: when invoices must be paid. Net 30 means the full amount is due 30 days after the invoice date. You will also see net 15 and net 60.\n\nSay these naturally: The scope of work covers design and testing, but not hosting. Our standard terms are net 30."
+      },
+      {
+        "heading": "Proposing amendments",
+        "body": "To amend a contract is to change its wording formally. Amend takes a direct object: amend clause 7, not amend to clause 7.\n\nUseful patterns:\n- We'd like to amend clause 7 to read: ...\n- Would you be open to changing the notice period to 30 days?\n- We'd propose capping liability at the fees paid in the previous 12 months.\n\nAlways give a short reason. It makes the request sound fair rather than difficult: We'd like to amend the payment terms to net 15, as we pay our contractors weekly.\n\nAmericans often call marked-up changes a redline: I'll send over our redlines by Friday."
+      },
+      {
+        "heading": "Raising a concern about a clause",
+        "body": "Talk about the effect of the clause, not about the other side's intentions. This keeps the tone professional.\n\n- We have a concern about clause 9.\n- As it stands, it means we'd be responsible for any loss, with no limit.\n- That leaves us exposed if a third party makes a claim.\n- Could we look at that one together?\n\nAs it stands means in its current form. It signals that the wording can change. Avoid saying This clause is unfair or You're trying to... Describe the risk and ask a question instead."
+      },
+      {
+        "heading": "Agreeing, but not yet signing",
+        "body": "Often you can say yes in a meeting, but someone else must approve the final document. Say so clearly, or the client may think the deal is closed.\n\n- This works for us, subject to approval from our legal team.\n- We agree in principle. I just need to run it by our finance director.\n\nSubject to approval means the agreement is real but conditional: it is final only when the named person says yes. Agree in principle means you accept the main idea, but the details still need work.\n\nA common B2 mistake is to say We agree and later change the terms. That damages trust. Use subject to approval to protect yourself."
+      }
+    ],
+    "examples": [
+      { "text": "The scope of work covers the redesign and two rounds of revisions, but not ongoing maintenance." },
+      { "text": "Our standard terms are net 30, so the invoice is due 30 days after we send it." },
+      { "text": "As it stands, the termination clause lets you end the contract with no notice. Could we add a 30-day notice period?", "note": "concern + question" },
+      { "text": "We'd like to amend the liability cap so it equals the fees paid in the last 12 months.", "note": "amend + direct object" },
+      { "text": "That works for us in principle, subject to approval from our CEO." }
+    ],
+    "language": [
+      { "phrase": "liability cap", "meaning": "the most money one side has to pay if something goes wrong", "example": "We'd like a liability cap equal to the total fees under this contract." },
+      { "phrase": "termination clause", "meaning": "the part of a contract that says how either side can end it", "example": "The termination clause requires 60 days' written notice." },
+      { "phrase": "net 30", "meaning": "payment terms: the full invoice is due 30 days after the invoice date", "example": "We invoice monthly on net 30 terms." },
+      { "phrase": "scope of work", "meaning": "the exact list of work and deliverables a contract covers", "example": "Hosting isn't in the scope of work, so we'd quote for it separately." },
+      { "phrase": "we'd like to amend", "meaning": "a polite way to ask to change the wording of a contract", "example": "We'd like to amend section 4 to include a late payment fee." },
+      { "phrase": "subject to approval", "meaning": "agreed, but only final when a named person or team says yes", "example": "The new rate is fine with me, subject to approval from our board." },
+      { "phrase": "agree in principle", "meaning": "accept the main idea while the details still need to be settled", "example": "We agree in principle to a two-year contract." }
+    ],
+    "mistakes": [
+      { "wrong": "We'd like to amend to clause 7.", "right": "We'd like to amend clause 7.", "why": "Amend takes a direct object; there is no to after it." },
+      { "wrong": "We agree, subject of approval from our legal team.", "right": "We agree, subject to approval from our legal team.", "why": "The fixed phrase is subject to approval." },
+      { "wrong": "We agree on principle with the new terms.", "right": "We agree in principle with the new terms.", "why": "The fixed phrase is in principle." }
+    ],
+    "practice": [
+      {
+        "id": "l172-p1",
+        "kind": "mc",
+        "prompt": "Our payment terms are ____: the full invoice is due 30 days after the invoice date.",
+        "options": ["net 30", "cash on delivery", "upfront", "pro rata"],
+        "answer": "net 30",
+        "accept": [],
+        "explanation": "Net 30 means full payment is due 30 days after the invoice date."
+      },
+      {
+        "id": "l172-p2",
+        "kind": "mc",
+        "prompt": "The ____ limits how much we would have to pay if something goes wrong.",
+        "options": ["liability cap", "scope of work", "termination clause", "payment schedule"],
+        "answer": "liability cap",
+        "accept": [],
+        "explanation": "A liability cap is the maximum amount one side must pay for losses."
+      },
+      {
+        "id": "l172-p3",
+        "kind": "mc",
+        "prompt": "Before we sign, could you send over the ____ so we know exactly what's included?",
+        "options": ["scope of work", "liability cap", "termination clause", "net 30"],
+        "answer": "scope of work",
+        "accept": [],
+        "explanation": "The scope of work lists exactly what the contract covers."
+      },
+      {
+        "id": "l172-p4",
+        "kind": "gap",
+        "prompt": "We're happy with the draft, ____ approval from our finance director. (two words)",
+        "answer": "subject to",
+        "accept": [],
+        "explanation": "Subject to approval means the agreement is final only after that person says yes."
+      },
+      {
+        "id": "l172-p5",
+        "kind": "gap",
+        "prompt": "We'd like to ____ clause 4 so that either party can end the contract with 30 days' notice. (formally change; one word)",
+        "answer": "amend",
+        "accept": ["revise", "modify", "change"],
+        "explanation": "Amend is the standard verb for formally changing a contract's wording."
+      },
+      {
+        "id": "l172-p6",
+        "kind": "gap",
+        "prompt": "Under the ____ clause, either side can end the agreement with 60 days' written notice.",
+        "answer": "termination",
+        "accept": [],
+        "explanation": "The termination clause sets out how the contract can be ended."
+      },
+      {
+        "id": "l172-p7",
+        "kind": "correct",
+        "prompt": "We agree with the terms, subject of approval from our board.",
+        "answer": "We agree with the terms, subject to approval from our board.",
+        "accept": [],
+        "explanation": "The fixed phrase is subject to approval."
+      },
+      {
+        "id": "l172-p8",
+        "kind": "correct",
+        "prompt": "We can agree on principle, but legal still needs to review the wording.",
+        "answer": "We can agree in principle, but legal still needs to review the wording.",
+        "accept": [],
+        "explanation": "The fixed phrase is agree in principle: accept the main idea, details later."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to role-play a short call with a client about a contract for one of your real projects. Explain the scope of work and payment terms, raise one concern about a clause with as it stands, propose one amendment with a reason, and finish by agreeing subject to approval.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l172-e1",
+        "kind": "mc",
+        "prompt": "____ is the part of the contract that says exactly what you will and won't deliver.",
+        "options": ["The scope of work", "The liability cap", "The termination clause", "Net 30"],
+        "answer": "The scope of work",
+        "accept": [],
+        "explanation": "The scope of work defines the deliverables, and so also what is not included."
+      },
+      {
+        "id": "l172-e2",
+        "kind": "gap",
+        "prompt": "This looks fine to us, ____ approval from our legal team. (two words)",
+        "answer": "subject to",
+        "accept": [],
+        "explanation": "Subject to approval: you agree, but the decision is final only after legal says yes."
+      },
+      {
+        "id": "l172-e3",
+        "kind": "correct",
+        "prompt": "Could we amend to the termination clause so that the notice period is 30 days?",
+        "answer": "Could we amend the termination clause so that the notice period is 30 days?",
+        "accept": [],
+        "explanation": "Amend takes a direct object: amend the clause, with no to."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: negotiating contract terms in English", "query": "business english negotiating contract terms with clients" },
+      { "type": "dictionary", "label": "Look up: liability", "word": "liability" },
+      { "type": "youglish", "label": "Hear it: subject to approval", "phrase": "subject to approval" }
+    ],
+    "homework": "Open one real contract, proposal or terms page you use with clients. Find the payment terms, the termination clause and any liability limit, and explain each one aloud in one plain English sentence."
+  },
+  {
+    "id": "lesson-173",
+    "number": 173,
+    "week": 35,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "Legal and business register",
+    "objective": "By the end of this lesson you can recognize formal legal language in contracts and know its plain meaning.",
+    "why": "International clients send contracts written in legal English. You don't need to write like a lawyer, but you must understand exactly what you are signing and be able to explain it in plain words.",
+    "warmup": "Have you ever signed something in English without fully understanding a word in it? Which word was it?",
+    "teach": [
+      {
+        "heading": "Formal connecting words",
+        "body": "Contracts use old, formal words to make references precise. Learn to translate them instantly.\n\n- hereby: by this document or by these words. The parties hereby agree... means With this document, both sides agree...\n- pursuant to: according to, under. Pursuant to section 5 means as section 5 says. It is always pursuant to, never pursuant with.\n- herein: in this document. thereof: of that thing.\n\nThese words almost never appear in normal emails. If you write Pursuant to our call, please find attached... it sounds stiff. Say As we discussed, here's the file. Recognize these words, but don't copy them into everyday writing."
+      },
+      {
+        "heading": "Obligations and protections",
+        "body": "Three words decide who must do what.\n\n- shall: in contracts, shall means must. The supplier shall deliver within 10 days is a firm obligation, not a future prediction.\n- binding: something you are legally required to follow. A signed contract is legally binding. A letter of intent is often non-binding.\n- indemnify: to promise to pay for losses that another person suffers. The supplier shall indemnify the client against any claims means if someone sues the client because of the supplier, the supplier pays.\n\nIndemnify is usually followed by a person and then against or for: indemnify the client against claims. Read indemnity clauses carefully: they can make you responsible for very large costs."
+      },
+      {
+        "heading": "Breach and force majeure",
+        "body": "A breach of contract happens when one side fails to do what the contract says: late delivery, missed payment, sharing confidential data.\n\n- be in breach of: The supplier is in breach of the agreement.\n- a material breach: a serious breach, which usually allows the other side to end the contract.\n\nThe preposition is of: breach of contract, in breach of the agreement. Not breach with.\n\nForce majeure (pronounced force muh-ZHUR) means events no one can control, like a natural disaster, a war or a pandemic. A force majeure clause usually says that a party is not in breach if such an event stops it from performing. It is from French and is used as a noun or before another noun: a force majeure event."
+      },
+      {
+        "heading": "Translating into plain English",
+        "body": "When a client asks what a clause means, translate it in three steps: who, must do what, and what happens if not.\n\nLegal: Pursuant to Section 8, the Supplier shall indemnify the Client against any third-party claims arising from defects.\nPlain: Under section 8, if someone sues you because of a defect in our product, we pay.\n\nUseful lead-ins: In plain English, this means... Basically, it says... The practical effect is...\n\nThis skill also helps in IELTS: the exam rewards you for explaining formal ideas in clear, natural words."
+      }
+    ],
+    "examples": [
+      { "text": "The parties hereby agree to the terms set out below.", "note": "hereby = with this document" },
+      { "text": "Pursuant to clause 4, invoices must be paid within 30 days.", "note": "pursuant to = according to" },
+      { "text": "The contractor shall indemnify the company against any claims caused by its employees." },
+      { "text": "Shipping the wrong parts twice would put them in breach of contract." },
+      { "text": "The hurricane was treated as a force majeure event, so neither side was penalized." },
+      { "text": "Just so you know, this offer letter isn't binding until we both sign the final agreement.", "note": "plain English to a client" }
+    ],
+    "language": [
+      { "phrase": "hereby", "meaning": "by this document or statement; formal legal word", "example": "The company hereby grants the client a license to use the software." },
+      { "phrase": "pursuant to", "meaning": "according to, under (a rule, law or contract)", "example": "Pursuant to section 6, either party may end the agreement with notice." },
+      { "phrase": "indemnify", "meaning": "promise to pay for another person's losses or legal costs", "example": "The vendor agrees to indemnify us against any claims related to its software." },
+      { "phrase": "breach of contract", "meaning": "failing to do what a contract requires", "example": "Not paying the final invoice would be a breach of contract." },
+      { "phrase": "legally binding", "meaning": "that the law requires you to follow", "example": "Once both sides sign, the agreement is legally binding." },
+      { "phrase": "force majeure", "meaning": "serious events no one can control that may excuse a party from its duties", "example": "The force majeure clause covers floods, fires and government shutdowns." },
+      { "phrase": "the supplier shall", "meaning": "in contracts, shall means must: a firm obligation", "example": "The supplier shall deliver all goods within ten business days." }
+    ],
+    "mistakes": [
+      { "wrong": "Pursuant with section 3, payment is due monthly.", "right": "Pursuant to section 3, payment is due monthly.", "why": "The fixed phrase is pursuant to." },
+      { "wrong": "They are in breach with the agreement.", "right": "They are in breach of the agreement.", "why": "Breach is followed by of." },
+      { "wrong": "Pursuant to our call, please find attached the file.", "right": "As we discussed, I've attached the file.", "why": "Legal words sound stiff in everyday emails; save them for contracts." }
+    ],
+    "practice": [
+      {
+        "id": "l173-p1",
+        "kind": "mc",
+        "prompt": "Payment will be made ____ section 5 of this agreement.",
+        "options": ["pursuant to", "hereby", "pursuant with", "indemnify"],
+        "answer": "pursuant to",
+        "accept": [],
+        "explanation": "Pursuant to means according to, and it always takes to."
+      },
+      {
+        "id": "l173-p2",
+        "kind": "mc",
+        "prompt": "Failing to deliver the goods by the agreed date would be a ____ of contract.",
+        "options": ["breach", "break", "branch", "brake"],
+        "answer": "breach",
+        "accept": [],
+        "explanation": "The fixed phrase is breach of contract: failing to do what the contract says."
+      },
+      {
+        "id": "l173-p3",
+        "kind": "mc",
+        "prompt": "A ____ event, such as an earthquake or a war, may excuse a party from performing on time.",
+        "options": ["force majeure", "breach", "binding", "pursuant"],
+        "answer": "force majeure",
+        "accept": [],
+        "explanation": "Force majeure covers serious events that no one can control."
+      },
+      {
+        "id": "l173-p4",
+        "kind": "gap",
+        "prompt": "The supplier agrees to ____ the client against any claims arising from defective parts. (promise to pay for losses)",
+        "answer": "indemnify",
+        "accept": [],
+        "explanation": "Indemnify someone against claims means promise to pay for their losses."
+      },
+      {
+        "id": "l173-p5",
+        "kind": "gap",
+        "prompt": "Once both sides sign, the agreement is legally ____. (from the verb bind)",
+        "answer": "binding",
+        "accept": [],
+        "explanation": "Legally binding means the law requires both sides to follow it."
+      },
+      {
+        "id": "l173-p6",
+        "kind": "gap",
+        "prompt": "The parties ____ agree to the terms set out below. (formal: by this document)",
+        "answer": "hereby",
+        "accept": [],
+        "explanation": "Hereby means by this document or by these words."
+      },
+      {
+        "id": "l173-p7",
+        "kind": "correct",
+        "prompt": "If either party is in breach with this agreement, the other may terminate it.",
+        "answer": "If either party is in breach of this agreement, the other may terminate it.",
+        "accept": [],
+        "explanation": "The pattern is in breach of, not in breach with."
+      },
+      {
+        "id": "l173-p8",
+        "kind": "correct",
+        "prompt": "Pursuant with clause 8, the contract renews automatically each year.",
+        "answer": "Pursuant to clause 8, the contract renews automatically each year.",
+        "accept": [],
+        "explanation": "Pursuant is always followed by to."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short legal-style clause about your own work (for example payment, delivery or responsibility for errors), using at least two of hereby, pursuant to, shall, indemnify, binding or force majeure. Then rewrite the same clause in plain English, as you would explain it to a client.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l173-e1",
+        "kind": "mc",
+        "prompt": "In plain English, 'pursuant to the agreement' means ____ the agreement.",
+        "options": ["according to", "despite", "before", "instead of"],
+        "answer": "according to",
+        "accept": [],
+        "explanation": "Pursuant to means according to or under."
+      },
+      {
+        "id": "l173-e2",
+        "kind": "gap",
+        "prompt": "The vendor agreed to ____ us against any claims caused by faulty parts. (promise to cover our losses)",
+        "answer": "indemnify",
+        "accept": [],
+        "explanation": "Indemnify someone against claims: promise to pay their losses."
+      },
+      {
+        "id": "l173-e3",
+        "kind": "correct",
+        "prompt": "The storm was a force majeure event, so neither party was in breach to the contract.",
+        "answer": "The storm was a force majeure event, so neither party was in breach of the contract.",
+        "accept": [],
+        "explanation": "The pattern is in breach of."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: legal English for contracts", "query": "legal english contract vocabulary hereby pursuant to indemnify" },
+      { "type": "dictionary", "label": "Look up: indemnify", "word": "indemnify" },
+      { "type": "youglish", "label": "Hear it: force majeure", "phrase": "force majeure" }
+    ],
+    "homework": "Find one clause with shall, pursuant to or indemnify in a real contract, terms of service or software license. Write a one-sentence plain English version starting with In plain English, this means."
+  },
+  {
+    "id": "lesson-174",
+    "number": 174,
+    "week": 35,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Paraphrasing for reading and writing",
+    "objective": "By the end of this lesson you can paraphrase sentences in several ways to spot answers in reading and avoid copying in writing.",
+    "why": "IELTS Reading questions almost never use the same words as the passage, so you must recognize paraphrases fast. In Writing, copying the question is penalized, and flexible paraphrasing is part of what separates band 7 from band 8 and 9.",
+    "warmup": "How many ways can you say 'more and more people work from home' without using 'more and more'?",
+    "teach": [
+      {
+        "heading": "Why paraphrasing decides your score",
+        "body": "In Reading, the question says the same idea as the passage in different words. If you look for the exact words, you miss the answer.\n\n- Passage: The majority of residents opposed the plan.\n- Question: Most local people were against the proposal.\n\nIn Writing, examiners don't count words copied from the task toward your word count, and repeating the question shows limited vocabulary. Your opening sentence should paraphrase the task in your own words.\n\nYou have three tools: synonyms, word form, and sentence structure. Strong writers use all three together."
+      },
+      {
+        "heading": "Tool 1: synonyms, and their limits",
+        "body": "Synonyms rarely match perfectly. Check three things:\n\n- Collocation: a sharp rise in prices, but not a sharp ascent in prices.\n- Grammar: increase is a noun and a verb, but growth is only a noun.\n- Strength: many is not most, and some is not the majority.\n\nSafe, high-value swaps:\n- most people becomes the vast majority of people\n- more and more people becomes a growing number of people\n- because of becomes largely due to\n- is important for becomes plays a key role in\n- many people think becomes is widely regarded as\n\nDon't pull rare words from a thesaurus. A wrong synonym costs more than a repeated simple word."
+      },
+      {
+        "heading": "Tools 2 and 3: word form and structure",
+        "body": "Change the part of speech, and the sentence shape changes with it.\n\n- Prices rose sharply. becomes There has been a sharp rise in prices. (verb to noun)\n- Experts consider the scheme successful. becomes The scheme is widely regarded as a success. (active to passive)\n- Pollution is mainly caused by traffic. becomes Poor air quality is largely due to traffic.\n\nNotice the prepositions that come with the nouns: a rise in, an increase in, a role in, due to. Many paraphrasing errors are really preposition errors.\n\nCombine tools for the strongest result: Most young people use social media daily. becomes Daily social media use is almost universal among young people."
+      },
+      {
+        "heading": "Check that the meaning stays the same",
+        "body": "A paraphrase must keep:\n\n- quantity: a growing number of is not the vast majority of\n- certainty: may cause is not causes\n- time: has risen is not will rise\n- cause and effect: who or what does what to whom\n\nThis is exactly how Reading traps work. If the passage says some experts believe and the statement says experts agree, the answer is probably No or False, not Yes.\n\nQuick test: read your paraphrase and ask, would the writer of the original agree that this says the same thing? If not, change it."
+      }
+    ],
+    "examples": [
+      { "text": "There has been a sharp rise in the number of people working remotely since 2020.", "note": "from: many more people work remotely" },
+      { "text": "A growing number of companies now offer a four-day week.", "note": "from: more and more companies" },
+      { "text": "Public libraries are widely regarded as essential community spaces." },
+      { "text": "The fall in road deaths is largely due to stricter speed limits." },
+      { "text": "Parents play a key role in shaping their children's reading habits." },
+      { "text": "The vast majority of respondents said they would pay more for sustainable products.", "note": "from: most people surveyed" }
+    ],
+    "language": [
+      { "phrase": "there has been a sharp rise in", "meaning": "something has increased quickly (noun form of rose sharply)", "example": "There has been a sharp rise in housing costs over the last decade." },
+      { "phrase": "a growing number of", "meaning": "more and more; the number is increasing", "example": "A growing number of students are choosing online degrees." },
+      { "phrase": "is widely regarded as", "meaning": "many people consider it to be", "example": "The city is widely regarded as the country's tech capital." },
+      { "phrase": "is largely due to", "meaning": "is mainly caused by", "example": "The drop in sales is largely due to higher interest rates." },
+      { "phrase": "plays a key role in", "meaning": "is very important in, has a big effect on", "example": "Diet plays a key role in long-term health." },
+      { "phrase": "the vast majority of", "meaning": "almost all, most", "example": "The vast majority of our clients pay on time." }
+    ],
+    "mistakes": [
+      { "wrong": "There has been a sharp rise of unemployment.", "right": "There has been a sharp rise in unemployment.", "why": "A rise, increase or fall in something: the preposition is in." },
+      { "wrong": "A growing numbers of people shop online.", "right": "A growing number of people shop online.", "why": "The phrase uses singular number, followed by of + plural noun." },
+      { "wrong": "Passage: Some people prefer cash. Paraphrase: The vast majority of people prefer cash.", "right": "Paraphrase: A number of people still prefer cash.", "why": "Some is not most. A paraphrase must keep the same quantity." }
+    ],
+    "practice": [
+      {
+        "id": "l174-p1",
+        "kind": "mc",
+        "prompt": "Original: Most people now shop online. Paraphrase: ____ people now shop online.",
+        "options": ["The vast majority of", "A growing number of", "Some", "Hardly any"],
+        "answer": "The vast majority of",
+        "accept": [],
+        "explanation": "Most = the vast majority of. A growing number of only says the number is increasing."
+      },
+      {
+        "id": "l174-p2",
+        "kind": "mc",
+        "prompt": "Original: More and more young people are choosing to rent. Paraphrase: ____ young people are choosing to rent.",
+        "options": ["A growing number of", "The vast majority of", "Few", "All"],
+        "answer": "A growing number of",
+        "accept": [],
+        "explanation": "More and more = a growing number of. It shows increase, not quantity."
+      },
+      {
+        "id": "l174-p3",
+        "kind": "mc",
+        "prompt": "There has been a sharp rise ____ the cost of housing.",
+        "options": ["in", "on", "at", "to"],
+        "answer": "in",
+        "accept": [],
+        "explanation": "A rise in something: the noun rise takes in."
+      },
+      {
+        "id": "l174-p4",
+        "kind": "gap",
+        "prompt": "Original: Experts generally consider the scheme a success. Paraphrase: The scheme is widely ____ as a success.",
+        "answer": "regarded",
+        "accept": ["seen", "viewed"],
+        "explanation": "Is widely regarded as = many people consider it to be."
+      },
+      {
+        "id": "l174-p5",
+        "kind": "gap",
+        "prompt": "Original: Crime fell mostly because of better street lighting. Paraphrase: The fall in crime is largely ____ better street lighting. (two words)",
+        "answer": "due to",
+        "accept": ["owing to", "attributable to"],
+        "explanation": "Is largely due to = is mainly caused by."
+      },
+      {
+        "id": "l174-p6",
+        "kind": "gap",
+        "prompt": "Original: Teachers are very important in a child's development. Paraphrase: Teachers play a key ____ in a child's development.",
+        "answer": "role",
+        "accept": ["part"],
+        "explanation": "Play a key role in = be very important in."
+      },
+      {
+        "id": "l174-p7",
+        "kind": "correct",
+        "prompt": "There has been a sharp rise of the number of people working from home.",
+        "answer": "There has been a sharp rise in the number of people working from home.",
+        "accept": [],
+        "explanation": "A rise in something: use in after rise."
+      },
+      {
+        "id": "l174-p8",
+        "kind": "correct",
+        "prompt": "Online learning is wide regarded as an effective alternative to the classroom.",
+        "answer": "Online learning is widely regarded as an effective alternative to the classroom.",
+        "accept": [],
+        "explanation": "Regarded is a verb form, so it needs the adverb widely, not the adjective wide."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to paraphrase this IELTS task in your own words, as the first sentences of an essay: 'More and more people are working from home. Some people think this is mainly because of new technology. To what extent do you agree?' Then add two sentences giving your view, using at least three of today's phrases.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l174-e1",
+        "kind": "mc",
+        "prompt": "Original: Prices increased quickly last year. Paraphrase: Last year there was a ____ rise in prices.",
+        "options": ["sharp", "slight", "gradual", "steady"],
+        "answer": "sharp",
+        "accept": [],
+        "explanation": "Increased quickly = a sharp rise. Slight, gradual and steady change the meaning."
+      },
+      {
+        "id": "l174-e2",
+        "kind": "gap",
+        "prompt": "Original: Traffic is the main cause of poor air quality in cities. Paraphrase: Poor air quality in cities is largely ____ traffic. (two words)",
+        "answer": "due to",
+        "accept": ["owing to", "attributable to"],
+        "explanation": "Is largely due to = is mainly caused by."
+      },
+      {
+        "id": "l174-e3",
+        "kind": "correct",
+        "prompt": "A growing numbers of people are choosing to work remotely.",
+        "answer": "A growing number of people are choosing to work remotely.",
+        "accept": [],
+        "explanation": "The fixed phrase is a growing number of, with singular number."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: paraphrasing for IELTS reading and writing", "query": "IELTS paraphrasing techniques reading and writing band 8" },
+      { "type": "source", "label": "Read: official IELTS sample questions", "id": "src-27" },
+      { "type": "youglish", "label": "Hear it: the vast majority of", "phrase": "the vast majority of" }
+    ],
+    "homework": "Take one headline from a news site today and paraphrase it two ways: once by changing the word form (verb to noun), once by changing the sentence structure. Check that neither version changes the meaning."
+  },
+  {
+    "id": "lesson-175",
+    "number": 175,
+    "week": 35,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Commonly mispronounced words",
+    "objective": "By the end of this lesson you can pronounce words that advanced learners often get wrong, including silent letters and dropped syllables.",
+    "why": "A few well-known words said the 'spelling way' can make fluent speech sound less natural. Fixing them is quick, and listeners notice right away, in client calls and in the IELTS pronunciation score.",
+    "warmup": "Say these words aloud right now, without thinking: comfortable, Wednesday, epitome. How many syllables did you say in each?",
+    "teach": [
+      {
+        "heading": "Dropped syllables: say less than you see",
+        "body": "In American English, weak unstressed vowels often disappear completely. The spelling keeps them, but speakers don't.\n\n- comfortable: KUMF-ter-bul (3 syllables, not com-FOR-ta-ble)\n- Wednesday: WENZ-day (2 syllables; the first d and the middle e are silent)\n- vegetable: VEJ-tuh-bul (3)\n- different: DIF-rent (2)\n- interesting: IN-trest-ing (3)\n- every: EV-ree (2)\n\nIf you say every letter, you are not wrong, but you sound like you are reading. The stress stays on the first syllable in all of these."
+      },
+      {
+        "heading": "Unexpected stress: epitome",
+        "body": "Some words look like they end in a familiar word, so learners say them that way.\n\n- epitome: ih-PIT-uh-mee. Four syllables, stress on the second, and the ending sounds like me. It does not rhyme with home.\n- hyperbole: hy-PER-buh-lee, the same pattern.\n- determine: dih-TER-min. The ending sounds like in, not like mine.\n\nEpitome means the perfect example of something: She's the epitome of professionalism. It's a great C2 word, but only if you say it correctly. If you are unsure of a word you read but never heard, check it before you use it in a meeting."
+      },
+      {
+        "heading": "Clusters and traps: specifically, library, February",
+        "body": "- specifically: spuh-SIF-ik-lee. Start with a clear sp. A common error is pacifically, which is a different word. The ending -ically is said ik-lee: the a and l of al are not pronounced separately.\n- library: LY-brer-ee. Say both r sounds. LY-ber-ee, with the first r missing, sounds childish to many Americans.\n- February: FEB-yoo-air-ee is what most Americans say; FEB-roo-air-ee is also correct. Both are fine. The real trap is spelling: there is an r after the b.\n\nMany other words hide traps, for example clothes, which is said like close, with one syllable."
+      },
+      {
+        "heading": "How to fix a word for good",
+        "body": "- Look it up in a dictionary with audio and listen three times.\n- Mark the stressed syllable in capitals in your notes: ih-PIT-uh-mee.\n- Hear it in real speech: search it on YouGlish and repeat five clips.\n- Put it in a sentence you actually say at work: Specifically, I need the figures by Wednesday.\n- Record yourself and compare.\n\nOld habits come back under stress, so practice the words in full sentences, not alone."
+      }
+    ],
+    "examples": [
+      { "text": "Are you comfortable with the new timeline?", "note": "KUMF-ter-bul" },
+      { "text": "Let's meet on Wednesday at ten.", "note": "WENZ-day" },
+      { "text": "Their support team is the epitome of good service.", "note": "ih-PIT-uh-mee" },
+      { "text": "Specifically, I need the updated estimate by Friday.", "note": "spuh-SIF-ik-lee" },
+      { "text": "I'll pick up the book from the library on my way home.", "note": "LY-brer-ee" },
+      { "text": "The contract renews every February.", "note": "FEB-yoo-air-ee" }
+    ],
+    "language": [
+      { "phrase": "comfortable", "meaning": "relaxed and at ease; said KUMF-ter-bul, three syllables", "example": "I'm comfortable presenting the figures myself." },
+      { "phrase": "Wednesday", "meaning": "the day after Tuesday; said WENZ-day, two syllables", "example": "Can we push the review to Wednesday?" },
+      { "phrase": "epitome", "meaning": "the perfect example of something; said ih-PIT-uh-mee", "example": "That launch was the epitome of good planning." },
+      { "phrase": "specifically", "meaning": "exactly, in particular; said spuh-SIF-ik-lee", "example": "Which part of the report, specifically, needs changes?" },
+      { "phrase": "library", "meaning": "a place with books to read or borrow; said LY-brer-ee, with both r sounds", "example": "I study at the public library on Saturdays." },
+      { "phrase": "February", "meaning": "the second month; most Americans say FEB-yoo-air-ee", "example": "We're aiming to launch in early February." },
+      { "phrase": "clothes", "meaning": "things you wear; said like close, one syllable", "example": "I need to pack some clothes for the trip." }
+    ],
+    "mistakes": [
+      { "wrong": "com-FOR-ta-ble (four syllables, stress on FOR)", "right": "KUMF-ter-bul (three syllables, stress on the first)", "why": "Americans drop the weak middle vowel and keep the stress at the start." },
+      { "wrong": "EP-ih-tome (rhymes with home)", "right": "ih-PIT-uh-mee", "why": "Epitome has four syllables, stress on the second, and ends with a me sound." },
+      { "wrong": "Wed-nes-day (three syllables)", "right": "WENZ-day (two syllables)", "why": "The first d and the second e in Wednesday are silent." }
+    ],
+    "practice": [
+      {
+        "id": "l175-p1",
+        "kind": "mc",
+        "prompt": "In natural American speech, 'comfortable' is usually said ____.",
+        "options": ["KUMF-ter-bul", "com-FOR-ta-bul", "com-for-TA-bul"],
+        "answer": "KUMF-ter-bul",
+        "accept": [],
+        "explanation": "Three syllables, stress on the first, weak middle vowel dropped."
+      },
+      {
+        "id": "l175-p2",
+        "kind": "mc",
+        "prompt": "In 'Wednesday', the silent letter you must not pronounce is ____.",
+        "options": ["the first d", "the w", "the y", "the s"],
+        "answer": "the first d",
+        "accept": [],
+        "explanation": "Wednesday is said WENZ-day: the first d is silent."
+      },
+      {
+        "id": "l175-p3",
+        "kind": "mc",
+        "prompt": "'Epitome' is pronounced ____.",
+        "options": ["ih-PIT-uh-mee", "EP-ih-tome", "ep-ih-TOME"],
+        "answer": "ih-PIT-uh-mee",
+        "accept": [],
+        "explanation": "Four syllables, stress on the second, ending like me."
+      },
+      {
+        "id": "l175-p4",
+        "kind": "gap",
+        "prompt": "Wednesday is said WENZ-day, so in speech it has ____ syllables. (write the number as a word)",
+        "answer": "two",
+        "accept": ["2"],
+        "explanation": "WENZ-day: two syllables."
+      },
+      {
+        "id": "l175-p5",
+        "kind": "gap",
+        "prompt": "'Epitome' has ____ syllables in speech. (write the number as a word)",
+        "answer": "four",
+        "accept": ["4"],
+        "explanation": "ih-PIT-uh-mee: four syllables."
+      },
+      {
+        "id": "l175-p6",
+        "kind": "mc",
+        "prompt": "In 'specifically', the ending -ically is said ____.",
+        "options": ["ik-lee", "ik-al-ee", "i-KAL-ee"],
+        "answer": "ik-lee",
+        "accept": [],
+        "explanation": "spuh-SIF-ik-lee: the al is not pronounced as a separate syllable."
+      },
+      {
+        "id": "l175-p7",
+        "kind": "gap",
+        "prompt": "In 'library', don't drop the first ____ sound: say LY-brer-ee. (one letter)",
+        "answer": "r",
+        "accept": [],
+        "explanation": "Library has two r sounds; dropping the first one sounds childish to many Americans."
+      },
+      {
+        "id": "l175-p8",
+        "kind": "correct",
+        "prompt": "The contract renews every Febuary.",
+        "answer": "The contract renews every February.",
+        "accept": [],
+        "explanation": "February is spelled with r after the b, even though many Americans say FEB-yoo-air-ee."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record yourself describing your plans for next week: a meeting on Wednesday, something you are comfortable or not comfortable with, and specifically what you need from a client. Use at least four of today's words, then listen back and check each one.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l175-e1",
+        "kind": "mc",
+        "prompt": "Which word is usually said with only two syllables? ____",
+        "options": ["Wednesday", "library", "February", "epitome"],
+        "answer": "Wednesday",
+        "accept": [],
+        "explanation": "Wednesday is WENZ-day, two syllables."
+      },
+      {
+        "id": "l175-e2",
+        "kind": "gap",
+        "prompt": "'Comfortable' is usually said KUMF-ter-bul, with ____ syllables. (write the number as a word)",
+        "answer": "three",
+        "accept": ["3"],
+        "explanation": "KUMF-ter-bul: three syllables, not four."
+      },
+      {
+        "id": "l175-e3",
+        "kind": "correct",
+        "prompt": "Let's meet on Wensday to go through the contract.",
+        "answer": "Let's meet on Wednesday to go through the contract.",
+        "accept": [],
+        "explanation": "The spelling keeps the silent d: Wednesday, even though it is said WENZ-day."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: commonly mispronounced English words", "query": "commonly mispronounced english words american pronunciation comfortable wednesday epitome" },
+      { "type": "youglish", "label": "Hear it: specifically", "phrase": "specifically" },
+      { "type": "dictionary", "label": "Look up: epitome", "word": "epitome" }
+    ],
+    "homework": "Use comfortable, Wednesday or specifically at least once in a real call or conversation today. Before the call, say your sentence aloud three times with the correct syllables."
+  },
+  {
+    "id": "lesson-176",
+    "number": 176,
+    "week": 36,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Fronting and information flow",
+    "objective": "By the end of this lesson you can order information so known ideas come first and new or important ideas come last.",
+    "why": "C2 writing feels easy to follow because each sentence starts from something the reader already knows. Controlled fronting and inversion also give your reports and presentations real emphasis, which IELTS rewards as grammatical range.",
+    "warmup": "When you tell a client bad news, do you start with the bad news or with the context? Why?",
+    "teach": [
+      {
+        "heading": "Old information first, new information last",
+        "body": "English sentences flow best when they start with what the reader already knows (given information) and end with what is new or important. The end of the sentence is where the listener's attention falls.\n\n- We finally received the audit report. The report shows three serious problems.\n- Less clear: We finally received the audit report. Three serious problems are shown by the report.\n\nIn the first version, sentence two starts with the report (already known) and ends with three serious problems (new).\n\nThis is also why we sometimes choose the passive: We hired a new designer. She was recommended by our biggest client. She is the known topic, so she comes first. Keep the same topic at the start of consecutive sentences when you can."
+      },
+      {
+        "heading": "Fronting for emphasis and contrast",
+        "body": "You can move an object or a complement to the front to contrast it with something else. Word order stays normal after it.\n\n- This we can fix. That we can't.\n- Most of the changes I agree with. The pricing I don't.\n\nThis is common in confident American speech, especially to sort problems into groups. Use it when there is a clear contrast. Without a contrast, it sounds odd.\n\nAt B2, learners usually put every sentence in subject-verb-object order. Fronting shows control: you decide what the listener hears first."
+      },
+      {
+        "heading": "Inverted fronting: adjective or place + verb + subject",
+        "body": "With be and verbs of place, you can put a phrase first and the subject after the verb. This moves a long or new subject to the end.\n\n- Joining us today is Maria Chen, our new CFO.\n- In the folder are the signed contracts.\n- Far more serious was the loss of client data.\n- Equally important is the timeline.\n- Most important of all is the safety of our staff.\n\nThe verb agrees with the subject that comes after it: In the folder are the contracts (plural), Equally important is the feedback (singular).\n\nThese patterns are perfect for presentations, reports and IELTS essays because they link back to what came before (far more serious, equally important) before giving the new point."
+      },
+      {
+        "heading": "so and such inversion",
+        "body": "For strong, formal emphasis, put so + adjective or such first, then invert be and the subject, then add a that clause.\n\n- The impact was so severe that we closed the office. becomes So severe was the impact that we closed the office.\n- The demand was so great that we sold out. becomes Such was the demand that we sold out.\n\nPattern: So + adjective + be + subject + that... Such + be + subject + that...\n\nUse it once in a report, speech or essay, not in every paragraph. In conversation, the normal order is more natural: The demand was so high that we sold out in two days."
+      }
+    ],
+    "examples": [
+      { "text": "Joining us on the call today is Daniel, who leads our data team.", "note": "subject after the verb" },
+      { "text": "The design changes we can handle this week. The new features will take longer.", "note": "fronting for contrast" },
+      { "text": "Far more serious was the fact that nobody told the client.", "note": "links back, then the new point" },
+      { "text": "Equally important is how we communicate the delay." },
+      { "text": "Such was the demand that we had to add a second shift.", "note": "formal emphasis" },
+      { "text": "So severe was the impact that the project was put on hold." }
+    ],
+    "language": [
+      { "phrase": "most important of all is", "meaning": "introduces the single most important point, usually last in a list", "example": "Most important of all is that the client trusts us." },
+      { "phrase": "this we can fix", "meaning": "fronted object; contrasts a solvable problem with another", "example": "The typos this we can fix today; the data issue will take longer." },
+      { "phrase": "far more serious was", "meaning": "introduces a bigger problem after a smaller one", "example": "The delay was annoying. Far more serious was the missing data." },
+      { "phrase": "joining us today is", "meaning": "a formal way to introduce a guest or speaker", "example": "Joining us today is Sarah Kim from our Chicago office." },
+      { "phrase": "equally important is", "meaning": "introduces another point with the same weight as the last one", "example": "Equally important is the training for new staff." },
+      { "phrase": "in the folder are", "meaning": "place phrase first, then the verb, then the new subject", "example": "In the folder are the signed contracts and the invoices." },
+      { "phrase": "such was the demand that", "meaning": "the demand was so great that; formal emphasis", "example": "Such was the demand that we ran out of stock in a week." },
+      { "phrase": "so severe was the impact that", "meaning": "the impact was so severe that; formal emphasis", "example": "So severe was the impact that two suppliers closed." }
+    ],
+    "mistakes": [
+      { "wrong": "Equally important are the client's feedback.", "right": "Equally important is the client's feedback.", "why": "The verb agrees with the subject after it; feedback is singular." },
+      { "wrong": "So severe the impact was that we closed the office.", "right": "So severe was the impact that we closed the office.", "why": "After so + adjective at the front, the verb comes before the subject." },
+      { "wrong": "Such the demand was that we sold out.", "right": "Such was the demand that we sold out.", "why": "Such at the front is followed directly by be, then the subject." }
+    ],
+    "practice": [
+      {
+        "id": "l176-p1",
+        "kind": "mc",
+        "prompt": "Joining us on today's call ____ our new account manager, Lisa.",
+        "options": ["is", "are", "does", "has"],
+        "answer": "is",
+        "accept": [],
+        "explanation": "The subject (our new account manager) comes after the verb and is singular: is."
+      },
+      {
+        "id": "l176-p2",
+        "kind": "mc",
+        "prompt": "In the shared folder ____ the signed contracts and the invoices.",
+        "options": ["are", "is", "has", "does"],
+        "answer": "are",
+        "accept": [],
+        "explanation": "The subject after the verb is plural (the contracts and the invoices): are."
+      },
+      {
+        "id": "l176-p3",
+        "kind": "mc",
+        "prompt": "So severe ____ that we had to close the office for a week.",
+        "options": ["was the damage", "the damage was", "did the damage", "the damage"],
+        "answer": "was the damage",
+        "accept": [],
+        "explanation": "So + adjective at the front: be comes before the subject."
+      },
+      {
+        "id": "l176-p4",
+        "kind": "mc",
+        "prompt": "We finally received the audit report. ____",
+        "options": ["The report shows three serious problems.", "Three serious problems are shown by the report.", "Shown by the report are serious problems, three."],
+        "answer": "The report shows three serious problems.",
+        "accept": [],
+        "explanation": "Start with known information (the report) and end with the new point (three serious problems)."
+      },
+      {
+        "id": "l176-p5",
+        "kind": "gap",
+        "prompt": "____ was the demand that we sold out in two days. (one word)",
+        "answer": "Such",
+        "accept": [],
+        "explanation": "Such + be + subject + that: Such was the demand that..."
+      },
+      {
+        "id": "l176-p6",
+        "kind": "gap",
+        "prompt": "The delay was annoying. Far more serious ____ the loss of client data. (be, past)",
+        "answer": "was",
+        "accept": [],
+        "explanation": "Far more serious + be + subject; the loss is singular, so was."
+      },
+      {
+        "id": "l176-p7",
+        "kind": "correct",
+        "prompt": "Equally important are the client's feedback.",
+        "answer": "Equally important is the client's feedback.",
+        "accept": [],
+        "explanation": "The verb agrees with the subject after it; feedback is uncountable and singular."
+      },
+      {
+        "id": "l176-p8",
+        "kind": "correct",
+        "prompt": "So severe the impact was that the project was canceled.",
+        "answer": "So severe was the impact that the project was canceled.",
+        "accept": [],
+        "explanation": "After so + adjective at the front, invert: was the impact."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short update for a client or your team about a recent problem at work. Start each sentence with known information, and use at least three of: this we can fix, far more serious was, equally important is, most important of all is, such was the demand that, so severe was the impact that.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l176-e1",
+        "kind": "mc",
+        "prompt": "Most important of all ____ the safety of our staff.",
+        "options": ["is", "are", "has", "be"],
+        "answer": "is",
+        "accept": [],
+        "explanation": "The subject after the verb (the safety) is singular: is."
+      },
+      {
+        "id": "l176-e2",
+        "kind": "gap",
+        "prompt": "____ severe was the impact that the factory closed for a month. (one word)",
+        "answer": "So",
+        "accept": [],
+        "explanation": "So + adjective + be + subject + that."
+      },
+      {
+        "id": "l176-e3",
+        "kind": "correct",
+        "prompt": "Such the demand was that we hired ten new people.",
+        "answer": "Such was the demand that we hired ten new people.",
+        "accept": [],
+        "explanation": "Such at the front is followed by be, then the subject."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: fronting and inversion for emphasis", "query": "fronting and inversion for emphasis advanced english grammar" },
+      { "type": "youglish", "label": "Hear it: joining us today", "phrase": "joining us today" }
+    ],
+    "homework": "Take a short paragraph from an email or report you wrote this week. Rewrite it so each sentence starts with something already mentioned, and add one fronted sentence such as Far more serious was... or Equally important is..."
+  },
+  {
+    "id": "lesson-177",
+    "number": 177,
+    "week": 36,
+    "stage": 4,
+    "focus": "function",
+    "title": "Handling difficult clients",
+    "objective": "By the end of this lesson you can stay professional with angry, silent or dominating clients and move the conversation forward.",
+    "why": "Every professional who works with clients meets angry, quiet and pushy people. Having calm, ready-made language lets you protect the relationship instead of reacting, and it is a skill clients remember.",
+    "warmup": "Think of the most difficult client conversation you have had. What did the client do, and what do you wish you had said?",
+    "teach": [
+      {
+        "heading": "Angry clients: acknowledge first, then slow down",
+        "body": "An angry person cannot hear facts until they feel heard. So the order is: acknowledge the feeling, show you want to help, then move to facts and next steps.\n\n- I can hear that you're upset, and I understand why.\n- I want to get this right for you.\n- Let me tell you exactly what happened and what we'll do next.\n\nSpeak a little slower and lower than usual. Never say Calm down or That's not our fault: both make anger worse. Don't over-apologize either. One clear apology for what actually went wrong is enough."
+      },
+      {
+        "heading": "Silent clients: ask open questions and wait",
+        "body": "Silence can mean confusion, disagreement or simply a quiet personality. Don't assume it means yes.\n\n- I'd like to hear your thoughts too.\n- What would make this work for you?\n- How does that sound from your side?\n\nUse open questions (what, how) instead of yes/no questions. Do you agree? usually gets a polite yes that means nothing. Use the person's name, ask, and then really wait. Count to five in your head before you fill the silence."
+      },
+      {
+        "heading": "Dominating clients: polite control",
+        "body": "Some clients interrupt, repeat their point or talk over others. You can take back control without being rude.\n\n- Let me finish my point, and then I'd love to hear yours.\n- I want to make sure we hear from everyone. Sam, what's your view?\n- That's an important point. Let's park that for now and come back to it at the end.\n\nFirst show you heard them, briefly: You're concerned about the cost. Then redirect. Keep your tone warm and your words short. A long explanation sounds defensive."
+      },
+      {
+        "heading": "Find agreement and move on",
+        "body": "Difficult conversations end well when you turn feelings into a decision.\n\n- Let's focus on what we can control. (We can't change the delay, but we can change the plan.)\n- Can we agree on a new delivery date of March 15?\n- So, to recap: we'll send the fix by Friday, and you'll test it on Monday.\n\nCan we agree on + noun is a gentle way to close a point. Use it even for small things: Can we agree on next steps? Small agreements build momentum and calm the conversation."
+      }
+    ],
+    "examples": [
+      { "text": "I can hear that you're upset, and honestly, I'd feel the same way.", "note": "acknowledge first" },
+      { "text": "I want to get this right for you, so let me check one detail with the team." },
+      { "text": "Priya, I'd like to hear your thoughts too. How does this look from your side?", "note": "name + open question" },
+      { "text": "Let me finish my point, and then I'd love to hear yours.", "note": "polite control" },
+      { "text": "We can't undo the delay, so let's focus on what we can control." },
+      { "text": "Can we agree on a weekly check-in until the project is back on track?" }
+    ],
+    "language": [
+      { "phrase": "I can hear that you're upset", "meaning": "I notice and accept your feelings; used to calm an angry person", "example": "I can hear that you're upset, and I want to fix this today." },
+      { "phrase": "let's focus on what we can control", "meaning": "let's stop discussing what can't change and plan the next step", "example": "The shipping delay is out of our hands, so let's focus on what we can control." },
+      { "phrase": "I'd like to hear your thoughts too", "meaning": "a polite invitation for a quiet person to speak", "example": "Ken, you've been quiet. I'd like to hear your thoughts too." },
+      { "phrase": "let me finish my point", "meaning": "a polite way to stop someone interrupting you", "example": "Sorry, let me finish my point, and then I'm all ears." },
+      { "phrase": "I want to get this right for you", "meaning": "I care about the result and want to solve your problem properly", "example": "I want to get this right for you, so I'll call you back with a full answer." },
+      { "phrase": "can we agree on", "meaning": "a gentle way to turn a discussion into a decision", "example": "Can we agree on a revised deadline before we hang up?" },
+      { "phrase": "let's park that for now", "meaning": "let's leave this topic and return to it later", "example": "Good question on pricing. Let's park that for now and come back to it." }
+    ],
+    "mistakes": [
+      { "wrong": "Please calm down, it's not our fault.", "right": "I can hear that you're upset, and I want to get this right for you.", "why": "Telling someone to calm down or defending yourself first makes anger worse." },
+      { "wrong": "Can we agree for a new deadline?", "right": "Can we agree on a new deadline?", "why": "Agree on + a decision or plan; agree with + a person or opinion." },
+      { "wrong": "Do you agree? Yes? Great, moving on.", "right": "How does that sound from your side?", "why": "Yes/no questions let quiet clients hide their real view; ask open questions." }
+    ],
+    "practice": [
+      {
+        "id": "l177-p1",
+        "kind": "mc",
+        "prompt": "A client shouts that the delay is unacceptable. Your best first response: '____'",
+        "options": ["I can hear that you're upset, and I understand why.", "Please calm down.", "That's not our fault.", "You need to relax."],
+        "answer": "I can hear that you're upset, and I understand why.",
+        "accept": [],
+        "explanation": "Acknowledge the feeling first; the other options make anger worse."
+      },
+      {
+        "id": "l177-p2",
+        "kind": "mc",
+        "prompt": "A client has been silent for the whole meeting. You say: '____'",
+        "options": ["Maria, I'd like to hear your thoughts too.", "Do you agree, yes or no?", "Why aren't you talking?"],
+        "answer": "Maria, I'd like to hear your thoughts too.",
+        "accept": [],
+        "explanation": "Name + a warm invitation opens the door without pressure."
+      },
+      {
+        "id": "l177-p3",
+        "kind": "mc",
+        "prompt": "A client keeps interrupting you. You say politely: '____'",
+        "options": ["Let me finish my point, and then I'd love to hear yours.", "Stop interrupting me.", "You're not listening to me."],
+        "answer": "Let me finish my point, and then I'd love to hear yours.",
+        "accept": [],
+        "explanation": "It takes back control and promises them a turn."
+      },
+      {
+        "id": "l177-p4",
+        "kind": "gap",
+        "prompt": "We can't change the shipping delay, so let's focus on what we ____ control.",
+        "answer": "can",
+        "accept": [],
+        "explanation": "Let's focus on what we can control: move from the problem to the plan."
+      },
+      {
+        "id": "l177-p5",
+        "kind": "gap",
+        "prompt": "Before we hang up, can we agree ____ the new delivery date?",
+        "answer": "on",
+        "accept": [],
+        "explanation": "Agree on + a plan or decision."
+      },
+      {
+        "id": "l177-p6",
+        "kind": "gap",
+        "prompt": "I want to get this ____ for you, so let me check the details with the team.",
+        "answer": "right",
+        "accept": [],
+        "explanation": "Get something right = do it correctly; it shows you care about the result."
+      },
+      {
+        "id": "l177-p7",
+        "kind": "correct",
+        "prompt": "I can hear that you upset, and I understand why.",
+        "answer": "I can hear that you're upset, and I understand why.",
+        "accept": ["I can hear that you are upset, and I understand why."],
+        "explanation": "Upset is an adjective here, so it needs be: you're upset."
+      },
+      {
+        "id": "l177-p8",
+        "kind": "correct",
+        "prompt": "Let's focus on what we can to control.",
+        "answer": "Let's focus on what we can control.",
+        "accept": [],
+        "explanation": "After a modal verb (can), use the base verb without to."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to role-play a short call with a real or imagined angry client whose project is late. Acknowledge their feelings, invite a quiet colleague on the call to speak, stop one interruption politely, and finish by agreeing on a next step.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l177-e1",
+        "kind": "mc",
+        "prompt": "Which phrase invites a quiet client to speak? '____'",
+        "options": ["I'd like to hear your thoughts too.", "Let me finish my point.", "Let's park that for now.", "Let's focus on what we can control."],
+        "answer": "I'd like to hear your thoughts too.",
+        "accept": [],
+        "explanation": "It is a warm, open invitation to share a view."
+      },
+      {
+        "id": "l177-e2",
+        "kind": "gap",
+        "prompt": "Sorry, let me ____ my point, and then I'd love to hear yours.",
+        "answer": "finish",
+        "accept": [],
+        "explanation": "Let me finish my point is polite control when someone interrupts."
+      },
+      {
+        "id": "l177-e3",
+        "kind": "correct",
+        "prompt": "Can we agree for a new deadline of March 15?",
+        "answer": "Can we agree on a new deadline of March 15?",
+        "accept": [],
+        "explanation": "Agree on + a plan or decision."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: de-escalating an angry client", "query": "how to handle difficult clients de-escalation phrases business english" },
+      { "type": "youglish", "label": "Hear it: let me finish", "phrase": "let me finish" },
+      { "type": "source", "label": "Listen: HBR IdeaCast on difficult conversations", "id": "src-07" }
+    ],
+    "homework": "Write today's six key phrases on a sticky note or in your phone and keep them near you during calls this week. After your next difficult conversation, note which one you used and how the client reacted."
+  },
+  {
+    "id": "lesson-178",
+    "number": 178,
+    "week": 36,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "Idioms for friction and conflict",
+    "objective": "By the end of this lesson you can describe tension, conflict and making peace at work with natural idioms.",
+    "why": "Americans talk about workplace tension through idioms, not technical words. Understanding and using them lets you follow office talk, describe conflicts diplomatically, and sound natural in IELTS Speaking.",
+    "warmup": "Think of a colleague or client you had problems with at first. How did the relationship start, and did it get better?",
+    "teach": [
+      {
+        "heading": "Starting badly",
+        "body": "- get off on the wrong foot (with someone): start a relationship badly, often because of a small misunderstanding. We got off on the wrong foot, but now we work well together.\n- rub someone the wrong way: annoy someone, often without a clear reason. Something about his tone rubs me the wrong way.\n\nRub someone the wrong way is the American form. Notice that the person goes in the middle: it rubs her the wrong way.\n\nBoth idioms are soft. They describe friction without blaming anyone strongly, which makes them useful when you talk about people at work."
+      },
+      {
+        "heading": "Provoking and holding back",
+        "body": "- push someone's buttons: do or say things that you know will annoy someone. That client really knows how to push my buttons.\n- bite your tongue: stop yourself from saying what you really think. I wanted to argue, but I bit my tongue.\n\nButtons is always plural. The possessive changes with the person: push my buttons, push her buttons. In the same way: bite my tongue, bit his tongue.\n\nBite your tongue is very useful with clients. You often need to bite your tongue when a client blames you for their own mistake."
+      },
+      {
+        "heading": "Making peace",
+        "body": "- clear the air: talk openly about a problem to remove tension. After the argument, we had a coffee to clear the air.\n- bury the hatchet: agree to stop arguing and become friendly again, usually after a long conflict. The two partners finally buried the hatchet.\n\nA hatchet is a small axe. The idiom is fixed, so don't change it to bury the axe.\n\nClear the air is about one honest conversation. Bury the hatchet is about ending a longer fight. Use clear the air for recent tension and bury the hatchet for old conflicts."
+      },
+      {
+        "heading": "Going too far to help, and register",
+        "body": "- bend over backwards (to do something / for someone): make a very big effort to help or please someone. We bent over backwards to meet their deadline.\n\nIt often carries a note of complaint: we did so much, and they still weren't happy.\n\nRegister: all these idioms are informal to neutral. Use them in conversation, team chats, informal emails and IELTS Speaking. Don't use them in contracts, formal reports or IELTS Writing Task 2. One idiom in a story sounds natural; four in a row sounds forced."
+      }
+    ],
+    "examples": [
+      { "text": "We got off on the wrong foot when I missed our first call, but she's one of my best clients now." },
+      { "text": "His habit of answering emails with one word really rubs me the wrong way." },
+      { "text": "He knows exactly how to push my buttons, so I keep our meetings short.", "note": "buttons is plural" },
+      { "text": "I had to bite my tongue when he blamed us for his own typo." },
+      { "text": "After the tense meeting, we grabbed lunch to clear the air." },
+      { "text": "We bent over backwards for that client, and they still left a bad review." }
+    ],
+    "language": [
+      { "phrase": "get off on the wrong foot", "meaning": "start a relationship badly", "example": "We got off on the wrong foot because of a billing mistake." },
+      { "phrase": "rub someone the wrong way", "meaning": "annoy someone, often without a clear reason", "example": "His comments in the meeting rubbed everyone the wrong way." },
+      { "phrase": "push someone's buttons", "meaning": "do or say things that you know will annoy someone", "example": "She knows how to push my buttons, but I stay calm." },
+      { "phrase": "bite your tongue", "meaning": "stop yourself from saying what you really think", "example": "I bit my tongue and let the client finish." },
+      { "phrase": "clear the air", "meaning": "talk openly to remove tension after a problem", "example": "Let's get on a quick call to clear the air." },
+      { "phrase": "bury the hatchet", "meaning": "stop arguing and become friendly again", "example": "The two departments finally buried the hatchet." },
+      { "phrase": "bend over backwards", "meaning": "make a very big effort to help or please someone", "example": "We bent over backwards to get the order out on time." }
+    ],
+    "mistakes": [
+      { "wrong": "He really knows how to push my button.", "right": "He really knows how to push my buttons.", "why": "The idiom always uses plural buttons." },
+      { "wrong": "Let's bury the axe and move on.", "right": "Let's bury the hatchet and move on.", "why": "Idioms are fixed; the word is hatchet." },
+      { "wrong": "We had a call to clean the air.", "right": "We had a call to clear the air.", "why": "The idiom is clear the air: remove tension." }
+    ],
+    "practice": [
+      {
+        "id": "l178-p1",
+        "kind": "mc",
+        "prompt": "We ____ when I missed our first meeting, but now we work well together.",
+        "options": ["got off on the wrong foot", "buried the hatchet", "cleared the air", "bent over backwards"],
+        "answer": "got off on the wrong foot",
+        "accept": [],
+        "explanation": "Get off on the wrong foot = start a relationship badly."
+      },
+      {
+        "id": "l178-p2",
+        "kind": "mc",
+        "prompt": "I wanted to argue, but I ____ and let him finish.",
+        "options": ["bit my tongue", "pushed his buttons", "cleared the air", "rubbed him the wrong way"],
+        "answer": "bit my tongue",
+        "accept": [],
+        "explanation": "Bite your tongue = stop yourself from saying what you think."
+      },
+      {
+        "id": "l178-p3",
+        "kind": "mc",
+        "prompt": "After two years of arguing, the founders finally ____ and started working together again.",
+        "options": ["buried the hatchet", "got off on the wrong foot", "bit their tongues", "pushed their buttons"],
+        "answer": "buried the hatchet",
+        "accept": [],
+        "explanation": "Bury the hatchet = end a long conflict and become friendly again."
+      },
+      {
+        "id": "l178-p4",
+        "kind": "gap",
+        "prompt": "His sarcastic comments really ____ me the wrong way. (rub, past)",
+        "answer": "rubbed",
+        "accept": [],
+        "explanation": "Rub someone the wrong way = annoy them; past: rubbed."
+      },
+      {
+        "id": "l178-p5",
+        "kind": "gap",
+        "prompt": "We ____ over backwards to meet their deadline, and they still complained. (bend, past)",
+        "answer": "bent",
+        "accept": [],
+        "explanation": "Bend over backwards = make a huge effort; past: bent."
+      },
+      {
+        "id": "l178-p6",
+        "kind": "gap",
+        "prompt": "There's been some tension since the meeting, so I think we need to clear the ____.",
+        "answer": "air",
+        "accept": [],
+        "explanation": "Clear the air = talk openly to remove tension."
+      },
+      {
+        "id": "l178-p7",
+        "kind": "correct",
+        "prompt": "He knows exactly how to push my button.",
+        "answer": "He knows exactly how to push my buttons.",
+        "accept": [],
+        "explanation": "The idiom always uses the plural: push someone's buttons."
+      },
+      {
+        "id": "l178-p8",
+        "kind": "correct",
+        "prompt": "Let's bury the axe and start fresh.",
+        "answer": "Let's bury the hatchet and start fresh.",
+        "accept": [],
+        "explanation": "The fixed idiom is bury the hatchet."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to tell the story of a difficult working relationship you have had with a client or colleague: how it started, what annoyed you, how you held back, and how it ended. Use at least four of today's idioms, as you would in IELTS Speaking Part 2.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l178-e1",
+        "kind": "mc",
+        "prompt": "I had to ____ when the client blamed us for his own mistake.",
+        "options": ["bite my tongue", "bury the hatchet", "clear the air", "bend over backwards"],
+        "answer": "bite my tongue",
+        "accept": [],
+        "explanation": "Bite your tongue = stop yourself from saying what you think."
+      },
+      {
+        "id": "l178-e2",
+        "kind": "gap",
+        "prompt": "We got off on the wrong ____, but we get along fine now.",
+        "answer": "foot",
+        "accept": [],
+        "explanation": "Get off on the wrong foot = start a relationship badly."
+      },
+      {
+        "id": "l178-e3",
+        "kind": "correct",
+        "prompt": "We had a short call to clean the air after the argument.",
+        "answer": "We had a short call to clear the air after the argument.",
+        "accept": [],
+        "explanation": "The idiom is clear the air."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: idioms for conflict at work", "query": "english idioms for conflict at work bury the hatchet clear the air" },
+      { "type": "youglish", "label": "Hear it: bite my tongue", "phrase": "bite my tongue" },
+      { "type": "dictionary", "label": "Look up: hatchet", "word": "hatchet" }
+    ],
+    "homework": "Tonight, think of one real moment from this week when you bit your tongue or someone rubbed you the wrong way. Describe it aloud in two or three sentences using the idiom."
+  },
+  {
+    "id": "lesson-179",
+    "number": 179,
+    "week": 36,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Editing your writing for band-limiting errors",
+    "objective": "By the end of this lesson you can find and fix the errors that most often keep advanced writers below band 8.",
+    "why": "At band 8, most sentences must be error-free. Advanced writers rarely lose marks for big grammar gaps; they lose them for small, repeated slips that a two-minute edit would catch.",
+    "warmup": "When you finish an important email or essay, do you reread it? What do you look for?",
+    "teach": [
+      {
+        "heading": "Why small errors cost so much",
+        "body": "The IELTS band descriptors for Grammatical Range and Accuracy say that at band 8 the majority of sentences are error-free, with only occasional errors. At band 7 you have frequent error-free sentences, but errors are still noticeable.\n\nSo the difference between 7 and 8 is often not range. It is accuracy: the same small mistakes repeated across 250 words.\n\nThe usual suspects for advanced writers are:\n- agreement and articles\n- run-on sentences and comma splices\n- word form\n- dependent prepositions\n\nIn the exam, save three minutes at the end of each task to edit for these four only."
+      },
+      {
+        "heading": "Agreement and articles",
+        "body": "Agreement errors hide in long subjects. Find the head noun and make the verb agree with it.\n\n- The number of people living alone has risen. (the number = singular)\n- One of the main reasons is cost. (one = singular)\n- The research shows... / The information is... (uncountable = singular)\n\nArticles: don't use the with general plurals and uncountable nouns.\n\n- Technology has changed how we work. (not The technology, when you mean technology in general)\n- Children need clear rules.\n\nUse the when it is specific: the technology we use at work. Use a or an with a singular countable noun: a major problem, not major problem."
+      },
+      {
+        "heading": "Run-ons, comma splices and word form",
+        "body": "A comma splice joins two full sentences with only a comma: Prices rose, demand fell. Fix it in one of four ways:\n- a period: Prices rose. Demand fell.\n- a semicolon: Prices rose; demand fell.\n- a conjunction: Prices rose, and demand fell.\n- a linking adverb after a semicolon or period: Prices rose; as a result, demand fell.\n\nHowever is not a conjunction. Online learning is flexible, however it requires discipline is a comma splice. Write ...flexible; however, it requires... or ...flexible, but it requires...\n\nWord form errors: check that each word is the right part of speech. economy, economic, economical; success, successful, successfully; benefit, beneficial; wide, widely."
+      },
+      {
+        "heading": "Dependent prepositions and your checklist",
+        "body": "Many nouns, verbs and adjectives take a fixed preposition. Learn them as chunks:\n- responsible for, the reason for, an increase in, an impact on, focus on, depend on, contribute to, aware of\n\nYour personal editing checklist: look back at your last three essays or long emails and write down your three most frequent errors. Edit in passes, one error type at a time:\n1. Verbs: does each verb agree with its subject?\n2. Nouns: a, the or nothing?\n3. Commas: is any comma joining two full sentences?\n4. Word form and prepositions.\n\nReading for one thing at a time catches far more than reading once for everything."
+      }
+    ],
+    "examples": [
+      { "text": "The number of students studying abroad has doubled in the last decade.", "note": "the number + has" },
+      { "text": "One of the biggest challenges is finding affordable housing.", "note": "one of + plural noun + is" },
+      { "text": "Technology has made remote work possible for millions of people.", "note": "no the: technology in general" },
+      { "text": "Public transport is cheap; however, it is often unreliable.", "note": "semicolon before however" },
+      { "text": "Governments are responsible for protecting vulnerable citizens." },
+      { "text": "Regular exercise is highly beneficial for mental health.", "note": "beneficial, not benefit" }
+    ],
+    "language": [
+      { "phrase": "subject-verb agreement", "meaning": "the verb matches its subject in number: one person is, two people are", "example": "Check subject-verb agreement with long subjects like the number of." },
+      { "phrase": "run-on sentences", "meaning": "two or more sentences joined with no correct punctuation or linking word", "example": "My last essay had two run-on sentences in the first paragraph." },
+      { "phrase": "comma splices", "meaning": "two full sentences joined by only a comma", "example": "Using however after a comma creates comma splices." },
+      { "phrase": "article errors", "meaning": "using a, an or the wrongly, or leaving them out", "example": "Most of my article errors come from using the with general nouns." },
+      { "phrase": "word form errors", "meaning": "using the wrong part of speech, like success instead of successful", "example": "Word form errors are easy to fix once you look for them." },
+      { "phrase": "spelling consistency", "meaning": "using one spelling system (American or British) all the way through", "example": "For spelling consistency, I write color and organize every time." },
+      { "phrase": "dependent prepositions", "meaning": "prepositions that always follow certain words, like responsible for", "example": "I keep a list of dependent prepositions like focus on and impact on." }
+    ],
+    "mistakes": [
+      { "wrong": "The number of tourists have increased.", "right": "The number of tourists has increased.", "why": "The head noun is number (singular), not tourists." },
+      { "wrong": "Online learning is flexible, however it requires discipline.", "right": "Online learning is flexible; however, it requires discipline.", "why": "However cannot join two sentences with a comma; use a semicolon or a period." },
+      { "wrong": "The reason of this trend is cost.", "right": "The reason for this trend is cost.", "why": "Reason takes for." }
+    ],
+    "practice": [
+      {
+        "id": "l179-p1",
+        "kind": "mc",
+        "prompt": "The number of people living alone ____ risen sharply.",
+        "options": ["has", "have", "are", "is"],
+        "answer": "has",
+        "accept": [],
+        "explanation": "The head noun is the number (singular), so has."
+      },
+      {
+        "id": "l179-p2",
+        "kind": "mc",
+        "prompt": "Which sentence is a comma splice? ____",
+        "options": ["Prices rose sharply, demand fell as a result.", "Prices rose sharply; as a result, demand fell.", "Prices rose sharply, and demand fell as a result."],
+        "answer": "Prices rose sharply, demand fell as a result.",
+        "accept": [],
+        "explanation": "Two full sentences joined by only a comma make a comma splice."
+      },
+      {
+        "id": "l179-p3",
+        "kind": "mc",
+        "prompt": "Parents are responsible ____ their children's education.",
+        "options": ["for", "of", "to", "about"],
+        "answer": "for",
+        "accept": [],
+        "explanation": "Responsible for is a fixed dependent preposition."
+      },
+      {
+        "id": "l179-p4",
+        "kind": "gap",
+        "prompt": "One of the main reasons for this trend ____ the rising cost of housing. (be, present)",
+        "answer": "is",
+        "accept": [],
+        "explanation": "One of + plural noun is still singular: one... is."
+      },
+      {
+        "id": "l179-p5",
+        "kind": "gap",
+        "prompt": "Remote work can be highly ____ for parents with young children. (benefit)",
+        "answer": "beneficial",
+        "accept": [],
+        "explanation": "After be and highly you need an adjective: beneficial."
+      },
+      {
+        "id": "l179-p6",
+        "kind": "gap",
+        "prompt": "The government should focus more ____ public transport.",
+        "answer": "on",
+        "accept": [],
+        "explanation": "Focus on is a fixed dependent preposition."
+      },
+      {
+        "id": "l179-p7",
+        "kind": "correct",
+        "prompt": "Many people believe that the technology makes life easier.",
+        "answer": "Many people believe that technology makes life easier.",
+        "accept": [],
+        "explanation": "Technology in general is uncountable and takes no article."
+      },
+      {
+        "id": "l179-p8",
+        "kind": "correct",
+        "prompt": "Online learning is flexible, however it requires a lot of self-discipline.",
+        "answer": "Online learning is flexible; however, it requires a lot of self-discipline.",
+        "accept": ["Online learning is flexible. However, it requires a lot of self-discipline.", "Online learning is flexible, but it requires a lot of self-discipline."],
+        "explanation": "However cannot join two sentences after a comma; use a semicolon, a period or but."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short paragraph answering: 'Some people think companies are responsible for their employees' health. Do you agree?' Then edit it in four passes (agreement, articles, commas, word form and prepositions) and write one sentence naming the error type you found most often.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l179-e1",
+        "kind": "mc",
+        "prompt": "The research ____ that sleep has a strong effect on memory.",
+        "options": ["shows", "show", "are showing", "have shown"],
+        "answer": "shows",
+        "accept": [],
+        "explanation": "Research is uncountable, so it takes a singular verb: shows."
+      },
+      {
+        "id": "l179-e2",
+        "kind": "gap",
+        "prompt": "There are several reasons ____ this increase in crime.",
+        "answer": "for",
+        "accept": [],
+        "explanation": "Reason takes for: the reason for something."
+      },
+      {
+        "id": "l179-e3",
+        "kind": "correct",
+        "prompt": "Public transport is cheap, it is also better for the environment.",
+        "answer": "Public transport is cheap, and it is also better for the environment.",
+        "accept": ["Public transport is cheap. It is also better for the environment.", "Public transport is cheap; it is also better for the environment.", "Public transport is cheap, and it's also better for the environment."],
+        "explanation": "A comma alone cannot join two full sentences; add and, or use a period or semicolon."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: how IELTS writing is scored", "id": "src-28" },
+      { "type": "youtube", "label": "Watch: common IELTS writing grammar mistakes", "query": "IELTS writing common grammar mistakes comma splice subject verb agreement band 8" },
+      { "type": "dictionary", "label": "Look up: responsible", "word": "responsible" }
+    ],
+    "homework": "Open the last long email or essay you wrote. Edit it in four quick passes, one for each error type in today's lesson, and write your top three personal errors at the top of your notes as your editing checklist."
+  },
+  {
+    "id": "lesson-180",
+    "number": 180,
+    "week": 36,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Humor and timing",
+    "objective": "By the end of this lesson you can use light humor naturally and recognize when someone is joking.",
+    "why": "Light humor builds trust with clients and colleagues, and Americans use it constantly, even in serious meetings. Knowing when someone is joking, and how to joke safely yourself, is one of the clearest signs of near-native ease.",
+    "warmup": "Think of a time someone made a joke in English and you weren't sure if they were serious. What told you, in the end, that it was a joke?",
+    "teach": [
+      {
+        "heading": "Self-deprecating humor: laugh at yourself",
+        "body": "The safest humor at work is self-deprecating: you make a small joke about your own mistakes or habits. It shows confidence and makes you easy to work with.\n\n- I forgot my own password again. Classic me.\n- I'm great with deadlines. It's calendars I struggle with.\n\nClassic me means this is so typical of me. Say it with a smile after a small mistake. Keep the mistake small: joking about spilling coffee is charming; joking about losing client data is not.\n\nNever make the client or a colleague the target. When in doubt, the joke is on you."
+      },
+      {
+        "heading": "Signals that you are joking",
+        "body": "Americans often joke with a straight face (deadpan) or with heavy exaggeration. Listen for:\n\n- obvious exaggeration: I've had about four hundred coffees today.\n- the opposite of the truth said calmly: Oh, great, another meeting.\n- fixed ironic phrases: What could possibly go wrong? (said about a risky plan). Famous last words. (said right after someone sounds too confident)\n\nWhen there is any risk of confusion, especially with clients, in other cultures, or in writing, add a signal:\n- I'm kidding.\n- Just to be clear, that was a joke.\n\nIn chat and email, tone disappears, so always add a clear signal or skip the joke."
+      },
+      {
+        "heading": "Timing: setup, pause, punchline",
+        "body": "Most jokes have three parts: the setup (normal information), a short pause, and the punchline (the surprise).\n\n- The client said they'd send the files on Monday. (pause) They didn't say which Monday.\n\nTips for timing:\n- Pause for about one second before the punchline.\n- Say the punchline clearly and a little slower, with a falling tone.\n- Don't laugh before the punchline.\n- Don't explain the joke. If no one laughs, just smile and move on: Tough crowd.\n\nShort is better. A ten-second joke works in a meeting; a two-minute story usually doesn't."
+      },
+      {
+        "heading": "Humor that travels across cultures",
+        "body": "Some humor works almost everywhere; some causes problems.\n\nSafe: shared experiences everyone recognizes, like technology failing, Monday mornings, too many emails, coffee, or absurd but true situations. You can't make this up is perfect for a story that sounds too strange to be true: The client paid the invoice twice and then asked for a discount. You can't make this up.\n\nRisky: sarcasm aimed at people, politics, religion, appearance, and puns that only work in English.\n\nWith a new client, let them joke first. Then match their level."
+      }
+    ],
+    "examples": [
+      { "text": "I scheduled the meeting for 3 a.m. instead of 3 p.m. Classic me.", "note": "self-deprecating" },
+      { "text": "Launching on a Friday afternoon with no testing? What could possibly go wrong?", "note": "irony about a risky plan" },
+      { "text": "'This update won't break anything.' Famous last words.", "note": "said after an overconfident claim" },
+      { "text": "We'll need it by yesterday. I'm kidding, next Friday is fine." },
+      { "text": "Just to be clear, that was a joke. Your report is great.", "note": "safe in writing" },
+      { "text": "He sent the complaint to the person he was complaining about. You can't make this up." }
+    ],
+    "language": [
+      { "phrase": "I'm kidding", "meaning": "I'm joking; I didn't mean that seriously", "example": "We need the whole thing redone. I'm kidding, it's just two small edits." },
+      { "phrase": "just to be clear, that was a joke", "meaning": "a direct signal so no one takes your words seriously", "example": "I said I'd quit if we got one more change request. Just to be clear, that was a joke." },
+      { "phrase": "classic me", "meaning": "that is so typical of me; used about your own small mistakes", "example": "I left my laptop charger at home again. Classic me." },
+      { "phrase": "famous last words", "meaning": "said after someone sounds too confident about something that may go wrong", "example": "'The install will take five minutes.' Famous last words." },
+      { "phrase": "what could possibly go wrong", "meaning": "an ironic way to say a plan is obviously risky", "example": "Two days to build the whole site? What could possibly go wrong?" },
+      { "phrase": "you can't make this up", "meaning": "this is so strange it must be true; nobody could invent it", "example": "The courier delivered our package to our competitor. You can't make this up." }
+    ],
+    "mistakes": [
+      { "wrong": "I forgot the meeting again. Classical me.", "right": "I forgot the meeting again. Classic me.", "why": "The phrase is classic me; classical is for music and ancient art." },
+      { "wrong": "What could possibly go right?", "right": "What could possibly go wrong?", "why": "The fixed ironic phrase always uses wrong." },
+      { "wrong": "Joking with a new client by email with no signal", "right": "Adding I'm kidding or just to be clear, that was a joke", "why": "In writing, tone is lost, so add a clear signal or skip the joke." }
+    ],
+    "practice": [
+      {
+        "id": "l180-p1",
+        "kind": "mc",
+        "prompt": "You spill coffee on your notes right before a presentation and say: '____'",
+        "options": ["Classic me.", "What could possibly go wrong?", "Famous last words."],
+        "answer": "Classic me.",
+        "accept": [],
+        "explanation": "Classic me is a light joke about your own small mistake."
+      },
+      {
+        "id": "l180-p2",
+        "kind": "mc",
+        "prompt": "A colleague says, 'Don't worry, this update can't fail.' You smile and say: '____'",
+        "options": ["Famous last words.", "Classic me.", "Just to be clear, that was a joke."],
+        "answer": "Famous last words.",
+        "accept": [],
+        "explanation": "Famous last words responds to an overconfident claim that may turn out wrong."
+      },
+      {
+        "id": "l180-p3",
+        "kind": "mc",
+        "prompt": "We're launching on Friday the 13th with no testing. ____",
+        "options": ["What could possibly go wrong?", "Classic me.", "I'm kidding."],
+        "answer": "What could possibly go wrong?",
+        "accept": [],
+        "explanation": "What could possibly go wrong? is ironic: the plan is obviously risky."
+      },
+      {
+        "id": "l180-p4",
+        "kind": "gap",
+        "prompt": "Sorry, I'm ____! Of course you can have the extra day. (joking)",
+        "answer": "kidding",
+        "accept": ["joking"],
+        "explanation": "I'm kidding = I'm joking; I didn't mean it."
+      },
+      {
+        "id": "l180-p5",
+        "kind": "gap",
+        "prompt": "The client paid the invoice twice and then complained about the price. You can't ____ this up.",
+        "answer": "make",
+        "accept": [],
+        "explanation": "You can't make this up = this is too strange to be invented."
+      },
+      {
+        "id": "l180-p6",
+        "kind": "gap",
+        "prompt": "Just to be clear, that was a ____. Your report is excellent.",
+        "answer": "joke",
+        "accept": [],
+        "explanation": "A clear signal, useful in writing or with new clients."
+      },
+      {
+        "id": "l180-p7",
+        "kind": "correct",
+        "prompt": "We've never tested this, so what could possibly go right?",
+        "answer": "We've never tested this, so what could possibly go wrong?",
+        "accept": ["We have never tested this, so what could possibly go wrong?"],
+        "explanation": "The fixed ironic phrase is what could possibly go wrong."
+      },
+      {
+        "id": "l180-p8",
+        "kind": "correct",
+        "prompt": "I forgot my own password again. Classical me.",
+        "answer": "I forgot my own password again. Classic me.",
+        "accept": [],
+        "explanation": "The phrase is classic me, meaning typical of me."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to tell a short, light story about a small mistake or a strange situation at work this month. Use setup, pause, punchline, and include at least three of: classic me, famous last words, what could possibly go wrong, you can't make this up, I'm kidding.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l180-e1",
+        "kind": "mc",
+        "prompt": "Which phrase makes it clear in an email that you were not serious? '____'",
+        "options": ["Just to be clear, that was a joke.", "Famous last words.", "What could possibly go wrong?", "Classic me."],
+        "answer": "Just to be clear, that was a joke.",
+        "accept": [],
+        "explanation": "It directly tells the reader you were joking, which matters when tone is lost in writing."
+      },
+      {
+        "id": "l180-e2",
+        "kind": "gap",
+        "prompt": "I locked myself out of the meeting room again. ____ me. (one word)",
+        "answer": "Classic",
+        "accept": [],
+        "explanation": "Classic me = that is so typical of me."
+      },
+      {
+        "id": "l180-e3",
+        "kind": "correct",
+        "prompt": "He said the move would be easy. Famous final words.",
+        "answer": "He said the move would be easy. Famous last words.",
+        "accept": [],
+        "explanation": "The fixed phrase is famous last words."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: using humor naturally in English", "query": "how to use humor in english conversation self-deprecating humor timing" },
+      { "type": "youglish", "label": "Hear it: famous last words", "phrase": "famous last words" },
+      { "type": "source", "label": "Listen: This American Life for storytelling timing", "id": "src-12" }
+    ],
+    "homework": "Next time you make a small mistake in front of a colleague or client today, try a light self-deprecating line such as Classic me. Notice how people react, and note it in your journal."
+  }
+]

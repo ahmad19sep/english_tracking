@@ -105,7 +105,7 @@ All learning content is typed JSON under `content/`. See `content/README.md` for
 
 1. Create `content/packs/<your-pack>/` with any of the core files (writing, speaking, vocab, grammar, accent, client, sources, tips).
 2. Give every item an id that no other pack uses (for example prefix `biz-`).
-3. Import the files in `src/content/packs.ts` and add them to the arrays there.
+3. Register vocabulary and client phrases in `src/content/words.ts` and other files in `src/content/packs.ts`.
 4. Check them: `npx tsx scripts/check-content.ts WritingPrompt content/packs/<your-pack>/writing/*.json`, then `npm test`.
 
 The checking-prompt templates live in `content/prompts/index.ts`. They use `{{variables}}`; the Library shows each one with a Copy button.

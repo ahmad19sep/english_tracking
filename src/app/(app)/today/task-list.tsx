@@ -24,7 +24,19 @@ export type TaskView = {
   is_bonus: boolean;
 };
 
-const NEEDS_CHECK = new Set(["writing", "speaking", "roleplay", "real_work_check"]);
+const NEEDS_CHECK = new Set(["writing", "speaking", "roleplay", "real_work_check", "lesson", "revision", "lesson_review"]);
+
+/** The day reads like a teacher's lesson plan: revise, learn, practise, then read and listen. */
+const PHASE: Record<string, string> = {
+  revision: "Revise",
+  mistake_review: "Revise",
+  lesson: "Learn",
+  lesson_review: "Learn",
+  listening: "Read and listen",
+  reading: "Read and listen",
+  weekly_review: "Reflect",
+};
+const phaseOf = (t: TaskView) => (t.is_bonus ? "Extra" : (PHASE[t.task_type] ?? "Practise"));
 
 export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]; onTheGo: boolean }) {
   const [onTheGo, setOtg] = useState(initialOnTheGo);
@@ -84,13 +96,24 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
 
       <ul className="grid gap-3">
         <AnimatePresence initial={false}>
-          {visible.map((t) => {
+          {visible.flatMap((t, k) => {
+            const phase = phaseOf(t);
+            const heading =
+              k === 0 || phaseOf(visible[k - 1]) !== phase ? (
+                <motion.li key={`phase-${phase}`} layout={!reduce} className={cn("flex items-center gap-2.5 px-1", k > 0 && "mt-2")}>
+                  <span className="numeral grid size-6 place-items-center rounded-full bg-foreground/8 text-xs font-medium" aria-hidden>
+                    {new Set(visible.slice(0, k + 1).map(phaseOf)).size}
+                  </span>
+                  <span className="text-sm font-medium">{phase}</span>
+                  <span className="h-px flex-1 bg-border" aria-hidden />
+                </motion.li>
+              ) : null;
             const tr = trackOf(t.track);
             const Icon = tr.icon;
             const done = t.status === "done";
             const next = t.id === nextId;
             const tickable = !NEEDS_CHECK.has(t.task_type);
-            return (
+            const item = (
               <motion.li
                 key={t.id}
                 layout={!reduce}
@@ -166,6 +189,7 @@ export function TaskList({ tasks, onTheGo: initialOnTheGo }: { tasks: TaskView[]
                 )}
               </motion.li>
             );
+            return heading ? [heading, item] : [item];
           })}
         </AnimatePresence>
       </ul>

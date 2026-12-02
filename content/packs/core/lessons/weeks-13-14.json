@@ -1,0 +1,751 @@
+[
+  {
+    "id": "lesson-061",
+    "number": 61,
+    "week": 13,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Gerunds and infinitives",
+    "objective": "By the end of this lesson you can choose correctly between -ing and to after verbs, including verbs that change meaning.",
+    "why": "Errors like 'I suggest to wait' or 'looking forward to hear from you' are some of the most common B2 mistakes, and IELTS examiners notice them at once. With remember, stop and try, the wrong form changes your meaning completely, which can confuse a client.",
+    "warmup": "What is the difference between 'I stopped to call the client' and 'I stopped calling the client'?",
+    "teach": [
+      {
+        "heading": "Verbs that take -ing",
+        "body": "Some verbs are followed by the -ing form of the next verb. There is no rule you can feel; you learn them as a list. The most useful ones at work:\n\n- avoid, consider, suggest, recommend: We should avoid making changes before launch.\n- finish, keep, delay, postpone: Let's postpone sending the invoice.\n- mind, risk, involve, enjoy, can't help: Do you mind waiting a few minutes?\n\nThe big trap is suggest. You can say 'I'd suggest going with option B' or 'I suggest (that) we go with option B'. You can never say 'I suggest to go'. The same is true for recommend."
+      },
+      {
+        "heading": "Verbs that take to",
+        "body": "Other verbs are followed by to + the base verb. Many of them point to the future: a plan, a decision, a promise.\n\n- agree, decide, plan, hope, expect: The client agreed to pay the deposit.\n- manage, offer, refuse, promise, afford: We managed to finish on time.\n- need, want, aim, tend, fail: Small teams tend to move faster.\n\nSome of these verbs can take an object first: ask, tell, want, expect, remind, allow, encourage + someone + to. 'Could you remind me to call them?' 'They want us to start in May.' Do not say 'They want that we start'."
+      },
+      {
+        "heading": "Verbs that change meaning: remember, stop, try",
+        "body": "With these three verbs, both forms are correct, but they mean different things.\n\n- remember to do: a duty you must not forget. Remember to update the tracker.\n- remember doing: a memory of the past. I remember meeting their CFO in Chicago.\n- stop doing: you quit the activity. We stopped using that vendor.\n- stop to do: you pause one thing in order to do another. We stopped to check the numbers.\n- try to do: make an effort, often something difficult. I tried to call, but the line was busy.\n- try doing: test a solution to see if it works. Try restarting the app.\n\nforget works like remember: 'I forgot to send it' means you did not send it."
+      },
+      {
+        "heading": "-ing after prepositions and fixed expressions",
+        "body": "After any preposition, use -ing: interested in joining, good at explaining, before signing, instead of waiting, by automating.\n\nWatch out when to is a preposition, not part of a verb. Then -ing follows:\n\n- We look forward to working with you.\n- I'm used to working late.\n- We're committed to delivering on time.\n\nA quick test: if you can put a noun after to ('look forward to the meeting'), it is a preposition, so use -ing.\n\nSome expressions also take -ing: it's worth trying, there's no point (in) waiting, we had trouble finding it, I spent the morning fixing it."
+      }
+    ],
+    "examples": [
+      { "text": "Remember to update the tracker before you log off.", "note": "to: a duty for later." },
+      { "text": "I remember meeting their CFO at a trade show in Chicago.", "note": "-ing: a memory of the past." },
+      { "text": "We stopped using that vendor after the third late delivery.", "note": "stop + -ing: we quit." },
+      { "text": "Halfway through the call, we stopped to check the numbers.", "note": "stop + to: we paused in order to check." },
+      { "text": "If the page still won't load, try clearing your cache.", "note": "try + -ing: test a possible fix." },
+      { "text": "We're really looking forward to working with your team.", "note": "to is a preposition here, so -ing follows." }
+    ],
+    "language": [
+      { "phrase": "remember to update", "meaning": "do not forget to update something (a future task)", "example": "Please remember to update the client list before Friday." },
+      { "phrase": "I remember meeting", "meaning": "I have a memory of meeting someone in the past", "example": "I remember meeting her at the Dallas conference two years ago." },
+      { "phrase": "we stopped using", "meaning": "we quit using something and do not use it anymore", "example": "We stopped using spreadsheets for scheduling last year." },
+      { "phrase": "we stopped to check", "meaning": "we paused what we were doing in order to check something", "example": "Before we sent the quote, we stopped to check the shipping costs." },
+      { "phrase": "it's worth trying", "meaning": "it is a good idea to try it; it may help", "example": "The free version is limited, but it's worth trying before you buy." },
+      { "phrase": "I'd suggest going with", "meaning": "a polite way to recommend one option", "example": "For a team your size, I'd suggest going with the basic plan." }
+    ],
+    "mistakes": [
+      { "wrong": "I suggest to postpone the launch.", "right": "I suggest postponing the launch.", "why": "suggest is never followed by to + verb. Use -ing, or 'suggest that we postpone'." },
+      { "wrong": "We look forward to hear from you.", "right": "We look forward to hearing from you.", "why": "In 'look forward to', to is a preposition, so the verb takes -ing." },
+      { "wrong": "I forgot sending the invoice, so I'll send it now.", "right": "I forgot to send the invoice, so I'll send it now.", "why": "forget to do means the task did not happen. forget doing is about a past memory, usually in 'I'll never forget meeting her'." }
+    ],
+    "practice": [
+      { "id": "l061-p1", "kind": "mc", "prompt": "We should avoid ____ any changes the week before launch.", "options": ["making", "to make", "make", "made"], "answer": "making", "explanation": "avoid is always followed by -ing." },
+      { "id": "l061-p2", "kind": "mc", "prompt": "The client agreed ____ the deposit by Friday.", "options": ["to pay", "paying", "pay", "paid"], "answer": "to pay", "explanation": "agree is followed by to + base verb." },
+      { "id": "l061-p3", "kind": "mc", "prompt": "Please remember ____ the shared tracker before you log off tonight.", "options": ["to update", "updating", "update", "updated"], "answer": "to update", "explanation": "remember to do is a task for the future." },
+      { "id": "l061-p4", "kind": "mc", "prompt": "I remember ____ their CFO at a trade show in Chicago years ago.", "options": ["meeting", "to meet", "meet", "met"], "answer": "meeting", "explanation": "remember doing is a memory of something in the past." },
+      { "id": "l061-p5", "kind": "gap", "prompt": "On the way to the client's office, we stopped ____ gas. (get)", "answer": "to get", "accept": [], "explanation": "stop to do means you pause in order to do something else." },
+      { "id": "l061-p6", "kind": "gap", "prompt": "The new tool is expensive, but it's worth ____ for a month. (try)", "answer": "trying", "accept": ["trying it", "trying it out"], "explanation": "it's worth is followed by -ing." },
+      { "id": "l061-p7", "kind": "correct", "prompt": "I'd suggest to go with the second option.", "answer": "I'd suggest going with the second option.", "accept": ["I would suggest going with the second option.", "I'd suggest that we go with the second option.", "I'd suggest we go with the second option.", "I'd suggest that you go with the second option.", "I'd suggest you go with the second option."], "explanation": "suggest takes -ing or a that clause, never to + verb." },
+      { "id": "l061-p8", "kind": "correct", "prompt": "We're looking forward to work with your team.", "answer": "We're looking forward to working with your team.", "accept": ["We are looking forward to working with your team."], "explanation": "In 'look forward to', to is a preposition, so use -ing." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short update to a colleague about a change at work: something your team stopped doing, something you remember from an earlier project, something they must remember to do, and one suggestion with 'I'd suggest ...ing'.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l061-e1", "kind": "mc", "prompt": "We stopped ____ that supplier because their deliveries were always late.", "options": ["using", "to use", "use", "used"], "answer": "using", "explanation": "stop doing means you quit the activity." },
+      { "id": "l061-e2", "kind": "gap", "prompt": "Before you leave, don't forget ____ the alarm. (set)", "answer": "to set", "accept": [], "explanation": "forget to do is about a task that still needs to happen." },
+      { "id": "l061-e3", "kind": "correct", "prompt": "Have you considered to hire a freelancer for the design work?", "answer": "Have you considered hiring a freelancer for the design work?", "accept": [], "explanation": "consider is followed by -ing." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: verbs that change meaning with -ing and to", "query": "gerunds and infinitives remember stop try change meaning english lesson" },
+      { "type": "youglish", "label": "Hear it: it's worth trying", "phrase": "it's worth trying" },
+      { "type": "dictionary", "label": "Look up: suggest", "word": "suggest" }
+    ],
+    "homework": "Tonight, write two true pairs about your day: 'I remember ...ing' and 'I need to remember to ...', then 'We stopped ...ing' and 'We stopped to ...'. Read them aloud once."
+  },
+  {
+    "id": "lesson-062",
+    "number": 62,
+    "week": 13,
+    "stage": 2,
+    "focus": "function",
+    "title": "Making a persuasive pitch",
+    "objective": "By the end of this lesson you can deliver a short pitch that focuses on the client's benefits and ends with a clear next step.",
+    "why": "Clients rarely buy because of a feature list; they buy when they can see their own problem solved. A short, well-ordered pitch makes you sound like a partner, not a salesperson, and the same structure works for any proposal you make inside your company.",
+    "warmup": "Think of the last time someone convinced you to buy or try something. What did they say first?",
+    "teach": [
+      {
+        "heading": "Start with their problem, not your company",
+        "body": "Many B2 speakers open a pitch with their own company: 'We were founded in 2015, we have 40 employees...' The client is not listening yet, because none of that is about them.\n\nStart with their problem, in their words, and if you can, with a number:\n\n- You mentioned that your team spends about ten hours a week on manual reports.\n- Last time we spoke, late deliveries were your biggest headache.\n\nThen check it: 'Is that still the main issue?' Now the client is nodding, and everything you say next is an answer to a problem they agreed they have."
+      },
+      {
+        "heading": "Paint the result: benefits, not features",
+        "body": "A feature is what your product does. A benefit is what changes for the client. Clients respond to benefits.\n\n- Feature: It has automatic alerts.\n- Benefit: You'll hear about a delay before your customer does.\n\nThree phrases help you paint the result:\n\n- Imagine being able to + verb: Imagine being able to close the month in two days. (imagine is followed by -ing)\n- The biggest benefit is (that) + clause: The biggest benefit is that your team stops chasing paperwork.\n- You'll see results within + time: You'll see results within the first month.\n\nOnly promise a time frame you are sure about."
+      },
+      {
+        "heading": "Say what makes you different",
+        "body": "The client is probably talking to other companies too. Give one or two concrete reasons to choose you, not a list of ten.\n\n- What sets us apart is (that) + clause or noun: What sets us apart is our 24-hour response time.\n- Here's why this matters: + the link to their problem. Here's why this matters: every day of downtime costs you about $8,000.\n\nNever attack a competitor by name. Show your strength and let the client compare. A vague claim like 'we are the best' persuades nobody; a fact or a short client story does."
+      },
+      {
+        "heading": "Close with a clear next step",
+        "body": "A pitch that ends with 'So... that's it. Any questions?' loses energy at the worst moment. End with a call to action: a next step that is specific, small and has a date.\n\n- I can send a proposal by Thursday, and we could start on the 15th. Does that work for you?\n- Let's make it happen. Should I set up a call with your IT team this week?\n\n'Let's make it happen' is warm and confident. Use it when the client is already positive, not to push someone who still has doubts. Then stop talking and let them answer."
+      }
+    ],
+    "examples": [
+      { "text": "You mentioned that your team spends about ten hours a week copying data between systems.", "note": "Opens with the client's problem and a number." },
+      { "text": "Imagine being able to close your books in two days instead of eight." },
+      { "text": "The biggest benefit is that your sales team stops chasing paperwork." },
+      { "text": "What sets us apart is that we stay with you after launch, not just until the invoice is paid." },
+      { "text": "Here's why this matters: every week of delay costs you around $5,000 in overtime." },
+      { "text": "If we start on the 15th, you'll see results within the first month. Let's make it happen.", "note": "A clear, dated next step." }
+    ],
+    "language": [
+      { "phrase": "imagine being able to", "meaning": "invites the client to picture a better result", "example": "Imagine being able to see every order in real time, from your phone." },
+      { "phrase": "the biggest benefit is", "meaning": "introduces the most important advantage for the client", "example": "The biggest benefit is that your team won't have to enter the same data twice." },
+      { "phrase": "what sets us apart", "meaning": "what makes us different from other companies", "example": "What sets us apart is that every client gets a dedicated project manager." },
+      { "phrase": "here's why this matters", "meaning": "connects a fact to the client's real problem", "example": "Here's why this matters: most of your customers order on mobile." },
+      { "phrase": "you'll see results within", "meaning": "says how soon the client will notice an improvement", "example": "Once the system is live, you'll see results within six weeks." },
+      { "phrase": "let's make it happen", "meaning": "a warm, confident way to agree to move forward", "example": "Sounds like we're on the same page. Let's make it happen." }
+    ],
+    "mistakes": [
+      { "wrong": "Imagine to be able to track every order in real time.", "right": "Imagine being able to track every order in real time.", "why": "imagine is followed by -ing, so it is 'imagine being able to'." },
+      { "wrong": "Our product has many features, for example automatic alerts and reports.", "right": "With automatic alerts, you'll hear about a delay before your customer does.", "why": "A list of features does not persuade. Say what changes for the client." },
+      { "wrong": "What sets us apart is we are the best company in the market.", "right": "What sets us apart is our 24-hour response time.", "why": "A vague claim sounds like an ad. Give one concrete, checkable difference." }
+    ],
+    "practice": [
+      { "id": "l062-p1", "kind": "mc", "prompt": "____ being able to see every order in real time, from any device.", "options": ["Imagine", "Think", "Dream", "Wish"], "answer": "Imagine", "explanation": "'Imagine being able to' invites the client to picture the result." },
+      { "id": "l062-p2", "kind": "mc", "prompt": "What ____ us apart is our 24-hour support line.", "options": ["sets", "puts", "takes", "gets"], "answer": "sets", "explanation": "The fixed phrase is 'what sets us apart'." },
+      { "id": "l062-p3", "kind": "mc", "prompt": "The best way to open a pitch is to start with ____.", "options": ["the client's problem", "your company's history", "a long list of features", "your price"], "answer": "the client's problem", "explanation": "Start with what the client cares about: their problem." },
+      { "id": "l062-p4", "kind": "mc", "prompt": "Here's why this ____: every day of downtime costs you about $8,000.", "options": ["matters", "means", "counts", "works"], "answer": "matters", "explanation": "'Here's why this matters' links a fact to the client's problem." },
+      { "id": "l062-p5", "kind": "gap", "prompt": "If we start next week, you'll see results ____ the first month. (preposition)", "answer": "within", "accept": ["in", "during"], "explanation": "'within' + a time period means before the end of it." },
+      { "id": "l062-p6", "kind": "gap", "prompt": "The biggest ____ is that your team stops doing the same data entry twice. (one word starting with 'b': the main advantage for the client)", "answer": "benefit", "accept": [], "explanation": "'The biggest benefit is that' introduces the main advantage for the client." },
+      { "id": "l062-p7", "kind": "correct", "prompt": "Imagine to be able to close your books in two days.", "answer": "Imagine being able to close your books in two days.", "accept": ["Imagine closing your books in two days."], "explanation": "imagine is followed by -ing." },
+      { "id": "l062-p8", "kind": "correct", "prompt": "Let's make it happens: I'll send the contract this afternoon.", "answer": "Let's make it happen: I'll send the contract this afternoon.", "accept": [], "explanation": "After make + object, use the base verb: make it happen." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to give a 60-second pitch for your own service or product to a real or imagined client. Name their problem, paint the result, say what sets you apart, and close with a dated next step. Record it and listen once.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l062-e1", "kind": "mc", "prompt": "A strong pitch ends with ____.", "options": ["a clear, specific next step", "a summary of your company history", "a long list of features", "an apology for taking their time"], "answer": "a clear, specific next step", "explanation": "Close with a call to action that is specific and has a date." },
+      { "id": "l062-e2", "kind": "gap", "prompt": "____ sets us apart is that we stay with you after launch. (one word)", "answer": "What", "accept": [], "explanation": "The fixed phrase is 'What sets us apart is'." },
+      { "id": "l062-e3", "kind": "correct", "prompt": "Imagine to cut your reporting time in half.", "answer": "Imagine cutting your reporting time in half.", "accept": ["Imagine being able to cut your reporting time in half."], "explanation": "imagine is followed by -ing." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: how to pitch with benefits, not features", "query": "how to pitch to a client benefits not features" },
+      { "type": "youglish", "label": "Hear it: what sets us apart", "phrase": "what sets us apart" },
+      { "type": "source", "label": "Listen: How I Built This (founders explaining why their idea matters)", "id": "src-08" }
+    ],
+    "homework": "Pick one real client or prospect. Write only the first and last lines of a pitch for them: one line that names their problem in their words, and one closing line with a dated next step."
+  },
+  {
+    "id": "lesson-063",
+    "number": 63,
+    "week": 13,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Benefit and value language",
+    "objective": "By the end of this lesson you can talk about value, savings and results with the vocabulary clients respond to.",
+    "why": "When you write an estimate or defend a price, clients listen for value: what they save, what they gain and how fast it pays off. The right collocations make you sound credible, and the wrong ones, or too much hype, make you sound like an ad.",
+    "warmup": "If a client asked you 'Why should we pay more for your service?', what would your first sentence be?",
+    "teach": [
+      {
+        "heading": "Collocations for savings and growth",
+        "body": "English puts certain verbs with certain nouns. Learn them as pairs.\n\nFor things you want less of (costs, waste, errors, delays):\n- cut costs, reduce overhead, lower the risk, eliminate errors\n\nFor things you want more of (productivity, sales, morale, revenue):\n- boost productivity, increase revenue, drive growth, improve morale\n\nFor time and processes:\n- save time, streamline a process (make it simpler and faster)\n\nA common error is 'rise productivity'. rise has no object: prices rise. When you make something go up, use boost, raise or increase. Also use by for the amount: cut costs by 20 percent, not with 20 percent."
+      },
+      {
+        "heading": "Return on investment and paying off",
+        "body": "Clients who sign checks think in terms of return on investment: what they get back for what they spend. Americans often just say ROI, letter by letter: R-O-I.\n\n- The system will pay for itself within eight months. (the savings cover the cost)\n- The investment paid off. (it was worth it)\n- We expect to break even in the first year. (no profit, no loss)\n\nadded value means the extra benefit a client gets beyond the basic product: 'What's the added value of the premium plan?' As an adjective before a noun, Americans say value-added: value-added services."
+      },
+      {
+        "heading": "Talking about advantage over competitors",
+        "body": "a competitive edge is an advantage that helps a company win against others. You give someone an edge, have an edge, or gain an edge over competitors.\n\n- Same-day delivery gives you a competitive edge in a crowded market.\n- Our local team gives us an edge over larger firms.\n\nOther useful ways to say this: stand out from the competition, outperform (do better than), set yourself apart. Notice the word is edge, not border or side."
+      },
+      {
+        "heading": "Avoid hype: let numbers do the talking",
+        "body": "Words like revolutionary, world-class, best-in-class and amazing make experienced clients suspicious. They have heard them in every sales email.\n\ngame-changer (something that changes a situation completely) is fine, but only with proof right after it:\n\n- Weak: Our tool is a game-changer.\n- Strong: For one logistics client, real-time tracking was a game-changer: late deliveries dropped by 30 percent.\n\nReplace hype with a number, a real example, or a careful word like typically, on average or in most cases. Careful language sounds more confident, not less."
+      }
+    ],
+    "examples": [
+      { "text": "The new scheduling tool could boost productivity by about 15 percent." },
+      { "text": "Moving to a single vendor helped us cut costs without cutting quality." },
+      { "text": "At this price, the system should pay for itself within eight months.", "note": "The savings will cover the cost." },
+      { "text": "Faster delivery gives you a competitive edge in a crowded market." },
+      { "text": "What's the added value of the premium plan compared to the standard one?" },
+      { "text": "For one client, the dashboard was a real game-changer: their reporting time dropped from two days to two hours.", "note": "game-changer backed by a number." }
+    ],
+    "language": [
+      { "phrase": "boost productivity", "meaning": "help people get more work done in the same time", "example": "Automating approvals could boost productivity across the whole finance team." },
+      { "phrase": "cut costs", "meaning": "reduce the money a business spends", "example": "We managed to cut costs by 12 percent without laying anyone off." },
+      { "phrase": "a competitive edge", "meaning": "an advantage that helps you win against other companies", "example": "Our 24-hour support gives us a competitive edge over bigger firms." },
+      { "phrase": "return on investment", "meaning": "what you get back compared to what you spend (ROI)", "example": "Most of our clients see a return on investment within the first year." },
+      { "phrase": "added value", "meaning": "an extra benefit beyond the basic product or service", "example": "The training sessions are real added value for new customers." },
+      { "phrase": "game-changer", "meaning": "something that changes a situation completely, for the better", "example": "Switching to cloud invoicing was a game-changer for our cash flow." },
+      { "phrase": "pay for itself", "meaning": "save enough money to cover its own cost", "example": "The new printer will pay for itself within a year." }
+    ],
+    "mistakes": [
+      { "wrong": "This will rise your team's productivity.", "right": "This will boost your team's productivity.", "why": "rise has no object. To make something go up, use boost, raise or increase." },
+      { "wrong": "We cut costs with 20 percent last year.", "right": "We cut costs by 20 percent last year.", "why": "Use by to give the amount of a change." },
+      { "wrong": "Our product is revolutionary, world-class and a total game-changer.", "right": "Our product cut one client's processing time by 40 percent.", "why": "Stacked hype sounds like sales talk. A concrete result is more convincing." }
+    ],
+    "practice": [
+      { "id": "l063-p1", "kind": "mc", "prompt": "Automating the invoices should ____ productivity across the finance team.", "options": ["boost", "rise", "raise up", "arise"], "answer": "boost", "explanation": "boost takes an object: boost productivity. rise and arise have no object." },
+      { "id": "l063-p2", "kind": "mc", "prompt": "Switching to one supplier helped us ____ costs by 12 percent.", "options": ["cut", "boost", "fall", "decline"], "answer": "cut", "explanation": "cut costs is the natural collocation; fall and decline have no object." },
+      { "id": "l063-p3", "kind": "mc", "prompt": "Our 24-hour support gives us a competitive ____ over larger firms.", "options": ["edge", "border", "side", "corner"], "answer": "edge", "explanation": "The fixed phrase is 'a competitive edge'." },
+      { "id": "l063-p4", "kind": "mc", "prompt": "Most clients ask about the return ____ investment before they sign.", "options": ["on", "of", "for", "to"], "answer": "on", "explanation": "The phrase is 'return on investment'." },
+      { "id": "l063-p5", "kind": "gap", "prompt": "At $400 a month, the tool will pay for ____ within a year. (one word)", "answer": "itself", "accept": [], "explanation": "pay for itself: the savings cover the cost." },
+      { "id": "l063-p6", "kind": "gap", "prompt": "What's the ____ value of the premium plan? What do we get that we don't get now? (one word, from the verb 'add')", "answer": "added", "accept": [], "explanation": "added value is the extra benefit beyond the basic product." },
+      { "id": "l063-p7", "kind": "correct", "prompt": "The new workflow will rise our team's productivity.", "answer": "The new workflow will boost our team's productivity.", "accept": ["The new workflow will raise our team's productivity.", "The new workflow will increase our team's productivity.", "The new workflow will improve our team's productivity."], "explanation": "rise has no object; use boost, raise or increase." },
+      { "id": "l063-p8", "kind": "correct", "prompt": "We managed to cut costs with 20 percent last year.", "answer": "We managed to cut costs by 20 percent last year.", "accept": [], "explanation": "Use by to give the size of a change." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short message to a client explaining the value of one thing you offer: what it saves, what it boosts, when it pays for itself and what edge it gives them. Include at least one number and no hype words.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l063-e1", "kind": "mc", "prompt": "A faster checkout could give your store a ____ edge.", "options": ["competitive", "competing", "competition", "compete"], "answer": "competitive", "explanation": "The fixed phrase is 'a competitive edge'." },
+      { "id": "l063-e2", "kind": "gap", "prompt": "The system costs $10,000, but it should ____ for itself within six months. (one word)", "answer": "pay", "accept": [], "explanation": "pay for itself: the savings will cover the cost." },
+      { "id": "l063-e3", "kind": "correct", "prompt": "This upgrade will rise productivity on the warehouse floor.", "answer": "This upgrade will boost productivity on the warehouse floor.", "accept": ["This upgrade will raise productivity on the warehouse floor.", "This upgrade will increase productivity on the warehouse floor.", "This upgrade will improve productivity on the warehouse floor."], "explanation": "rise has no object; use boost, raise or increase." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: business vocabulary for value and ROI", "query": "business english vocabulary return on investment cut costs boost productivity" },
+      { "type": "youglish", "label": "Hear it: competitive edge", "phrase": "competitive edge" },
+      { "type": "source", "label": "Listen: The Indicator from Planet Money (short episodes on costs and value)", "id": "src-04" }
+    ],
+    "homework": "Find one marketing line on your company's website or a competitor's. Rewrite it so it states a concrete benefit with a number, using one of today's collocations."
+  },
+  {
+    "id": "lesson-064",
+    "number": 64,
+    "week": 13,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Task 2: opinion essays",
+    "objective": "By the end of this lesson you can write an opinion essay with a clear position that stays consistent from start to finish.",
+    "why": "For band 7 and above in Task Response, the examiner needs 'a clear position throughout the response'. Many strong writers lose a band because their introduction, body and conclusion quietly say different things.",
+    "warmup": "Do you agree that people should be allowed to work from home whenever they want? Say your answer in one sentence before you read on.",
+    "teach": [
+      {
+        "heading": "Recognize the question and state your position early",
+        "body": "Opinion questions end with phrases like:\n\n- To what extent do you agree or disagree?\n- Do you agree or disagree?\n- What is your opinion?\n\nThey all ask the same thing: what do you think, and why? Your answer is the thesis, and it goes in the last sentence of your introduction. Do not save it for the conclusion; the examiner wants to know your position from the start.\n\nA simple, effective introduction has two sentences: one that paraphrases the question, and one that gives your position. 'I strongly believe that governments should fund public transportation rather than build more roads.'"
+      },
+      {
+        "heading": "Strong, partial and balanced positions",
+        "body": "You can take three kinds of position. All can score well if they are clear.\n\n- Strong: I strongly believe that / I am convinced that / It is my view that... You agree or disagree completely.\n- Partial: I partly agree. Say exactly which part: 'I partly agree: while online courses are convenient, I would argue that they cannot fully replace classroom teaching.'\n- Balanced: you see both sides but still choose: 'Although remote work has some drawbacks, I would argue that its benefits are greater.'\n\nWhat does not work: 'There are advantages and disadvantages.' That is not a position. In formal essays, avoid contractions: I am convinced, not I'm convinced."
+      },
+      {
+        "heading": "One reason per body paragraph",
+        "body": "Each body paragraph supports your position with one main reason.\n\n- Topic sentence: the reason, clearly linked to your thesis.\n- Explanation: why this is true.\n- Example: a specific case.\n- Link back: why this supports your view.\n\nFor a strong position, body 1 and body 2 are two different reasons. For a partial position, body 1 explains the part you agree with, and body 2 explains the limit.\n\nThe conclusion restates the same position in new words. Start it with 'In conclusion' or 'For these reasons, I am convinced that...'. Never add a new argument in the conclusion."
+      },
+      {
+        "heading": "Keep your position consistent",
+        "body": "A typical band 6 essay agrees in the introduction, argues against in one body paragraph, and ends with 'both sides have good points'. The examiner sees a writer who changed their mind.\n\nBefore you finish, do a 30-second check:\n\n- Underline your thesis.\n- Read each topic sentence. Does it support the thesis?\n- Read the conclusion. Does it say the same thing in different words?\n\nAlso avoid 'In my opinion, I think'. It says the same thing twice. Choose one: 'I would argue that' or 'It is my view that' sound more academic than 'I think'."
+      }
+    ],
+    "examples": [
+      { "text": "I strongly believe that governments should fund public transportation rather than build more roads.", "note": "A strong position, last sentence of the introduction." },
+      { "text": "I partly agree: while online courses are convenient, I would argue that they cannot fully replace classroom teaching.", "note": "A partial position that says which part." },
+      { "text": "It is my view that large companies should be required to publish their pay gaps." },
+      { "text": "The first reason I support this policy is that it would reduce traffic in city centers.", "note": "Body topic sentence linked to the thesis." },
+      { "text": "For these reasons, I am convinced that a four-day week would benefit both employers and employees.", "note": "The conclusion repeats the same position." }
+    ],
+    "language": [
+      { "phrase": "I strongly believe that", "meaning": "states a firm, clear opinion", "example": "I strongly believe that every child should learn to code at school." },
+      { "phrase": "I partly agree", "meaning": "I agree with one part of the statement but not all of it", "example": "I partly agree: technology helps students, but it cannot replace good teachers." },
+      { "phrase": "I would argue that", "meaning": "a formal, confident way to present your view", "example": "I would argue that public libraries are more important now than ever." },
+      { "phrase": "it is my view that", "meaning": "a formal way to state your opinion in writing", "example": "It is my view that advertising aimed at children should be banned." },
+      { "phrase": "for these reasons", "meaning": "introduces a conclusion based on the points already given", "example": "For these reasons, I believe the benefits of tourism outweigh the costs." },
+      { "phrase": "I am convinced that", "meaning": "I am completely sure that", "example": "I am convinced that cities should invest more in bike lanes." }
+    ],
+    "mistakes": [
+      { "wrong": "Introduction: 'I strongly agree.' Conclusion: 'In conclusion, there are both advantages and disadvantages.'", "right": "Conclusion: 'For these reasons, I am convinced that the policy would be beneficial.'", "why": "Changing position at the end makes your view unclear and lowers your Task Response score." },
+      { "wrong": "In my opinion, I think that technology is good for education.", "right": "I would argue that technology has made education more accessible.", "why": "'In my opinion, I think' says the same thing twice, and 'good' is too vague." },
+      { "wrong": "I partly agree with this statement because it is partly true.", "right": "I partly agree: while exams motivate students, they do not measure practical skills.", "why": "A partial position must say which part you agree with and which you do not." }
+    ],
+    "practice": [
+      { "id": "l064-p1", "kind": "mc", "prompt": "In an opinion essay, your position should first appear in the ____.", "options": ["introduction", "conclusion only", "second body paragraph", "title"], "answer": "introduction", "explanation": "State your thesis at the end of the introduction so it is clear from the start." },
+      { "id": "l064-p2", "kind": "mc", "prompt": "If you agree with one half of the statement but not the other, a good thesis begins: 'I ____ agree.'", "options": ["partly", "fully", "never", "always"], "answer": "partly", "explanation": "'I partly agree' signals a partial position." },
+      { "id": "l064-p3", "kind": "mc", "prompt": "Your introduction says you strongly agree. Your conclusion should ____.", "options": ["restate the same position in new words", "say there are good arguments on both sides", "introduce a new argument", "ask the reader a question"], "answer": "restate the same position in new words", "explanation": "A consistent position from start to finish is needed for a high score." },
+      { "id": "l064-p4", "kind": "mc", "prompt": "For these ____, I am convinced that cities should ban cars from their centers.", "options": ["reasons", "reason", "causes", "purposes"], "answer": "reasons", "explanation": "'For these reasons' is the fixed phrase that introduces your conclusion." },
+      { "id": "l064-p5", "kind": "gap", "prompt": "I would ____ that remote work benefits most employees. (a verb meaning 'present the case')", "answer": "argue", "accept": ["suggest", "contend", "maintain", "say", "claim", "think"], "explanation": "'I would argue that' is a confident, academic way to give your view." },
+      { "id": "l064-p6", "kind": "gap", "prompt": "It is my ____ that university education should be free. (one noun)", "answer": "view", "accept": ["belief", "opinion", "conviction", "contention", "position", "feeling"], "explanation": "'It is my view that' is a formal way to state your opinion." },
+      { "id": "l064-p7", "kind": "correct", "prompt": "In my opinion, I think that public transportation should be free.", "answer": "In my opinion, public transportation should be free.", "accept": ["I think that public transportation should be free.", "I think public transportation should be free."], "explanation": "'In my opinion' and 'I think' mean the same thing; use only one." },
+      { "id": "l064-p8", "kind": "correct", "prompt": "I am convince that zoos do more harm than good.", "answer": "I am convinced that zoos do more harm than good.", "accept": [], "explanation": "The phrase is 'I am convinced that', with the -ed adjective." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write an introduction and a conclusion for this question: 'Some people say that working from home is better for both employees and companies. To what extent do you agree or disagree?' Make your position clear, and make sure the conclusion matches it.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l064-e1", "kind": "mc", "prompt": "The clearest thesis for 'To what extent do you agree that tourism does more harm than good?' is: ____", "options": ["I partly agree: tourism damages fragile places, but it benefits most cities.", "There are many advantages and disadvantages of tourism.", "Tourism is a very interesting topic nowadays.", "This essay will talk about tourism."], "answer": "I partly agree: tourism damages fragile places, but it benefits most cities.", "explanation": "A thesis must state a clear position, here a partial one that says which part." },
+      { "id": "l064-e2", "kind": "gap", "prompt": "I ____ believe that every child should learn a second language. (an adverb starting with 's' that shows a firm position)", "answer": "strongly", "accept": [], "explanation": "'I strongly believe that' states a firm position." },
+      { "id": "l064-e3", "kind": "correct", "prompt": "In my opinion, I believe that homework should be banned.", "answer": "I believe that homework should be banned.", "accept": ["In my opinion, homework should be banned.", "I believe homework should be banned."], "explanation": "'In my opinion' and 'I believe' say the same thing; use only one." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: IELTS Task 2 opinion essay structure", "query": "ielts writing task 2 opinion essay structure clear position" },
+      { "type": "source", "label": "Read: IELTS scoring in detail (what 'a clear position' means)", "id": "src-28" },
+      { "type": "source", "label": "Practice: IELTS sample test questions", "id": "src-27" }
+    ],
+    "homework": "Read one opinion piece today, such as a newspaper editorial or a blog post. Find the sentence that states the writer's position, then check whether the last paragraph says the same thing."
+  },
+  {
+    "id": "lesson-065",
+    "number": 65,
+    "week": 13,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Sounding enthusiastic and convincing",
+    "objective": "By the end of this lesson you can use pitch, energy and word choice to sound genuinely positive when you recommend something.",
+    "why": "Americans expect real energy when someone recommends something. A flat voice can make a good idea sound like a bad one, and too much hype sounds fake. The goal is sincere enthusiasm that clients trust.",
+    "warmup": "Say 'This is a great option' twice: once like you are bored, once like you really mean it. What changed in your voice?",
+    "teach": [
+      {
+        "heading": "Use a wider pitch range",
+        "body": "Pitch is how high or low your voice is. When American speakers are excited, their voice goes higher on the most important word and then falls at the end of the sentence. When they are bored or tired, the pitch stays almost flat.\n\nMany learners speak English on one note, because they are focused on grammar. To a listener, that sounds like doubt or lack of interest, even when you mean the opposite.\n\nTry it: 'This is HUGE.' Start at your normal pitch, jump up on 'huge', and let your voice fall at the end. The jump is bigger than you think. It will feel too much to you; it will sound normal to the listener."
+      },
+      {
+        "heading": "Stretch the key word",
+        "body": "The second tool is length. Make the vowel in the key word a little longer:\n\n- It's sooo much faster.\n- Honestly, it's a greeeat fit.\n- You're going to loove this.\n\nChoose one key word per sentence, usually the adjective or the main verb. If you stretch every word, you sound like a TV ad. A short pause right before the key word adds even more weight: 'Honestly, it's a... great fit.'\n\nA real smile also changes your voice. People can hear it on the phone."
+      },
+      {
+        "heading": "Natural enthusiastic expressions",
+        "body": "These phrases carry energy in American conversation:\n\n- I'm really excited about + noun or -ing (excited, not exciting: you feel it)\n- This is huge. (very important or a big step forward)\n- Honestly, it's a great fit. (it matches your needs well)\n- You're going to love this.\n- I can't recommend it enough. (I recommend it very strongly)\n- Trust me on this.\n\nRegister matters. With a client you know well, all of these are fine. With a new, formal client, choose the softer ones: 'Honestly, I think it's a great fit for you.' 'Trust me on this' needs a relationship first."
+      },
+      {
+        "heading": "Sincere, not an advertisement",
+        "body": "Enthusiasm becomes believable when a reason follows it right away. Say the energetic line, then give a fact or a real experience:\n\n- I can't recommend it enough. We've used it for two years without a single outage.\n- This is huge for your team: no more manual exports.\n\nThings that make you sound fake:\n\n- Stacking adjectives: amazing, incredible, the best ever.\n- Being excited about everything. Save your energy for what really matters.\n- Speaking very fast. Slow down slightly on the key line."
+      }
+    ],
+    "examples": [
+      { "text": "I'm really excited about this one. It fixes the exact problem you described last week.", "note": "Enthusiasm plus a reason." },
+      { "text": "This is huge for your team: no more manual exports." },
+      { "text": "Honestly, it's a great fit for a company your size." },
+      { "text": "You're going to love this: the whole report now builds itself." },
+      { "text": "I can't recommend her enough. She's the best project manager I've worked with.", "note": "Can't + enough means a very strong recommendation." },
+      { "text": "Trust me on this: start with the smaller package and upgrade later." }
+    ],
+    "language": [
+      { "phrase": "I'm really excited about", "meaning": "I feel very positive and eager about something", "example": "I'm really excited about the new dashboard; it's going to save us hours." },
+      { "phrase": "this is huge", "meaning": "this is very important or a big positive change", "example": "They approved the budget for next year? This is huge." },
+      { "phrase": "honestly, it's a great fit", "meaning": "sincerely, it matches your needs very well", "example": "I looked at all three vendors, and honestly, it's a great fit for us." },
+      { "phrase": "you're going to love this", "meaning": "introduces something you are sure the listener will like", "example": "You're going to love this: the client signed for another year." },
+      { "phrase": "I can't recommend it enough", "meaning": "I recommend it as strongly as possible", "example": "That course changed how I write emails. I can't recommend it enough." },
+      { "phrase": "trust me on this", "meaning": "please believe me; I know from experience", "example": "Trust me on this: book the venue now, before prices go up." }
+    ],
+    "mistakes": [
+      { "wrong": "I'm really exciting about the launch.", "right": "I'm really excited about the launch.", "why": "excited describes how you feel; exciting describes the thing that causes the feeling." },
+      { "wrong": "I can recommend it enough.", "right": "I can't recommend it enough.", "why": "The fixed phrase is negative: 'can't recommend it enough' means no recommendation is strong enough." },
+      { "wrong": "This is amazing, incredible, the best tool in the world!", "right": "This is huge: it cuts your reporting time in half.", "why": "Stacked superlatives sound like an ad. One strong phrase plus a fact sounds sincere." }
+    ],
+    "practice": [
+      { "id": "l065-p1", "kind": "mc", "prompt": "I'm really ____ about the new release.", "options": ["excited", "exciting", "excite", "excitement"], "answer": "excited", "explanation": "Use excited for how a person feels." },
+      { "id": "l065-p2", "kind": "mc", "prompt": "We've used them for five years. I can't recommend them ____.", "options": ["enough", "very", "so", "plenty"], "answer": "enough", "explanation": "The fixed phrase is 'I can't recommend them enough'." },
+      { "id": "l065-p3", "kind": "mc", "prompt": "To sound enthusiastic, you should ____ on the key word.", "options": ["raise your pitch and stretch the vowel", "lower your voice and speed up", "keep the same note as every other word", "add three more adjectives"], "answer": "raise your pitch and stretch the vowel", "explanation": "A pitch jump and a longer vowel on one key word carry real energy." },
+      { "id": "l065-p4", "kind": "mc", "prompt": "You're going to ____ this: the report now updates itself.", "options": ["love", "loving", "be love", "loved"], "answer": "love", "explanation": "After 'going to', use the base verb." },
+      { "id": "l065-p5", "kind": "gap", "prompt": "____ me on this: the smaller package is all you need for now. (one word starting with 't')", "answer": "Trust", "accept": [], "explanation": "'Trust me on this' asks the listener to rely on your experience." },
+      { "id": "l065-p6", "kind": "gap", "prompt": "Honestly, it's a great ____ for a team your size. (a three-letter word: it matches your needs)", "answer": "fit", "accept": [], "explanation": "'a great fit' means it matches the needs very well." },
+      { "id": "l065-p7", "kind": "correct", "prompt": "I'm really exciting about working with your team.", "answer": "I'm really excited about working with your team.", "accept": ["I am really excited about working with your team."], "explanation": "excited is how you feel; exciting is what causes the feeling." },
+      { "id": "l065-p8", "kind": "correct", "prompt": "I can recommend this tool enough; it saved us hours every week.", "answer": "I can't recommend this tool enough; it saved us hours every week.", "accept": ["I cannot recommend this tool enough; it saved us hours every week."], "explanation": "The phrase is negative: can't recommend it enough." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Record yourself recommending a tool, a service, a restaurant or a colleague. Use today's language, raise your pitch and stretch one key word in each sentence, and give a real reason right after every enthusiastic line. Listen back: do you sound sincere or like an ad?",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l065-e1", "kind": "mc", "prompt": "'This is huge' sounds most sincere when you follow it with ____.", "options": ["a concrete reason or number", "two more superlatives", "a much faster speaking speed", "a flat, low voice"], "answer": "a concrete reason or number", "explanation": "Enthusiasm is believable when a real reason follows it." },
+      { "id": "l065-e2", "kind": "gap", "prompt": "I can't recommend it ____: it cut our onboarding time in half. (one word)", "answer": "enough", "accept": [], "explanation": "'I can't recommend it enough' is the strongest recommendation." },
+      { "id": "l065-e3", "kind": "correct", "prompt": "We're really exciting about the results so far.", "answer": "We're really excited about the results so far.", "accept": ["We are really excited about the results so far."], "explanation": "Use excited for how people feel." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: how to sound enthusiastic with intonation", "query": "how to sound enthusiastic in english intonation pitch" },
+      { "type": "youglish", "label": "Hear it: can't recommend it enough", "phrase": "can't recommend it enough" },
+      { "type": "source", "label": "Watch: TED Talks (notice how speakers sound excited without sounding like an ad)", "id": "src-17" }
+    ],
+    "homework": "The next time you recommend anything today, in a message or out loud, use one of today's expressions and give one concrete reason right after it."
+  },
+  {
+    "id": "lesson-066",
+    "number": 66,
+    "week": 14,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Conditions: unless, provided that, as long as",
+    "objective": "By the end of this lesson you can set conditions precisely with unless, provided that, as long as and similar expressions.",
+    "why": "In negotiations and contracts, the condition is often the most important part of the sentence. Using unless, provided that and even if correctly protects you from promising more than you mean, and it raises your grammar range in IELTS.",
+    "warmup": "Finish this sentence about your work: 'We can start next week, but only if...'",
+    "teach": [
+      {
+        "heading": "unless means if not",
+        "body": "unless = if not. The sentence is true in every case except one.\n\n- We'll ship on Friday unless we hear otherwise. = We'll ship on Friday if we don't hear otherwise.\n- Unless the client objects, we'll go ahead.\n\nTwo rules:\n\n- Do not add not after unless. 'Unless you don't tell us' means the opposite of what you want.\n- Use the present tense for the future after unless: 'unless it rains', not 'unless it will rain'.\n\n'Unless we hear otherwise' is a very useful line in emails. It means: this is the plan, and silence means yes."
+      },
+      {
+        "heading": "provided that, as long as: only if",
+        "body": "provided (that), providing (that), as long as and so long as all mean 'only if'. They are stronger than if: the condition must be met, or the deal is off.\n\n- We can hold this price provided that you confirm by the 30th.\n- As long as the files arrive by noon, you'll have the drafts tomorrow.\n\nprovided that is more formal and common in writing. as long as is more conversational. You can drop that: provided you confirm.\n\nAgain, use the present tense for the future: as long as you send, not as long as you will send."
+      },
+      {
+        "heading": "on condition that and supposing",
+        "body": "on condition that is formal. You see it in agreements and official emails.\n\n- The discount applies on condition that payment is made within 30 days.\n\nsupposing (or suppose) asks the listener to imagine a possibility. It is very useful in negotiations, because you can test an idea without promising anything.\n\n- Supposing we split the project into two phases, would that help your budget?\n- Supposing we can't hit the deadline, what's plan B?\n\nWith supposing, a past verb makes the idea more hypothetical and less likely: 'Supposing we moved the launch to May...'"
+      },
+      {
+        "heading": "even if vs even though",
+        "body": "These two look similar but mean different things.\n\n- even if: whether or not something happens. The result does not change. Even if they match our price, we'll stay with our current supplier. (We don't know if they will match it.)\n- even though: this is a real fact, but it doesn't change the result. Even though they matched our price, we stayed with our current supplier. (They did match it.)\n\nA quick test: is the condition a real, known fact? Use even though. Is it only a possibility? Use even if. B2 learners often use even though for future possibilities, which sounds wrong to a native speaker."
+      }
+    ],
+    "examples": [
+      { "text": "We'll go ahead with the Tuesday install unless we hear otherwise.", "note": "Silence means yes." },
+      { "text": "We can hold this price provided that you confirm by the end of the month." },
+      { "text": "As long as the files arrive by noon, we'll have the drafts to you tomorrow.", "note": "Present tense after as long as." },
+      { "text": "The license is transferable on condition that you notify us in writing.", "note": "Formal: contracts and policies." },
+      { "text": "Supposing we split the project into two phases, would that help with your budget?" },
+      { "text": "Even if they lower their price, we'll stay with our current supplier.", "note": "Whether or not they lower it." }
+    ],
+    "language": [
+      { "phrase": "provided that", "meaning": "only if (formal)", "example": "We can deliver by March 1 provided that we receive the final specs this week." },
+      { "phrase": "as long as", "meaning": "only if (conversational)", "example": "As long as you're happy with the samples, we can start production." },
+      { "phrase": "unless we hear otherwise", "meaning": "if you don't tell us something different, this is the plan", "example": "We'll invoice on the 1st unless we hear otherwise." },
+      { "phrase": "on condition that", "meaning": "only if this specific condition is met (formal, contracts)", "example": "They agreed to the extension on condition that we cover the extra shipping." },
+      { "phrase": "supposing we", "meaning": "imagine that we did this; used to test an idea", "example": "Supposing we added a second shift, could we finish by Friday?" },
+      { "phrase": "even if", "meaning": "whether or not this happens, the result is the same", "example": "Even if the client says yes today, we can't start before Monday." }
+    ],
+    "mistakes": [
+      { "wrong": "We'll start on Monday unless you don't tell us otherwise.", "right": "We'll start on Monday unless you tell us otherwise.", "why": "unless already means if not. Adding not reverses the meaning." },
+      { "wrong": "As long as you will pay the deposit, we can start.", "right": "As long as you pay the deposit, we can start.", "why": "After as long as, unless and provided that, use the present tense for the future." },
+      { "wrong": "Even though it rains tomorrow, the event will go ahead.", "right": "Even if it rains tomorrow, the event will go ahead.", "why": "Tomorrow's rain is only a possibility, so use even if. even though is for real facts." }
+    ],
+    "practice": [
+      { "id": "l066-p1", "kind": "mc", "prompt": "We'll ship the order on Friday ____ there's a problem with the payment.", "options": ["unless", "if", "provided that", "as long as"], "answer": "unless", "explanation": "unless = if not: we'll ship if there isn't a problem." },
+      { "id": "l066-p2", "kind": "mc", "prompt": "You can return the item within 30 days, ____ it's in its original packaging.", "options": ["as long as", "unless", "even though", "even if"], "answer": "as long as", "explanation": "as long as = only if: the return depends on the packaging." },
+      { "id": "l066-p3", "kind": "mc", "prompt": "____ it rains on Saturday, the outdoor event will go ahead.", "options": ["Even if", "Even though", "Despite", "In case"], "answer": "Even if", "explanation": "Saturday's rain is only a possibility, and the result doesn't change: even if." },
+      { "id": "l066-p4", "kind": "mc", "prompt": "____ they lowered their price, we decided to stay with our current supplier.", "options": ["Even though", "Even if", "Unless", "As long as"], "answer": "Even though", "explanation": "They really did lower their price: a known fact takes even though." },
+      { "id": "l066-p5", "kind": "gap", "prompt": "The discount applies only on ____ that payment is received within 14 days. (one word)", "answer": "condition", "accept": [], "explanation": "on condition that is the formal phrase used in agreements." },
+      { "id": "l066-p6", "kind": "gap", "prompt": "We can hold this price ____ you sign by the 30th. (formal, starts with 'p')", "answer": "provided that", "accept": ["provided", "providing", "providing that"], "explanation": "provided (that) means only if, in a formal style." },
+      { "id": "l066-p7", "kind": "correct", "prompt": "We'll start on Monday unless you don't tell us otherwise.", "answer": "We'll start on Monday unless you tell us otherwise.", "accept": ["We will start on Monday unless you tell us otherwise.", "We'll start on Monday if you don't tell us otherwise."], "explanation": "unless already means if not, so don't add not." },
+      { "id": "l066-p8", "kind": "correct", "prompt": "As long as you will send the files by noon, we can finish today.", "answer": "As long as you send the files by noon, we can finish today.", "accept": ["So long as you send the files by noon, we can finish today."], "explanation": "Use the present tense after as long as, even for the future." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write the conditions of a real or imagined deal with a client: what you will do, and under what conditions. Use unless, provided that or as long as, on condition that, and even if at least once each.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l066-e1", "kind": "mc", "prompt": "We'll renew the contract automatically ____ you cancel in writing.", "options": ["unless", "as long as", "provided that", "even if"], "answer": "unless", "explanation": "unless = if not: it renews if you don't cancel." },
+      { "id": "l066-e2", "kind": "gap", "prompt": "____ they offer us a discount, we're not going to switch suppliers. (two words: whether or not this happens)", "answer": "Even if", "accept": [], "explanation": "even if: the result is the same whether or not the condition happens." },
+      { "id": "l066-e3", "kind": "correct", "prompt": "Provided that the client will approve the design, we'll start on Monday.", "answer": "Provided that the client approves the design, we'll start on Monday.", "accept": ["Provided the client approves the design, we'll start on Monday.", "Provided that the client approves the design, we will start on Monday.", "Provided the client approves the design, we will start on Monday."], "explanation": "Use the present tense after provided that, even for the future." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: unless, provided that and as long as", "query": "unless provided that as long as english grammar conditions lesson" },
+      { "type": "youglish", "label": "Hear it: as long as", "phrase": "as long as" },
+      { "type": "dictionary", "label": "Look up: provided", "word": "provided" }
+    ],
+    "homework": "In your next email that confirms a plan, add one condition with 'unless we hear otherwise' or 'as long as', and check that the verb after it is in the present tense."
+  },
+  {
+    "id": "lesson-067",
+    "number": 67,
+    "week": 14,
+    "stage": 2,
+    "focus": "function",
+    "title": "Negotiating price and scope",
+    "objective": "By the end of this lesson you can make offers, trade concessions and reach agreement on price and scope.",
+    "why": "Every estimate you send can turn into a negotiation. If you give discounts for nothing, you lose money and respect. Clear, polite trading language lets you protect your price while keeping the relationship warm.",
+    "warmup": "A client says, 'Your price is too high.' What is the first thing you usually say?",
+    "teach": [
+      {
+        "heading": "Make every offer conditional",
+        "body": "The first rule of negotiation: never give something for nothing. Every offer you make should come with a condition.\n\n- Weak: OK, we can give you 10 percent off.\n- Strong: We can give you 10 percent off if you commit to 12 months.\n\nA soft way to make an offer is a question with what if + past tense. The past tense makes it sound like an idea to explore, not a final promise:\n\n- What if we extended the timeline by two weeks? That would let us keep the price.\n- What if we started with phase one only?\n\nUse could and would to keep it flexible: 'We could look at that.'"
+      },
+      {
+        "heading": "Trade: give something to get something",
+        "body": "A concession is something you give up. Always pair it with something you get. The phrase 'in return' makes the trade clear:\n\n- We can bring the price down to $18,000. In return, we'd need a 12-month commitment.\n- In return, we'd need you to pay 50 percent up front.\n\nNotice the grammar: we'd need + noun, or we'd need + person + to + verb. Do not say 'we'd need that you pay'.\n\nGood things to trade: the timeline, payment terms, the scope (how much work is included), contract length, a case study or a referral. Trade things that cost you little but matter to the client."
+      },
+      {
+        "heading": "Ask for flexibility and hold firm politely",
+        "body": "To ask the other side for flexibility, use: Is there any room on + the price / the timeline / the payment terms? 'room' here means flexibility, and the usual preposition is on. You will also hear 'wiggle room' in casual talk.\n\nWhen you cannot move, say so calmly, give a short reason, and open another door:\n\n- That's the best we can do on price, but we could look at the scope.\n- That's the best we can do: our costs went up 8 percent this year.\n\nDo not apologize again and again, and do not say 'impossible' or 'take it or leave it'. Holding firm is about a calm voice and a clear alternative."
+      },
+      {
+        "heading": "Find a middle ground and confirm",
+        "body": "When both sides are close, offer to split the difference:\n\n- You're at $15,000 and we're at $19,000. We could meet you halfway at $17,000.\n- Let's find a middle ground that works for both of us.\n\nhalfway is one word. You meet someone halfway, not 'at the half way'.\n\nOnce you agree, confirm everything out loud and then in writing, so nobody remembers it differently: 'So, just to confirm: $17,000, 12-month contract, payment in two parts. I'll send the updated proposal today.'"
+      }
+    ],
+    "examples": [
+      { "text": "What if we started with phase one only and added the rest in the spring?", "note": "what if + past: a soft offer." },
+      { "text": "Is there any room on the price if we sign a two-year contract?" },
+      { "text": "We can lower the rate to $85 an hour. In return, we'd need payment within 15 days.", "note": "A clear trade." },
+      { "text": "That's the best we can do on price, but we're happy to look at the scope." },
+      { "text": "You're at $15,000 and we're at $19,000. We could meet you halfway at $17,000." },
+      { "text": "Let's find a middle ground that works for both teams." }
+    ],
+    "language": [
+      { "phrase": "what if we", "meaning": "introduces a soft offer or idea to explore", "example": "What if we delivered in two batches instead of one?" },
+      { "phrase": "we could meet you halfway", "meaning": "we can each give up part of what we want", "example": "We could meet you halfway on the shipping costs." },
+      { "phrase": "that's the best we can do", "meaning": "politely says this is our final offer", "example": "That's the best we can do on the rate, but we can add a month of support." },
+      { "phrase": "in return, we'd need", "meaning": "introduces what you want in exchange for a concession", "example": "We can extend the deadline. In return, we'd need the content by the 10th." },
+      { "phrase": "is there any room on", "meaning": "asks whether the other side is flexible on something", "example": "Is there any room on the delivery date if we pay up front?" },
+      { "phrase": "let's find a middle ground", "meaning": "let's agree on something between our two positions", "example": "We both want this to work, so let's find a middle ground." }
+    ],
+    "mistakes": [
+      { "wrong": "OK, we can give you 20 percent off.", "right": "We can give you 20 percent off if you commit to 12 months.", "why": "A discount with no condition teaches the client to keep asking. Always attach a condition." },
+      { "wrong": "What if we would start with phase one only?", "right": "What if we started with phase one only?", "why": "After what if, use the past simple (or the present) for a suggestion, not would." },
+      { "wrong": "In return, we'd need that you pay half up front.", "right": "In return, we'd need you to pay half up front.", "why": "need takes a person + to + verb, not a that clause." }
+    ],
+    "practice": [
+      { "id": "l067-p1", "kind": "mc", "prompt": "Is there any ____ on the price if we pay up front?", "options": ["room", "space", "place", "area"], "answer": "room", "explanation": "'Is there any room on' asks about flexibility." },
+      { "id": "l067-p2", "kind": "mc", "prompt": "You're at $15,000 and we're at $19,000. We could meet you ____ at $17,000.", "options": ["halfway", "in the middle way", "at half", "half"], "answer": "halfway", "explanation": "The phrase is 'meet you halfway', one word." },
+      { "id": "l067-p3", "kind": "mc", "prompt": "____ if we extended the timeline by two weeks? Would that help?", "options": ["What", "How", "Why", "Which"], "answer": "What", "explanation": "'What if we' introduces a soft offer." },
+      { "id": "l067-p4", "kind": "mc", "prompt": "The most professional way to hold firm is: '____, but we could look at reducing the scope.'", "options": ["That's the best we can do on price", "No, that's impossible", "Take it or leave it", "Your budget is not our problem"], "answer": "That's the best we can do on price", "explanation": "Hold firm calmly and open another door." },
+      { "id": "l067-p5", "kind": "gap", "prompt": "We can lower the price to $18,000 ____ you sign a 12-month contract. (one word: the condition)", "answer": "if", "accept": ["provided", "providing"], "explanation": "Every offer should come with a condition." },
+      { "id": "l067-p6", "kind": "gap", "prompt": "Let's find a ____ ground that works for both of us. (one word: between our two positions)", "answer": "middle", "accept": [], "explanation": "A middle ground is a point between two positions." },
+      { "id": "l067-p7", "kind": "correct", "prompt": "What if we would extend the timeline by two weeks?", "answer": "What if we extended the timeline by two weeks?", "accept": ["What if we extend the timeline by two weeks?"], "explanation": "After what if, use the past simple for a soft offer (the present also works), not would." },
+      { "id": "l067-p8", "kind": "correct", "prompt": "We can offer a 10 percent discount. In return, we'd need that you sign for two years.", "answer": "We can offer a 10 percent discount. In return, we'd need you to sign for two years.", "accept": ["We can offer a 10 percent discount. In return, we would need you to sign for two years."], "explanation": "need + person + to + verb, not a that clause." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Role-play a negotiation with a client who wants a 20 percent discount on your work. Use today's language to ask about flexibility, make a conditional offer, trade something in return, hold firm once, and agree on a middle ground. Say both sides out loud.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l067-e1", "kind": "mc", "prompt": "That's the ____ we can do on price, but we could add an extra month of support.", "options": ["best", "most", "better", "good"], "answer": "best", "explanation": "'That's the best we can do' signals a final offer politely." },
+      { "id": "l067-e2", "kind": "gap", "prompt": "We can extend the deadline. In ____, we'd need the final content by the 10th. (one word)", "answer": "return", "accept": ["exchange"], "explanation": "'In return' introduces what you want in exchange for a concession." },
+      { "id": "l067-e3", "kind": "correct", "prompt": "We can bring the price down to $18,000. In return, we'd need that you pay half up front.", "answer": "We can bring the price down to $18,000. In return, we'd need you to pay half up front.", "accept": ["We can bring the price down to $18,000. In return, we would need you to pay half up front."], "explanation": "Trade a concession with 'In return, we'd need + person + to + verb', not a that clause." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: negotiation phrases for price and scope", "query": "business english negotiation phrases price concessions" },
+      { "type": "youglish", "label": "Hear it: meet you halfway", "phrase": "meet you halfway" },
+      { "type": "source", "label": "Listen: HBR IdeaCast (search for an episode on negotiation)", "id": "src-07" }
+    ],
+    "homework": "Think of one thing you need to ask for this week: a deadline, a price or a day off. Write the conditional offer you could make: 'What if I ..., and in return ...?'"
+  },
+  {
+    "id": "lesson-068",
+    "number": 68,
+    "week": 14,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Negotiation idioms",
+    "objective": "By the end of this lesson you can understand and use the idioms that come up in business negotiations.",
+    "why": "American clients use these idioms all the time in calls and emails, often at the key moment of a deal. If you miss 'that's a deal-breaker' or 'the offer is still on the table', you miss the message itself.",
+    "warmup": "In your language, is there a short phrase for 'the most important point' or 'the final result'? Think of it before you read on.",
+    "teach": [
+      {
+        "heading": "The key point: the bottom line and a deal-breaker",
+        "body": "the bottom line is the most important fact, the one that decides things. It comes from the last line of a financial report, which shows profit or loss.\n\n- The bottom line is that we can't go below $50 a unit.\n- What's your bottom line? = What is the lowest price you'll accept?\n\na deal-breaker is one condition that, if it is not met, ends the deal.\n\n- Weekend support is a deal-breaker for us.\n- The price is fine, but the 90-day payment terms are a deal-breaker.\n\nIt is a noun with a hyphen: deal-breaker (also written dealbreaker). Do not say 'deal-break'."
+      },
+      {
+        "heading": "Offers and options: on the table, walk away",
+        "body": "If an offer is on the table, it is available and open for discussion.\n\n- Our original offer is still on the table.\n- Let's put all the options on the table. (show them openly)\n- They took the discount off the table. (they withdrew it)\n\nTo walk away is to leave a negotiation without a deal. It shows you have limits.\n\n- If they won't move on the payment terms, we'll walk away.\n- We were ready to walk away from the deal.\n\nKnowing when you will walk away before you start makes you calmer during the negotiation."
+      },
+      {
+        "heading": "Strong negotiators and good outcomes",
+        "body": "Someone who drives a hard bargain negotiates very firmly and gets a good deal for themselves. Said with a smile, 'You drive a hard bargain' is a friendly compliment, often just before you agree.\n\na win-win (situation or deal) is a result where both sides gain.\n\n- A longer contract at a lower rate is a win-win: you save money and we get stability.\n\nThe fixed words matter. It is bargain, not deal: 'drive a hard bargain'. It is table, not desk: 'on the table'.\n\nRegister: these idioms are great in meetings, calls and emails. Do not use them in an IELTS essay, which needs neutral, formal language."
+      }
+    ],
+    "examples": [
+      { "text": "The bottom line is that we can't go below $50 per unit." },
+      { "text": "For us, a three-month delay would be a deal-breaker." },
+      { "text": "Our original offer is still on the table if you want to revisit it.", "note": "Still available." },
+      { "text": "You drive a hard bargain, but I think we can make this work.", "note": "A friendly compliment before agreeing." },
+      { "text": "If they won't move on the payment terms, we'll walk away." },
+      { "text": "A longer contract at a lower rate is a win-win: you save money and we get stability." }
+    ],
+    "language": [
+      { "phrase": "the bottom line", "meaning": "the most important fact; also the lowest price you'll accept", "example": "The bottom line is that this project has to pay for itself in a year." },
+      { "phrase": "a deal-breaker", "meaning": "one condition that will end the deal if it is not met", "example": "Not having a local support team is a deal-breaker for them." },
+      { "phrase": "on the table", "meaning": "offered and available for discussion", "example": "The free training is still on the table if you sign this month." },
+      { "phrase": "take it off the table", "meaning": "withdraw an offer or option", "example": "If we don't hear back by Friday, we'll have to take that discount off the table." },
+      { "phrase": "drive a hard bargain", "meaning": "negotiate very firmly to get a good deal", "example": "Their procurement team drives a hard bargain, so come prepared." },
+      { "phrase": "walk away", "meaning": "leave a negotiation without making a deal", "example": "If the price goes above $30,000, we're ready to walk away." },
+      { "phrase": "a win-win", "meaning": "a result that is good for both sides", "example": "Sharing the shipping costs is a win-win for both companies." }
+    ],
+    "mistakes": [
+      { "wrong": "Weekend support is a deal-break for us.", "right": "Weekend support is a deal-breaker for us.", "why": "The noun is deal-breaker, the thing that breaks the deal." },
+      { "wrong": "You drive a hard deal.", "right": "You drive a hard bargain.", "why": "Idioms are fixed. The word is bargain, not deal." },
+      { "wrong": "The offer is still on the desk.", "right": "The offer is still on the table.", "why": "The idiom always uses table." }
+    ],
+    "practice": [
+      { "id": "l068-p1", "kind": "mc", "prompt": "Let's skip the details. The bottom ____ is that we need to cut costs by 15 percent.", "options": ["line", "point", "end", "base"], "answer": "line", "explanation": "'The bottom line' is the most important fact." },
+      { "id": "l068-p2", "kind": "mc", "prompt": "Fixed pricing is a deal-____ for us; without it, we can't sign.", "options": ["breaker", "broker", "break", "breaking"], "answer": "breaker", "explanation": "A deal-breaker is a condition that ends the deal if it is not met." },
+      { "id": "l068-p3", "kind": "mc", "prompt": "Our offer of a free first month is still on the ____.", "options": ["table", "desk", "board", "plate"], "answer": "table", "explanation": "'On the table' means available for discussion." },
+      { "id": "l068-p4", "kind": "mc", "prompt": "You drive a hard ____, but I think we can agree on $45.", "options": ["bargain", "deal", "price", "trade"], "answer": "bargain", "explanation": "The fixed idiom is 'drive a hard bargain'." },
+      { "id": "l068-p5", "kind": "gap", "prompt": "If they won't move on the payment terms, we're prepared to ____ away. (one word)", "answer": "walk", "accept": [], "explanation": "To walk away is to leave a negotiation without a deal." },
+      { "id": "l068-p6", "kind": "gap", "prompt": "A two-year contract at a lower rate is a ____: you save money, and we get steady work. (hyphenated word)", "answer": "win-win", "accept": ["win win"], "explanation": "A win-win is good for both sides." },
+      { "id": "l068-p7", "kind": "correct", "prompt": "Weekend support is a deal-break for our team.", "answer": "Weekend support is a deal-breaker for our team.", "accept": ["Weekend support is a dealbreaker for our team.", "Weekend support is a deal breaker for our team."], "explanation": "The noun is deal-breaker." },
+      { "id": "l068-p8", "kind": "correct", "prompt": "They took the discount off the desk last week.", "answer": "They took the discount off the table last week.", "accept": [], "explanation": "The idiom is 'take something off the table'." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's idioms to write a short message to your manager summarizing a negotiation, real or imagined: the bottom line, what's still on the table, any deal-breakers, when you would walk away, and whether it can be a win-win.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l068-e1", "kind": "mc", "prompt": "What's your bottom ____? What's the lowest price you can accept?", "options": ["line", "point", "number", "limit"], "answer": "line", "explanation": "'What's your bottom line?' asks for the lowest acceptable price." },
+      { "id": "l068-e2", "kind": "gap", "prompt": "If the delivery date slips again, that's a ____ for us, and we'll find another supplier. (hyphenated word)", "answer": "deal-breaker", "accept": ["deal breaker", "dealbreaker"], "explanation": "A deal-breaker ends the deal if it is not fixed." },
+      { "id": "l068-e3", "kind": "correct", "prompt": "You really drive a hard deal, but we accept.", "answer": "You really drive a hard bargain, but we accept.", "accept": [], "explanation": "The fixed idiom is 'drive a hard bargain'." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: idioms for business negotiations", "query": "business english negotiation idioms bottom line deal breaker" },
+      { "type": "youglish", "label": "Hear it: the bottom line", "phrase": "the bottom line" },
+      { "type": "dictionary", "label": "Look up: bargain", "word": "bargain" }
+    ],
+    "homework": "In one meeting or call today, listen for one of these idioms. If you hear none, use 'the bottom line is' once yourself when you sum up."
+  },
+  {
+    "id": "lesson-069",
+    "number": 69,
+    "week": 14,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Task 2: discussion essays",
+    "objective": "By the end of this lesson you can discuss two opposing views fairly and give your own opinion where the question asks for it.",
+    "why": "'Discuss both views and give your own opinion' is one of the most common Task 2 questions. It has two parts, and many candidates answer only one, which limits their Task Response score no matter how good their English is.",
+    "warmup": "Some people think university should be free; others think students should pay. Can you give one good reason for each side?",
+    "teach": [
+      {
+        "heading": "Two tasks in one question",
+        "body": "The question usually looks like this: 'Some people think X. Others believe Y. Discuss both views and give your own opinion.'\n\nYou have two jobs: discuss both views fairly, and say which you prefer. If you leave out your opinion, you have not fully answered the question.\n\nA clear four-paragraph plan:\n\n- Introduction: paraphrase both views, then give your opinion in one sentence.\n- Body 1: the view you agree with less, explained fairly.\n- Body 2: the view you agree with more, with your reasons.\n- Conclusion: sum up both sides and restate your opinion.\n\nWriting your side second gives it the final, stronger position."
+      },
+      {
+        "heading": "Present the other side fairly",
+        "body": "Body 1 is about a view you may not share. Present it at its strongest: real reasons and a real example. This shows the examiner you can handle complex ideas.\n\nUse neutral reporting language:\n\n- Some people argue that...\n- Proponents of this view (its supporters) point out that...\n- Others believe that...\n- Critics point out that...\n\nNote the grammar: point out that, not point that. Proponents argue (plural verb). Never use loaded words like 'Some people foolishly think'. A fair tone is part of an academic style."
+      },
+      {
+        "heading": "Where your opinion goes and how to link the sides",
+        "body": "Your opinion appears in three places: the last sentence of the introduction, the body paragraph you agree with, and the conclusion.\n\nTo give your view while being fair to the other side:\n\n- Both sides have merit, but I believe that...\n- While there are valid points on both sides, I would argue that...\n\nTo move from body 1 to body 2, start body 2 with a clear contrast:\n\n- On the other hand, others believe that...\n- In contrast, critics point out that...\n\nCheck: if the examiner reads only your introduction and conclusion, would they know both views and your opinion?"
+      }
+    ],
+    "examples": [
+      { "text": "Some people argue that university education should be free for all students." },
+      { "text": "Others believe that students should pay, since they benefit most from their degrees." },
+      { "text": "Proponents of this view point out that free tuition gives poorer students a fair chance.", "note": "Presents a view fairly." },
+      { "text": "Critics point out that free tuition would mean higher taxes for everyone." },
+      { "text": "Both sides have merit, but I believe that the benefits of free education outweigh the costs.", "note": "Your opinion, clearly stated." },
+      { "text": "While there are valid points on both sides, I would argue that a partly free system is the fairest option." }
+    ],
+    "language": [
+      { "phrase": "some people argue that", "meaning": "introduces the first view fairly", "example": "Some people argue that social media has made people more isolated." },
+      { "phrase": "others believe", "meaning": "introduces the opposite view", "example": "Others believe that it helps people stay in touch with distant friends." },
+      { "phrase": "proponents of this view", "meaning": "the people who support this opinion", "example": "Proponents of this view claim that exams are the fairest test of ability." },
+      { "phrase": "critics point out", "meaning": "the people who disagree mention a problem", "example": "Critics point out that the policy would be very expensive." },
+      { "phrase": "both sides have merit", "meaning": "both opinions contain good arguments", "example": "Both sides have merit, but I side with those who support public funding." },
+      { "phrase": "while there are valid points", "meaning": "although some arguments are reasonable (before giving your view)", "example": "While there are valid points on both sides, I believe that zoos still play a useful role." }
+    ],
+    "mistakes": [
+      { "wrong": "In conclusion, both views have advantages and disadvantages.", "right": "In conclusion, while both views have merit, I believe that university education should be free.", "why": "The question asks for your opinion. A conclusion with no position does not fully answer it." },
+      { "wrong": "Critics point that free tuition would raise taxes.", "right": "Critics point out that free tuition would raise taxes.", "why": "The verb is the phrasal verb point out." },
+      { "wrong": "Some people stupidly think that exams are useless.", "right": "Some people argue that exams do not measure real ability.", "why": "Academic writing presents other views in a neutral, fair tone." }
+    ],
+    "practice": [
+      { "id": "l069-p1", "kind": "mc", "prompt": "In a 'discuss both views and give your opinion' essay, your own opinion should ____.", "options": ["appear in the introduction and the conclusion", "appear only in the last sentence", "be left out so you stay neutral", "appear only in the first body paragraph"], "answer": "appear in the introduction and the conclusion", "explanation": "State it early and restate it at the end so it is clear throughout." },
+      { "id": "l069-p2", "kind": "mc", "prompt": "Critics ____ out that the policy would be expensive to run.", "options": ["point", "say", "make", "tell"], "answer": "point", "explanation": "The phrasal verb is point out." },
+      { "id": "l069-p3", "kind": "mc", "prompt": "Supporters of remote work say it saves time. ____ of this view also argue that it improves focus.", "options": ["Proponents", "Critics", "Opponents", "Components"], "answer": "Proponents", "explanation": "Proponents are the people who support a view." },
+      { "id": "l069-p4", "kind": "mc", "prompt": "Both sides have ____, but I believe the benefits outweigh the risks.", "options": ["merit", "worth it", "meaning", "valuable"], "answer": "merit", "explanation": "'Both sides have merit' means both contain good arguments." },
+      { "id": "l069-p5", "kind": "gap", "prompt": "Some people ____ that cities should ban cars from their centers. (one verb, present simple)", "answer": "argue", "accept": ["believe", "think", "claim", "feel", "maintain", "contend", "say", "suggest", "insist", "assert", "hold"], "explanation": "'Some people argue that' introduces a view neutrally." },
+      { "id": "l069-p6", "kind": "gap", "prompt": "While there are ____ points on both sides, I would argue that the second view is more convincing. (one adjective)", "answer": "valid", "accept": ["good", "strong", "reasonable", "fair", "convincing", "legitimate", "sound"], "explanation": "'While there are valid points' accepts the other side before giving your view." },
+      { "id": "l069-p7", "kind": "correct", "prompt": "Critics point that the plan would raise taxes.", "answer": "Critics point out that the plan would raise taxes.", "accept": [], "explanation": "The phrasal verb is point out." },
+      { "id": "l069-p8", "kind": "correct", "prompt": "Proponents of this view argues that it helps small businesses.", "answer": "Proponents of this view argue that it helps small businesses.", "accept": [], "explanation": "Proponents is plural, so the verb is argue." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write an introduction and the first sentence of each body paragraph for this question: 'Some people think governments should spend more on public transportation. Others think building better roads is more important. Discuss both views and give your own opinion.'",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l069-e1", "kind": "mc", "prompt": "An essay that presents both views but never says which one the writer prefers ____.", "options": ["does not fully answer the question", "gets a higher score for being neutral", "is the safest approach", "always scores band 7 or higher"], "answer": "does not fully answer the question", "explanation": "The question asks for your opinion, so leaving it out limits Task Response." },
+      { "id": "l069-e2", "kind": "gap", "prompt": "Some people argue that exams are the fairest way to test students. ____ believe that coursework shows ability better. (one word starting with 'O')", "answer": "Others", "accept": ["Opponents"], "explanation": "'Others believe' introduces the opposite view." },
+      { "id": "l069-e3", "kind": "correct", "prompt": "While there are valid point on both sides, I believe the second view is stronger.", "answer": "While there are valid points on both sides, I believe the second view is stronger.", "accept": ["While there are valid points on both sides, I believe that the second view is stronger."], "explanation": "After 'there are', the noun must be plural: points." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: discuss both views and give your opinion", "query": "ielts task 2 discuss both views and give your opinion essay structure" },
+      { "type": "source", "label": "Practice: IDP IELTS free practice tests", "id": "src-29" },
+      { "type": "dictionary", "label": "Look up: proponent", "word": "proponent" }
+    ],
+    "homework": "Pick one debate from today's news. Write one sentence starting 'Some people argue that', one starting 'Critics point out that', and one with your own view starting 'While there are valid points on both sides,'."
+  },
+  {
+    "id": "lesson-070",
+    "number": 70,
+    "week": 14,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Buying time politely",
+    "objective": "By the end of this lesson you can buy time in a live conversation without sounding unsure or unprofessional.",
+    "why": "On a live call, the pressure to answer at once can push you into promises you cannot keep. Experienced professionals buy time all the time, calmly, and it makes them sound careful and in control, not weak.",
+    "warmup": "When a client asks you a hard question you can't answer right away, what do you usually say?",
+    "teach": [
+      {
+        "heading": "Why buying time is a professional skill",
+        "body": "Answering too fast is risky. You might agree to a price, a deadline or a feature before you have checked it. Taking a moment to think is not a weakness; it is good judgment.\n\nThe problem is silence. On a call, three seconds of silence feels long, and 'um... uh... I don't know' sounds unsure. The solution is a short, calm phrase that tells the other person: I'm thinking, and I'll give you a real answer.\n\nSay these phrases slowly, with a steady voice that falls at the end. The phrase does half the work; your calm tone does the rest."
+      },
+      {
+        "heading": "Phrases for a few seconds",
+        "body": "To get a few seconds right now:\n\n- Give me a second. (or Give me a sec, more casual) Let me pull up the numbers.\n- That's an interesting point. Use it to acknowledge a question before you answer. Do not use it every time, or it sounds like you are avoiding the question.\n- Let me think about that for a moment.\n\nTo give a quick answer that you have not checked yet:\n\n- Off the top of my head, I'd say about three weeks, but let me confirm.\n\n'Off the top of my head' means 'without checking, from memory'. It protects you: the listener knows the number is a first estimate. The preposition is off, not from."
+      },
+      {
+        "heading": "Postponing a decision and checking with others",
+        "body": "Sometimes you need more than a few seconds. Postpone the decision, but always give a time:\n\n- I'd want to double-check before I commit. I'll get back to you by Thursday.\n- Can I sleep on it? (informal: think about it overnight) I'll call you in the morning.\n\nWhen someone else needs to agree, say so. It is normal and it takes the pressure off you:\n\n- I'd need to run that by my manager. (ask for their opinion or approval)\n- I'd need to run that by our finance team before I can say yes.\n\nrun it by someone (or run it past someone), not run it for or to someone. Then keep your promise and reply on time; that builds trust."
+      }
+    ],
+    "examples": [
+      { "text": "Give me a second, I'm just pulling up the numbers." },
+      { "text": "Off the top of my head, I'd say about three weeks, but I'll confirm by tomorrow.", "note": "A quick estimate, clearly marked as one." },
+      { "text": "That's an interesting point. I hadn't looked at it from the cost side." },
+      { "text": "I'd need to run that by our finance team before I can say yes." },
+      { "text": "It sounds good, but I'd want to double-check before I commit." },
+      { "text": "Can I sleep on it and get back to you in the morning?", "note": "Informal; good with clients you know." }
+    ],
+    "language": [
+      { "phrase": "I'd want to double-check before I commit", "meaning": "I need to confirm the details before I agree", "example": "The timeline looks fine, but I'd want to double-check before I commit." },
+      { "phrase": "I'd need to run that by", "meaning": "I need to ask someone for their opinion or approval first", "example": "I'd need to run that by our legal team before we sign." },
+      { "phrase": "give me a second", "meaning": "please wait a moment while I check or think", "example": "Give me a second, I'll find the invoice number." },
+      { "phrase": "that's an interesting point", "meaning": "acknowledges a question or idea while you think", "example": "That's an interesting point. Let me think about how it affects the budget." },
+      { "phrase": "off the top of my head", "meaning": "without checking; a quick answer from memory", "example": "Off the top of my head, we shipped about 300 orders last month." },
+      { "phrase": "can I sleep on it", "meaning": "can I think about it overnight before I decide", "example": "It's a big decision. Can I sleep on it and let you know tomorrow?" }
+    ],
+    "mistakes": [
+      { "wrong": "From the top of my head, it costs about $2,000.", "right": "Off the top of my head, it costs about $2,000.", "why": "The fixed idiom uses off, not from." },
+      { "wrong": "I need to run it for my manager.", "right": "I need to run it by my manager.", "why": "You run something by a person when you ask for their opinion or approval." },
+      { "wrong": "Um, I don't know, maybe, I'm not sure...", "right": "Let me check the schedule and get back to you within the hour.", "why": "Hesitation noises sound unsure. A clear phrase plus a time sounds professional." }
+    ],
+    "practice": [
+      { "id": "l070-p1", "kind": "mc", "prompt": "I'd need to run that ____ our legal team first.", "options": ["by", "for", "to", "with"], "answer": "by", "explanation": "You run something by someone to get their approval." },
+      { "id": "l070-p2", "kind": "mc", "prompt": "____ the top of my head, I'd say the project needs three weeks.", "options": ["Off", "From", "On", "Over"], "answer": "Off", "explanation": "The idiom is 'off the top of my head'." },
+      { "id": "l070-p3", "kind": "mc", "prompt": "The offer sounds good, but can I ____ on it and call you tomorrow?", "options": ["sleep", "dream", "rest", "night"], "answer": "sleep", "explanation": "'Sleep on it' means think about it overnight." },
+      { "id": "l070-p4", "kind": "mc", "prompt": "Client: 'Can you deliver by the 5th?' The most professional answer is: '____'", "options": ["Let me check the schedule and get back to you within the hour.", "Um, I don't know, maybe, I'm not sure.", "Sure, no problem, anything you want.", "That's not really my problem."], "answer": "Let me check the schedule and get back to you within the hour.", "explanation": "Buy time calmly and give a specific time to reply." },
+      { "id": "l070-p5", "kind": "gap", "prompt": "Give me a ____, I just need to find the right file. (one word)", "answer": "second", "accept": ["moment", "minute", "sec"], "explanation": "'Give me a second' asks for a short pause." },
+      { "id": "l070-p6", "kind": "gap", "prompt": "It looks fine, but I'd want to ____ before I commit. (hyphenated verb: check again)", "answer": "double-check", "accept": ["double check"], "explanation": "'I'd want to double-check before I commit' postpones the decision politely." },
+      { "id": "l070-p7", "kind": "correct", "prompt": "From the top of my head, shipping costs about $300.", "answer": "Off the top of my head, shipping costs about $300.", "accept": [], "explanation": "The idiom uses off, not from." },
+      { "id": "l070-p8", "kind": "correct", "prompt": "I need to run it for my manager before we sign.", "answer": "I need to run it by my manager before we sign.", "accept": ["I need to run it past my manager before we sign."], "explanation": "You run something by a person." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "A client asks you three hard questions on a call: for a discount, for an earlier deadline and for an extra feature. Say how you would answer each one, using today's language to buy a few seconds, give a rough estimate or postpone the decision, and promise a specific time to follow up.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l070-e1", "kind": "mc", "prompt": "I can't agree to that today. I'd need to run it ____ my director.", "options": ["by", "for", "at", "to"], "answer": "by", "explanation": "You run something by someone for approval." },
+      { "id": "l070-e2", "kind": "gap", "prompt": "____ the top of my head, I think we spent about $5,000 last quarter. (one word)", "answer": "Off", "accept": [], "explanation": "'Off the top of my head' marks a quick, unchecked answer." },
+      { "id": "l070-e3", "kind": "correct", "prompt": "It sounds interesting. Can I sleep about it and let you know tomorrow?", "answer": "It sounds interesting. Can I sleep on it and let you know tomorrow?", "accept": [], "explanation": "The idiom is 'sleep on it'." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: phrases to buy time when speaking", "query": "english phrases to buy time when speaking professional" },
+      { "type": "youglish", "label": "Hear it: sleep on it", "phrase": "sleep on it" },
+      { "type": "dictionary", "label": "Look up: commit", "word": "commit" }
+    ],
+    "homework": "The next time someone asks you for a quick answer today, use one buying-time phrase and name a specific time you will reply. Then reply on time."
+  }
+]

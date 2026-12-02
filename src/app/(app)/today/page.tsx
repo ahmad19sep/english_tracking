@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AlertTriangle, ArrowRight, BookOpen, BookOpenText, Headphones, MessageSquareQuote, Moon, Send, Sparkles } from "lucide-react";
-import { PHRASES } from "@/content";
+import { Suspense } from "react";
+import { AlertTriangle, ArrowRight, BookOpen, BookOpenText, GraduationCap, Headphones, MessageSquareQuote, Moon, Send, Sparkles } from "lucide-react";
+import { LESSON_REFS, PHRASES } from "@/content";
+import { FOCUS_LABEL } from "@/lib/domain/lessons";
+import { courseState } from "@/lib/server/lessons";
 import { PageShell } from "@/components/page-header";
 import { ProgressRing } from "@/components/progress-ring";
 import { StreakFlame } from "@/components/streak-flame";
 import { Burst } from "@/components/celebration";
 import { Button } from "@/components/ui/button";
 import { addDays, formatLocalDate } from "@/lib/domain/dates";
-import { currentStreak, isPerfect, type DaySummary } from "@/lib/domain/streak";
+import { currentStreak, isPerfect } from "@/lib/domain/streak";
 import { requireLearner } from "@/lib/server/auth";
 import { getInsight } from "@/lib/server/insights";
 import { buildPlan, ensurePlan } from "@/lib/server/plan";
+import { getDaySummaries } from "@/lib/server/progress";
 import { trackOf } from "@/lib/tracks";
 import { cn, plural } from "@/lib/utils";
 import { startRealWorkCheck } from "./actions";
@@ -21,6 +25,7 @@ import { WeekStrip } from "./week-strip";
 export const metadata: Metadata = { title: "Today" };
 
 const EXPLORE = [
+  { href: "/course", label: "Course map", icon: GraduationCap },
   { href: "/words", label: "Words & phrases", icon: BookOpenText },
   { href: "/read", label: "Read an article", icon: BookOpen },
   { href: "/listen", label: "Listen to a dialogue", icon: Headphones },
@@ -30,8 +35,8 @@ export default async function TodayPage() {
   const { supabase, userId, profile, today, startDate } = await requireLearner();
   const { plan, tasks } = await ensurePlan(supabase, userId, profile, today);
 
-  const [{ data: days }, { data: watch }] = await Promise.all([
-    supabase.from("v_day_summary").select("*").eq("user_id", userId).gte("local_date", startDate).lte("local_date", today),
+  const [summaries, { data: watch }] = await Promise.all([
+    getDaySummaries(supabase, userId),
     supabase
       .from("mistakes")
       .select("wrong, right, category, occurrences")
@@ -41,7 +46,6 @@ export default async function TodayPage() {
       .order("occurrences", { ascending: false })
       .limit(1),
   ]);
-  const summaries = (days ?? []) as unknown as DaySummary[];
   const streak = currentStreak(summaries, { today, startDate, restWeekday: profile.rest_weekday });
 
   const planned = tasks.filter((t) => !t.is_bonus);
@@ -53,13 +57,9 @@ export default async function TodayPage() {
 
   const phrases = [...PHRASES].sort((a, b) => (a.id < b.id ? -1 : 1));
   const phrase = phrases[(plan.day_number - 1) % phrases.length];
-  const insight = await getInsight(supabase, userId, profile, today);
 
-  let tomorrow: { label: string; track: string }[] = [];
-  if (allDone) {
-    const { output } = await buildPlan(supabase, userId, profile, addDays(today, 1));
-    tomorrow = output.tasks.map((t) => ({ label: String(t.meta.label ?? t.title), track: t.track }));
-  }
+  // Plans saved before the course existed have no lesson: offer the next one here.
+  const showLessonCard = !plan.is_rest_day && LESSON_REFS.length > 0 && !tasks.some((t) => t.track === "lesson");
 
   const views: TaskView[] = tasks.map((t) => ({
     id: t.id,
@@ -84,7 +84,7 @@ export default async function TodayPage() {
   const hour = Number(new Intl.DateTimeFormat("en-US", { hour: "numeric", hourCycle: "h23", timeZone: profile.timezone }).format(new Date()));
   const greeting = hour < 5 ? "Still up" : hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
   const firstName = profile.display_name.trim().split(/\s+/)[0];
-  const showWatch = !!watch?.[0] && !plan.is_rest_day;
+  const watchMistake = plan.is_rest_day ? null : watch?.[0];
 
   return (
     <PageShell wide>
@@ -139,32 +139,33 @@ export default async function TodayPage() {
             </div>
           </header>
 
-          {(showWatch || insight) && (
-            <div className="mt-4 grid gap-3 sm:grid-cols-2">
-              {showWatch && (
-                <Link
-                  href="/mistakes"
-                  style={{ "--tint": "var(--grammar)" } as React.CSSProperties}
-                  className={cn("tint lift flex items-start gap-3 px-4 py-3.5 outline-none focus-visible:ring-3 focus-visible:ring-ring/50", !insight && "sm:col-span-2")}
-                >
-                  <AlertTriangle className="mt-0.5 size-5 shrink-0 text-grammar-ink" aria-hidden />
-                  <span className="min-w-0 text-sm">
-                    <span className="block font-medium">Watch out today</span>
-                    <span className="block text-muted-foreground">
-                      <span className="line-through decoration-destructive/60">{watch![0].wrong}</span> →{" "}
-                      <span className="font-medium text-foreground">{watch![0].right}</span>
-                      {watch![0].occurrences > 1 && <> · seen {watch![0].occurrences} times</>}
-                    </span>
+          <div className="flex flex-col gap-x-3 sm:flex-row">
+            {watchMistake && (
+              <Link
+                href="/mistakes"
+                style={{ "--tint": "var(--grammar)" } as React.CSSProperties}
+                className="tint lift mt-4 flex min-w-0 flex-1 items-start gap-3 px-4 py-3.5 outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+              >
+                <AlertTriangle className="mt-0.5 size-5 shrink-0 text-grammar-ink" aria-hidden />
+                <span className="min-w-0 text-sm">
+                  <span className="block font-medium">Watch out today</span>
+                  <span className="block text-muted-foreground">
+                    <span className="line-through decoration-destructive/60">{watchMistake.wrong}</span> →{" "}
+                    <span className="font-medium text-foreground">{watchMistake.right}</span>
+                    {watchMistake.occurrences > 1 && <> · seen {watchMistake.occurrences} times</>}
                   </span>
-                </Link>
-              )}
-              {insight && (
-                <div className={cn("surface flex items-start gap-3 px-4 py-3.5", !showWatch && "sm:col-span-2")}>
-                  <Sparkles className="mt-0.5 size-5 shrink-0 text-flame-ink" aria-hidden />
-                  <p className="text-sm leading-relaxed">{insight}</p>
-                </div>
-              )}
-            </div>
+                </span>
+              </Link>
+            )}
+            <Suspense fallback={null}>
+              <InsightCard message={getInsight(supabase, userId, profile, today, plan)} />
+            </Suspense>
+          </div>
+
+          {showLessonCard && (
+            <Suspense fallback={null}>
+              <NextLessonCard state={courseState(supabase, userId)} />
+            </Suspense>
           )}
 
           <div className="mt-6">
@@ -177,18 +178,9 @@ export default async function TodayPage() {
                 <Moon className="size-5 text-muted-foreground" aria-hidden />
                 <p className="font-medium">{plan.is_rest_day ? "Rest well." : "Done for today. Tomorrow looks like this:"}</p>
               </div>
-              {tomorrow.length > 0 && (
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  {tomorrow.map((t, i) => {
-                    const tr = trackOf(t.track);
-                    return (
-                      <li key={i} className={cn("rounded-full px-3 py-1 text-xs font-medium", tr.soft, tr.text)}>
-                        {t.label}
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
+              <Suspense fallback={null}>
+                <TomorrowTasks plan={buildPlan(supabase, userId, profile, addDays(today, 1))} />
+              </Suspense>
             </div>
           )}
         </div>
@@ -230,5 +222,59 @@ export default async function TodayPage() {
         </aside>
       </div>
     </PageShell>
+  );
+}
+
+async function InsightCard({ message }: { message: Promise<string | null> }) {
+  const insight = await message;
+  if (!insight) return null;
+  return (
+    <div className="surface mt-4 flex min-w-0 flex-1 items-start gap-3 px-4 py-3.5">
+      <Sparkles className="mt-0.5 size-5 shrink-0 text-flame-ink" aria-hidden />
+      <p className="text-sm leading-relaxed">{insight}</p>
+    </div>
+  );
+}
+
+async function NextLessonCard({ state }: { state: ReturnType<typeof courseState> }) {
+  const { next } = await state;
+  if (!next) return null;
+  return (
+    <Link
+      href={`/course/${next.id}`}
+      style={{ "--tint": "var(--flame)" } as React.CSSProperties}
+      className="tint lift mt-6 flex items-center gap-4 p-4 shadow-raised outline-none focus-visible:ring-3 focus-visible:ring-ring/50 sm:p-5"
+    >
+      <span className="tint-icon size-12 shrink-0">
+        <GraduationCap className="size-[22px] text-flame-ink" aria-hidden />
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-xs font-semibold tracking-wide text-flame-ink uppercase">
+          Today&apos;s lesson · Lesson {next.number} · {FOCUS_LABEL[next.focus]}
+        </span>
+        <span className="mt-0.5 block text-[17px] leading-snug font-medium">{next.title}</span>
+        <span className="mt-0.5 line-clamp-2 block text-sm text-muted-foreground">{next.objective}</span>
+      </span>
+      <span className="hidden shrink-0 items-center gap-1.5 rounded-full bg-primary px-3.5 py-2 text-sm font-medium text-primary-foreground sm:inline-flex" aria-hidden>
+        Start <ArrowRight className="size-4" />
+      </span>
+    </Link>
+  );
+}
+
+async function TomorrowTasks({ plan }: { plan: ReturnType<typeof buildPlan> }) {
+  const { output } = await plan;
+  if (output.tasks.length === 0) return null;
+  return (
+    <ul className="mt-3 flex flex-wrap gap-2">
+      {output.tasks.map((task) => {
+        const tr = trackOf(task.track);
+        return (
+          <li key={task.sort_order} className={cn("rounded-full px-3 py-1 text-xs font-medium", tr.soft, tr.text)}>
+            {String(task.meta.label ?? task.title)}
+          </li>
+        );
+      })}
+    </ul>
   );
 }

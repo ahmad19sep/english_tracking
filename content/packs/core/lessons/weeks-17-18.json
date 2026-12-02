@@ -1,0 +1,1535 @@
+[
+  {
+    "id": "lesson-081",
+    "number": 81,
+    "week": 17,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Linking clauses: reason, result, purpose and contrast",
+    "objective": "By the end of this lesson you can join ideas with linking words for reason, result, purpose and contrast.",
+    "why": "At C1, clients and examiners notice how you connect ideas, not only the ideas themselves. The right linker, with the right grammar after it, makes your reasoning sound clear and controlled.",
+    "warmup": "Which sounds right to you: 'Despite we were late, the client was happy' or 'Although we were late, the client was happy'? Why?",
+    "teach": [
+      {
+        "heading": "The one question to ask: noun or clause?",
+        "body": "Most mistakes with linkers come from one thing. Some linkers are followed by a full clause (a subject and a verb). Others are followed by a noun or an -ing form.\n\n- Followed by a clause: because, although, even though, whereas, so that, due to the fact that\n- Followed by a noun or -ing: because of, due to, despite, in spite of\n- Followed by a base verb: to, in order to, so as to\n\nSo you say 'because the server crashed' but 'because of the server crash'. You say 'although it rained' but 'despite the rain'. Before you write a linker, check what comes next: a noun or a clause?"
+      },
+      {
+        "heading": "Purpose: why someone does something",
+        "body": "Use to + base verb for most purposes: 'I called to confirm the date.' In order to means the same but is more formal or more emphatic: 'In order to avoid delays, please sign by Friday.'\n\nFor a negative purpose, use so as not to or in order not to: 'We left early so as not to miss the train.' Never 'for not to'.\n\nUse so that + a clause when the subject changes or when you need a modal: 'I'll send the file tonight so that you can review it tomorrow.' After so that, we usually use can, could, will or would.\n\nA very common B2 error is for + verb: 'I came for see you.' Use to: 'I came to see you.'"
+      },
+      {
+        "heading": "Reason and result",
+        "body": "Because + clause is the everyday choice: 'We're late because the shipment was held at customs.' Because of and due to take a noun: 'We're late because of a customs hold.'\n\nDue to the fact that + clause is formal and a little heavy. It is fine in a report, but in an email, because is usually better.\n\nFor results, so + clause is neutral and common in speech: 'The client approved it, so we started.' In writing, as a result and consequently usually start a new sentence and take a comma: 'The client approved the budget. Consequently, we started on Monday.'"
+      },
+      {
+        "heading": "Contrast: although, even though, despite, whereas",
+        "body": "Although and even though take a clause. Even though is stronger: it shows the result is surprising. 'Even though we lost two developers, we shipped on time.'\n\nDespite and in spite of take a noun or an -ing form: 'Despite the delay, the launch went well.' 'Despite being late, we got the contract.' If you want a full clause after despite, add the fact that.\n\nWhereas compares two different facts side by side: 'Our team is in Chicago, whereas the client is in Berlin.' It shows difference, not surprise.\n\nNever use although and but together. Choose one: 'Although it was expensive, they bought it' or 'It was expensive, but they bought it.'"
+      }
+    ],
+    "examples": [
+      { "text": "I'll send the draft tonight so that you can review it before the call.", "note": "so that + subject + can" },
+      { "text": "We moved the launch to May in order to avoid the holiday rush.", "note": "in order to + base verb: a little formal" },
+      { "text": "Despite the delay, the client was happy with the final result.", "note": "despite + noun" },
+      { "text": "Even though the budget was tight, we didn't cut any features.", "note": "even though + clause: a surprising result" },
+      { "text": "The price went up due to the fact that steel costs doubled.", "note": "formal; in an email, because is simpler" },
+      { "text": "The old system took three days, whereas the new one takes an hour.", "note": "whereas compares two facts" }
+    ],
+    "language": [
+      { "phrase": "so that we can", "meaning": "in order to make it possible for us to do something", "example": "Could you send the logo files today so that we can finish the mockups?" },
+      { "phrase": "in order to avoid", "meaning": "with the goal of preventing something; a little formal", "example": "In order to avoid any confusion, I've attached the final version only." },
+      { "phrase": "despite the delay", "meaning": "even though there was a delay; despite + noun", "example": "Despite the delay, we still hit the launch date." },
+      { "phrase": "even though", "meaning": "like although, but stronger: the result is surprising", "example": "Even though it was a holiday, the client replied within an hour." },
+      { "phrase": "due to the fact that", "meaning": "because; formal, followed by a full clause", "example": "The shipment was held due to the fact that the paperwork was incomplete." },
+      { "phrase": "whereas", "meaning": "while on the other hand; compares two different facts", "example": "The basic plan includes email support, whereas the premium plan includes phone support." },
+      { "phrase": "so as not to", "meaning": "with the goal of not doing something", "example": "I kept the email short so as not to overwhelm them." }
+    ],
+    "mistakes": [
+      { "wrong": "Despite we were late, the client signed the contract.", "right": "Although we were late, the client signed the contract.", "why": "Despite takes a noun or -ing, not a clause. Use although with a clause, or say 'Despite being late'." },
+      { "wrong": "Although the price was high, but they accepted it.", "right": "Although the price was high, they accepted it.", "why": "Although already shows the contrast. Don't add but." },
+      { "wrong": "We canceled the call because of the client was sick.", "right": "We canceled the call because the client was sick.", "why": "Because of takes a noun. Before a clause, use because." }
+    ],
+    "practice": [
+      {
+        "id": "l081-p1",
+        "kind": "mc",
+        "prompt": "We left early ____ miss the start of the meeting.",
+        "options": ["so as not to", "for not to", "so that not to", "despite not to"],
+        "answer": "so as not to",
+        "explanation": "For a negative purpose, use so as not to + base verb."
+      },
+      {
+        "id": "l081-p2",
+        "kind": "mc",
+        "prompt": "____ the heavy traffic, we arrived on time.",
+        "options": ["Although", "Despite", "Even though", "Because"],
+        "answer": "Despite",
+        "explanation": "The heavy traffic is a noun phrase, and the idea is contrast, so use despite."
+      },
+      {
+        "id": "l081-p3",
+        "kind": "mc",
+        "prompt": "Our office in Denver is quiet, ____ the one in New York is always busy.",
+        "options": ["whereas", "despite", "so that", "because of"],
+        "answer": "whereas",
+        "explanation": "Whereas compares two different facts, and it is followed by a clause."
+      },
+      {
+        "id": "l081-p4",
+        "kind": "gap",
+        "prompt": "I'll share my screen ____ everyone can see the numbers. (purpose, two words)",
+        "answer": "so that",
+        "accept": [],
+        "explanation": "A purpose with a new subject (everyone) and can: so that + clause."
+      },
+      {
+        "id": "l081-p5",
+        "kind": "gap",
+        "prompt": "We postponed the launch ____ a problem with the payment system. (reason, two words)",
+        "answer": "because of",
+        "accept": ["due to", "owing to"],
+        "explanation": "A problem is a noun phrase, so use because of or due to, not because."
+      },
+      {
+        "id": "l081-p6",
+        "kind": "gap",
+        "prompt": "____ she had never used the software before, she learned it in a day. (surprising contrast, two words)",
+        "answer": "Even though",
+        "accept": [],
+        "explanation": "A clause follows, and the result is surprising: even though."
+      },
+      {
+        "id": "l081-p7",
+        "kind": "correct",
+        "prompt": "We hired two more developers for finish the project on time.",
+        "answer": "We hired two more developers to finish the project on time.",
+        "accept": ["We hired two more developers in order to finish the project on time.", "We hired two more developers so as to finish the project on time."],
+        "explanation": "For purpose, use to + base verb, never for + base verb."
+      },
+      {
+        "id": "l081-p8",
+        "kind": "correct",
+        "prompt": "In spite of the project was difficult, the team enjoyed it.",
+        "answer": "Although the project was difficult, the team enjoyed it.",
+        "accept": ["Even though the project was difficult, the team enjoyed it.", "Though the project was difficult, the team enjoyed it.", "In spite of the fact that the project was difficult, the team enjoyed it.", "In spite of the project being difficult, the team enjoyed it."],
+        "explanation": "In spite of needs a noun or -ing. With a full clause, use although or even though."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to explain a recent decision at work: why you made it (reason), what you wanted to achieve (purpose), what made it hard (contrast) and what happened (result). Use at least one linker from each group.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l081-e1",
+        "kind": "mc",
+        "prompt": "____ the high price, the client chose our premium package.",
+        "options": ["Although", "Despite", "Because", "Whereas"],
+        "answer": "Despite",
+        "explanation": "The high price is a noun phrase showing contrast: despite + noun."
+      },
+      {
+        "id": "l081-e2",
+        "kind": "gap",
+        "prompt": "Please reply by Friday ____ we can book the venue. (purpose, two words)",
+        "answer": "so that",
+        "accept": [],
+        "explanation": "Purpose with a new subject and can: so that + clause."
+      },
+      {
+        "id": "l081-e3",
+        "kind": "correct",
+        "prompt": "We were late because of the train was delayed.",
+        "answer": "We were late because the train was delayed.",
+        "accept": ["We were late because of the train delay.", "We were late because of the delayed train."],
+        "explanation": "Because of takes a noun. Before a clause (the train was delayed), use because."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: despite, although and even though", "query": "despite although even though in spite of english grammar lesson" },
+      { "type": "youtube", "label": "Watch: so that vs in order to", "query": "so that vs in order to purpose clauses english grammar" },
+      { "type": "youglish", "label": "Hear it: even though", "phrase": "even though" }
+    ],
+    "homework": "In one email you write today, use one purpose linker (so that or in order to) and one contrast linker (although, even though or despite). Before you send it, check each one: noun or clause after it?"
+  },
+  {
+    "id": "lesson-082",
+    "number": 82,
+    "week": 17,
+    "stage": 2,
+    "focus": "function",
+    "title": "Explaining delays",
+    "objective": "By the end of this lesson you can explain the cause of a delay honestly and present a revised plan.",
+    "why": "Every project slips sometimes. Clients forgive delays much more easily than surprises, and the way you explain a delay decides whether they trust your next date.",
+    "warmup": "Think of a time a supplier or colleague told you about a delay. What did they say that made you trust them, or not trust them?",
+    "teach": [
+      {
+        "heading": "Tell them early, and tell them plainly",
+        "body": "The worst delay message arrives on the deadline. As soon as you know a date is at risk, tell the client. Early news gives them time to adjust their own plans, and it shows you are in control.\n\nStart with the headline, not a long story. Phrases like 'I'll be upfront with you' or 'I want to give you an early heads-up' tell the listener that honest news is coming. Then say the fact in one sentence: 'The installation won't be ready on the 12th.'\n\nAvoid vague words like 'some small issues' or 'a bit later'. Vague news makes people imagine the worst."
+      },
+      {
+        "heading": "Explain the cause without blaming",
+        "body": "Give the real cause in one or two sentences. Use neutral structures that focus on the event, not on a person:\n\n- The delay was caused by a late delivery of materials.\n- We underestimated how long the data migration would take.\n- This was outside our control: the permit office closed for a week.\n\nOnly say 'outside our control' when it is true. If part of the problem was yours, own it. 'We underestimated' is honest, and it builds more trust than blaming a supplier.\n\nNever blame the client directly, even if they were slow. Say 'We were waiting on the final content' instead of 'You sent the content late.'"
+      },
+      {
+        "heading": "Give a new date and a plan",
+        "body": "A delay message without a new date is only half a message. Give a specific revised timeline and show why it is realistic:\n\n- We're now looking at the 26th for delivery.\n- Here's a revised timeline: testing ends on the 20th, and go-live is the 26th.\n\n'We're now looking at' is a soft, natural way to give a new date or number. It sounds honest, without sounding like a promise you can't keep.\n\nIf you are not sure yet, give a range and a date when you will confirm: 'It will be between the 24th and the 26th. I'll confirm the exact day by Friday.'"
+      },
+      {
+        "heading": "Rebuild confidence",
+        "body": "Finish by showing what changes now. Tell the client what you are doing to protect the new date and how they will hear from you:\n\n- We've added a second technician to the job.\n- I'll send you a short update every Tuesday until we go live.\n- This time we've built in a buffer of two days.\n\nEnd with thanks, not more apologies: 'Thanks for your patience on this' sounds confident. Apologizing five times in one email makes you sound less in control, not more sincere."
+      }
+    ],
+    "examples": [
+      { "text": "I'll be upfront with you: we won't make the March 3 deadline.", "note": "headline first" },
+      { "text": "The delay was caused by an outage at our cloud provider, which they fixed yesterday." },
+      { "text": "To be honest, we underestimated how much testing the new module would need.", "note": "owning your part" },
+      { "text": "We're now looking at Thursday the 14th for the final files.", "note": "a soft, natural way to give the new date" },
+      { "text": "I've attached a revised timeline with the new testing dates." },
+      { "text": "This was outside our control, but we've already found a backup supplier.", "note": "cause plus action" }
+    ],
+    "language": [
+      { "phrase": "the delay was caused by", "meaning": "this is the reason for the delay; neutral, focuses on the event", "example": "The delay was caused by a customs inspection at the port." },
+      { "phrase": "this was outside our control", "meaning": "we could not have prevented this", "example": "The storm closed the airport for two days, so this was outside our control." },
+      { "phrase": "we're now looking at", "meaning": "the new expected date or figure is", "example": "After the redesign, we're now looking at early June for the launch." },
+      { "phrase": "a revised timeline", "meaning": "an updated schedule that replaces the old one", "example": "I'll send you a revised timeline by the end of the day." },
+      { "phrase": "I'll be upfront with you", "meaning": "I'm going to tell you honestly and directly", "example": "I'll be upfront with you: our first estimate was too optimistic." },
+      { "phrase": "we underestimated", "meaning": "we thought it would take less time or effort than it really did", "example": "We underestimated the number of pages that needed translation." },
+      { "phrase": "build in a buffer", "meaning": "add extra time to a plan in case something goes wrong", "example": "For the next phase, let's build in a buffer of three days." }
+    ],
+    "mistakes": [
+      { "wrong": "The delay was caused because of the supplier.", "right": "The delay was caused by the supplier.", "why": "Use caused by + noun. Don't add because of after caused." },
+      { "wrong": "We're now looking for the 20th for delivery.", "right": "We're now looking at the 20th for delivery.", "why": "Looking at a date means expecting it. Looking for means searching for something." },
+      { "wrong": "You sent the files late, so the project is delayed.", "right": "We were waiting on the final files, so the project is delayed.", "why": "Blaming the client directly damages the relationship. Describe the situation, not the person." }
+    ],
+    "practice": [
+      {
+        "id": "l082-p1",
+        "kind": "mc",
+        "prompt": "____: the installation won't be ready on the 12th.",
+        "options": ["I'll be upfront with you", "As you already know", "Don't worry about anything", "Unfortunately for you"],
+        "answer": "I'll be upfront with you",
+        "explanation": "This phrase signals honest news. The client doesn't already know, and the other options sound careless or rude."
+      },
+      {
+        "id": "l082-p2",
+        "kind": "mc",
+        "prompt": "The delay was ____ by a power outage at the factory.",
+        "options": ["caused", "because", "due", "resulted"],
+        "answer": "caused",
+        "explanation": "The passive pattern is was caused by + noun."
+      },
+      {
+        "id": "l082-p3",
+        "kind": "mc",
+        "prompt": "We're now looking ____ the end of the month for delivery.",
+        "options": ["at", "for", "to", "on"],
+        "answer": "at",
+        "explanation": "Looking at + a date means this is the date we now expect."
+      },
+      {
+        "id": "l082-p4",
+        "kind": "gap",
+        "prompt": "To be honest, we ____ how long the testing would take. (underestimate, past simple)",
+        "answer": "underestimated",
+        "accept": [],
+        "explanation": "We underestimated = we thought it would take less time than it did. It owns the problem honestly."
+      },
+      {
+        "id": "l082-p5",
+        "kind": "gap",
+        "prompt": "The port strike was outside our ____, but we should have warned you sooner.",
+        "answer": "control",
+        "accept": [],
+        "explanation": "Outside our control = we could not have prevented it."
+      },
+      {
+        "id": "l082-p6",
+        "kind": "gap",
+        "prompt": "I've attached a ____ timeline with the new dates. (adjective meaning updated, starts with r)",
+        "answer": "revised",
+        "accept": [],
+        "explanation": "A revised timeline is an updated schedule that replaces the old one."
+      },
+      {
+        "id": "l082-p7",
+        "kind": "correct",
+        "prompt": "The delay was caused from a shortage of parts.",
+        "answer": "The delay was caused by a shortage of parts.",
+        "accept": [],
+        "explanation": "The passive of cause always uses by: caused by."
+      },
+      {
+        "id": "l082-p8",
+        "kind": "correct",
+        "prompt": "I'll be upfront to you: we need another week.",
+        "answer": "I'll be upfront with you: we need another week.",
+        "accept": ["I will be upfront with you: we need another week.", "I'll be upfront with you, we need another week."],
+        "explanation": "The fixed phrase is be upfront with someone."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short email to a client about a real or likely delay in your work. Be upfront, explain the cause without blaming anyone, give a revised timeline and say what you're doing to protect the new date.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l082-e1",
+        "kind": "mc",
+        "prompt": "We ____ the amount of data we had to move, so the migration took twice as long.",
+        "options": ["underestimated", "overestimated", "undertook", "outweighed"],
+        "answer": "underestimated",
+        "explanation": "It took longer than expected, so we thought the amount was smaller than it was: we underestimated it."
+      },
+      {
+        "id": "l082-e2",
+        "kind": "gap",
+        "prompt": "After the supplier problem, we're now ____ at the 18th for delivery.",
+        "answer": "looking",
+        "accept": [],
+        "explanation": "We're now looking at + date is the natural way to give a new expected date."
+      },
+      {
+        "id": "l082-e3",
+        "kind": "correct",
+        "prompt": "The delay was caused because of bad weather at the site.",
+        "answer": "The delay was caused by bad weather at the site.",
+        "accept": ["The delay was because of bad weather at the site.", "The delay was due to bad weather at the site."],
+        "explanation": "After caused, use by + noun, not because of."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: telling a client about a delay", "query": "how to explain a project delay to a client business english" },
+      { "type": "youglish", "label": "Hear it: we underestimated", "phrase": "we underestimated" },
+      { "type": "dictionary", "label": "Look up: upfront", "word": "upfront" }
+    ],
+    "homework": "Look at your current work. Pick one date that might slip and write the first two sentences you would send the client, using 'I'll be upfront with you' and 'we're now looking at'."
+  },
+  {
+    "id": "lesson-083",
+    "number": 83,
+    "week": 17,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Cause and effect vocabulary",
+    "objective": "By the end of this lesson you can describe causes and results with precise verbs and nouns.",
+    "why": "Because and cause get repetitive fast. Precise verbs like stem from and give rise to show the direction and strength of a cause, which raises your Lexical Resource score and makes your client reports sound analytical.",
+    "warmup": "Think of a problem at work this year. What started it, and what other problems did it create?",
+    "teach": [
+      {
+        "heading": "Direction: which comes first?",
+        "body": "Cause and effect verbs point in one of two directions. Getting the direction right is the main skill.\n\n- Cause first: X leads to Y, X results in Y, X gives rise to Y, X triggers Y, X contributes to Y.\n- Effect first: Y stems from X, Y results from X, Y is caused by X.\n\nSo 'Poor planning led to the delay' and 'The delay stemmed from poor planning' mean the same thing.\n\nWatch the small trap: result in points forward (cause first), and result from points back (effect first). 'The bug resulted in a crash.' 'The crash resulted from a bug.'"
+      },
+      {
+        "heading": "Strength and type of cause",
+        "body": "Each verb adds a shade of meaning:\n\n- lead to: neutral and the most common. It works for almost any cause.\n- trigger: a sudden event that starts something, often something bad. 'The price rise triggered a wave of complaints.'\n- give rise to: formal. It creates something new, often problems, questions or concerns. 'The new law has given rise to confusion.'\n- contribute to: one of several causes, not the only one. 'Remote work contributed to lower office costs.'\n- stem from: the root or origin of a problem. 'Most of our support tickets stem from one bug.'\n\nUse contribute to when you are not sure a cause is the whole story. It is accurate and sounds careful."
+      },
+      {
+        "heading": "Grammar after the verbs",
+        "body": "In lead to, contribute to and give rise to, the word to is a preposition. So it takes a noun or an -ing form, never a base verb:\n\n- lead to an increase / lead to higher costs / lead to people leaving\n- contribute to the problem / contribute to reducing waste\n- stem from a misunderstanding\n\nA very common error is 'lead to increase' or 'contribute to improve'. Fix it with a noun or -ing: 'lead to an increase', 'contribute to improving'.\n\nTrigger is a normal verb with a direct object and no preposition: 'trigger an alarm', not 'trigger to an alarm'."
+      },
+      {
+        "heading": "Chains of effects",
+        "body": "Real problems rarely have one effect. A knock-on effect is an indirect effect: one change causes another, which causes another. The pattern is have a knock-on effect on something: 'The late delivery had a knock-on effect on the whole schedule.' Americans also often say a ripple effect, which suggests the effect spreads widely.\n\nYou can show a chain with these verbs plus which and in turn: 'The supplier raised prices, which led to higher costs for us, which in turn triggered a price increase for our clients.' In turn marks the next link in the chain."
+      }
+    ],
+    "examples": [
+      { "text": "Most of the complaints stem from a single billing error.", "note": "effect first: stem from + root cause" },
+      { "text": "The price increase triggered a wave of cancellations.", "note": "a sudden start" },
+      { "text": "The new regulations have given rise to a lot of confusion among small businesses.", "note": "formal: creates something new" },
+      { "text": "Better onboarding contributed to a 20 percent drop in support calls.", "note": "one of several causes" },
+      { "text": "Skipping the testing phase led to several bugs in production." },
+      { "text": "The port closure had a knock-on effect on every order in our pipeline." }
+    ],
+    "language": [
+      { "phrase": "stem from", "meaning": "to come from or be caused by something; the root of a problem", "example": "Most of the delays stem from unclear requirements at the start." },
+      { "phrase": "give rise to", "meaning": "to cause something new to appear, often problems or questions; formal", "example": "The merger gave rise to concerns about job security." },
+      { "phrase": "trigger", "meaning": "to cause something to start suddenly", "example": "A single angry review triggered dozens of calls to our support line." },
+      { "phrase": "lead to", "meaning": "to cause something as a result; the most common neutral verb", "example": "Rushing the design phase usually leads to expensive changes later." },
+      { "phrase": "contribute to", "meaning": "to be one of the causes of something", "example": "Clear weekly updates contributed to the client's trust in us." },
+      { "phrase": "a knock-on effect", "meaning": "an indirect effect that causes further changes", "example": "The late approval had a knock-on effect on the whole launch schedule." },
+      { "phrase": "result in", "meaning": "to have something as a result; the cause comes first", "example": "The new checkout page resulted in 30 percent fewer abandoned carts." },
+      { "phrase": "a ripple effect", "meaning": "an effect that spreads and reaches more and more people or things", "example": "One supplier's bankruptcy had a ripple effect across the whole industry." }
+    ],
+    "mistakes": [
+      { "wrong": "Poor planning led to increase costs.", "right": "Poor planning led to increased costs.", "why": "To is a preposition here, so it needs a noun phrase or -ing, not a base verb." },
+      { "wrong": "The problem stems on a misunderstanding.", "right": "The problem stems from a misunderstanding.", "why": "The verb is always stem from." },
+      { "wrong": "The new process resulted from lower costs.", "right": "The new process resulted in lower costs.", "why": "Result in: the cause comes first. Result from: the effect comes first. Here the process is the cause." }
+    ],
+    "practice": [
+      {
+        "id": "l083-p1",
+        "kind": "mc",
+        "prompt": "Most of our support tickets ____ one confusing screen in the app.",
+        "options": ["stem from", "lead to", "give rise to", "trigger"],
+        "answer": "stem from",
+        "explanation": "The tickets are the effect and the screen is the root cause, so the effect-first verb stem from fits."
+      },
+      {
+        "id": "l083-p2",
+        "kind": "mc",
+        "prompt": "The sudden price change ____ a wave of complaints on social media.",
+        "options": ["triggered", "stemmed from", "resulted from", "contributed"],
+        "answer": "triggered",
+        "explanation": "A sudden event that starts a reaction: trigger. Contributed needs to, and the other two point the wrong way."
+      },
+      {
+        "id": "l083-p3",
+        "kind": "mc",
+        "prompt": "Higher fuel prices were only one factor, but they certainly ____ the rise in shipping costs.",
+        "options": ["contributed to", "stemmed from", "resulted from"],
+        "answer": "contributed to",
+        "explanation": "One of several causes: contribute to."
+      },
+      {
+        "id": "l083-p4",
+        "kind": "gap",
+        "prompt": "Skipping the code review ____ several bugs in the live app. (lead, past simple)",
+        "answer": "led to",
+        "accept": [],
+        "explanation": "Lead to + noun; the past simple is led to."
+      },
+      {
+        "id": "l083-p5",
+        "kind": "gap",
+        "prompt": "The new rules have given ____ to a lot of uncertainty among investors.",
+        "answer": "rise",
+        "accept": [],
+        "explanation": "The fixed phrase is give rise to: to cause something new, often a problem."
+      },
+      {
+        "id": "l083-p6",
+        "kind": "gap",
+        "prompt": "The late delivery had a knock-on ____ on the rest of the schedule.",
+        "answer": "effect",
+        "accept": [],
+        "explanation": "A knock-on effect is an indirect effect; the pattern is have a knock-on effect on something."
+      },
+      {
+        "id": "l083-p7",
+        "kind": "correct",
+        "prompt": "Better training contributed to reduce errors in the warehouse.",
+        "answer": "Better training contributed to reducing errors in the warehouse.",
+        "accept": ["Better training contributed to reduced errors in the warehouse.", "Better training contributed to fewer errors in the warehouse."],
+        "explanation": "To is a preposition in contribute to, so use -ing or a noun phrase, not a base verb."
+      },
+      {
+        "id": "l083-p8",
+        "kind": "correct",
+        "prompt": "The water damage resulted in a burst pipe in the ceiling.",
+        "answer": "The water damage resulted from a burst pipe in the ceiling.",
+        "accept": ["The water damage stemmed from a burst pipe in the ceiling.", "The water damage was caused by a burst pipe in the ceiling."],
+        "explanation": "The burst pipe is the cause and the damage is the effect, so the effect-first verb result from is needed."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe a real problem in your work or your city: where it stems from, what triggered it, what it has led to and any knock-on effects. Use at least four of today's verbs.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l083-e1",
+        "kind": "mc",
+        "prompt": "The misunderstanding ____ an unclear sentence in the contract.",
+        "options": ["stemmed from", "led to", "resulted in", "gave rise to"],
+        "answer": "stemmed from",
+        "explanation": "The misunderstanding is the effect and the sentence is its origin, so use the effect-first verb stem from."
+      },
+      {
+        "id": "l083-e2",
+        "kind": "gap",
+        "prompt": "Cutting the testing budget will probably ____ more bugs after launch. (two words, the cause comes first)",
+        "answer": "lead to",
+        "accept": ["result in"],
+        "explanation": "Cause first: lead to or result in + noun."
+      },
+      {
+        "id": "l083-e3",
+        "kind": "correct",
+        "prompt": "The new app led to increase sales in the first month.",
+        "answer": "The new app led to increased sales in the first month.",
+        "accept": ["The new app led to higher sales in the first month.", "The new app led to an increase in sales in the first month."],
+        "explanation": "After lead to, use a noun phrase, not a base verb: increased sales."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: stem", "word": "stem" },
+      { "type": "youglish", "label": "Hear it: give rise to", "phrase": "give rise to" },
+      { "type": "youtube", "label": "Watch: cause and effect vocabulary", "query": "cause and effect vocabulary lead to result in stem from english lesson" }
+    ],
+    "homework": "Read one news article today about a business or economic problem. Find two cause-and-effect verbs in it and write down each full phrase with its noun, for example 'triggered a sell-off'."
+  },
+  {
+    "id": "lesson-084",
+    "number": 84,
+    "week": 17,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Task 2: cause-effect and two-part questions",
+    "objective": "By the end of this lesson you can answer cause-effect and two-part questions fully, giving each part its own paragraph.",
+    "why": "In two-part questions, your Task Response score is limited if one part is missing or thin. A clear paragraph for each part is one of the fastest ways to move from band 6.5 to band 7 and above.",
+    "warmup": "Read this question: 'Many people now work from home. Why is this happening? Is it a positive or negative development?' How many things must you answer?",
+    "teach": [
+      {
+        "heading": "Spot every part of the question",
+        "body": "Two-part questions ask two different things in one task. Common patterns:\n\n- What are the causes? What are the effects?\n- Why is this happening? What can be done about it?\n- Why is this the case? Is this a positive or negative development?\n\nUnderline every question word and count the question marks. Each one is a job. The band descriptors say a band 6 answer addresses all parts, but some parts may be covered more fully than others, and a band 5 answer addresses the task only partially. So if one part is missing or thin, your score is capped, however good your English is."
+      },
+      {
+        "heading": "A four-paragraph plan",
+        "body": "The safest structure gives each question its own body paragraph:\n\n- Introduction: paraphrase the topic, then say briefly how you will answer both parts.\n- Body 1: the first question (for example, causes). Two causes, each explained.\n- Body 2: the second question (effects, solutions or your opinion). Open with a clear signal such as 'Turning to the second question,' or 'As for the effects,'.\n- Conclusion: one or two sentences that answer both parts again.\n\nIf the second part asks for your view ('Is this positive or negative?'), state your position in the introduction and keep it the same in the conclusion."
+      },
+      {
+        "heading": "Balance both parts",
+        "body": "Aim for about the same length in each body paragraph, roughly 100 to 120 words each. Many candidates write a long causes paragraph and then three short sentences on effects. Examiners see that as one part covered less fully.\n\nPlan before you write: two points for part one, two points for part two. Two well-explained points are better than four points in a list. For each point, give the idea, explain how it works, and add an example."
+      },
+      {
+        "heading": "Link causes to effects logically",
+        "body": "A strong answer shows how one thing leads to another. Use a short chain: cause, then how it works, then the effect.\n\n- Weak: 'One reason is technology. Another reason is cost.'\n- Strong: 'One reason is the spread of fast home internet. This has led to a situation where most office tasks can be done from anywhere, which in turn means companies need less office space.'\n\nPhrases like 'this has led to', 'one effect of this is that' and 'as a direct result' make the logic visible. Use each one once. Repeating the same linker in every sentence sounds mechanical."
+      }
+    ],
+    "examples": [
+      { "text": "There are several reasons why more young people are choosing to rent rather than buy.", "note": "opens the causes paragraph" },
+      { "text": "The rise in online shopping has led to the closure of many small stores." },
+      { "text": "Turning to the second question, the consequences of this trend are mostly negative.", "note": "a clear signal for part two" },
+      { "text": "One effect of this is that city centers become quieter in the evenings." },
+      { "text": "As a direct result, local governments receive less tax income." },
+      { "text": "This essay will first explain the main causes and then consider the effects on family life.", "note": "an introduction that promises both parts" }
+    ],
+    "language": [
+      { "phrase": "there are several reasons why", "meaning": "introduces a group of causes in a Task 2 essay", "example": "There are several reasons why people are moving away from big cities." },
+      { "phrase": "this has led to", "meaning": "this has caused, up to now", "example": "Cheap flights are now common, and this has led to a boom in short city breaks." },
+      { "phrase": "the consequences are", "meaning": "the results, usually serious ones, are", "example": "If nothing changes, the consequences are likely to be severe for coastal towns." },
+      { "phrase": "turning to the second question", "meaning": "now I will answer the second part of the task", "example": "Turning to the second question, I believe governments should act first." },
+      { "phrase": "one effect of this is that", "meaning": "one result of this situation is that", "example": "One effect of this is that children spend less time outdoors." },
+      { "phrase": "a direct result", "meaning": "a result caused immediately by something, with nothing else in between", "example": "Lower crime in the area was a direct result of better street lighting." }
+    ],
+    "mistakes": [
+      { "wrong": "One effect of this are that families spend less time together.", "right": "One effect of this is that families spend less time together.", "why": "The subject is one effect, which is singular, so use is." },
+      { "wrong": "This has led to increase the traffic in cities.", "right": "This has led to an increase in traffic in cities.", "why": "Led to needs a noun phrase after it: an increase in." },
+      { "wrong": "There are several reasons why do people move to cities.", "right": "There are several reasons why people move to cities.", "why": "After 'reasons why', use normal statement word order, not question order." }
+    ],
+    "practice": [
+      {
+        "id": "l084-p1",
+        "kind": "mc",
+        "prompt": "'Why do so many people change careers in their thirties? What are the effects of this?' This question has ____ parts to answer.",
+        "options": ["one", "two", "three"],
+        "answer": "two",
+        "explanation": "There are two questions: the reasons (why) and the effects. Each needs its own paragraph."
+      },
+      {
+        "id": "l084-p2",
+        "kind": "mc",
+        "prompt": "In a causes-and-solutions essay, the best place to discuss the solutions is ____.",
+        "options": ["in the second body paragraph", "only in the conclusion", "in the introduction only", "nowhere, if the causes are well explained"],
+        "answer": "in the second body paragraph",
+        "explanation": "Each part of the question gets its own body paragraph: causes in body 1, solutions in body 2."
+      },
+      {
+        "id": "l084-p3",
+        "kind": "mc",
+        "prompt": "____ the second question, there are several ways governments could respond.",
+        "options": ["Turning to", "Turning on", "Turn to", "Turned to"],
+        "answer": "Turning to",
+        "explanation": "The fixed signal for moving to part two is 'Turning to the second question,'."
+      },
+      {
+        "id": "l084-p4",
+        "kind": "gap",
+        "prompt": "Cheap smartphones are now everywhere, and this has ____ to a rise in screen time among children. (lead)",
+        "answer": "led",
+        "accept": [],
+        "explanation": "Present perfect of lead: has led to + noun."
+      },
+      {
+        "id": "l084-p5",
+        "kind": "gap",
+        "prompt": "There are several ____ why young people leave rural areas.",
+        "answer": "reasons",
+        "accept": [],
+        "explanation": "There are several reasons why + statement: a classic way to open a causes paragraph."
+      },
+      {
+        "id": "l084-p6",
+        "kind": "gap",
+        "prompt": "Poorer air quality is a ____ result of the increase in traffic. (meaning: immediate, with nothing in between)",
+        "answer": "direct",
+        "accept": [],
+        "explanation": "A direct result is caused immediately by something, with no other step in between."
+      },
+      {
+        "id": "l084-p7",
+        "kind": "correct",
+        "prompt": "One effect of this are that small shops lose customers.",
+        "answer": "One effect of this is that small shops lose customers.",
+        "accept": [],
+        "explanation": "The subject is one effect (singular), so the verb is is."
+      },
+      {
+        "id": "l084-p8",
+        "kind": "correct",
+        "prompt": "There are several reasons why are people working longer hours.",
+        "answer": "There are several reasons why people are working longer hours.",
+        "accept": [],
+        "explanation": "After reasons why, use statement order: subject, then verb."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to plan and start this essay: 'More and more people are working for themselves rather than for a company. Why is this happening? What effects does it have?' Write one introduction sentence, then a topic sentence and one developed point for each part.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l084-e1",
+        "kind": "mc",
+        "prompt": "A question asks: 'What are the causes of this problem, and what measures could be taken to solve it?' The best plan is ____.",
+        "options": ["one body paragraph on causes and one on solutions", "three body paragraphs on causes", "one paragraph that mixes causes and solutions", "an opinion essay that skips the causes"],
+        "answer": "one body paragraph on causes and one on solutions",
+        "explanation": "Two parts, two body paragraphs, so both parts are covered fully and in balance."
+      },
+      {
+        "id": "l084-e2",
+        "kind": "gap",
+        "prompt": "____ to the second question, I believe the effects are largely positive. (turn)",
+        "answer": "Turning",
+        "accept": [],
+        "explanation": "'Turning to the second question' signals clearly that part two of the answer starts here."
+      },
+      {
+        "id": "l084-e3",
+        "kind": "correct",
+        "prompt": "This has lead to a sharp rise in housing costs.",
+        "answer": "This has led to a sharp rise in housing costs.",
+        "accept": [],
+        "explanation": "The past participle of lead is led: this has led to."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: two-part questions in Task 2", "query": "IELTS writing task 2 two part question structure band 8" },
+      { "type": "source", "label": "Read: official IELTS Writing sample tasks", "id": "src-27" },
+      { "type": "source", "label": "Read: how Task Response is scored", "id": "src-28" }
+    ],
+    "homework": "Find one two-part Task 2 question online. Don't write the essay. Write a four-line plan with two points for each part, and check that both parts are equally strong."
+  },
+  {
+    "id": "lesson-085",
+    "number": 85,
+    "week": 17,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Discourse markers: actually, basically, I mean",
+    "objective": "By the end of this lesson you can use common spoken discourse markers correctly to correct, simplify and clarify.",
+    "why": "Native speakers use small words like actually and I mean to steer a conversation: to correct, simplify or be fair. Used well, they make you sound natural and help your IELTS fluency score. Used wrongly or too often, they sound odd.",
+    "warmup": "Do you ever use 'actually' to mean 'now' or 'at the moment'? In English it doesn't mean that. What do you think it really means?",
+    "teach": [
+      {
+        "heading": "Actually: correcting and surprising",
+        "body": "Actually means 'in fact' or 'the truth is'. Use it to:\n\n- correct someone gently: 'Actually, the meeting is at three, not two.'\n- give information that is different from what people expect: 'It sounds hard, but it's actually pretty simple.'\n- change your mind: 'Actually, let's do Tuesday instead.'\n\nIt does not mean 'currently' or 'at the moment'. 'Actually, I work in sales' means 'You may think otherwise, but I work in sales.' If you mean now, say currently, right now or at the moment.\n\nA soft 'Actually,' at the start makes a correction sound polite rather than blunt."
+      },
+      {
+        "heading": "Basically and I mean: simplifying and clarifying",
+        "body": "Basically introduces a short, simple version of something complicated: 'Basically, we need the client to sign before we can start.' It tells the listener: here is the main point.\n\nI mean helps you explain, strengthen or fix what you just said: 'The meeting was long. I mean, really long, three hours.' Or: 'We can do it on Monday, I mean Tuesday.' It is a repair tool: you add detail or correct yourself without stopping.\n\nBoth are very common, and that is the danger. Basically in every answer sounds lazy, and I mean at the start of every sentence sounds nervous. Use each one only when you are really simplifying or clarifying."
+      },
+      {
+        "heading": "To be fair, you know what, and right, so",
+        "body": "To be fair adds balance. You have just criticized something, and now you admit a good point on the other side: 'The service was slow. To be fair, they were very busy.' It makes you sound reasonable, which helps with clients and in IELTS Speaking Part 3.\n\nYou know what introduces a new idea or a sudden decision: 'You know what? Let's just call them now.'\n\nRight, so organizes the talk. Use it to move to the next point or to restart after a pause: 'Right, so, next item: the budget.' Say it with a short pause after right, and a slightly falling tone."
+      }
+    ],
+    "examples": [
+      { "text": "Actually, the deadline is Friday, not Thursday. I just checked.", "note": "a polite correction" },
+      { "text": "It looks complicated, but it's actually pretty easy to set up.", "note": "surprising information" },
+      { "text": "Basically, we need two more weeks and a little more budget.", "note": "the simple version" },
+      { "text": "They were late again. I mean, this is the third time this month.", "note": "clarifying and adding strength" },
+      { "text": "The price is high. To be fair, though, the quality is excellent.", "note": "balance after a criticism" },
+      { "text": "Right, so, let's move on to the timeline.", "note": "moving to the next point" }
+    ],
+    "language": [
+      { "phrase": "actually", "meaning": "in fact; used to correct something or to say something surprising", "example": "Actually, I think we already sent that invoice last week." },
+      { "phrase": "basically", "meaning": "in simple terms; here is the main point", "example": "Basically, the client wants it cheaper and faster." },
+      { "phrase": "I mean", "meaning": "used to explain, add to or correct what you just said", "example": "It was a good meeting. I mean, we didn't agree on everything, but it was productive." },
+      { "phrase": "you know what", "meaning": "used to introduce a new idea or a sudden decision", "example": "You know what? Let's skip the slides and just talk it through." },
+      { "phrase": "right, so", "meaning": "used to move to the next point or restart a conversation", "example": "Right, so, where were we? Oh yes, the budget." },
+      { "phrase": "to be fair", "meaning": "used to add a point that makes a criticism more balanced", "example": "The app has a few bugs, but to be fair, it's only been out a week." }
+    ],
+    "mistakes": [
+      { "wrong": "Actually I'm working at a bank, but next year I'll change jobs.", "right": "Currently I'm working at a bank, but next year I'll change jobs.", "why": "Actually means 'in fact', not 'now'. For the present time, use currently or at the moment." },
+      { "wrong": "The hotel was dirty. To be fair, the staff were rude too.", "right": "The hotel was dirty. To be fair, the location was great.", "why": "To be fair introduces a point on the other side, not more criticism." },
+      { "wrong": "Basically, basically the main thing is, basically, the price.", "right": "Basically, the main thing is the price.", "why": "Use basically once, to introduce the simple version. Repeating it makes it a filler." }
+    ],
+    "practice": [
+      {
+        "id": "l085-p1",
+        "kind": "mc",
+        "prompt": "A: The meeting's at two, right? B: ____, it's at three. They moved it.",
+        "options": ["Actually", "Basically", "To be fair", "You know what"],
+        "answer": "Actually",
+        "explanation": "B is gently correcting A's information, which is the main job of actually."
+      },
+      {
+        "id": "l085-p2",
+        "kind": "mc",
+        "prompt": "I'm ____ working on a project for a client in Dubai. It started last month. (meaning: at the present time)",
+        "options": ["currently", "actually", "basically"],
+        "answer": "currently",
+        "explanation": "Actually doesn't mean now. For the present time, use currently."
+      },
+      {
+        "id": "l085-p3",
+        "kind": "mc",
+        "prompt": "The new manager is very strict. ____, she's only been here a week, so she's still learning.",
+        "options": ["To be fair", "Basically", "Right, so", "You know what"],
+        "answer": "To be fair",
+        "explanation": "After a criticism, to be fair adds a point on the other side to make the view balanced."
+      },
+      {
+        "id": "l085-p4",
+        "kind": "gap",
+        "prompt": "The contract is long, but ____, it says we get paid in three stages. (simplifying, one word)",
+        "answer": "basically",
+        "accept": ["essentially"],
+        "explanation": "Basically introduces the simple version of something long or complicated."
+      },
+      {
+        "id": "l085-p5",
+        "kind": "gap",
+        "prompt": "We can meet on Monday, I ____ Tuesday. Monday's a holiday.",
+        "answer": "mean",
+        "accept": [],
+        "explanation": "I mean lets you correct yourself mid-sentence without stopping."
+      },
+      {
+        "id": "l085-p6",
+        "kind": "gap",
+        "prompt": "____ what? Let's just call them right now instead of writing another email. (two words)",
+        "answer": "You know",
+        "accept": [],
+        "explanation": "You know what introduces a sudden decision or new idea."
+      },
+      {
+        "id": "l085-p7",
+        "kind": "correct",
+        "prompt": "It looks difficult, but it's actual quite easy.",
+        "answer": "It looks difficult, but it's actually quite easy.",
+        "accept": ["It looks difficult, but it is actually quite easy.", "It looks difficult but it's actually quite easy."],
+        "explanation": "The marker is the adverb actually, not the adjective actual."
+      },
+      {
+        "id": "l085-p8",
+        "kind": "correct",
+        "prompt": "To be fairly, they did warn us about the delay.",
+        "answer": "To be fair, they did warn us about the delay.",
+        "accept": ["To be fair they did warn us about the delay."],
+        "explanation": "The fixed phrase is to be fair, with the adjective fair."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to talk for one minute about a recent problem at work. Correct one detail with 'actually', give the simple version with 'basically', clarify with 'I mean', and balance your view with 'to be fair'. Record yourself and listen back.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l085-e1",
+        "kind": "mc",
+        "prompt": "I'm ____ a project manager. Before that, I worked in sales. (meaning: now)",
+        "options": ["currently", "actually", "basically", "to be fair"],
+        "answer": "currently",
+        "explanation": "Actually means 'in fact', not 'now'. For the present time, use currently."
+      },
+      {
+        "id": "l085-e2",
+        "kind": "gap",
+        "prompt": "A: Your office is in New York, right? B: ____, it's in New Jersey, just across the river. (polite correction, one word)",
+        "answer": "Actually",
+        "accept": [],
+        "explanation": "Actually gently corrects what the other person said."
+      },
+      {
+        "id": "l085-e3",
+        "kind": "mc",
+        "prompt": "The hotel was far from the center. ____, the price was very low.",
+        "options": ["To be fair", "Basically", "Right, so", "You know what"],
+        "answer": "To be fair",
+        "explanation": "To be fair adds a positive point after a criticism, to make the view balanced."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: discourse markers in spoken English", "query": "discourse markers spoken english actually basically I mean" },
+      { "type": "youglish", "label": "Hear it: to be fair", "phrase": "to be fair" },
+      { "type": "youglish", "label": "Hear it: I mean", "phrase": "I mean" }
+    ],
+    "homework": "On your next call, listen to the other person and notice each time they say actually, basically or I mean. Write down one sentence and what the marker was doing: correcting, simplifying or clarifying."
+  },
+  {
+    "id": "lesson-086",
+    "number": 86,
+    "week": 18,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Building long noun phrases",
+    "objective": "By the end of this lesson you can pack information into noun phrases with modifiers before and after the noun.",
+    "why": "Academic and business English packs a lot of information into nouns. 'A significant increase in demand' says in five words what B2 speakers say in a whole clause, and IELTS Task 1 and client reports rely on this style.",
+    "warmup": "How could you say 'Sales of phones increased quickly' as a phrase that starts with 'the rapid'?",
+    "teach": [
+      {
+        "heading": "Before the noun: adverbs, adjectives and nouns",
+        "body": "A noun phrase has one main noun, the head. You can add information before it:\n\n- an adjective: a significant increase\n- an adverb + adjective: a fully integrated system\n- a noun used like an adjective: a payment system, a delivery window\n- a possessive: last quarter's results, the client's feedback\n\nThe usual order is: determiner, adverb, adjective, noun modifier, head. So: a / fully / integrated / payment / system.\n\nA noun used before another noun is normally singular: a price list, not a prices list; a ticket system, not a tickets system. A few fixed words like sales stay plural: a sales team."
+      },
+      {
+        "heading": "Number + noun compounds",
+        "body": "When a number and a noun come before another noun, join them with a hyphen and keep the noun singular:\n\n- a three-month delay (not a three-months delay)\n- a 20-page report\n- a two-hour meeting\n- a five-year contract\n\nThis works because the number + noun is acting like an adjective, and adjectives in English never take a plural -s.\n\nThe same idea with a possessive keeps the plural and has no hyphen: 'two weeks' notice'. In business English, the hyphen form is far more common: 'a three-month delay'."
+      },
+      {
+        "heading": "After the noun: prepositions, relative clauses and participles",
+        "body": "You can also add information after the head noun:\n\n- a prepositional phrase: the growth in mobile sales, the cost of shipping\n- a relative clause: the number of users who signed up\n- a participle phrase (a shorter relative clause): the users signing up this month, the report published last week\n\nPrepositions matter. With increase, decrease, rise, fall, growth and drop, use in for the thing that changes and of for the amount:\n\n- an increase in demand\n- an increase of 15 percent\n- a 15 percent increase in demand"
+      },
+      {
+        "heading": "Agreement: find the head noun",
+        "body": "In a long noun phrase, the verb agrees with the head noun, not with the noun closest to the verb:\n\n- The number of users who signed up last month is growing. (head: number)\n- The cost of the new servers was higher than expected. (head: cost)\n- A number of users have complained. (a number of = several, so plural)\n\nWhen you build a long subject, say it in your head without the extras: 'The number ... is.' 'The cost ... was.' This one check prevents most agreement mistakes in Task 1 and in reports."
+      }
+    ],
+    "examples": [
+      { "text": "We're working with a three-month delivery window, so please order early.", "note": "number + singular noun, with a hyphen" },
+      { "text": "The rapid growth in mobile sales surprised everyone on the team.", "note": "growth in + the thing that grows" },
+      { "text": "There has been a significant increase in demand since the price cut." },
+      { "text": "The number of users who signed up last week is the highest this year.", "note": "the verb agrees with number: is" },
+      { "text": "We've installed a fully integrated payment system in all three stores.", "note": "adverb + adjective + noun + head" },
+      { "text": "Last quarter's results were better than the board expected." }
+    ],
+    "language": [
+      { "phrase": "a three-month delivery window", "meaning": "a period of three months in which delivery will happen", "example": "The supplier gave us a three-month delivery window for the new machines." },
+      { "phrase": "the rapid growth in mobile sales", "meaning": "the fact that mobile sales grew quickly", "example": "The rapid growth in mobile sales forced us to redesign the website." },
+      { "phrase": "a significant increase in demand", "meaning": "a large rise in how much people want or buy something", "example": "We expect a significant increase in demand before the holidays." },
+      { "phrase": "the number of users who signed up", "meaning": "how many users registered", "example": "The number of users who signed up in March has doubled." },
+      { "phrase": "a fully integrated payment system", "meaning": "a payment system that works completely with all the other systems", "example": "The new store has a fully integrated payment system, so stock updates automatically." },
+      { "phrase": "last quarter's results", "meaning": "the financial results of the previous three months", "example": "Last quarter's results show steady growth in all regions." }
+    ],
+    "mistakes": [
+      { "wrong": "We had a three-months delay on the project.", "right": "We had a three-month delay on the project.", "why": "A number + noun before another noun acts like an adjective, so it stays singular." },
+      { "wrong": "There was a sharp increase of demand in May.", "right": "There was a sharp increase in demand in May.", "why": "Use in for the thing that increases and of for the amount: an increase of 10 percent." },
+      { "wrong": "The number of complaints have dropped.", "right": "The number of complaints has dropped.", "why": "The head noun is number (singular), so the verb is singular." }
+    ],
+    "practice": [
+      {
+        "id": "l086-p1",
+        "kind": "mc",
+        "prompt": "The client agreed to a ____ contract.",
+        "options": ["two-year", "two-years", "two years'", "two-year's"],
+        "answer": "two-year",
+        "explanation": "Number + noun before another noun: hyphen and singular, a two-year contract."
+      },
+      {
+        "id": "l086-p2",
+        "kind": "mc",
+        "prompt": "There has been a sharp rise ____ the cost of raw materials.",
+        "options": ["in", "of", "on", "at"],
+        "answer": "in",
+        "explanation": "A rise in + the thing that rises. Of is for the amount: a rise of 5 percent."
+      },
+      {
+        "id": "l086-p3",
+        "kind": "mc",
+        "prompt": "The number of orders that came in last week ____ higher than usual.",
+        "options": ["was", "were", "have been"],
+        "answer": "was",
+        "explanation": "The head noun is number, which is singular: the number ... was."
+      },
+      {
+        "id": "l086-p4",
+        "kind": "gap",
+        "prompt": "We need a ____ break between the two sessions. (15 / minute)",
+        "answer": "15-minute",
+        "accept": ["fifteen-minute"],
+        "explanation": "Number + noun before another noun takes a hyphen and stays singular."
+      },
+      {
+        "id": "l086-p5",
+        "kind": "gap",
+        "prompt": "Prices went up by 8 percent last year. That's an increase ____ 8 percent. (preposition)",
+        "answer": "of",
+        "accept": [],
+        "explanation": "Use of for the size of the change: an increase of 8 percent."
+      },
+      {
+        "id": "l086-p6",
+        "kind": "gap",
+        "prompt": "The report ____ last week contains all the figures you need. (publish, participle)",
+        "answer": "published",
+        "accept": [],
+        "explanation": "A past participle phrase after the noun is a short relative clause: the report (that was) published last week."
+      },
+      {
+        "id": "l086-p7",
+        "kind": "correct",
+        "prompt": "We're building a new tickets system for customer support.",
+        "answer": "We're building a new ticket system for customer support.",
+        "accept": ["We are building a new ticket system for customer support.", "We're building a new ticketing system for customer support."],
+        "explanation": "A noun used before another noun is normally singular: a ticket system."
+      },
+      {
+        "id": "l086-p8",
+        "kind": "correct",
+        "prompt": "The cost of the new laptops were higher than we expected.",
+        "answer": "The cost of the new laptops was higher than we expected.",
+        "accept": [],
+        "explanation": "The head noun is cost (singular), not laptops, so the verb is was."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short summary of recent numbers from your work (sales, clients, projects or hours). Pack information into long noun phrases: use at least one number + noun compound, one phrase with 'increase in' or 'growth in', and one subject that starts with 'The number of'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l086-e1",
+        "kind": "mc",
+        "prompt": "Unfortunately, the shipment is facing a ____ delay.",
+        "options": ["six-week", "six-weeks", "six weeks", "six-weeks'"],
+        "answer": "six-week",
+        "explanation": "Number + noun before another noun: hyphen and singular, a six-week delay."
+      },
+      {
+        "id": "l086-e2",
+        "kind": "gap",
+        "prompt": "We've seen a significant increase ____ demand since the summer. (preposition)",
+        "answer": "in",
+        "accept": [],
+        "explanation": "An increase in + the thing that increases."
+      },
+      {
+        "id": "l086-e3",
+        "kind": "correct",
+        "prompt": "The number of users who signed up last month have doubled.",
+        "answer": "The number of users who signed up last month has doubled.",
+        "accept": [],
+        "explanation": "The head noun is number, so the verb is singular: has doubled."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: noun phrases in academic writing", "query": "complex noun phrases academic writing english grammar" },
+      { "type": "youtube", "label": "Watch: compound adjectives with numbers", "query": "compound adjectives with numbers a three-month delay english grammar" },
+      { "type": "youglish", "label": "Hear it: increase in demand", "phrase": "increase in demand" }
+    ],
+    "homework": "Take two sentences from a recent report or email and turn each one into a single noun phrase, for example 'Sales of phones grew quickly' into 'the rapid growth in phone sales'."
+  },
+  {
+    "id": "lesson-087",
+    "number": 87,
+    "week": 18,
+    "stage": 2,
+    "focus": "function",
+    "title": "Presenting numbers on calls and in reports",
+    "objective": "By the end of this lesson you can present figures clearly and explain what they mean for the client.",
+    "why": "Clients remember the story behind a number, not the number itself. Presenting figures clearly, rounding them sensibly and saying what they mean is what makes you sound like an advisor rather than a reporter.",
+    "warmup": "If your sales went from 400 to 448 units, how would you say that to a client in one short sentence?",
+    "teach": [
+      {
+        "heading": "Point people to the visual",
+        "body": "On a call or in a report, guide people's eyes before you give the number. Otherwise they are still looking for the right line while you talk.\n\n- As you can see from the chart, ...\n- If you look at the blue line, ...\n- The table on page 3 shows ...\n- On the right-hand side, you'll see ...\n\nThen give one number at a time, with a short pause after it. On a call, say the exact number and then a simpler version: 'We had 4,812 sign-ups, so just under five thousand.'"
+      },
+      {
+        "heading": "Round and approximate",
+        "body": "Exact numbers are hard to hear. Round them and use words that show how close you are:\n\n- roughly / about / around: roughly a third, about 200\n- just under / just over: 38 percent is just under 40 percent\n- well over / well under: 75 percent is well over half\n- nearly / almost: 98 is nearly 100\n\nFractions are easier for listeners than percentages: 'roughly a third' for 32 percent, 'about half' for 49 percent, 'three out of four clients' for 76 percent.\n\nUse percent after a number (12 percent) and percentage without a number (a large percentage of our clients)."
+      },
+      {
+        "heading": "Compare periods",
+        "body": "Clients want to know: is this better or worse than before? Use these patterns:\n\n- up / down 12 percent year over year (compared with the same time last year)\n- up 5 percent quarter over quarter, or month over month\n- revenue rose from $2 million to $2.4 million\n- that's down from 15 percent last year\n\nPrepositions: rise or fall by for the size of the change (rose by 12 percent), to for the new level (rose to $2.4 million), and from for the old level. In writing, year over year is often shortened to YoY."
+      },
+      {
+        "heading": "Say what the number means",
+        "body": "A number alone is not a message. After every important figure, explain why it matters:\n\n- Let me put that in context: the industry average is 4 percent.\n- This represents about 300 new customers a month.\n- The key takeaway is that the campaign paid for itself in six weeks.\n\nOne strong takeaway at the end of a section is better than ten numbers. Before any call, ask yourself: if the client remembers only one thing, what should it be? Then say that thing clearly, and say it last."
+      }
+    ],
+    "examples": [
+      { "text": "As you can see from the chart, traffic jumped right after the launch." },
+      { "text": "Sales are up 12 percent year over year, which is our best result since 2021.", "note": "compared with the same period last year" },
+      { "text": "Roughly a third of your customers buy on their phones.", "note": "33 percent is easier to hear as a fraction" },
+      { "text": "Let me put that in context: most companies in your sector lose about 8 percent." },
+      { "text": "This represents an extra $40,000 in revenue each quarter." },
+      { "text": "The key takeaway is that small changes to checkout made a big difference.", "note": "end with one clear message" }
+    ],
+    "language": [
+      { "phrase": "as you can see from the chart", "meaning": "please look at the chart; it shows this", "example": "As you can see from the chart, returns dropped after we changed suppliers." },
+      { "phrase": "the key takeaway", "meaning": "the most important point to remember", "example": "The key takeaway is that mobile users now spend more than desktop users." },
+      { "phrase": "up 12 percent year over year", "meaning": "12 percent higher than at the same time last year", "example": "Online orders are up 12 percent year over year." },
+      { "phrase": "roughly a third", "meaning": "about 33 percent", "example": "Roughly a third of our support tickets are about passwords." },
+      { "phrase": "let me put that in context", "meaning": "let me compare it with something so you understand what it means", "example": "We spent $8,000 on ads. Let me put that in context: that's less than one new client's annual fee." },
+      { "phrase": "this represents", "meaning": "this is equal to; this means", "example": "This represents a saving of about $500 a month." },
+      { "phrase": "just under", "meaning": "a little less than", "example": "We closed just under 200 deals this year." }
+    ],
+    "mistakes": [
+      { "wrong": "Our revenue increased of 10 percent.", "right": "Our revenue increased by 10 percent.", "why": "Use by for the size of a change after the verb." },
+      { "wrong": "A large percent of our clients are in Europe.", "right": "A large percentage of our clients are in Europe.", "why": "Percent follows a number. Without a number, use percentage." },
+      { "wrong": "Sales are up 12 percent than last year.", "right": "Sales are up 12 percent year over year.", "why": "Up is not a comparative, so it can't take than. Use year over year, or 'compared with last year'." }
+    ],
+    "practice": [
+      {
+        "id": "l087-p1",
+        "kind": "mc",
+        "prompt": "____ from the chart, most sign-ups happen on Mondays.",
+        "options": ["As you can see", "Like you can see", "How you can see", "As you see it"],
+        "answer": "As you can see",
+        "explanation": "The fixed phrase for pointing to a visual is as you can see from the chart."
+      },
+      {
+        "id": "l087-p2",
+        "kind": "mc",
+        "prompt": "We got 38 percent of the votes, which is ____ 40 percent.",
+        "options": ["just under", "well over", "roughly double", "just over"],
+        "answer": "just under",
+        "explanation": "38 is a little less than 40: just under."
+      },
+      {
+        "id": "l087-p3",
+        "kind": "mc",
+        "prompt": "A large ____ of our customers pay by card.",
+        "options": ["percentage", "percent", "percents"],
+        "answer": "percentage",
+        "explanation": "Without a number before it, use percentage."
+      },
+      {
+        "id": "l087-p4",
+        "kind": "gap",
+        "prompt": "Revenue is up 9 percent year ____ year.",
+        "answer": "over",
+        "accept": [],
+        "explanation": "Year over year = compared with the same period last year."
+      },
+      {
+        "id": "l087-p5",
+        "kind": "gap",
+        "prompt": "Our costs rose ____ 5 percent, from $20,000 to $21,000. (preposition)",
+        "answer": "by",
+        "accept": [],
+        "explanation": "Use by for the size of the change. To would give the new level, and the new level here is $21,000."
+      },
+      {
+        "id": "l087-p6",
+        "kind": "gap",
+        "prompt": "Let me put that ____ context: the industry average is only 2 percent.",
+        "answer": "in",
+        "accept": ["into"],
+        "explanation": "Put something in context = compare it with something so its meaning is clear."
+      },
+      {
+        "id": "l087-p7",
+        "kind": "correct",
+        "prompt": "A large percent of our users are under 30.",
+        "answer": "A large percentage of our users are under 30.",
+        "accept": [],
+        "explanation": "Percent needs a number before it. With an adjective like large, use percentage."
+      },
+      {
+        "id": "l087-p8",
+        "kind": "correct",
+        "prompt": "Roughly the third of our clients are in Texas.",
+        "answer": "Roughly a third of our clients are in Texas.",
+        "accept": ["Roughly one third of our clients are in Texas.", "Roughly one-third of our clients are in Texas."],
+        "explanation": "Fractions take a or one: a third, a quarter, one half."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to present three real numbers from your work (sales, hours, projects or clients) as if you were on a call. For each one, round it, compare it with an earlier period and say what it means for the client. Finish with the key takeaway.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l087-e1",
+        "kind": "mc",
+        "prompt": "About 32 percent of our leads come from referrals, so ____ a third.",
+        "options": ["roughly", "well over", "far below", "exactly"],
+        "answer": "roughly",
+        "explanation": "32 percent is close to 33 percent, so roughly a third."
+      },
+      {
+        "id": "l087-e2",
+        "kind": "gap",
+        "prompt": "This ____ a saving of about $300 per order. (meaning: is equal to, present simple)",
+        "answer": "represents",
+        "accept": [],
+        "explanation": "This represents = this is equal to; it explains what a number means for the client."
+      },
+      {
+        "id": "l087-e3",
+        "kind": "correct",
+        "prompt": "Sales increased of 20 percent compared with last year.",
+        "answer": "Sales increased by 20 percent compared with last year.",
+        "accept": ["Sales increased by 20 percent compared to last year."],
+        "explanation": "After increase as a verb, use by for the size of the change."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Listen: The Indicator from Planet Money", "id": "src-04" },
+      { "type": "youtube", "label": "Watch: presenting data and charts", "query": "how to present data and charts in english business presentation phrases" },
+      { "type": "youglish", "label": "Hear it: year over year", "phrase": "year over year" }
+    ],
+    "homework": "Pick one number from your work today. Write three sentences: the number rounded, a comparison with last month or last year, and what it means. Then say them out loud once."
+  },
+  {
+    "id": "lesson-088",
+    "number": 88,
+    "week": 18,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Describing trends and changes",
+    "objective": "By the end of this lesson you can describe dramatic and small changes with vivid but accurate verbs.",
+    "why": "You already have rise, fall and peak. At C1, examiners and clients expect a wider and more precise range: verbs that show the speed, size and pattern of a change, chosen for accuracy rather than drama.",
+    "warmup": "Think of a number in your life that went up and down a lot this year, such as gas prices or your work hours. Which verb would you use for it?",
+    "teach": [
+      {
+        "heading": "Big, fast changes: soar and plummet",
+        "body": "Soar means to rise very quickly to a high level. Plummet means to fall very quickly and a long way. Both are strong, so save them for large, sudden changes: 'Shares soared 40 percent in a week.' 'Bookings plummeted when the border closed.'\n\nBoth are intransitive: the thing itself soars or plummets. You can't soar something, and there is no passive. Say 'Prices soared', never 'Prices were soared'.\n\nSpelling: soared, soaring; plummeted, plummeting (two m's, one t).\n\nUsing soar for a 3 percent rise sounds strange and, in IELTS, inaccurate."
+      },
+      {
+        "heading": "Stopping: plateau and level off",
+        "body": "Plateau as a verb means to stop rising and stay at about the same level for a while, usually after a period of growth: 'Our sign-ups plateaued at around 2,000 a month.' As a noun: reach a plateau, hit a plateau.\n\nLevel off (or level out) is similar. It describes the moment a rise or fall slows and becomes flat: 'After rising for three years, prices leveled off in 2025.' American spelling: leveled, leveling, with one l.\n\nCompare: remained stable describes a whole period with no change. Leveled off describes a change that becomes flat after a rise or a fall."
+      },
+      {
+        "heading": "Ups and downs: fluctuate",
+        "body": "Fluctuate means to go up and down many times, in an irregular way: 'Fuel prices fluctuated throughout the year.' Use between ... and ... for the range: 'Demand fluctuated between 300 and 500 units a week.'\n\nThe noun is fluctuation: 'There were sharp fluctuations in the exchange rate.' Add an adverb to show how much: fluctuated wildly, fluctuated slightly."
+      },
+      {
+        "heading": "Small changes: a slight dip and friends",
+        "body": "Not every change is dramatic. For small changes, use:\n\n- a slight dip: a small, short fall, often followed by recovery. 'There was a slight dip in sales in February.'\n- edge up / edge down: to rise or fall a little, slowly. 'Unemployment edged up to 4.2 percent.'\n- a marginal increase: a very small increase.\n\nAccurate small words often impress more than dramatic ones. A good rule: match the size of the word to the size of the change."
+      }
+    ],
+    "examples": [
+      { "text": "After the product went viral, orders soared from 50 to 900 a day.", "note": "a huge, fast rise" },
+      { "text": "Ticket sales plummeted when the event was moved online." },
+      { "text": "Our monthly sign-ups have plateaued at about 1,500.", "note": "stopped growing, now flat" },
+      { "text": "Home prices rose for five years and then leveled off in 2024.", "note": "American spelling: leveled" },
+      { "text": "The exchange rate fluctuated between 1.05 and 1.15 throughout the year." },
+      { "text": "There was a slight dip in traffic over the holidays, but it recovered in January." }
+    ],
+    "language": [
+      { "phrase": "plummet", "meaning": "to fall very quickly and by a large amount", "example": "Our ad costs plummeted after we switched platforms." },
+      { "phrase": "soar", "meaning": "to rise very quickly to a high level", "example": "Demand for the course soared after the article came out." },
+      { "phrase": "plateau", "meaning": "to stop growing and stay at about the same level", "example": "Our growth plateaued in the third quarter, so we changed our strategy." },
+      { "phrase": "fluctuate", "meaning": "to go up and down in an irregular way", "example": "My monthly income fluctuates depending on the number of projects." },
+      { "phrase": "level off", "meaning": "to stop rising or falling and become steady", "example": "Complaints rose after the update but leveled off within two weeks." },
+      { "phrase": "a slight dip", "meaning": "a small, temporary fall", "example": "We saw a slight dip in orders in August, which is normal for us." },
+      { "phrase": "edge up", "meaning": "to rise slowly and by a small amount", "example": "Interest rates edged up again this month." }
+    ],
+    "mistakes": [
+      { "wrong": "Sales were plummeted after the scandal.", "right": "Sales plummeted after the scandal.", "why": "Plummet is intransitive, so it has no passive form." },
+      { "wrong": "Prices fluctuated from 10 to 20 dollars.", "right": "Prices fluctuated between 10 and 20 dollars.", "why": "Fluctuate means moving up and down within a range, so use between ... and ..." },
+      { "wrong": "There was a slightly dip in profits.", "right": "There was a slight dip in profits.", "why": "Dip is a noun here, so it needs the adjective slight, not the adverb slightly." }
+    ],
+    "practice": [
+      {
+        "id": "l088-p1",
+        "kind": "mc",
+        "prompt": "After a celebrity posted about our product, sales ____ overnight.",
+        "options": ["soared", "plateaued", "edged up", "leveled off"],
+        "answer": "soared",
+        "explanation": "A sudden, very large rise: soar."
+      },
+      {
+        "id": "l088-p2",
+        "kind": "mc",
+        "prompt": "The temperature ____ between 15 and 25 degrees all week.",
+        "options": ["fluctuated", "soared", "plummeted", "leveled off"],
+        "answer": "fluctuated",
+        "explanation": "Going up and down within a range: fluctuate between ... and ..."
+      },
+      {
+        "id": "l088-p3",
+        "kind": "mc",
+        "prompt": "Membership grew quickly for two years and then ____ at around 10,000.",
+        "options": ["plateaued", "fluctuated", "soared", "plummeted"],
+        "answer": "plateaued",
+        "explanation": "It stopped growing and stayed at the same level: plateau at + number."
+      },
+      {
+        "id": "l088-p4",
+        "kind": "gap",
+        "prompt": "The share price ____ by 60 percent in a single day after the bad news. (fall very fast, starts with p)",
+        "answer": "plummeted",
+        "accept": ["plunged"],
+        "explanation": "A very fast, very large fall: plummeted (two m's, one t)."
+      },
+      {
+        "id": "l088-p5",
+        "kind": "gap",
+        "prompt": "There was a slight ____ in sales in January, but they recovered in February. (a small, short fall, three letters)",
+        "answer": "dip",
+        "accept": [],
+        "explanation": "A slight dip is a small, temporary fall."
+      },
+      {
+        "id": "l088-p6",
+        "kind": "gap",
+        "prompt": "After rising sharply, inflation finally leveled ____ last spring.",
+        "answer": "off",
+        "accept": ["out"],
+        "explanation": "Level off (or level out) = stop rising and become steady."
+      },
+      {
+        "id": "l088-p7",
+        "kind": "correct",
+        "prompt": "Our profits were soared last year thanks to the new contract.",
+        "answer": "Our profits soared last year thanks to the new contract.",
+        "accept": [],
+        "explanation": "Soar is intransitive and has no passive: profits soared."
+      },
+      {
+        "id": "l088-p8",
+        "kind": "correct",
+        "prompt": "Unemployment fluctuated from 4 and 6 percent over the decade.",
+        "answer": "Unemployment fluctuated between 4 and 6 percent over the decade.",
+        "accept": [],
+        "explanation": "Fluctuate takes between ... and ... for the range."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe how three numbers in your work or life changed over the last year (for example, income, workload, prices or clients). Use at least four of today's words, and match the size of each word to the size of the change.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l088-e1",
+        "kind": "mc",
+        "prompt": "Visitor numbers rose steadily until 2022 and then ____ at about 3 million a year.",
+        "options": ["leveled off", "soared", "fluctuated", "plummeted"],
+        "answer": "leveled off",
+        "explanation": "A rise that stops and becomes flat: level off."
+      },
+      {
+        "id": "l088-e2",
+        "kind": "gap",
+        "prompt": "Fuel prices ____ wildly last year, going up and down almost every week. (fluctuate, past simple)",
+        "answer": "fluctuated",
+        "accept": [],
+        "explanation": "Irregular ups and downs: fluctuate."
+      },
+      {
+        "id": "l088-e3",
+        "kind": "correct",
+        "prompt": "Bookings were plummeted when the airline canceled its routes.",
+        "answer": "Bookings plummeted when the airline canceled its routes.",
+        "accept": [],
+        "explanation": "Plummet is intransitive, so there is no passive: bookings plummeted."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: vocabulary for describing trends", "query": "IELTS writing task 1 vocabulary for trends plummet soar plateau fluctuate" },
+      { "type": "dictionary", "label": "Look up: plateau", "word": "plateau" },
+      { "type": "youglish", "label": "Hear it: leveled off", "phrase": "leveled off" }
+    ],
+    "homework": "Look at one chart today, such as a stock price, the weather forecast or your screen time. Describe it out loud in three sentences using at least two of today's verbs."
+  },
+  {
+    "id": "lesson-089",
+    "number": 89,
+    "week": 18,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Task 1: selecting data and writing the overview",
+    "objective": "By the end of this lesson you can write a strong Task 1 overview and select the most important data.",
+    "why": "The overview is the most important paragraph in Task 1. For Task Achievement, a band 7 answer must present a clear overview of the main trends, differences or stages, so without one your score is held back however accurate your data is.",
+    "warmup": "Think of any chart you have seen recently. If you could tell someone only two things about it, what would they be?",
+    "teach": [
+      {
+        "heading": "What an overview is, and where it goes",
+        "body": "The overview is two or three sentences that describe the big picture: the main trends, the biggest differences or the main stages. It has no detailed numbers, or very few.\n\nPut it right after your introduction (your paraphrase of the task). The examiner sees it immediately, and you can't run out of time before writing it. Start with a clear signal: 'Overall, it is clear that ...' or simply 'Overall, ...'.\n\nThe overview is not a conclusion. Task 1 has no conclusion, because there is no opinion and nothing to conclude."
+      },
+      {
+        "heading": "Find the two or three main features",
+        "body": "Before you write, spend two minutes looking for the big picture. Ask yourself:\n\n- What is the general trend? Did most things go up, go down or stay the same?\n- What is the biggest and the smallest? Is anything by far the largest?\n- Is there a striking exception, a crossover or a sudden change?\n- For a process: how many stages are there, and where does it start and end?\n\nPick two features, three at most. The most striking feature is the one a reader would notice first. If you can describe the chart to a friend in two sentences, those two sentences are your overview."
+      },
+      {
+        "heading": "Choose your numbers carefully",
+        "body": "In the body paragraphs, support each main feature with data. You do not need every number. Choose:\n\n- the start and end points of each line\n- peaks and lowest points\n- the points where lines cross or where something changes direction\n- the biggest and smallest values in a table\n\nGroup similar items: 'France and Germany followed a similar pattern' is better than two separate descriptions. An answer that lists every number in order is mechanical, and it scores lower than a selective one."
+      },
+      {
+        "heading": "No opinions, no causes",
+        "body": "Task 1 asks you to report, not to explain. Avoid:\n\n- reasons: 'This is because people prefer online shopping.'\n- opinions: 'This is a worrying trend.'\n- predictions the chart doesn't show: 'This will probably continue.'\n- the words 'In conclusion'.\n\nIf the chart does not show it, do not write it. Use neutral phrases like 'it is noticeable that' or 'the general trend was' to point out features without judging them."
+      }
+    ],
+    "examples": [
+      { "text": "Overall, it is clear that car use increased in all three cities, while bus use fell.", "note": "two main features, no numbers" },
+      { "text": "The most striking feature is the sharp rise in online sales after 2020." },
+      { "text": "The general trend was upward, although there was a brief dip in 2015." },
+      { "text": "Coal was by far the largest source of energy throughout the period." },
+      { "text": "It is noticeable that the figures for men and women were almost identical by 2020." },
+      { "text": "Overall, the process has five main stages, beginning with harvesting and ending with packaging.", "note": "an overview for a process diagram" }
+    ],
+    "language": [
+      { "phrase": "overall, it is clear that", "meaning": "the opening phrase for a Task 1 overview", "example": "Overall, it is clear that spending on technology rose in every department." },
+      { "phrase": "the most striking feature", "meaning": "the thing a reader notices first in the data", "example": "The most striking feature of the graph is the drop in sales in 2020." },
+      { "phrase": "the general trend", "meaning": "the overall direction of change", "example": "The general trend for all age groups was a gradual increase in internet use." },
+      { "phrase": "key features", "meaning": "the most important points in the data", "example": "A good overview picks out two or three key features of the chart." },
+      { "phrase": "by far the largest", "meaning": "much larger than all the others", "example": "Housing was by far the largest expense for families in both years." },
+      { "phrase": "it is noticeable that", "meaning": "a neutral way to point out a clear feature", "example": "It is noticeable that the two lines cross in 2015." }
+    ],
+    "mistakes": [
+      { "wrong": "In conclusion, sales went up in all regions.", "right": "Overall, sales went up in all regions.", "why": "Task 1 has no conclusion. Use 'Overall' for the overview." },
+      { "wrong": "The most striking feature are the sharp fall in 2010.", "right": "The most striking feature is the sharp fall in 2010.", "why": "The subject is feature, which is singular, so use is." },
+      { "wrong": "Overall, car use rose, which is bad for the environment.", "right": "Overall, car use rose, while bus use fell.", "why": "Task 1 reports the data. Don't add opinions or reasons the chart doesn't show." }
+    ],
+    "practice": [
+      {
+        "id": "l089-p1",
+        "kind": "mc",
+        "prompt": "The best place for the overview in a Task 1 answer is ____.",
+        "options": ["right after the introduction", "in the middle of a body paragraph", "nowhere, if you give enough numbers"],
+        "answer": "right after the introduction",
+        "explanation": "Right after the introduction, the examiner sees it at once, and you can't run out of time before writing it."
+      },
+      {
+        "id": "l089-p2",
+        "kind": "mc",
+        "prompt": "____, it is clear that rail travel grew in all four countries, while air travel fell.",
+        "options": ["Overall", "In conclusion", "In my opinion", "Firstly"],
+        "answer": "Overall",
+        "explanation": "Overall is the standard signal for a Task 1 overview. Task 1 has no conclusion and no opinion."
+      },
+      {
+        "id": "l089-p3",
+        "kind": "mc",
+        "prompt": "In a Task 1 overview, you usually ____ the exact figures.",
+        "options": ["leave out", "list all of", "explain the causes of"],
+        "answer": "leave out",
+        "explanation": "The overview gives the big picture. The exact figures go in the body paragraphs."
+      },
+      {
+        "id": "l089-p4",
+        "kind": "gap",
+        "prompt": "The most ____ feature of the chart is the rapid rise in solar power after 2018. (very noticeable, starts with s)",
+        "answer": "striking",
+        "accept": [],
+        "explanation": "The most striking feature = the one a reader notices first."
+      },
+      {
+        "id": "l089-p5",
+        "kind": "gap",
+        "prompt": "Coal was by ____ the largest source of electricity throughout the period.",
+        "answer": "far",
+        "accept": [],
+        "explanation": "By far the largest = much larger than all the others."
+      },
+      {
+        "id": "l089-p6",
+        "kind": "gap",
+        "prompt": "The general ____ was downward, although there was a short rise in 2012. (noun, starts with t)",
+        "answer": "trend",
+        "accept": [],
+        "explanation": "The general trend = the overall direction of change."
+      },
+      {
+        "id": "l089-p7",
+        "kind": "correct",
+        "prompt": "In conclusion, the number of tourists increased in all three countries.",
+        "answer": "Overall, the number of tourists increased in all three countries.",
+        "accept": ["Overall the number of tourists increased in all three countries.", "Overall, it is clear that the number of tourists increased in all three countries."],
+        "explanation": "Task 1 has no conclusion. Introduce the main trend with Overall."
+      },
+      {
+        "id": "l089-p8",
+        "kind": "correct",
+        "prompt": "The most striking feature are the gap between men and women in 1990.",
+        "answer": "The most striking feature is the gap between men and women in 1990.",
+        "accept": [],
+        "explanation": "The subject is feature (singular), so the verb is is."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write an overview (two or three sentences) for this data: in 2000, a company's sales were 60 percent in stores, 30 percent by phone and 10 percent online; in 2020, they were 35 percent in stores, 5 percent by phone and 60 percent online. Then write one body sentence that supports the most striking feature with numbers.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l089-e1",
+        "kind": "mc",
+        "prompt": "A Task 1 overview should mainly contain ____.",
+        "options": ["the main trends or differences, with few or no numbers", "every number in the chart", "your opinion about the data", "the reasons for the changes"],
+        "answer": "the main trends or differences, with few or no numbers",
+        "explanation": "The overview is the big picture: main trends, differences or stages, not details, opinions or causes."
+      },
+      {
+        "id": "l089-e2",
+        "kind": "gap",
+        "prompt": "____, it is clear that spending on food fell, while spending on leisure rose.",
+        "answer": "Overall",
+        "accept": [],
+        "explanation": "Overall is the standard opening for a Task 1 overview."
+      },
+      {
+        "id": "l089-e3",
+        "kind": "mc",
+        "prompt": "Which ending would lower your Task 1 score? 'Online sales rose sharply, ____.'",
+        "options": ["probably because people are busier now", "while store sales fell", "reaching a peak in 2022", "and by 2023 they were by far the largest channel"],
+        "answer": "probably because people are busier now",
+        "explanation": "Task 1 reports what the data shows. Giving reasons the chart doesn't show is off-task."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: IELTS scoring in detail (Task Achievement)", "id": "src-28" },
+      { "type": "youtube", "label": "Watch: how to write a Task 1 overview", "query": "IELTS writing task 1 overview how to write band 9" },
+      { "type": "source", "label": "Practice: IDP IELTS free practice tests", "id": "src-29" }
+    ],
+    "homework": "Find one chart in a news article today. Write a two-sentence overview for it that starts with 'Overall,' and contains no numbers."
+  },
+  {
+    "id": "lesson-090",
+    "number": 90,
+    "week": 18,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Saying numbers, dates and prices",
+    "objective": "By the end of this lesson you can say numbers, dates, prices and codes the American way without confusion.",
+    "why": "On calls, a misheard number is a real business problem: fifteen thousand instead of fifty thousand can cost money. Saying numbers the American way, with clear stress, prevents confusion and sounds confident.",
+    "warmup": "Say these out loud: 15, 50, 6/5/2026, $49.99. Do you know exactly how an American would say each one?",
+    "teach": [
+      {
+        "heading": "Fifteen or fifty? Use stress",
+        "body": "The -teen numbers (13 to 19) and the -ty numbers (30 to 90) sound similar. The difference is stress:\n\n- -teen: stress at the end: fif-TEEN, thir-TEEN, eigh-TEEN. The t is clear and the ee is long.\n- -ty: stress at the start: FIF-ty, THIR-ty, EIGH-ty. In American English the t often becomes a quick, soft d sound: 'fifdy', 'thirdy'.\n\nOn a call with important numbers, confirm by saying the digits: 'That's fifteen, one-five.' or 'Fifty, five-zero.' This is normal and professional, not rude."
+      },
+      {
+        "heading": "Big numbers and decimals",
+        "body": "Never add -s to hundred, thousand or million when there is a number before it: three million, not three millions; two hundred people, not two hundreds.\n\nFor 120, Americans say 'a hundred twenty', 'one hundred twenty' or 'a hundred and twenty'. All three are common.\n\nDecimals use point, and the digits after it are said one by one: 2.5 = two point five; 3.75 = three point seven five. So 2,500,000 can be 'two point five million' or 'two and a half million'.\n\nFrom 1,100 to 9,900, Americans often count in hundreds: 1,500 = fifteen hundred; $1,200 = twelve hundred dollars."
+      },
+      {
+        "heading": "Dates the American way",
+        "body": "Americans write the month first: 6/5/2026 is June 5, not May 6. This causes real mistakes with international clients, so when in doubt, write the month as a word.\n\nIn speech, say the month and then an ordinal number: June fifth, March twenty-first. Years are said in two pairs: 1998 = nineteen ninety-eight, 2026 = twenty twenty-six. For 2000 to 2009, say two thousand five, or in short, casual forms, oh-five: 'back in oh-seven'."
+      },
+      {
+        "heading": "Prices, phone numbers and codes",
+        "body": "Prices: $49.99 = forty-nine ninety-nine; $5.50 = five fifty; $3,000 = three thousand dollars, or three grand in casual speech. Don't say point for prices: not 'five point fifty'.\n\nPhone numbers are grouped 3-3-4 and said digit by digit, with a short pause between groups: (312) 555-0187 = three one two, five five five, oh one eight seven. Zero is 'oh' or 'zero'. Americans usually just repeat a digit ('five five') rather than say 'double five'.\n\nFor codes like order numbers, use oh for 0: 'ZX-07' = Z X oh seven."
+      }
+    ],
+    "examples": [
+      { "text": "The budget is fifty thousand. That's five-zero, not one-five.", "note": "confirming a -ty number with digits" },
+      { "text": "We now have two point five million users in the U.S." },
+      { "text": "Can we move the call to June fifth?", "note": "month + ordinal number" },
+      { "text": "The basic plan is forty-nine ninety-nine a month.", "note": "$49.99" },
+      { "text": "My number is three one two, five five five, oh one eight seven.", "note": "grouped 3-3-4" },
+      { "text": "It's about fifteen hundred dollars for the whole setup.", "note": "$1,500" }
+    ],
+    "language": [
+      { "phrase": "fifteen vs fifty", "meaning": "-teen numbers are stressed at the end, -ty numbers at the start", "example": "Sorry, was that fifteen or fifty? Can you give me the digits?" },
+      { "phrase": "two point five million", "meaning": "2,500,000", "example": "The campaign reached two point five million people in its first week." },
+      { "phrase": "a hundred and twenty", "meaning": "120; Americans also say 'a hundred twenty'", "example": "There were about a hundred and twenty people at the event." },
+      { "phrase": "June fifth", "meaning": "6/5 in American date order, said with an ordinal number", "example": "The contract starts on June fifth, so let's sign it by the first." },
+      { "phrase": "forty-nine ninety-nine", "meaning": "$49.99, said the casual American way", "example": "It's usually fifty-nine ninety-nine, but this week it's forty-nine ninety-nine." },
+      { "phrase": "oh-seven", "meaning": "07 said aloud in codes, room numbers and short years", "example": "Your order number ends in oh-seven." },
+      { "phrase": "fifteen hundred", "meaning": "1,500, counted in hundreds", "example": "The repair will be about fifteen hundred dollars." }
+    ],
+    "mistakes": [
+      { "wrong": "The project cost three millions dollars.", "right": "The project cost three million dollars.", "why": "After a number, million, thousand and hundred never take -s." },
+      { "wrong": "We have two hundreds employees.", "right": "We have two hundred employees.", "why": "Hundred stays singular after a number." },
+      { "wrong": "The price is forty-nine point ninety-nine.", "right": "The price is forty-nine ninety-nine.", "why": "Prices are not said with point. Say the dollars, then the cents." }
+    ],
+    "practice": [
+      {
+        "id": "l090-p1",
+        "kind": "mc",
+        "prompt": "In the U.S., the date 7/4/2026 means ____.",
+        "options": ["July 4, 2026", "April 7, 2026", "either date, it depends on the speaker"],
+        "answer": "July 4, 2026",
+        "explanation": "American dates put the month first: 7/4 is July 4."
+      },
+      {
+        "id": "l090-p2",
+        "kind": "mc",
+        "prompt": "In the word 'fifteen', the main stress is on ____.",
+        "options": ["the second syllable, -TEEN", "the first syllable, FIF-", "both syllables equally"],
+        "answer": "the second syllable, -TEEN",
+        "explanation": "-teen numbers are stressed at the end; -ty numbers are stressed at the start."
+      },
+      {
+        "id": "l090-p3",
+        "kind": "mc",
+        "prompt": "The price $24.50 is usually said ____.",
+        "options": ["twenty-four fifty", "twenty-four point fifty", "twenty-four point five zero", "two four five zero"],
+        "answer": "twenty-four fifty",
+        "explanation": "Say the dollars, then the cents, with no point: twenty-four fifty."
+      },
+      {
+        "id": "l090-p4",
+        "kind": "gap",
+        "prompt": "Our website had 1.8 million visitors last year: one ____ eight million.",
+        "answer": "point",
+        "accept": [],
+        "explanation": "Decimals are said with point: one point eight million."
+      },
+      {
+        "id": "l090-p5",
+        "kind": "gap",
+        "prompt": "The company has about three ____ employees worldwide. (3,000)",
+        "answer": "thousand",
+        "accept": [],
+        "explanation": "After a number, thousand has no -s: three thousand."
+      },
+      {
+        "id": "l090-p6",
+        "kind": "gap",
+        "prompt": "The new laptop costs $1,200, or twelve ____ dollars.",
+        "answer": "hundred",
+        "accept": [],
+        "explanation": "Americans often say numbers from 1,100 to 9,900 in hundreds: twelve hundred."
+      },
+      {
+        "id": "l090-p7",
+        "kind": "correct",
+        "prompt": "The house sold for two millions dollars.",
+        "answer": "The house sold for two million dollars.",
+        "accept": [],
+        "explanation": "After a number, million has no -s."
+      },
+      {
+        "id": "l090-p8",
+        "kind": "correct",
+        "prompt": "We need three hundreds chairs for the conference.",
+        "answer": "We need three hundred chairs for the conference.",
+        "accept": [],
+        "explanation": "After a number, hundred has no -s."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record a short voicemail for a client. Give a price, a date, a phone number and one large number (for example, users, units or a budget). Say each one the American way, and confirm one -teen or -ty number with its digits.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l090-e1",
+        "kind": "mc",
+        "prompt": "An American client writes 'Deadline: 3/10.' The deadline is ____.",
+        "options": ["March 10", "October 3", "impossible to know"],
+        "answer": "March 10",
+        "explanation": "American dates put the month first: 3/10 is March 10."
+      },
+      {
+        "id": "l090-e2",
+        "kind": "mc",
+        "prompt": "To make sure the client heard 'fifty' and not 'fifteen', you say: 'Fifty, ____.'",
+        "options": ["five-zero", "one-five", "five-teen", "fifty-teen"],
+        "answer": "five-zero",
+        "explanation": "Confirm a -ty number by saying its digits: fifty, five-zero."
+      },
+      {
+        "id": "l090-e3",
+        "kind": "correct",
+        "prompt": "The company now has five millions customers.",
+        "answer": "The company now has five million customers.",
+        "accept": [],
+        "explanation": "After a number, million has no -s."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: fifteen vs fifty pronunciation", "query": "teen vs ty numbers pronunciation american english fifteen fifty" },
+      { "type": "youtube", "label": "Watch: saying dates, prices and phone numbers", "query": "how to say dates prices and phone numbers in american english" },
+      { "type": "youglish", "label": "Hear it: fifteen hundred", "phrase": "fifteen hundred" }
+    ],
+    "homework": "Read three numbers from your work out loud today (a price, a date and a phone number) as if you were leaving a voicemail. Record it on your phone and check your -teen and -ty stress."
+  }
+]

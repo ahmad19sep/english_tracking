@@ -23,23 +23,24 @@ function input(p: Partial<PlanInput> = {}): PlanInput {
 
 describe("minute allocation", () => {
   it("matches the presets exactly", () => {
-    expect(allocateMinutes(30)).toEqual({ vocabulary: 5, listening: 0, reading: 0, mistakes: 0, writing: 15, speaking: 10 });
-    expect(allocateMinutes(90)).toEqual({ vocabulary: 10, listening: 20, reading: 15, mistakes: 5, writing: 25, speaking: 15 });
-    expect(allocateMinutes(120)).toEqual({ vocabulary: 15, listening: 30, reading: 20, mistakes: 10, writing: 30, speaking: 15 });
+    expect(allocateMinutes(30)).toEqual({ lesson: 10, vocabulary: 5, listening: 0, reading: 0, mistakes: 0, writing: 10, speaking: 5 });
+    expect(allocateMinutes(90)).toEqual({ lesson: 20, vocabulary: 10, listening: 15, reading: 10, mistakes: 5, writing: 20, speaking: 10 });
+    expect(allocateMinutes(120)).toEqual({ lesson: 25, vocabulary: 15, listening: 20, reading: 15, mistakes: 5, writing: 25, speaking: 15 });
   });
-  it("always sums to the budget and never drops writing, speaking or vocabulary", () => {
+  it("always sums to the budget and never drops the lesson, writing, speaking or vocabulary", () => {
     for (let b = 30; b <= 150; b += 5) {
       const a = allocateMinutes(b);
       expect(sum(a)).toBe(b);
       expect(a.writing).toBeGreaterThan(0);
       expect(a.speaking).toBeGreaterThan(0);
       expect(a.vocabulary).toBeGreaterThan(0);
+      expect(a.lesson).toBeGreaterThanOrEqual(10);
     }
   });
   it("scales in proportion between presets", () => {
     const a = allocateMinutes(75); // halfway between 60 and 90
-    expect(a.listening).toBe(15);
-    expect(a.speaking).toBe(13); // 12.5 rounds to 13
+    expect(a.listening).toBe(13); // 12.5 rounds to 13
+    expect(a.lesson).toBe(18); // 17.5 rounds to 18
   });
 });
 
@@ -115,7 +116,7 @@ describe("generatePlan", () => {
   it("the accent track turns 10 listening minutes into a shadowing drill", () => {
     const p = generatePlan(input({ profile: { ...input().profile, accent_enabled: true } }));
     expect(p.tasks.find((t) => t.track === "accent")?.est_minutes).toBe(10);
-    expect(p.tasks.find((t) => t.track === "listening")?.est_minutes).toBe(10);
+    expect(p.tasks.find((t) => t.track === "listening")?.est_minutes).toBe(5);
   });
 
   it("Thursday rewrites the latest checked text when there is one", () => {
@@ -194,5 +195,56 @@ describe("in-app reading and listening", () => {
   it("without in-app content, input tasks fall back to native sources", () => {
     const p = generatePlan(input({ date: "2026-11-30", content: { ...PLAN_CONTENT, reading: [], listening: [] } }));
     expect(p.tasks.find((t) => t.track === "reading")?.content_id).toBeNull();
+  });
+});
+
+describe("the daily lesson", () => {
+  const next = { id: "lesson-012", number: 12, title: "Hedging claims", focus: "vocabulary" };
+  const revise = { id: "lesson-011", number: 11, title: "Cleft sentences", focus: "grammar", yesterday: true };
+
+  it("opens with yesterday's revision, then the mistakes, then the new lesson; minutes still match", () => {
+    const p = generatePlan(input({ hasMistakesToReview: true, lesson: { next, revise, review: null } }));
+    expect(p.tasks.slice(0, 3).map((t) => t.task_type)).toEqual(["revision", "mistake_review", "lesson"]);
+    expect(p.tasks[0]).toMatchObject({ track: "lesson", content_id: "lesson-011", est_minutes: 5 });
+    expect(p.tasks[0].meta.label).toBe("Yesterday's lesson");
+    expect(p.tasks[2]).toMatchObject({ content_id: "lesson-012", est_minutes: 15, title: "Hedging claims" });
+    expect(p.plannedMinutes).toBe(90);
+  });
+
+  it("without anything to revise, the whole slot is the lesson", () => {
+    const p = generatePlan(input({ lesson: { next, revise: null, review: null } }));
+    expect(p.tasks.filter((t) => t.track === "lesson").map((t) => [t.task_type, t.est_minutes])).toEqual([["lesson", 20]]);
+  });
+
+  it("a short day still teaches: 3-minute revision and a 7-minute lesson at 30 minutes", () => {
+    const p = generatePlan(input({ profile: { ...input().profile, daily_minutes: 30 }, lesson: { next, revise, review: null } }));
+    expect(p.tasks.filter((t) => t.track === "lesson").map((t) => t.est_minutes)).toEqual([3, 7]);
+    expect(p.plannedMinutes).toBe(30);
+  });
+
+  it("the sixth study day is a weekly review lesson instead", () => {
+    const review = { ids: ["lesson-008", "lesson-009", "lesson-010", "lesson-011", "lesson-012"], first: 8, last: 12 };
+    const p = generatePlan(input({ date: "2026-12-05", lesson: { next, revise, review } }));
+    const lessonTasks = p.tasks.filter((t) => t.track === "lesson");
+    expect(lessonTasks.map((t) => t.task_type)).toEqual(["lesson_review"]);
+    expect(lessonTasks[0].meta.lessonIds).toEqual(review.ids);
+    expect(p.plannedMinutes).toBe(90);
+  });
+
+  it("day 1 starts the course without a revision", () => {
+    const p = generatePlan(input({ dayNumber: 1, lesson: { next: { ...next, id: "lesson-001", number: 1 }, revise, review: null } }));
+    expect(p.tasks.filter((t) => t.track === "lesson").map((t) => t.task_type)).toEqual(["lesson"]);
+  });
+
+  it("the rest day has no lesson", () => {
+    const p = generatePlan(input({ date: "2026-12-06", lesson: { next, revise, review: null } }));
+    expect(p.tasks.map((t) => t.task_type)).toEqual(["weekly_review"]);
+  });
+
+  it("a finished course gives the lesson minutes to writing", () => {
+    const a = generatePlan(input({ lesson: { next: null, revise: null, review: null } }));
+    expect(a.tasks.some((t) => t.track === "lesson")).toBe(false);
+    expect(a.tasks.find((t) => t.track === "writing")?.est_minutes).toBe(40);
+    expect(a.plannedMinutes).toBe(90);
   });
 });

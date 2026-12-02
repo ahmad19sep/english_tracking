@@ -23,6 +23,7 @@ const schemas: Record<string, z.ZodType> = {
   ModelAnswer: S.ModelAnswer,
   Source: S.Source,
   Tip: S.Tip,
+  Lesson: S.Lesson,
 };
 const schema = schemas[schemaName ?? ""];
 if (!schema || files.length === 0) {
@@ -67,6 +68,27 @@ for (const file of files) {
         console.error(`✗ duplicate phrase "${phrase}" (${id} and ${phrases.get(key)})`);
       }
       phrases.set(key, id);
+    }
+    if (schemaName === "Lesson" && r.success) {
+      const lesson = r.data as S.Lesson;
+      const sourceIds = new Set((JSON.parse(readFileSync("content/packs/core/sources.json", "utf8")) as Array<{ id: string }>).map((s) => s.id));
+      for (const res of lesson.resources) {
+        if (res.type === "source" && !sourceIds.has(res.id)) {
+          failed++;
+          console.error(`✗ ${file} [${id}]: unknown source id ${res.id}`);
+        }
+      }
+      // A gap answer must not already sit in its own prompt, and the ____ must be there once.
+      for (const it of [...lesson.practice, ...lesson.exit]) {
+        if ((it.kind === "gap" || it.kind === "mc") && it.prompt.split("____").length !== 2) {
+          failed++;
+          console.error(`✗ ${file} [${id}/${it.id}]: prompt needs exactly one ____`);
+        }
+        if (it.kind === "correct" && it.prompt.trim().toLowerCase() === it.answer.trim().toLowerCase()) {
+          failed++;
+          console.error(`✗ ${file} [${id}/${it.id}]: "correct" item prompt already equals the answer`);
+        }
+      }
     }
     const text = JSON.stringify(item);
     if (/[‘’“”]/.test(text)) {

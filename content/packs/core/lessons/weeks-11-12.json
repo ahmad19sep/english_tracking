@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "lesson-051",
+    "number": 51,
+    "week": 11,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "The passive in all tenses",
+    "objective": "By the end of this lesson you can use the passive in every tense to focus on actions and results rather than people.",
+    "why": "At C1 you choose the subject of your sentence on purpose. The passive puts the result first, which is how clear status updates, reports and IELTS Task 1 process answers are written.",
+    "warmup": "When a client asks about their order, would you say 'We are checking it' or 'It's being checked'? What changes when you switch?",
+    "teach": [
+      {
+        "heading": "How to form it: be + past participle",
+        "body": "Every passive has two parts: a form of be and a past participle (sent, approved, done). Only be changes for tense. The participle never changes.\n\n- Present simple: Invoices are sent every Friday.\n- Present continuous: Your request is being reviewed.\n- Past simple: The files were sent yesterday.\n- Past continuous: The server was being updated when it crashed.\n- Present perfect: The contract has been approved.\n- Past perfect: The order had been canceled before we called.\n- Future: It will be delivered on Monday.\n\nThe most common slip: continuous forms need being, perfect forms need been. Is being reviewed, has been reviewed."
+      },
+      {
+        "heading": "When the passive is the better choice",
+        "body": "Use the passive when the action or the result matters more than the person, when the doer is obvious or unknown, or when you want to sound neutral. 'The payment was received' is cleaner than 'Someone in our finance team received the payment.' It also avoids blame: 'A mistake was made in the estimate' sounds calmer than 'Tom made a mistake.'\n\nAdd by + person only when that person is new or important information: 'The design was approved by their CEO.' Most real passives have no by-phrase at all.\n\nDon't overuse it. In a friendly email, 'We'll send the files today' is warmer than 'The files will be sent today.' Use the passive when the focus on the thing really helps."
+      },
+      {
+        "heading": "Passive with modals, and the get-passive",
+        "body": "After a modal or need to / have to, use be + past participle: needs to be signed, should be updated, must be paid, can be changed, might be delayed. For the past, use have been: 'It should have been sent last week.'\n\nIn casual American speech, people often use get instead of be, especially for sudden events or bad news: 'We got charged twice.' 'My flight got canceled.' 'She got promoted.'\n\nThe get-passive is natural in conversation, but it is too informal for reports and IELTS writing. There, use be."
+      }
+    ],
+    "examples": [
+      { "text": "Your request is being reviewed, and you'll hear from us by Thursday.", "note": "present continuous passive: in progress now" },
+      { "text": "The final files were sent to your team this morning." },
+      { "text": "The budget has been approved, so we can start on Monday.", "note": "present perfect passive: the result matters now" },
+      { "text": "All invoices need to be signed before they're processed.", "note": "need to be + past participle" },
+      { "text": "We got charged twice for the same order, so I called the bank.", "note": "get-passive: casual speech" },
+      { "text": "The proposal will be delivered by the end of the week." }
+    ],
+    "language": [
+      { "phrase": "it's being reviewed", "meaning": "someone is checking it right now; it is in progress", "example": "Your application is in, and it's being reviewed by our compliance team." },
+      { "phrase": "the files were sent", "meaning": "the sending is finished; it happened in the past", "example": "The files were sent at 3 p.m., so please check your spam folder." },
+      { "phrase": "it has been approved", "meaning": "it received official approval, and that is true now", "example": "Good news: the revised quote has been approved." },
+      { "phrase": "it will be delivered", "meaning": "the delivery is planned for the future", "example": "The equipment will be delivered to your site on Tuesday morning." },
+      { "phrase": "it needs to be signed", "meaning": "someone must sign it before the next step", "example": "The change order needs to be signed before we can begin." },
+      { "phrase": "we got charged twice", "meaning": "casual spoken passive: the same charge happened to us two times", "example": "We got charged twice for the license, so I've asked for a refund." }
+    ],
+    "mistakes": [
+      { "wrong": "Your order is reviewing now.", "right": "Your order is being reviewed now.", "why": "The order doesn't review anything; it receives the action. Use is being + past participle." },
+      { "wrong": "The contract has approved by the client.", "right": "The contract has been approved by the client.", "why": "The present perfect passive needs been: has been + past participle." },
+      { "wrong": "This form needs to sign by Friday.", "right": "This form needs to be signed by Friday.", "why": "For the passive after needs to, add be + past participle." }
+    ],
+    "practice": [
+      {
+        "id": "l051-p1",
+        "kind": "mc",
+        "prompt": "Don't worry, your refund ____ right now.",
+        "options": ["is processed", "is being processed", "is been processed", "has processing"],
+        "answer": "is being processed",
+        "explanation": "An action in progress now that happens to the refund: is being + past participle."
+      },
+      {
+        "id": "l051-p2",
+        "kind": "mc",
+        "prompt": "The new office ____ last year, so it still looks modern.",
+        "options": ["was built", "has built", "was building", "is built"],
+        "answer": "was built",
+        "explanation": "Finished past time (last year) and the office receives the action: past simple passive."
+      },
+      {
+        "id": "l051-p3",
+        "kind": "mc",
+        "prompt": "The report should ____ yesterday, but nobody sent it.",
+        "options": ["be sent", "have been sent", "has been sent", "been sent"],
+        "answer": "have been sent",
+        "explanation": "For a past obligation that didn't happen, use should have been + past participle."
+      },
+      {
+        "id": "l051-p4",
+        "kind": "gap",
+        "prompt": "The contract ____ by both sides yet. (not / sign, present perfect)",
+        "answer": "hasn't been signed",
+        "accept": ["has not been signed"],
+        "explanation": "Present perfect passive negative: has not been + past participle."
+      },
+      {
+        "id": "l051-p5",
+        "kind": "gap",
+        "prompt": "All payments ____ within 30 days. (must / make, passive)",
+        "answer": "must be made",
+        "accept": [],
+        "explanation": "Modal passive: must be + past participle."
+      },
+      {
+        "id": "l051-p6",
+        "kind": "gap",
+        "prompt": "When I arrived, the meeting room ____, so we used the kitchen. (clean, past continuous passive)",
+        "answer": "was being cleaned",
+        "accept": [],
+        "explanation": "An action in progress at a past moment that happened to the room: was being + past participle."
+      },
+      {
+        "id": "l051-p7",
+        "kind": "correct",
+        "prompt": "The goods will deliver to your warehouse on Monday.",
+        "answer": "The goods will be delivered to your warehouse on Monday.",
+        "accept": [],
+        "explanation": "The goods don't deliver; they are delivered. Future passive: will be + past participle."
+      },
+      {
+        "id": "l051-p8",
+        "kind": "correct",
+        "prompt": "The software has being updated, so please restart your computer.",
+        "answer": "The software has been updated, so please restart your computer.",
+        "accept": [],
+        "explanation": "Perfect passives use been, not being: has been updated."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short status update to a client about a project or order you're handling now. Say what has been done, what is being done now and what will be done next. Use at least four different passive forms.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l051-e1",
+        "kind": "mc",
+        "prompt": "Your ticket ____ by our support team at the moment.",
+        "options": ["is handled", "is being handled", "has been handling", "is handling"],
+        "answer": "is being handled",
+        "explanation": "At the moment shows an action in progress, and the ticket receives it: is being handled."
+      },
+      {
+        "id": "l051-e2",
+        "kind": "gap",
+        "prompt": "The invoice ____ before the work can start. (need / approve)",
+        "answer": "needs to be approved",
+        "accept": [],
+        "explanation": "Passive after need to: needs to be + past participle."
+      },
+      {
+        "id": "l051-e3",
+        "kind": "correct",
+        "prompt": "The final designs were send to the client yesterday.",
+        "answer": "The final designs were sent to the client yesterday.",
+        "accept": [],
+        "explanation": "The passive always uses the past participle: were sent, not were send."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: the passive voice in all tenses", "query": "passive voice all tenses english grammar lesson" },
+      { "type": "youtube", "label": "Watch: get-passive vs be-passive", "query": "get passive vs be passive english grammar" },
+      { "type": "youglish", "label": "Hear it: has been approved", "phrase": "has been approved" }
+    ],
+    "homework": "Look at three work emails you sent this week. Rewrite one sentence that would be clearer in the passive, and one passive that would sound warmer in the active."
+  },
+  {
+    "id": "lesson-052",
+    "number": 52,
+    "week": 11,
+    "stage": 2,
+    "focus": "function",
+    "title": "Explaining a process to a client",
+    "objective": "By the end of this lesson you can walk a client through a process step by step so they know what will happen and when.",
+    "why": "Clients get nervous when they don't know what happens next. A clear, step-by-step explanation with time frames builds trust, cuts follow-up questions and makes you sound like the expert.",
+    "warmup": "Think of a process your clients go through with you, such as getting an estimate or a delivery. Could you explain it clearly in under a minute?",
+    "teach": [
+      {
+        "heading": "Give the big picture first",
+        "body": "Before the steps, tell the client how many stages there are and how long it all takes. This gives them a map: 'There are four steps, and the whole process takes about two weeks.' Then go through the steps in order.\n\nUse clear sequence markers:\n- Start: The first step is... / First,...\n- Middle: Once that's done,... / After that,... / From there,... / At this stage,...\n- End: Finally,... / The last step is...\n\nOnce that's done is especially useful. It links the next step to the end of the previous one, so the client understands both the order and the dependency: nothing happens until that step is finished."
+      },
+      {
+        "heading": "Say who does what, and when",
+        "body": "A good explanation separates what you do from what the client does. Use we'll for your actions and you'll need to or all you need to do is for theirs. Use you'll then receive to say what arrives next.\n\nGive a time frame for each stage: 'This usually takes two to three business days.' 'You'll then receive the final invoice within 24 hours.' Avoid vague words like soon or quickly. Numbers calm people down.\n\nUse the present simple or will for the steps: 'We review the drawings, then we send you a quote.' After once, when and after, use the present, not will: 'Once you sign, we'll start.'"
+      },
+      {
+        "heading": "Check understanding at the end",
+        "body": "Don't ask 'Do you understand?' It can sound like you are testing the client. Put the responsibility on your explanation instead:\n- Does that all make sense?\n- Is there anything you'd like me to go over again?\n- What questions do you have so far?\n\nA short recap also helps: 'So, to sum up: you sign the form, we schedule the visit, and you'll then receive the report within a week.' In an email, number the steps. On a call, say the numbers out loud: 'Step two is...'"
+      }
+    ],
+    "examples": [
+      { "text": "There are three steps, and the whole process takes about ten days.", "note": "big picture first" },
+      { "text": "The first step is a short call so we can understand your needs." },
+      { "text": "Once that's done, we'll send you a detailed estimate.", "note": "links this step to the end of the last one" },
+      { "text": "At this stage, all you need to do is review the drawings and send us any comments.", "note": "the client's part" },
+      { "text": "From there, our team handles everything, and you'll then receive the final report by email." },
+      { "text": "Does that all make sense, or would you like me to go over any part again?" }
+    ],
+    "language": [
+      { "phrase": "the first step is", "meaning": "introduces the beginning of a process", "example": "The first step is to fill out a short intake form." },
+      { "phrase": "once that's done", "meaning": "after the previous step is finished", "example": "Once that's done, we'll book the site visit." },
+      { "phrase": "at this stage", "meaning": "at this point in the process", "example": "At this stage, we just need your signature on the agreement." },
+      { "phrase": "from there", "meaning": "starting from that point; next", "example": "We'll test the system in our lab, and from there we'll move it to your servers." },
+      { "phrase": "the whole process takes", "meaning": "the total time from start to finish", "example": "The whole process takes about three weeks, depending on approvals." },
+      { "phrase": "you'll then receive", "meaning": "tells the client what they will get next", "example": "You'll then receive a tracking number by email." },
+      { "phrase": "all you need to do is", "meaning": "the only thing the client has to do", "example": "All you need to do is sign the form and send it back." }
+    ],
+    "mistakes": [
+      { "wrong": "On this stage, you need to approve the design.", "right": "At this stage, you need to approve the design.", "why": "The fixed phrase for a point in a process is at this stage. On a stage means standing on a platform in a theater." },
+      { "wrong": "Once that will be done, we'll send the invoice.", "right": "Once that's done, we'll send the invoice.", "why": "After once, use the present tense for a future meaning, not will." },
+      { "wrong": "Do you understand?", "right": "Does that all make sense?", "why": "Do you understand? can sound like a test; Does that all make sense? checks your explanation, not the client." }
+    ],
+    "practice": [
+      {
+        "id": "l052-p1",
+        "kind": "mc",
+        "prompt": "First, we'll inspect the site. ____, we'll send you a written estimate.",
+        "options": ["Once that's done", "Until that's done", "While that's done", "Since that's done"],
+        "answer": "Once that's done",
+        "explanation": "Once that's done means after that step is finished, so it introduces the next step."
+      },
+      {
+        "id": "l052-p2",
+        "kind": "mc",
+        "prompt": "____ this stage, we just need your approval on the drawings.",
+        "options": ["At", "On", "Of", "To"],
+        "answer": "At",
+        "explanation": "The fixed phrase is at this stage."
+      },
+      {
+        "id": "l052-p3",
+        "kind": "mc",
+        "prompt": "The most client-friendly way to check understanding is: '____'",
+        "options": ["Does that all make sense?", "Do you understand?", "Is it clear for you?"],
+        "answer": "Does that all make sense?",
+        "explanation": "Does that all make sense? checks your explanation without testing the client."
+      },
+      {
+        "id": "l052-p4",
+        "kind": "gap",
+        "prompt": "The ____ process takes about three weeks from start to finish.",
+        "answer": "whole",
+        "accept": ["entire", "full", "complete"],
+        "explanation": "The whole process means all of it, from the first step to the last."
+      },
+      {
+        "id": "l052-p5",
+        "kind": "gap",
+        "prompt": "You don't need to do anything else. All you ____ do is sign the form.",
+        "answer": "need to",
+        "accept": ["have to"],
+        "explanation": "All you need to do is... tells the client the only action they must take."
+      },
+      {
+        "id": "l052-p6",
+        "kind": "gap",
+        "prompt": "We'll test everything in our lab, and from ____ we'll install it at your office.",
+        "answer": "there",
+        "accept": [],
+        "explanation": "From there means starting from that point in the process."
+      },
+      {
+        "id": "l052-p7",
+        "kind": "correct",
+        "prompt": "The first step are a short call with our team.",
+        "answer": "The first step is a short call with our team.",
+        "accept": [],
+        "explanation": "The subject is the first step (singular), so use is."
+      },
+      {
+        "id": "l052-p8",
+        "kind": "correct",
+        "prompt": "Once that will be done, we'll send you the invoice.",
+        "answer": "Once that's done, we'll send you the invoice.",
+        "accept": ["Once that is done, we'll send you the invoice.", "Once that's done, we will send you the invoice.", "Once that is done, we will send you the invoice."],
+        "explanation": "After once, use the present tense for the future: once that's done."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to explain one real process from your work to a new client, for example how you prepare an estimate. Give the big picture, then each step with a time frame, say what the client needs to do, and check understanding at the end.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l052-e1",
+        "kind": "mc",
+        "prompt": "We'll review your documents. ____, we'll schedule the installation.",
+        "options": ["Once that's done", "Even though", "As a result of", "Unless that's done"],
+        "answer": "Once that's done",
+        "explanation": "Once that's done introduces the next step after the previous one is finished."
+      },
+      {
+        "id": "l052-e2",
+        "kind": "gap",
+        "prompt": "The ____ process takes about ten business days. (all of it, from start to finish)",
+        "answer": "whole",
+        "accept": ["entire", "full", "complete"],
+        "explanation": "The whole process takes... gives the total time from start to finish."
+      },
+      {
+        "id": "l052-e3",
+        "kind": "correct",
+        "prompt": "On this stage, you need to approve the final design.",
+        "answer": "At this stage, you need to approve the final design.",
+        "accept": [],
+        "explanation": "For a point in a process, we say at this stage, not on this stage."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: explaining a process in business English", "query": "how to explain a process in english sequencing words business english" },
+      { "type": "youglish", "label": "Hear it: once that's done", "phrase": "once that's done" },
+      { "type": "dictionary", "label": "Look up: stage", "word": "stage" }
+    ],
+    "homework": "Write a numbered five-step 'what happens next' note for one real client or project, with a time frame for each step. Keep it under 100 words."
+  },
+  {
+    "id": "lesson-053",
+    "number": 53,
+    "week": 11,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Process and change verbs",
+    "objective": "By the end of this lesson you can describe how systems are introduced and improved with precise process verbs.",
+    "why": "Verbs like streamline and roll out describe a change precisely in one word. They are common in client meetings, business articles and IELTS Task 2 essays about technology and work.",
+    "warmup": "Think of one change at your company in the last year. Was it introduced all at once or step by step? Did it make work faster?",
+    "teach": [
+      {
+        "heading": "Introducing something new",
+        "body": "- implement: put a plan, system or decision into action. Collocations: implement a system, a policy, changes, a solution. 'We implemented a new billing system in March.'\n- roll out: launch something to many people or places, often in waves. Collocations: roll out a feature, an update, a product. It's a phrasal verb, so a pronoun goes in the middle: 'We're rolling it out next month.' The noun is a rollout.\n- phase in: introduce gradually, over a planned period. 'The new rules will be phased in over six months.' The opposite is phase out: remove slowly.\n\nQuick guide: a plan is implemented, a product is rolled out to users, and a change that happens in planned steps is phased in."
+      },
+      {
+        "heading": "Making things better",
+        "body": "- streamline: make a process simpler and more efficient, usually by removing steps. 'We streamlined the approval process from five signatures to two.'\n- fine-tune: make small, careful changes to something that already works. 'We're still fine-tuning the pricing.'\n- automate: make a machine or software do work that people did by hand. 'We automated our payment reminders, so nobody sends them manually.'\n\nThe difference matters: streamlining removes steps, fine-tuning adjusts details, and automating replaces manual work."
+      },
+      {
+        "heading": "Patterns, nouns and the B2 trap",
+        "body": "All these verbs work well in the passive, which is why they appear so often in reports: 'The system was implemented in two phases.' 'The update is being rolled out this week.'\n\nKnow the related forms too: implementation, a rollout, automation, a streamlined process, a phased approach, an automated system.\n\nB2 learners often use make or do for everything: 'We made a new system.' 'We did the process easier.' Choosing the precise verb is one of the fastest ways to sound C1. Also note: the verb is automate. Automatize is not used in normal English."
+      }
+    ],
+    "examples": [
+      { "text": "We implemented the new CRM in March, and the team adopted it within weeks." },
+      { "text": "The update will be rolled out to all users by the end of the month.", "note": "passive + phrasal verb" },
+      { "text": "The new fees are being phased in over two years, so customers have time to adjust." },
+      { "text": "Automating our reports saved each manager about three hours a week." },
+      { "text": "We streamlined onboarding, so new clients can start in two days instead of ten." },
+      { "text": "The design is almost there; we just need to fine-tune the colors.", "note": "small final adjustments" }
+    ],
+    "language": [
+      { "phrase": "streamline", "meaning": "make a process simpler and more efficient, often by removing steps", "example": "We need to streamline the way we handle client requests." },
+      { "phrase": "roll out", "meaning": "launch something to many users or places, often in stages", "example": "We're rolling out the new portal to all clients in January." },
+      { "phrase": "implement", "meaning": "put a plan, system or decision into action", "example": "It took us six months to implement the new safety policy." },
+      { "phrase": "automate", "meaning": "make a machine or software do work people did by hand", "example": "We automated our invoice reminders last spring." },
+      { "phrase": "phase in", "meaning": "introduce something gradually over a planned period", "example": "The price increase will be phased in over the next year." },
+      { "phrase": "phase out", "meaning": "stop using something gradually over a planned period", "example": "We're phasing out paper timesheets by December." },
+      { "phrase": "fine-tune", "meaning": "make small, careful changes to improve something that already works", "example": "Let's run the pilot first and fine-tune the details after." }
+    ],
+    "mistakes": [
+      { "wrong": "We will roll out it next week.", "right": "We will roll it out next week.", "why": "With a pronoun (it, them), the object goes between roll and out." },
+      { "wrong": "We made the process more streamline.", "right": "We streamlined the process.", "why": "Streamline is a verb; use it directly, or use the adjective streamlined." },
+      { "wrong": "They automatized the invoicing.", "right": "They automated the invoicing.", "why": "The English verb is automate." }
+    ],
+    "practice": [
+      {
+        "id": "l053-p1",
+        "kind": "mc",
+        "prompt": "We're going to ____ the new app to all our clients, starting with the largest accounts.",
+        "options": ["roll out", "fine-tune", "streamline", "automate"],
+        "answer": "roll out",
+        "explanation": "Roll out means launch something to many users, often in waves."
+      },
+      {
+        "id": "l053-p2",
+        "kind": "mc",
+        "prompt": "The software is ready; now we just need to ____ a few settings before launch.",
+        "options": ["fine-tune", "phase in", "roll out", "implement"],
+        "answer": "fine-tune",
+        "explanation": "Fine-tune means make small adjustments to something that already works."
+      },
+      {
+        "id": "l053-p3",
+        "kind": "mc",
+        "prompt": "We ____ the approval process by cutting it from six steps to two.",
+        "options": ["streamlined", "phased in", "fine-tuned", "rolled out"],
+        "answer": "streamlined",
+        "explanation": "Removing steps to make a process simpler and faster is streamlining."
+      },
+      {
+        "id": "l053-p4",
+        "kind": "gap",
+        "prompt": "Data entry used to take hours, but now it's fully ____, so nobody does it by hand. (automate)",
+        "answer": "automated",
+        "accept": [],
+        "explanation": "Automated means done by a machine or software instead of people."
+      },
+      {
+        "id": "l053-p5",
+        "kind": "gap",
+        "prompt": "The new pricing will be phased ____ over the next six months, not all at once.",
+        "answer": "in",
+        "accept": [],
+        "explanation": "Phase in means introduce gradually."
+      },
+      {
+        "id": "l053-p6",
+        "kind": "gap",
+        "prompt": "The new security policy was ____ across all our offices last year. (implement)",
+        "answer": "implemented",
+        "accept": [],
+        "explanation": "A policy is implemented: put into action."
+      },
+      {
+        "id": "l053-p7",
+        "kind": "correct",
+        "prompt": "We're planning to roll out it in January.",
+        "answer": "We're planning to roll it out in January.",
+        "accept": ["We are planning to roll it out in January."],
+        "explanation": "With a pronoun object, it goes in the middle: roll it out."
+      },
+      {
+        "id": "l053-p8",
+        "kind": "correct",
+        "prompt": "We automatized our weekly reports last year.",
+        "answer": "We automated our weekly reports last year.",
+        "accept": [],
+        "explanation": "The verb is automate, so the past is automated."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe two or three changes at your workplace, real or planned: what was implemented or rolled out, what was automated or streamlined, and what still needs fine-tuning.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l053-e1",
+        "kind": "mc",
+        "prompt": "To make the process faster, we removed three unnecessary steps. In other words, we ____ it.",
+        "options": ["streamlined", "phased in", "rolled out", "implemented"],
+        "answer": "streamlined",
+        "explanation": "Streamline means make simpler and more efficient by removing steps."
+      },
+      {
+        "id": "l053-e2",
+        "kind": "gap",
+        "prompt": "The old system will be phased ____ by December, and the new one will replace it.",
+        "answer": "out",
+        "accept": [],
+        "explanation": "Phase out means remove gradually; phase in means introduce gradually."
+      },
+      {
+        "id": "l053-e3",
+        "kind": "correct",
+        "prompt": "Can you roll out them to the Chicago office first?",
+        "answer": "Can you roll them out to the Chicago office first?",
+        "accept": [],
+        "explanation": "With a pronoun object, it goes between roll and out."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: streamline", "word": "streamline" },
+      { "type": "youglish", "label": "Hear it: roll out", "phrase": "roll out" },
+      { "type": "youtube", "label": "Watch: business verbs for change", "query": "business english verbs implement roll out streamline" }
+    ],
+    "homework": "Find one manual, repetitive task in your week. Write two sentences: one saying how it could be automated or streamlined, and one saying how you would roll out the change."
+  },
+  {
+    "id": "lesson-054",
+    "number": 54,
+    "week": 11,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Task 1: process diagrams and maps",
+    "objective": "By the end of this lesson you can describe a process diagram or compare two maps using the passive and sequence language.",
+    "why": "Process and map questions appear in Writing Task 1, and many candidates panic because there are no numbers. Band 8-9 answers use a clear overview, accurate passives and precise location language.",
+    "warmup": "Picture a map of your hometown 20 years ago and today. Which three changes would you describe first?",
+    "teach": [
+      {
+        "heading": "Process diagrams: structure and overview",
+        "body": "Write four short paragraphs: an introduction that paraphrases the question, an overview, and two body paragraphs that split the stages roughly in half.\n\nThe overview is the key to a high score. For a process, say how many stages there are, where it begins and where it ends: 'Overall, there are six stages in the process, which begins with the collection of raw clay and ends with the delivery of bricks.'\n\nMan-made processes (factories, production) are usually linear and described with passives. Natural processes (the life cycle of a frog, the water cycle) are often cycles and use active verbs.\n\nDon't add opinions or information that is not in the diagram, and mention every stage."
+      },
+      {
+        "heading": "Passives and sequencers for processes",
+        "body": "Describe a man-made process mainly in the present simple passive, because the focus is on what happens to the material: 'The clay is dug up by a digger.' 'The bricks are then transferred to a kiln.'\n\nVary your sequencing instead of repeating then:\n- The process begins with...\n- Next, / Following this, / After that,...\n- Once the bricks have cooled, they are packaged.\n- In the final stage,...\n\nJoin stages with where or -ing: 'The mixture is poured into molds, where it is left to dry.'\n\nPosition: you can start a sentence with Then, but inside the verb, then goes after the auxiliary. Write is then transferred, not then is transferred."
+      },
+      {
+        "heading": "Maps: describing change and location",
+        "body": "Map questions usually compare a place at two times, so you mainly use the past simple passive: 'The woods were cut down.' 'A parking lot was constructed.' If the second map shows the present, the present perfect passive also works: 'A school has been built.'\n\nChange verbs: was replaced by, was converted into, was demolished, was constructed, was extended, was relocated.\n\nLocation: in the north of the town, to the east of the river, next to, opposite, along the main road, in the southwest corner.\n\nOverview for maps: give the biggest change in one sentence. 'Overall, the village became far more developed, with most of the farmland replaced by housing.'"
+      }
+    ],
+    "examples": [
+      { "text": "The diagram illustrates how bricks are manufactured for the building industry.", "note": "introduction: paraphrase the question" },
+      { "text": "Overall, there are seven stages, beginning with the extraction of clay and ending with delivery to customers.", "note": "overview: number of stages, start, end" },
+      { "text": "The process begins with clay being dug from the ground by a large digger." },
+      { "text": "The bricks are then transferred to a kiln, where they are heated for up to 48 hours.", "note": "then after is; where joins two stages" },
+      { "text": "In the final stage, the bricks are packaged and delivered." },
+      { "text": "The map shows that the old factory was replaced by a shopping mall, and a new road was constructed to the north of it." }
+    ],
+    "language": [
+      { "phrase": "the process begins with", "meaning": "introduces the first stage of a diagram", "example": "The process begins with the collection of used plastic bottles." },
+      { "phrase": "is then transferred to", "meaning": "is moved to the next place in a process", "example": "The juice is then transferred to large storage tanks." },
+      { "phrase": "in the final stage", "meaning": "introduces the last step of a process", "example": "In the final stage, the bottles are labeled and shipped to stores." },
+      { "phrase": "the map shows", "meaning": "introduces what a map illustrates", "example": "The first map shows the town center in 1995." },
+      { "phrase": "was replaced by", "meaning": "something new took the place of something old", "example": "The parking lot was replaced by a public park." },
+      { "phrase": "was constructed", "meaning": "was built (formal)", "example": "A new bridge was constructed across the river in 2010." },
+      { "phrase": "to the east of", "meaning": "describes a location in relation to another place", "example": "A hotel was built to the east of the lake." }
+    ],
+    "mistakes": [
+      { "wrong": "Then the bricks put into a kiln.", "right": "The bricks are then put into a kiln.", "why": "Bricks don't do the action, so use the passive: are put. Inside the verb, then goes after the auxiliary (are then put)." },
+      { "wrong": "Overall, the process is very interesting and useful.", "right": "Overall, there are six stages, beginning with the collection of clay and ending with delivery.", "why": "The overview summarizes the main features of the diagram; it never gives an opinion." },
+      { "wrong": "The old school was replaced from apartments.", "right": "The old school was replaced by apartments.", "why": "Use replaced by (or replaced with), not replaced from." }
+    ],
+    "practice": [
+      {
+        "id": "l054-p1",
+        "kind": "mc",
+        "prompt": "Overall, there are five stages in the process, which ____ with the picking of tea leaves.",
+        "options": ["begins", "is begun", "beginning", "began"],
+        "answer": "begins",
+        "explanation": "A process begins with...; diagrams are described in the present simple."
+      },
+      {
+        "id": "l054-p2",
+        "kind": "mc",
+        "prompt": "The leaves ____ to a factory, where they are dried.",
+        "options": ["are then transported", "then transport", "are then transporting", "then are transport"],
+        "answer": "are then transported",
+        "explanation": "Present simple passive with then after the auxiliary: are then transported."
+      },
+      {
+        "id": "l054-p3",
+        "kind": "mc",
+        "prompt": "In 2010, the farmland ____ by a housing development.",
+        "options": ["was replaced", "replaced", "has replaced", "was replacing"],
+        "answer": "was replaced",
+        "explanation": "A finished past change (in 2010) that happened to the farmland: past simple passive."
+      },
+      {
+        "id": "l054-p4",
+        "kind": "gap",
+        "prompt": "____ the final stage, the finished bottles are shipped to stores.",
+        "answer": "In",
+        "accept": [],
+        "explanation": "The fixed phrase is in the final stage."
+      },
+      {
+        "id": "l054-p5",
+        "kind": "gap",
+        "prompt": "The mixture ____ into molds and left to dry. (pour, present simple passive)",
+        "answer": "is poured",
+        "accept": [],
+        "explanation": "Processes use the present simple passive: is + past participle."
+      },
+      {
+        "id": "l054-p6",
+        "kind": "gap",
+        "prompt": "In 2015, a new hospital ____ to the south of the river. (construct)",
+        "answer": "was constructed",
+        "accept": [],
+        "explanation": "A finished past change on a map: past simple passive."
+      },
+      {
+        "id": "l054-p7",
+        "kind": "correct",
+        "prompt": "Next, the glass bottles are wash with hot water.",
+        "answer": "Next, the glass bottles are washed with hot water.",
+        "accept": [],
+        "explanation": "The passive needs the past participle: are washed."
+      },
+      {
+        "id": "l054-p8",
+        "kind": "correct",
+        "prompt": "The old factory was replaced from a shopping mall.",
+        "answer": "The old factory was replaced by a shopping mall.",
+        "accept": ["The old factory was replaced with a shopping mall."],
+        "explanation": "Something is replaced by (or with) something else."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe a process you know well from start to finish, for example how a client order moves through your company, as if it were an IELTS Task 1 diagram. Start with an overview and use at least four passives.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l054-e1",
+        "kind": "mc",
+        "prompt": "A strong overview of a process diagram states ____.",
+        "options": ["the number of stages and where the process begins and ends", "your opinion of the process", "every detail of each stage", "why the process was invented"],
+        "answer": "the number of stages and where the process begins and ends",
+        "explanation": "The overview gives the main features: how many stages, the start and the end."
+      },
+      {
+        "id": "l054-e2",
+        "kind": "gap",
+        "prompt": "The bricks are ____ transferred to a kiln. (sequencing word meaning 'after that')",
+        "answer": "then",
+        "accept": ["next", "subsequently", "afterward", "afterwards", "later"],
+        "explanation": "A sequencing adverb goes after the auxiliary: are then transferred."
+      },
+      {
+        "id": "l054-e3",
+        "kind": "correct",
+        "prompt": "In 2015, a new library constructed next to the park.",
+        "answer": "In 2015, a new library was constructed next to the park.",
+        "accept": ["In 2015, a new library was built next to the park."],
+        "explanation": "The library didn't build anything; it was constructed. Use the past simple passive."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: Task 1 process diagram walkthrough", "query": "IELTS writing task 1 process diagram band 9 sample" },
+      { "type": "youtube", "label": "Watch: Task 1 map vocabulary", "query": "IELTS writing task 1 maps vocabulary and structure" },
+      { "type": "source", "label": "Read: official IELTS sample Writing tasks", "id": "src-27" }
+    ],
+    "homework": "Find a free IELTS Task 1 process or map question online. In under ten minutes, write only the introduction and the overview, two or three sentences in total."
+  },
+  {
+    "id": "lesson-055",
+    "number": 55,
+    "week": 11,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Signposting while you explain",
+    "objective": "By the end of this lesson you can guide listeners through a spoken explanation with clear signposts.",
+    "why": "Listeners can't scroll back the way readers can. Signposts tell them where you are, so clients follow you on calls and IELTS examiners hear coherence, which is part of Fluency and Coherence, a quarter of your Speaking score.",
+    "warmup": "When someone explains something complicated on a call, what helps you follow them? What makes you get lost?",
+    "teach": [
+      {
+        "heading": "Starting and moving on",
+        "body": "Begin by telling people what's coming: 'There are three things I want to cover.' Then mark the start: 'First off,...' (casual and very common in American speech) or 'To start with,...'.\n\nWhen you finish a point, say so before you start the next one:\n- Moving on to the budget,...\n- Next up,...\n- That brings me to...\n\nWithout these signals, a listener can't tell whether you're still adding detail to point one or have started point two. In speech, signposts do the job that paragraphs and headings do in writing."
+      },
+      {
+        "heading": "Simplifying and asking for patience",
+        "body": "When a point is complex, prepare the listener:\n- Bear with me: please be patient for a moment. 'Bear with me, this part is a little technical.'\n- To put it simply,...: now I'll give the easy version. 'To put it simply, the new plan is faster but costs more.'\n- Here's the thing: the important or surprising point is coming. 'Here's the thing: the cheaper option costs more in the long run.'\n\nHere's the thing is informal and very common in American speech. It works on calls and in IELTS Speaking, but don't write it in an essay. And watch the spelling in chats: bear with me, not bare with me."
+      },
+      {
+        "heading": "Going back and how to say signposts",
+        "body": "To return to something said earlier, use going back to or as I mentioned earlier: 'Going back to the timeline, we can still finish in May.' You can also use it to return to the other person's point: 'Going back to your question about cost,...'\n\nTo finish: 'So, to sum up,...' or 'The bottom line is...'.\n\nDelivery matters. Stress the new topic word, then pause briefly before you continue: 'Moving on to the BUDGET (pause), we're five percent under.' The pause gives listeners time to switch topics.\n\nDon't stack signposts: 'So, first off, to start with, firstly' is too much. One is enough."
+      }
+    ],
+    "examples": [
+      { "text": "There are three things I want to cover today. First off, the timeline.", "note": "preview, then start" },
+      { "text": "Moving on to costs, we're about five percent under budget." },
+      { "text": "Bear with me for a second, I'm just pulling up the numbers.", "note": "polite request for patience" },
+      { "text": "Here's the thing: if we delay testing, we'll pay for it later." },
+      { "text": "To put it simply, the new plan is faster but slightly more expensive." },
+      { "text": "Going back to what you said about deadlines, I think we can move the launch to May.", "note": "returns to the other person's point" }
+    ],
+    "language": [
+      { "phrase": "first off", "meaning": "first (casual, spoken)", "example": "First off, thanks for making time for this call." },
+      { "phrase": "moving on", "meaning": "I'm going to the next point now", "example": "Moving on, let's talk about next quarter's targets." },
+      { "phrase": "here's the thing", "meaning": "the important or surprising point is this", "example": "Here's the thing: the client cares more about speed than price." },
+      { "phrase": "bear with me", "meaning": "please be patient with me for a moment", "example": "Bear with me while I share my screen." },
+      { "phrase": "to put it simply", "meaning": "to say it in simple words", "example": "To put it simply, we're over budget and behind schedule." },
+      { "phrase": "going back to", "meaning": "returning to an earlier point", "example": "Going back to your question about shipping, we can deliver by Friday." },
+      { "phrase": "next up", "meaning": "the next point is (casual, spoken)", "example": "Next up, a quick look at the shipping schedule." }
+    ],
+    "mistakes": [
+      { "wrong": "Bare with me, I'm finding the file.", "right": "Bear with me, I'm finding the file.", "why": "Bear here means be patient with; bare means uncovered." },
+      { "wrong": "Firstly of all, let me explain the timeline.", "right": "First of all, let me explain the timeline.", "why": "Say first of all or first off; firstly of all is not English." },
+      { "wrong": "To say it simply, the new plan costs less.", "right": "To put it simply, the new plan costs less.", "why": "The fixed expression is to put it simply." }
+    ],
+    "practice": [
+      {
+        "id": "l055-p1",
+        "kind": "mc",
+        "prompt": "____, I'm just looking for the right file.",
+        "options": ["Bear with me", "Here's the thing", "Moving on", "Going back to"],
+        "answer": "Bear with me",
+        "explanation": "Bear with me asks the listener to be patient for a moment."
+      },
+      {
+        "id": "l055-p2",
+        "kind": "mc",
+        "prompt": "That covers the schedule. ____ to the budget, we have some good news.",
+        "options": ["Moving on", "Bear with me", "First off", "To put it simply"],
+        "answer": "Moving on",
+        "explanation": "Moving on to... signals the change to the next point."
+      },
+      {
+        "id": "l055-p3",
+        "kind": "mc",
+        "prompt": "____: if we don't fix this now, it'll cost us twice as much later.",
+        "options": ["Here's the thing", "Going back", "Moving on to", "First off to"],
+        "answer": "Here's the thing",
+        "explanation": "Here's the thing introduces the key or surprising point."
+      },
+      {
+        "id": "l055-p4",
+        "kind": "gap",
+        "prompt": "To put it ____, the new system is faster and cheaper.",
+        "answer": "simply",
+        "accept": [],
+        "explanation": "The fixed expression is to put it simply."
+      },
+      {
+        "id": "l055-p5",
+        "kind": "gap",
+        "prompt": "Going back ____ your question about pricing, yes, we can offer a discount.",
+        "answer": "to",
+        "accept": [],
+        "explanation": "Going back to + the earlier point."
+      },
+      {
+        "id": "l055-p6",
+        "kind": "gap",
+        "prompt": "____ off, thanks for joining the call at such short notice.",
+        "answer": "First",
+        "accept": [],
+        "explanation": "First off is a casual way to begin the first point."
+      },
+      {
+        "id": "l055-p7",
+        "kind": "correct",
+        "prompt": "Bare with me, this part is a little complicated.",
+        "answer": "Bear with me, this part is a little complicated.",
+        "accept": [],
+        "explanation": "The expression is bear with me: be patient with me."
+      },
+      {
+        "id": "l055-p8",
+        "kind": "correct",
+        "prompt": "To say it simply, we need more time.",
+        "answer": "To put it simply, we need more time.",
+        "accept": ["Simply put, we need more time."],
+        "explanation": "The fixed signpost is to put it simply."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to explain one complicated thing about your work, such as a pricing model, a technical issue or a delay, as if you were on a client call. Use at least four different signposts and pause briefly after each one.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l055-e1",
+        "kind": "mc",
+        "prompt": "____ the deadline you mentioned earlier, I think Friday is still realistic.",
+        "options": ["Going back to", "Moving on", "Bear with me", "First off"],
+        "answer": "Going back to",
+        "explanation": "Going back to returns to an earlier point."
+      },
+      {
+        "id": "l055-e2",
+        "kind": "gap",
+        "prompt": "This part is technical, so bear ____ me for a minute.",
+        "answer": "with",
+        "accept": [],
+        "explanation": "Bear with me means be patient with me."
+      },
+      {
+        "id": "l055-e3",
+        "kind": "correct",
+        "prompt": "Moving on the next point, let's look at staffing.",
+        "answer": "Moving on to the next point, let's look at staffing.",
+        "accept": [],
+        "explanation": "When you name the next topic, say moving on to + topic."
+      }
+    ],
+    "resources": [
+      { "type": "youglish", "label": "Hear it: bear with me", "phrase": "bear with me" },
+      { "type": "youglish", "label": "Hear it: here's the thing", "phrase": "here's the thing" },
+      { "type": "youtube", "label": "Watch: signposting language for presentations", "query": "signposting language english presentations meetings" }
+    ],
+    "homework": "On your next call or meeting, use first off, moving on and going back to at least once each. Afterward, note which one felt most natural."
+  },
+  {
+    "id": "lesson-056",
+    "number": 56,
+    "week": 12,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Third and mixed conditionals",
+    "objective": "By the end of this lesson you can talk about past mistakes and their present results with third and mixed conditionals.",
+    "why": "Explaining what went wrong and what it means now is essential in project reviews and client apologies. Accurate third and mixed conditionals are also a band 8 grammar feature in IELTS Speaking.",
+    "warmup": "Think of one decision at work you would make differently now. What would have happened if you had chosen the other option?",
+    "teach": [
+      {
+        "heading": "Third conditional: an imagined past",
+        "body": "Use the third conditional to imagine a different past and a different past result. Both parts are unreal: they did not happen.\n\nForm: if + had + past participle, would have + past participle.\n- If we had known earlier, we would have caught the error.\n(Fact: we didn't know, so we didn't catch it.)\n\nUse could have for a possible result and might have for a less certain one: 'If they had called us, we could have helped.'\n\nDon't put would have in the if-part. 'If we would have known' is heard in casual American speech, but it is marked wrong in writing and in IELTS. The if-part takes had."
+      },
+      {
+        "heading": "Mixed conditionals: past and present together",
+        "body": "Sometimes the cause is in the past but the result is now. Then you mix the forms.\n\n- Past cause, present result: if + had + past participle, would + base verb.\n'If I had checked the numbers, we wouldn't be in this situation now.'\n'If we hadn't switched vendors, we'd be further along.'\n\n- Present state, past result: if + past simple, would have + past participle.\n'If I were more organized, I wouldn't have missed the deadline.' (I'm not an organized person, so I missed it.)\n\nAsk yourself: is the result true now (would + verb) or was it in the past (would have + participle)? Words like now, today and still often signal a mixed conditional."
+      },
+      {
+        "heading": "How it sounds in real speech",
+        "body": "In speech these forms are almost always contracted:\n- If I had becomes If I'd: 'If I'd known...'\n- we would have becomes we'd have, often pronounced 'we'd've'\n- would not have becomes wouldn't have, pronounced 'wouldn't've'\n\n'd can mean had or would. After if, it means had: If I'd known = If I had known. Before have or a base verb, it means would: I'd have called = I would have called.\n\nIn writing, always use the full form would have. Would've sounds like 'would of', but would of is never correct."
+      }
+    ],
+    "examples": [
+      { "text": "If we had known about the delay earlier, we would have told you right away.", "note": "third conditional" },
+      { "text": "We would have caught the mistake if someone had double-checked the figures." },
+      { "text": "If I'd checked the contract, we wouldn't be dealing with this now.", "note": "mixed: past cause, present result" },
+      { "text": "If we hadn't switched vendors, we'd be further along by now." },
+      { "text": "If I were better with numbers, I wouldn't have made that mistake in the estimate.", "note": "mixed: present state, past result" },
+      { "text": "It would have been easier if they'd sent the specs at the start." }
+    ],
+    "language": [
+      { "phrase": "if we had known earlier", "meaning": "we didn't know in time (a regret)", "example": "If we had known earlier, we could have ordered more stock." },
+      { "phrase": "we would have caught it", "meaning": "an imagined past result: we didn't notice the problem", "example": "With one more review, we would have caught it before launch." },
+      { "phrase": "if I'd checked, we wouldn't be here", "meaning": "a past mistake is causing a problem now", "example": "Honestly, if I'd checked, we wouldn't be here right now." },
+      { "phrase": "it would have been easier if", "meaning": "a soft way to say something in the past was harder than necessary", "example": "It would have been easier if we'd had the final numbers on Monday." },
+      { "phrase": "if we hadn't switched vendors", "meaning": "imagining the past without that change", "example": "If we hadn't switched vendors, the project would have cost much more." },
+      { "phrase": "we'd be further along if", "meaning": "we would have made more progress by now if", "example": "We'd be further along if the approvals hadn't taken so long." }
+    ],
+    "mistakes": [
+      { "wrong": "If we would have known, we would have called you.", "right": "If we had known, we would have called you.", "why": "The if-part takes had + past participle, not would have." },
+      { "wrong": "If I had left earlier, I would be on time for the meeting yesterday.", "right": "If I had left earlier, I would have been on time for the meeting yesterday.", "why": "The result is in the past (yesterday), so use would have + past participle." },
+      { "wrong": "We would of finished on time.", "right": "We would have finished on time.", "why": "Would've sounds like would of, but the correct form is would have." }
+    ],
+    "practice": [
+      {
+        "id": "l056-p1",
+        "kind": "mc",
+        "prompt": "If they ____ us about the change, we would have adjusted the design.",
+        "options": ["had told", "would have told", "told", "have told"],
+        "answer": "had told",
+        "explanation": "Third conditional: if + had + past participle."
+      },
+      {
+        "id": "l056-p2",
+        "kind": "mc",
+        "prompt": "If I had taken that job in New York, I ____ in Manhattan now.",
+        "options": ["would live", "would have lived", "had lived", "will live"],
+        "answer": "would live",
+        "explanation": "Past cause, present result (now): would + base verb."
+      },
+      {
+        "id": "l056-p3",
+        "kind": "mc",
+        "prompt": "In 'If I'd known, I'd have called,' the first 'd means ____.",
+        "options": ["had", "would", "did"],
+        "answer": "had",
+        "explanation": "After if, 'd means had: If I had known."
+      },
+      {
+        "id": "l056-p4",
+        "kind": "gap",
+        "prompt": "If we ____ the specs earlier, we would have finished on time. (receive)",
+        "answer": "had received",
+        "accept": [],
+        "explanation": "The if-part of a third conditional uses had + past participle."
+      },
+      {
+        "id": "l056-p5",
+        "kind": "gap",
+        "prompt": "If I hadn't missed the flight, I ____ in Chicago right now. (be)",
+        "answer": "would be",
+        "accept": ["'d be"],
+        "explanation": "Past cause, present result (right now): would + base verb."
+      },
+      {
+        "id": "l056-p6",
+        "kind": "gap",
+        "prompt": "It would have ____ easier if they had sent the files on Monday. (be)",
+        "answer": "been",
+        "accept": [],
+        "explanation": "Would have + past participle: would have been."
+      },
+      {
+        "id": "l056-p7",
+        "kind": "correct",
+        "prompt": "If we would have checked the data, we would have caught the error.",
+        "answer": "If we had checked the data, we would have caught the error.",
+        "accept": ["If we'd checked the data, we would have caught the error.", "If we had checked the data, we'd have caught the error.", "If we'd checked the data, we'd have caught the error."],
+        "explanation": "Use had + past participle in the if-part, not would have."
+      },
+      {
+        "id": "l056-p8",
+        "kind": "correct",
+        "prompt": "We would of finished on time if the client had replied sooner.",
+        "answer": "We would have finished on time if the client had replied sooner.",
+        "accept": ["We'd have finished on time if the client had replied sooner.", "We would've finished on time if the client had replied sooner."],
+        "explanation": "The form is would have; would of is a spelling of the sound, not correct English."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write about two past decisions in your work or studies: one third conditional about a different past result, and one mixed conditional about how it affects you now. Finish with one sentence starting 'It would have been easier if...'.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l056-e1",
+        "kind": "mc",
+        "prompt": "If we ____ vendors, we'd be further along now.",
+        "options": ["hadn't switched", "wouldn't have switched", "haven't switched"],
+        "answer": "hadn't switched",
+        "explanation": "Past cause (if + had + past participle), present result (would + verb)."
+      },
+      {
+        "id": "l056-e2",
+        "kind": "gap",
+        "prompt": "If I had checked the contract, we ____ in this mess now. (not / be)",
+        "answer": "wouldn't be",
+        "accept": ["would not be"],
+        "explanation": "The result is now, so use would + base verb: wouldn't be."
+      },
+      {
+        "id": "l056-e3",
+        "kind": "correct",
+        "prompt": "If they would have told us earlier, we could have helped.",
+        "answer": "If they had told us earlier, we could have helped.",
+        "accept": ["If they'd told us earlier, we could have helped."],
+        "explanation": "The if-part of a third conditional takes had + past participle."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: third and mixed conditionals", "query": "third conditional and mixed conditionals english grammar lesson" },
+      { "type": "youtube", "label": "Watch: how would have sounds in fast speech", "query": "would have pronunciation woulda american english reductions" },
+      { "type": "youglish", "label": "Hear it: would have been", "phrase": "would have been" }
+    ],
+    "homework": "Think of one small problem from this week. Say aloud, with contractions, what would have happened if you'd done one thing differently, and what would be different now."
+  },
+  {
+    "id": "lesson-057",
+    "number": 57,
+    "week": 12,
+    "stage": 2,
+    "focus": "function",
+    "title": "Handling complaints",
+    "objective": "By the end of this lesson you can respond to an unhappy client in a way that calms them down and moves toward a solution.",
+    "why": "How you handle a complaint often decides whether a client stays or leaves. At C1 you need language that sounds calm, sincere and responsible, never defensive.",
+    "warmup": "Remember a time you complained as a customer. What did the company say that made things better, or worse?",
+    "teach": [
+      {
+        "heading": "Listen first, then acknowledge",
+        "body": "When a client is upset, don't interrupt and don't explain right away. Let them finish. Then show that you heard both the feeling and the facts.\n\n- The feeling: 'I completely understand your frustration.' 'I'm sorry to hear that.'\n- The facts: 'So the shipment arrived two days late, and part of it was damaged. Is that right?'\n\nRepeating the facts back proves you listened and prevents misunderstandings. Avoid phrases that sound defensive or blame the client: 'You must have misunderstood,' 'That's not our fault,' 'Calm down.' Calm down almost always makes people angrier."
+      },
+      {
+        "heading": "Apologize for the problem and take ownership",
+        "body": "A real apology names the problem: 'I'm really sorry the delivery was late.' A weak apology names the client's feeling: 'I'm sorry you feel that way.' Many people hear that as no apology at all, because it suggests the problem is their reaction.\n\nThen take ownership, even if the mistake wasn't yours personally:\n- 'Let me look into this right away.'\n- 'I'll personally make sure this is fixed.'\n\nUse I, not we or the company, when you promise action. It sounds more personal and more trustworthy."
+      },
+      {
+        "heading": "Offer a solution and close the loop",
+        "body": "Focus on what you can do, not on what you can't: 'What I can do is send a replacement today at no cost.' If something is impossible, say it once, briefly, and move straight to the alternative.\n\nGive a clear next step with a time: 'I'll call you back by 3 p.m. with an update.' Then do it. Following up until the issue is fully solved is called closing the loop.\n\nEnd by checking: 'Is there anything else I can help with?' A short email afterward confirms what you agreed."
+      }
+    ],
+    "examples": [
+      { "text": "I'm sorry to hear that. Can you walk me through what happened?" },
+      { "text": "I completely understand your frustration; you were promised the files by Monday.", "note": "names the feeling and the fact" },
+      { "text": "Let me look into this right away and get back to you within the hour." },
+      { "text": "What I can do is ship a replacement today, so it arrives by Thursday.", "note": "focus on what you can do" },
+      { "text": "I'll personally make sure the invoice is corrected before the end of the week." },
+      { "text": "Is there anything else I can help with today?" }
+    ],
+    "language": [
+      { "phrase": "I completely understand your frustration", "meaning": "I accept that your feeling is reasonable", "example": "I completely understand your frustration, especially after waiting two weeks." },
+      { "phrase": "I'm sorry to hear that", "meaning": "a sincere first reaction to bad news or a problem", "example": "I'm sorry to hear that the installation didn't go smoothly." },
+      { "phrase": "let me look into this right away", "meaning": "I'll investigate immediately", "example": "Let me look into this right away and call you back before noon." },
+      { "phrase": "what I can do is", "meaning": "introduces the solution you are able to offer", "example": "What I can do is extend your deadline by a week at no extra cost." },
+      { "phrase": "I'll personally make sure", "meaning": "I take responsibility for this happening", "example": "I'll personally make sure your order ships tomorrow." },
+      { "phrase": "is there anything else I can help with", "meaning": "a polite way to close the conversation", "example": "Your refund is on its way. Is there anything else I can help with?" },
+      { "phrase": "close the loop", "meaning": "follow up until something is finished and everyone knows", "example": "I'll close the loop with the warehouse and email you once it ships." }
+    ],
+    "mistakes": [
+      { "wrong": "I'm sorry you feel that way.", "right": "I'm sorry the delivery was late.", "why": "Apologize for the problem, not for the client's feelings; the first version sounds like blame." },
+      { "wrong": "Calm down, it's not a big problem.", "right": "I completely understand your frustration. Let me look into this right away.", "why": "Telling someone to calm down or minimizing the problem makes them angrier." },
+      { "wrong": "I understand your frustrating.", "right": "I understand your frustration.", "why": "After your, you need the noun frustration." }
+    ],
+    "practice": [
+      {
+        "id": "l057-p1",
+        "kind": "mc",
+        "prompt": "An angry client says the order is wrong. The best first response is: '____'",
+        "options": ["I'm sorry to hear that. Let me look into it right away.", "Calm down, please. It's not our fault.", "I'm sorry you feel that way.", "You must have misunderstood our email."],
+        "answer": "I'm sorry to hear that. Let me look into it right away.",
+        "explanation": "It shows sympathy and takes action without blaming the client."
+      },
+      {
+        "id": "l057-p2",
+        "kind": "mc",
+        "prompt": "I can't refund the full amount, but ____ is give you a 20 percent credit on your next order.",
+        "options": ["what I can do", "what can I do", "that I can do", "which I can do"],
+        "answer": "what I can do",
+        "explanation": "What I can do is... uses statement word order (I can), not question order."
+      },
+      {
+        "id": "l057-p3",
+        "kind": "mc",
+        "prompt": "I completely understand your ____.",
+        "options": ["frustration", "frustrating", "frustrated", "frustrate"],
+        "answer": "frustration",
+        "explanation": "After your, use the noun: frustration."
+      },
+      {
+        "id": "l057-p4",
+        "kind": "gap",
+        "prompt": "Let me look ____ this right away and call you back by noon. (phrasal verb meaning 'investigate')",
+        "answer": "into",
+        "accept": [],
+        "explanation": "Look into means investigate."
+      },
+      {
+        "id": "l057-p5",
+        "kind": "gap",
+        "prompt": "I'll ____ make sure the error is corrected before Friday. (adverb: I myself, not someone else)",
+        "answer": "personally",
+        "accept": [],
+        "explanation": "I'll personally make sure shows you take responsibility yourself."
+      },
+      {
+        "id": "l057-p6",
+        "kind": "gap",
+        "prompt": "I'm sorry to ____ that your order arrived damaged.",
+        "answer": "hear",
+        "accept": [],
+        "explanation": "The fixed expression is I'm sorry to hear that."
+      },
+      {
+        "id": "l057-p7",
+        "kind": "correct",
+        "prompt": "I'm sorry for hear that the files were missing.",
+        "answer": "I'm sorry to hear that the files were missing.",
+        "accept": ["I am sorry to hear that the files were missing."],
+        "explanation": "Use sorry to + base verb: sorry to hear."
+      },
+      {
+        "id": "l057-p8",
+        "kind": "correct",
+        "prompt": "Is there anything else I can help you?",
+        "answer": "Is there anything else I can help you with?",
+        "accept": ["Is there anything else I can help with?"],
+        "explanation": "You help someone with something, so the question needs with at the end."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to respond to this client: 'The estimate you sent was wrong, and now my budget is a mess.' Acknowledge the feeling and the facts, apologize for the problem, say what you can do, give a next step with a time, and close politely.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l057-e1",
+        "kind": "mc",
+        "prompt": "Which apology takes responsibility? '____'",
+        "options": ["I'm sorry the shipment was late.", "I'm sorry you feel that way.", "I'm sorry if you were confused."],
+        "answer": "I'm sorry the shipment was late.",
+        "explanation": "A real apology names the problem, not the client's feelings."
+      },
+      {
+        "id": "l057-e2",
+        "kind": "gap",
+        "prompt": "I can't change the deadline, but what I ____ do is add a second designer to the project.",
+        "answer": "can",
+        "accept": [],
+        "explanation": "What I can do is... moves the focus to the solution you can offer."
+      },
+      {
+        "id": "l057-e3",
+        "kind": "correct",
+        "prompt": "Let me look in this right away.",
+        "answer": "Let me look into this right away.",
+        "accept": ["Let me look at this right away."],
+        "explanation": "To investigate a problem is to look into it."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: phrases for handling complaints", "query": "how to handle customer complaints english phrases" },
+      { "type": "youglish", "label": "Hear it: what I can do", "phrase": "what I can do" },
+      { "type": "dictionary", "label": "Look up: frustration", "word": "frustration" }
+    ],
+    "homework": "Write a three-sentence reply template for the most common complaint in your work: acknowledge, offer what you can do, give a next step. Save it so you can adapt it next time."
+  },
+  {
+    "id": "lesson-058",
+    "number": 58,
+    "week": 12,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Shades of feeling",
+    "objective": "By the end of this lesson you can describe emotions precisely, from mild to strong, instead of using only happy, angry and sad.",
+    "why": "Saying exactly how strongly you feel is a mark of C1-C2 vocabulary in IELTS Speaking. With clients it lets you sound measured: mildly irritated and absolutely furious send very different messages.",
+    "warmup": "How did you feel the last time a client canceled at the last minute? Find a better word than angry or sad.",
+    "teach": [
+      {
+        "heading": "Feelings come in strengths",
+        "body": "Learn feeling words as scales, from mild to strong:\n\n- Annoyance: mildly irritated, annoyed, angry, furious\n- Disappointment: a little disappointed, disappointed, deeply disappointed, devastated\n- Too much to handle: busy, stretched thin, swamped, overwhelmed\n\nDismayed means shocked and upset by something bad, often something you didn't expect: 'We were dismayed by the sudden price increase.' It is fairly formal.\n\nOverwhelmed means there is so much to deal with, or the feeling is so strong, that you can't cope: 'I felt overwhelmed by the number of emails.'\n\nAt work, choose the mildest word that is still true. It sounds controlled and professional."
+      },
+      {
+        "heading": "Surprise, shock and relief",
+        "body": "- taken aback: surprised and a little shocked, usually by something someone said or did. 'I was taken aback by how direct he was.' It's a fixed form: be or feel taken aback (by something).\n- stunned: so surprised you can't react at all.\n- relieved: you feel better because a worry has ended. 'I was relieved when the payment came through.' Patterns: relieved to hear, relieved that, relieved when.\n\nRemember the -ed / -ing rule: -ed describes how you feel (I was relieved, I was disappointed), -ing describes the thing that causes it (a disappointing result)."
+      },
+      {
+        "heading": "Adverb + adjective pairs",
+        "body": "Native speakers pair feelings with certain adverbs. These pairs sound natural:\n- mildly irritated, slightly annoyed (soft)\n- deeply disappointed, deeply concerned (strong, often formal)\n- absolutely furious, utterly devastated (very strong)\n- hugely relieved, completely overwhelmed\n\nWith extreme adjectives like furious or devastated, which already mean very angry or very sad, use absolutely, utterly or completely, not very. 'Very furious' sounds wrong to many native speakers. With normal adjectives like disappointed or annoyed, use very, deeply, slightly or mildly, not absolutely. Really works with both: really annoyed, really furious."
+      }
+    ],
+    "examples": [
+      { "text": "I was mildly irritated by the delay, but it didn't affect our plans.", "note": "soft: a small annoyance" },
+      { "text": "The client was deeply disappointed with the first draft, so we're redoing it." },
+      { "text": "We were dismayed to learn that the supplier had closed without notice." },
+      { "text": "I was taken aback when he asked for a 40 percent discount.", "note": "surprised and a little shocked" },
+      { "text": "Everyone was hugely relieved when the system came back online." },
+      { "text": "In my first month in the new role, I felt completely overwhelmed by the number of accounts." }
+    ],
+    "language": [
+      { "phrase": "mildly irritated", "meaning": "slightly annoyed", "example": "I was mildly irritated that the meeting started late, but it was fine." },
+      { "phrase": "deeply disappointed", "meaning": "very disappointed (strong, often formal)", "example": "We were deeply disappointed by the decision to cancel the project." },
+      { "phrase": "dismayed", "meaning": "shocked and upset by something bad you didn't expect", "example": "The team was dismayed to hear about the budget cuts." },
+      { "phrase": "relieved", "meaning": "happy because a worry or problem has ended", "example": "I was so relieved when the client finally signed." },
+      { "phrase": "taken aback", "meaning": "surprised and a little shocked, often by what someone says", "example": "I was taken aback by how angry his email was." },
+      { "phrase": "overwhelmed", "meaning": "feeling there is too much to deal with", "example": "After two weeks off, I felt overwhelmed by my inbox." },
+      { "phrase": "absolutely furious", "meaning": "extremely angry", "example": "The client was absolutely furious about the second delay." }
+    ],
+    "mistakes": [
+      { "wrong": "I was very furious about the invoice.", "right": "I was absolutely furious about the invoice.", "why": "Furious is already extreme, so use absolutely or utterly, not very." },
+      { "wrong": "I was relieving when the payment arrived.", "right": "I was relieved when the payment arrived.", "why": "Use the -ed form to describe how you feel." },
+      { "wrong": "I was taken back by his comment.", "right": "I was taken aback by his comment.", "why": "The fixed phrase is taken aback; taken back means returned." }
+    ],
+    "practice": [
+      {
+        "id": "l058-p1",
+        "kind": "mc",
+        "prompt": "The delay was a small thing, so I was only ____ irritated.",
+        "options": ["mildly", "utterly", "absolutely", "deeply"],
+        "answer": "mildly",
+        "explanation": "Mildly irritated means only a little annoyed; the others are strong."
+      },
+      {
+        "id": "l058-p2",
+        "kind": "mc",
+        "prompt": "Please don't worry. I was only ____ annoyed, and it's all fine now.",
+        "options": ["slightly", "absolutely", "utterly", "completely"],
+        "answer": "slightly",
+        "explanation": "Slightly goes with normal adjectives and fits only a little."
+      },
+      {
+        "id": "l058-p3",
+        "kind": "mc",
+        "prompt": "I had been worried all week, so I was ____ when the client finally signed.",
+        "options": ["relieved", "dismayed", "overwhelmed", "irritated"],
+        "answer": "relieved",
+        "explanation": "Relieved means you feel better because a worry has ended."
+      },
+      {
+        "id": "l058-p4",
+        "kind": "gap",
+        "prompt": "I wasn't just annoyed; I was absolutely ____. (extremely angry, starts with f)",
+        "answer": "furious",
+        "accept": [],
+        "explanation": "Furious is the extreme form of angry and pairs with absolutely."
+      },
+      {
+        "id": "l058-p5",
+        "kind": "gap",
+        "prompt": "We were ____ to learn that the supplier had raised prices by 50 percent without warning. (shocked and upset, 8 letters, starts with d)",
+        "answer": "dismayed",
+        "accept": [],
+        "explanation": "Dismayed means shocked and upset by something bad and unexpected."
+      },
+      {
+        "id": "l058-p6",
+        "kind": "gap",
+        "prompt": "With three deadlines on the same day, I felt completely ____. (too much to deal with)",
+        "answer": "overwhelmed",
+        "accept": ["swamped"],
+        "explanation": "Overwhelmed means there is too much for you to deal with."
+      },
+      {
+        "id": "l058-p7",
+        "kind": "correct",
+        "prompt": "I was very furious when they canceled the order.",
+        "answer": "I was absolutely furious when they canceled the order.",
+        "accept": ["I was furious when they canceled the order.", "I was utterly furious when they canceled the order.", "I was really furious when they canceled the order."],
+        "explanation": "Furious is an extreme adjective, so use absolutely or utterly, not very."
+      },
+      {
+        "id": "l058-p8",
+        "kind": "correct",
+        "prompt": "I was really relieving to hear that you're feeling better.",
+        "answer": "I was really relieved to hear that you're feeling better.",
+        "accept": [],
+        "explanation": "Use the -ed adjective for how you feel: relieved."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe three moments from your working life: one that annoyed you a little, one that disappointed or shocked you, and one that left you relieved. Choose the most precise word and adverb for each.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l058-e1",
+        "kind": "mc",
+        "prompt": "After my vacation I had 200 unread emails and five urgent calls. I felt completely ____.",
+        "options": ["overwhelmed", "relieved", "mildly irritated", "taken aback"],
+        "answer": "overwhelmed",
+        "explanation": "Overwhelmed means there is too much to deal with; completely makes it strong."
+      },
+      {
+        "id": "l058-e2",
+        "kind": "gap",
+        "prompt": "I was taken ____ by how rude his email was.",
+        "answer": "aback",
+        "accept": [],
+        "explanation": "Taken aback means surprised and a little shocked."
+      },
+      {
+        "id": "l058-e3",
+        "kind": "correct",
+        "prompt": "We were deeply disappointing with the final results.",
+        "answer": "We were deeply disappointed with the final results.",
+        "accept": ["We were deeply disappointed by the final results.", "We were deeply disappointed in the final results."],
+        "explanation": "People feel disappointed (-ed); the results are disappointing (-ing)."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: dismayed", "word": "dismayed" },
+      { "type": "youglish", "label": "Hear it: taken aback", "phrase": "taken aback" },
+      { "type": "youtube", "label": "Watch: advanced words for feelings", "query": "advanced english vocabulary for feelings and emotions" }
+    ],
+    "homework": "Tonight, write one sentence about your day with a feeling word from today's lesson instead of good, bad, happy, angry or sad."
+  },
+  {
+    "id": "lesson-059",
+    "number": 59,
+    "week": 12,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Speaking Part 3: speculating and hypothesizing",
+    "objective": "By the end of this lesson you can answer Part 3 questions about the future and imagined situations with confidence.",
+    "why": "Part 3 asks abstract questions about society and the future, and band 7+ needs you to speculate, hypothesize and justify. Examiners reward natural hedging and a range of structures like would, might and if that were the case.",
+    "warmup": "How do you think people will work in 20 years? Give one prediction and one reason.",
+    "teach": [
+      {
+        "heading": "Speculating about the future",
+        "body": "Part 3 questions often ask 'How do you think... will change?' Don't answer with a bare will. Hedge, predict, then give a reason.\n\n- I'd imagine that more people will work from home.\n- In the future, it's likely that...\n- I suspect that... (a personal guess, fairly confident)\n- There's a good chance that...\n\nThen always add the reason: '...because companies have seen that it saves money on offices.' A prediction without a reason is a short answer, and short answers keep your score low."
+      },
+      {
+        "heading": "Hypothesizing: imagined situations",
+        "body": "Some questions ask about situations that aren't real: 'What would happen if cars were banned from city centers?' Use the second conditional and keep using would through your whole answer:\n- If that were the case, people would probably use public transportation more.\n- It would mean that... / That would lead to...\n\nIn formal hypotheses, use were for every person: if that were the case, if it were possible.\n\nA common B2 slip is switching back to will: 'If cars were banned, the air would be cleaner. Stores will lose customers.' Stay in the imagined world: 'Stores would lose customers.'"
+      },
+      {
+        "heading": "Reasons and natural uncertainty",
+        "body": "When you give a cause, soften it: 'One possible reason might be that young people prefer flexibility.' 'I think it's partly because...'\n\nIt's fine not to know. Native speakers admit uncertainty and then still answer:\n- It's hard to say, but I think...\n- I've never really thought about it, but I suppose...\n\nNever stop at 'I don't know.' Admit it in one phrase, then speculate. Aim for three to five sentences per answer: a direct opinion, a reason, an example and sometimes a contrast."
+      }
+    ],
+    "examples": [
+      { "text": "I'd imagine that most shopping will be done online, mainly because it's so convenient." },
+      { "text": "It's hard to say, but I suspect that remote work is here to stay.", "note": "admits uncertainty, then answers" },
+      { "text": "In the future it's likely that robots will take over many routine jobs." },
+      { "text": "If that were the case, governments would need to retrain millions of workers.", "note": "stays with would in the imagined situation" },
+      { "text": "One possible reason might be that housing in cities has become too expensive." },
+      { "text": "If public transportation were free, I think far fewer people would drive to work." }
+    ],
+    "language": [
+      { "phrase": "I'd imagine that", "meaning": "I guess that (polite and thoughtful)", "example": "I'd imagine that most children will learn coding at school." },
+      { "phrase": "it's hard to say, but", "meaning": "I'm not sure, but here is my opinion", "example": "It's hard to say, but I think printed newspapers will mostly disappear." },
+      { "phrase": "in the future it's likely", "meaning": "this will probably happen in the future", "example": "In the future it's likely that most cars will be electric." },
+      { "phrase": "if that were the case", "meaning": "if that situation happened (imagined)", "example": "If that were the case, housing prices would probably fall." },
+      { "phrase": "one possible reason might be", "meaning": "a careful way to suggest a cause", "example": "One possible reason might be that people have less free time than before." },
+      { "phrase": "I suspect that", "meaning": "I think this is probably true, based on what I see", "example": "I suspect that older people will find these changes harder." }
+    ],
+    "mistakes": [
+      { "wrong": "If cities banned cars, the air will be cleaner.", "right": "If cities banned cars, the air would be cleaner.", "why": "An imagined situation needs would in the result, not will." },
+      { "wrong": "I don't know.", "right": "It's hard to say, but I think older people might find it difficult.", "why": "Admit uncertainty in one phrase, then still give an answer and a reason." },
+      { "wrong": "I'm imagine that people will travel less.", "right": "I'd imagine that people will travel less.", "why": "I'd = I would; I'm imagine is not grammatical." }
+    ],
+    "practice": [
+      {
+        "id": "l059-p1",
+        "kind": "mc",
+        "prompt": "If everyone worked from home, city centers ____ much quieter.",
+        "options": ["would be", "will be", "are", "would have been"],
+        "answer": "would be",
+        "explanation": "An imagined present or future situation: if + past simple, would + base verb."
+      },
+      {
+        "id": "l059-p2",
+        "kind": "mc",
+        "prompt": "____, but I think young people will read fewer books in the future.",
+        "options": ["It's hard to say", "It's hardly to say", "It's hard for say"],
+        "answer": "It's hard to say",
+        "explanation": "The natural phrase for admitting uncertainty is it's hard to say."
+      },
+      {
+        "id": "l059-p3",
+        "kind": "mc",
+        "prompt": "If that ____ the case, many small stores would close.",
+        "options": ["were", "will be", "is being", "would be"],
+        "answer": "were",
+        "explanation": "In formal hypotheses, use were: if that were the case."
+      },
+      {
+        "id": "l059-p4",
+        "kind": "gap",
+        "prompt": "____ imagine that most people will drive electric cars by 2040. (I + would)",
+        "answer": "I'd",
+        "accept": ["I would"],
+        "explanation": "I'd imagine that... is a polite, thoughtful way to speculate."
+      },
+      {
+        "id": "l059-p5",
+        "kind": "gap",
+        "prompt": "One possible reason ____ be that people have less free time. (modal of possibility)",
+        "answer": "might",
+        "accept": ["may", "could"],
+        "explanation": "Might, may or could soften the reason you suggest."
+      },
+      {
+        "id": "l059-p6",
+        "kind": "gap",
+        "prompt": "I ____ that remote work will become even more common. (think it's probably true; starts with s)",
+        "answer": "suspect",
+        "accept": [],
+        "explanation": "I suspect that... gives a fairly confident personal guess."
+      },
+      {
+        "id": "l059-p7",
+        "kind": "correct",
+        "prompt": "If governments taxed sugar, people will eat healthier food.",
+        "answer": "If governments taxed sugar, people would eat healthier food.",
+        "accept": ["If governments taxed sugar, people might eat healthier food.", "If governments taxed sugar, people could eat healthier food.", "If governments tax sugar, people will eat healthier food."],
+        "explanation": "An imagined situation (taxed) needs would in the result."
+      },
+      {
+        "id": "l059-p8",
+        "kind": "correct",
+        "prompt": "In the future it's likely what more people will live alone.",
+        "answer": "In the future it's likely that more people will live alone.",
+        "accept": ["In the future, it's likely that more people will live alone.", "In the future it is likely that more people will live alone."],
+        "explanation": "The pattern is it's likely that + clause."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer this Part 3 question aloud: 'How do you think the way people work will change in the next 20 years?' Speculate, give a reason, then imagine one result with 'if that were the case'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l059-e1",
+        "kind": "mc",
+        "prompt": "If public transportation were free, fewer people ____ to work.",
+        "options": ["would drive", "will drive", "drove", "have driven"],
+        "answer": "would drive",
+        "explanation": "Imagined situation: if + past simple (were), would + base verb."
+      },
+      {
+        "id": "l059-e2",
+        "kind": "gap",
+        "prompt": "It's hard to ____, but I think teachers will always be needed.",
+        "answer": "say",
+        "accept": [],
+        "explanation": "It's hard to say, but... admits uncertainty and then gives an answer."
+      },
+      {
+        "id": "l059-e3",
+        "kind": "correct",
+        "prompt": "If that were the case, many jobs will disappear.",
+        "answer": "If that were the case, many jobs would disappear.",
+        "accept": ["If that were the case, many jobs might disappear.", "If that were the case, many jobs could disappear.", "If that is the case, many jobs will disappear."],
+        "explanation": "Stay in the imagined situation: use would, not will."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: official IELTS Speaking sample questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: Part 3 answers that speculate", "query": "IELTS speaking part 3 speculating about the future band 9 answer" },
+      { "type": "youglish", "label": "Hear it: I'd imagine", "phrase": "I'd imagine" }
+    ],
+    "homework": "Record yourself answering one Part 3 question for 60 seconds. Listen back and count how many times you used would, might or likely."
+  },
+  {
+    "id": "lesson-060",
+    "number": 60,
+    "week": 12,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Reacting naturally in conversation",
+    "objective": "By the end of this lesson you can react to good and bad news with short, natural American responses.",
+    "why": "Quick, natural reactions make you sound fluent and warm on calls and in small talk. Without them, even perfect grammar can sound flat or cold to American listeners.",
+    "warmup": "A colleague says, 'I just got promoted!' What do you usually say? And if they say, 'My laptop died right before the demo'?",
+    "teach": [
+      {
+        "heading": "Reacting to bad news",
+        "body": "Show sympathy quickly, then let the person continue.\n- That's rough. / That's tough. (casual, for annoying or hard situations)\n- Oh no, I'm sorry to hear that. (safe with anyone)\n- That must be really stressful.\n\nMatch the size of your reaction to the news. For a broken laptop, 'That's rough' is fine. For a death in the family, say 'I'm so sorry,' not 'That's rough.'\n\nTone: say these more slowly, with a softer voice and falling intonation. Then ask a gentle question: 'What happened?'"
+      },
+      {
+        "heading": "Good news and surprise",
+        "body": "For good news, react more strongly than you might in your own language. American English uses big positive reactions:\n- Oh, that's awesome! / That's great news!\n- Congratulations! You totally deserve it.\n\nFor surprise:\n- No way! (I can hardly believe it; often with good or exciting news)\n- You're kidding! / Are you serious?\n\nNo way and you're kidding are not accusations of lying. They show interest. Say them with a high, rising, excited tone, then follow up with a question: 'No way! How did that happen?'"
+      },
+      {
+        "heading": "Agreeing strongly",
+        "body": "- I bet: I can easily imagine that. 'The flight was twelve hours.' 'I bet you're exhausted.' You can also just say 'I bet.'\n- Tell me about it: I've had the same bad experience; I completely agree. 'Traffic was terrible today.' 'Tell me about it!'\n\nCareful: in this use, tell me about it is for shared complaints, not good news, and it doesn't mean 'please tell me more.' The tired, falling tone shows the meaning.\n\nAll of these are informal. Use them with colleagues and friendly clients, not in formal meetings or in IELTS writing."
+      }
+    ],
+    "examples": [
+      { "text": "'We won the contract!' 'Oh, that's awesome! Congratulations!'" },
+      { "text": "'My laptop died right before the demo.' 'Ugh, that's rough. What did you do?'", "note": "sympathy, then a question to keep going" },
+      { "text": "'They moved the deadline up a week.' 'You're kidding! Why?'" },
+      { "text": "'I've been on calls since 7 a.m.' 'I bet you're exhausted.'" },
+      { "text": "'Mondays are brutal.' 'Tell me about it.'", "note": "shared complaint: I completely agree" },
+      { "text": "'I'm moving to Austin next month.' 'No way! That's so exciting.'" }
+    ],
+    "language": [
+      { "phrase": "no way", "meaning": "I'm really surprised (often by good news)", "example": "'I got a band 8 in speaking.' 'No way! That's amazing.'" },
+      { "phrase": "that's rough", "meaning": "that's a hard or unlucky situation (casual sympathy)", "example": "'I had to redo the whole report.' 'Oh, that's rough.'" },
+      { "phrase": "oh, that's awesome", "meaning": "great news, I'm happy for you", "example": "'The client approved the budget.' 'Oh, that's awesome!'" },
+      { "phrase": "I bet", "meaning": "I can easily imagine that", "example": "'I've been traveling all week.' 'I bet you can't wait to get home.'" },
+      { "phrase": "tell me about it", "meaning": "I completely agree; I've had the same problem", "example": "'This software is so slow.' 'Tell me about it. It crashed on me twice today.'" },
+      { "phrase": "you're kidding", "meaning": "I'm surprised; is that really true?", "example": "'They canceled the launch.' 'You're kidding! After all that work?'" }
+    ],
+    "mistakes": [
+      { "wrong": "'I got the job!' 'Tell me about it!'", "right": "'I got the job!' 'Oh, that's awesome! Congratulations!'", "why": "Tell me about it agrees with a shared complaint; it doesn't fit good news." },
+      { "wrong": "'My grandmother passed away.' 'That's rough.'", "right": "'My grandmother passed away.' 'I'm so sorry for your loss.'", "why": "That's rough is too casual for serious news." },
+      { "wrong": "'We won the contract!' 'Okay, good.'", "right": "'We won the contract!' 'Oh, that's awesome!'", "why": "A flat reaction to good news can sound uninterested to American listeners." }
+    ],
+    "practice": [
+      {
+        "id": "l060-p1",
+        "kind": "mc",
+        "prompt": "'I just got promoted!' '____'",
+        "options": ["Oh, that's awesome!", "That's rough.", "Tell me about it.", "I'm sorry to hear that."],
+        "answer": "Oh, that's awesome!",
+        "explanation": "Good news needs an enthusiastic reaction."
+      },
+      {
+        "id": "l060-p2",
+        "kind": "mc",
+        "prompt": "'My flight was canceled, and I had to sleep at the airport.' '____'",
+        "options": ["That's rough.", "Oh, that's awesome!", "Congratulations!"],
+        "answer": "That's rough.",
+        "explanation": "That's rough is casual sympathy for a hard or unlucky situation."
+      },
+      {
+        "id": "l060-p3",
+        "kind": "mc",
+        "prompt": "'This traffic is a nightmare.' '____ I've been stuck for an hour.'",
+        "options": ["Tell me about it.", "Congratulations.", "Oh, that's awesome."],
+        "answer": "Tell me about it.",
+        "explanation": "Tell me about it agrees with a shared complaint."
+      },
+      {
+        "id": "l060-p4",
+        "kind": "gap",
+        "prompt": "'I worked until 2 a.m. to finish the proposal.' 'I ____ you're exhausted.'",
+        "answer": "bet",
+        "accept": [],
+        "explanation": "I bet means I can easily imagine that."
+      },
+      {
+        "id": "l060-p5",
+        "kind": "gap",
+        "prompt": "'They want the whole project done by Friday.' 'You're ____! That's impossible.'",
+        "answer": "kidding",
+        "accept": ["joking"],
+        "explanation": "You're kidding shows surprise: is that really true?"
+      },
+      {
+        "id": "l060-p6",
+        "kind": "gap",
+        "prompt": "'I'm getting married in June!' 'No ____! Congratulations!'",
+        "answer": "way",
+        "accept": [],
+        "explanation": "No way! shows excited surprise."
+      },
+      {
+        "id": "l060-p7",
+        "kind": "correct",
+        "prompt": "I bet you're exhausting after that long flight.",
+        "answer": "I bet you're exhausted after that long flight.",
+        "accept": ["I bet you are exhausted after that long flight."],
+        "explanation": "Use the -ed adjective for how a person feels: exhausted."
+      },
+      {
+        "id": "l060-p8",
+        "kind": "correct",
+        "prompt": "No way! How it happened?",
+        "answer": "No way! How did that happen?",
+        "accept": ["No way! How did it happen?"],
+        "explanation": "A follow-up question in the past needs did: How did that happen?"
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to react aloud, as if a colleague told you each of these: 'I got promoted.' 'My laptop crashed and I lost my work.' 'They moved the deadline up a week.' 'This week has been crazy busy.' Add a follow-up question to each reaction.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l060-e1",
+        "kind": "mc",
+        "prompt": "'The client loved our pitch and signed today!' '____'",
+        "options": ["Oh, that's awesome!", "That's rough.", "Tell me about it."],
+        "answer": "Oh, that's awesome!",
+        "explanation": "Good news gets an enthusiastic reaction, not sympathy or a shared complaint."
+      },
+      {
+        "id": "l060-e2",
+        "kind": "gap",
+        "prompt": "'Our printer broke again.' 'Tell me ____ it. Ours breaks every week.'",
+        "answer": "about",
+        "accept": [],
+        "explanation": "Tell me about it means I completely agree; I have the same problem."
+      },
+      {
+        "id": "l060-e3",
+        "kind": "gap",
+        "prompt": "'I had to redo the whole presentation last night.' 'Oh, that's ____.' (casual sympathy, starts with r)",
+        "answer": "rough",
+        "accept": [],
+        "explanation": "That's rough is casual sympathy for a hard situation."
+      }
+    ],
+    "resources": [
+      { "type": "youglish", "label": "Hear it: tell me about it", "phrase": "tell me about it" },
+      { "type": "youglish", "label": "Hear it: you're kidding", "phrase": "you're kidding" },
+      { "type": "youtube", "label": "Watch: natural reactions in American English", "query": "how to react in english conversation natural responses american english" }
+    ],
+    "homework": "In your next conversation in English, react to at least two pieces of news with today's phrases, and add a follow-up question each time."
+  }
+]

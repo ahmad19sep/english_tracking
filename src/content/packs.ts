@@ -1,10 +1,10 @@
 /**
  * Content pack registry. To add a pack: put its JSON under content/packs/<name>/
- * (same layout as core), import the files here, and append them to the arrays below.
+ * (same layout as core). Register vocabulary and client phrases in words.ts and other files here.
  * The content test validates every item and rejects duplicate ids.
  */
 import accentCore from "../../content/packs/core/accent/units.json";
-import phrasesCore from "../../content/packs/core/client/phrases.json";
+import { WORD_PACKS } from "./words";
 import scenariosCore from "../../content/packs/core/client/scenarios.json";
 import grammarCore1 from "../../content/packs/core/grammar/units-1.json";
 import grammarCore2 from "../../content/packs/core/grammar/units-2.json";
@@ -14,34 +14,10 @@ import speakingCore2 from "../../content/packs/core/speaking/stage-2.json";
 import speakingCore3 from "../../content/packs/core/speaking/stage-3.json";
 import speakingCore4 from "../../content/packs/core/speaking/stage-4.json";
 import tipsCore from "../../content/packs/core/tips.json";
-import vocabAcademic from "../../content/packs/core/vocab/academic.json";
-import vocabClient from "../../content/packs/core/vocab/client.json";
-import vocabGeneral1 from "../../content/packs/core/vocab/general-1.json";
-import vocabGeneral2 from "../../content/packs/core/vocab/general-2.json";
 import writingCore1 from "../../content/packs/core/writing/stage-1.json";
 import writingCore2 from "../../content/packs/core/writing/stage-2.json";
 import writingCore3 from "../../content/packs/core/writing/stage-3.json";
 import writingCore4 from "../../content/packs/core/writing/stage-4.json";
-
-// Learner-dictionary vocabulary (core words, phrasal verbs, idioms, topic words)
-import vocab_idioms from "../../content/packs/core/vocab/idioms.json";
-import vocab_phrasal_1 from "../../content/packs/core/vocab/phrasal-1.json";
-import vocab_phrasal_2 from "../../content/packs/core/vocab/phrasal-2.json";
-import vocab_topics_1 from "../../content/packs/core/vocab/topics-1.json";
-import vocab_topics_2 from "../../content/packs/core/vocab/topics-2.json";
-import vocab_topics_3 from "../../content/packs/core/vocab/topics-3.json";
-import vocab_words_01 from "../../content/packs/core/vocab/words-01.json";
-import vocab_words_02 from "../../content/packs/core/vocab/words-02.json";
-import vocab_words_03 from "../../content/packs/core/vocab/words-03.json";
-import vocab_words_04 from "../../content/packs/core/vocab/words-04.json";
-import vocab_words_05 from "../../content/packs/core/vocab/words-05.json";
-import vocab_words_06 from "../../content/packs/core/vocab/words-06.json";
-import vocab_words_07 from "../../content/packs/core/vocab/words-07.json";
-import vocab_words_08 from "../../content/packs/core/vocab/words-08.json";
-import vocab_words_09 from "../../content/packs/core/vocab/words-09.json";
-import vocab_words_10 from "../../content/packs/core/vocab/words-10.json";
-import vocab_words_11 from "../../content/packs/core/vocab/words-11.json";
-import vocab_words_12 from "../../content/packs/core/vocab/words-12.json";
 
 // In-app library
 import reading_s1_science_health_environment_education from "../../content/packs/core/reading/s1-science-health-environment-education.json";
@@ -79,13 +55,34 @@ import models_stage_2 from "../../content/packs/core/models/stage-2.json";
 import models_stage_3 from "../../content/packs/core/models/stage-3.json";
 import models_stage_4 from "../../content/packs/core/models/stage-4.json";
 
+import lessonSyllabus from "../../content/packs/core/lessons/syllabus.json";
+import lessons_w01_02 from "../../content/packs/core/lessons/weeks-01-02.json";
+import lessons_w03_04 from "../../content/packs/core/lessons/weeks-03-04.json";
+import lessons_w05_06 from "../../content/packs/core/lessons/weeks-05-06.json";
+import lessons_w07_08 from "../../content/packs/core/lessons/weeks-07-08.json";
+import lessons_w09_10 from "../../content/packs/core/lessons/weeks-09-10.json";
+import lessons_w11_12 from "../../content/packs/core/lessons/weeks-11-12.json";
+import lessons_w13_14 from "../../content/packs/core/lessons/weeks-13-14.json";
+import lessons_w15_16 from "../../content/packs/core/lessons/weeks-15-16.json";
+import lessons_w17_18 from "../../content/packs/core/lessons/weeks-17-18.json";
+import lessons_w19_20 from "../../content/packs/core/lessons/weeks-19-20.json";
+import lessons_w21_22 from "../../content/packs/core/lessons/weeks-21-22.json";
+import lessons_w23_24 from "../../content/packs/core/lessons/weeks-23-24.json";
+import lessons_w25_26 from "../../content/packs/core/lessons/weeks-25-26.json";
+import lessons_w27_28 from "../../content/packs/core/lessons/weeks-27-28.json";
+import lessons_w29_30 from "../../content/packs/core/lessons/weeks-29-30.json";
+import lessons_w31_32 from "../../content/packs/core/lessons/weeks-31-32.json";
+import lessons_w33_34 from "../../content/packs/core/lessons/weeks-33-34.json";
+import lessons_w35_36 from "../../content/packs/core/lessons/weeks-35-36.json";
+import lessons_w37_38 from "../../content/packs/core/lessons/weeks-37-38.json";
+
 export const RAW_PACKS = {
   writing: [writingCore1, writingCore2, writingCore3, writingCore4],
   speaking: [speakingCore1, speakingCore2, speakingCore3, speakingCore4],
-  vocab: [vocabGeneral1, vocabGeneral2, vocabAcademic, vocabClient, vocab_idioms, vocab_phrasal_1, vocab_phrasal_2, vocab_topics_1, vocab_topics_2, vocab_topics_3, vocab_words_01, vocab_words_02, vocab_words_03, vocab_words_04, vocab_words_05, vocab_words_06, vocab_words_07, vocab_words_08, vocab_words_09, vocab_words_10, vocab_words_11, vocab_words_12],
+  vocab: WORD_PACKS.vocab,
   grammar: [grammarCore1, grammarCore2],
   accent: [accentCore],
-  phrases: [phrasesCore],
+  phrases: WORD_PACKS.phrases,
   scenarios: [scenariosCore],
   sources: [sourcesCore],
   tips: [tipsCore],
@@ -94,4 +91,28 @@ export const RAW_PACKS = {
   listening: [listening_s1_life, listening_s1_work, listening_s2_life, listening_s2_work, listening_s3_life, listening_s3_work, listening_s4_life, listening_s4_work],
   sentences: [sentences_group_1, sentences_group_2, sentences_group_3, sentences_group_4, sentences_group_5, sentences_group_6],
   models: [models_stage_1, models_stage_2, models_stage_3, models_stage_4],
+  // The course: 200 daily lessons, ten per file (weeks-01-02.json ... weeks-39-40.json)
+  lessons: [
+    lessons_w01_02,
+    lessons_w03_04,
+    lessons_w05_06,
+    lessons_w07_08,
+    lessons_w09_10,
+    lessons_w11_12,
+    lessons_w13_14,
+    lessons_w15_16,
+    lessons_w17_18,
+    lessons_w19_20,
+    lessons_w21_22,
+    lessons_w23_24,
+    lessons_w25_26,
+    lessons_w27_28,
+    lessons_w29_30,
+    lessons_w31_32,
+    lessons_w33_34,
+    lessons_w35_36,
+    lessons_w37_38,
+  ] as ReadonlyArray<ReadonlyArray<unknown>>,
+  // The course outline (week themes come from here)
+  syllabus: lessonSyllabus as ReadonlyArray<{ week: number; theme: string }>,
 } as const;

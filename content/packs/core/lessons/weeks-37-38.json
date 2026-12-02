@@ -1,0 +1,2192 @@
+[
+  {
+    "id": "lesson-181",
+    "number": 181,
+    "week": 37,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Conditional inversion",
+    "objective": "By the end of this lesson you can use inverted conditionals with had, should and were for formal, elegant writing and speech.",
+    "why": "Inverted conditionals are one of the clearest signs of C2 control. They make formal emails sound polished ('Should you need anything...'), and in IELTS Writing they count as a range of complex structures that most candidates never use.",
+    "warmup": "How else could you say 'If you need anything else, please let me know' in a more formal email?",
+    "teach": [
+      {
+        "heading": "Had + subject: the third conditional without if",
+        "body": "In a formal sentence you can drop if and put had before the subject. The meaning does not change.\n\n- If we had known about the delay, we would have called you. becomes Had we known about the delay, we would have called you.\n- If the client had approved the budget, we would have started in May. becomes Had the client approved the budget, we would have started in May.\n\nThis works for imagined situations in the past, so the main clause usually has would have, could have or might have.\n\nThe negative is had + subject + not: Had we not signed the contract, we could have walked away. Never use a contraction here. 'Hadn't we signed' sounds like a question and is wrong."
+      },
+      {
+        "heading": "Should + subject: if something happens (but it probably won't)",
+        "body": "Should + subject + base verb means 'if this happens'. It suggests the event is possible but not very likely, which makes it polite and calm.\n\n- If you need any further information... becomes Should you need any further information, please let me know.\n- If anything changes, I'll call you. becomes Should anything change, I'll call you.\n\nNotice the verb after the subject is the base form: should you need, should anything change. No -s, no to.\n\nThe main clause is usually an instruction (please call me) or will (I'll let you know). This is the most useful inversion for client emails. You will see 'Should you have any questions' at the end of thousands of professional emails."
+      },
+      {
+        "heading": "Were + subject + to: an imagined future",
+        "body": "Were + subject + to + base verb replaces 'if + subject + were to' or 'if + past simple'. It talks about an imagined or unlikely future, so the main clause has would.\n\n- If we were to lower the price, we would lose money. becomes Were we to lower the price, we would lose money.\n\nYou can also use were alone with be: Were I in your position, I would ask for a guarantee.\n\nTwo fixed expressions are very common:\n- Were it not for = if it weren't for (a present situation). Were it not for this software, we would still be doing it by hand.\n- Had it not been for = if it hadn't been for (a past situation). Had it not been for your help, we would have missed the deadline."
+      },
+      {
+        "heading": "Only three verbs, and only in the right register",
+        "body": "Only had, should and were can start an inverted conditional. You cannot say 'Did we know...' or 'Would you need...' with this meaning.\n\nThe word order is fixed: verb + subject + the rest. Had we known, should you need, were we to.\n\nWhen should you use it? In formal emails, proposals, reports, presentations and IELTS Writing Task 2. In a relaxed chat with a colleague, 'If we'd known' is more natural, and inversion can sound stiff. A good C2 speaker switches between the two depending on the situation."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Had we known about the holiday, we would have moved the deadline.",
+        "note": "had + subject + past participle = if we had known."
+      },
+      {
+        "text": "Should you need any further information, please don't hesitate to contact me.",
+        "note": "A classic formal email closing."
+      },
+      {
+        "text": "Should anything change on your side, just let me know and we'll adjust the schedule.",
+        "note": "should + subject + base verb: change, not changes."
+      },
+      {
+        "text": "Were we to cut the budget by 20 percent, we would have to drop the mobile app.",
+        "note": "were + subject + to: an imagined future."
+      },
+      {
+        "text": "Had it not been for the support team, the launch would have been a disaster.",
+        "note": "had it not been for = if it hadn't been for (past)."
+      },
+      {
+        "text": "Were it not for the exchange rate, our prices would be much lower.",
+        "note": "were it not for = if it weren't for (present)."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "had we known",
+        "meaning": "if we had known (formal, about the past)",
+        "example": "Had we known the client was unhappy, we would have called them sooner."
+      },
+      {
+        "phrase": "should you need",
+        "meaning": "if you need (formal and polite)",
+        "example": "Should you need a copy of the contract, I can send it today."
+      },
+      {
+        "phrase": "were we to",
+        "meaning": "if we did (an imagined or unlikely future)",
+        "example": "Were we to change suppliers now, the project would be delayed by a month."
+      },
+      {
+        "phrase": "had it not been for",
+        "meaning": "if something had not happened or existed in the past",
+        "example": "Had it not been for your quick reply, we would have lost the order."
+      },
+      {
+        "phrase": "should anything change",
+        "meaning": "if there is any change (formal)",
+        "example": "Should anything change before the meeting, I'll send you an update."
+      },
+      {
+        "phrase": "were it not for",
+        "meaning": "if something did not exist now",
+        "example": "Were it not for the new software, we would need two more people on the team."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Hadn't we signed the contract, we could have walked away.",
+        "right": "Had we not signed the contract, we could have walked away.",
+        "why": "In an inverted conditional, put not after the subject and never use a contraction."
+      },
+      {
+        "wrong": "Should you needs any help, please call me.",
+        "right": "Should you need any help, please call me.",
+        "why": "After should, the verb is always the base form."
+      },
+      {
+        "wrong": "Did we know about the problem, we would have fixed it.",
+        "right": "Had we known about the problem, we would have fixed it.",
+        "why": "Only had, should and were can start an inverted conditional."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l181-p1",
+        "kind": "mc",
+        "prompt": "____ we known about the delay, we would have told you sooner.",
+        "options": ["Had", "If had", "Have", "Did"],
+        "answer": "Had",
+        "explanation": "Had + subject + past participle replaces 'if we had known'."
+      },
+      {
+        "id": "l181-p2",
+        "kind": "mc",
+        "prompt": "____ you need any further information, please don't hesitate to contact me.",
+        "options": ["Should", "Would", "Had", "Were"],
+        "answer": "Should",
+        "explanation": "Should + subject + base verb means 'if you need'."
+      },
+      {
+        "id": "l181-p3",
+        "kind": "mc",
+        "prompt": "____ it not been for your quick response, we would have lost the client.",
+        "options": ["Had", "Were", "Should", "Has"],
+        "answer": "Had",
+        "explanation": "Had it not been for = if it hadn't been for, about the past."
+      },
+      {
+        "id": "l181-p4",
+        "kind": "mc",
+        "prompt": "____ the price to rise again, we would need to find another supplier.",
+        "options": ["Were", "Had", "Should", "Did"],
+        "answer": "Were",
+        "explanation": "Were + subject + to + base verb describes an imagined future."
+      },
+      {
+        "id": "l181-p5",
+        "kind": "gap",
+        "prompt": "____ I in your position, I would ask for a written guarantee. (be)",
+        "answer": "Were",
+        "accept": [],
+        "explanation": "Were I in your position = if I were in your position. Was is not possible in inversion."
+      },
+      {
+        "id": "l181-p6",
+        "kind": "gap",
+        "prompt": "____ before Friday, I'll let you know right away. (should / anything / change)",
+        "answer": "Should anything change",
+        "accept": [],
+        "explanation": "Should + subject + base verb: should anything change."
+      },
+      {
+        "id": "l181-p7",
+        "kind": "gap",
+        "prompt": "____ for the new software, we would still be doing this by hand. (use 'were' and 'it')",
+        "answer": "Were it not",
+        "accept": [],
+        "explanation": "Were it not for = if it weren't for, about a present situation."
+      },
+      {
+        "id": "l181-p8",
+        "kind": "correct",
+        "prompt": "Hadn't we signed the contract, we could have walked away.",
+        "answer": "Had we not signed the contract, we could have walked away.",
+        "accept": ["If we hadn't signed the contract, we could have walked away.", "If we had not signed the contract, we could have walked away."],
+        "explanation": "The negative inversion is had + subject + not, with no contraction."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write the end of a formal email to a client after a project problem. Explain what would have happened had something been different, offer help with 'Should you need...', and describe one future option with 'Were we to...'.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l181-e1",
+        "kind": "mc",
+        "prompt": "____ you have any questions about the invoice, please call me directly.",
+        "options": ["Should", "Had", "Were", "Would"],
+        "answer": "Should",
+        "explanation": "Should + subject + base verb is the polite, formal way to say 'if you have'."
+      },
+      {
+        "id": "l181-e2",
+        "kind": "gap",
+        "prompt": "____ for the traffic, we would have arrived on time. (use 'had')",
+        "answer": "Had it not been",
+        "accept": [],
+        "explanation": "Had it not been for = if it hadn't been for, about the past."
+      },
+      {
+        "id": "l181-e3",
+        "kind": "correct",
+        "prompt": "Had we know about the problem, we would have fixed it.",
+        "answer": "Had we known about the problem, we would have fixed it.",
+        "accept": ["If we had known about the problem, we would have fixed it.", "If we'd known about the problem, we would have fixed it."],
+        "explanation": "Had + subject + past participle: had we known."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: inverted conditionals with had, should and were",
+        "query": "inverted conditionals had should were advanced english grammar"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: should you need",
+        "phrase": "should you need"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: hypothetical",
+        "word": "hypothetical"
+      }
+    ],
+    "homework": "Change the closing line of your next three work emails to an inverted conditional, for example 'Should you have any questions, I'm happy to help.' Notice which ones feel natural and which feel too formal."
+  },
+  {
+    "id": "lesson-182",
+    "number": 182,
+    "week": 37,
+    "stage": 4,
+    "focus": "function",
+    "title": "Cross-cultural communication",
+    "objective": "By the end of this lesson you can work smoothly with clients from different cultures by asking instead of assuming.",
+    "why": "With international clients, most problems are not about grammar. They come from wrong assumptions about how direct to be, how decisions are made or what 'yes' means. Asking good questions makes you look experienced and respectful.",
+    "warmup": "Think of a client who once said 'yes' or 'maybe' but meant something else. How did you find out?",
+    "teach": [
+      {
+        "heading": "Direct and indirect styles",
+        "body": "Cultures have different habits for saying what they mean.\n\n- In a more direct style, people say 'This won't work' or 'We can't do Friday.' The words carry the message.\n- In a more indirect style, the message is in the context. 'That might be a little difficult' or 'We will consider it' can mean no.\n\nAmericans are usually direct about tasks and deadlines, but they soften criticism with something positive first: 'This is a great start. One thing I'd change is...'\n\nThese are tendencies, not rules. Every person is different, and many international professionals switch styles. So the safest approach is not to guess a culture. It is to ask."
+      },
+      {
+        "heading": "Ask about norms politely",
+        "body": "Good questions about 'how things are done' show respect, not ignorance. Use them early in a relationship.\n\n- In your experience, how long does approval usually take?\n- How is this usually done in your company?\n- What's the best way to reach your finance team?\n- In some places invoices go to a central office. Is that the norm here?\n- I don't want to assume, so could you tell me who signs off on this?\n\n'I don't want to assume' is powerful: it tells the client you are careful, and it gives them permission to explain."
+      },
+      {
+        "heading": "Check what you heard",
+        "body": "When a message feels unclear, check it before you act. Paraphrase it and give the other person an easy way to correct you.\n\n- Correct me if I'm wrong, but it sounds like the budget isn't final yet.\n- Just so I understand: when you say 'we'll consider it', does that mean we should wait, or should we prepare an alternative?\n- So, to make sure we're on the same page, you'd like the draft by the 10th?\n\nNotice the tone: you take responsibility for the misunderstanding ('so I understand'), not the client."
+      },
+      {
+        "heading": "Adapt your own style",
+        "body": "Small changes make you easier to work with:\n\n- Mirror the client: their email length, their level of formality, whether they use first names.\n- With a more indirect client, soften your requests and leave room to say no politely.\n- With a more direct client, be brief and get to the point.\n- Avoid sarcasm, sports metaphors and local idioms that may not travel.\n- After an important call, confirm the main points in writing. People often read more easily than they listen in a second language."
+      }
+    ],
+    "examples": [
+      {
+        "text": "In your experience, how far in advance should we book time with your legal team?",
+        "note": "Asks for their knowledge, so it sounds respectful."
+      },
+      {
+        "text": "I don't want to assume, so let me ask: who makes the final decision on this?",
+        "note": "Prevents a common and expensive mistake."
+      },
+      {
+        "text": "Correct me if I'm wrong, but it sounds like Friday is a bit tight for your team.",
+        "note": "Checks an indirect message gently."
+      },
+      {
+        "text": "What's the best way to share large files with you: email or your portal?",
+        "note": "A practical question about how they work."
+      },
+      {
+        "text": "We usually ask for a 30 percent deposit. Is that the norm in your industry?",
+        "note": "Shares your practice, then asks about theirs."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "in your experience",
+        "meaning": "based on what you have seen and done",
+        "example": "In your experience, what usually slows these projects down?"
+      },
+      {
+        "phrase": "how is this usually done",
+        "meaning": "what is the normal way to do this here",
+        "example": "How is this usually done at your company: one big contract or several small ones?"
+      },
+      {
+        "phrase": "I don't want to assume",
+        "meaning": "I don't want to guess and be wrong, so I'm asking",
+        "example": "I don't want to assume, so is Monday a working day for your team?"
+      },
+      {
+        "phrase": "correct me if I'm wrong",
+        "meaning": "I think this is true, but please tell me if it isn't",
+        "example": "Correct me if I'm wrong, but you'd prefer a phone call to an email?"
+      },
+      {
+        "phrase": "what's the best way to",
+        "meaning": "a polite question about someone's preferred method",
+        "example": "What's the best way to get feedback from your managers?"
+      },
+      {
+        "phrase": "is that the norm",
+        "meaning": "is that the usual practice",
+        "example": "Your team replies on weekends. Is that the norm in your office?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "In your experiences, how long does it take?",
+        "right": "In your experience, how long does it take?",
+        "why": "In this phrase, experience is uncountable and has no -s."
+      },
+      {
+        "wrong": "Correct me if I wrong, but the deadline is Friday.",
+        "right": "Correct me if I'm wrong, but the deadline is Friday.",
+        "why": "Wrong is an adjective here, so you need the verb be: I'm wrong."
+      },
+      {
+        "wrong": "Is that the normal in your country?",
+        "right": "Is that the norm in your country?",
+        "why": "Normal is an adjective. The noun for 'usual practice' is norm. You can also say 'Is that normal?'"
+      }
+    ],
+    "practice": [
+      {
+        "id": "l182-p1",
+        "kind": "mc",
+        "prompt": "____, how long does approval usually take at a company like yours?",
+        "options": ["In your experience", "In your experiences", "On your experience", "By your experience"],
+        "answer": "In your experience",
+        "explanation": "The fixed phrase is 'in your experience', with no -s."
+      },
+      {
+        "id": "l182-p2",
+        "kind": "mc",
+        "prompt": "I don't want to ____, so could you tell me who should sign off on this?",
+        "options": ["assume", "assuming", "assumed", "assumption"],
+        "answer": "assume",
+        "explanation": "want to + base verb: I don't want to assume."
+      },
+      {
+        "id": "l182-p3",
+        "kind": "mc",
+        "prompt": "____, but it sounds like the budget isn't final yet.",
+        "options": ["Correct me if I'm wrong", "You are wrong", "Obviously", "Tell me I'm right"],
+        "answer": "Correct me if I'm wrong",
+        "explanation": "This phrase checks your understanding and invites a correction politely."
+      },
+      {
+        "id": "l182-p4",
+        "kind": "mc",
+        "prompt": "In a more indirect style, 'That might be a little difficult' often means ____.",
+        "options": ["probably not", "a definite yes", "they want a discount"],
+        "answer": "probably not",
+        "explanation": "Indirect speakers often soften a refusal, so check before you plan on a yes."
+      },
+      {
+        "id": "l182-p5",
+        "kind": "gap",
+        "prompt": "____ the best way to share files with your team? (use 'what')",
+        "answer": "What's",
+        "accept": ["What is"],
+        "explanation": "What's the best way to... is a polite question about someone's preferred method."
+      },
+      {
+        "id": "l182-p6",
+        "kind": "gap",
+        "prompt": "We sign contracts on paper. Is that the ____ in your market too? (one word, starts with n, means 'usual practice')",
+        "answer": "norm",
+        "accept": [],
+        "explanation": "The norm is the usual or expected way of doing something."
+      },
+      {
+        "id": "l182-p7",
+        "kind": "gap",
+        "prompt": "How is this ____ done in your country? (usual)",
+        "answer": "usually",
+        "accept": [],
+        "explanation": "You need the adverb usually before the past participle done."
+      },
+      {
+        "id": "l182-p8",
+        "kind": "correct",
+        "prompt": "Correct me if I wrong, but I think the deadline is Friday.",
+        "answer": "Correct me if I'm wrong, but I think the deadline is Friday.",
+        "accept": ["Correct me if I am wrong, but I think the deadline is Friday."],
+        "explanation": "Wrong is an adjective, so it needs the verb be: I'm wrong."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to prepare for a first call with a new client from another country. Say five questions you would ask about how they work: approvals, payments, communication and deadlines. Use at least 'in your experience', 'I don't want to assume' and 'is that the norm'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l182-e1",
+        "kind": "mc",
+        "prompt": "____, how far in advance do people in your market book meetings?",
+        "options": ["In your experience", "From your experiences", "At your experience"],
+        "answer": "In your experience",
+        "explanation": "The fixed phrase is 'in your experience'."
+      },
+      {
+        "id": "l182-e2",
+        "kind": "gap",
+        "prompt": "I don't ____, so let me ask: who makes the final decision? (want / assume)",
+        "answer": "want to assume",
+        "accept": [],
+        "explanation": "I don't want to assume = I don't want to guess, so I'm asking."
+      },
+      {
+        "id": "l182-e3",
+        "kind": "correct",
+        "prompt": "Is that the normal in your country?",
+        "answer": "Is that the norm in your country?",
+        "accept": ["Is that normal in your country?"],
+        "explanation": "The noun for 'usual practice' is norm. Normal is an adjective."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: direct vs indirect communication across cultures",
+        "query": "direct vs indirect communication cultures business erin meyer"
+      },
+      {
+        "type": "source",
+        "label": "Listen: HBR IdeaCast",
+        "id": "src-07"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: norm",
+        "word": "norm"
+      }
+    ],
+    "homework": "Pick one international client or colleague. Before your next message to them, write down one thing you have been assuming about how they work, then ask about it using 'I don't want to assume' or 'in your experience'."
+  },
+  {
+    "id": "lesson-183",
+    "number": 183,
+    "week": 37,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "IELTS topic vocabulary: environment, cities, technology",
+    "objective": "By the end of this lesson you can discuss common IELTS topics such as the environment, technology and society with precise vocabulary.",
+    "why": "IELTS Writing and Speaking return to the same big topics again and again. Precise terms like 'urban sprawl' or 'the digital divide' let you name an idea in two words instead of a whole vague sentence, which is what the Lexical Resource band 8-9 descriptors reward.",
+    "warmup": "What is the biggest change you have seen in your city in the last ten years? What word would you use to describe it?",
+    "teach": [
+      {
+        "heading": "Environment and energy",
+        "body": "Climate change mitigation means reducing the causes of climate change, mainly by cutting greenhouse gas emissions. Compare adaptation, which means coping with the effects, for example building sea walls. Examiners notice when you use the two correctly.\n\nRenewable energy comes from sources that do not run out: solar, wind, hydro. The opposite is fossil fuels: coal, oil and gas. Renewable energy is uncountable: say 'renewable energy', not 'renewable energies'.\n\nUseful collocations:\n- invest in renewable energy\n- make the transition to renewable energy\n- reduce emissions\n- climate change mitigation efforts"
+      },
+      {
+        "heading": "Cities and population",
+        "body": "Urban sprawl is the uncontrolled spread of a city outward into low-density suburbs. It usually means long commutes, more cars and lost farmland. It is a noun: urban sprawl, not urban sprawling.\n\nAn aging population means older people make up a growing share of the population, because people live longer and have fewer children. The effects: pressure on pensions and health care, and labor shortages. Use American spelling: aging.\n\nUseful collocations:\n- tackle urban sprawl\n- the effects of urban sprawl\n- cope with an aging population\n- the burden of an aging population on health care"
+      },
+      {
+        "heading": "Technology and globalization",
+        "body": "The digital divide is the gap between people who have internet access, devices and digital skills and people who do not. It can be between rich and poor, young and old, or city and countryside. We bridge, close or narrow the digital divide.\n\nGlobalization is the process by which economies, companies and cultures around the world become more connected. It is usually uncountable. Talk about the effects, benefits or drawbacks of globalization.\n\n- Online banking can widen the digital divide for older people.\n- Globalization has made products cheaper but has also moved factory jobs abroad."
+      },
+      {
+        "heading": "Using topic words well in IELTS",
+        "body": "A topic word only helps your score when it is precise and in the right collocation. Compare:\n\n- Band 6: Cities are getting bigger and bigger and people live far away.\n- Band 8: Urban sprawl has pushed many families into distant suburbs, lengthening commutes.\n\nThree rules:\n- Learn the whole phrase, with its verb: narrow the digital divide, not 'decrease the digital divide'.\n- Use the word once and then paraphrase it: 'this outward growth', 'this gap'.\n- Do not force a term into a sentence where a simple word is clearer."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Planting trees helps, but real climate change mitigation means cutting emissions from transport and industry.",
+        "note": "mitigation = reducing the cause."
+      },
+      {
+        "text": "Germany now gets roughly half of its electricity from renewable energy.",
+        "note": "renewable energy is uncountable."
+      },
+      {
+        "text": "Urban sprawl has turned farmland around many American cities into car-dependent suburbs.",
+        "note": "A precise IELTS-style statement."
+      },
+      {
+        "text": "During the pandemic, the digital divide meant that some students simply could not attend online classes.",
+        "note": "A specific consequence of the gap."
+      },
+      {
+        "text": "Japan's aging population has led to serious labor shortages in nursing and construction.",
+        "note": "American spelling: aging, labor."
+      },
+      {
+        "text": "Globalization has lowered prices for consumers but moved many manufacturing jobs overseas.",
+        "note": "Benefit and drawback in one sentence."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "climate change mitigation",
+        "meaning": "actions that reduce the causes of climate change, especially emissions",
+        "example": "Climate change mitigation will require a huge shift away from coal."
+      },
+      {
+        "phrase": "renewable energy",
+        "meaning": "energy from sources that do not run out, such as sun and wind",
+        "example": "Our client wants to power its new factory entirely with renewable energy."
+      },
+      {
+        "phrase": "urban sprawl",
+        "meaning": "the uncontrolled spread of a city into the surrounding land",
+        "example": "Urban sprawl means many people now spend two hours a day commuting."
+      },
+      {
+        "phrase": "the digital divide",
+        "meaning": "the gap between people with and without access to technology and digital skills",
+        "example": "Free public Wi-Fi is one way to narrow the digital divide."
+      },
+      {
+        "phrase": "an aging population",
+        "meaning": "a population in which the share of older people is growing",
+        "example": "An aging population puts pressure on health care budgets."
+      },
+      {
+        "phrase": "globalization",
+        "meaning": "the process of the world's economies and cultures becoming more connected",
+        "example": "Globalization has made it easy for small firms to find clients abroad."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Urban sprawling forces many people to drive to work.",
+        "right": "Urban sprawl forces many people to drive to work.",
+        "why": "The fixed noun is urban sprawl."
+      },
+      {
+        "wrong": "Building sea walls is a form of climate change mitigation.",
+        "right": "Building sea walls is a form of climate change adaptation.",
+        "why": "Mitigation reduces the cause of the problem. Adaptation helps people cope with its effects."
+      },
+      {
+        "wrong": "Governments should decrease the digital divide.",
+        "right": "Governments should narrow the digital divide.",
+        "why": "The natural verbs are narrow, bridge or close."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l183-p1",
+        "kind": "mc",
+        "prompt": "Solar and wind power are both forms of ____.",
+        "options": ["renewable energy", "fossil fuels", "urban sprawl", "globalization"],
+        "answer": "renewable energy",
+        "explanation": "Renewable energy comes from sources that do not run out."
+      },
+      {
+        "id": "l183-p2",
+        "kind": "mc",
+        "prompt": "Sea walls help coastal towns cope with rising water, but cutting emissions is the heart of climate change ____.",
+        "options": ["mitigation", "adaptation", "globalization"],
+        "answer": "mitigation",
+        "explanation": "Mitigation reduces the cause; adaptation deals with the effects."
+      },
+      {
+        "id": "l183-p3",
+        "kind": "mc",
+        "prompt": "As the suburbs spread farther from the center, ____ makes commutes longer and increases car use.",
+        "options": ["urban sprawl", "the digital divide", "an aging population", "renewable energy"],
+        "answer": "urban sprawl",
+        "explanation": "Urban sprawl is the outward spread of a city."
+      },
+      {
+        "id": "l183-p4",
+        "kind": "mc",
+        "prompt": "Japan has ____: nearly a third of its people are over 65.",
+        "options": ["an aging population", "a baby boom", "urban sprawl"],
+        "answer": "an aging population",
+        "explanation": "An aging population has a growing share of older people."
+      },
+      {
+        "id": "l183-p5",
+        "kind": "gap",
+        "prompt": "Programs that give free laptops to low-income students aim to narrow the digital ____.",
+        "answer": "divide",
+        "accept": [],
+        "explanation": "The digital divide is the gap in access to technology."
+      },
+      {
+        "id": "l183-p6",
+        "kind": "gap",
+        "prompt": "Many countries have promised to make the ____ to renewable energy by 2050. (noun meaning 'change from one system to another', starts with t)",
+        "answer": "transition",
+        "accept": [],
+        "explanation": "make the transition to = change over to."
+      },
+      {
+        "id": "l183-p7",
+        "kind": "gap",
+        "prompt": "Cheap shipping and the internet have sped up ____, linking markets around the world. (one word)",
+        "answer": "globalization",
+        "accept": [],
+        "explanation": "Globalization is the process of the world becoming more connected."
+      },
+      {
+        "id": "l183-p8",
+        "kind": "correct",
+        "prompt": "Urban sprawling forces many people to drive long distances to work.",
+        "answer": "Urban sprawl forces many people to drive long distances to work.",
+        "accept": [],
+        "explanation": "The fixed noun is urban sprawl, not urban sprawling."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to answer this IELTS-style question about your own country: 'What are the biggest challenges your country will face in the next twenty years?' Use at least four of today's terms with their correct collocations.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l183-e1",
+        "kind": "mc",
+        "prompt": "The gap between people who can get online and people who cannot is known as ____.",
+        "options": ["the digital divide", "globalization", "urban sprawl", "the digital age"],
+        "answer": "the digital divide",
+        "explanation": "The digital divide is the gap in access to technology and skills."
+      },
+      {
+        "id": "l183-e2",
+        "kind": "gap",
+        "prompt": "Cutting emissions to slow global warming is called climate change ____. (one word)",
+        "answer": "mitigation",
+        "accept": [],
+        "explanation": "Mitigation reduces the cause of the problem."
+      },
+      {
+        "id": "l183-e3",
+        "kind": "correct",
+        "prompt": "Low-density suburbs on the edge of the city are a clear sign of urban spread.",
+        "answer": "Low-density suburbs on the edge of the city are a clear sign of urban sprawl.",
+        "accept": [],
+        "explanation": "The fixed term for a city spreading outward is urban sprawl."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: IELTS vocabulary for environment and technology",
+        "query": "ielts vocabulary environment technology urban topics band 8"
+      },
+      {
+        "type": "source",
+        "label": "Watch: Vox explainers on cities and climate",
+        "id": "src-15"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: mitigation",
+        "word": "mitigation"
+      }
+    ],
+    "homework": "Read one news article today about climate, cities or technology. Find two of today's terms or their paraphrases in it, and copy the full sentences into your notes."
+  },
+  {
+    "id": "lesson-184",
+    "number": 184,
+    "week": 37,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Developing ideas at band 9",
+    "objective": "By the end of this lesson you can develop each main idea with explanation, examples and consequences.",
+    "why": "Band 8-9 Task Response asks for ideas that are 'fully extended and well supported'. Most advanced writers lose points not on grammar but because they list ideas instead of developing them. The same skill makes your arguments to clients more convincing.",
+    "warmup": "Finish this thought in three more sentences: 'Working from home is good for employees.' Why? Show me. What happens next?",
+    "teach": [
+      {
+        "heading": "Depth beats a long list",
+        "body": "A common band 6-7 paragraph lists three ideas in three short sentences. A band 9 paragraph takes one or two ideas and develops them fully.\n\nThe examiner asks: does the writer explain why? Is there a clear example? Do we see what happens as a result? If the answer is yes, the idea is developed.\n\nSo before you write, choose fewer ideas and plan the chain for each one. Two well-developed main ideas in a body paragraph are better than four thin ones."
+      },
+      {
+        "heading": "The idea chain: claim, reason, example, result",
+        "body": "Build each idea in four links:\n\n- Claim: Congestion charges reduce traffic in city centers.\n- Reason: This is because drivers who must pay to enter often switch to public transport or travel at quieter times.\n- Example: A case in point is Singapore, where drivers pay more to enter busy areas at peak hours.\n- Result: This, in turn, cuts journey times for buses, which ultimately makes public transport more attractive.\n\nThe phrases are signposts. 'This is because' gives the reason. 'To illustrate' or 'a case in point is' gives the example. 'This, in turn' and 'which ultimately' show the chain of consequences."
+      },
+      {
+        "heading": "Specific examples, not vague ones",
+        "body": "A vague example adds nothing: 'For example, technology helps many people in many ways.'\n\nA specific example creates a picture: 'For example, a nurse in a rural clinic can now consult a specialist by video instead of traveling for two days.'\n\nYou do not need statistics. A realistic, concrete situation is enough: a person, a place, a number of hours, a clear before and after. Avoid inventing precise studies; a specific everyday case is more believable."
+      },
+      {
+        "heading": "Go one level deeper: the underlying issue",
+        "body": "The strongest writers look past the obvious problem to its cause.\n\n- Surface: Many young people cannot afford to buy a home.\n- Deeper: The underlying issue is that housing near well-paid jobs is scarce, because cities have not built enough of it.\n\nNaming the underlying issue shows critical thinking, and it often leads to a better solution in your essay. Use it once per essay, usually near the end of a body paragraph or in the conclusion."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Remote work can raise productivity. This is because employees lose less time and energy commuting.",
+        "note": "Claim followed by a reason."
+      },
+      {
+        "text": "To illustrate, a software tester who once spent ninety minutes on a train can now use that time to rest or to work.",
+        "note": "A specific, realistic example."
+      },
+      {
+        "text": "Higher fuel prices raise transport costs. This, in turn, pushes up the price of food.",
+        "note": "One result leads to the next."
+      },
+      {
+        "text": "Cheap flights bring more tourists, which ultimately drives up rents for local residents.",
+        "note": "which ultimately points to the final consequence."
+      },
+      {
+        "text": "A case in point is Singapore, where drivers pay more to enter busy areas at peak times.",
+        "note": "Introduces a strong, specific example."
+      },
+      {
+        "text": "Traffic is only a symptom; the underlying issue is that people cannot afford to live near their jobs.",
+        "note": "Goes deeper than the obvious problem."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "this is because",
+        "meaning": "here is the reason for what I just said",
+        "example": "Many small firms avoid exporting. This is because the paperwork is complex."
+      },
+      {
+        "phrase": "to illustrate",
+        "meaning": "here is an example to show my point",
+        "example": "To illustrate, our support team cut response times in half after moving to one shared inbox."
+      },
+      {
+        "phrase": "this, in turn",
+        "meaning": "this result then causes another result",
+        "example": "Lower prices attract more customers. This, in turn, lets the company buy in bulk."
+      },
+      {
+        "phrase": "which ultimately",
+        "meaning": "and in the end this leads to",
+        "example": "Students sleep less during exams, which ultimately hurts their performance."
+      },
+      {
+        "phrase": "a case in point",
+        "meaning": "a clear example of what I am describing",
+        "example": "Small cities can attract tech companies. A case in point is Boise, Idaho."
+      },
+      {
+        "phrase": "the underlying issue",
+        "meaning": "the real, deeper cause of a problem",
+        "example": "The delays are frustrating, but the underlying issue is a lack of trained staff."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "This is because of they are under pressure.",
+        "right": "This is because they are under pressure.",
+        "why": "Because comes before a clause; because of comes before a noun (because of the pressure)."
+      },
+      {
+        "wrong": "Online learning is flexible, what ultimately helps working adults.",
+        "right": "Online learning is flexible, which ultimately helps working adults.",
+        "why": "To refer back to a whole idea after a comma, use which, not what."
+      },
+      {
+        "wrong": "For example, technology helps many people in many ways.",
+        "right": "For example, a nurse in a rural clinic can now consult a specialist by video.",
+        "why": "A vague example does not support anything. Make it specific: a person, a place, a result."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l184-p1",
+        "kind": "mc",
+        "prompt": "Remote work can improve productivity. ____ employees lose less time commuting.",
+        "options": ["This is because", "To illustrate", "Which ultimately", "A case in point"],
+        "answer": "This is because",
+        "explanation": "'This is because' introduces the reason for a claim."
+      },
+      {
+        "id": "l184-p2",
+        "kind": "mc",
+        "prompt": "Some cities have reduced traffic with congestion charges. ____ is London, where drivers pay a daily fee to enter the center.",
+        "options": ["A case in point", "This is because", "The underlying issue", "In turn"],
+        "answer": "A case in point",
+        "explanation": "'A case in point is...' introduces a clear example."
+      },
+      {
+        "id": "l184-p3",
+        "kind": "mc",
+        "prompt": "Higher fuel prices raise transport costs. This, ____, pushes up the price of food.",
+        "options": ["in turn", "by contrast", "on the contrary", "in short"],
+        "answer": "in turn",
+        "explanation": "'In turn' shows that one result causes the next."
+      },
+      {
+        "id": "l184-p4",
+        "kind": "mc",
+        "prompt": "The most effective example for a band 9 essay is: ____",
+        "options": [
+          "For example, a nurse in a rural clinic can now consult a specialist by video instead of traveling for two days.",
+          "For example, technology helps a lot of people in many different ways.",
+          "For example, everyone knows that technology is very useful nowadays."
+        ],
+        "answer": "For example, a nurse in a rural clinic can now consult a specialist by video instead of traveling for two days.",
+        "explanation": "Strong examples are specific: a person, a situation and a clear result."
+      },
+      {
+        "id": "l184-p5",
+        "kind": "gap",
+        "prompt": "Social media spreads false information quickly. ____, a fake rumor about a bank can cause panic within hours. (two words, starts with 'To')",
+        "answer": "To illustrate",
+        "accept": [],
+        "explanation": "'To illustrate' introduces an example that shows your point."
+      },
+      {
+        "id": "l184-p6",
+        "kind": "gap",
+        "prompt": "Cheap flights increase tourism, ____ ultimately puts pressure on local housing. (one word)",
+        "answer": "which",
+        "accept": [],
+        "explanation": "After a comma, which refers back to the whole previous idea."
+      },
+      {
+        "id": "l184-p7",
+        "kind": "gap",
+        "prompt": "Traffic is a symptom; ____ issue is that housing near jobs is too expensive. (use 'the' + a form of 'underlie')",
+        "answer": "the underlying",
+        "accept": [],
+        "explanation": "The underlying issue is the deeper cause of a problem."
+      },
+      {
+        "id": "l184-p8",
+        "kind": "correct",
+        "prompt": "Many students feel stressed. This is because of they are under pressure to get high grades.",
+        "answer": "Many students feel stressed. This is because they are under pressure to get high grades.",
+        "accept": [],
+        "explanation": "Use because before a clause with a subject and verb; because of comes before a noun."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write one full body paragraph on this question: 'Should companies allow employees to work from home?' Use the idea chain: a claim, a reason with 'this is because', a specific example from your own work, and a result with 'this, in turn' or 'which ultimately'. End by naming the underlying issue.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l184-e1",
+        "kind": "mc",
+        "prompt": "Automation reduces the need for factory workers. ____, this can lead to higher unemployment in industrial towns.",
+        "options": ["In turn", "To illustrate", "A case in point"],
+        "answer": "In turn",
+        "explanation": "'In turn' links one consequence to the next."
+      },
+      {
+        "id": "l184-e2",
+        "kind": "gap",
+        "prompt": "____ is Singapore, which charges drivers to enter busy areas at peak times. (four words, introduces a strong example)",
+        "answer": "A case in point",
+        "accept": [],
+        "explanation": "'A case in point is...' introduces a clear, specific example."
+      },
+      {
+        "id": "l184-e3",
+        "kind": "correct",
+        "prompt": "Online learning is flexible, what ultimately helps working adults.",
+        "answer": "Online learning is flexible, which ultimately helps working adults.",
+        "accept": [],
+        "explanation": "After a comma, use which to refer back to the whole idea."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to develop ideas in IELTS Writing Task 2",
+        "query": "ielts writing task 2 how to develop ideas band 9 paragraph"
+      },
+      {
+        "type": "source",
+        "label": "Read: IELTS scoring in detail",
+        "id": "src-28"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: a case in point",
+        "phrase": "a case in point"
+      }
+    ],
+    "homework": "Take one point you made to a client or colleague today. Rewrite it as a four-link chain: claim, reason, specific example, result. Read it aloud and notice how much more convincing it sounds."
+  },
+  {
+    "id": "lesson-185",
+    "number": 185,
+    "week": 37,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Advanced reductions",
+    "objective": "By the end of this lesson you can understand fast, reduced American speech in movies, meetings and casual talk.",
+    "why": "Fast American speech joins and shortens small words so much that even C1 listeners miss whole questions. If you know the common reductions, you stop losing the thread on calls, in IELTS Listening and in movies.",
+    "warmup": "Have you ever heard an American say something like 'whaddaya think?' and needed a second to understand it?",
+    "teach": [
+      {
+        "heading": "Why words get squeezed",
+        "body": "In natural speech, Americans stress the important words (nouns, main verbs) and rush through the small ones (do, you, have, of, to). The small words lose their vowels and join together.\n\nTwo sound changes explain most of it:\n- d + you becomes a j sound: did you sounds like didja, would you like wouldja.\n- t + you becomes a ch sound: don't you sounds like doncha.\n\nYour goal is to understand these forms easily. You may use some in relaxed conversation, but you never write them in emails, reports or IELTS answers."
+      },
+      {
+        "heading": "Questions: whaddaya, didja, dunno",
+        "body": "Questions are where reductions cause most trouble.\n\n- What do you think? sounds like Whaddaya think?\n- What do you mean? sounds like Whaddaya mean?\n- Did you see the email? sounds like Didja see the email?\n- I don't know. sounds like I dunno.\n\nTip: the stressed word at the end carries the meaning. If you catch 'think', 'mean' or 'email', and you hear a fast blur before it, the blur is probably what do you or did you. Use the context to rebuild the question."
+      },
+      {
+        "heading": "Modal + have: shoulda, coulda, woulda",
+        "body": "When should have, could have and would have are spoken fast, have shrinks to a weak 'uh' sound.\n\n- We should have called them. sounds like We shoulda called them.\n- You could have told me! sounds like You coulda told me!\n- I would have helped. sounds like I woulda helped.\n\nBecause have sounds like 'uh' or 'of', many native speakers write 'should of'. This is a spelling mistake. The grammar is always modal + have + past participle: should have, should've."
+      },
+      {
+        "heading": "Gimme, outta and hearing them in context",
+        "body": "Two more very common forms:\n- give me becomes gimme: Gimme a second.\n- out of becomes outta: Let's get outta here. I'm outta time.\n\nThe same pattern appears in other phrases: kind of becomes kinda, going to becomes gonna, got to becomes gotta.\n\nTo train your ear, listen to a short clip, write what you think you heard, then check it against a transcript. When you see the full words, replay the clip and listen for how they were squeezed. After a few days, your brain starts to decode them automatically."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Whaddaya think of the new design? (What do you think of the new design?)",
+        "note": "What do you blends into one quick sound."
+      },
+      {
+        "text": "Didja get a chance to look at the proposal? (Did you get a chance...)",
+        "note": "d + you becomes a j sound."
+      },
+      {
+        "text": "I dunno, it kinda depends on the budget. (I don't know, it kind of depends...)",
+        "note": "Two reductions in one casual sentence."
+      },
+      {
+        "text": "Gimme five minutes and I'll call you back. (Give me five minutes...)",
+        "note": "Very common on the phone."
+      },
+      {
+        "text": "We shoulda checked the numbers first. (We should have checked...)",
+        "note": "have shrinks to 'uh'."
+      },
+      {
+        "text": "Sorry, I'm outta time, can we pick this up tomorrow? (I'm out of time...)",
+        "note": "out of becomes outta."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "whaddaya",
+        "meaning": "what do you (fast, casual speech)",
+        "example": "Whaddaya think, should we go with the cheaper option?"
+      },
+      {
+        "phrase": "didja",
+        "meaning": "did you (fast, casual speech)",
+        "example": "Didja hear back from the client yet?"
+      },
+      {
+        "phrase": "dunno",
+        "meaning": "don't know (fast, casual speech)",
+        "example": "I dunno, maybe we should ask Sarah."
+      },
+      {
+        "phrase": "gimme",
+        "meaning": "give me (fast, casual speech)",
+        "example": "Gimme a sec, I'm just finding the file."
+      },
+      {
+        "phrase": "shoulda",
+        "meaning": "should have (fast, casual speech)",
+        "example": "We shoulda booked the meeting room earlier."
+      },
+      {
+        "phrase": "outta",
+        "meaning": "out of (fast, casual speech)",
+        "example": "We're outta coffee again."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I should of checked the numbers.",
+        "right": "I should have checked the numbers.",
+        "why": "Shoulda is the sound of should have. In writing, it is always should have or should've, never should of."
+      },
+      {
+        "wrong": "Hi Tom, didja get my email?",
+        "right": "Hi Tom, did you get my email?",
+        "why": "Reductions are for listening and casual speech only. Write the full words, even in a quick message to a client."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l185-p1",
+        "kind": "mc",
+        "prompt": "'Whaddaya want for lunch?' The full form of whaddaya here is ____.",
+        "options": ["what do you", "where do you", "when do you", "why do you"],
+        "answer": "what do you",
+        "explanation": "Whaddaya is a fast form of what do you."
+      },
+      {
+        "id": "l185-p2",
+        "kind": "mc",
+        "prompt": "'Didja send the invoice?' means '____ you send the invoice?'",
+        "options": ["Did", "Do", "Would", "Could"],
+        "answer": "Did",
+        "explanation": "d + you becomes a j sound: did you sounds like didja."
+      },
+      {
+        "id": "l185-p3",
+        "kind": "mc",
+        "prompt": "'I dunno' means ____.",
+        "options": ["I don't know", "I don't need it", "I'm done now"],
+        "answer": "I don't know",
+        "explanation": "Dunno is a fast form of don't know."
+      },
+      {
+        "id": "l185-p4",
+        "kind": "mc",
+        "prompt": "'We shoulda called them first' means 'We ____ called them first.'",
+        "options": ["should have", "should of", "shall have", "should had"],
+        "answer": "should have",
+        "explanation": "Shoulda = should have. 'Should of' is a spelling mistake."
+      },
+      {
+        "id": "l185-p5",
+        "kind": "gap",
+        "prompt": "'Gimme a second.' = '____ a second.' (write the full form)",
+        "answer": "Give me",
+        "accept": [],
+        "explanation": "Gimme is a fast form of give me."
+      },
+      {
+        "id": "l185-p6",
+        "kind": "gap",
+        "prompt": "'Let's get outta here.' = 'Let's get ____ here.' (write the full form)",
+        "answer": "out of",
+        "accept": [],
+        "explanation": "Outta is a fast form of out of."
+      },
+      {
+        "id": "l185-p7",
+        "kind": "gap",
+        "prompt": "'You coulda told me!' = 'You ____ told me!' (write the full form)",
+        "answer": "could have",
+        "accept": ["could've"],
+        "explanation": "Coulda is a fast form of could have."
+      },
+      {
+        "id": "l185-p8",
+        "kind": "correct",
+        "prompt": "I should of checked the numbers before the call.",
+        "answer": "I should have checked the numbers before the call.",
+        "accept": ["I should've checked the numbers before the call."],
+        "explanation": "The grammar is should + have + past participle. 'Of' is only how it sounds."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to practice your ear. Write five short questions or comments you might hear from an American colleague in a busy week (for example 'Whaddaya think of...?', 'Didja get...?', 'We shoulda...'). Say each one twice: first slowly with full words, then fast with the reduction. Record both and compare.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l185-e1",
+        "kind": "mc",
+        "prompt": "'Whaddaya mean?' = '____ mean?'",
+        "options": ["What do you", "Where do you", "Why do you"],
+        "answer": "What do you",
+        "explanation": "Whaddaya is a fast form of what do you."
+      },
+      {
+        "id": "l185-e2",
+        "kind": "gap",
+        "prompt": "'Didja get my email?' = '____ get my email?' (write the full form, two words)",
+        "answer": "Did you",
+        "accept": [],
+        "explanation": "Didja is a fast form of did you."
+      },
+      {
+        "id": "l185-e3",
+        "kind": "correct",
+        "prompt": "We would of finished on time without the outage.",
+        "answer": "We would have finished on time without the outage.",
+        "accept": ["We would've finished on time without the outage."],
+        "explanation": "Woulda = would have. In writing, never use 'would of'."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: American reductions like whaddaya and didja",
+        "query": "american english reductions whaddaya didja shoulda gimme"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: should have",
+        "phrase": "should have"
+      },
+      {
+        "type": "source",
+        "label": "Listen: This American Life",
+        "id": "src-12"
+      }
+    ],
+    "homework": "Watch five minutes of an American TV show or podcast with English subtitles. Every time you see 'what do you', 'did you', 'give me', 'should have' or 'out of', replay the line and listen for the reduced sound."
+  },
+  {
+    "id": "lesson-186",
+    "number": 186,
+    "week": 38,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Negation for nuance",
+    "objective": "By the end of this lesson you can use negative structures like not un- and far from to make careful, subtle claims.",
+    "why": "Expert speakers rarely say 'This is good' or 'This is bad'. They say 'This is not unreasonable' or 'far from perfect'. These structures let you be honest but diplomatic with clients, and they show the precise, academic tone that IELTS band 8-9 rewards.",
+    "warmup": "A client's new demand is a bit annoying but basically fair. How could you say that without sounding too positive or too negative?",
+    "teach": [
+      {
+        "heading": "not + un-: a careful positive",
+        "body": "Not + a negative adjective (often with un-, in- or im-) makes a cautious positive. It is weaker and more careful than the plain positive word.\n\n- Their request is not unreasonable. (= it's fairly reasonable, though I'm not thrilled)\n- This kind of delay is not uncommon. (= it happens quite often)\n- The risk is not insignificant. (= it's a real risk)\n\nThis device is called litotes. Use it when you want to agree or accept something, but with some reserve. It is very common in academic writing, diplomacy and negotiation."
+      },
+      {
+        "heading": "hardly, barely, scarcely: almost not",
+        "body": "Hardly, barely and scarcely already have a negative meaning: 'almost not'. So never use them with not or n't.\n\n- We hardly had time to prepare. (not: we didn't hardly have)\n- There were hardly any questions. (= almost no questions)\n- We barely made the deadline. (= we made it, but only just)\n\n'Hardly surprising' is a useful fixed phrase: it means 'not surprising at all, expected'. Given the delays, it's hardly surprising the client is upset.\n\nNote: hardly has nothing to do with 'hard'. 'He works hard' means a lot; 'He hardly works' means almost not at all."
+      },
+      {
+        "heading": "far from and by no means: strong negatives",
+        "body": "These two make a strong, elegant 'not at all'.\n\nFar from + adjective, noun or -ing:\n- The new system is far from perfect. (= it has clear problems)\n- Far from saving money, the change cost us more.\n\nBy no means = definitely not:\n- This is by no means the only option.\n- I'm by no means an expert, but...\n\nIf you put by no means at the start of a sentence, you must invert the subject and verb, as in the inversion lesson: By no means is this the only option."
+      },
+      {
+        "heading": "Partial negation: not entirely, not without",
+        "body": "Sometimes you want to say 'partly yes, partly no'.\n\nNot entirely / not completely / not always = only partly:\n- I'm not entirely convinced. (= I have some doubts)\n- That's not entirely true. (= part of it is wrong)\nThe word order is fixed: not entirely, never entirely not.\n\nNot without + noun = it has some of this:\n- The plan is not without its problems. (= it has some problems)\n- The move was not without risk.\n\nThese are perfect for client feedback and IELTS conclusions, where a balanced judgment is more convincing than a strong one."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Given the extra work, their request for a deadline extension is not unreasonable.",
+        "note": "A careful yes."
+      },
+      {
+        "text": "After three price increases, it's hardly surprising that they're looking at other vendors.",
+        "note": "hardly surprising = completely expected."
+      },
+      {
+        "text": "The first draft is far from perfect, but it gives us something to work with.",
+        "note": "far from = not at all."
+      },
+      {
+        "text": "This is by no means the only way to solve the problem.",
+        "note": "by no means = definitely not."
+      },
+      {
+        "text": "I'm not entirely sure the numbers add up.",
+        "note": "Partial doubt, said politely."
+      },
+      {
+        "text": "Moving everything online was not without its problems, but it saved us a lot of money.",
+        "note": "not without = it had some."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "not unreasonable",
+        "meaning": "fairly reasonable (a careful, slightly reserved yes)",
+        "example": "A 5 percent increase is not unreasonable, given the cost of materials."
+      },
+      {
+        "phrase": "hardly surprising",
+        "meaning": "not surprising at all; expected",
+        "example": "It's hardly surprising that sales dropped after the price increase."
+      },
+      {
+        "phrase": "far from perfect",
+        "meaning": "clearly not perfect; with real problems",
+        "example": "The software is far from perfect, but it's better than the old system."
+      },
+      {
+        "phrase": "by no means",
+        "meaning": "definitely not; not at all",
+        "example": "I'm by no means against the idea, I just need more data."
+      },
+      {
+        "phrase": "not entirely",
+        "meaning": "only partly; not completely",
+        "example": "I'm not entirely convinced this timeline is realistic."
+      },
+      {
+        "phrase": "not without its problems",
+        "meaning": "it has some problems",
+        "example": "The new process is not without its problems, but it's a big improvement."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We didn't hardly have any time to prepare.",
+        "right": "We hardly had any time to prepare.",
+        "why": "Hardly is already negative. Do not add not or n't."
+      },
+      {
+        "wrong": "I'm entirely not sure this will work.",
+        "right": "I'm not entirely sure this will work.",
+        "why": "For partial negation, not comes first: not entirely."
+      },
+      {
+        "wrong": "By no means this is the only option.",
+        "right": "By no means is this the only option.",
+        "why": "When by no means starts the sentence, invert the subject and verb. Or say: This is by no means the only option."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l186-p1",
+        "kind": "mc",
+        "prompt": "The client's request is ____ unreasonable; I think we can meet it.",
+        "options": ["not", "no", "non", "un"],
+        "answer": "not",
+        "explanation": "Not + un- adjective makes a careful positive: not unreasonable."
+      },
+      {
+        "id": "l186-p2",
+        "kind": "mc",
+        "prompt": "After all the delays, it's ____ surprising that the client is frustrated.",
+        "options": ["hardly", "hard", "not hardly", "barely not"],
+        "answer": "hardly",
+        "explanation": "Hardly surprising = not surprising at all. Never add not to hardly."
+      },
+      {
+        "id": "l186-p3",
+        "kind": "mc",
+        "prompt": "The new system is far from ____: it still crashes twice a week.",
+        "options": ["perfect", "perfectly", "imperfect"],
+        "answer": "perfect",
+        "explanation": "Far from + adjective = not at all: far from perfect."
+      },
+      {
+        "id": "l186-p4",
+        "kind": "mc",
+        "prompt": "I'm not ____ convinced by their numbers; a few of them look too optimistic.",
+        "options": ["entirely", "entire", "hardly", "by no means"],
+        "answer": "entirely",
+        "explanation": "Not entirely = only partly. It shows some doubt."
+      },
+      {
+        "id": "l186-p5",
+        "kind": "gap",
+        "prompt": "This is ____ the only option we have; there are at least two others. (use 'means')",
+        "answer": "by no means",
+        "accept": [],
+        "explanation": "By no means = definitely not."
+      },
+      {
+        "id": "l186-p6",
+        "kind": "gap",
+        "prompt": "The merger was not ____ its problems, but it worked out in the end. (one word)",
+        "answer": "without",
+        "accept": [],
+        "explanation": "Not without its problems = it had some problems."
+      },
+      {
+        "id": "l186-p7",
+        "kind": "gap",
+        "prompt": "There were ____ any questions after the presentation, so we finished early. (one word meaning 'almost no')",
+        "answer": "hardly",
+        "accept": ["barely", "scarcely"],
+        "explanation": "Hardly any = almost no."
+      },
+      {
+        "id": "l186-p8",
+        "kind": "correct",
+        "prompt": "We didn't hardly have any time to prepare.",
+        "answer": "We hardly had any time to prepare.",
+        "accept": ["We barely had any time to prepare.", "We scarcely had any time to prepare.", "We didn't have any time to prepare.", "We did not have any time to prepare."],
+        "explanation": "Hardly is already negative, so it cannot be used with didn't."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to give balanced feedback on a real proposal, tool or process at your work. Say what is acceptable, what is weak and what you doubt, using at least four of: not unreasonable, hardly surprising, far from perfect, by no means, not entirely, not without its problems.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l186-e1",
+        "kind": "mc",
+        "prompt": "The proposal is ____ perfect, but it's a solid starting point.",
+        "options": ["far from", "far of", "by far"],
+        "answer": "far from",
+        "explanation": "Far from perfect = clearly not perfect."
+      },
+      {
+        "id": "l186-e2",
+        "kind": "gap",
+        "prompt": "Their price increase is not ____: costs have gone up for everyone. (reasonable)",
+        "answer": "unreasonable",
+        "accept": [],
+        "explanation": "Not unreasonable = fairly reasonable, a careful positive."
+      },
+      {
+        "id": "l186-e3",
+        "kind": "correct",
+        "prompt": "I'm entirely not sure that this plan will work.",
+        "answer": "I'm not entirely sure that this plan will work.",
+        "accept": ["I am not entirely sure that this plan will work."],
+        "explanation": "For partial negation, not comes first: not entirely."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: hardly, barely and scarcely",
+        "query": "hardly barely scarcely english grammar advanced"
+      },
+      {
+        "type": "youtube",
+        "label": "Watch: litotes, saying not bad to mean good",
+        "query": "litotes english examples not bad not unreasonable"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: far from perfect",
+        "phrase": "far from perfect"
+      }
+    ],
+    "homework": "In your next work conversation or email where you disagree a little, replace one direct 'no' or 'bad' with a softer structure from today, such as 'not entirely' or 'not without its problems'. Note how the other person reacts."
+  },
+  {
+    "id": "lesson-187",
+    "number": 187,
+    "week": 38,
+    "stage": 4,
+    "focus": "function",
+    "title": "Making a business case",
+    "objective": "By the end of this lesson you can present a business case with evidence, costs and benefits.",
+    "why": "Whenever you want a client or manager to spend money, you need a business case. Clear evidence, numbers and a specific ask make decision makers say yes faster, and the same structure works for IELTS Speaking Part 3 and Task 2 arguments.",
+    "warmup": "Think of one change you would like your company or a client to make. What would it cost, and what would they get back?",
+    "teach": [
+      {
+        "heading": "The structure decision makers expect",
+        "body": "A business case answers five questions in this order:\n\n- What is the problem?\n- What does it cost us to do nothing?\n- What do you propose?\n- What is the evidence that it works?\n- What will it cost, what will it save, and what do you need from me?\n\nKeep it short. A busy manager should understand the whole case in two minutes. Start with the problem in one sentence, not with the history of the project."
+      },
+      {
+        "heading": "The problem and the cost of inaction",
+        "body": "Describe the problem in money, time or risk, not in feelings.\n\n- Weak: The current process is really annoying.\n- Strong: Our team spends about 20 hours a month copying data between two systems.\n\nThen show the cost of inaction: what it costs the company if nothing changes.\n\n- The cost of inaction is roughly $4,000 a month in staff time, plus the risk of errors in client invoices.\n\nThis is often the most persuasive part. People fear losses more than they like gains."
+      },
+      {
+        "heading": "Evidence: careful but confident",
+        "body": "Show what you know and where it comes from.\n\n- Based on our pilot with three clients, the new tool cut processing time by 60 percent.\n- The data suggests that most delays happen at the approval stage.\n- Industry benchmarks show similar results.\n\nNotice the verb suggests. Data rarely proves something completely, and decision makers trust you more when you do not overclaim. Both 'the data suggests' and 'the data suggest' are used in American English; 'suggests' is more common in business.\n\nA pilot is a small, short trial before a full rollout. If you can run one, do: it is the strongest evidence you can bring."
+      },
+      {
+        "heading": "Costs, savings, payback and the ask",
+        "body": "Give the numbers simply:\n\n- The tool costs $12,000 a year.\n- We estimate savings of about $30,000 a year in staff time.\n- The payback period is around five months. (= the time until the savings equal the cost)\n\nThen make the case and finish with a clear ask:\n\n- So the case for switching is strong: it pays for itself in under six months.\n- What I need from you is approval to start by March 1.\n\nNever end with 'So, what do you think?' alone. End with a specific decision and a date."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Right now we lose about two orders a week because the checkout page is slow.",
+        "note": "The problem in concrete numbers."
+      },
+      {
+        "text": "If we do nothing, the cost of inaction is around $50,000 in lost sales this year.",
+        "note": "What it costs to keep things as they are."
+      },
+      {
+        "text": "Based on our pilot with two clients, response times dropped from two days to six hours.",
+        "note": "Evidence from a small trial."
+      },
+      {
+        "text": "We estimate savings of $8,000 a month, so the payback period is under four months.",
+        "note": "Savings and payback in one sentence."
+      },
+      {
+        "text": "The data suggests that most customers leave at the payment step.",
+        "note": "Careful, evidence-based language."
+      },
+      {
+        "text": "So the case for upgrading now is strong. I'd like your approval by Friday so we can start in April.",
+        "note": "The case, then a specific ask with a date."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "the data suggests",
+        "meaning": "the numbers indicate (without claiming total proof)",
+        "example": "The data suggests that clients who get a call in week one renew more often."
+      },
+      {
+        "phrase": "based on our pilot",
+        "meaning": "using the results of our small trial as evidence",
+        "example": "Based on our pilot, the new template cuts proposal writing time in half."
+      },
+      {
+        "phrase": "the cost of inaction",
+        "meaning": "what it costs if we do nothing",
+        "example": "The cost of inaction is much higher than the cost of the upgrade."
+      },
+      {
+        "phrase": "payback period",
+        "meaning": "the time it takes for savings or profits to cover the original cost",
+        "example": "With a payback period of six months, this is an easy decision."
+      },
+      {
+        "phrase": "we estimate savings of",
+        "meaning": "we calculate that we will save about",
+        "example": "We estimate savings of around 15 hours a week across the team."
+      },
+      {
+        "phrase": "the case for",
+        "meaning": "the arguments in favor of",
+        "example": "Let me walk you through the case for hiring a second designer."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We estimate savings for $20,000 in the first year.",
+        "right": "We estimate savings of $20,000 in the first year.",
+        "why": "The preposition after savings with an amount is of."
+      },
+      {
+        "wrong": "Based in our pilot, the tool works well.",
+        "right": "Based on our pilot, the tool works well.",
+        "why": "The fixed phrase is based on."
+      },
+      {
+        "wrong": "The data proves that this will definitely save money.",
+        "right": "The data suggests that this will save money.",
+        "why": "Overclaiming makes decision makers suspicious. Suggests sounds careful and credible."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l187-p1",
+        "kind": "mc",
+        "prompt": "If we do nothing, we'll keep losing about $5,000 a month. That's ____.",
+        "options": ["the cost of inaction", "the payback period", "the case for", "the data suggests"],
+        "answer": "the cost of inaction",
+        "explanation": "The cost of inaction is what it costs to do nothing."
+      },
+      {
+        "id": "l187-p2",
+        "kind": "mc",
+        "prompt": "The new tool costs $12,000 and saves $2,000 a month, so the ____ is six months.",
+        "options": ["payback period", "cost of inaction", "pilot", "budget"],
+        "answer": "payback period",
+        "explanation": "The payback period is the time until the savings cover the cost."
+      },
+      {
+        "id": "l187-p3",
+        "kind": "mc",
+        "prompt": "____ with two clients, we expect response times to drop by 30 percent.",
+        "options": ["Based on our pilot", "Based in our pilot", "Basing our pilot", "On base of our pilot"],
+        "answer": "Based on our pilot",
+        "explanation": "The fixed phrase is based on."
+      },
+      {
+        "id": "l187-p4",
+        "kind": "mc",
+        "prompt": "____ that most delays happen at the approval stage.",
+        "options": ["The data suggests", "Everybody knows", "I just feel", "It is obvious from nothing"],
+        "answer": "The data suggests",
+        "explanation": "Evidence-based language is more persuasive than opinion."
+      },
+      {
+        "id": "l187-p5",
+        "kind": "gap",
+        "prompt": "We estimate ____ of about $30,000 a year. (noun: money we will no longer spend)",
+        "answer": "savings",
+        "accept": [],
+        "explanation": "We estimate savings of + amount."
+      },
+      {
+        "id": "l187-p6",
+        "kind": "gap",
+        "prompt": "Let me make the ____ for hiring a second support engineer. (one word)",
+        "answer": "case",
+        "accept": [],
+        "explanation": "Make the case for = give the arguments in favor of."
+      },
+      {
+        "id": "l187-p7",
+        "kind": "gap",
+        "prompt": "Based on our ____, which ran for six weeks with three clients, the tool clearly works. (a small trial, one word)",
+        "answer": "pilot",
+        "accept": [],
+        "explanation": "A pilot is a small trial before a full rollout."
+      },
+      {
+        "id": "l187-p8",
+        "kind": "correct",
+        "prompt": "We estimate savings for $20,000 in the first year.",
+        "answer": "We estimate savings of $20,000 in the first year.",
+        "accept": [],
+        "explanation": "Use savings of + amount."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to pitch a real improvement at your work (a tool, a process, a hire) in under two minutes. Cover the problem, the cost of inaction, your evidence, the savings and payback period, and finish with a specific ask and a date. Record it and check you used at least five of today's phrases.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l187-e1",
+        "kind": "mc",
+        "prompt": "The time it takes for the savings to cover the original cost is the ____.",
+        "options": ["payback period", "cost of inaction", "pilot", "business case"],
+        "answer": "payback period",
+        "explanation": "The payback period is the time until savings equal the cost."
+      },
+      {
+        "id": "l187-e2",
+        "kind": "gap",
+        "prompt": "If we don't fix the checkout bug, we'll lose about 200 orders a month. That's the ____ of inaction. (one word)",
+        "answer": "cost",
+        "accept": [],
+        "explanation": "The cost of inaction is what it costs to do nothing."
+      },
+      {
+        "id": "l187-e3",
+        "kind": "correct",
+        "prompt": "Based in our pilot, the new process saves each agent two hours a week.",
+        "answer": "Based on our pilot, the new process saves each agent two hours a week.",
+        "accept": [],
+        "explanation": "The fixed phrase is based on."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to present a business case",
+        "query": "how to present a business case to executives"
+      },
+      {
+        "type": "source",
+        "label": "Read: Harvard Business Review",
+        "id": "src-18"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: the cost of inaction",
+        "phrase": "the cost of inaction"
+      }
+    ],
+    "homework": "Write a three-line business case for one small thing you want at work (for example software or training): one line for the cost of inaction, one for the savings or payback period, and one for the ask with a date."
+  },
+  {
+    "id": "lesson-188",
+    "number": 188,
+    "week": 38,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "Argument vocabulary",
+    "objective": "By the end of this lesson you can support, challenge and evaluate arguments with precise vocabulary.",
+    "why": "At C2 you need exact words for what happens in an argument: proving, disproving, weakening, admitting. 'Refute' and 'concede' say in one word what B2 speakers need a sentence for, and they are typical of band 9 essays and senior-level discussions.",
+    "warmup": "When someone makes a claim in a meeting that you think is wrong, what verbs do you use to describe what you did? 'I said no'? 'I disagreed'? What else?",
+    "teach": [
+      {
+        "heading": "Supporting a claim: substantiate",
+        "body": "To substantiate a claim means to support it with evidence or facts. It is formal and precise.\n\n- Can you substantiate that claim with data?\n- The report makes bold claims but does little to substantiate them.\n\nThe adjective unsubstantiated means 'with no evidence': unsubstantiated claims, unsubstantiated rumors.\n\nIn conversation you can say back up: 'Can you back that up?' In writing, substantiate sounds more professional."
+      },
+      {
+        "heading": "Challenging a claim: refute and undermine",
+        "body": "Refute means to prove that a claim is false, usually with evidence. It is stronger than deny (say it is not true) or disagree (have a different opinion).\n\n- The sales figures refute the idea that the product is failing.\n\nUndermine means to weaken something gradually, without destroying it completely.\n\n- One bad review does not undermine the claim that the service is reliable.\n- The missing data undermines the report's credibility.\n\nA useful idiom: if an argument doesn't hold water, it is not logical or convincing. 'His explanation doesn't hold water.' It is almost always used in the negative."
+      },
+      {
+        "heading": "Accepting a point: concede",
+        "body": "To concede means to admit that something is true, often unwillingly, while still holding your main position.\n\n- I concede that the cost is high, but the long-term savings are clear.\n- I'll concede the point on timing.\n\nThe structure is concede + that + clause, or concede + the point. Do not put a person directly after concede: say 'I concede that...', not 'I concede you that...'.\n\nConceding a small point makes you look fair and makes your main argument more persuasive."
+      },
+      {
+        "heading": "Naming weak arguments",
+        "body": "Two phrases help you describe a weak argument politely and precisely.\n\nA sweeping generalization is a claim about a whole group that ignores the exceptions.\n- 'Young people don't read anymore' is a sweeping generalization.\n\nA tenuous link is a very weak connection between two things.\n- The link between the new logo and the drop in sales is tenuous at best.\n\nIn IELTS, avoid making sweeping generalizations yourself. Use hedges: many, often, tend to, in most cases."
+      }
+    ],
+    "examples": [
+      {
+        "text": "If you want the board to believe that number, you'll need to substantiate it.",
+        "note": "substantiate = support with evidence."
+      },
+      {
+        "text": "The new survey refutes the idea that customers only care about price.",
+        "note": "refute = prove it is false."
+      },
+      {
+        "text": "Repeated delays have undermined the client's trust in our team.",
+        "note": "undermine = weaken gradually."
+      },
+      {
+        "text": "I'll concede that the design is a little dated, but it still converts well.",
+        "note": "concede = admit a point but keep your position."
+      },
+      {
+        "text": "Saying that all remote workers are less productive is a sweeping generalization.",
+        "note": "Names an argument that ignores exceptions."
+      },
+      {
+        "text": "The connection between the two events is tenuous at best.",
+        "note": "tenuous = very weak."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "substantiate",
+        "meaning": "to support a claim with evidence or facts",
+        "example": "We need customer data to substantiate our claim that demand is growing."
+      },
+      {
+        "phrase": "refute",
+        "meaning": "to prove that a claim is false",
+        "example": "Our test results refute the vendor's claim that the problem is on our side."
+      },
+      {
+        "phrase": "a tenuous link",
+        "meaning": "a very weak connection",
+        "example": "There's only a tenuous link between the ad campaign and the sales increase."
+      },
+      {
+        "phrase": "concede",
+        "meaning": "to admit that something is true, often unwillingly",
+        "example": "I concede that we underestimated the testing time."
+      },
+      {
+        "phrase": "undermine the claim",
+        "meaning": "to weaken the argument or make it less believable",
+        "example": "The missing figures undermine the claim that the project is on budget."
+      },
+      {
+        "phrase": "a sweeping generalization",
+        "meaning": "a claim about a whole group that ignores exceptions",
+        "example": "'Clients never read contracts' is a sweeping generalization."
+      },
+      {
+        "phrase": "doesn't hold water",
+        "meaning": "is not logical or convincing",
+        "example": "Their reason for the late payment doesn't hold water."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The study refuses the claim that remote workers are less productive.",
+        "right": "The study refutes the claim that remote workers are less productive.",
+        "why": "Refuse means say no to an offer or request. Refute means prove a claim is false."
+      },
+      {
+        "wrong": "I concede you that the cost is high.",
+        "right": "I concede that the cost is high.",
+        "why": "Concede is followed by that + clause, not by a person."
+      },
+      {
+        "wrong": "He refuted the claim, but he had no evidence.",
+        "right": "He denied the claim, but he had no evidence.",
+        "why": "Refute means you proved it false. If there was no evidence, he only denied it."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l188-p1",
+        "kind": "mc",
+        "prompt": "The report makes bold claims but offers no data to ____ them.",
+        "options": ["substantiate", "refute", "concede", "undermine"],
+        "answer": "substantiate",
+        "explanation": "Substantiate = support with evidence."
+      },
+      {
+        "id": "l188-p2",
+        "kind": "mc",
+        "prompt": "The new sales figures completely ____ the idea that the product was failing: revenue rose 40 percent.",
+        "options": ["refuted", "substantiated", "conceded"],
+        "answer": "refuted",
+        "explanation": "Refute = prove that a claim is false."
+      },
+      {
+        "id": "l188-p3",
+        "kind": "mc",
+        "prompt": "'All young employees are lazy' is ____.",
+        "options": ["a sweeping generalization", "a tenuous link", "a concession", "a substantiated claim"],
+        "answer": "a sweeping generalization",
+        "explanation": "It makes a claim about a whole group and ignores the exceptions."
+      },
+      {
+        "id": "l188-p4",
+        "kind": "mc",
+        "prompt": "The link between the new logo and the drop in sales is ____ at best; the price increase is a far more likely cause.",
+        "options": ["tenuous", "tender", "tedious", "temporary"],
+        "answer": "tenuous",
+        "explanation": "A tenuous link is a very weak connection."
+      },
+      {
+        "id": "l188-p5",
+        "kind": "gap",
+        "prompt": "I'll ____ that the timeline is tight, but the plan is still realistic. (verb meaning 'admit', starts with c)",
+        "answer": "concede",
+        "accept": [],
+        "explanation": "Concede = admit a point while keeping your main position."
+      },
+      {
+        "id": "l188-p6",
+        "kind": "gap",
+        "prompt": "One customer's complaint doesn't really ____ the claim that the service is reliable. (verb meaning 'weaken', starts with u)",
+        "answer": "undermine",
+        "accept": [],
+        "explanation": "Undermine = weaken an argument or make it less believable."
+      },
+      {
+        "id": "l188-p7",
+        "kind": "gap",
+        "prompt": "His argument doesn't hold ____: the numbers he quotes are from 2009. (one word)",
+        "answer": "water",
+        "accept": [],
+        "explanation": "If an argument doesn't hold water, it is not convincing."
+      },
+      {
+        "id": "l188-p8",
+        "kind": "correct",
+        "prompt": "The study refuses the claim that remote workers are less productive.",
+        "answer": "The study refutes the claim that remote workers are less productive.",
+        "accept": [],
+        "explanation": "Refute means prove a claim false. Refuse means say no to something."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to respond to this claim from a colleague: 'Our clients only care about price.' Concede one point, say what would substantiate or refute the claim, and name any weakness in the argument. Use at least five of today's words and phrases.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l188-e1",
+        "kind": "mc",
+        "prompt": "The data clearly ____ his claim: sales did not fall at all.",
+        "options": ["refutes", "concedes", "substantiates"],
+        "answer": "refutes",
+        "explanation": "Refute = prove that a claim is false."
+      },
+      {
+        "id": "l188-e2",
+        "kind": "gap",
+        "prompt": "Saying that 'nobody reads books anymore' is a sweeping ____. (one word)",
+        "answer": "generalization",
+        "accept": [],
+        "explanation": "A sweeping generalization is a claim about everyone that ignores exceptions."
+      },
+      {
+        "id": "l188-e3",
+        "kind": "correct",
+        "prompt": "I concede you that the cost is high, but the long-term savings are clear.",
+        "answer": "I concede that the cost is high, but the long-term savings are clear.",
+        "accept": [],
+        "explanation": "Concede is followed by that + clause, not by a person."
+      }
+    ],
+    "resources": [
+      {
+        "type": "dictionary",
+        "label": "Look up: substantiate",
+        "word": "substantiate"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: refute",
+        "word": "refute"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: sweeping generalization",
+        "phrase": "sweeping generalization"
+      }
+    ],
+    "homework": "During one meeting, call or news story today, listen for a claim that is not well supported. Write one sentence about it using refute, substantiate, undermine or a tenuous link."
+  },
+  {
+    "id": "lesson-189",
+    "number": 189,
+    "week": 38,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Task 2: counterarguments and refutation",
+    "objective": "By the end of this lesson you can include an opposing view and refute it to make your argument stronger.",
+    "why": "A band 9 essay shows a fully developed position, and the best way to prove your position is strong is to face the other side and answer it. Clients are persuaded the same way: answer their objection before they raise it.",
+    "warmup": "Think of something you strongly believe about work or education. What is the best argument someone could make against you?",
+    "teach": [
+      {
+        "heading": "Why a counterargument makes you stronger",
+        "body": "When you only give your own reasons, the examiner may think you have not considered other views. When you present the opposing view and then show why it is weaker, your position looks more mature and better thought out.\n\nBut there is a rule: you must refute it. If you mention the other side and then move on, your position becomes unclear, and that hurts Task Response.\n\nThe pattern is simple: their view, their reason, your answer."
+      },
+      {
+        "heading": "Introducing the opposing view fairly",
+        "body": "Present the other side in its strongest form, with its reason. A fair opponent makes your refutation more impressive.\n\n- Opponents may argue that homework builds discipline and good study habits.\n- It could be argued that tourism damages local culture.\n- Admittedly, remote work can leave some employees feeling isolated.\n\nAvoid weak, unfair versions ('Some stupid people think...'). Avoid 'I' here: you are reporting someone else's view."
+      },
+      {
+        "heading": "Refuting with logic and evidence",
+        "body": "Now answer the view. Choose one of four moves:\n\n- It misses something: However, this overlooks the stress that homework causes young children.\n- It does not follow: This argument fails to explain why prices also rose in countries without the tax.\n- It is true but small: While this may be true in some cases, the benefits are far greater.\n- It ignores a fact: This view ignores the fact that most of the cost is paid by taxpayers.\n\nThen return to your own position: A more convincing view is that governments and companies should share the cost."
+      },
+      {
+        "heading": "Where to put it",
+        "body": "In an opinion essay (agree or disagree, to what extent), you have two good options:\n\n- A separate body paragraph: the opposing view, then your refutation. Put it before your strongest paragraph, so you end on your own argument.\n- Inside a paragraph: one sentence of concession ('While this may be true...') and then your point.\n\nNever introduce a counterargument in the conclusion for the first time. The conclusion only sums up your position.\n\nNote: in a 'discuss both views' essay, you discuss each view fully and then give your opinion. The refutation language is still useful there."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Opponents may argue that a four-day week would reduce productivity.",
+        "note": "Introduces the other side fairly."
+      },
+      {
+        "text": "However, this overlooks evidence from trials in which output stayed the same or even rose.",
+        "note": "Refutes by showing what is missing."
+      },
+      {
+        "text": "This argument fails to account for the cost of training new staff.",
+        "note": "fail to + base verb."
+      },
+      {
+        "text": "While this may be true for large cities, it does not apply to rural areas.",
+        "note": "Accepts a small part, then limits it."
+      },
+      {
+        "text": "This view ignores the fact that most students already work part-time.",
+        "note": "ignores the fact that + clause."
+      },
+      {
+        "text": "A more convincing view is that both parents and schools share this responsibility.",
+        "note": "Returns to your own position."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "opponents may argue",
+        "meaning": "people who disagree with me might say",
+        "example": "Opponents may argue that free public transport is too expensive for cities."
+      },
+      {
+        "phrase": "however, this overlooks",
+        "meaning": "but this view does not consider something important",
+        "example": "However, this overlooks the long-term savings in road maintenance."
+      },
+      {
+        "phrase": "this argument fails to",
+        "meaning": "this argument does not manage to (explain, consider, account for)",
+        "example": "This argument fails to explain why smaller schools get better results."
+      },
+      {
+        "phrase": "while this may be true",
+        "meaning": "even if this is partly correct",
+        "example": "While this may be true for some jobs, most roles can be done remotely."
+      },
+      {
+        "phrase": "this view ignores",
+        "meaning": "this opinion does not pay attention to",
+        "example": "This view ignores the fact that many families cannot afford private tutors."
+      },
+      {
+        "phrase": "a more convincing view",
+        "meaning": "an opinion that is better supported and more persuasive",
+        "example": "A more convincing view is that technology should support teachers, not replace them."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "However, this overlook the fact that public transport is cheaper.",
+        "right": "However, this overlooks the fact that public transport is cheaper.",
+        "why": "This is singular, so the verb needs -s: this overlooks, this view ignores, this argument fails."
+      },
+      {
+        "wrong": "While this may true in some cases, the evidence suggests otherwise.",
+        "right": "While this may be true in some cases, the evidence suggests otherwise.",
+        "why": "After may, you need the base verb be before an adjective."
+      },
+      {
+        "wrong": "Opponents may argue that homework is useful. Another benefit of homework is...",
+        "right": "Opponents may argue that homework is useful. However, this overlooks...",
+        "why": "After the opposing view, refute it. Otherwise your own position becomes unclear."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l189-p1",
+        "kind": "mc",
+        "prompt": "____ that tourism damages local culture. However, this overlooks the income it brings to remote areas.",
+        "options": ["Opponents may argue", "It is proven", "Everyone agrees", "I strongly believe"],
+        "answer": "Opponents may argue",
+        "explanation": "The opposing view is introduced fairly, and then refuted."
+      },
+      {
+        "id": "l189-p2",
+        "kind": "mc",
+        "prompt": "Some argue that remote work isolates employees. ____ the many tools that keep teams connected.",
+        "options": ["However, this overlooks", "Moreover, this shows", "As a result, this is", "Similarly, this means"],
+        "answer": "However, this overlooks",
+        "explanation": "'However, this overlooks' refutes a view by pointing to what it misses."
+      },
+      {
+        "id": "l189-p3",
+        "kind": "mc",
+        "prompt": "This argument fails ____ the long-term costs of the policy.",
+        "options": ["to consider", "considering", "consider", "to considering"],
+        "answer": "to consider",
+        "explanation": "Fail is followed by to + base verb."
+      },
+      {
+        "id": "l189-p4",
+        "kind": "mc",
+        "prompt": "In an opinion essay, the counterargument is best placed ____.",
+        "options": ["in a body paragraph, followed by a refutation", "in the conclusion, as a new idea", "in the introduction, with no comment"],
+        "answer": "in a body paragraph, followed by a refutation",
+        "explanation": "Present the other side in a body paragraph and answer it there."
+      },
+      {
+        "id": "l189-p5",
+        "kind": "gap",
+        "prompt": "____ true for large cities, it does not apply to rural areas. (four words, starts with 'While')",
+        "answer": "While this may be",
+        "accept": ["While that may be"],
+        "explanation": "'While this may be true' accepts part of a view before limiting it."
+      },
+      {
+        "id": "l189-p6",
+        "kind": "gap",
+        "prompt": "This view ____ the fact that most of the cost is paid by taxpayers. (verb meaning 'does not pay attention to', starts with i)",
+        "answer": "ignores",
+        "accept": [],
+        "explanation": "This view ignores the fact that... points to a fact the opponent left out."
+      },
+      {
+        "id": "l189-p7",
+        "kind": "gap",
+        "prompt": "A more ____ view is that governments and companies should share the cost. (convince)",
+        "answer": "convincing",
+        "accept": [],
+        "explanation": "A more convincing view = a better supported opinion."
+      },
+      {
+        "id": "l189-p8",
+        "kind": "correct",
+        "prompt": "However, this overlook the fact that public transport is often cheaper.",
+        "answer": "However, this overlooks the fact that public transport is often cheaper.",
+        "accept": [],
+        "explanation": "This is singular, so the verb needs -s: this overlooks."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a counterargument paragraph for this question: 'Some people think employees should be allowed to work from home full time. To what extent do you agree?' Choose your side, present the opposing view fairly, refute it with two of today's phrases, and finish with 'A more convincing view is that...'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l189-e1",
+        "kind": "mc",
+        "prompt": "Opponents may argue that homework builds discipline. ____, this overlooks the stress it causes young children.",
+        "options": ["However", "Moreover", "Therefore", "Similarly"],
+        "answer": "However",
+        "explanation": "However signals the refutation after the opposing view."
+      },
+      {
+        "id": "l189-e2",
+        "kind": "gap",
+        "prompt": "This argument ____ to explain why prices rose in countries without the tax. (fail)",
+        "answer": "fails",
+        "accept": [],
+        "explanation": "This argument is singular: this argument fails to + base verb."
+      },
+      {
+        "id": "l189-e3",
+        "kind": "correct",
+        "prompt": "While this may true in some cases, the evidence suggests otherwise.",
+        "answer": "While this may be true in some cases, the evidence suggests otherwise.",
+        "accept": [],
+        "explanation": "After may, you need be before the adjective: may be true."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: counterarguments in IELTS Writing Task 2",
+        "query": "ielts writing task 2 counterargument and refutation paragraph"
+      },
+      {
+        "type": "source",
+        "label": "Practice: IELTS sample test questions",
+        "id": "src-27"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: overlook",
+        "word": "overlook"
+      }
+    ],
+    "homework": "Think of one objection a client could raise to your price or your timeline. Write two sentences: the objection ('You may feel that...') and your refutation ('However, this overlooks...'). Keep it ready for your next call."
+  },
+  {
+    "id": "lesson-190",
+    "number": 190,
+    "week": 38,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Holding the floor",
+    "objective": "By the end of this lesson you can keep your turn in a fast discussion without being rude.",
+    "why": "In fast American meetings, the person who pauses too long loses the floor, and good ideas get lost. Knowing how to keep your turn politely, and how to hand it back, makes you sound confident and senior, on client calls and in IELTS Speaking Part 3.",
+    "warmup": "In your last busy meeting, did anyone interrupt you before you finished? What did you do?",
+    "teach": [
+      {
+        "heading": "Signal that you have not finished",
+        "body": "Listeners decide you are done by listening to your voice. A falling pitch plus a pause at the end of a sentence says 'my turn is over'.\n\nTo keep the floor:\n- Keep your pitch level or slightly rising at the end of a sentence when more is coming.\n- Pause in the middle of a sentence, not at the end. 'The real problem is... the approval process.'\n- Link sentences with and, so or but instead of stopping.\n- Announce the length: 'I have two quick points.' People wait for point two."
+      },
+      {
+        "heading": "Resist an interruption politely",
+        "body": "When someone starts to talk over you, keep speaking a little, raise a hand slightly and use a short, friendly phrase:\n\n- I'm almost done.\n- Let me just finish this thought.\n- One more thing, and then I'll stop.\n- Before you respond, there's one detail I should add.\n\n'Hear me out' asks someone to listen to the whole idea before judging it: 'I know it sounds expensive, but hear me out.' It is more direct, so use it with colleagues more than with senior clients.\n\nTone matters more than words. Smile, stay calm and do not raise your voice much."
+      },
+      {
+        "heading": "Then finish fast",
+        "body": "People let you keep the floor because you promised to be brief. Keep that promise.\n\n- Just to round that off, the new plan saves us two weeks.\n- So, in short, we need one more developer.\n\nRound off means to finish something in a neat way. With a pronoun, the pronoun goes in the middle: round that off, round it off. Never 'round off that'.\n\nAfter 'I'm almost done', you should be done within one or two sentences. If you keep going, the phrase stops working."
+      },
+      {
+        "heading": "Hand over the floor",
+        "body": "A strong speaker also knows how to give the turn back clearly:\n\n- That's all from me. What do you think, Sam?\n- Sorry, you were going to say something?\n- Over to you.\n\nUse a falling pitch, a pause and eye contact with the person you are inviting. Going back to the person who tried to interrupt you is especially polite: it shows you noticed them.\n\nHolding the floor is fine. Holding it for five minutes is not."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Sorry, Mark, I'm almost done. Just one last point on the budget.",
+        "note": "Short, friendly, and promises to finish."
+      },
+      {
+        "text": "Let me just finish this thought, and then I'd love to hear your view.",
+        "note": "Keeps the floor and offers it back."
+      },
+      {
+        "text": "One more thing before we move on: the client wants weekly updates.",
+        "note": "Signals a final point."
+      },
+      {
+        "text": "Just to round that off, switching vendors would save us about ten percent.",
+        "note": "Finishes the idea neatly."
+      },
+      {
+        "text": "I know it sounds risky, but hear me out.",
+        "note": "Asks people to wait before they judge."
+      },
+      {
+        "text": "Before you respond, I should mention that legal has already approved this.",
+        "note": "Adds a key fact before the reply."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "I'm almost done",
+        "meaning": "I will finish in a moment, please wait",
+        "example": "Sorry, I'm almost done. The last thing is the timeline."
+      },
+      {
+        "phrase": "let me just finish this thought",
+        "meaning": "please let me complete this idea before you speak",
+        "example": "Let me just finish this thought, because it connects to your point."
+      },
+      {
+        "phrase": "one more thing",
+        "meaning": "a final point I need to add",
+        "example": "One more thing: the invoice needs to go out by Friday."
+      },
+      {
+        "phrase": "just to round that off",
+        "meaning": "to finish this point neatly",
+        "example": "Just to round that off, we're on schedule and slightly under budget."
+      },
+      {
+        "phrase": "hear me out",
+        "meaning": "listen to my whole idea before you decide",
+        "example": "Hear me out: what if we offered the first month for free?"
+      },
+      {
+        "phrase": "before you respond",
+        "meaning": "wait, I want to add something before you answer",
+        "example": "Before you respond, there's one number you should see."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Just to round off that, our costs will drop.",
+        "right": "Just to round that off, our costs will drop.",
+        "why": "With a pronoun (that, it), the pronoun goes between round and off."
+      },
+      {
+        "wrong": "Let me just finishing this thought.",
+        "right": "Let me just finish this thought.",
+        "why": "Let me + base verb: let me finish."
+      },
+      {
+        "wrong": "Wait, wait, I'm not finished, stop!",
+        "right": "Sorry, I'm almost done. Just one more thing.",
+        "why": "Holding the floor works through calm, short phrases, not by sounding annoyed."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l190-p1",
+        "kind": "mc",
+        "prompt": "A colleague starts to interrupt and you need ten more seconds: '____, and then I'd love to hear your view.'",
+        "options": ["I'm almost done", "Stop talking", "I'm already done", "Be quiet"],
+        "answer": "I'm almost done",
+        "explanation": "'I'm almost done' keeps the floor politely and promises to finish soon."
+      },
+      {
+        "id": "l190-p2",
+        "kind": "mc",
+        "prompt": "Let me just finish this ____.",
+        "options": ["thought", "thinking", "think"],
+        "answer": "thought",
+        "explanation": "The fixed phrase is 'let me just finish this thought'."
+      },
+      {
+        "id": "l190-p3",
+        "kind": "mc",
+        "prompt": "I know it sounds expensive, but hear me ____.",
+        "options": ["out", "up", "on", "off"],
+        "answer": "out",
+        "explanation": "Hear me out = listen to my whole idea before you judge."
+      },
+      {
+        "id": "l190-p4",
+        "kind": "mc",
+        "prompt": "Just to round that ____, the new plan saves us two weeks.",
+        "options": ["off", "in", "at", "under"],
+        "answer": "off",
+        "explanation": "Round off = finish a point neatly."
+      },
+      {
+        "id": "l190-p5",
+        "kind": "gap",
+        "prompt": "____ thing, and then I'll hand it over to Maria. (two words)",
+        "answer": "One more",
+        "accept": [],
+        "explanation": "'One more thing' signals your final point."
+      },
+      {
+        "id": "l190-p6",
+        "kind": "gap",
+        "prompt": "____ you respond, there's one detail I should add. (one word)",
+        "answer": "Before",
+        "accept": [],
+        "explanation": "'Before you respond' holds the floor to add a key fact."
+      },
+      {
+        "id": "l190-p7",
+        "kind": "gap",
+        "prompt": "To show you haven't finished, keep your pitch level and avoid a long ____ at the end of a sentence. (one word: a short silence)",
+        "answer": "pause",
+        "accept": [],
+        "explanation": "A falling pitch plus a pause tells listeners your turn is over."
+      },
+      {
+        "id": "l190-p8",
+        "kind": "correct",
+        "prompt": "Let me just finishing this thought, and then it's your turn.",
+        "answer": "Let me just finish this thought, and then it's your turn.",
+        "accept": [],
+        "explanation": "Let me + base verb: let me finish."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to practice a two-minute update about a real project. Imagine a colleague interrupts twice. Record yourself keeping the floor with two different phrases from today, rounding off your point, and then handing the floor back by name.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l190-e1",
+        "kind": "mc",
+        "prompt": "Sorry, Tom, I'm almost ____. Just one more point.",
+        "options": ["done", "finish", "ending", "complete"],
+        "answer": "done",
+        "explanation": "I'm almost done = I'll finish in a moment."
+      },
+      {
+        "id": "l190-e2",
+        "kind": "gap",
+        "prompt": "I know the idea is unusual, but ____ me out. (one word)",
+        "answer": "hear",
+        "accept": [],
+        "explanation": "Hear me out = listen to my whole idea before you judge it."
+      },
+      {
+        "id": "l190-e3",
+        "kind": "correct",
+        "prompt": "Just to round off that, our costs will drop by ten percent.",
+        "answer": "Just to round that off, our costs will drop by ten percent.",
+        "accept": [],
+        "explanation": "With a pronoun, it goes in the middle: round that off."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to handle interruptions in meetings",
+        "query": "how to handle being interrupted in meetings politely"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: hear me out",
+        "phrase": "hear me out"
+      },
+      {
+        "type": "source",
+        "label": "Listen: HBR IdeaCast",
+        "id": "src-07"
+      }
+    ],
+    "homework": "In your next meeting or call, use one phrase to keep the floor ('I'm almost done' or 'one more thing') and one phrase to hand it back ('What do you think, ...?'). Afterward, write down which phrases you used and how people reacted."
+  }
+]

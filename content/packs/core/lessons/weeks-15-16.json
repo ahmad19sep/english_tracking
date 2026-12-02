@@ -1,0 +1,767 @@
+[
+  {
+    "id": "lesson-071",
+    "number": 71,
+    "week": 15,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Wishes and regrets: wish and if only",
+    "objective": "By the end of this lesson you can express wishes and regrets about the present and past with wish and if only.",
+    "why": "Wishes and regrets let you show feelings about a situation without blaming anyone, which is exactly what you need when you have to say no or explain a problem to a client. In IELTS Speaking, 'I wish I had...' and 'If only...' are clear signs of a band 7+ grammar range.",
+    "warmup": "Think of one thing about your job you would like to be different right now, and one decision from last year you would make differently. How would you say each one in English?",
+    "teach": [
+      {
+        "heading": "Present wishes: wish + past simple",
+        "body": "To talk about a present situation you want to be different, use wish + past simple. The past form does not mean past time here. It means 'not real'.\n\n- I wish we had more time. (We don't have more time.)\n- I wish I could join the call. (I can't.)\n- I wish it were simpler. (It isn't simple.)\n\nWith be, careful writing uses were for every person: I wish it were, I wish he were. In everyday speech many Americans say was, and both are fine in conversation. In IELTS Writing, use were.\n\nThis is also a soft way to say no: 'I wish we could, but the budget is fixed.'"
+      },
+      {
+        "heading": "Past regrets: wish + past perfect",
+        "body": "To regret something that already happened, go one step further back in time: wish + had + past participle.\n\n- I wish I'd known about the price change. (I didn't know.)\n- I wish we hadn't agreed to that deadline. (We agreed, and now it's a problem.)\n\nThe typical B2 mistake is the past simple here: 'I wish I knew earlier' is wrong for a finished past event. Ask yourself: is the situation now, or is it finished? Now: past simple. Finished: past perfect.\n\nIn speech, had is almost always contracted: I wish I'd, I wish we'd."
+      },
+      {
+        "heading": "wish + would: when you want someone else to change",
+        "body": "Use wish + would when you want another person, or a thing, to change what they do. It often shows annoyance or works as an indirect request.\n\n- I wish you would reply to my emails.\n- I wish the client would make a decision.\n- I wish it would stop raining.\n\nTwo rules:\n- Do not use wish + would about yourself: 'I wish I would have more experience' is wrong. Say 'I wish I had more experience.'\n- Do not use it for states like have, know or own. Say 'I wish he knew', not 'I wish he would know'. (With be, would is fine only for behavior: 'I wish he would be more careful.')\n\nSaid directly to someone, 'I wish you would' can sound like criticism, so use it carefully."
+      },
+      {
+        "heading": "if only: the stronger version",
+        "body": "If only works exactly like wish, with the same tenses, but the feeling is stronger. It usually starts the sentence.\n\n- If only there were a faster way to get approvals. (present)\n- If only we had started a week earlier. (past regret)\n- If only they would answer the phone. (someone else's behavior)\n\nUse it for real frustration or regret, not for small things. In a client email, 'I wish we could' sounds calm and professional. 'If only' is more emotional, so it fits conversation and storytelling better."
+      }
+    ],
+    "examples": [
+      { "text": "I wish we could offer a discount, but our margins are already very thin.", "note": "Present wish used as a polite refusal." },
+      { "text": "I wish I'd known about the change before I sent the estimate.", "note": "Past regret: had + known." },
+      { "text": "I wish the client would tell us what they actually want.", "note": "Someone else's behavior: would." },
+      { "text": "If only we had tested it with a real customer first.", "note": "Stronger regret about the past." },
+      { "text": "I wish it were that simple.", "note": "A natural reply when a problem looks easy but isn't." }
+    ],
+    "language": [
+      { "phrase": "I wish we could", "meaning": "a polite way to say you would like to do something but you can't", "example": "I wish we could move faster, but we need legal approval first." },
+      { "phrase": "if only we had", "meaning": "a strong regret about something we didn't do in the past", "example": "If only we had signed the contract before prices went up." },
+      { "phrase": "I wish I'd known", "meaning": "I regret not having this information earlier", "example": "I wish I'd known about the holiday. I would have planned the delivery differently." },
+      { "phrase": "I wish you would", "meaning": "I want you to change what you do (can sound critical)", "example": "I wish you would let me know when you're running late." },
+      { "phrase": "if only there were", "meaning": "I really want something to exist that doesn't", "example": "If only there were a way to automate these weekly reports." },
+      { "phrase": "I wish it were", "meaning": "I would like the situation to be different (careful, formal 'were')", "example": "I wish it were possible to finish by Friday, but it isn't." }
+    ],
+    "mistakes": [
+      { "wrong": "I wish I knew about the problem yesterday.", "right": "I wish I had known about the problem yesterday.", "why": "A finished past event needs the past perfect after wish." },
+      { "wrong": "I wish I would have more time for English.", "right": "I wish I had more time for English.", "why": "Don't use wish + would about yourself or for states; use the past simple." },
+      { "wrong": "I wish we can help you with this.", "right": "I wish we could help you with this.", "why": "After wish, move one tense back: can becomes could." }
+    ],
+    "practice": [
+      { "id": "l071-p1", "kind": "mc", "prompt": "I wish I ____ more time to review the contract, but it's due today.", "options": ["have", "had", "will have", "would have"], "answer": "had", "explanation": "A present wish uses the past simple: I wish I had." },
+      { "id": "l071-p2", "kind": "mc", "prompt": "I wish I ____ about the price change before I sent the quote.", "options": ["knew", "had known", "would know", "know"], "answer": "had known", "explanation": "A regret about a finished past event uses wish + past perfect." },
+      { "id": "l071-p3", "kind": "mc", "prompt": "I wish our supplier ____ stop changing the delivery dates every week.", "options": ["would", "will", "had", "has"], "answer": "would", "explanation": "Use wish + would when you want someone else to change their behavior." },
+      { "id": "l071-p4", "kind": "mc", "prompt": "If only there ____ a faster way to get these approvals.", "options": ["is", "were", "will be", "had"], "answer": "were", "explanation": "If only + past simple for a present wish; 'were' is the careful form of be." },
+      { "id": "l071-p5", "kind": "gap", "prompt": "We missed the deadline. I wish ____ earlier. (we / start)", "answer": "we had started", "accept": ["we'd started"], "explanation": "A past regret needs had + past participle." },
+      { "id": "l071-p6", "kind": "gap", "prompt": "The client keeps calling after 9 p.m. I wish ____ during office hours. (she / call)", "answer": "she would call", "accept": ["she'd call", "she called"], "explanation": "Wish + would shows you want someone to change an annoying habit." },
+      { "id": "l071-p7", "kind": "correct", "prompt": "I wish I would have more experience with international contracts.", "answer": "I wish I had more experience with international contracts.", "accept": [], "explanation": "Don't use wish + would about yourself or with have as a state; use the past simple." },
+      { "id": "l071-p8", "kind": "correct", "prompt": "If only I didn't sign that agreement last year.", "answer": "If only I hadn't signed that agreement last year.", "accept": ["If only I had not signed that agreement last year."], "explanation": "'Last year' is finished, so the regret needs the past perfect." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write about your work: one thing you wish were different now, one decision you regret, and one thing you wish a client or colleague would do. Finish with 'I wish we could, but...' to say no politely to an imaginary client request.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l071-e1", "kind": "mc", "prompt": "I wish we ____ the budget earlier; now it's too late to change it.", "options": ["discussed", "had discussed", "would discuss", "have discussed"], "answer": "had discussed", "explanation": "The chance is gone, so it's a past regret: wish + past perfect." },
+      { "id": "l071-e2", "kind": "gap", "prompt": "This software is so slow. I wish it ____ faster. (be)", "answer": "were", "accept": ["was"], "explanation": "A present wish uses the past form; 'were' is the careful form, 'was' is common in speech." },
+      { "id": "l071-e3", "kind": "correct", "prompt": "I wish you will stop interrupting me in meetings.", "answer": "I wish you would stop interrupting me in meetings.", "accept": ["I wish you'd stop interrupting me in meetings."], "explanation": "To ask someone to change their behavior, use wish + would, never will." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: wish and if only", "query": "wish and if only english grammar lesson past perfect" },
+      { "type": "youglish", "label": "Hear it: I wish I'd known", "phrase": "I wish I'd known" },
+      { "type": "dictionary", "label": "Look up: regret", "word": "regret" }
+    ],
+    "homework": "Tonight, say three real wishes out loud about your day: one about now (I wish I had...), one regret (I wish I hadn't...), and one about someone else (I wish they would...)."
+  },
+  {
+    "id": "lesson-072",
+    "number": 72,
+    "week": 15,
+    "stage": 2,
+    "focus": "function",
+    "title": "Pushing back and saying no diplomatically",
+    "objective": "By the end of this lesson you can say no to a client request firmly but politely and offer an alternative.",
+    "why": "Clients respect a clear no much more than a vague maybe that later becomes a problem. At C1-C2 level the skill is saying no in a way that protects the relationship: acknowledge, refuse clearly, explain briefly and offer something else.",
+    "warmup": "Remember the last time a client or manager asked for something you couldn't do. What did you say, and how did they react?",
+    "teach": [
+      {
+        "heading": "The four-step no",
+        "body": "A professional refusal has four parts, in this order:\n\n- Acknowledge: show you understand the request. 'I see where you're coming from.'\n- Say no clearly: 'I'm afraid that won't be possible.'\n- Give one short reason: 'The team is fully booked until March.'\n- Offer an alternative: 'What we can offer instead is a smaller first phase in February.'\n\nThe acknowledgment makes the client feel heard. The alternative keeps the conversation moving, so the call ends with a next step, not a dead end."
+      },
+      {
+        "heading": "Clear, not rude",
+        "body": "Many B2 speakers sound either too blunt ('No, it's impossible.') or too vague ('Maybe, we'll see.'). In American business culture, a vague maybe is heard as a possible yes, so the client will keep expecting it.\n\nSoften the form, not the message:\n- I'm afraid that won't be possible. (formal and clear)\n- That's not something we can commit to. (firm, good for scope and deadlines)\n- I'd love to, but... (friendly, for small or informal requests)\n- I'd push back a little on that. (polite disagreement with an idea or plan)\n\nHere, push back on something means to resist or question it. It sounds confident, not aggressive."
+      },
+      {
+        "heading": "Explain briefly",
+        "body": "One reason is enough. A long list of excuses sounds defensive and invites the client to argue with every point.\n\n- Too much: 'Sorry, so sorry, our developer is sick, and we also have another client, and the server is old, and...'\n- Better: 'I'm afraid that won't be possible. The team is committed to another launch that week.'\n\nApologize once at most. 'I'm afraid' already carries the politeness, so you don't need 'sorry' three times. Short and calm sounds like a decision; long and nervous sounds like an opening to negotiate."
+      },
+      {
+        "heading": "Always offer something",
+        "body": "End with what you can do. This turns a flat no into a negotiation.\n\n- What we can offer instead is weekly updates by email.\n- We can't do it for free, but we could include it in phase two.\n- If the deadline can move to the 15th, we can include everything.\n\nIf you truly have nothing to offer right now, offer a next step: 'Let me check with the team and come back to you with options by Thursday.'"
+      }
+    ],
+    "examples": [
+      { "text": "I see where you're coming from, but changing the design now would delay the whole launch.", "note": "Acknowledge first, then the clear no." },
+      { "text": "I'm afraid that won't be possible this month. What we can offer instead is a first version on the 20th." },
+      { "text": "Unlimited revisions? That's not something we can commit to, but we can include two rounds in the price.", "note": "Firm on scope, with an alternative." },
+      { "text": "I'd push back a little on that. Cutting the testing phase would put the launch at risk." },
+      { "text": "I'd love to, but I'm in back-to-back meetings all afternoon. Could we do tomorrow at ten?", "note": "Friendly no for a small request." }
+    ],
+    "language": [
+      { "phrase": "I'm afraid that won't be possible", "meaning": "a clear but polite no", "example": "I'm afraid that won't be possible before the end of the quarter." },
+      { "phrase": "I see where you're coming from, but", "meaning": "I understand your reasons, but I don't agree or can't do it", "example": "I see where you're coming from, but moving the launch would affect three other teams." },
+      { "phrase": "that's not something we can commit to", "meaning": "we cannot promise that (firm, often about scope or deadlines)", "example": "A same-day response on weekends? That's not something we can commit to." },
+      { "phrase": "what we can offer instead is", "meaning": "introduces your alternative after a no", "example": "What we can offer instead is a 10 percent discount on the next order." },
+      { "phrase": "I'd push back a little on that", "meaning": "I politely disagree with that idea or plan", "example": "I'd push back a little on that. A cheaper supplier could cost us more in delays." },
+      { "phrase": "I'd love to, but", "meaning": "a warm way to refuse an invitation or small request", "example": "I'd love to, but I've already promised this week to another client." }
+    ],
+    "mistakes": [
+      { "wrong": "It's impossible. We can't do that.", "right": "I'm afraid that won't be possible, but we could do it next month.", "why": "A bare 'impossible' sounds like a closed door; soften the form and add an alternative." },
+      { "wrong": "Maybe we can try, we'll see. (when you mean no)", "right": "That's not something we can commit to.", "why": "In American business English, a vague maybe is heard as a possible yes." },
+      { "wrong": "I'd push back you on that.", "right": "I'd push back a little on that.", "why": "Push back needs 'on' before what you resist: push back on that, push back on the deadline. It never takes a direct object like 'push back you'." }
+    ],
+    "practice": [
+      { "id": "l072-p1", "kind": "mc", "prompt": "I'm afraid that ____ be possible within this budget.", "options": ["won't", "will", "doesn't", "isn't"], "answer": "won't", "explanation": "The fixed phrase is 'I'm afraid that won't be possible.'" },
+      { "id": "l072-p2", "kind": "mc", "prompt": "I see where you're ____ from, but the timeline is fixed.", "options": ["coming", "going", "getting", "standing"], "answer": "coming", "explanation": "'I see where you're coming from' means I understand your reasons." },
+      { "id": "l072-p3", "kind": "mc", "prompt": "That's not something we can commit ____ at this stage.", "options": ["to", "for", "on", "with"], "answer": "to", "explanation": "The verb is 'commit to something'." },
+      { "id": "l072-p4", "kind": "mc", "prompt": "I'd love to help, ____ we're fully booked until next month.", "options": ["but", "so", "and", "because"], "answer": "but", "explanation": "'I'd love to, but' introduces the reason you can't." },
+      { "id": "l072-p5", "kind": "gap", "prompt": "I'd push ____ a little on that. Moving the launch would affect three other teams.", "answer": "back", "accept": [], "explanation": "'Push back on' means to politely resist or question an idea." },
+      { "id": "l072-p6", "kind": "gap", "prompt": "I'd ____ to, but my schedule is full until Friday. (one word)", "answer": "love", "accept": ["like"], "explanation": "'I'd love to, but' is a warm way to refuse." },
+      { "id": "l072-p7", "kind": "correct", "prompt": "I'm afraid that won't be possibly this month.", "answer": "I'm afraid that won't be possible this month.", "accept": [], "explanation": "After 'be' you need the adjective 'possible', not the adverb." },
+      { "id": "l072-p8", "kind": "correct", "prompt": "I see where you're coming from, so we can't change the contract terms.", "answer": "I see where you're coming from, but we can't change the contract terms.", "accept": [], "explanation": "The acknowledgment is followed by a contrast, so you need 'but'." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to refuse three real requests from your work: a big discount, an earlier deadline and extra work for free. For each one, acknowledge the request, say no clearly, give one short reason and offer an alternative.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l072-e1", "kind": "mc", "prompt": "Client: 'Can you add this feature for free?' You: '____ What we can offer instead is a discounted rate.'", "options": ["No, that's impossible.", "I'm afraid that won't be possible.", "Maybe, we'll see.", "You must pay for it."], "answer": "I'm afraid that won't be possible.", "explanation": "It is clear and polite; the other options are blunt or vague." },
+      { "id": "l072-e2", "kind": "gap", "prompt": "We can't extend the free trial, but what we can offer ____ is a 20 percent discount on the first year.", "answer": "instead", "accept": [], "explanation": "'What we can offer instead is' introduces the alternative after a no." },
+      { "id": "l072-e3", "kind": "correct", "prompt": "That's not something we can commit at this stage.", "answer": "That's not something we can commit to at this stage.", "accept": [], "explanation": "'Commit' needs 'to' before the thing you promise." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: saying no politely at work", "query": "how to say no politely in business english" },
+      { "type": "youglish", "label": "Hear it: push back on", "phrase": "push back on" },
+      { "type": "dictionary", "label": "Look up: decline", "word": "decline" }
+    ],
+    "homework": "Write a short reply (3-4 sentences) to one real request you can't fully accept this week, using the four steps: acknowledge, no, one reason, alternative. Send it or save it as a template."
+  },
+  {
+    "id": "lesson-073",
+    "number": 73,
+    "week": 15,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Negative prefixes",
+    "objective": "By the end of this lesson you can form opposites accurately with un-, in-, im-, ir-, il-, dis-, mis- and non-.",
+    "why": "Prefixes let you build dozens of words from ones you already know, and a wrong prefix ('unpossible', 'unconsistent') immediately marks a non-native speaker. Precise negatives like 'non-negotiable' or 'misunderstanding' also help you say no clearly without sounding rude.",
+    "warmup": "What is the opposite of 'possible', 'regular' and 'legal'? Say them out loud. Do they all use the same prefix?",
+    "teach": [
+      {
+        "heading": "un- and in-: the two most common",
+        "body": "Both mean 'not'. un- is the most common and works with many everyday adjectives and -ed words:\n\n- unrealistic, unclear, unavailable, unexpected, unlimited, unreliable\n\nin- is used mostly with longer words from Latin, often ending in -ent, -ate, -ible or -ive:\n\n- inconsistent, inaccurate, inadequate, inefficient, incomplete, inexpensive\n\nThere is no perfect rule, so learn each word with its prefix. A good habit: when you learn 'consistent', learn 'inconsistent' at the same time."
+      },
+      {
+        "heading": "im-, ir- and il-: in- changes its spelling",
+        "body": "in- changes its first letter before certain sounds to make the word easier to say:\n\n- before m or p: im- (impossible, impractical, impatient, immature)\n- before r: ir- (irrelevant, irregular, irresponsible)\n- before l: il- (illegal, illogical, illegible)\n\nThis rule tells you which form of in- to use. It does not mean every word starting with p, r or l takes it: unpopular, unreliable and unlimited use un-.\n\nWatch the double letters: irrelevant, illegal, immature. Writing one r, l or m is a common spelling error."
+      },
+      {
+        "heading": "dis- and mis-: reverse vs wrongly",
+        "body": "dis- makes an opposite or reverses an action. It works with verbs, nouns and adjectives:\n\n- disagree, dislike, disapprove, disconnect, dishonest, dissatisfied, disorganized\n\nmis- means 'wrongly' or 'badly'. It is not a simple opposite:\n\n- misunderstand (understand wrongly), miscalculate, misread, mislead, misspell\n- a misunderstanding = a situation where someone understood wrongly\n\nCompare: 'I disagree' means I have a different opinion. 'I misunderstood' means I got the meaning wrong. With clients, 'there's been a misunderstanding' describes a problem without blaming anyone."
+      },
+      {
+        "heading": "non-: business and technical terms",
+        "body": "non- means 'not' and is very common in contracts, finance and official language:\n\n- non-refundable, non-negotiable, non-profit, non-disclosure agreement (NDA), non-essential\n\nAmerican English often writes these as one word (nonrefundable, nonprofit, nonessential), and the hyphen is also common. Both are correct; just be consistent within one document.\n\nnon- sounds neutral and technical. 'The deposit is non-refundable' is clearer and less emotional than 'We will not give you this money back.'"
+      }
+    ],
+    "examples": [
+      { "text": "Honestly, a two-week deadline is unrealistic for a project this size." },
+      { "text": "The numbers in the second report are inconsistent with the first one.", "note": "inconsistent with something" },
+      { "text": "I think there's been a misunderstanding about what's included in the price.", "note": "Neutral, no blame." },
+      { "text": "Please note that the deposit is non-refundable." },
+      { "text": "With respect, last year's results are irrelevant here, because the market has changed." },
+      { "text": "I'm afraid I disagree with that estimate. It leaves no time for testing." }
+    ],
+    "language": [
+      { "phrase": "unrealistic", "meaning": "not possible to achieve in practice", "example": "Finishing the migration in one weekend is unrealistic." },
+      { "phrase": "inconsistent", "meaning": "not the same or not matching; changing when it should stay the same", "example": "The delivery times have been inconsistent this month." },
+      { "phrase": "disagree", "meaning": "have a different opinion", "example": "I respectfully disagree with the idea that price is the only factor." },
+      { "phrase": "misunderstanding", "meaning": "a situation where someone understood something wrongly", "example": "There seems to be a misunderstanding about the payment terms." },
+      { "phrase": "non-refundable", "meaning": "money that will not be given back", "example": "The booking fee is non-refundable, so please confirm the dates first." },
+      { "phrase": "irrelevant", "meaning": "not connected to the subject, so not important here", "example": "Their old pricing is irrelevant now that the contract has changed." },
+      { "phrase": "impractical", "meaning": "good in theory but hard to do in real life", "example": "Weekly in-person meetings are impractical with clients in four countries." },
+      { "phrase": "dissatisfied", "meaning": "not happy with something, especially a service or result", "example": "The client was dissatisfied with the response time, not the quality." }
+    ],
+    "mistakes": [
+      { "wrong": "It's unpossible to finish by Friday.", "right": "It's impossible to finish by Friday.", "why": "Before p, the 'not' prefix is im-." },
+      { "wrong": "I misagree with your estimate.", "right": "I disagree with your estimate.", "why": "dis- makes the opposite; mis- means 'wrongly'." },
+      { "wrong": "The figures are unconsistent.", "right": "The figures are inconsistent.", "why": "Consistent takes in-, not un-." }
+    ],
+    "practice": [
+      { "id": "l073-p1", "kind": "mc", "prompt": "The client's deadline is completely ____: we would need twice the team.", "options": ["unrealistic", "inrealistic", "disrealistic", "misrealistic"], "answer": "unrealistic", "explanation": "Realistic takes un-." },
+      { "id": "l073-p2", "kind": "mc", "prompt": "Please don't bring up the old invoice; it's ____ to this discussion.", "options": ["irrelevant", "unrelevant", "inrelevant", "disrelevant"], "answer": "irrelevant", "explanation": "Before r, in- becomes ir-: irrelevant." },
+      { "id": "l073-p3", "kind": "mc", "prompt": "The figures in the two reports are ____, so one of them must be wrong.", "options": ["inconsistent", "unconsistent", "disconsistent", "misconsistent"], "answer": "inconsistent", "explanation": "Consistent takes in-." },
+      { "id": "l073-p4", "kind": "mc", "prompt": "There was a ____ about the date: they thought we meant May, not March.", "options": ["misunderstanding", "disunderstanding", "ununderstanding", "nonunderstanding"], "answer": "misunderstanding", "explanation": "mis- means 'wrongly': they understood wrongly." },
+      { "id": "l073-p5", "kind": "gap", "prompt": "I'm sorry, but I ____ with that estimate. I think it's too low. (agree, make it negative)", "answer": "disagree", "accept": [], "explanation": "The opposite of agree is disagree." },
+      { "id": "l073-p6", "kind": "gap", "prompt": "The deposit is ____, so the client can't get it back if they cancel. (refundable, make it negative)", "answer": "non-refundable", "accept": ["nonrefundable"], "explanation": "Business and contract terms often take non-." },
+      { "id": "l073-p7", "kind": "correct", "prompt": "It's unpossible to finish the whole project by Friday.", "answer": "It's impossible to finish the whole project by Friday.", "accept": ["It is impossible to finish the whole project by Friday."], "explanation": "Before p, use im-: impossible." },
+      { "id": "l073-p8", "kind": "correct", "prompt": "Sending a contract without checking it is very unresponsible.", "answer": "Sending a contract without checking it is very irresponsible.", "accept": [], "explanation": "Before r, use ir-: irresponsible." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe a real problem at work: something unrealistic, something inconsistent, a misunderstanding, and one thing that is non-refundable or non-negotiable.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l073-e1", "kind": "mc", "prompt": "Driving without a license is ____ in every state.", "options": ["illegal", "unlegal", "inlegal", "dislegal"], "answer": "illegal", "explanation": "Before l, in- becomes il-: illegal." },
+      { "id": "l073-e2", "kind": "gap", "prompt": "Sorry, I ____ your email: I thought you wanted the full report, not a summary. (understand, with the prefix meaning 'wrongly', past tense)", "answer": "misunderstood", "accept": [], "explanation": "mis- means 'wrongly': misunderstand, past misunderstood." },
+      { "id": "l073-e3", "kind": "correct", "prompt": "The two sets of numbers are unconsistent.", "answer": "The two sets of numbers are inconsistent.", "accept": [], "explanation": "Consistent takes in-: inconsistent." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: negative prefixes", "query": "negative prefixes un in im ir il dis mis english vocabulary lesson" },
+      { "type": "dictionary", "label": "Look up: inconsistent", "word": "inconsistent" },
+      { "type": "youglish", "label": "Hear it: a misunderstanding", "phrase": "been a misunderstanding" }
+    ],
+    "homework": "Pick five adjectives you used at work today (for example clear, possible, complete, relevant, logical) and write the correct negative of each. Check any you are unsure of in the dictionary."
+  },
+  {
+    "id": "lesson-074",
+    "number": 74,
+    "week": 15,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Speaking: the fluency and coherence criterion",
+    "objective": "By the end of this lesson you can understand exactly what examiners mean by fluency and coherence and how to show it.",
+    "why": "Fluency and coherence is a quarter of your Speaking score. Many strong speakers lose points here not because of their English but because they pause in the wrong places, give answers that are too short, or link ideas with only 'and' and 'but'.",
+    "warmup": "When you stop to think in the middle of an English answer, are you usually looking for an idea or looking for a word?",
+    "teach": [
+      {
+        "heading": "What bands 7, 8 and 9 say",
+        "body": "The public band descriptors describe fluency and coherence roughly like this:\n\n- Band 7: speaks at length without noticeable effort or loss of coherence. May show some language-related hesitation, repetition or self-correction. Uses a range of connectives and discourse markers with some flexibility.\n- Band 8: speaks fluently with only occasional repetition or self-correction. Hesitation is usually content-related. Develops topics coherently and appropriately.\n- Band 9: speaks fluently with only rare repetition or self-correction. Any hesitation is content-related. Develops topics fully.\n\nSo the jump from 7 to 9 is mostly about why you pause and how fully you develop ideas, not about speaking fast."
+      },
+      {
+        "heading": "Two kinds of hesitation",
+        "body": "Content-related hesitation is a pause to think about the idea. Native speakers do it all the time: 'Hmm, that's a tough one. I'd say...' Examiners accept this even at band 9.\n\nLanguage-related hesitation is a pause in the middle of a sentence because you are searching for a word or a grammar form: 'The company was very... very... how do you say...' This is what pulls your score down.\n\nTwo practical fixes:\n- Pause at the start, with a natural phrase: 'That's a tough one.' 'Let me think about that for a second.'\n- If a word doesn't come, go around it instead of stopping: 'the person who checks the accounts' if you forget 'auditor'."
+      },
+      {
+        "heading": "Developing a topic",
+        "body": "A short answer is not a fluent answer. The examiner needs enough speech to hear your range. A simple pattern for Part 3:\n\n- Answer: give your view directly.\n- Reason: the main reason is...\n- Example: for instance, at my company...\n- Extra point or contrast: on top of that... / that said...\n\nLink the parts with a range of connectives, not only 'and', 'but' and 'because': the main reason is, on top of that, that said, as a result, which means that. In Part 1, two or three sentences are enough. In Part 3, aim for four to six."
+      },
+      {
+        "heading": "Self-correction that doesn't hurt",
+        "body": "Correcting yourself is not a problem in itself. Even band 9 speakers do it, just rarely. What hurts is constant restarting, or stopping for a long time to fix a small error.\n\nGood self-correction is fast and smooth:\n- 'I've been there last year, sorry, I went there last year, and it was...'\n\nThen keep going. Don't apologize at length or comment on your mistake. If you notice a small slip after the sentence is finished, let it go. A small slip costs you less than breaking your flow."
+      }
+    ],
+    "examples": [
+      { "text": "Hmm, that's a tough one. I'd say the biggest change has been remote work.", "note": "Content-related pause at the start, then a clear answer." },
+      { "text": "The main reason is cost. For instance, my company cut its office space in half last year.", "note": "Reason plus a specific example." },
+      { "text": "On top of that, people save hours of commuting. That said, new employees often find it harder to learn.", "note": "Extra point, then a contrast." },
+      { "text": "We've launched in, sorry, we launched in three markets last year.", "note": "Quick self-correction, then keep going." },
+      { "text": "I can't think of the exact word, but it's the person who checks a company's accounts.", "note": "Going around a missing word instead of stopping." }
+    ],
+    "language": [
+      { "phrase": "speaking at length", "meaning": "talking for a long time with developed answers (band 7 wording)", "example": "Part 2 tests your ability to keep speaking at length for up to two minutes." },
+      { "phrase": "without noticeable effort", "meaning": "in a way that sounds easy and natural", "example": "Band 7 candidates speak at length without noticeable effort." },
+      { "phrase": "self-correction", "meaning": "fixing your own mistake while you speak", "example": "A quick self-correction is fine, but constant restarting hurts your score." },
+      { "phrase": "a range of connectives", "meaning": "many different linking words, not only and, but and because", "example": "Using a range of connectives makes your answers easier to follow." },
+      { "phrase": "develops topics coherently", "meaning": "builds an answer in a clear, logical order", "example": "A band 8 speaker develops topics coherently and appropriately." },
+      { "phrase": "hesitation is content-related", "meaning": "pauses happen because you are thinking about ideas, not searching for words", "example": "At band 9, any hesitation is content-related." },
+      { "phrase": "that's a tough one", "meaning": "a natural way to take a second to think about a hard question", "example": "That's a tough one. I'd probably say technology has helped more than it has hurt." }
+    ],
+    "mistakes": [
+      { "wrong": "Examiner: Do you like your job? You: Yes.", "right": "Yes, I do, mostly because I get to work with people from different countries.", "why": "One-word answers give the examiner no fluency to assess; add at least a reason." },
+      { "wrong": "Firstly... Secondly... Thirdly... Finally... (in a short spoken answer)", "right": "The main reason is... On top of that... That said...", "why": "Written-style linking sounds memorized and mechanical in speech; use natural spoken connectives." },
+      { "wrong": "The company is very... very... how do you say... big.", "right": "The company is huge, around ten thousand people.", "why": "Don't stop mid-sentence to search; use a word you know and keep going." }
+    ],
+    "practice": [
+      { "id": "l074-p1", "kind": "mc", "prompt": "At band 7, a candidate can speak ____ without noticeable effort or loss of coherence.", "options": ["at length", "at once", "in length", "by length"], "answer": "at length", "explanation": "'At length' means for a long time; it is the descriptor's wording." },
+      { "id": "l074-p2", "kind": "mc", "prompt": "At band 9, any hesitation is ____, not caused by searching for words or grammar.", "options": ["content-related", "language-related", "time-related", "accent-related"], "answer": "content-related", "explanation": "Band 9 allows pauses only for thinking about ideas." },
+      { "id": "l074-p3", "kind": "mc", "prompt": "A candidate who stops mid-sentence to search for the word 'reliable' shows ____ hesitation.", "options": ["language-related", "content-related", "coherent", "natural"], "answer": "language-related", "explanation": "Searching for a word is language-related hesitation, which lowers the score." },
+      { "id": "l074-p4", "kind": "mc", "prompt": "A strong pattern for a Part 3 answer is: your view, a reason, then ____.", "options": ["a specific example", "a long silence", "an apology", "the same answer again"], "answer": "a specific example", "explanation": "Answer, reason, example: this develops the topic." },
+      { "id": "l074-p5", "kind": "gap", "prompt": "Examiners reward a range of ____ such as 'on top of that' and 'that said', not just 'and' and 'but'. (one word: linking words)", "answer": "connectives", "accept": ["linkers", "connectors", "transitions"], "explanation": "The descriptors talk about 'a range of connectives and discourse markers'." },
+      { "id": "l074-p6", "kind": "gap", "prompt": "Occasional ____ is fine, but if you fix every sentence, it hurts your fluency. (correcting yourself, one hyphenated word)", "answer": "self-correction", "accept": ["self correction"], "explanation": "Self-correction is acceptable when it is quick and rare." },
+      { "id": "l074-p7", "kind": "correct", "prompt": "She spoke on length about her job without noticeable effort.", "answer": "She spoke at length about her job without noticeable effort.", "accept": [], "explanation": "The fixed phrase is 'at length'." },
+      { "id": "l074-p8", "kind": "correct", "prompt": "Her answers develop topics coherent and appropriately.", "answer": "Her answers develop topics coherently and appropriately.", "accept": [], "explanation": "'Develop' needs an adverb: coherently." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Answer this Part 3 question out loud for about one minute and record yourself: 'Do you think people work harder now than in the past?' Use the answer, reason, example, extra point pattern and at least three connectives from today. Then listen back: where did you pause, and was it for an idea or for a word?",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l074-e1", "kind": "mc", "prompt": "A short pause to decide what you think about a question is ____ hesitation, and examiners accept it.", "options": ["content-related", "language-related", "grammar-related"], "answer": "content-related", "explanation": "Thinking about the idea is content-related hesitation." },
+      { "id": "l074-e2", "kind": "gap", "prompt": "To reach band 7, you need to speak at ____ without noticeable effort. (one word)", "answer": "length", "accept": [], "explanation": "Band 7: 'speaks at length without noticeable effort'." },
+      { "id": "l074-e3", "kind": "correct", "prompt": "Stopping in the middle of a sentence to search for a word is content-related hesitation.", "answer": "Stopping in the middle of a sentence to search for a word is language-related hesitation.", "accept": [], "explanation": "Searching for a word or a grammar form is language-related hesitation, and it is what lowers your fluency score." }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: IELTS scoring in detail (Speaking band descriptors)", "id": "src-28" },
+      { "type": "youtube", "label": "Watch: fluency and coherence explained", "query": "IELTS speaking fluency and coherence band descriptors explained" },
+      { "type": "youglish", "label": "Hear it: that's a tough one", "phrase": "that's a tough one" }
+    ],
+    "homework": "Record yourself answering one Part 1 question ('What do you do?') for 30 seconds. Count your language-related pauses, then record it again and try to cut that number in half."
+  },
+  {
+    "id": "lesson-075",
+    "number": 75,
+    "week": 15,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Polite intonation",
+    "objective": "By the end of this lesson you can use a friendly tone and polite phrasing so requests and refusals do not sound rude.",
+    "why": "Americans judge politeness as much by tone as by words. A perfect sentence said in a flat, falling voice can sound cold or even annoyed, which is risky when you are refusing a client or asking a favor.",
+    "warmup": "Say 'Can you send me the file?' twice: once like an order and once like a friendly favor. What changed in your voice?",
+    "teach": [
+      {
+        "heading": "Why flat intonation sounds rude",
+        "body": "In English, pitch carries a lot of the politeness. When your voice stays flat or drops sharply at the end of a request, listeners hear impatience, boredom or an order, even if your words are polite.\n\n- Flat and falling: 'Send me the report.' sounds like a command.\n- Wider and lifting: 'Could you send me the report?' sounds like a request.\n\nMany languages use a flatter tone, so learners often sound more serious than they intend. Polite American English uses more movement in the voice, especially on the key word and at the end of a request."
+      },
+      {
+        "heading": "Polite request patterns",
+        "body": "Choose the pattern by how big the request is:\n\n- Small: Could you send me the link?\n- Bigger: Could you possibly move the call to Thursday?\n- Bigger still: Would you mind sending it again? (would you mind + -ing)\n- Asking permission: Would you mind if I joined late? (if + past)\n- Interrupting someone busy: Sorry to bother you, but do you have a minute?\n- Extra work for them: If it's not too much trouble, could you check the numbers?\n\nGrammar alert: 'would you mind' is followed by -ing, never 'to'. To agree to 'Would you mind...?', say 'Not at all' or 'Sure', because you are saying you don't mind."
+      },
+      {
+        "heading": "Softening with a rising tone",
+        "body": "For yes/no requests, let your voice rise at the end: 'Could you possibly join at ten?' with the pitch going up on 'ten'. A rise sounds open and gives the other person space to say no.\n\nFor polite refusals, use a fall-rise on the first part: 'I'd love to...' (the voice falls, then rises a little) '...but I'm booked all day.' The small rise says 'there's more coming, and I'm being kind.'\n\nOn the phone, smile slightly as you speak. People can hear it, and it naturally lifts your pitch."
+      },
+      {
+        "heading": "Friendly replies to thanks and apologies",
+        "body": "Short replies are where a cold tone is most noticeable, so give them warmth.\n\nWhen someone thanks you:\n- Sure thing. (casual, very American)\n- You're welcome. / Happy to help.\n\nWhen someone apologizes:\n- No worries at all.\n- Don't worry about it.\n\nSay these with a light, warm tone that goes up a little. A flat 'OK' after an apology sounds like you are still annoyed, even if you aren't."
+      }
+    ],
+    "examples": [
+      { "text": "Could you possibly send the updated quote by tomorrow morning?", "note": "Voice rises on 'morning'." },
+      { "text": "Would you mind sharing your screen so we can all see the numbers?", "note": "would you mind + -ing" },
+      { "text": "Sorry to bother you, but do you have a minute to look at this invoice?" },
+      { "text": "If it's not too much trouble, could you copy me on the email to the supplier?" },
+      { "text": "'Sorry I'm a few minutes late.' 'No worries at all, we just started.'" },
+      { "text": "'Thanks for sending that so fast.' 'Sure thing!'" }
+    ],
+    "language": [
+      { "phrase": "could you possibly", "meaning": "a very polite way to ask for something a little bigger", "example": "Could you possibly move our call to Thursday afternoon?" },
+      { "phrase": "would you mind", "meaning": "a polite request; followed by -ing or by if + past", "example": "Would you mind resending the file? The link has expired." },
+      { "phrase": "sorry to bother you", "meaning": "a polite way to start when you interrupt someone who is busy", "example": "Sorry to bother you, but do you know where the signed contract is?" },
+      { "phrase": "if it's not too much trouble", "meaning": "a soft way to ask someone to do extra work for you", "example": "If it's not too much trouble, could you add the totals at the bottom?" },
+      { "phrase": "no worries at all", "meaning": "a warm reply to an apology: it's really fine", "example": "'Sorry, I missed your call.' 'No worries at all.'" },
+      { "phrase": "sure thing", "meaning": "a casual American reply meaning 'you're welcome' or 'yes, of course'", "example": "'Can you send me the slides?' 'Sure thing, give me two minutes.'" }
+    ],
+    "mistakes": [
+      { "wrong": "Would you mind to send me the file?", "right": "Would you mind sending me the file?", "why": "'Would you mind' is followed by the -ing form." },
+      { "wrong": "'Would you mind if I joined late?' 'Yes, of course.'", "right": "'Not at all. Go ahead.'", "why": "'Yes' means you do mind; to agree, say 'Not at all'." },
+      { "wrong": "Send me the report. (flat, falling voice)", "right": "Could you send me the report? (voice rising at the end)", "why": "A bare command with flat intonation sounds like an order." }
+    ],
+    "practice": [
+      { "id": "l075-p1", "kind": "mc", "prompt": "Would you mind ____ the invoice again? I can't find it.", "options": ["sending", "to send", "send", "sent"], "answer": "sending", "explanation": "'Would you mind' + -ing." },
+      { "id": "l075-p2", "kind": "mc", "prompt": "Could you ____ move the call to 3 p.m.?", "options": ["possibly", "possible", "possibility", "possibly to"], "answer": "possibly", "explanation": "'Could you possibly' + base verb softens a request." },
+      { "id": "l075-p3", "kind": "mc", "prompt": "'Sorry I'm late!' '____, we just started.'", "options": ["No worries at all", "Sure thing", "You're welcome", "Thanks a lot"], "answer": "No worries at all", "explanation": "'No worries at all' is the friendly reply to an apology." },
+      { "id": "l075-p4", "kind": "mc", "prompt": "'Would you mind waiting a few minutes?' '____. Take your time.'", "options": ["Not at all", "Yes, I would", "Yes, I mind"], "answer": "Not at all", "explanation": "To agree to 'Would you mind...?', you say you don't mind." },
+      { "id": "l075-p5", "kind": "gap", "prompt": "Sorry to ____ you, but do you have a minute to look at this? (one word)", "answer": "bother", "accept": ["disturb", "interrupt"], "explanation": "'Sorry to bother you' is the standard polite opener." },
+      { "id": "l075-p6", "kind": "gap", "prompt": "If it's not too much ____, could you send the slides before the meeting? (one word)", "answer": "trouble", "accept": [], "explanation": "The fixed phrase is 'if it's not too much trouble'." },
+      { "id": "l075-p7", "kind": "correct", "prompt": "Would you mind to check these numbers for me?", "answer": "Would you mind checking these numbers for me?", "accept": [], "explanation": "'Would you mind' + -ing, never 'to'." },
+      { "id": "l075-p8", "kind": "correct", "prompt": "Could you possibly to send me the latest version?", "answer": "Could you possibly send me the latest version?", "accept": [], "explanation": "After 'could you possibly', use the base verb without 'to'." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Say six requests or replies you could really use this week: three requests to a client or colleague (with could you possibly, would you mind and if it's not too much trouble), one interruption with sorry to bother you, and two friendly replies. Record them and check that your voice rises at the end of each request.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l075-e1", "kind": "mc", "prompt": "'Thanks for staying late to help.' '____'", "options": ["Sure thing.", "No, thanks.", "Would you mind?", "Sorry to bother you."], "answer": "Sure thing.", "explanation": "'Sure thing' is a friendly American reply to thanks." },
+      { "id": "l075-e2", "kind": "gap", "prompt": "Would you ____ if I joined the call a few minutes late? (one word)", "answer": "mind", "accept": [], "explanation": "'Would you mind if I + past' asks for permission politely." },
+      { "id": "l075-e3", "kind": "correct", "prompt": "Would you mind send me the agenda before the call?", "answer": "Would you mind sending me the agenda before the call?", "accept": [], "explanation": "'Would you mind' is followed by the -ing form." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: polite intonation in requests", "query": "polite intonation english requests american accent" },
+      { "type": "youglish", "label": "Hear it: would you mind", "phrase": "would you mind" },
+      { "type": "youglish", "label": "Hear it: no worries", "phrase": "no worries at all" }
+    ],
+    "homework": "In your next call or meeting, use 'Could you possibly' or 'Would you mind' at least once, and reply to one thank-you with 'Sure thing' or 'Happy to help' in a warm, rising tone."
+  },
+  {
+    "id": "lesson-076",
+    "number": 76,
+    "week": 16,
+    "stage": 2,
+    "focus": "grammar",
+    "title": "Quantifiers and determiners",
+    "objective": "By the end of this lesson you can use quantifiers like few, a few, each, every, neither and plenty of accurately.",
+    "why": "Quantifiers are small words with big meaning: 'few people noticed' and 'a few people noticed' send opposite messages to a client. At C1-C2 level, examiners and clients expect you to use them precisely.",
+    "warmup": "Is there a difference between 'We have a few problems' and 'We have few problems'? Which one would worry a client more?",
+    "teach": [
+      {
+        "heading": "few vs a few, little vs a little",
+        "body": "Use few and a few with plural countable nouns (people, issues, days). Use little and a little with uncountable nouns (time, money, information).\n\nThe article changes the meaning:\n- a few / a little = some, a small but useful amount (positive)\n- few / little = not many, not much, less than you want (negative)\n\nCompare:\n- A few clients replied. (Good, some did.)\n- Few clients replied. (Bad, almost nobody did.)\n- We have a little time, so let's review it once more.\n- We have little time, so let's be quick.\n\nIn speech, 'very few' and 'not many' are more common than 'few' alone. 'Quite a few' means a fairly large number."
+      },
+      {
+        "heading": "each vs every",
+        "body": "Both take a singular noun and a singular verb: each team has, every client wants.\n\n- each looks at the members one by one. It works for two or more, and it can stand alone or take of: each of the teams, each of them, they each got one.\n- every looks at the whole group, usually three or more. It cannot take of directly: say 'every one of the teams', never 'every of'.\n\nExamples:\n- Each of the teams has its own budget.\n- Every client gets a monthly report.\n- I check my email every hour. (every for regular repetition)"
+      },
+      {
+        "heading": "either, neither and both: choices between two",
+        "body": "Use these when there are exactly two things.\n\n- both = the two together, plural verb: Both options are expensive.\n- either = one or the other, it doesn't matter which: Either date works for me.\n- neither = not one and not the other: Neither option works.\n\neither and neither take a singular noun: neither option, either day. With of, use a plural noun: neither of the options.\n\nneither is already negative, so do not add not: 'Neither option doesn't work' is wrong. In a negative sentence, use either: 'I don't like either option.'"
+      },
+      {
+        "heading": "plenty of, hardly any, a great deal of",
+        "body": "- plenty of = more than enough. It works with countable and uncountable nouns: plenty of time, plenty of options.\n- hardly any = almost none: hardly any feedback, hardly any seats. (Not 'hardly no'.)\n- a great deal of = a lot of, but only with uncountable nouns, and more formal: a great deal of effort, a great deal of money.\n\nFor countable nouns in formal writing, use a large number of: a large number of complaints, not 'a great deal of complaints'. This is a common accuracy point in IELTS Writing."
+      }
+    ],
+    "examples": [
+      { "text": "We've had a few of the issues you mentioned, but they're all fixed now.", "note": "a few = some (positive)" },
+      { "text": "Very few people noticed the error, so the impact was small.", "note": "few = almost nobody" },
+      { "text": "We looked at both proposals, and neither option works within our budget." },
+      { "text": "Each of the teams will present for ten minutes." },
+      { "text": "There's plenty of time before the launch, so there's no need to rush." },
+      { "text": "Hardly any clients complained about the new pricing." }
+    ],
+    "language": [
+      { "phrase": "a few of the issues", "meaning": "some of the problems (a small number, said neutrally)", "example": "We've already solved a few of the issues from last week's report." },
+      { "phrase": "few people noticed", "meaning": "almost nobody noticed", "example": "The site was down for ten minutes, but few people noticed." },
+      { "phrase": "neither option works", "meaning": "both choices are unsuitable", "example": "I'm afraid neither option works for our timeline." },
+      { "phrase": "each of the teams", "meaning": "every team, considered one by one (singular verb)", "example": "Each of the teams has to submit its estimate by Friday." },
+      { "phrase": "plenty of time", "meaning": "more than enough time", "example": "Don't worry, we have plenty of time to fix it before the demo." },
+      { "phrase": "hardly any", "meaning": "almost no", "example": "There was hardly any feedback on the first draft." },
+      { "phrase": "a great deal of effort", "meaning": "a lot of effort (formal, uncountable)", "example": "The team put a great deal of effort into this proposal." }
+    ],
+    "mistakes": [
+      { "wrong": "Every of the managers got a copy.", "right": "Each of the managers got a copy.", "why": "every cannot take 'of' directly; use each of or every one of." },
+      { "wrong": "Neither option doesn't work for us.", "right": "Neither option works for us.", "why": "neither is already negative; don't add not." },
+      { "wrong": "We received a great deal of complaints.", "right": "We received a large number of complaints.", "why": "a great deal of is only for uncountable nouns." }
+    ],
+    "practice": [
+      { "id": "l076-p1", "kind": "mc", "prompt": "The update was so small that ____ people noticed it at all.", "options": ["few", "a few", "a little", "little"], "answer": "few", "explanation": "few = almost nobody; 'people' is countable." },
+      { "id": "l076-p2", "kind": "mc", "prompt": "We still have ____ time before the deadline, so let's review it once more.", "options": ["a little", "a few", "few", "many"], "answer": "a little", "explanation": "'Time' is uncountable, and the meaning is positive: some time." },
+      { "id": "l076-p3", "kind": "mc", "prompt": "____ of the teams has its own budget.", "options": ["Each", "Every", "All", "Both"], "answer": "Each", "explanation": "'Each of' + plural noun + singular verb; 'every of' is wrong." },
+      { "id": "l076-p4", "kind": "mc", "prompt": "We looked at two suppliers, but ____ option works for us, so we'll keep searching.", "options": ["neither", "either", "both", "none"], "answer": "neither", "explanation": "Not one and not the other of two: neither + singular noun." },
+      { "id": "l076-p5", "kind": "gap", "prompt": "Don't rush. We have ____ of time to finish the report. (more than enough)", "answer": "plenty", "accept": [], "explanation": "'Plenty of' means more than enough." },
+      { "id": "l076-p6", "kind": "gap", "prompt": "There are ____ any seats left, so book today. (almost no)", "answer": "hardly", "accept": ["barely", "scarcely"], "explanation": "'Hardly any' means almost none." },
+      { "id": "l076-p7", "kind": "correct", "prompt": "There is a few issues we need to discuss.", "answer": "There are a few issues we need to discuss.", "accept": [], "explanation": "'A few issues' is plural, so the verb is 'are'." },
+      { "id": "l076-p8", "kind": "correct", "prompt": "We have few time left, so let's be quick.", "answer": "We have little time left, so let's be quick.", "accept": ["We have very little time left, so let's be quick."], "explanation": "'Time' is uncountable, so use little, not few." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe the current state of a project or your team: what you have plenty of, what you have hardly any of, a few issues you are working on, and a choice between two options where neither or both work.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l076-e1", "kind": "mc", "prompt": "I have ____ questions about the contract. Do you have five minutes?", "options": ["a few", "few", "a little", "little"], "answer": "a few", "explanation": "'Questions' is countable, and the meaning is positive: some questions." },
+      { "id": "l076-e2", "kind": "gap", "prompt": "We suggested two dates, but ____ works for the client. (not one and not the other)", "answer": "neither", "accept": ["neither one", "neither date"], "explanation": "For two things, 'neither' means not one and not the other." },
+      { "id": "l076-e3", "kind": "correct", "prompt": "Every of the clients got a reply within an hour.", "answer": "Each of the clients got a reply within an hour.", "accept": ["Every one of the clients got a reply within an hour.", "Every client got a reply within an hour.", "All of the clients got a reply within an hour."], "explanation": "'Every' cannot take 'of' directly; use 'each of' or 'every one of'." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: few, a few, little, a little", "query": "few vs a few little vs a little each every either neither english grammar" },
+      { "type": "youglish", "label": "Hear it: neither option", "phrase": "neither option" },
+      { "type": "dictionary", "label": "Look up: plenty", "word": "plenty" }
+    ],
+    "homework": "Before your next status update or email, check every quantifier you write. Use 'a few' when the news is positive and 'few' only when you mean 'almost none'."
+  },
+  {
+    "id": "lesson-077",
+    "number": 77,
+    "week": 16,
+    "stage": 2,
+    "focus": "function",
+    "title": "Running and joining meetings",
+    "objective": "By the end of this lesson you can lead a meeting, keep it on track and join discussions confidently.",
+    "why": "Clients judge your professionalism by how your meetings feel: a clear start, a focused discussion and clear actions. Leading a meeting in English, and joining one confidently, is one of the clearest signs of C1-level business communication.",
+    "warmup": "Think of your last meeting in English. Did you speak as much as you wanted to? If not, what stopped you?",
+    "teach": [
+      {
+        "heading": "Opening with the agenda",
+        "body": "A good opening takes under a minute and does three things: welcome, purpose, plan.\n\n- 'Thanks for joining, everyone.'\n- 'The goal today is to agree on the launch date.'\n- 'Let's get started with the agenda. We have three items and thirty minutes.'\n\nIf you are leading, say the time limit out loud. It makes it much easier to keep the meeting on track later. Then name the first item and the first speaker: 'First up, the budget. Dana, over to you.'"
+      },
+      {
+        "heading": "Joining a discussion",
+        "body": "In American meetings, waiting for a perfect silence can mean you never speak. Use a short signal phrase, then make your point:\n\n- Can I jump in here? (casual and very common)\n- Just to build on what Sam said, ...\n- I'd like to come in on that.\n\nKeep your point short and specific. To bring quieter people in, ask them by name: 'Priya, what's your take?' Before closing a topic, check with the room: 'Does anyone have anything to add?'"
+      },
+      {
+        "heading": "Keeping the meeting on track",
+        "body": "Meetings drift. A good chair brings them back politely:\n\n- To keep us on track, let's come back to the budget.\n- That's a great point, but let's take that offline. (discuss it later, outside this meeting, with only the people involved)\n- We're running short on time, so let's move to the last item.\n- Let's leave the details for now and focus on the decision.\n\nNotice the pattern: say something positive or neutral about the point, then redirect. You are not rejecting the idea, just moving it to the right place."
+      },
+      {
+        "heading": "Closing with actions",
+        "body": "Never end with only 'OK, thanks, bye.' Close with a recap of decisions and actions, each with a name and a date:\n\n- 'So, to recap: we're going with option B.'\n- 'Ana will send the revised estimate by Thursday.'\n- 'I'll set up a call with the client for next week.'\n- 'Does anyone have anything to add before we wrap up?'\n\nThen thank people for their time. Send the action list by email the same day so nobody remembers it differently."
+      }
+    ],
+    "examples": [
+      { "text": "Thanks for joining, everyone. Let's get started with the agenda: we have three items and thirty minutes." },
+      { "text": "Can I jump in here? I spoke to the client this morning, and the date has changed." },
+      { "text": "That's a bigger question, so let's take that offline and set up a separate call.", "note": "offline = later, outside this meeting" },
+      { "text": "We're running short on time, so let's go straight to item three." },
+      { "text": "To keep us on track, let's leave the design details until next week." },
+      { "text": "So, to recap: Ana sends the estimate by Thursday, and I'll update the client. Does anyone have anything to add?" }
+    ],
+    "language": [
+      { "phrase": "let's get started with the agenda", "meaning": "a clear way to open a meeting and go to the plan", "example": "OK, it's ten o'clock. Let's get started with the agenda." },
+      { "phrase": "can I jump in here", "meaning": "a casual, polite way to enter a discussion", "example": "Can I jump in here? We tried that last year, and it didn't work." },
+      { "phrase": "let's take that offline", "meaning": "let's discuss that later, outside this meeting", "example": "That's a technical question, so let's take that offline with the dev team." },
+      { "phrase": "we're running short on time", "meaning": "we don't have much time left", "example": "We're running short on time, so let's save questions for the end." },
+      { "phrase": "to keep us on track", "meaning": "so that the meeting stays focused on its plan", "example": "To keep us on track, I'll give each item ten minutes." },
+      { "phrase": "does anyone have anything to add", "meaning": "a check that others can speak before you move on or finish", "example": "Before we wrap up, does anyone have anything to add?" },
+      { "phrase": "what's your take", "meaning": "what is your opinion? (a friendly way to bring a quieter person into the discussion)", "example": "Priya, you worked with this client last year. What's your take?" }
+    ],
+    "mistakes": [
+      { "wrong": "Let's get started by the agenda.", "right": "Let's get started with the agenda.", "why": "You get started with something (a noun); 'start by' is followed by -ing." },
+      { "wrong": "Can I jump here?", "right": "Can I jump in here?", "why": "The phrasal verb is 'jump in'." },
+      { "wrong": "We're running out time.", "right": "We're running short on time.", "why": "Say 'running short on time' or 'running out of time'." }
+    ],
+    "practice": [
+      { "id": "l077-p1", "kind": "mc", "prompt": "Thanks for joining, everyone. Let's get started ____ the agenda.", "options": ["with", "by", "at", "from"], "answer": "with", "explanation": "The phrase is 'get started with' + noun." },
+      { "id": "l077-p2", "kind": "mc", "prompt": "Can I jump ____ here? I have some numbers on that.", "options": ["in", "on", "into", "up"], "answer": "in", "explanation": "'Jump in' means to join a conversation." },
+      { "id": "l077-p3", "kind": "mc", "prompt": "That's a bigger issue. Let's take it ____ and discuss it after the meeting.", "options": ["offline", "outside", "away", "aside"], "answer": "offline", "explanation": "'Take it offline' means discuss it later, outside the meeting." },
+      { "id": "l077-p4", "kind": "mc", "prompt": "We're running ____ on time, so let's move to the last item.", "options": ["short", "small", "little", "less"], "answer": "short", "explanation": "The phrase is 'running short on time'." },
+      { "id": "l077-p5", "kind": "gap", "prompt": "To keep us on ____, let's leave the budget question for next week. (one word)", "answer": "track", "accept": [], "explanation": "'Keep on track' means stay focused on the plan." },
+      { "id": "l077-p6", "kind": "gap", "prompt": "Before we wrap up, does anyone have anything to ____? (one word)", "answer": "add", "accept": [], "explanation": "'Does anyone have anything to add?' invites final comments." },
+      { "id": "l077-p7", "kind": "correct", "prompt": "We're running out on time, so let's move on.", "answer": "We're running short on time, so let's move on.", "accept": ["We're running out of time, so let's move on.", "We are running short on time, so let's move on.", "We are running out of time, so let's move on.", "We're running low on time, so let's move on.", "We are running low on time, so let's move on."], "explanation": "Say 'running short on time' or 'running out of time'." },
+      { "id": "l077-p8", "kind": "correct", "prompt": "Does anyone have anything for adding?", "answer": "Does anyone have anything to add?", "accept": [], "explanation": "The fixed question uses the infinitive: anything to add." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Imagine you are leading a 30-minute call with a client about a project. Say the opening (welcome, goal, agenda), one sentence to bring the meeting back on track, one sentence to take a topic offline, and a closing recap with two actions, each with a name and a date.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l077-e1", "kind": "mc", "prompt": "Ana, can I ____ in here? I think that date is wrong.", "options": ["jump", "take", "go", "make"], "answer": "jump", "explanation": "'Can I jump in here?' is the polite way to join a discussion." },
+      { "id": "l077-e2", "kind": "gap", "prompt": "This is getting too detailed for everyone. Let's take it ____ and discuss it with the tech team later. (one word)", "answer": "offline", "accept": [], "explanation": "'Take it offline' moves a topic out of the meeting." },
+      { "id": "l077-e3", "kind": "correct", "prompt": "OK, everyone, let's get started by the agenda.", "answer": "OK, everyone, let's get started with the agenda.", "accept": [], "explanation": "You 'get started with' a noun like the agenda." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: how to lead a meeting in English", "query": "how to lead a meeting in english useful phrases" },
+      { "type": "youglish", "label": "Hear it: take that offline", "phrase": "take that offline" },
+      { "type": "source", "label": "Listen: HBR IdeaCast (search for an episode on meetings)", "id": "src-07" }
+    ],
+    "homework": "In your next meeting, use at least one phrase to join ('Can I jump in here?'). If you lead it, open with the agenda and close with 'So, to recap' plus actions with names and dates."
+  },
+  {
+    "id": "lesson-078",
+    "number": 78,
+    "week": 16,
+    "stage": 2,
+    "focus": "vocabulary",
+    "title": "Meeting vocabulary",
+    "objective": "By the end of this lesson you can use the vocabulary of modern meetings in American workplaces.",
+    "why": "American workplaces have their own meeting language, and some of it is a trap: 'table the discussion' means the opposite in British English. Knowing these terms helps you follow fast meetings and sound like an insider with American clients.",
+    "warmup": "How many different words for meetings do you use at work? Think of a short one, a regular one and one that comes after another meeting.",
+    "teach": [
+      {
+        "heading": "Types of meetings",
+        "body": "- a quick sync: a short, informal meeting to share updates and make sure everyone is aligned ('Can we do a quick sync before the client call?')\n- a standing meeting: a meeting at the same time every week or month ('our standing meeting on Mondays')\n- a stand-up: a very short daily team meeting, common in tech\n- a one-on-one: a private meeting between two people, often a manager and an employee\n- a kickoff: the first meeting of a new project\n- a follow-up call: a call to continue a conversation or check progress after an earlier meeting\n- an all-hands: a meeting for the whole company"
+      },
+      {
+        "heading": "Postponing and returning to topics",
+        "body": "Meetings often move a topic to later. Learn these:\n\n- circle back (to something): return to a topic later. 'Let's circle back to pricing on Friday.' Very common in American offices, and sometimes overused.\n- push (a meeting): move it later. 'Can we push our sync to 3 p.m.?'\n- put a pin in it: stop discussing it for now and return later. 'Let's put a pin in that.'\n- follow up (on something): check or continue later. 'I'll follow up on the invoice tomorrow.'\n\nNote the grammar: circle back to something, follow up on something."
+      },
+      {
+        "heading": "table: American vs British",
+        "body": "This is a famous trap. In American English, to table a discussion or a proposal means to postpone it: to stop discussing it for now.\n\n- 'We don't have the numbers yet, so let's table the discussion until next month.'\n\nIn British English, to table something means the opposite: to present it for discussion now.\n\nYour clients are American, so use the American meaning. If you also work with British colleagues, choose a clearer phrase like 'let's postpone this' or 'let's put a pin in it' to avoid confusion."
+      },
+      {
+        "heading": "Agreement and consensus",
+        "body": "- reach a consensus: get general agreement from the whole group. 'We need to reach a consensus by Friday.' (Not 'make a consensus'.)\n- be on the same page: share the same understanding. 'Just to make sure we're on the same page...'\n- align on: agree on something together. 'Let's align on the timeline first.'\n- sign off on: give final approval. 'The client signed off on the design.'\n\nConsensus already means general agreement, so you don't need 'general consensus of opinion'. Just say 'a consensus'."
+      }
+    ],
+    "examples": [
+      { "text": "Can we do a quick sync before the client call? Ten minutes should be enough." },
+      { "text": "Let's circle back to the budget once finance sends the numbers." },
+      { "text": "We still disagree on the price, so let's table the discussion until next week.", "note": "American meaning: postpone." },
+      { "text": "It took two meetings, but we finally reached a consensus on the launch date." },
+      { "text": "This will be a standing meeting every Tuesday at 10 a.m." },
+      { "text": "I'll set up a follow-up call for Thursday to review the changes." }
+    ],
+    "language": [
+      { "phrase": "circle back", "meaning": "return to a topic later", "example": "I don't have the answer right now, but I'll circle back to you by Friday." },
+      { "phrase": "table the discussion", "meaning": "(American) postpone the discussion; stop discussing it for now", "example": "Since the CFO isn't here, let's table the discussion until Monday." },
+      { "phrase": "a quick sync", "meaning": "a short, informal meeting to share updates", "example": "Let's have a quick sync after lunch to check where we are." },
+      { "phrase": "reach a consensus", "meaning": "get general agreement from the whole group", "example": "We couldn't reach a consensus, so the director made the final call." },
+      { "phrase": "a standing meeting", "meaning": "a meeting held regularly at the same time", "example": "We have a standing meeting with the client every other Wednesday." },
+      { "phrase": "a follow-up call", "meaning": "a call to continue or check on an earlier conversation", "example": "Let's schedule a follow-up call once you've reviewed the proposal." },
+      { "phrase": "put a pin in it", "meaning": "stop discussing something for now and return to it later", "example": "Good idea, but let's put a pin in it until the budget is approved." },
+      { "phrase": "sign off on", "meaning": "give final approval to something", "example": "We can't start until the client signs off on the design." }
+    ],
+    "mistakes": [
+      { "wrong": "We made a consensus on the budget.", "right": "We reached a consensus on the budget.", "why": "The collocation is 'reach a consensus'." },
+      { "wrong": "Let's table this now: please walk us through the proposal. (meaning: present it now)", "right": "Let's discuss this now: please walk us through the proposal.", "why": "In American English, 'table' means postpone, not present." },
+      { "wrong": "Let's circle back this next week.", "right": "Let's circle back to this next week.", "why": "You circle back to a topic." }
+    ],
+    "practice": [
+      { "id": "l078-p1", "kind": "mc", "prompt": "We don't have the data yet, so let's ____ back to this next week.", "options": ["circle", "spin", "round", "roll"], "answer": "circle", "explanation": "'Circle back' means return to a topic later." },
+      { "id": "l078-p2", "kind": "mc", "prompt": "In American English, if your manager says 'Let's table this,' she wants to ____ the discussion.", "options": ["postpone", "start", "speed up", "record"], "answer": "postpone", "explanation": "American 'table' means postpone." },
+      { "id": "l078-p3", "kind": "mc", "prompt": "We have a ____ meeting every Monday at 9 a.m.", "options": ["standing", "stopping", "stood", "steady"], "answer": "standing", "explanation": "A standing meeting happens regularly at the same time." },
+      { "id": "l078-p4", "kind": "mc", "prompt": "After two hours of discussion, the board finally ____ a consensus.", "options": ["reached", "made", "did", "took"], "answer": "reached", "explanation": "The collocation is 'reach a consensus'." },
+      { "id": "l078-p5", "kind": "gap", "prompt": "Can we do a quick ____ tomorrow to check where everyone is? (one word, short for 'synchronize')", "answer": "sync", "accept": ["sync-up"], "explanation": "'A quick sync' is a short, informal update meeting." },
+      { "id": "l078-p6", "kind": "gap", "prompt": "Let's schedule a ____ call next week to review the changes. (a call that comes after this one)", "answer": "follow-up", "accept": ["follow up", "followup"], "explanation": "A follow-up call continues an earlier conversation." },
+      { "id": "l078-p7", "kind": "correct", "prompt": "We finally arrived a consensus on the budget.", "answer": "We finally reached a consensus on the budget.", "accept": ["We finally arrived at a consensus on the budget.", "We finally came to a consensus on the budget."], "explanation": "Say 'reach a consensus' (or 'arrive at a consensus')." },
+      { "id": "l078-p8", "kind": "correct", "prompt": "Let's table back to the pricing question later.", "answer": "Let's circle back to the pricing question later.", "accept": ["Let's come back to the pricing question later.", "Let's get back to the pricing question later.", "Let's go back to the pricing question later."], "explanation": "'Circle back to' means return to a topic; 'table' has no 'back'." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short message to your team or a client: suggest a quick sync, table one topic, say you will circle back to another, and propose a follow-up call.",
+      "sentences": 4
+    },
+    "exit": [
+      { "id": "l078-e1", "kind": "mc", "prompt": "In American English, 'Let's table the discussion' means ____.", "options": ["let's stop discussing it for now", "let's start discussing it now", "let's put it in a spreadsheet"], "answer": "let's stop discussing it for now", "explanation": "American 'table' means postpone." },
+      { "id": "l078-e2", "kind": "gap", "prompt": "It took three meetings, but we finally reached a ____ on the new pricing. (general agreement of the whole group)", "answer": "consensus", "accept": [], "explanation": "'Reach a consensus' means get general agreement." },
+      { "id": "l078-e3", "kind": "correct", "prompt": "We have a stand meeting with the client every Monday.", "answer": "We have a standing meeting with the client every Monday.", "accept": ["We have a stand-up meeting with the client every Monday."], "explanation": "A regular meeting at a fixed time is a standing meeting." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: American meeting vocabulary", "query": "american business english meeting vocabulary circle back table sync" },
+      { "type": "dictionary", "label": "Look up: consensus", "word": "consensus" },
+      { "type": "youglish", "label": "Hear it: circle back", "phrase": "circle back" }
+    ],
+    "homework": "Look at your calendar for this week. Name each meeting with today's vocabulary (a quick sync, a standing meeting, a follow-up call) and say the list out loud."
+  },
+  {
+    "id": "lesson-079",
+    "number": 79,
+    "week": 16,
+    "stage": 2,
+    "focus": "ielts",
+    "title": "Coherence and cohesion: linking devices",
+    "objective": "By the end of this lesson you can use a wider range of linking devices accurately and avoid overusing the basic ones.",
+    "why": "Coherence and cohesion is a quarter of your Writing score. Band 7 needs a range of cohesive devices used appropriately, while lower bands are described as faulty or mechanical, so the goal is not more linkers but the right ones, used well.",
+    "warmup": "Look at the last paragraph you wrote in English. How many sentences start with 'Also', 'And' or 'But'?",
+    "teach": [
+      {
+        "heading": "Choose the linker by its job",
+        "body": "Every linker has a job. Choose it by meaning first:\n\n- Adding: furthermore, moreover, in addition, in addition to this\n- Contrast with a surprise: nevertheless, however, having said that\n- Comparing two different things: by contrast, on the other hand\n- Result: consequently, as a result, therefore\n- Concluding: overall, in conclusion, to sum up\n\nnevertheless means 'despite what I just said': 'The plan is expensive. Nevertheless, it is the best option.' by contrast puts two different situations side by side: 'Cities are growing. By contrast, many rural areas are shrinking.' having said that is softer and suits speech and less formal writing."
+      },
+      {
+        "heading": "Punctuation: the comma splice trap",
+        "body": "However, nevertheless, furthermore and consequently are adverbs, not conjunctions. They cannot join two sentences with only a comma.\n\n- Wrong: Prices rose, however demand stayed strong.\n- Right: Prices rose. However, demand stayed strong.\n- Right: Prices rose; however, demand stayed strong.\n\nPut a comma after a linker that starts a sentence. Conjunctions like but, although and whereas can join two clauses in one sentence: 'Prices rose, but demand stayed strong.'\n\nAlso watch in addition to: it is followed by a noun or an -ing form. 'In addition to reducing costs, ...' not 'In addition to reduce costs'."
+      },
+      {
+        "heading": "Overuse and mechanical linking",
+        "body": "Starting every sentence with a linker makes writing sound robotic: 'Firstly... Moreover... Furthermore... In addition... Moreover...' Examiners call this mechanical, and it can hold your score down.\n\nInstead, mix three tools:\n- Linkers, only where the relationship is not already obvious.\n- Reference words: this, these, such, this trend, this approach. 'This approach saves money.'\n- Pronouns and synonyms, to avoid repeating the same noun.\n\nA strong paragraph might contain only two or three linkers. The rest of the cohesion comes from referencing."
+      },
+      {
+        "heading": "Linking within and between paragraphs",
+        "body": "Inside a paragraph, linkers and reference words connect sentences. Between paragraphs, the topic sentence does the job: it tells the reader how the new paragraph relates to the last one.\n\n- 'Another key benefit of remote work is...'\n- 'On the other hand, there are clear drawbacks for young employees.'\n- 'Having said that, the costs cannot be ignored.'\n\nTest your plan: if each paragraph has one clear main idea and the topic sentences show how they connect, the structure is strong. Linkers should make a clear structure clearer, not hide a weak one."
+      }
+    ],
+    "examples": [
+      { "text": "Remote work reduces office costs. Furthermore, it allows companies to hire from a wider talent pool.", "note": "Adding" },
+      { "text": "The policy was unpopular at first. Nevertheless, it cut traffic by 20 percent within a year.", "note": "Contrast with a surprise" },
+      { "text": "In addition to this, many cities now offer free public transportation for students." },
+      { "text": "Fuel prices doubled; consequently, airlines raised their fares.", "note": "Semicolon before, comma after" },
+      { "text": "Online shopping is convenient. Having said that, it has hurt many small local stores." },
+      { "text": "In rural areas, most people own a car. By contrast, fewer than half do in the capital.", "note": "Comparing two situations" }
+    ],
+    "language": [
+      { "phrase": "furthermore", "meaning": "in addition (formal, adds a stronger or new point)", "example": "The plan is affordable. Furthermore, it can be introduced quickly." },
+      { "phrase": "nevertheless", "meaning": "despite what was just said", "example": "The course is demanding. Nevertheless, most students complete it." },
+      { "phrase": "in addition to this", "meaning": "as well as the point just made", "example": "Exercise improves health. In addition to this, it reduces stress." },
+      { "phrase": "consequently", "meaning": "as a result (formal)", "example": "The factory closed; consequently, hundreds of people lost their jobs." },
+      { "phrase": "having said that", "meaning": "even so; a softer way to add a contrasting point", "example": "The hotel was expensive. Having said that, the service was excellent." },
+      { "phrase": "by contrast", "meaning": "used to compare two very different situations", "example": "Young people mostly read news online. By contrast, older people still prefer newspapers." }
+    ],
+    "mistakes": [
+      { "wrong": "The plan is costly, however it is necessary.", "right": "The plan is costly. However, it is necessary.", "why": "However cannot join two sentences with a comma; use a period or a semicolon." },
+      { "wrong": "Many people work from home. Nevertheless, they save time on commuting.", "right": "Many people work from home. As a result, they save time on commuting.", "why": "Nevertheless shows contrast, but this sentence is a result." },
+      { "wrong": "In addition to improve health, exercise reduces stress.", "right": "In addition to improving health, exercise reduces stress.", "why": "In addition to is followed by a noun or -ing form." }
+    ],
+    "practice": [
+      { "id": "l079-p1", "kind": "mc", "prompt": "The new system is faster. ____, it costs less to maintain.", "options": ["Furthermore", "Nevertheless", "By contrast", "Consequently"], "answer": "Furthermore", "explanation": "The second sentence adds another advantage." },
+      { "id": "l079-p2", "kind": "mc", "prompt": "The project ran over budget. ____, the client was happy with the result.", "options": ["Nevertheless", "Furthermore", "Consequently", "In addition"], "answer": "Nevertheless", "explanation": "Surprising contrast: despite going over budget." },
+      { "id": "l079-p3", "kind": "mc", "prompt": "Our Boston office grew by 20 percent. ____, the Chicago office lost staff.", "options": ["By contrast", "Consequently", "Furthermore", "For example"], "answer": "By contrast", "explanation": "Two different situations are compared side by side." },
+      { "id": "l079-p4", "kind": "mc", "prompt": "The supplier missed three deadlines. ____, we decided to end the contract.", "options": ["Consequently", "Nevertheless", "By contrast", "Having said that"], "answer": "Consequently", "explanation": "Ending the contract is the result of the missed deadlines." },
+      { "id": "l079-p5", "kind": "gap", "prompt": "Public transportation reduces pollution. ____ to this, it saves commuters money. (two words meaning 'as well as')", "answer": "In addition", "accept": [], "explanation": "'In addition to this' adds another point." },
+      { "id": "l079-p6", "kind": "gap", "prompt": "The hotel was expensive. Having ____ that, the service was excellent. (one word)", "answer": "said", "accept": [], "explanation": "The fixed phrase is 'having said that'." },
+      { "id": "l079-p7", "kind": "correct", "prompt": "Prices rose sharply, however, demand stayed strong.", "answer": "Prices rose sharply; however, demand stayed strong.", "accept": ["Prices rose sharply. However, demand stayed strong.", "Prices rose sharply, but demand stayed strong."], "explanation": "However cannot join two sentences with a comma; use a semicolon or a period." },
+      { "id": "l079-p8", "kind": "correct", "prompt": "In addition to reduce costs, remote work can improve staff retention.", "answer": "In addition to reducing costs, remote work can improve staff retention.", "accept": [], "explanation": "In addition to is followed by an -ing form or a noun." }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Write one IELTS-style body paragraph on this question: 'Should companies allow employees to work from home?' Use at least three of today's linkers with correct punctuation, plus one reference phrase like 'this approach' or 'this trend'.",
+      "sentences": 6
+    },
+    "exit": [
+      { "id": "l079-e1", "kind": "mc", "prompt": "Online courses are cheap and flexible. ____, many students find it hard to stay motivated.", "options": ["Nevertheless", "Furthermore", "Consequently", "In addition"], "answer": "Nevertheless", "explanation": "The second sentence is a contrast with the first." },
+      { "id": "l079-e2", "kind": "gap", "prompt": "Demand fell in Europe. By ____, sales in Asia doubled. (one word)", "answer": "contrast", "accept": [], "explanation": "'By contrast' compares two different situations." },
+      { "id": "l079-e3", "kind": "correct", "prompt": "The trains were delayed, consequently, many workers arrived late.", "answer": "The trains were delayed; consequently, many workers arrived late.", "accept": ["The trains were delayed. Consequently, many workers arrived late.", "The trains were delayed, so many workers arrived late."], "explanation": "Consequently cannot join two sentences with a comma; use a semicolon or a period." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: cohesive devices for IELTS Writing", "query": "IELTS writing coherence and cohesion linking words band 7" },
+      { "type": "source", "label": "Read: IELTS scoring in detail (Writing band descriptors)", "id": "src-28" },
+      { "type": "dictionary", "label": "Look up: nevertheless", "word": "nevertheless" }
+    ],
+    "homework": "Take a paragraph you wrote this week (an email or an essay). Remove one unnecessary linker, fix any comma splice with however, and replace one repeated noun with 'this' or 'these'."
+  },
+  {
+    "id": "lesson-080",
+    "number": 80,
+    "week": 16,
+    "stage": 2,
+    "focus": "speech",
+    "title": "Interrupting and taking turns",
+    "objective": "By the end of this lesson you can interrupt politely, hold your turn and give the floor back.",
+    "why": "In fast meetings with American clients, people overlap and interrupt all the time. If you can interrupt politely, hold your turn when you need it and give the floor back gracefully, you are part of the conversation instead of waiting for a pause that never comes.",
+    "warmup": "On your last video call, did two people start talking at the same time? What happened next?",
+    "teach": [
+      {
+        "heading": "Polite ways to interrupt",
+        "body": "A polite interruption has three parts: a quick signal, a short point, and a way back to the speaker.\n\n- Sorry to cut in, but the client just changed the date.\n- If I could just add one thing: the price includes setup.\n- Sorry, can I ask a quick question about that?\n\nKeep it short. Say 'sorry' in a soft, quick tone, not a loud one. On video calls, unmute, say the person's name or use the raise-hand button, then speak. Interrupt for something important or time-sensitive, not for an opinion that can wait two minutes."
+      },
+      {
+        "heading": "Holding your turn and letting others continue",
+        "body": "Sometimes someone interrupts you before you finish. You can politely keep the floor:\n\n- Hold that thought, Dev. Let me just finish this point. (you ask them to keep their idea for a moment)\n- Just one second, I'm almost done.\n\nOr you can let them speak:\n- Go ahead.\n- Please, go on.\n\n'Hold that thought' sounds warm, not rude, because it promises you will come back to them. So you must come back: 'OK, Dev, you had a thought?'"
+      },
+      {
+        "heading": "Returning the floor",
+        "body": "After you interrupt, give the turn back to the person you interrupted. This is what makes an interruption feel polite.\n\n- Sorry, you were saying?\n- Sorry, go on. What were you going to say?\n- Back to you, Maria.\n\n'You were saying?' is a statement used as a question, with the voice rising at the end. It is very natural in American English and much softer than 'Continue.'"
+      },
+      {
+        "heading": "When two people speak at once",
+        "body": "On calls with a delay, two people often start talking together. The polite move is to stop and offer the turn:\n\n- Sorry, go ahead.\n- No, after you.\n- You first.\n\nIf you are offered the turn, accept it simply: 'Thanks. I was just going to say that...' Don't let the polite back-and-forth go on too long. One offer, one acceptance, then talk. If your point is urgent, you can say: 'Thanks, it's quick: ...'"
+      }
+    ],
+    "examples": [
+      { "text": "Sorry to cut in, but I think that figure is from last quarter." },
+      { "text": "If I could just add one thing, the client also needs a Spanish version." },
+      { "text": "Hold that thought, Lena. Let me finish this slide, and then I'll come back to you.", "note": "Keeping your turn politely." },
+      { "text": "Sorry, Marcus, you were saying?", "note": "Rising tone at the end." },
+      { "text": "'Oh, sorry.' 'No, no, after you.' 'Thanks. I was just going to ask about the deadline.'", "note": "Two people speaking at once." },
+      { "text": "Go ahead, I can finish my point after you." }
+    ],
+    "language": [
+      { "phrase": "sorry to cut in", "meaning": "a polite way to interrupt", "example": "Sorry to cut in, but we only have five minutes left." },
+      { "phrase": "if I could just add", "meaning": "a soft way to add a point while someone is speaking", "example": "If I could just add one thing, the contract also covers support." },
+      { "phrase": "go ahead", "meaning": "please speak or continue", "example": "Go ahead, Sarah. I'll wait until you're done." },
+      { "phrase": "you were saying", "meaning": "a question that gives the turn back after an interruption", "example": "Sorry about that. You were saying?" },
+      { "phrase": "hold that thought", "meaning": "please keep your idea for a moment; we'll come back to it", "example": "Hold that thought, Tom. Let me finish the numbers first." },
+      { "phrase": "after you", "meaning": "you speak first (used when two people start at once)", "example": "Oh, sorry, after you." },
+      { "phrase": "back to you", "meaning": "it's your turn to speak again", "example": "That's all from me. Back to you, Maria." }
+    ],
+    "mistakes": [
+      { "wrong": "Sorry for cutting.", "right": "Sorry to cut in.", "why": "The phrasal verb is 'cut in' (interrupt); 'cutting' alone sounds like using a knife." },
+      { "wrong": "Keep that thought, I'll come back to you.", "right": "Hold that thought, I'll come back to you.", "why": "The fixed phrase is 'hold that thought'." },
+      { "wrong": "Sorry, what you were saying?", "right": "Sorry, what were you saying?", "why": "A wh- question needs inversion; or just say 'Sorry, you were saying?'" }
+    ],
+    "practice": [
+      { "id": "l080-p1", "kind": "mc", "prompt": "Sorry to ____ in, but I think that number is from last year.", "options": ["cut", "take", "put", "fall"], "answer": "cut", "explanation": "'Cut in' means to interrupt." },
+      { "id": "l080-p2", "kind": "mc", "prompt": "If I could just ____ one thing: the client also asked for a Spanish version.", "options": ["add", "tell", "speak", "talk"], "answer": "add", "explanation": "'If I could just add' introduces a short extra point." },
+      { "id": "l080-p3", "kind": "mc", "prompt": "You and a colleague start speaking at the same time. You say: 'Oh, sorry, ____.'", "options": ["after you", "before you", "behind you", "you after"], "answer": "after you", "explanation": "'After you' gives the other person the turn." },
+      { "id": "l080-p4", "kind": "mc", "prompt": "You interrupted a colleague and finished your point. You say: 'Sorry, Maria, you ____ saying?'", "options": ["were", "are", "was", "have"], "answer": "were", "explanation": "'You were saying?' gives the turn back." },
+      { "id": "l080-p5", "kind": "gap", "prompt": "____ that thought, Dev. Let me finish this slide, and then I'll come back to you. (one word)", "answer": "Hold", "accept": [], "explanation": "'Hold that thought' asks someone to keep their idea for a moment." },
+      { "id": "l080-p6", "kind": "gap", "prompt": "'Can I ask a quick question?' 'Sure, go ____.' (one word)", "answer": "ahead", "accept": [], "explanation": "'Go ahead' invites someone to speak." },
+      { "id": "l080-p7", "kind": "correct", "prompt": "Sorry to cut you, but we need to move on.", "answer": "Sorry to cut in, but we need to move on.", "accept": ["Sorry to cut you off, but we need to move on."], "explanation": "Say 'cut in' or 'cut you off'; 'cut you' alone means to injure." },
+      { "id": "l080-p8", "kind": "correct", "prompt": "Sorry, what you were saying?", "answer": "Sorry, what were you saying?", "accept": ["Sorry, you were saying?"], "explanation": "A wh- question needs inversion: what were you saying." }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Imagine a call where a colleague is explaining a plan and you need to correct the price. Say your interruption, your short point, and how you give the floor back. Then say what you would do if you and a client started speaking at the same time.",
+      "sentences": 5
+    },
+    "exit": [
+      { "id": "l080-e1", "kind": "mc", "prompt": "You and a client start talking at the same time. The most polite reply is: '____'", "options": ["Sorry, go ahead.", "Wait, I'm talking.", "Stop, please.", "You go after."], "answer": "Sorry, go ahead.", "explanation": "Stop and offer the turn with 'go ahead'." },
+      { "id": "l080-e2", "kind": "gap", "prompt": "Sorry to ____ in, but we only have five minutes left. (one word)", "answer": "cut", "accept": ["jump", "butt", "break"], "explanation": "'Sorry to cut in' is a polite way to interrupt." },
+      { "id": "l080-e3", "kind": "correct", "prompt": "Keep that thought, Lena. I'll come back to you in a minute.", "answer": "Hold that thought, Lena. I'll come back to you in a minute.", "accept": [], "explanation": "The fixed phrase is 'hold that thought'." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: interrupting politely in meetings", "query": "how to interrupt politely in english meetings phrases" },
+      { "type": "youglish", "label": "Hear it: hold that thought", "phrase": "hold that thought" },
+      { "type": "dictionary", "label": "Look up: interrupt", "word": "interrupt" }
+    ],
+    "homework": "In your next meeting or call, use one interruption phrase ('Sorry to cut in' or 'If I could just add') and one turn-giving phrase ('Go ahead' or 'You were saying?'). Notice how the other person reacts."
+  }
+]

@@ -3,6 +3,7 @@ import {
   BookOpen,
   Briefcase,
   CalendarCheck,
+  GraduationCap,
   Headphones,
   Languages,
   type LucideIcon,
@@ -27,6 +28,7 @@ export const TRACKS: Record<
   mistakes: { label: "Mistakes", icon: Repeat2, text: "text-grammar-ink", bg: "bg-grammar", soft: "bg-grammar/15", border: "border-grammar", cssVar: "var(--grammar)" },
   client: { label: "Client English", icon: Briefcase, text: "text-client-ink", bg: "bg-client", soft: "bg-client/12", border: "border-client", cssVar: "var(--client)" },
   accent: { label: "Accent", icon: AudioLines, text: "text-accent-track-ink", bg: "bg-accent-track", soft: "bg-accent-track/12", border: "border-accent-track", cssVar: "var(--accent-track)" },
+  lesson: { label: "Lesson", icon: GraduationCap, text: "text-flame-ink", bg: "bg-flame", soft: "bg-flame/15", border: "border-flame", cssVar: "var(--flame)" },
   review: { label: "Weekly review", icon: CalendarCheck, text: "text-foreground", bg: "bg-primary", soft: "bg-muted", border: "border-primary", cssVar: "var(--primary)" },
 };
 

@@ -16,7 +16,8 @@ export type Track =
   | "mistakes"
   | "client"
   | "accent"
-  | "review";
+  | "review"
+  | "lesson";
 
 export type TaskType =
   | "writing"
@@ -29,7 +30,10 @@ export type TaskType =
   | "mistake_review"
   | "accent_drill"
   | "weekly_review"
-  | "real_work_check";
+  | "real_work_check"
+  | "lesson"
+  | "revision"
+  | "lesson_review";
 
 export type Context = "anywhere" | "focus";
 
@@ -45,6 +49,8 @@ export type PlannedTask = {
 };
 
 export type Allocation = {
+  /** The daily lesson, including the warm-up revision of the last lesson. */
+  lesson: number;
   vocabulary: number;
   listening: number;
   reading: number;
@@ -53,18 +59,19 @@ export type Allocation = {
   speaking: number;
 };
 
+// The lesson slot was added in D-028: a taught lesson every study day, taken from the other slots.
 const PRESETS: Array<[number, Allocation]> = [
-  [30, { vocabulary: 5, listening: 0, reading: 0, mistakes: 0, writing: 15, speaking: 10 }],
-  [60, { vocabulary: 10, listening: 10, reading: 10, mistakes: 0, writing: 20, speaking: 10 }],
-  [90, { vocabulary: 10, listening: 20, reading: 15, mistakes: 5, writing: 25, speaking: 15 }],
-  [120, { vocabulary: 15, listening: 30, reading: 20, mistakes: 10, writing: 30, speaking: 15 }],
+  [30, { lesson: 10, vocabulary: 5, listening: 0, reading: 0, mistakes: 0, writing: 10, speaking: 5 }],
+  [60, { lesson: 15, vocabulary: 5, listening: 10, reading: 5, mistakes: 0, writing: 15, speaking: 10 }],
+  [90, { lesson: 20, vocabulary: 10, listening: 15, reading: 10, mistakes: 5, writing: 20, speaking: 10 }],
+  [120, { lesson: 25, vocabulary: 15, listening: 20, reading: 15, mistakes: 5, writing: 25, speaking: 15 }],
 ];
-const KEYS: Array<keyof Allocation> = ["vocabulary", "listening", "reading", "mistakes", "writing", "speaking"];
+const KEYS: Array<keyof Allocation> = ["lesson", "vocabulary", "listening", "reading", "mistakes", "writing", "speaking"];
 
 /**
  * Minutes per track for a daily budget (30–150). Between presets the minutes scale in
  * proportion (linear interpolation); above 120 the 120 preset scales up. The total always
- * equals the budget. Writing, Speaking and Vocabulary never drop to zero.
+ * equals the budget. Lesson, Writing, Speaking and Vocabulary never drop to zero.
  */
 export function allocateMinutes(budgetIn: number): Allocation {
   const budget = Math.round(Math.min(150, Math.max(30, budgetIn)));
@@ -131,7 +138,18 @@ export type PlanInput = {
   /** For Thursday's rewrite: the latest checked writing task not yet rewritten. */
   rewriteSource: { taskId: string; title: string } | null;
   content: PlanContent;
+  /** The course. Optional so older callers and tests still work. */
+  lesson?: {
+    /** The next lesson to teach (lowest number not finished). */
+    next: LessonPick | null;
+    /** The last finished lesson, when it has not been revised yet. */
+    revise: (LessonPick & { yesterday: boolean }) | null;
+    /** Lessons for the weekly review lesson (two or more). */
+    review: { ids: string[]; first: number; last: number } | null;
+  };
 };
+
+export type LessonPick = { id: string; number: number; title: string; focus: string };
 
 export type PlanOutput = {
   isRestDay: boolean;
@@ -273,6 +291,52 @@ export function generatePlan(input: PlanInput): PlanOutput {
       meta: { label: "Fix yesterday's mistakes" },
     });
   }
+
+  // ---- 1b. The lesson: revise the last one, then learn the next (the sixth study day reviews the week) ----
+  const L = input.lesson;
+  const reviewDay = td === 6 && !isBaseline && !!L?.review;
+  let lessonMinutes = alloc.lesson;
+  if (reviewDay && L?.review) {
+    tasks.push({
+      track: "lesson",
+      task_type: "lesson_review",
+      content_id: null,
+      title: "Weekly review lesson",
+      context: "anywhere",
+      est_minutes: lessonMinutes,
+      meta: { label: `Lessons ${L.review.first}–${L.review.last}`, lessonIds: L.review.ids },
+    });
+    lessonMinutes = 0;
+  } else if (L && (L.next || L.revise)) {
+    if (L.revise && !isBaseline) {
+      const rev = lessonMinutes >= 20 ? 5 : 3;
+      // The warm-up opens the day, before the mistake review.
+      tasks.unshift({
+        track: "lesson",
+        task_type: "revision",
+        content_id: L.revise.id,
+        title: `Revise: ${L.revise.title}`,
+        context: "anywhere",
+        est_minutes: L.next ? rev : lessonMinutes,
+        meta: { label: L.revise.yesterday ? "Yesterday's lesson" : "Your last lesson", lessonNumber: L.revise.number },
+      });
+      lessonMinutes = L.next ? lessonMinutes - rev : 0;
+    }
+    if (L.next) {
+      tasks.push({
+        track: "lesson",
+        task_type: "lesson",
+        content_id: L.next.id,
+        title: L.next.title,
+        context: "anywhere",
+        est_minutes: lessonMinutes,
+        meta: { label: `Lesson ${L.next.number}`, lessonNumber: L.next.number, focus: L.next.focus },
+      });
+      lessonMinutes = 0;
+    }
+  }
+  // No lesson today (course finished, or a caller without the course): the minutes go to writing.
+  alloc.writing += lessonMinutes;
 
   // ---- 2. Vocabulary ----
   tasks.push({

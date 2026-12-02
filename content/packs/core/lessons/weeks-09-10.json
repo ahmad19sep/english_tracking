@@ -1,0 +1,706 @@
+[
+  {
+    "id": "lesson-041",
+    "number": 41,
+    "week": 9,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Modals of obligation, permission and advice",
+    "objective": "By the end of this lesson you can explain rules and give advice with must, have to, should, be supposed to, needn't and be allowed to.",
+    "why": "Rules and obligations come up in every contract, policy and project call. Mixing up don't have to and must not can turn 'this is optional' into 'this is forbidden', which confuses clients and costs you marks in IELTS.",
+    "warmup": "Think of three rules at your job: one you must follow, one that is optional, and one people often break. How would you explain each one to a new colleague?",
+    "teach": [
+      {
+        "heading": "must and have to",
+        "body": "Both mean that something is necessary. In American English, have to is the normal, everyday choice: 'I have to finish the estimate tonight.' 'Do we have to sign today?'\n\nMust is stronger and more formal. You see it in written rules, contracts and signs: 'All visitors must sign in.' In speech, Americans use must mostly for strong recommendations or logical conclusions: 'You must be tired after that flight.'\n\nTwo grammar points:\n- must has no past form. For the past, use had to: 'We had to redo the whole report.'\n- Never put to after must: 'We must sign', not 'We must to sign.'"
+      },
+      {
+        "heading": "Not necessary vs not allowed",
+        "body": "This is the key contrast today, because the meanings are opposite.\n\n- don't have to = it is not necessary; you have a choice: 'You don't have to come to the review. It's optional.'\n- must not = it is forbidden: 'You must not share client data outside the company.'\n\nIn everyday American speech, mustn't sounds British and a little old-fashioned. Americans usually say can't or aren't allowed to: 'You can't park here.' 'We're not allowed to accept gifts from vendors.'\n\nFor 'not necessary' you can also say don't need to, or the more formal needn't: 'You needn't worry about the deposit. It's fully refundable.'"
+      },
+      {
+        "heading": "be supposed to and be allowed to",
+        "body": "be supposed to describes what is expected because of a rule, a plan or an agreement. It often suggests that reality is different: 'We're supposed to get approval first, but nobody ever does.' 'The shipment was supposed to arrive yesterday.'\n\nThe negative means 'this is against the rules or the plan': 'You're not supposed to discuss pricing on this call.'\n\nbe allowed to is about permission: 'Are we allowed to work from home on Fridays?' 'Contractors aren't allowed to enter the server room.'\n\nPronunciation tip: Americans say supposed to as 'suh-POHS-tuh'. You don't hear the d."
+      },
+      {
+        "heading": "had better: advice with a warning",
+        "body": "had better (usually shortened to 'd better) gives strong advice and suggests that something bad will happen if you ignore it: 'You'd better back up those files before the update.' 'We'd better leave now, or we'll miss the train.'\n\n- It is followed by the base verb, with no to: 'you'd better check', not 'you'd better to check'.\n- The negative is 'd better not: 'You'd better not be late for this client.'\n- Even though it contains had, it talks about now or the near future, not the past.\n\nBecause it sounds like a warning, be careful using it with clients or your manager. With them, should or I'd recommend is safer."
+      }
+    ],
+    "examples": [
+      { "text": "All contractors must complete the safety training before starting work.", "note": "A written rule: formal must." },
+      { "text": "You don't have to join the call. I'll send you the notes.", "note": "Not necessary: you have a choice." },
+      { "text": "We're not allowed to share these figures outside the company.", "note": "A prohibition in natural American speech." },
+      { "text": "The invoice was supposed to go out on Monday, but it slipped.", "note": "Expected, but it didn't happen." },
+      { "text": "You'd better double-check the address before you ship it.", "note": "Strong advice with a warning." },
+      { "text": "It's mandatory to wear your badge in the building.", "note": "Formal: required by the rules." }
+    ],
+    "language": [
+      { "phrase": "you're supposed to", "meaning": "you are expected to, because of a rule, plan or agreement", "example": "You're supposed to submit your expenses within 30 days." },
+      { "phrase": "we don't have to", "meaning": "it is not necessary for us; we have a choice", "example": "We don't have to decide today, so let's sleep on it." },
+      { "phrase": "you needn't worry", "meaning": "there is no reason to worry (a little formal)", "example": "You needn't worry about the delay. We built in extra time." },
+      { "phrase": "we're not allowed to", "meaning": "the rules do not permit us to", "example": "We're not allowed to accept gifts from suppliers." },
+      { "phrase": "you'd better", "meaning": "strong advice: do this, or there will be a problem", "example": "You'd better confirm the time zone before you book the call." },
+      { "phrase": "it's mandatory to", "meaning": "it is required by the rules", "example": "It's mandatory to complete the compliance training by March." }
+    ],
+    "mistakes": [
+      { "wrong": "You don't have to tell anyone the password. It's confidential.", "right": "You must not tell anyone the password. It's confidential.", "why": "don't have to means 'not necessary'. For something forbidden, use must not, can't or aren't allowed to." },
+      { "wrong": "We must to sign the contract by Friday.", "right": "We must sign the contract by Friday.", "why": "must is followed by the base verb with no to. (have to does take to.)" },
+      { "wrong": "You had better to check the figures.", "right": "You'd better check the figures.", "why": "had better is followed by the base verb, with no to." }
+    ],
+    "practice": [
+      { "id": "l041-p1", "kind": "mc", "prompt": "The meeting is optional, so you ____ come if you're busy.", "options": ["don't have to", "must not", "had better", "are supposed to"], "answer": "don't have to", "explanation": "Optional means not necessary, which is don't have to." },
+      { "id": "l041-p2", "kind": "mc", "prompt": "Visitors ____ enter the lab without a badge. It's against the safety rules.", "options": ["must not", "don't have to", "needn't", "had better"], "answer": "must not", "explanation": "Against the rules means forbidden, which is must not." },
+      { "id": "l041-p3", "kind": "mc", "prompt": "We ____ send the report yesterday, but nobody reminded me.", "options": ["were supposed to", "must", "had better", "are allowed to"], "answer": "were supposed to", "explanation": "were supposed to shows what was expected but did not happen." },
+      { "id": "l041-p4", "kind": "mc", "prompt": "You ____ back up those files before the update, or you could lose everything.", "options": ["had better", "had better not", "don't have to", "are allowed to"], "answer": "had better", "explanation": "had better gives strong advice with a warning about what could go wrong." },
+      { "id": "l041-p5", "kind": "gap", "prompt": "Last year we ____ submit every invoice on paper. Now it's all online. (have)", "answer": "had to", "accept": [], "explanation": "must has no past form, so we use had to for past obligation." },
+      { "id": "l041-p6", "kind": "gap", "prompt": "You ____ worry about the deposit. It's fully refundable. (use 'need', negative)", "answer": "don't need to", "accept": ["do not need to", "needn't", "need not"], "explanation": "don't need to and needn't both mean that something is not necessary." },
+      { "id": "l041-p7", "kind": "correct", "prompt": "You had better to call the client before noon.", "answer": "You had better call the client before noon.", "accept": ["You'd better call the client before noon."], "explanation": "had better is followed by the base verb without to." },
+      { "id": "l041-p8", "kind": "correct", "prompt": "For security reasons, employees don't have to share their passwords with anyone.", "answer": "For security reasons, employees must not share their passwords with anyone.", "accept": ["For security reasons, employees mustn't share their passwords with anyone.", "For security reasons, employees are not allowed to share their passwords with anyone.", "For security reasons, employees aren't allowed to share their passwords with anyone.", "For security reasons, employees cannot share their passwords with anyone.", "For security reasons, employees can't share their passwords with anyone.", "For security reasons, employees should not share their passwords with anyone.", "For security reasons, employees shouldn't share their passwords with anyone."], "explanation": "This is a prohibition, not something optional, so don't have to is wrong." }
+    ],
+    "produce": { "mode": "write", "task": "Use today's language to explain the rules of your job to a new colleague: one thing that is mandatory, one thing they don't have to do, one thing they're not allowed to do, one thing they're supposed to do, and one piece of advice with you'd better.", "sentences": 5 },
+    "exit": [
+      { "id": "l041-e1", "kind": "mc", "prompt": "The training is optional. You ____ attend if you've already done it.", "options": ["don't have to", "must not", "had better", "are supposed to"], "answer": "don't have to", "explanation": "Optional means not necessary: don't have to." },
+      { "id": "l041-e2", "kind": "gap", "prompt": "We ____ get approval before ordering, but the deadline was too tight. (suppose)", "answer": "were supposed to", "accept": [], "explanation": "were supposed to describes an expected rule or plan that was not followed." },
+      { "id": "l041-e3", "kind": "correct", "prompt": "You must not pay now. You can pay at the end of the month.", "answer": "You don't have to pay now. You can pay at the end of the month.", "accept": ["You do not have to pay now. You can pay at the end of the month.", "You don't need to pay now. You can pay at the end of the month.", "You do not need to pay now. You can pay at the end of the month.", "You needn't pay now. You can pay at the end of the month.", "You need not pay now. You can pay at the end of the month."], "explanation": "Paying now is not necessary, not forbidden, so use don't have to." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: must, have to, mustn't and don't have to", "query": "must vs have to vs mustn't vs don't have to english grammar lesson" },
+      { "type": "dictionary", "label": "Look up: mandatory", "word": "mandatory" },
+      { "type": "youglish", "label": "Hear it: supposed to", "phrase": "supposed to" }
+    ],
+    "homework": "Find one written rule at work today, in a contract, policy or email. Rewrite it twice: once as a formal rule with must, and once the way you would say it to a colleague, with have to or not allowed to."
+  },
+  {
+    "id": "lesson-042",
+    "number": 42,
+    "week": 9,
+    "stage": 1,
+    "focus": "function",
+    "title": "Explaining terms and policies",
+    "objective": "By the end of this lesson you can explain payment terms, policies and agreement details clearly and firmly, and chase an overdue payment politely.",
+    "why": "Clients respect a supplier who explains terms clearly and holds firm on what matters. The right payment and policy language protects your cash flow without damaging the relationship.",
+    "warmup": "Has a client ever paid you late or asked for something you could not agree to? What did you say, and how did it feel?",
+    "teach": [
+      {
+        "heading": "Explaining payment terms",
+        "body": "Payment terms answer three questions: how much, when and how. Say them in short, clear sentences.\n\n- When: 'Payment is due within 30 days of the invoice date.' On invoices this is often written Net 30.\n- How much up front: 'We require a 50% deposit before work begins. The balance is due on completion.'\n- How: 'Payment can be made by bank transfer or credit card.'\n\nNote the verb: a payment is made, not done. Use within for a period that ends at a deadline: within 30 days, within two weeks.\n\nTo point to a written agreement, say as per our agreement (business style) or the terms state that: 'The terms state that late payments incur a 2% fee.'"
+      },
+      {
+        "heading": "Firm on the rules, open where you can be",
+        "body": "Being firm is not being rude. The method: state the rule, give a short reason, then offer what you can do.\n\n- Rule: 'Our policy is to require a deposit from all new clients.'\n- Reason: 'It covers the materials we order for your project.'\n- What you can do: 'There's some flexibility on the timeline, though.'\n\nFor a point that will not move, say so calmly: 'I'm afraid the deposit is non-negotiable.' Don't apologize again and again; one 'I'm afraid' is enough.\n\nWhen there is room to move, signal it clearly: 'There's some flexibility on the delivery date.' 'We could look at splitting the payment into two parts.'"
+      },
+      {
+        "heading": "Chasing an overdue invoice politely",
+        "body": "Assume good faith first: the client may simply have forgotten. Use two stages.\n\nStage 1, just before or just after the due date: 'Just a friendly reminder that invoice #2041 for $3,200 is due on Friday.'\n\nStage 2, when it is clearly late: 'I'm following up on invoice #2041, which was due on May 3. The invoice is now overdue. Could you let me know when we can expect payment?'\n\nAlways include the invoice number, the amount and the due date, and end with one clear question. Avoid 'revert back' and 'do the needful', which sound unnatural to American clients. Say 'Could you get back to me by Wednesday?' instead."
+      }
+    ],
+    "examples": [
+      { "text": "Payment is due within 30 days of the invoice date.", "note": "Clear payment terms." },
+      { "text": "As per our agreement, the second installment is due on delivery.", "note": "Pointing to the agreement." },
+      { "text": "I'm afraid the deposit is non-negotiable, but there's some flexibility on the start date.", "note": "Firm on one point, open on another." },
+      { "text": "Just a friendly reminder that invoice #418 is due this Friday.", "note": "Stage 1 reminder." },
+      { "text": "The invoice is now two weeks overdue. Could you let me know when we can expect payment?", "note": "Stage 2: clear and polite." }
+    ],
+    "language": [
+      { "phrase": "payment is due within 30 days", "meaning": "it must be paid no later than 30 days from a given date", "example": "Payment is due within 30 days of delivery." },
+      { "phrase": "as per our agreement", "meaning": "as we agreed (business style)", "example": "As per our agreement, we'll invoice you at each milestone." },
+      { "phrase": "our policy is to", "meaning": "this is how we always handle it", "example": "Our policy is to require a deposit from all new clients." },
+      { "phrase": "this is non-negotiable", "meaning": "this point cannot be changed", "example": "The delivery date is flexible, but the price is non-negotiable." },
+      { "phrase": "there's some flexibility on", "meaning": "we can adjust this point", "example": "There's some flexibility on the payment schedule if that helps." },
+      { "phrase": "the terms state that", "meaning": "the written contract says that", "example": "The terms state that work stops if payment is 60 days late." },
+      { "phrase": "just a friendly reminder that", "meaning": "a polite way to remind someone of something", "example": "Just a friendly reminder that the invoice is due tomorrow." },
+      { "phrase": "the invoice is now overdue", "meaning": "the payment date has passed and it is still unpaid", "example": "The invoice is now overdue, so could you check on its status?" }
+    ],
+    "mistakes": [
+      { "wrong": "Payment should be done within 30 days.", "right": "Payment should be made within 30 days.", "why": "In English we make a payment; we don't do one." },
+      { "wrong": "Please revert back to me by Monday.", "right": "Please get back to me by Monday.", "why": "revert means 'return to an earlier state'. American clients say get back to me or reply." },
+      { "wrong": "Payment is due until the end of the month.", "right": "Payment is due by the end of the month.", "why": "until means a situation continues up to a time. For a deadline, use by (or within for a period: within 30 days)." }
+    ],
+    "practice": [
+      { "id": "l042-p1", "kind": "mc", "prompt": "Just a friendly ____ that invoice #2041 is due this Friday.", "options": ["reminder", "remind", "remembering", "memory"], "answer": "reminder", "explanation": "a friendly reminder is the fixed noun phrase." },
+      { "id": "l042-p2", "kind": "mc", "prompt": "____ our agreement, the second payment is due on delivery.", "options": ["As per", "According", "Regarding to", "Accordingly"], "answer": "As per", "explanation": "as per our agreement is fixed; according needs to, regarding never takes to, and accordingly is an adverb that cannot take an object." },
+      { "id": "l042-p3", "kind": "mc", "prompt": "Payment is due ____ 30 days of the invoice date.", "options": ["within", "during", "until", "since"], "answer": "within", "explanation": "within 30 days means no later than the end of that period." },
+      { "id": "l042-p4", "kind": "mc", "prompt": "We can move the start date, but I'm afraid the 50% deposit is ____.", "options": ["non-negotiable", "flexible", "negotiable", "overdue"], "answer": "non-negotiable", "explanation": "but I'm afraid signals a fixed point that cannot change." },
+      { "id": "l042-p5", "kind": "gap", "prompt": "There's some ____ on the delivery date if you need an extra week. (flexible)", "answer": "flexibility", "accept": [], "explanation": "there's some flexibility on needs the noun form." },
+      { "id": "l042-p6", "kind": "gap", "prompt": "Payment can be ____ by bank transfer or credit card. (make)", "answer": "made", "accept": [], "explanation": "We make a payment, so the passive is payment is made." },
+      { "id": "l042-p7", "kind": "gap", "prompt": "Invoice #318 was due on March 1 and still hasn't been paid, so it is now ____.", "answer": "overdue", "accept": ["past due", "late"], "explanation": "overdue means the due date has passed and it is still unpaid." },
+      { "id": "l042-p8", "kind": "correct", "prompt": "Our policy is to charging a late fee after 45 days.", "answer": "Our policy is to charge a late fee after 45 days.", "accept": [], "explanation": "our policy is to is followed by the base verb." }
+    ],
+    "produce": { "mode": "write", "task": "Use today's language to write a short email to a client who has not paid an invoice: remind them of the terms, say the invoice is now overdue, hold firm on one point, and show flexibility on another.", "sentences": 5 },
+    "exit": [
+      { "id": "l042-e1", "kind": "mc", "prompt": "We haven't received payment for invoice #552, which was due last week. The invoice is now ____.", "options": ["overdue", "outdated", "overtime"], "answer": "overdue", "explanation": "overdue is the word for a payment whose due date has passed." },
+      { "id": "l042-e2", "kind": "gap", "prompt": "____ our agreement, the balance is due on completion. (two words)", "answer": "As per", "accept": ["According to"], "explanation": "as per our agreement refers to what was agreed in writing." },
+      { "id": "l042-e3", "kind": "correct", "prompt": "Payment should be done within 30 days of the invoice date.", "answer": "Payment should be made within 30 days of the invoice date.", "accept": ["Payment should be received within 30 days of the invoice date.", "Payment should be sent within 30 days of the invoice date."], "explanation": "We make a payment; we don't do one." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: writing a polite payment reminder", "query": "how to write a polite payment reminder email in english" },
+      { "type": "dictionary", "label": "Look up: overdue", "word": "overdue" },
+      { "type": "youglish", "label": "Hear it: friendly reminder", "phrase": "friendly reminder" }
+    ],
+    "homework": "Look at one real invoice, quote or contract you have sent. Write its payment terms in one sentence that starts with 'Payment is due ...', then draft a two-line friendly reminder you could send if it were paid late."
+  },
+  {
+    "id": "lesson-043",
+    "number": 43,
+    "week": 9,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Formal and informal register",
+    "objective": "By the end of this lesson you can choose between everyday words and their formal equivalents depending on who you are writing to.",
+    "why": "At C1-C2, choosing the right register is what makes you sound professional: too casual looks careless in a formal letter, and too formal sounds cold in a quick client email. IELTS Writing also rewards a consistent, appropriate tone.",
+    "warmup": "Compare 'Can you help me find out what went wrong?' and 'Could you assist me in determining the cause of the issue?' Who would you send each one to?",
+    "teach": [
+      {
+        "heading": "Two layers of English vocabulary",
+        "body": "English often has two words for the same idea. The everyday word is short and is often a phrasal verb. The formal word is longer and usually comes from Latin or French.\n\n- buy / purchase\n- help / assist\n- ask / inquire\n- start / commence\n- find out / determine\n- put off / postpone\n- get / obtain\n- need / require\n- before / prior to\n- if / in the event that\n\nThe formal word does not mean more. It just sounds more official, so it appears in contracts, policies, official letters and academic writing."
+      },
+      {
+        "heading": "Grammar that comes with the formal word",
+        "body": "Formal words often bring their own grammar. Learn them as chunks.\n\n- inquire about something: 'I am writing to inquire about the position.' Note the American spelling: inquire.\n- assist someone with something: 'Our team will assist you with the setup.'\n- prior to + noun or -ing: 'prior to the meeting', 'prior to signing'. Never prior to + base verb.\n- in the event that + a full clause: 'In the event that the flight is canceled, ...'. With a noun, use in the event of: 'in the event of a delay'.\n- purchase is also a noun: 'Thank you for your purchase.'"
+      },
+      {
+        "heading": "When formal sounds cold",
+        "body": "Most American business email is neutral, not formal. With a client you talk to every week, 'Could you help me with this?' is warmer and clearer than 'Could you assist me with this matter?'\n\nCommence is the extreme case. In an email it sounds like a court document, so say 'We'll start on Monday.' Keep commence for contracts and official notices.\n\nA good rule: match the reader and the document.\n- Contract, policy, official complaint, IELTS essay: formal words.\n- Normal client email: neutral words.\n- Chat with a coworker: everyday words and phrasal verbs.\n\nAnd stay consistent. One very formal word in a casual message sounds strange."
+      }
+    ],
+    "examples": [
+      { "text": "Refunds will be issued within 14 days of purchase.", "note": "Policy: formal." },
+      { "text": "Work will commence upon receipt of the signed contract.", "note": "Contract language." },
+      { "text": "Hey, can you help me with the slides?", "note": "Chat with a coworker: everyday words." },
+      { "text": "I am writing to inquire about your consulting services.", "note": "A first formal email to a new company." },
+      { "text": "Please review the documents prior to the meeting.", "note": "Formal for 'before'." },
+      { "text": "In the event that the shipment is delayed, we will notify you immediately.", "note": "Formal for 'if'." }
+    ],
+    "language": [
+      { "phrase": "purchase", "meaning": "buy, or the thing you bought (formal)", "example": "Thank you for your purchase. Your order will ship tomorrow." },
+      { "phrase": "assist with", "meaning": "help with (formal)", "example": "Our support team will assist you with the installation." },
+      { "phrase": "inquire about", "meaning": "ask about (formal)", "example": "I am writing to inquire about your rates for next year." },
+      { "phrase": "commence", "meaning": "start (very formal; for contracts and official notices)", "example": "Construction will commence on June 1." },
+      { "phrase": "prior to", "meaning": "before (formal)", "example": "Please submit your documents prior to the interview." },
+      { "phrase": "in the event that", "meaning": "if (formal; used for possible problems)", "example": "In the event that payment is late, a 2% fee will apply." },
+      { "phrase": "postpone", "meaning": "put off; move to a later time (formal)", "example": "We have decided to postpone the launch until April." }
+    ],
+    "mistakes": [
+      { "wrong": "Prior to sign the contract, please read section 5.", "right": "Prior to signing the contract, please read section 5.", "why": "prior to is followed by a noun or an -ing form, not a base verb." },
+      { "wrong": "Hi Tom! I'd like to inquire if you can commence the edits today.", "right": "Hi Tom! Could you start the edits today?", "why": "A friendly opening with very formal verbs sounds odd. Match the register of the whole message." },
+      { "wrong": "In the event of the payment is late, a fee applies.", "right": "In the event that the payment is late, a fee applies.", "why": "in the event of takes a noun; in the event that takes a full clause." }
+    ],
+    "practice": [
+      { "id": "l043-p1", "kind": "mc", "prompt": "Formal store policy: 'Refunds are available within 14 days of ____.'", "options": ["purchase", "grabbing it", "picking it up"], "answer": "purchase", "explanation": "A written policy needs the formal noun purchase." },
+      { "id": "l043-p2", "kind": "mc", "prompt": "Formal notice: 'Construction will ____ on May 1.'", "options": ["commence", "kick off", "get going"], "answer": "commence", "explanation": "commence is the formal verb for official notices; the others are casual." },
+      { "id": "l043-p3", "kind": "mc", "prompt": "Quick chat message to a coworker: 'Hey, can you ____ me with the slides?'", "options": ["help", "assist", "facilitate"], "answer": "help", "explanation": "assist is correct grammar but far too formal for a casual chat." },
+      { "id": "l043-p4", "kind": "mc", "prompt": "I am writing to inquire ____ the status of my order.", "options": ["about", "for", "to", "on"], "answer": "about", "explanation": "The pattern is inquire about something." },
+      { "id": "l043-p5", "kind": "gap", "prompt": "Please submit the form ____ the meeting. (formal for 'before', two words)", "answer": "prior to", "accept": [], "explanation": "prior to is the formal equivalent of before." },
+      { "id": "l043-p6", "kind": "gap", "prompt": "____ the flight is canceled, the full fare will be refunded. (formal for 'if', four words)", "answer": "In the event that", "accept": [], "explanation": "in the event that + clause is the formal way to say if." },
+      { "id": "l043-p7", "kind": "correct", "prompt": "Prior to sign the contract, please read section 5.", "answer": "Prior to signing the contract, please read section 5.", "accept": [], "explanation": "prior to takes a noun or an -ing form." },
+      { "id": "l043-p8", "kind": "correct", "prompt": "We would like to inquire you about the delivery date.", "answer": "We would like to ask you about the delivery date.", "accept": ["We would like to inquire about the delivery date."], "explanation": "inquire does not take a person as a direct object; ask does." }
+    ],
+    "produce": { "mode": "write", "task": "Use today's language to write the same message twice: first a formal notice of three sentences telling clients that a service will start later than planned, then a casual three-sentence chat message telling a coworker the same news.", "sentences": 6 },
+    "exit": [
+      { "id": "l043-e1", "kind": "mc", "prompt": "Contract: 'Work will ____ upon receipt of the deposit.'", "options": ["commence", "kick off", "get started"], "answer": "commence", "explanation": "A contract needs the formal verb commence." },
+      { "id": "l043-e2", "kind": "gap", "prompt": "Please read the guidelines ____ submitting your application. (formal for 'before', two words)", "answer": "prior to", "accept": [], "explanation": "prior to + -ing is the formal way to say before." },
+      { "id": "l043-e3", "kind": "correct", "prompt": "In the event of the shipment is delayed, we will notify you.", "answer": "In the event that the shipment is delayed, we will notify you.", "accept": ["In the event the shipment is delayed, we will notify you."], "explanation": "A full clause needs in the event that; in the event of takes a noun." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: formal and informal words in business email", "query": "formal vs informal english vocabulary for business emails" },
+      { "type": "dictionary", "label": "Look up: inquire", "word": "inquire" },
+      { "type": "youglish", "label": "Hear it: prior to", "phrase": "prior to" }
+    ],
+    "homework": "Open your sent emails and pick one you wrote to a client today or yesterday. Underline any word that is too formal or too casual for that reader, and write a better choice next to it."
+  },
+  {
+    "id": "lesson-044",
+    "number": 44,
+    "week": 9,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Reading: skimming, scanning and True/False/Not Given",
+    "objective": "By the end of this lesson you can read IELTS passages faster and answer True/False/Not Given questions accurately.",
+    "why": "IELTS Reading gives you 60 minutes for three long passages, so you cannot read every word slowly. True/False/Not Given is the question type that costs many strong candidates their Band 8, usually because they mix up False and Not Given.",
+    "warmup": "When you read a long report at work, do you read every word from start to finish? How do you find the one number you need?",
+    "teach": [
+      {
+        "heading": "Skimming: get the gist fast",
+        "body": "Skimming means reading quickly to understand the main idea, or gist, not the details. Spend about two minutes on a passage.\n\n- Read the title and any subtitle.\n- Read the first paragraph fully.\n- Read the first sentence of each paragraph, because it is usually the topic sentence.\n- Read the last paragraph.\n\nDon't stop for unknown words. Your goal is a mental map: 'Paragraph B is about costs, paragraph C is about the 1990s.' That map tells you where to look later."
+      },
+      {
+        "heading": "Scanning: find the exact spot",
+        "body": "Scanning means moving your eyes fast to find one specific thing: a name, number, date or term. You don't read; you search.\n\n- Pick a keyword from the question that is hard to paraphrase: names, dates, numbers, places, technical terms. These usually appear in the text exactly as in the question.\n- Let your eyes run down the page until you spot it. Capital letters and digits stand out.\n- When you find it, stop and read the sentences around it carefully.\n\nTrue/False/Not Given answers follow the order of the text, so the answer to question 4 comes after the answer to question 3 in the passage."
+      },
+      {
+        "heading": "True, False or Not Given?",
+        "body": "Compare the statement with what the writer says, not with what you know about the world.\n\n- TRUE: the text says the same thing, usually in different words.\n- FALSE: the text says the opposite. The statement contradicts the passage.\n- NOT GIVEN: the text does not say enough to decide either way.\n\nText: 'The museum opened in 1998 and now attracts two million visitors a year.'\n- 'The museum receives millions of visitors annually.' TRUE\n- 'The museum opened in the 1980s.' FALSE\n- 'It is the most visited museum in the country.' NOT GIVEN\n\nWatch small words that change meaning: all, most, some, only, always, never, first."
+      },
+      {
+        "heading": "Spot the paraphrase",
+        "body": "IELTS questions rarely repeat the text's words. They paraphrase: they say the same idea with synonyms or a different structure.\n\n- text: 'visitor numbers declined' / question: 'fewer tourists came'\n- text: 'sales doubled' / question: 'twice as many were sold'\n- text: 'the plan was abandoned' / question: 'the project did not go ahead'\n\nSo when you scan, look for the idea, not just the word. If you find exactly the same words, read extra carefully, because a matching word can be a trap that leads you to the wrong answer."
+      }
+    ],
+    "examples": [
+      { "text": "I skimmed the passage in two minutes and noted one line about each paragraph.", "note": "Skimming builds a map." },
+      { "text": "I scanned for '1932' and found it in paragraph D.", "note": "Numbers are easy to scan for." },
+      { "text": "The text says sales doubled, and the statement says twice as many were sold, so it's True.", "note": "Same idea, different words." },
+      { "text": "The writer never mentions the cost, so the answer is Not Given.", "note": "Missing information is Not Given, not False." },
+      { "text": "The statement says 'all', but the passage says 'most', so it contradicts the passage.", "note": "Small words decide the answer." }
+    ],
+    "language": [
+      { "phrase": "skim for gist", "meaning": "read quickly to get the main idea", "example": "Skim for gist before you look at the questions." },
+      { "phrase": "scan for keywords", "meaning": "search the text quickly for specific words, names or numbers", "example": "Scan for keywords like dates and names first." },
+      { "phrase": "not given", "meaning": "the text does not give enough information to decide", "example": "The writer never mentions the price, so the answer is Not Given." },
+      { "phrase": "contradicts the passage", "meaning": "says the opposite of what the text says", "example": "The statement contradicts the passage, so the answer is False." },
+      { "phrase": "paraphrased in the text", "meaning": "expressed in different words in the passage", "example": "The idea of 'fewer tourists' is paraphrased in the text as 'visitor numbers declined'." },
+      { "phrase": "the writer states", "meaning": "the writer says clearly", "example": "The writer states that costs rose by 20% in a single year." }
+    ],
+    "mistakes": [
+      { "wrong": "The text doesn't mention it, so the answer is False.", "right": "The text doesn't mention it, so the answer is Not Given.", "why": "False means the text says the opposite. Missing information is Not Given." },
+      { "wrong": "I know this is true in real life, so I wrote True.", "right": "The passage says this, so I wrote True.", "why": "Answer only from the passage, never from your own knowledge." },
+      { "wrong": "I read every word of the passage before looking at the questions.", "right": "I skimmed the passage first, then scanned for keywords from the questions.", "why": "Reading every word slowly leaves no time for the third passage." }
+    ],
+    "practice": [
+      { "id": "l044-p1", "kind": "mc", "prompt": "To find the year a company was founded, you ____ the passage for a number.", "options": ["scan", "skim", "translate"], "answer": "scan", "explanation": "Searching for one specific detail is scanning." },
+      { "id": "l044-p2", "kind": "mc", "prompt": "To get the main idea of a passage in two minutes, you ____ it.", "options": ["skim", "scan", "memorize"], "answer": "skim", "explanation": "Reading fast for the main idea is skimming." },
+      { "id": "l044-p3", "kind": "mc", "prompt": "Text: 'Only a third of the city's workers commute by train.' Statement: 'Most of the city's workers commute by train.' Answer: ____", "options": ["True", "False", "Not Given"], "answer": "False", "explanation": "A third is not most, so the statement contradicts the text." },
+      { "id": "l044-p4", "kind": "mc", "prompt": "Text: 'The museum opened in 1998 and attracts about two million visitors a year.' Statement: 'The museum is the most popular in the country.' Answer: ____", "options": ["True", "False", "Not Given"], "answer": "Not Given", "explanation": "The text says nothing about other museums, so we cannot decide." },
+      { "id": "l044-p5", "kind": "mc", "prompt": "Text: 'Sales of electric bikes doubled between 2019 and 2023.' Statement: 'Twice as many electric bikes were sold in 2023 as in 2019.' Answer: ____", "options": ["True", "False", "Not Given"], "answer": "True", "explanation": "Twice as many is a paraphrase of doubled." },
+      { "id": "l044-p6", "kind": "gap", "prompt": "If the passage says the opposite of the statement, the answer is ____. (True, False or Not Given)", "answer": "False", "accept": [], "explanation": "A statement that contradicts the passage is False." },
+      { "id": "l044-p7", "kind": "gap", "prompt": "Text: 'Visitor numbers declined sharply in 2020.' Paraphrase: The number of tourists ____ sharply in 2020. (fall)", "answer": "fell", "accept": [], "explanation": "declined is paraphrased as fell; the past form of fall is fell." },
+      { "id": "l044-p8", "kind": "correct", "prompt": "If the passage does not mention the information, the answer is False.", "answer": "If the passage does not mention the information, the answer is Not Given.", "accept": [], "explanation": "Missing information is Not Given; False needs a contradiction." }
+    ],
+    "produce": { "mode": "say", "task": "Use today's language to explain to a study partner how you will handle an IELTS reading passage: what you skim, what you scan for, and how you tell False from Not Given.", "sentences": 4 },
+    "exit": [
+      { "id": "l044-e1", "kind": "mc", "prompt": "Text: 'The company was founded in Boston in 1985 by two engineers.' Statement: 'The company was founded by a single engineer.' Answer: ____", "options": ["True", "False", "Not Given"], "answer": "False", "explanation": "Two engineers contradicts a single engineer." },
+      { "id": "l044-e2", "kind": "mc", "prompt": "Text: 'The new law requires all restaurants to display calorie counts.' Statement: 'Most restaurant owners support the new law.' Answer: ____", "options": ["True", "False", "Not Given"], "answer": "Not Given", "explanation": "The text says nothing about what owners think." },
+      { "id": "l044-e3", "kind": "gap", "prompt": "When the text does not give enough information to decide, the answer is ____. (two words)", "answer": "Not Given", "accept": [], "explanation": "Not Given means the passage neither confirms nor contradicts the statement." }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: official IELTS sample reading questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: True/False/Not Given strategy", "query": "IELTS reading true false not given strategy" },
+      { "type": "dictionary", "label": "Look up: gist", "word": "gist" }
+    ],
+    "homework": "Take one article from today's news. Skim it in 90 seconds and write its gist in one sentence. Then write three statements about it, one True, one False and one Not Given, and check that each label is really right."
+  },
+  {
+    "id": "lesson-045",
+    "number": 45,
+    "week": 9,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Everyday reductions: gonna, wanna, gotta",
+    "objective": "By the end of this lesson you can understand and use common American reductions in casual speech.",
+    "why": "Americans use these reductions in almost every casual conversation, so you need to catch them at speed on calls and in IELTS Listening. Using them in relaxed speech makes you sound natural rather than bookish.",
+    "warmup": "Say 'I'm going to call you later' three times, faster each time. What happens to 'going to'?",
+    "teach": [
+      {
+        "heading": "What a reduction is",
+        "body": "In fast, relaxed speech, Americans blend common function words together. The meaning does not change; only the sound does.\n\n- going to becomes gonna: 'I'm gonna call you later.'\n- want to becomes wanna: 'Do you wanna grab lunch?'\n- got to becomes gotta: 'I've gotta go.'\n- have to becomes hafta, and has to becomes hasta: 'We hafta leave by six.'\n- kind of becomes kinda: 'It's kinda late.'\n- let me becomes lemme: 'Lemme check.'\n\nThese are not slang. They are the normal sound of these phrases in casual American speech, used by educated speakers every day."
+      },
+      {
+        "heading": "The grammar is still there",
+        "body": "A reduction only changes the sound. The grammar stays the same, so check it.\n\n- gonna still needs be: 'I'm gonna', 'they're gonna'. Never 'I gonna'.\n- gonna only replaces going to before a verb (the future). If you are going to a place, say it in full: 'I'm going to Denver,' never 'I'm gonna Denver.'\n- wanna replaces want to, so it works after I, you, we and they. After he or she the verb is wants: 'He wants to come.' Never 'He wanna come.'\n- gotta usually means have got to: 'I've gotta go.' In fast speech the 've almost disappears, so you often hear 'I gotta go.'"
+      },
+      {
+        "heading": "When to use them, and when never to",
+        "body": "Say them:\n- in relaxed conversation with colleagues and friends\n- on calls with clients you know well, when the tone is friendly\n- in IELTS Speaking, as part of natural pronunciation, as long as your grammar is correct\n\nNever write them:\n- in emails, proposals, reports or contracts\n- in IELTS Writing, where they count as too informal\n\nIn a formal presentation or a first meeting, slow down and use the full forms. When you write, always expand: gonna becomes going to, wanna becomes want to, gotta becomes have to or have got to, and kinda becomes kind of or somewhat."
+      }
+    ],
+    "examples": [
+      { "text": "I'm gonna send you the file in a few minutes.", "note": "Spoken: a future plan." },
+      { "text": "Do you wanna go over the numbers before the call?", "note": "A casual invitation." },
+      { "text": "Sorry, I've gotta jump on another call.", "note": "Ending a call politely but casually." },
+      { "text": "We hafta get this approved by Friday.", "note": "How 'have to' sounds in fast speech." },
+      { "text": "Lemme check my calendar and get back to you.", "note": "Very common on calls." },
+      { "text": "It's kinda hard to say without seeing the data.", "note": "kinda softens the statement." }
+    ],
+    "language": [
+      { "phrase": "I'm gonna", "meaning": "I'm going to (casual speech only)", "example": "I'm gonna call the client after lunch." },
+      { "phrase": "do you wanna", "meaning": "do you want to (a casual invitation)", "example": "Do you wanna grab a coffee before the meeting?" },
+      { "phrase": "I've gotta go", "meaning": "I have to leave now (casual)", "example": "Sorry, I've gotta go. My next call is starting." },
+      { "phrase": "we hafta", "meaning": "how 'we have to' sounds in fast speech", "example": "We hafta finish this tonight, or we'll miss the deadline." },
+      { "phrase": "kinda", "meaning": "kind of; somewhat (casual)", "example": "The deadline is kinda tight, but we can do it." },
+      { "phrase": "lemme check", "meaning": "let me check (casual)", "example": "Lemme check with my team and get back to you." }
+    ],
+    "mistakes": [
+      { "wrong": "I gonna call you tomorrow.", "right": "I'm gonna call you tomorrow.", "why": "gonna replaces going to, not be going to. You still need am, is or are." },
+      { "wrong": "She wanna join the project.", "right": "She wants to join the project.", "why": "After he or she the verb is wants, so wanna does not fit." },
+      { "wrong": "Hi Mr. Lee, we're gonna send the contract tomorrow. (in an email)", "right": "Hi Mr. Lee, we're going to send the contract tomorrow.", "why": "Reductions are for speech. Always write the full form in emails." }
+    ],
+    "practice": [
+      { "id": "l045-p1", "kind": "mc", "prompt": "I'm ____ call the client after lunch.", "options": ["gonna", "wanna", "gotta"], "answer": "gonna", "explanation": "I'm + gonna = I'm going to, a future plan." },
+      { "id": "l045-p2", "kind": "mc", "prompt": "We've ____ finish this by five, or we'll miss the deadline.", "options": ["gotta", "gonna", "kinda"], "answer": "gotta", "explanation": "We've gotta = we have got to, an obligation." },
+      { "id": "l045-p3", "kind": "mc", "prompt": "'Lemme check' is the casual sound of '____ check'.", "options": ["Let me", "Let's", "Leave me"], "answer": "Let me", "explanation": "lemme is the reduced form of let me." },
+      { "id": "l045-p4", "kind": "mc", "prompt": "She's ____ the airport right now. (She is on her way there.)", "options": ["going to", "gonna", "gotta"], "answer": "going to", "explanation": "gonna only replaces going to before a verb, never before a place." },
+      { "id": "l045-p5", "kind": "gap", "prompt": "Email version of 'We're gonna send the files tomorrow': We're ____ send the files tomorrow.", "answer": "going to", "accept": [], "explanation": "In writing, always expand gonna to going to." },
+      { "id": "l045-p6", "kind": "gap", "prompt": "Written version of 'I hafta leave early today': I ____ leave early today.", "answer": "have to", "accept": [], "explanation": "hafta is the spoken sound of have to." },
+      { "id": "l045-p7", "kind": "gap", "prompt": "Written version of 'It's kinda expensive': It's ____ expensive. (full form)", "answer": "kind of", "accept": [], "explanation": "kinda is the spoken sound of kind of." },
+      { "id": "l045-p8", "kind": "correct", "prompt": "He wanna join the call later.", "answer": "He wants to join the call later.", "accept": [], "explanation": "After he, the verb is wants, so wanna is wrong." }
+    ],
+    "produce": { "mode": "say", "task": "Use today's language to leave a casual voice message for a coworker: say what you're gonna do this afternoon, what you've gotta finish, and ask if they wanna meet. Then say the same message slowly with the full forms.", "sentences": 4 },
+    "exit": [
+      { "id": "l045-e1", "kind": "mc", "prompt": "Formal email: 'We ____ review the contract before we sign.'", "options": ["have to", "hafta", "gotta"], "answer": "have to", "explanation": "Reductions are never written in emails; use the full form." },
+      { "id": "l045-e2", "kind": "gap", "prompt": "Do you ____ join us for lunch? (the full written form of wanna)", "answer": "want to", "accept": [], "explanation": "wanna is the spoken sound of want to." },
+      { "id": "l045-e3", "kind": "correct", "prompt": "I gonna call you after the meeting.", "answer": "I'm gonna call you after the meeting.", "accept": ["I'm going to call you after the meeting.", "I am going to call you after the meeting.", "I am gonna call you after the meeting."], "explanation": "gonna still needs be: I'm gonna." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: gonna, wanna, gotta in American English", "query": "gonna wanna gotta american english reductions pronunciation" },
+      { "type": "youglish", "label": "Hear it: let me check", "phrase": "let me check" },
+      { "type": "source", "label": "Listen: unscripted American speech", "id": "src-08" }
+    ],
+    "homework": "Listen to five minutes of an American podcast or show. Count how many times you hear gonna, wanna or gotta, and write down two of the full sentences that used them."
+  },
+  {
+    "id": "lesson-046",
+    "number": 46,
+    "week": 10,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Reported speech: statements, questions and requests",
+    "objective": "By the end of this lesson you can report what clients and colleagues said, asked and requested accurately.",
+    "why": "You pass on what clients and colleagues said all the time: in meetings, in emails and in IELTS Speaking. Accurate reported speech makes you sound precise and stops you from misquoting someone.",
+    "warmup": "What did the last client you spoke to ask you for? Tell a colleague in one sentence, starting with 'She asked me ...' or 'He said ...'.",
+    "teach": [
+      {
+        "heading": "Statements: say, tell and backshift",
+        "body": "When we report what someone said, we usually move the tense one step back, because the speaking happened in the past. This is called backshift.\n\n- 'I'm busy.' becomes She said she was busy.\n- 'We will send it.' becomes They said they would send it.\n- 'I've finished.' becomes He said he had finished.\n- 'We can help.' becomes They said they could help.\n\nBackshift is optional when the fact is still true or the news is very recent: 'She said she's in Dallas this week' is fine on the same day.\n\nUse tell with a person and say without one: 'He told me he was late.' 'He said he was late.' Never 'he said me'."
+      },
+      {
+        "heading": "Reporting questions",
+        "body": "Reported questions use statement word order. There is no do, does or did, and no question mark.\n\n- Yes/no questions use if or whether: 'Can you send the slides?' becomes She asked if I could send the slides. 'Did you sign it?' becomes He asked whether I had signed it.\n- Wh- questions keep the question word: 'Where are the files?' becomes She asked where the files were, not 'where were the files'. 'When does it start?' becomes He asked when it started.\n\nUseful frames: She wanted to know if ... / He asked me whether ... / They were wondering when ..."
+      },
+      {
+        "heading": "Reporting requests and instructions",
+        "body": "For requests and instructions, use ask or tell + person + to + verb. For the negative, put not before to.\n\n- 'Please wait in the lobby.' becomes They told us to wait in the lobby.\n- 'Could you call me back?' becomes She asked me to call her back.\n- 'Don't share the link.' becomes He told us not to share the link.\n\nThis is shorter and more natural than repeating the exact words. When you don't want to name the person, use the passive: 'I was told to wait.' 'I was told that the price had changed.'"
+      },
+      {
+        "heading": "Time and place words",
+        "body": "If the time or place has changed since the words were spoken, change the words that point to them.\n\n- today becomes that day\n- tomorrow becomes the next day or the following day\n- yesterday becomes the day before\n- next week becomes the following week\n- here becomes there, and this becomes that\n\nUse common sense. If a client said 'I'll call you tomorrow' this morning and you report it the same day, say 'She said she'd call tomorrow.' Change these words only when the speaker's time and yours are different."
+      }
+    ],
+    "examples": [
+      { "text": "She said they'd be about ten minutes late.", "note": "Statement with backshift: will becomes would." },
+      { "text": "He asked whether we could move the call to Thursday.", "note": "Yes/no question with whether." },
+      { "text": "The client wanted to know if the price included shipping.", "note": "Statement word order after if." },
+      { "text": "They told us to wait until the legal team had reviewed it.", "note": "Instruction: told + person + to." },
+      { "text": "He mentioned that the budget had been cut.", "note": "Reporting something said in passing." },
+      { "text": "I was told that the order had already shipped.", "note": "Passive: the source is not named." }
+    ],
+    "language": [
+      { "phrase": "she said they'd be late", "meaning": "reporting a statement with backshift (will becomes would)", "example": "She said they'd be late because of traffic." },
+      { "phrase": "he asked whether we could", "meaning": "reporting a yes/no question", "example": "He asked whether we could deliver a week early." },
+      { "phrase": "they told us to wait", "meaning": "reporting an instruction", "example": "They told us to wait for the final approval." },
+      { "phrase": "she wanted to know if", "meaning": "a soft way to report a question", "example": "She wanted to know if the warranty covered parts." },
+      { "phrase": "he mentioned that", "meaning": "reporting something said briefly or in passing", "example": "He mentioned that they're hiring a new project manager." },
+      { "phrase": "I was told that", "meaning": "reporting information without naming the source", "example": "I was told that the invoice had already been paid." }
+    ],
+    "mistakes": [
+      { "wrong": "She asked me where were the files.", "right": "She asked me where the files were.", "why": "Reported questions use statement word order: subject before verb." },
+      { "wrong": "He said me that the price was final.", "right": "He told me that the price was final.", "why": "say does not take a person directly. Use tell someone, or say to someone." },
+      { "wrong": "The client asked me did I receive the invoice.", "right": "The client asked me if I had received the invoice.", "why": "Yes/no questions are reported with if or whether, and without did." }
+    ],
+    "practice": [
+      { "id": "l046-p1", "kind": "mc", "prompt": "She asked me where ____.", "options": ["the files were", "were the files", "are the files"], "answer": "the files were", "explanation": "Reported questions use statement word order." },
+      { "id": "l046-p2", "kind": "mc", "prompt": "He ____ me that the shipment was delayed.", "options": ["told", "said", "explained"], "answer": "told", "explanation": "tell takes a person directly; say and explain do not." },
+      { "id": "l046-p3", "kind": "mc", "prompt": "The manager told us ____ the client directly.", "options": ["not to contact", "don't contact", "not contacting"], "answer": "not to contact", "explanation": "Negative instructions are reported with not to + verb." },
+      { "id": "l046-p4", "kind": "mc", "prompt": "Direct: 'Can you send the slides?' Reported: She asked ____ I could send the slides.", "options": ["if", "that", "do", "what"], "answer": "if", "explanation": "Yes/no questions are reported with if or whether." },
+      { "id": "l046-p5", "kind": "gap", "prompt": "Direct: 'We will finish on Friday.' Reported with backshift: They said they ____ finish on Friday.", "answer": "would", "accept": [], "explanation": "With backshift, will becomes would." },
+      { "id": "l046-p6", "kind": "gap", "prompt": "Direct: 'Where do you work?' Reported with backshift: He asked me where I ____. (work)", "answer": "worked", "accept": [], "explanation": "Present simple moves back to past simple, with no do." },
+      { "id": "l046-p7", "kind": "gap", "prompt": "Direct: 'Please wait in the lobby.' Reported: They told us ____ in the lobby. (two words)", "answer": "to wait", "accept": [], "explanation": "Instructions are reported with told + person + to + verb." },
+      { "id": "l046-p8", "kind": "correct", "prompt": "She asked me what time does the meeting start.", "answer": "She asked me what time the meeting started.", "accept": ["She asked me what time the meeting starts."], "explanation": "Reported questions drop does and use statement word order." }
+    ],
+    "produce": { "mode": "write", "task": "Use today's language to report a recent conversation with a client or colleague: one thing they said, one question they asked, one thing they asked you to do, and one thing you were told.", "sentences": 5 },
+    "exit": [
+      { "id": "l046-e1", "kind": "mc", "prompt": "He asked me ____ I had signed the contract.", "options": ["whether", "that", "did", "what"], "answer": "whether", "explanation": "A reported yes/no question uses whether or if." },
+      { "id": "l046-e2", "kind": "gap", "prompt": "Direct: 'Don't share the link.' Reported: She told us ____ the link. (three words)", "answer": "not to share", "accept": [], "explanation": "Negative instructions: told + person + not to + verb." },
+      { "id": "l046-e3", "kind": "correct", "prompt": "He asked me where was the invoice.", "answer": "He asked me where the invoice was.", "accept": ["He asked me where the invoice is."], "explanation": "Reported questions put the subject before the verb." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: reported statements, questions and requests", "query": "reported speech statements questions requests english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: wanted to know if", "phrase": "wanted to know if" }
+    ],
+    "homework": "After your next call or meeting today, write three sentences in your notes reporting what was said: one with said, one with asked if or whether, and one with told me to."
+  },
+  {
+    "id": "lesson-047",
+    "number": 47,
+    "week": 10,
+    "stage": 1,
+    "focus": "function",
+    "title": "Summarizing meetings and follow-up emails",
+    "objective": "By the end of this lesson you can write a follow-up email that summarizes decisions, action items and next steps.",
+    "why": "A clear follow-up email turns a conversation into a record: everyone knows what was decided and who does what by when. Clients notice suppliers who send one the same day, and it prevents arguments later.",
+    "warmup": "Think of your last client call. If you had one minute to write down its three most important outcomes, what would they be?",
+    "teach": [
+      {
+        "heading": "The shape of a good follow-up",
+        "body": "A follow-up email has a fixed shape. Keep it short enough to read on a phone.\n\n- Subject line with the topic and date: 'Follow-up: website redesign call, May 6'\n- Opening: thank them and say why you are writing. 'Thanks again for today's call. Here's a quick summary of what we agreed.'\n- Decisions: what was agreed, with numbers and dates.\n- Action items: who does what by when.\n- Next steps: the next meeting or milestone.\n- Close: invite corrections and end warmly.\n\nSend it the same day, while everyone still remembers the details."
+      },
+      {
+        "heading": "Summarizing decisions",
+        "body": "Report decisions clearly and specifically.\n\n- 'As discussed, we'll move the launch to June 3.'\n- 'To recap: we agreed on a budget of $18,000 and a four-week timeline.'\n- 'We decided to drop the mobile app from phase one.'\n\nAs discussed is a compact way to say 'this is what we talked about'. Note the grammar: we discussed the budget, never discussed about the budget.\n\nBe concrete. 'We talked about the timeline' tells the reader nothing. 'We agreed to deliver the first draft by May 20' is a real decision."
+      },
+      {
+        "heading": "Action items and next steps",
+        "body": "An action item needs three things: an owner, a task and a date. Start with the person's name and use will.\n\n- 'Ken will send the revised quote by Friday, May 10.'\n- 'Our team will share the first designs by May 17.'\n- 'Lisa will confirm the delivery address by Wednesday.'\n\nAvoid vague passive sentences like 'The quote will be sent soon.' Nobody owns them, so nobody does them.\n\nA short list works well: 'The action items are:' followed by one line per task. Then add the next steps: 'Next steps: we'll review the designs together on May 20.'"
+      },
+      {
+        "heading": "Inviting corrections",
+        "body": "End by asking the reader to check your summary. This is polite, and it protects you: if nobody corrects anything, your summary becomes the shared record.\n\n- 'Please correct me if I've missed anything.'\n- 'Let me know if anything here doesn't match your notes.'\n- 'If I've misunderstood anything, just let me know.'\n\nThen close warmly: 'Looking forward to the next steps.' or 'Talk soon.'"
+      }
+    ],
+    "examples": [
+      { "text": "Thanks again for today's call. Here's a quick recap of what we agreed.", "note": "Opening." },
+      { "text": "As discussed, the first payment will be due on signing.", "note": "A decision." },
+      { "text": "To recap: the launch moves to June 3, and the budget stays at $18,000.", "note": "Two decisions in one line." },
+      { "text": "Ken will send the revised estimate by Thursday, May 9.", "note": "Owner, task, date." },
+      { "text": "Next steps: we'll review the draft together on Monday at 10 a.m. ET.", "note": "The next milestone." },
+      { "text": "Please correct me if I've missed anything.", "note": "Inviting corrections." }
+    ],
+    "language": [
+      { "phrase": "thanks again for today's call", "meaning": "a warm first line for a follow-up email", "example": "Thanks again for today's call. It was great to finally meet the whole team." },
+      { "phrase": "as discussed", "meaning": "as we talked about in the meeting", "example": "As discussed, we'll send the contract by Friday." },
+      { "phrase": "to recap", "meaning": "to summarize the main points briefly", "example": "To recap, we agreed on three changes to the design." },
+      { "phrase": "next steps", "meaning": "what will happen after this meeting", "example": "Next steps: we'll share the first draft on May 17." },
+      { "phrase": "the action items are", "meaning": "these are the tasks, with owners and dates", "example": "The action items are: Ana will update the budget, and I'll book the next call." },
+      { "phrase": "please correct me if I've missed anything", "meaning": "please check that my summary is complete and right", "example": "That's everything on my side. Please correct me if I've missed anything." }
+    ],
+    "mistakes": [
+      { "wrong": "As we discussed about, the budget is $18,000.", "right": "As we discussed, the budget is $18,000.", "why": "discuss takes a direct object: discuss something, never discuss about something." },
+      { "wrong": "Thanks for the today's call.", "right": "Thanks for today's call.", "why": "today's already works like a determiner, so don't add the." },
+      { "wrong": "The quote will be sent soon.", "right": "Ken will send the quote by Friday, May 10.", "why": "Action items need an owner and a date, so use the person's name and a specific deadline." }
+    ],
+    "practice": [
+      { "id": "l047-p1", "kind": "mc", "prompt": "Thanks again for ____ call.", "options": ["today's", "the today", "today"], "answer": "today's", "explanation": "today's call is the natural possessive form." },
+      { "id": "l047-p2", "kind": "mc", "prompt": "As we ____, the launch will move to June 3.", "options": ["discussed", "discussed about", "have discussed about"], "answer": "discussed", "explanation": "discuss never takes about." },
+      { "id": "l047-p3", "kind": "mc", "prompt": "Which action item is clearest? ____", "options": ["Ken will send the revised quote by Friday, May 10.", "The quote will be sent soon.", "Someone should look at the quote."], "answer": "Ken will send the revised quote by Friday, May 10.", "explanation": "A clear action item has an owner, a task and a date." },
+      { "id": "l047-p4", "kind": "mc", "prompt": "____: we agreed on the budget, the timeline and the next review date.", "options": ["To recap", "For recap", "Recapping of"], "answer": "To recap", "explanation": "to recap is the fixed phrase for a short summary." },
+      { "id": "l047-p5", "kind": "gap", "prompt": "Please correct me if I've ____ anything. (miss)", "answer": "missed", "accept": [], "explanation": "Present perfect: I've missed." },
+      { "id": "l047-p6", "kind": "gap", "prompt": "____ discussed, we'll start testing on Monday. (one word)", "answer": "As", "accept": [], "explanation": "as discussed refers back to the conversation." },
+      { "id": "l047-p7", "kind": "gap", "prompt": "The ____ steps are to finalize the design and book a review call. (what happens after the meeting)", "answer": "next", "accept": [], "explanation": "next steps are what happens after the meeting." },
+      { "id": "l047-p8", "kind": "correct", "prompt": "We discussed about the new timeline and agreed on June 3.", "answer": "We discussed the new timeline and agreed on June 3.", "accept": ["We talked about the new timeline and agreed on June 3."], "explanation": "discuss takes a direct object without about." }
+    ],
+    "produce": { "mode": "write", "task": "Use today's language to write a follow-up email after a real or recent client call: thank them, recap two decisions, list two action items with owners and dates, give the next step, and invite corrections.", "sentences": 6 },
+    "exit": [
+      { "id": "l047-e1", "kind": "mc", "prompt": "Which action item is best for a follow-up email? ____", "options": ["Maria will update the budget by Tuesday, June 4.", "The budget needs updating.", "Budget: to be looked at."], "answer": "Maria will update the budget by Tuesday, June 4.", "explanation": "It has an owner, a task and a date." },
+      { "id": "l047-e2", "kind": "gap", "prompt": "To ____, we agreed to move the launch to June 3. (one word)", "answer": "recap", "accept": ["summarize"], "explanation": "to recap introduces a short summary of decisions." },
+      { "id": "l047-e3", "kind": "correct", "prompt": "Thanks for the today's call.", "answer": "Thanks for today's call.", "accept": ["Thanks for the call today."], "explanation": "Don't use the before today's." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: writing a follow-up email after a meeting", "query": "how to write a follow up email after a meeting" },
+      { "type": "youglish", "label": "Hear it: to recap", "phrase": "to recap" },
+      { "type": "source", "label": "Read: Harvard Business Review", "id": "src-18" }
+    ],
+    "homework": "After your next meeting or call, send a follow-up email within two hours using today's shape: thanks, recap, action items with owners and dates, next steps, and an invitation to correct you."
+  },
+  {
+    "id": "lesson-048",
+    "number": 48,
+    "week": 10,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Reporting verbs and their patterns",
+    "objective": "By the end of this lesson you can use reporting verbs like admit, insist, deny and urge with the right grammar pattern.",
+    "why": "said and asked are fine, but verbs like admit, insist and urge also tell the reader how something was said. They make your IELTS writing more precise and your reports of client conversations more accurate, but each verb has its own pattern.",
+    "warmup": "A supplier told you, 'Yes, OK, it was our mistake.' Which single verb could you use to report that, and what grammar follows it?",
+    "teach": [
+      {
+        "heading": "Verb + -ing",
+        "body": "Some reporting verbs are followed by an -ing form.\n\n- admit: 'The supplier admitted making a mistake.'\n- deny: 'He denied receiving the email.'\n- suggest: 'She suggested moving the call to Thursday.'\n- recommend: 'They recommended upgrading the server.'\n\nTo show that the action happened earlier, use having + past participle: 'He denied having seen the report.'\n\nWatch suggest: never 'suggest someone to do'. Say 'She suggested calling the client' or 'She suggested that I call the client', with the base verb call, not calls."
+      },
+      {
+        "heading": "Verb + preposition + -ing",
+        "body": "Some verbs need a preposition first, then -ing.\n\n- insist on: 'The client insisted on reviewing every page.'\n- apologize for: 'They apologized for sending the wrong file.'\n- object to: 'The team objected to working weekends.'\n- accuse someone of: 'She accused us of ignoring her emails.'\n- thank someone for: 'He thanked us for helping.'\n\nThe preposition is not optional. 'He insisted to pay' is a common B2 mistake. Say 'He insisted on paying.'"
+      },
+      {
+        "heading": "Verb (+ person) + to + verb",
+        "body": "Some verbs take a person and then to + verb. They report advice, warnings and pressure.\n\n- urge: 'Our lawyer urged us to wait before signing.'\n- advise: 'They advised us to get a second quote.'\n- remind: 'She reminded me to send the invoice.'\n- warn: 'He warned us not to miss the deadline.'\n\nOthers take to + verb with no person in between:\n- agree, refuse, offer, promise: 'The vendor refused to lower the price.'\n- claim: 'He claimed to be the owner.' 'She claimed to have sent it.'"
+      },
+      {
+        "heading": "Verb + that clause",
+        "body": "Many verbs simply take that + a full clause.\n\n- point out that: 'She pointed out that the totals didn't match.'\n- claim that: 'The company claims that its product is faster.'\n- explain that: 'He explained that the shipment was stuck in customs.'\n- confirm that, admit that, insist that: 'He insisted that the price was fair.'\n\nNote that explain does not take a person directly. Say 'He explained to me that ...' or 'He explained that ...', never 'He explained me ...'."
+      }
+    ],
+    "examples": [
+      { "text": "The vendor admitted making an error on the invoice.", "note": "admit + -ing" },
+      { "text": "She insisted on paying for dinner.", "note": "insist on + -ing" },
+      { "text": "He denied having received the second email.", "note": "deny + having + past participle" },
+      { "text": "The company claimed to be the market leader.", "note": "claim + to + verb" },
+      { "text": "Our accountant urged us to file early.", "note": "urge + person + to + verb" },
+      { "text": "Ana pointed out that the deadline fell on a holiday.", "note": "point out + that clause" }
+    ],
+    "language": [
+      { "phrase": "admitted making", "meaning": "agreed that they did something wrong", "example": "The supplier admitted making a mistake with the quantities." },
+      { "phrase": "insisted on", "meaning": "demanded something firmly and would not accept no", "example": "The client insisted on a face-to-face meeting." },
+      { "phrase": "denied having", "meaning": "said they did not do something in the past", "example": "He denied having seen the final contract." },
+      { "phrase": "claimed to be", "meaning": "said they were something, which may not be true", "example": "The caller claimed to be from our bank." },
+      { "phrase": "urged us to", "meaning": "strongly advised us to", "example": "The consultant urged us to act before prices rose." },
+      { "phrase": "pointed out that", "meaning": "drew attention to a fact", "example": "She pointed out that the totals didn't match." },
+      { "phrase": "apologized for", "meaning": "said sorry for something", "example": "They apologized for the delay in shipping." }
+    ],
+    "mistakes": [
+      { "wrong": "She suggested me to call the client.", "right": "She suggested that I call the client.", "why": "suggest never takes a person + to. Use suggest + -ing, or suggest that + subject + base verb." },
+      { "wrong": "He insisted to pay the full amount.", "right": "He insisted on paying the full amount.", "why": "insist is followed by on + -ing, or by a that clause." },
+      { "wrong": "They explained us the new process.", "right": "They explained the new process to us.", "why": "explain does not take a person directly. Use explain something to someone." }
+    ],
+    "practice": [
+      { "id": "l048-p1", "kind": "mc", "prompt": "The vendor denied ____ the email.", "options": ["receiving", "to receive", "that receive"], "answer": "receiving", "explanation": "deny is followed by an -ing form." },
+      { "id": "l048-p2", "kind": "mc", "prompt": "She insisted ____ the contract herself.", "options": ["on reviewing", "to review", "reviewing"], "answer": "on reviewing", "explanation": "insist takes on + -ing." },
+      { "id": "l048-p3", "kind": "mc", "prompt": "Our lawyer urged ____ before signing.", "options": ["us to wait", "us waiting", "that us wait"], "answer": "us to wait", "explanation": "urge takes a person + to + verb." },
+      { "id": "l048-p4", "kind": "mc", "prompt": "He suggested ____ the meeting to Thursday.", "options": ["moving", "us to move", "to move"], "answer": "moving", "explanation": "suggest takes -ing, never person + to or to + verb." },
+      { "id": "l048-p5", "kind": "gap", "prompt": "The supplier admitted ____ a mistake on the invoice. (make)", "answer": "making", "accept": ["having made"], "explanation": "admit is followed by -ing, or having + past participle." },
+      { "id": "l048-p6", "kind": "gap", "prompt": "The client apologized ____ the late reply.", "answer": "for", "accept": [], "explanation": "The pattern is apologize for something." },
+      { "id": "l048-p7", "kind": "gap", "prompt": "She pointed ____ that the figures didn't match.", "answer": "out", "accept": [], "explanation": "point out that introduces a fact you draw attention to." },
+      { "id": "l048-p8", "kind": "correct", "prompt": "He explained me why the shipment was late.", "answer": "He explained to me why the shipment was late.", "accept": ["He explained why the shipment was late."], "explanation": "explain needs to before the person." }
+    ],
+    "produce": { "mode": "write", "task": "Use today's language to report a recent disagreement or negotiation at work, using at least four different reporting verbs, for example admit, insist on, urge, point out or deny.", "sentences": 5 },
+    "exit": [
+      { "id": "l048-e1", "kind": "mc", "prompt": "The contractor refused ____ the extra cost.", "options": ["to pay", "paying", "on paying"], "answer": "to pay", "explanation": "refuse is followed by to + verb." },
+      { "id": "l048-e2", "kind": "gap", "prompt": "The manager reminded us ____ our timesheets by Friday. (submit)", "answer": "to submit", "accept": [], "explanation": "remind takes a person + to + verb." },
+      { "id": "l048-e3", "kind": "correct", "prompt": "She suggested me to call the client directly.", "answer": "She suggested that I call the client directly.", "accept": ["She suggested I call the client directly.", "She suggested calling the client directly.", "She suggested that I should call the client directly."], "explanation": "suggest takes -ing or a that clause, never person + to." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: reporting verb patterns", "query": "reporting verbs patterns admit deny insist suggest english grammar" },
+      { "type": "dictionary", "label": "Look up: insist", "word": "insist" },
+      { "type": "youglish", "label": "Hear it: pointed out that", "phrase": "pointed out that" }
+    ],
+    "homework": "Read one news article today and find three reporting verbs other than said. Write down each one with the words that follow it, for example 'denied having ...' or 'urged officials to ...'."
+  },
+  {
+    "id": "lesson-049",
+    "number": 49,
+    "week": 10,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Listening: predicting answers and avoiding distractors",
+    "objective": "By the end of this lesson you can predict the type of answer before you hear it and avoid common IELTS listening traps.",
+    "why": "In IELTS Listening you hear each recording only once, so the work you do before the audio starts decides your score. The test also hides deliberate traps, and avoiding them is the difference between Band 7 and Band 8-9.",
+    "warmup": "When someone on a call gives you a phone number or an address, what do you do to make sure you get it exactly right?",
+    "teach": [
+      {
+        "heading": "Before the audio: read and predict",
+        "body": "You get a short time to read the questions before each part. Use every second.\n\n- Underline the keywords in each question.\n- Predict the type of answer: a number, a date, a name, a place, a noun, an adjective?\n- Predict the meaning if you can. 'Cost of the course: $[gap]' needs a price. 'Bring a [gap] to class' needs a thing.\n- Look at the grammar around the gap. 'an [gap]' means the answer starts with a vowel sound. 'two [gap]' needs a plural noun.\n\nPredicting tells your ear exactly what to catch."
+      },
+      {
+        "heading": "Distractors: the speaker changes their mind",
+        "body": "IELTS speakers often give one answer, then correct it. The first piece of information you hear is frequently wrong.\n\n- 'The meeting's on Tuesday. Oh, actually, no, they moved it to Thursday.'\n- 'It's 25, sorry, I mean 35 Lake Road.'\n- 'We were going to take the bus, but in the end we drove.'\n\nListen for correction signals: actually, sorry, I mean, no wait, on second thought, in the end, originally. Never write the first answer and stop listening. Wait until the speaker moves on to the next point."
+      },
+      {
+        "heading": "Spelling, numbers and word limits",
+        "body": "Names and addresses are often spelled out letter by letter. Practice the alphabet until confusing letters like a, e, i and g, j are automatic. Speakers say 'double L' for ll, and often 'oh' for zero in phone numbers.\n\nRead the word limit in the instructions. If it says NO MORE THAN TWO WORDS AND/OR A NUMBER:\n- 'leather bag' is fine; 'a small leather bag' is wrong, even though the meaning is right.\n- articles count as words, so leave them out when they aren't needed.\n- a number written in digits counts as a number, not a word.\n\nSpelling must be correct, and plurals matter: 'chairs' and 'chair' are different answers."
+      }
+    ],
+    "examples": [
+      { "text": "The gap says 'an [gap]', so I'm listening for a noun that starts with a vowel sound.", "note": "Using grammar to predict." },
+      { "text": "She said Tuesday first, but then corrected it to Thursday.", "note": "The first answer was a distractor." },
+      { "text": "His surname was spelled out letter by letter: P-A-R-R-I-S-H.", "note": "Spelling must be exact." },
+      { "text": "The instructions said no more than two words, so I wrote 'leather bag', not 'a small leather bag'.", "note": "Respecting the word limit." },
+      { "text": "Let's say ten. Actually, on second thought, make it eleven.", "note": "A typical correction signal." }
+    ],
+    "language": [
+      { "phrase": "predict the answer type", "meaning": "guess whether the answer will be a number, name, noun and so on", "example": "Before the audio starts, predict the answer type for each gap." },
+      { "phrase": "listen for corrections", "meaning": "pay attention when a speaker changes what they said", "example": "Listen for corrections like 'actually' and 'sorry, I mean'." },
+      { "phrase": "spelled out letter by letter", "meaning": "said one letter at a time", "example": "Her surname was spelled out letter by letter." },
+      { "phrase": "the speaker changes their mind", "meaning": "the speaker first says one thing, then another", "example": "The speaker changes their mind about the date, so Tuesday is a trap." },
+      { "phrase": "word limit", "meaning": "the maximum number of words allowed in an answer", "example": "Check the word limit before you write anything." },
+      { "phrase": "no more than two words", "meaning": "one or two words, never three", "example": "Write no more than two words for each answer." },
+      { "phrase": "on second thought", "meaning": "used when you change your mind", "example": "Let's meet at ten. On second thought, eleven works better." }
+    ],
+    "mistakes": [
+      { "wrong": "I wrote 'a small leather bag' because the limit was two words.", "right": "I wrote 'leather bag' because the limit was two words.", "why": "Articles and adjectives count as words. Four words break a two-word limit even if the meaning is right." },
+      { "wrong": "I wrote Tuesday because I heard it first.", "right": "I wrote Thursday because the speaker corrected it.", "why": "The first answer is often a distractor. Wait until the speaker finishes the point." }
+    ],
+    "practice": [
+      { "id": "l049-p1", "kind": "mc", "prompt": "Form: 'Course fee: $[gap] per month.' Before the audio, you predict that the answer is a ____.", "options": ["number", "name", "place"], "answer": "number", "explanation": "A dollar sign tells you the answer is a price, which is a number." },
+      { "id": "l049-p2", "kind": "mc", "prompt": "Audio: 'The meeting was on Tuesday, but they moved it to Thursday.' Meeting day: ____", "options": ["Tuesday", "Thursday", "Wednesday"], "answer": "Thursday", "explanation": "Tuesday is a distractor; the final information is Thursday." },
+      { "id": "l049-p3", "kind": "mc", "prompt": "Instructions: NO MORE THAN TWO WORDS. Which answer breaks the rule? ____", "options": ["train station", "the old train station", "Main Street"], "answer": "the old train station", "explanation": "It has four words, so it breaks the limit." },
+      { "id": "l049-p4", "kind": "mc", "prompt": "Which word often signals that a speaker is correcting what they just said? ____", "options": ["actually", "also", "then"], "answer": "actually", "explanation": "actually often introduces a correction." },
+      { "id": "l049-p5", "kind": "gap", "prompt": "Audio: 'It's 25, sorry, I mean 35 Lake Road.' Address: ____ Lake Road", "answer": "35", "accept": ["thirty-five"], "explanation": "sorry, I mean signals the correction: 35." },
+      { "id": "l049-p6", "kind": "gap", "prompt": "Audio: 'My surname's Hollis, that's H-O-double L-I-S.' Surname: ____", "answer": "Hollis", "accept": [], "explanation": "double L means two l's together." },
+      { "id": "l049-p7", "kind": "gap", "prompt": "Audio: 'We were going to stay at the Plaza, but we ended up at the Grand.' Hotel they stayed at: the ____", "answer": "Grand", "accept": [], "explanation": "ended up signals the final answer; the Plaza is a distractor." },
+      { "id": "l049-p8", "kind": "correct", "prompt": "In IELTS Listening, the first answer the speaker gives is always correct.", "answer": "In IELTS Listening, the first answer the speaker gives is not always correct.", "accept": ["In IELTS Listening, the first answer the speaker gives isn't always correct."], "explanation": "Speakers often correct themselves, so the first answer can be a distractor." }
+    ],
+    "produce": { "mode": "say", "task": "Use today's language to explain to a study partner your plan for the reading time before an IELTS Listening section, and how you will deal with a speaker who changes their mind.", "sentences": 4 },
+    "exit": [
+      { "id": "l049-e1", "kind": "mc", "prompt": "Audio: 'Let's say 10 a.m. Oh, no wait, I have a call then. Make it 11.' Meeting time: ____", "options": ["10 a.m.", "11 a.m.", "1 p.m."], "answer": "11 a.m.", "explanation": "no wait signals a correction, so 10 a.m. is the distractor." },
+      { "id": "l049-e2", "kind": "mc", "prompt": "Instructions: ONE WORD ONLY. Audio: 'She works as a nurse at the city hospital.' Job: ____", "options": ["nurse", "a nurse", "hospital nurse"], "answer": "nurse", "explanation": "Only one word is allowed, and the article counts as a word." },
+      { "id": "l049-e3", "kind": "gap", "prompt": "Audio: 'The code is B-4-7, sorry, B-4-9.' Code: ____", "answer": "B49", "accept": ["B-4-9", "B 4 9", "B-49"], "explanation": "sorry signals the correction: B49." }
+    ],
+    "resources": [
+      { "type": "source", "label": "Practice: free IELTS listening tests", "id": "src-29" },
+      { "type": "youtube", "label": "Watch: IELTS listening distractors", "query": "IELTS listening tips distractors predicting answers" },
+      { "type": "youglish", "label": "Hear it: on second thought", "phrase": "on second thought" }
+    ],
+    "homework": "Do one section of an official IELTS listening practice test. Before you press play, write your prediction (number, name, noun and so on) next to each gap, then check how many predictions were right."
+  },
+  {
+    "id": "lesson-050",
+    "number": 50,
+    "week": 10,
+    "stage": 1,
+    "focus": "speech",
+    "title": "American vowel sounds",
+    "objective": "By the end of this lesson you can hear and produce the key American vowel contrasts that change meaning.",
+    "why": "Vowel mistakes change meaning: 'I can come' and 'I can't come' are opposites, and a client may hear 'bed' when you said 'bad'. Clear vowels also lift your IELTS pronunciation score, because examiners reward speech that is easy to understand.",
+    "warmup": "Say 'I can come' and 'I can't come' out loud. Apart from the t, what is different about the two sentences?",
+    "teach": [
+      {
+        "heading": "The American short a: bad, plan, can't",
+        "body": "The vowel in bad, plan, stand, class and can't is the American short a. Drop your jaw, spread your lips a little and keep your tongue low and forward. It is more open than the e in bed.\n\n- bad / bed\n- man / men\n- sad / said\n\nCan vs can't: in a sentence, can is usually unstressed and reduced to a quick 'kn': 'I kn come.' Can't keeps the full, stressed short a: 'I KAANT come.' The final t is often not released, so Americans hear the difference mainly in the vowel and the stress, not in the t."
+      },
+      {
+        "heading": "cot and caught, law and lot",
+        "body": "British English has a rounded 'o' in lot and hot. American English uses an open 'ah' instead: lot, hot, job, stop and project have the same 'ah' as father.\n\nIn much of the US, especially the West, cot and caught sound exactly the same, and so do Don and Dawn. Other Americans keep a slightly rounder vowel in caught, law and talk. Both are standard American.\n\nA safe model for you: use the open 'ah' for lot, and either 'ah' or a slightly rounded 'aw' for law. Avoid a short, tight, rounded 'o' in lot, which sounds foreign to American ears."
+      },
+      {
+        "heading": "Short and long: ship and sheep, full and fool",
+        "body": "These pairs differ in length and in muscle tension.\n\n- sheep, seat, leave: long and tense. Smile slightly and hold the sound.\n- ship, sit, live: short and relaxed. Don't smile; let the tongue drop a little.\n- fool, pool, food: long and tense. Round your lips tightly.\n- full, pull, look: short and relaxed. Lips only loosely rounded.\n\nThese matter at work: 'I'll leave on Friday' and 'I'll live on Friday' mean very different things, and 'full' said like 'fool' can sound like an insult."
+      },
+      {
+        "heading": "The schwa: the weak 'uh'",
+        "body": "The most common vowel sound in English is the schwa, a short, relaxed 'uh'. It appears in unstressed syllables, whatever the spelling.\n\n- about: uh-BOUT\n- today: tuh-DAY\n- problem: PRAH-bluhm\n- banana: buh-NAN-uh\n\nAmericans stress one syllable strongly and weaken the others to schwa. If you give every vowel its full sound, your English sounds slow and choppy. Small words get schwa too: to, a, for, can and of usually sound like 'tuh', 'uh', 'fer', 'kn' and 'uv' in normal speech."
+      }
+    ],
+    "examples": [
+      { "text": "I can't make it on Friday, but I can do Monday.", "note": "can't: full, stressed vowel. can: weak." },
+      { "text": "The plan was bad, but the team handled it well.", "note": "Three American short a sounds." },
+      { "text": "We need to leave by six, so let's sit down and plan the day.", "note": "Long leave, short sit." },
+      { "text": "The pool was full, so we used the other one.", "note": "Long pool, short full." },
+      { "text": "I got a lot of calls about the project.", "note": "Open American 'ah' in got, lot and project." },
+      { "text": "Today we'll talk about a problem.", "note": "Schwa in to-, a- and -lem." }
+    ],
+    "language": [
+      { "phrase": "can't vs can", "meaning": "can't has a full, stressed short a; can is usually weak 'kn'", "example": "I can't come on Friday, but I can come on Monday." },
+      { "phrase": "cot and caught", "meaning": "a pair that many Americans pronounce the same", "example": "In California, cot and caught usually sound identical." },
+      { "phrase": "bad vs bed", "meaning": "open American short a vs the e in bed", "example": "It wasn't a bad deal at all." },
+      { "phrase": "full vs fool", "meaning": "short, relaxed vowel vs long, rounded vowel", "example": "My inbox is full, so I'll delete some old emails." },
+      { "phrase": "ship vs sheep", "meaning": "short, relaxed vowel vs long, tense vowel", "example": "We'll ship the order tomorrow morning." },
+      { "phrase": "law and lot", "meaning": "lot always has an open 'ah'; for many Americans law has the same vowel, and others round it slightly to 'aw'", "example": "The new law affects a lot of our clients." }
+    ],
+    "mistakes": [
+      { "wrong": "Saying can't with a weak, short vowel, so it sounds like 'I kn come'.", "right": "Say can't with a full, stressed short a: 'I KAANT come.'", "why": "Americans often don't release the final t, so the vowel and stress carry the meaning. A weak vowel sounds like can." },
+      { "wrong": "Pronouncing live and leave the same, both short.", "right": "Make leave long and tense, and live short and relaxed.", "why": "Length and tension change the word, and the wrong one can change your meaning." },
+      { "wrong": "Giving every vowel a full sound: 'BA-NA-NA'.", "right": "Weaken unstressed vowels to schwa: 'buh-NAN-uh'.", "why": "Full vowels everywhere make speech sound slow and choppy to American ears." }
+    ],
+    "practice": [
+      { "id": "l050-p1", "kind": "mc", "prompt": "Which word has the same vowel as 'bad'? ____", "options": ["plan", "bed", "bead", "bought"], "answer": "plan", "explanation": "bad and plan both have the American short a." },
+      { "id": "l050-p2", "kind": "mc", "prompt": "In 'I can help you,' the word can is usually ____.", "options": ["unstressed", "stressed", "silent"], "answer": "unstressed", "explanation": "In a positive sentence, can is weak, with a schwa." },
+      { "id": "l050-p3", "kind": "mc", "prompt": "Which word has the long, tense vowel of 'sheep'? ____", "options": ["leave", "live", "ship", "sit"], "answer": "leave", "explanation": "leave has the long vowel; live, ship and sit are short." },
+      { "id": "l050-p4", "kind": "mc", "prompt": "Which word has the short, relaxed vowel of 'full'? ____", "options": ["pull", "pool", "fool", "food"], "answer": "pull", "explanation": "full and pull share the short vowel; pool, fool and food are long." },
+      { "id": "l050-p5", "kind": "gap", "prompt": "For many Americans, cot and ____ sound exactly the same.", "answer": "caught", "accept": [], "explanation": "cot and caught merge in much of the US." },
+      { "id": "l050-p6", "kind": "gap", "prompt": "The weak 'uh' sound in the first syllable of 'about' is called the ____.", "answer": "schwa", "accept": [], "explanation": "The schwa is the most common vowel sound in English." },
+      { "id": "l050-p7", "kind": "gap", "prompt": "In each pair (sit/seat, live/leave, ship/sheep), the ____ word has the long, tense vowel. (first or second)", "answer": "second", "accept": [], "explanation": "seat, leave and sheep are long and tense." },
+      { "id": "l050-p8", "kind": "correct", "prompt": "We need to live the office by six.", "answer": "We need to leave the office by six.", "accept": [], "explanation": "leave (long vowel) means go away from; live (short vowel) means reside." }
+    ],
+    "produce": { "mode": "say", "task": "Use today's language to record four sentences about your week that include can and can't, a long/short pair such as leave and live, and the word problem with a schwa. Listen back and check each vowel.", "sentences": 4 },
+    "exit": [
+      { "id": "l050-e1", "kind": "mc", "prompt": "Which word has the same vowel as 'can't' in American English? ____", "options": ["bad", "bed", "bud"], "answer": "bad", "explanation": "can't and bad share the American short a." },
+      { "id": "l050-e2", "kind": "mc", "prompt": "Which word has the long, rounded vowel of 'fool'? ____", "options": ["pool", "pull", "full"], "answer": "pool", "explanation": "pool is long and rounded; pull and full are short." },
+      { "id": "l050-e3", "kind": "correct", "prompt": "Sorry, I can come on Friday because I have a client call.", "answer": "Sorry, I can't come on Friday because I have a client call.", "accept": ["Sorry, I cannot come on Friday because I have a client call."], "explanation": "The meaning needs can't, which Americans mark with a full, stressed vowel." }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: American vowel minimal pairs", "query": "american english vowel sounds minimal pairs" },
+      { "type": "youglish", "label": "Hear it: can't", "phrase": "can't" },
+      { "type": "dictionary", "label": "Look up: caught (listen to the US audio)", "word": "caught" }
+    ],
+    "homework": "Record yourself reading: 'I can't come, but I can call. The pool is full. We'll leave at six. A lot of law.' Compare with the US audio for each word in the Cambridge Dictionary and fix one sound."
+  }
+]

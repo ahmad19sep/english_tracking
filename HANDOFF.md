@@ -60,6 +60,16 @@ Ideas not built yet: recorded human audio for listening (needs real recordings),
 
 **Content quality rules** (also in `content/README.md`): original only (never copied from real IELTS papers, books or dictionaries), American spelling and usage (`scripts/check-content.ts` flags British spelling and curly quotes), natural and correct, adult topics, simple English in instructions, no invented statistics presented as facts, no placeholders. Validate every file before committing.
 
+## 3a. The course: a daily lesson with revision (D-028)
+
+The learner asked for a teacher's structure: one lesson every study day, a clear day-by-day path to C2, and a revision of the previous day at the start.
+
+- **Content:** `content/packs/core/lessons/`: `syllabus.json` (200 entries, week themes) and `weeks-NN-NN.json` (10 lessons each). Schema `Lesson` in `src/content/schemas.ts`; validate with `npx tsx scripts/check-content.ts Lesson <file>`. Register files in `src/content/packs.ts` (`lessons`, `syllabus`).
+- **Logic:** `src/lib/domain/lessons.ts` (next lesson, what to revise, weekly review set, revision and review content, resource links) and the `lesson` slot in `allocateMinutes` / `generatePlan`. Server: `src/lib/server/lessons.ts`. Save: `src/app/(app)/lesson/actions.ts`.
+- **Screens:** `/course` (day structure, next lesson, 40-week map), `/course/[id]` (any lesson outside the plan, saved as a bonus task), task types `lesson`, `revision`, `lesson_review` on `/task/[id]`. Components in `src/components/lesson/`. Today groups tasks into Revise, Learn, Practise, Read and listen, and offers the next lesson in a card when a plan was saved before the course existed.
+- **Database:** `supabase/migrations/20261203000000_lessons.sql` (table `lesson_logs`, `lesson` added to the tasks track check). **Run it in the Supabase SQL Editor before deploying** (copy in the git-ignored `ascend-lessons.sql`, safe to run twice). Without it, saving a lesson fails and new plans fail to save their lesson tasks.
+- **Tests:** `src/lib/domain/lessons.test.ts`, the lesson cases in `plan.test.ts`, `tests/e2e/lesson.spec.ts` (Lesson 1 end to end, then the next day's revision), and `lesson_logs` in the RLS test.
+
 ## 4. How to work in this repo
 
 ```bash

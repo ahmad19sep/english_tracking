@@ -74,3 +74,9 @@ Plan, assumptions and questions sent. Building with the brief's defaults.
 - Foundation: elevation and ambient light tokens, hero ink panel, tinted cards, icon tiles, floating tab bar, grouped sidebar, page transitions, loading skeleton, `DESIGN.md`.
 - Today redesigned (hero with day, ring, week strip, streak; "Up next" task cards).
 - In progress: landing, auth and onboarding; task screens and the check loop; library, words and deck; reading, listening and sentences; progress and records; settings.
+
+## Phase 10: The course (daily lesson + revision) ⏳
+- 200-lesson syllabus, B2 to C2 over 40 weeks: a theme per week; grammar, client English, vocabulary, IELTS skills and natural speech every week.
+- Each study day: revise the last lesson (phrase recall + its exit ticket + two items from a week earlier), then the next lesson (teaching, examples, typical mistakes, key phrases, 8 marked questions, "Use it" sentences with an optional AI check prompt, 3-question exit ticket, homework, outside resources). Saturday's template: weekly review lesson. A missed day never skips a lesson.
+- `/course` shows how a day works, the next lesson and the full map; any lesson can be studied again.
+- Lesson phrases go into the deck. Lesson minutes count in Progress (new chart series, palette re-validated).

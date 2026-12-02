@@ -142,6 +142,8 @@
   --client: oklch(0.62 0.11 192);
   --client-ink: oklch(0.44 0.09 195);
   --accent-track: oklch(0.66 0.19 350);
+  /* Lesson series in charts (the flame hue; validated with the track palette, D-028). */
+  --chart-lesson: oklch(0.67 0.19 48);
   --accent-track-ink: oklch(0.5 0.19 355);
 
   --chart-1: var(--writing);
@@ -210,6 +212,7 @@
   --client: oklch(0.68 0.11 192);
   --client-ink: oklch(0.83 0.08 192);
   --accent-track: oklch(0.69 0.17 350);
+  --chart-lesson: oklch(0.68 0.16 50);
   --accent-track-ink: oklch(0.83 0.11 350);
 
   --sidebar: oklch(0.185 0.026 266);

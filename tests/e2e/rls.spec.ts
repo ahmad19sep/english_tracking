@@ -21,6 +21,7 @@ const TABLES = [
   "grammar_attempts",
   "ielts_tests",
   "weekly_reviews",
+  "lesson_logs",
 ] as const;
 const VIEWS = ["v_minutes_by_day_track", "v_day_summary", "v_rolling_scores", "v_mistake_counts_monthly"] as const;
 
@@ -49,6 +50,7 @@ test("a second user cannot read or change the first user's rows", async () => {
   await a.sb.from("grammar_attempts").insert({ user_id: a.id, unit_id: "gu-articles", local_date: "2026-12-01", correct: 5, total: 10 });
   await a.sb.from("ielts_tests").insert({ user_id: a.id, local_date: "2026-12-01", module: "academic" });
   await a.sb.from("weekly_reviews").insert({ user_id: a.id, week_start: "2026-11-30" });
+  await a.sb.from("lesson_logs").insert({ user_id: a.id, local_date: "2026-12-01", lesson_id: "lesson-001", kind: "lesson", correct: 9, total: 11, produced: "private sentences" });
 
   for (const t of TABLES) {
     const own = await a.sb.from(t).select("*", { count: "exact", head: true }).eq("user_id", a.id);

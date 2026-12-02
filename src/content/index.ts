@@ -4,11 +4,13 @@
  */
 import { BASELINE_SPEAKING, BASELINE_WRITING } from "./baseline";
 import { RAW_PACKS } from "./packs";
+import { VOCAB } from "./words";
+export { getVocab, getClientPhrase, VOCAB, PHRASES } from "./words";
 import type {
   AccentUnit,
-  ClientPhrase,
   ClientScenario,
   GrammarUnit,
+  Lesson,
   ListeningItem,
   ModelAnswer,
   ReadingArticle,
@@ -29,10 +31,8 @@ export const SPEAKING = flat<SpeakingPrompt>(RAW_PACKS.speaking).map((s) => ({
   questions: s.questions ?? [],
   followUp: s.followUp ?? [],
 }));
-export const VOCAB = flat<VocabItem>(RAW_PACKS.vocab);
 export const GRAMMAR = flat<GrammarUnit>(RAW_PACKS.grammar).sort((a, b) => a.order - b.order);
 export const ACCENT = flat<AccentUnit>(RAW_PACKS.accent).sort((a, b) => a.order - b.order);
-export const PHRASES = flat<ClientPhrase>(RAW_PACKS.phrases);
 const byId = <T extends { id: string }>(a: T, b: T) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
 export const READING = flat<ReadingArticle>(RAW_PACKS.reading).sort(byId);
 export const LISTENING = flat<ListeningItem>(RAW_PACKS.listening).sort(byId);
@@ -41,6 +41,9 @@ export const SENTENCES = flat<SentencePattern>(RAW_PACKS.sentences).map((p) => (
   drill: { ...p.drill, gap: { ...p.drill.gap, accept: p.drill.gap.accept ?? [] }, transform: { ...p.drill.transform, accept: p.drill.transform.accept ?? [] } },
 }));
 export const MODELS = flat<ModelAnswer>(RAW_PACKS.models);
+export const LESSONS = flat<Lesson>(RAW_PACKS.lessons)
+  .map((l) => ({ ...l, practice: l.practice.map((i) => ({ ...i, accept: i.accept ?? [] })), exit: l.exit.map((i) => ({ ...i, accept: i.accept ?? [] })) }))
+  .sort((a, b) => a.number - b.number);
 export const SCENARIOS = flat<ClientScenario>(RAW_PACKS.scenarios);
 export const SOURCES = flat<Source>(RAW_PACKS.sources);
 export const TIPS = flat<Tip>(RAW_PACKS.tips);
@@ -50,16 +53,12 @@ export { BASELINE_SPEAKING, BASELINE_WRITING };
 const index = <T extends { id: string }>(items: T[]) => new Map(items.map((i) => [i.id, i]));
 const writingById = index([...WRITING, BASELINE_WRITING]);
 const speakingById = index([...SPEAKING, BASELINE_SPEAKING]);
-const vocabById = index(VOCAB);
-const phraseById = index(PHRASES);
 const grammarById = index(GRAMMAR);
 const accentById = index(ACCENT);
 const scenarioById = index(SCENARIOS);
 
 export const getWriting = (id: string) => writingById.get(id) ?? null;
 export const getSpeaking = (id: string) => speakingById.get(id) ?? null;
-export const getVocab = (id: string) => vocabById.get(id) ?? null;
-export const getClientPhrase = (id: string) => phraseById.get(id) ?? null;
 export const getGrammarUnit = (id: string) => grammarById.get(id) ?? null;
 export const getAccentUnit = (id: string) => accentById.get(id) ?? null;
 export const getScenario = (id: string) => scenarioById.get(id) ?? null;
@@ -69,6 +68,12 @@ const modelById = index(MODELS);
 export const getReading = (id: string) => readingById.get(id) ?? null;
 export const getListening = (id: string) => listeningById.get(id) ?? null;
 export const getModel = (id: string) => modelById.get(id) ?? null;
+const lessonById = index(LESSONS);
+export const getLesson = (id: string) => lessonById.get(id) ?? null;
+/** Week number to theme, from the syllabus. */
+export const WEEK_THEMES = new Map<number, string>(RAW_PACKS.syllabus.map((x) => [x.week, x.theme]));
+/** The course outline without the lesson bodies (small enough to pass to client components). */
+export const LESSON_REFS = LESSONS.map(({ id, number, title, stage, focus, week, objective }) => ({ id, number, title, stage, focus, week, objective }));
 export const modelFor = (writingType: string, stage: number) => MODELS.find((m) => m.writingType === writingType && m.stage === stage) ?? null;
 
 export const PLAN_CONTENT = {

@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { getClientPhrase, getVocab } from "@/content";
+import { getClientPhrase, getVocab } from "@/content/words";
 import { requireLearner } from "@/lib/server/auth";
 
 const ContentId = z.string().regex(/^[a-z0-9][a-z0-9-]*$/).max(100);

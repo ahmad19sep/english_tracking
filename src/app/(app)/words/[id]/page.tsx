@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AlertTriangle, ArrowLeft, ArrowRight, ChevronDown, ExternalLink, MessageSquareQuote } from "lucide-react";
-import { PHRASES, getClientPhrase, getVocab } from "@/content";
+import { PHRASES, getClientPhrase, getVocab } from "@/content/words";
 import { vocabCefr, vocabKind } from "@/content/schemas";
 import { WORD_TYPE_LABEL } from "@/lib/domain/word-catalog";
 import { PageShell, Section } from "@/components/page-header";

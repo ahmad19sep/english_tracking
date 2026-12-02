@@ -73,9 +73,7 @@ function normalize(value: string) {
   return value.trim().toLocaleLowerCase("en-US").replace(/\s+/g, " ");
 }
 
-function compareText(a: string, b: string) {
-  return a.localeCompare(b, "en-US", { sensitivity: "base" });
-}
+const compareText = new Intl.Collator("en-US", { sensitivity: "base" }).compare;
 
 function vocabSearchText(item: VocabItem) {
   return normalize(

@@ -1,6 +1,6 @@
 import "server-only";
+import { cache } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { getGrammarUnit } from "@/content";
 import { addDays, diffDays, monthStart, weekStart, type LocalDate } from "@/lib/domain/dates";
 import { pace, journeyHours, projectedFinish, type CheckPoint } from "@/lib/domain/progress";
 import { evidenceLevel, mean } from "@/lib/domain/scale";
@@ -26,9 +26,14 @@ async function all<T>(q: (from: number, to: number) => PromiseLike<{ data: T[] |
   return out;
 }
 
-export async function loadProgress(supabase: DB, userId: string, profile: Profile, today: LocalDate) {
+export const getDaySummaries = cache(async (supabase: DB, userId: string): Promise<DaySummary[]> => {
+  const days = await all((a, b) => supabase.from("v_day_summary").select("*").eq("user_id", userId).order("local_date").range(a, b));
+  return days as unknown as DaySummary[];
+});
+
+export async function loadLearningHistory(supabase: DB, userId: string, profile: Profile, today: LocalDate) {
   const startDate = profile.start_date ?? today;
-  const [checksRaw, days, minutesRows, stageHistory, vocabStates, introduced, reviews, mistakeEvents, mistakes, speechRows, mocks] = await Promise.all([
+  const [checksRaw, summaries, minutesRows, stageHistory, introduced, reviews, mistakeEvents, mistakes, speechRows, mocks] = await Promise.all([
     all((a, b) =>
       supabase
         .from("checks")
@@ -38,10 +43,9 @@ export async function loadProgress(supabase: DB, userId: string, profile: Profil
         .order("created_at")
         .range(a, b),
     ),
-    all((a, b) => supabase.from("v_day_summary").select("*").eq("user_id", userId).order("local_date").range(a, b)),
+    getDaySummaries(supabase, userId),
     all((a, b) => supabase.from("v_minutes_by_day_track").select("local_date, track, minutes").eq("user_id", userId).range(a, b)),
     getStageHistory(supabase, userId),
-    all((a, b) => supabase.from("vocab_state").select("state").eq("user_id", userId).range(a, b)),
     all((a, b) => supabase.from("vocab_cards").select("introduced_date, used_count, last_used_date").eq("user_id", userId).not("introduced_date", "is", null).range(a, b)),
     all((a, b) =>
       supabase.from("review_log").select("kind, correct, local_date").eq("user_id", userId).gte("local_date", addDays(today, -90)).range(a, b),
@@ -71,7 +75,6 @@ export async function loadProgress(supabase: DB, userId: string, profile: Profil
     task_id: c.task_id,
     ielts_band: c.ielts_band == null ? null : Number(c.ielts_band),
   }));
-  const summaries = days as unknown as DaySummary[];
   const streakOpts = { today, startDate, restWeekday: profile.rest_weekday };
 
   const minutesByDate = new Map<LocalDate, number>();
@@ -99,9 +102,6 @@ export async function loadProgress(supabase: DB, userId: string, profile: Profil
       checksInStage: byTrack(t).filter((c) => c.date >= currentStage[t].since && (c.stage == null || c.stage === currentStage[t].stage)).length,
     });
 
-  const vocabCounts = { new: 0, learning: 0, review: 0, mature: 0 } as Record<string, number>;
-  for (const v of vocabStates) vocabCounts[v.state] = (vocabCounts[v.state] ?? 0) + 1;
-
   return {
     today,
     startDate,
@@ -120,7 +120,6 @@ export async function loadProgress(supabase: DB, userId: string, profile: Profil
     stageHistory,
     currentStage,
     moveUp: { writing: moveUp("writing"), speaking: moveUp("speaking") },
-    vocabCounts,
     introduced: introduced as Array<{ introduced_date: string; used_count: number; last_used_date: string | null }>,
     reviews,
     mistakeEvents: mistakeEvents.map((e) => ({
@@ -134,29 +133,39 @@ export async function loadProgress(supabase: DB, userId: string, profile: Profil
   };
 }
 
+export async function loadProgress(supabase: DB, userId: string, profile: Profile, today: LocalDate) {
+  const [history, vocabStates] = await Promise.all([
+    loadLearningHistory(supabase, userId, profile, today),
+    all((a, b) => supabase.from("vocab_state").select("state").eq("user_id", userId).range(a, b)),
+  ]);
+  const vocabCounts = { new: 0, learning: 0, review: 0, mature: 0 } as Record<string, number>;
+  for (const v of vocabStates) vocabCounts[v.state] = (vocabCounts[v.state] ?? 0) + 1;
+  return { ...history, vocabCounts };
+}
+
 export type Progress = Awaited<ReturnType<typeof loadProgress>>;
 
 /** Everything the insight rules need, computed from stored rows. */
-export async function insightContext(supabase: DB, userId: string, profile: Profile, today: LocalDate, p: Progress, grammarUnitId: string | null): Promise<InsightContext> {
+export async function insightContext(supabase: DB, userId: string, profile: Profile, today: LocalDate, p: Awaited<ReturnType<typeof loadLearningHistory>>, grammarUnitTitle: string): Promise<InsightContext> {
   const ws = weekStart(today);
-  const { data: weekTasks } = await supabase
-    .from("tasks")
-    .select("track, status, local_date")
-    .eq("user_id", userId)
-    .gte("local_date", ws)
-    .lt("local_date", today)
-    .eq("is_bonus", false);
+  const [{ data: weekTasks }, { count: due }, { data: rw }] = await Promise.all([
+    supabase.from("tasks").select("track, status").eq("user_id", userId).gte("local_date", ws).lt("local_date", today).eq("is_bonus", false),
+    supabase.from("vocab_state").select("card_id", { count: "exact", head: true }).eq("user_id", userId).neq("state", "new").lte("due_date", today),
+    supabase
+      .from("tasks")
+      .select("content_id, score")
+      .eq("user_id", userId)
+      .like("content_id", "rewrite:%")
+      .not("score", "is", null)
+      .gte("local_date", addDays(today, -7))
+      .order("local_date", { ascending: false })
+      .limit(1),
+  ]);
   const skipped: InsightContext["skippedThisWeek"] = {};
   for (const t of weekTasks ?? []) {
     const k = t.track === "client" ? "speaking" : t.track;
     if ((k === "writing" || k === "speaking" || k === "vocabulary") && t.status !== "done") skipped[k] = (skipped[k] ?? 0) + 1;
   }
-  const { count: due } = await supabase
-    .from("vocab_state")
-    .select("card_id", { count: "exact", head: true })
-    .eq("user_id", userId)
-    .neq("state", "new")
-    .lte("due_date", today);
 
   const recentWriting = p.checks.filter((c) => c.track === "writing").slice(-10);
   const crit = (k: string) => mean(recentWriting.map((c) => c.criteria[k]).filter((x): x is number => typeof x === "number"));
@@ -175,15 +184,6 @@ export async function insightContext(supabase: DB, userId: string, profile: Prof
 
   // Rewrite gain: latest rewrite task's first check vs. its source's first check.
   let rewriteGain: number | null = null;
-  const { data: rw } = await supabase
-    .from("tasks")
-    .select("id, content_id, score, local_date")
-    .eq("user_id", userId)
-    .like("content_id", "rewrite:%")
-    .not("score", "is", null)
-    .gte("local_date", addDays(today, -7))
-    .order("local_date", { ascending: false })
-    .limit(1);
   if (rw?.[0]) {
     const { data: src } = await supabase.from("tasks").select("score").eq("id", rw[0].content_id!.slice(8)).maybeSingle();
     if (src?.score != null) rewriteGain = Number(rw[0].score) - Number(src.score);
@@ -197,7 +197,7 @@ export async function insightContext(supabase: DB, userId: string, profile: Prof
   return {
     dueCards: due ?? 0,
     writingCriteria: { task: crit("task") ?? undefined, coherence: crit("coherence") ?? undefined, vocabulary: crit("vocabulary") ?? undefined, grammar: crit("grammar") ?? undefined },
-    grammarUnitTitle: grammarUnitId ? (getGrammarUnit(grammarUnitId)?.title ?? null) : null,
+    grammarUnitTitle,
     skippedThisWeek: skipped,
     moveUpReady: (["writing", "speaking"] as const).filter((t) => p.moveUp[t].eligible),
     topCategoryLast7: top ? { category: top[0], count: top[1] } : null,

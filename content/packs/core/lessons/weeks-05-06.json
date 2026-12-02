@@ -1,0 +1,1486 @@
+[
+  {
+    "id": "lesson-021",
+    "number": 21,
+    "week": 5,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Real and hypothetical conditionals",
+    "objective": "By the end of this lesson you can use zero, first and second conditionals to talk about real risks and imagined situations.",
+    "why": "When you talk about risk, the conditional you choose tells the client how likely you think something is. Accurate conditionals also show the grammatical range IELTS examiners look for at band 7 and above.",
+    "warmup": "Think of one risk on a current project. What will you do if it happens? And what would you do if you had twice the budget?",
+    "teach": [
+      {
+        "heading": "Zero conditional: rules and facts",
+        "body": "Use the zero conditional for things that are always true, or for your standard process. Both halves use the present simple.\n\nIf + present simple, present simple (or an instruction).\n\n- If an invoice is late, the system sends a reminder.\n- If it's urgent, call me.\n\nHere 'if' means 'whenever'. You can usually replace it with 'when' and the meaning stays almost the same."
+      },
+      {
+        "heading": "First conditional: real possibilities",
+        "body": "Use the first conditional for a real, likely situation in the future.\n\nIf + present simple, will (or can, may, should) + base verb.\n\n- If we start now, we'll finish by Friday.\n- If that doesn't work, we can try another supplier.\n\nThe most common B2 error is putting 'will' in the if-clause. 'If we will start now' is wrong. The if-clause stays in the present simple even though it talks about the future. The same rule applies after when, as soon as, unless and before: 'I'll call you as soon as I hear back.'"
+      },
+      {
+        "heading": "Second conditional: unreal or unlikely",
+        "body": "Use the second conditional for situations that are imagined, not true now, or unlikely.\n\nIf + past simple, would (or could, might) + base verb.\n\n- If we had more staff, we would finish sooner. (We don't have more staff.)\n- What would happen if the client canceled?\n\nThe past tense here does not mean past time. It signals distance from reality. So your choice sends a message: 'If they cancel, ...' sounds like a real risk you are planning for. 'If they canceled, ...' sounds like a remote possibility. Don't put 'would' in the if-clause of a conditional: 'If I would have time' is wrong. (Polite requests like 'if you would sign here' are a separate, fixed pattern.)"
+      },
+      {
+        "heading": "Giving advice with if I were you",
+        "body": "To give advice, imagine yourself in the other person's place: 'If I were you, I'd call them today.' This is a second conditional, because you are not that person.\n\nUse 'were' in this fixed phrase. You will hear 'If I was you' in casual speech, but 'were' is the standard form for work and for IELTS. You can also put the advice first: 'I'd get that in writing if I were you.'\n\nA related pattern for conditions on a plan: 'We'd need more time if you added the mobile version.'"
+      }
+    ],
+    "examples": [
+      { "text": "If it's urgent, call me on my cell.", "note": "Zero conditional: an instruction for any time it happens." },
+      { "text": "If we get the files by Monday, we'll deliver on the 15th.", "note": "First conditional: a real plan." },
+      { "text": "If we had a bigger team, we could take on both projects.", "note": "Second conditional: we don't have a bigger team." },
+      { "text": "If I were you, I'd get that approval in writing.", "note": "Advice." },
+      { "text": "What would happen if the shipment arrived a week late?", "note": "Second conditional: exploring an unlikely scenario." }
+    ],
+    "language": [
+      { "phrase": "if it's urgent, call me", "meaning": "contact me directly when something can't wait", "example": "I'm out of the office this afternoon, but if it's urgent, call me." },
+      { "phrase": "if we start now, we'll finish by", "meaning": "a realistic promise based on starting immediately", "example": "If we start now, we'll finish by the end of the month." },
+      { "phrase": "if I were you, I'd", "meaning": "a polite, natural way to give advice", "example": "If I were you, I'd ask for a deposit up front." },
+      { "phrase": "what would happen if", "meaning": "a question that explores an imagined situation or risk", "example": "What would happen if we moved the launch to May?" },
+      { "phrase": "if that doesn't work", "meaning": "introduces a backup plan", "example": "Try clearing your browser cache. If that doesn't work, send me a screenshot." },
+      { "phrase": "we'd need more time if", "meaning": "states a condition that would change the schedule", "example": "We'd need more time if you added the mobile version." }
+    ],
+    "mistakes": [
+      { "wrong": "If we will finish early, I'll let you know.", "right": "If we finish early, I'll let you know.", "why": "No 'will' in the if-clause of a first conditional; use the present simple." },
+      { "wrong": "If I would have more time, I would learn Spanish.", "right": "If I had more time, I would learn Spanish.", "why": "The second conditional uses the past simple after 'if', not 'would'." },
+      { "wrong": "If I am you, I will call them.", "right": "If I were you, I would call them.", "why": "Advice imagines you are the other person, so it needs the second conditional: if I were you, I'd." }
+    ],
+    "practice": [
+      {
+        "id": "l021-p1",
+        "kind": "mc",
+        "prompt": "If an invoice is more than 30 days late, our system ____ a reminder automatically.",
+        "options": ["sends", "would send", "sent"],
+        "answer": "sends",
+        "explanation": "A rule or standard process uses the zero conditional: present simple in both halves."
+      },
+      {
+        "id": "l021-p2",
+        "kind": "mc",
+        "prompt": "If we ____ the files by Monday, we'll deliver on time.",
+        "options": ["get", "will get", "would get"],
+        "answer": "get",
+        "explanation": "First conditional: the if-clause uses the present simple, never 'will'."
+      },
+      {
+        "id": "l021-p3",
+        "kind": "mc",
+        "prompt": "If I ____ you, I'd ask for the approval in writing.",
+        "options": ["were", "am", "will be"],
+        "answer": "were",
+        "explanation": "Advice uses the second conditional fixed phrase 'if I were you'."
+      },
+      {
+        "id": "l021-p4",
+        "kind": "mc",
+        "prompt": "We don't have the budget right now, but if we ____ it, we would hire two more developers.",
+        "options": ["had", "have", "will have"],
+        "answer": "had",
+        "explanation": "An unreal present situation takes the past simple after 'if' with 'would' in the result."
+      },
+      {
+        "id": "l021-p5",
+        "kind": "gap",
+        "prompt": "If the client approves the design today, we ____ building tomorrow. (start; a real future plan)",
+        "answer": "will start",
+        "accept": ["'ll start", "can start", "are going to start"],
+        "explanation": "A real future possibility uses the first conditional: will + base verb in the result."
+      },
+      {
+        "id": "l021-p6",
+        "kind": "gap",
+        "prompt": "What would happen if the shipment ____ a week late? (arrive)",
+        "answer": "arrived",
+        "accept": ["were to arrive"],
+        "explanation": "'What would happen' signals the second conditional, so the if-clause takes the past simple."
+      },
+      {
+        "id": "l021-p7",
+        "kind": "correct",
+        "prompt": "If we will start the project now, we'll finish by June.",
+        "answer": "If we start the project now, we'll finish by June.",
+        "accept": ["If we start the project now, we will finish by June."],
+        "explanation": "Remove 'will' from the if-clause; use the present simple."
+      },
+      {
+        "id": "l021-p8",
+        "kind": "correct",
+        "prompt": "If I would have more staff, I would take on the new client.",
+        "answer": "If I had more staff, I would take on the new client.",
+        "accept": ["If I had more staff, I'd take on the new client."],
+        "explanation": "The second conditional uses the past simple after 'if', not 'would have'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write about a real project: one rule your team follows (zero conditional), two real risks and what you will do if they happen (first conditional), one thing you would change if you could (second conditional), and one piece of advice to a colleague with 'If I were you, I'd'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l021-e1",
+        "kind": "mc",
+        "prompt": "If it ____ urgent, call me on my cell.",
+        "options": ["is", "would be", "will be"],
+        "answer": "is",
+        "explanation": "A general instruction uses the zero conditional: if + present simple, then an imperative."
+      },
+      {
+        "id": "l021-e2",
+        "kind": "gap",
+        "prompt": "We'd need more time if the client ____ the scope. (change)",
+        "answer": "changed",
+        "accept": ["were to change"],
+        "explanation": "'We'd need' is a second conditional result, so the if-clause takes the past simple."
+      },
+      {
+        "id": "l021-e3",
+        "kind": "correct",
+        "prompt": "If I am you, I'd ask for a deposit.",
+        "answer": "If I were you, I'd ask for a deposit.",
+        "accept": ["If I were you, I would ask for a deposit."],
+        "explanation": "Advice uses the fixed second conditional phrase 'if I were you'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: zero, first and second conditionals", "query": "zero first second conditional english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: if I were you", "phrase": "if I were you" },
+      { "type": "dictionary", "label": "Look up: hypothetical", "word": "hypothetical" }
+    ],
+    "homework": "Before the end of the day, send one real message or email that includes a backup plan using 'If that doesn't work, ...'."
+  },
+  {
+    "id": "lesson-022",
+    "number": 22,
+    "week": 5,
+    "stage": 1,
+    "focus": "function",
+    "title": "Reporting a problem to a client",
+    "objective": "By the end of this lesson you can tell a client about a problem clearly and calmly, including the impact and your next steps.",
+    "why": "Clients forgive problems far more easily than surprises. A clear, calm problem report protects the relationship, and the same order (problem, impact, action) helps you organize long answers in IELTS Speaking.",
+    "warmup": "Think of the last time you gave a client bad news. Did you start with the problem, or with a lot of background first?",
+    "teach": [
+      {
+        "heading": "Lead with the problem",
+        "body": "Native professionals get to the point in the first one or two sentences. A long build-up makes the client nervous, and it can sound like you are hiding something.\n\nOpen with a signal phrase, then the fact:\n- I wanted to flag an issue with the March shipment.\n- We've run into a problem with the payment integration.\n\n'Flag' means bring something to someone's attention early. 'Run into' means meet a problem you did not expect. Both sound calm and professional. 'I wanted to' (past) is softer and more polite than 'I want to'. Avoid dramatic words like 'disaster' or 'huge problem' unless it really is one."
+      },
+      {
+        "heading": "Explain the impact honestly",
+        "body": "The client's first question is always 'What does this mean for me?' Answer it before they ask. Say what is affected and, just as important, what is not.\n\n- The impact is limited to the reporting dashboard. Orders and payments are working normally.\n- This will push delivery back by about three days.\n\nDon't minimize ('it's nothing') and don't exaggerate. If you don't know the full impact yet, say so and give a time: 'We're still assessing the full impact, and I'll update you by 3 p.m.'"
+      },
+      {
+        "heading": "Present your action plan",
+        "body": "Move quickly from the problem to what you are doing. Use the present continuous for actions already happening and 'will' for next steps.\n\n- Here's what we're doing about it: our team is rolling back the update, and we'll run full tests tonight.\n\nIf the client needs to do something, ask clearly and politely: 'Could you hold off on sending the newsletter until we confirm?'"
+      },
+      {
+        "heading": "Promise updates you can keep",
+        "body": "End with an update plan. 'I'll keep you posted' is natural, and it is stronger with a time: 'I'll keep you posted, and you'll hear from me by noon tomorrow either way.'\n\nGive a fix date only when you are fairly sure: 'We expect to have it resolved by Thursday.' 'Expect' shows confidence without a guarantee, and 'by' means 'no later than'. If you miss a promised update, you lose more trust than the problem itself cost you."
+      }
+    ],
+    "examples": [
+      { "text": "Hi Sarah, I wanted to flag an issue with the invoice we sent yesterday: the tax rate was wrong.", "note": "Problem in the first sentence." },
+      { "text": "We've run into a problem with our supplier, and the parts will arrive about a week late." },
+      { "text": "The impact is limited to the Spanish version of the site. The English version is unaffected.", "note": "Says what is and isn't affected." },
+      { "text": "Here's what we're doing about it: we've switched to a backup server and are testing it now." },
+      { "text": "We expect to have it resolved by Thursday, and I'll keep you posted in the meantime." }
+    ],
+    "language": [
+      { "phrase": "I wanted to flag an issue", "meaning": "a calm way to start reporting a problem early", "example": "I wanted to flag an issue with the delivery date before it affects your launch." },
+      { "phrase": "we've run into a problem with", "meaning": "we have unexpectedly met a problem with something", "example": "We've run into a problem with the data migration." },
+      { "phrase": "the impact is limited to", "meaning": "only this part is affected", "example": "The impact is limited to new users; existing accounts work normally." },
+      { "phrase": "here's what we're doing about it", "meaning": "introduces your action plan", "example": "Here's what we're doing about it: we've added two engineers to the fix." },
+      { "phrase": "I'll keep you posted", "meaning": "I'll update you as things change", "example": "We're still testing, but I'll keep you posted." },
+      { "phrase": "we expect to have it resolved by", "meaning": "our confident estimate of when the fix will be done", "example": "We expect to have it resolved by end of day Friday." }
+    ],
+    "mistakes": [
+      { "wrong": "I want to inform you that there is a big disaster with the server.", "right": "I wanted to flag an issue with the server.", "why": "'I wanted to flag' is softer and more natural, and 'disaster' alarms the client unless it really is one." },
+      { "wrong": "I'll keep you post.", "right": "I'll keep you posted.", "why": "The fixed phrase uses the past participle 'posted'." },
+      { "wrong": "We expect to have it resolved until Friday.", "right": "We expect to have it resolved by Friday.", "why": "Use 'by' for a deadline (no later than); 'until' describes something that continues up to a time." }
+    ],
+    "practice": [
+      {
+        "id": "l022-p1",
+        "kind": "mc",
+        "prompt": "The best first sentence of a problem email is: ____",
+        "options": ["I wanted to flag an issue with your order.", "I hope you are having a wonderful week and everything is going great.", "There is a terrible disaster with your order."],
+        "answer": "I wanted to flag an issue with your order.",
+        "explanation": "Get to the point early and stay calm; avoid long build-ups and dramatic words."
+      },
+      {
+        "id": "l022-p2",
+        "kind": "mc",
+        "prompt": "We've run ____ a problem with the payment integration.",
+        "options": ["into", "onto", "over"],
+        "answer": "into",
+        "explanation": "'Run into a problem' means meet a problem unexpectedly."
+      },
+      {
+        "id": "l022-p3",
+        "kind": "mc",
+        "prompt": "The impact is ____ to the reporting dashboard; everything else is working normally.",
+        "options": ["limited", "reduced", "narrow"],
+        "answer": "limited",
+        "explanation": "'The impact is limited to' says exactly which part is affected."
+      },
+      {
+        "id": "l022-p4",
+        "kind": "mc",
+        "prompt": "Which sentence explains the impact to the client? ____",
+        "options": ["This will push delivery back by about three days.", "Our developer was on vacation last week.", "These things happen in every project."],
+        "answer": "This will push delivery back by about three days.",
+        "explanation": "Impact means what the problem changes for the client, stated specifically."
+      },
+      {
+        "id": "l022-p5",
+        "kind": "gap",
+        "prompt": "I don't have all the details yet, but I'll keep you ____.",
+        "answer": "posted",
+        "accept": ["updated", "informed", "in the loop"],
+        "explanation": "'I'll keep you posted' means I'll give you updates as things change."
+      },
+      {
+        "id": "l022-p6",
+        "kind": "gap",
+        "prompt": "Here's what we're doing ____ it: we've rolled back the update and we're testing now.",
+        "answer": "about",
+        "explanation": "The fixed phrase is 'Here's what we're doing about it'."
+      },
+      {
+        "id": "l022-p7",
+        "kind": "gap",
+        "prompt": "We expect to have it resolved ____ Thursday. (one word meaning 'no later than')",
+        "answer": "by",
+        "explanation": "Use 'by' with a deadline."
+      },
+      {
+        "id": "l022-p8",
+        "kind": "correct",
+        "prompt": "We expect to have it resolved until Friday.",
+        "answer": "We expect to have it resolved by Friday.",
+        "explanation": "A deadline takes 'by', not 'until'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short email to a client about a real or likely problem in your work: flag it in the first sentence, explain the impact, give your action plan and promise a specific update.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l022-e1",
+        "kind": "mc",
+        "prompt": "We've ____ into a problem with the supplier, so the parts will be a week late.",
+        "options": ["run", "gone", "fallen"],
+        "answer": "run",
+        "explanation": "The natural collocation is 'run into a problem'."
+      },
+      {
+        "id": "l022-e2",
+        "kind": "gap",
+        "prompt": "The impact is limited ____ new users; existing accounts are fine.",
+        "answer": "to",
+        "explanation": "The phrase is 'limited to', which names the only part affected."
+      },
+      {
+        "id": "l022-e3",
+        "kind": "correct",
+        "prompt": "I'll keep you post on our progress.",
+        "answer": "I'll keep you posted on our progress.",
+        "accept": ["I will keep you posted on our progress."],
+        "explanation": "The fixed phrase is 'keep you posted', with the past participle."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: giving clients bad news", "query": "how to tell a client bad news professionally business english" },
+      { "type": "youglish", "label": "Hear it: keep you posted", "phrase": "keep you posted" },
+      { "type": "dictionary", "label": "Look up: flag", "word": "flag" }
+    ],
+    "homework": "Pick one open issue at work and write the first two sentences you would send the client if it got worse. Save them in your notes for when you need them."
+  },
+  {
+    "id": "lesson-023",
+    "number": 23,
+    "week": 5,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Verbs for problems and solutions",
+    "objective": "By the end of this lesson you can describe problems and fixes with precise verbs instead of always saying fix and problem.",
+    "why": "Saying 'fix the problem' every time sounds limited. Precise verbs like address, tackle and resolve make your emails sound senior and raise your Lexical Resource score in IELTS.",
+    "warmup": "How many different verbs did you use this week to talk about dealing with a problem? Was it mostly 'fix' and 'solve'?",
+    "teach": [
+      {
+        "heading": "Four verbs that replace 'fix'",
+        "body": "- tackle: start dealing with a difficult problem, with energy. 'We need to tackle the backlog this week.'\n- address: deal with a problem, concern or question, often formally. Very common in emails. 'We'll address your concerns in the next version.'\n- resolve: bring a problem or disagreement completely to an end. 'The issue was resolved on Tuesday.'\n- handle: manage or take care of something. 'Don't worry, I'll handle it.'\n\nTackle and address are about dealing with something; resolve is about finishing it. You can say 'We're addressing it' while work continues, but 'It's resolved' means it is over."
+      },
+      {
+        "heading": "Temporary vs permanent solutions",
+        "body": "A workaround is a temporary way to avoid a problem without fixing its cause. 'Until the patch is ready, the workaround is to export the file manually.'\n\nA long-term fix (or permanent fix) removes the cause. Clients want to know which one you are offering: 'This is a workaround for now. We're working on a long-term fix for next month.'\n\nRelated: a quick fix (fast, often temporary, sometimes negative: 'there's no quick fix') and a stopgap (a temporary measure until something better is ready)."
+      },
+      {
+        "heading": "Finding the cause",
+        "body": "'Get to the root of' a problem means find its real, underlying cause. 'We need to get to the root of these delays.' The noun is 'root cause': 'The root cause was a missing permission.'\n\nThe idiom 'get to the bottom of' means the same thing. Related verbs: 'pinpoint the cause' (find it exactly) and 'trace the problem back to' (follow it to where it started)."
+      },
+      {
+        "heading": "Collocations with issue, concern and conflict",
+        "body": "These nouns go with different verbs:\n- issue: raise, flag, address, resolve an issue\n- concern: raise, address, share, ease a concern\n- conflict: resolve, avoid, handle a conflict; a scheduling conflict\n\nA concern is a worry. An issue is a problem or topic. A conflict is a clash between people, plans or times. B2 learners often say 'solve a concern', but we address or ease a concern. We solve problems and puzzles, and we resolve conflicts."
+      }
+    ],
+    "examples": [
+      { "text": "Let's tackle the late payments first, since they affect cash flow.", "note": "tackle: start dealing with something hard" },
+      { "text": "We've addressed your concern about data security in section 3 of the proposal.", "note": "address: formal, common in emails" },
+      { "text": "The workaround is to upload the files one at a time until the patch is out.", "note": "temporary solution" },
+      { "text": "We traced the problem back to a single setting, and the root cause is now fixed." },
+      { "text": "I have a scheduling conflict on Tuesday. Could we meet on Wednesday instead?" }
+    ],
+    "language": [
+      { "phrase": "tackle the issue", "meaning": "start dealing with a difficult problem actively", "example": "Let's tackle the issue of late payments at Monday's meeting." },
+      { "phrase": "address the concern", "meaning": "deal with a worry someone has raised", "example": "We addressed the client's concern about security in the new proposal." },
+      { "phrase": "resolve the conflict", "meaning": "end a disagreement or clash", "example": "A quick call helped resolve the conflict between the two teams." },
+      { "phrase": "a workaround", "meaning": "a temporary way to avoid a problem without removing its cause", "example": "The workaround is to send the report by email until the portal is fixed." },
+      { "phrase": "get to the root of", "meaning": "find the real, underlying cause of a problem", "example": "We won't stop until we get to the root of these delays." },
+      { "phrase": "a long-term fix", "meaning": "a solution that removes the cause permanently", "example": "The patch helps for now, but we still need a long-term fix." },
+      { "phrase": "a scheduling conflict", "meaning": "two things planned for the same time", "example": "I have a scheduling conflict at 2, so could we push the call to 3?" }
+    ],
+    "mistakes": [
+      { "wrong": "We will solve your concern quickly.", "right": "We will address your concern quickly.", "why": "Concerns are addressed or eased, not solved." },
+      { "wrong": "We found a workaround, so the problem is permanently fixed.", "right": "We found a workaround, so the problem is under control for now.", "why": "A workaround is temporary; it does not remove the cause." },
+      { "wrong": "We need to get to the roots of the problem.", "right": "We need to get to the root of the problem.", "why": "The fixed phrase is singular: get to the root of." }
+    ],
+    "practice": [
+      {
+        "id": "l023-p1",
+        "kind": "mc",
+        "prompt": "We'll ____ your concern about data security in the next version.",
+        "options": ["address", "solve", "repair"],
+        "answer": "address",
+        "explanation": "The collocation is 'address a concern'; concerns are not solved or repaired."
+      },
+      {
+        "id": "l023-p2",
+        "kind": "mc",
+        "prompt": "Until the patch is ready, the ____ is to export the report manually.",
+        "options": ["workaround", "root cause", "conflict"],
+        "answer": "workaround",
+        "explanation": "A workaround is a temporary way around a problem."
+      },
+      {
+        "id": "l023-p3",
+        "kind": "mc",
+        "prompt": "A short call between the two managers helped ____ the conflict.",
+        "options": ["resolve", "repair", "fix up"],
+        "answer": "resolve",
+        "explanation": "We resolve a conflict, meaning we bring it to an end."
+      },
+      {
+        "id": "l023-p4",
+        "kind": "mc",
+        "prompt": "The delays keep coming back, so we need to get to the ____ of the problem.",
+        "options": ["root", "base", "ground"],
+        "answer": "root",
+        "explanation": "'Get to the root of' means find the underlying cause."
+      },
+      {
+        "id": "l023-p5",
+        "kind": "gap",
+        "prompt": "I have a scheduling ____ on Tuesday at 2. Could we move to Wednesday?",
+        "answer": "conflict",
+        "explanation": "A scheduling conflict means two things are planned for the same time."
+      },
+      {
+        "id": "l023-p6",
+        "kind": "gap",
+        "prompt": "This patch is only temporary; we still need a ____ fix. (use 'long')",
+        "answer": "long-term",
+        "accept": ["long term"],
+        "explanation": "A long-term fix removes the cause permanently."
+      },
+      {
+        "id": "l023-p7",
+        "kind": "gap",
+        "prompt": "Let's ____ the backlog first thing Monday, while everyone is fresh. (start dealing with it actively; begins with t)",
+        "answer": "tackle",
+        "explanation": "'Tackle' means start dealing with a difficult task or problem with energy."
+      },
+      {
+        "id": "l023-p8",
+        "kind": "correct",
+        "prompt": "We will solve your concern before the next release.",
+        "answer": "We will address your concern before the next release.",
+        "accept": ["We'll address your concern before the next release.", "We will ease your concern before the next release.", "We'll ease your concern before the next release."],
+        "explanation": "Use 'address' with 'concern'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe a real problem at work: what caused it, any workaround you used, and the long-term fix. Use at least four of today's verbs and phrases, and avoid the words 'fix the problem'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l023-e1",
+        "kind": "mc",
+        "prompt": "The ____ is to restart the app every morning, but it doesn't remove the cause.",
+        "options": ["workaround", "long-term fix", "resolution"],
+        "answer": "workaround",
+        "explanation": "A temporary solution that leaves the cause in place is a workaround."
+      },
+      {
+        "id": "l023-e2",
+        "kind": "gap",
+        "prompt": "We need to get to the ____ of these delays before they happen again.",
+        "answer": "root",
+        "accept": ["bottom"],
+        "explanation": "'Get to the root of' (or 'the bottom of') means find the real cause."
+      },
+      {
+        "id": "l023-e3",
+        "kind": "correct",
+        "prompt": "The engineers are still trying to get to the roots of the problem.",
+        "answer": "The engineers are still trying to get to the root of the problem.",
+        "accept": ["The engineers are still trying to get to the bottom of the problem."],
+        "explanation": "The fixed phrase is singular: get to the root of."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: business English for problems and solutions", "query": "business english vocabulary problems and solutions tackle address resolve" },
+      { "type": "dictionary", "label": "Look up: workaround", "word": "workaround" },
+      { "type": "youglish", "label": "Hear it: root cause", "phrase": "root cause" }
+    ],
+    "homework": "Read one email thread about a problem at work today and rewrite one sentence that uses 'fix' or 'problem' with a more precise verb or noun from this lesson."
+  },
+  {
+    "id": "lesson-024",
+    "number": 24,
+    "week": 5,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Task 2: problem-solution essays",
+    "objective": "By the end of this lesson you can write a problem-solution essay that links each solution clearly to a specific problem.",
+    "why": "Problem-solution questions appear often in IELTS Writing Task 2. Examiners reward essays where every solution answers a specific cause, and the same skill helps you write convincing proposals for clients.",
+    "warmup": "Traffic in big cities keeps getting worse. Can you name two causes and one specific solution for each in under a minute?",
+    "teach": [
+      {
+        "heading": "Read the question type carefully",
+        "body": "Problem-solution questions come in two main forms:\n- 'What are the causes of this problem, and what measures could be taken to solve it?'\n- 'What problems does this cause, and what solutions can you suggest?'\n\nThe first asks for causes, the second for effects (problems). Answer exactly the two parts asked. If the question asks for causes and you write about effects, your Task Response score drops, even if your English is excellent."
+      },
+      {
+        "heading": "A four-paragraph structure",
+        "body": "- Introduction: paraphrase the question and say you will discuss the main causes and some practical solutions.\n- Body 1: two causes (or problems), each explained with an example.\n- Body 2: one solution for each cause, explained.\n- Conclusion: summarize, and name the most effective measure.\n\nThe key to a high band is linking. Each solution in Body 2 should answer a cause from Body 1. A reader should be able to draw a line from cause A to solution A, and from cause B to solution B."
+      },
+      {
+        "heading": "Make solutions specific",
+        "body": "Weak solutions are vague: 'The government should do something about it.' Strong solutions say who does what, how it works and what result it brings:\n\n'Governments should consider subsidizing monthly transit passes for students. This would help to make car use less attractive for young people.'\n\nUse this chain: action (what), agent (who), mechanism (how it works), result (what changes). 'This could be addressed by ...' introduces the action. 'This would help to ...' gives the result."
+      },
+      {
+        "heading": "Modals and grammar for recommendations",
+        "body": "Use 'should' for firm recommendations, 'could' for possible actions, and 'would' for the likely result.\n- Governments should consider raising the tax on sugary drinks.\n- This could be addressed by offering flexible working hours.\n- This would help to reduce traffic at peak times.\n\nWatch the grammar after each phrase: 'consider + -ing', 'addressed by + -ing', 'help (to) + base verb'. Avoid 'must' in every sentence; it sounds too strong for most essay claims."
+      }
+    ],
+    "examples": [
+      { "text": "One major cause of this is the high cost of housing in city centers, which pushes workers to live far from their jobs." },
+      { "text": "This could be addressed by building affordable homes near business districts.", "note": "Solution matched to the housing cause." },
+      { "text": "Governments should consider offering tax breaks to companies that allow remote work." },
+      { "text": "This would help to reduce the number of cars on the road during rush hour.", "note": "States the result." },
+      { "text": "In my view, the most effective measure would be to invest in fast, reliable public transport.", "note": "Ranking solutions in the conclusion." }
+    ],
+    "language": [
+      { "phrase": "one major cause of this is", "meaning": "introduces an important reason for the problem", "example": "One major cause of this is the lack of affordable childcare." },
+      { "phrase": "a practical solution would be", "meaning": "introduces a realistic, workable answer", "example": "A practical solution would be to offer free evening classes for adults." },
+      { "phrase": "this could be addressed by", "meaning": "introduces the action that would deal with a problem (followed by -ing)", "example": "This could be addressed by introducing stricter recycling rules." },
+      { "phrase": "governments should consider", "meaning": "a firm but polite recommendation (followed by -ing)", "example": "Governments should consider funding mental health services in schools." },
+      { "phrase": "this would help to", "meaning": "introduces the likely result of a solution", "example": "This would help to reduce pressure on hospitals." },
+      { "phrase": "the most effective measure", "meaning": "the best single action, used to rank solutions", "example": "The most effective measure would be to make public transport cheaper." }
+    ],
+    "mistakes": [
+      { "wrong": "This could be addressed by build more parks.", "right": "This could be addressed by building more parks.", "why": "After the preposition 'by', use the -ing form." },
+      { "wrong": "Governments should consider to raise taxes on fuel.", "right": "Governments should consider raising taxes on fuel.", "why": "'Consider' is followed by -ing, not 'to' + verb." },
+      { "wrong": "This would help reducing traffic.", "right": "This would help to reduce traffic.", "why": "In this meaning, 'help' takes 'to' + base verb or just the base verb, not -ing. ('Can't help doing' is a different expression.)" }
+    ],
+    "practice": [
+      {
+        "id": "l024-p1",
+        "kind": "mc",
+        "prompt": "The question asks for causes and solutions. Body paragraph 1 should explain ____.",
+        "options": ["the main causes", "the solutions", "a personal story about your city"],
+        "answer": "the main causes",
+        "explanation": "Body 1 covers causes; Body 2 gives a matching solution for each."
+      },
+      {
+        "id": "l024-p2",
+        "kind": "mc",
+        "prompt": "Which solution is the most specific? ____",
+        "options": ["Governments should do more about obesity.", "Governments should consider taxing sugary drinks and using the money for school sports.", "Something must be done about this problem."],
+        "answer": "Governments should consider taxing sugary drinks and using the money for school sports.",
+        "explanation": "A strong solution says who does what and how it works."
+      },
+      {
+        "id": "l024-p3",
+        "kind": "mc",
+        "prompt": "Governments should consider ____ the tax on fuel.",
+        "options": ["raising", "to raise", "raise"],
+        "answer": "raising",
+        "explanation": "'Consider' is followed by the -ing form."
+      },
+      {
+        "id": "l024-p4",
+        "kind": "mc",
+        "prompt": "Long working hours are one cause of stress. The best matching solution is: ____",
+        "options": ["Companies could limit overtime and offer flexible schedules.", "Cities could build more parking lots.", "Schools could teach more history."],
+        "answer": "Companies could limit overtime and offer flexible schedules.",
+        "explanation": "Each solution must answer the specific cause, here long working hours."
+      },
+      {
+        "id": "l024-p5",
+        "kind": "gap",
+        "prompt": "One major ____ of this is the rising cost of housing in city centers.",
+        "answer": "cause",
+        "accept": ["driver", "source"],
+        "explanation": "'One major cause of this is' introduces a reason; 'reason' would need 'for', not 'of'."
+      },
+      {
+        "id": "l024-p6",
+        "kind": "gap",
+        "prompt": "This would help ____ traffic at peak times. (reduce)",
+        "answer": "to reduce",
+        "accept": ["reduce"],
+        "explanation": "'Help' takes 'to' + base verb or the base verb alone."
+      },
+      {
+        "id": "l024-p7",
+        "kind": "gap",
+        "prompt": "The problem could be addressed by ____ more affordable homes. (build)",
+        "answer": "building",
+        "explanation": "After the preposition 'by', use the -ing form."
+      },
+      {
+        "id": "l024-p8",
+        "kind": "correct",
+        "prompt": "This problem could be addressed by build more bike lanes.",
+        "answer": "This problem could be addressed by building more bike lanes.",
+        "explanation": "Use the -ing form after 'by'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to answer this question: 'Many people in big cities feel lonely. What are the causes, and what can be done?' Write two cause sentences, two matching solution sentences, one result sentence with 'this would help to', and a conclusion that names the most effective measure.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l024-e1",
+        "kind": "mc",
+        "prompt": "In a problem-solution essay, each solution should ____.",
+        "options": ["match a specific cause you explained", "be unrelated to the causes", "appear only in the introduction"],
+        "answer": "match a specific cause you explained",
+        "explanation": "Linking each solution to a cause is what makes the essay coherent and convincing."
+      },
+      {
+        "id": "l024-e2",
+        "kind": "gap",
+        "prompt": "This could be addressed by ____ free training for older workers. (offer)",
+        "answer": "offering",
+        "explanation": "After 'addressed by', use the -ing form."
+      },
+      {
+        "id": "l024-e3",
+        "kind": "correct",
+        "prompt": "Governments should consider to invest more in public transport.",
+        "answer": "Governments should consider investing more in public transport.",
+        "explanation": "'Consider' is followed by -ing."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: problem-solution essay structure", "query": "IELTS writing task 2 problem solution essay structure" },
+      { "type": "source", "label": "Read: official IELTS sample questions", "id": "src-27" },
+      { "type": "dictionary", "label": "Look up: measure", "word": "measure" }
+    ],
+    "homework": "Find one problem in today's news. Write one sentence naming its main cause and one sentence giving a specific solution that starts with 'This could be addressed by ...'."
+  },
+  {
+    "id": "lesson-025",
+    "number": 25,
+    "week": 5,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Fillers and hesitation devices",
+    "objective": "By the end of this lesson you can fill short pauses naturally instead of going silent or making non-English sounds.",
+    "why": "Everyone pauses to think. Fluent speakers fill those pauses with English, so listeners stay with them; in IELTS this protects your Fluency and Coherence score, and on calls it keeps you in control.",
+    "warmup": "When you need a second to think in English, what do you usually do: go silent, say 'ehh', or say something in your first language?",
+    "teach": [
+      {
+        "heading": "Why fillers are normal",
+        "body": "Native speakers pause all the time. The difference is that they fill short pauses with English sounds and phrases, so the listener knows they are still talking and still thinking.\n\nA silence of more than two or three seconds, or a sound from your first language, can make a listener think you are lost or finished. In IELTS Speaking, natural fillers help your Fluency and Coherence score; long silences hurt it."
+      },
+      {
+        "heading": "Natural fillers vs nervous ones",
+        "body": "Calm, professional fillers:\n- Let me think. (honest and confident)\n- How can I put it? (you are searching for the right words)\n- The way I see it, ... (introduces your opinion)\n- That's a good question. (buys time on a hard question)\n\nCasual fillers for relaxed talk: 'well', 'you know', 'um, so'. American 'um' and 'uh' are fine in small amounts.\n\nNervous habits: 'like' every few words, 'ehh' sounds, saying 'sorry' while you think, or restarting the same sentence several times."
+      },
+      {
+        "heading": "Buying a second to think",
+        "body": "Pair a filler with a slower start: 'That's a good question. Let me think. I'd say the biggest challenge is timing.'\n\nFillers work best at the start of an answer or between two ideas, not in the middle of a short phrase. You can also repeat part of the question while you think: 'My favorite way to relax? Well, ...'\n\nNotice the grammar: 'let me think' (no 'to'), 'how can I put it' (the verb is 'put', not 'say')."
+      },
+      {
+        "heading": "Don't overuse them",
+        "body": "A filler is a tool, not a habit. Aim for one filler per idea at most. In IELTS, 'That's a good question' once is fine; three times sounds memorized.\n\nRecord yourself for one minute and count. If you hear the same filler more than three times, replace some with a short silent pause. A one-second pause with a calm voice sounds confident, not lost."
+      }
+    ],
+    "examples": [
+      { "text": "That's a good question. Let me think. I'd say our biggest risk is the timeline.", "note": "Buys time on a hard question." },
+      { "text": "The new design is, how can I put it, a little too busy for their brand.", "note": "Searching for a polite word." },
+      { "text": "The way I see it, we should wait until the numbers come in." },
+      { "text": "Well, you know, it really depends on the client's budget.", "note": "Casual; fine in a relaxed call." },
+      { "text": "Um, so, where was I? Right, the shipping costs.", "note": "Restarting after an interruption." }
+    ],
+    "language": [
+      { "phrase": "let me think", "meaning": "an honest, calm way to ask for a second", "example": "Let me think. I'd say the second option is safer." },
+      { "phrase": "how can I put it", "meaning": "I'm looking for the right or polite words", "example": "Their feedback was, how can I put it, very direct." },
+      { "phrase": "well, you know", "meaning": "a casual opener while you collect your thoughts", "example": "Well, you know, it's hard to say without seeing the data." },
+      { "phrase": "the way I see it", "meaning": "introduces your personal opinion", "example": "The way I see it, the client needs a cheaper option." },
+      { "phrase": "um, so", "meaning": "a casual way to restart or move on after a pause", "example": "Um, so, the next thing on the agenda is pricing." },
+      { "phrase": "that's a good question", "meaning": "acknowledges a hard question and buys a moment to think", "example": "That's a good question. I don't have the exact number, but it's around 20 percent." }
+    ],
+    "mistakes": [
+      { "wrong": "Ehh... ehh... I think the problem is timing.", "right": "Let me think. I'd say the problem is timing.", "why": "Non-English sounds make you sound lost; an English filler shows you are in control." },
+      { "wrong": "The project was, like, really, like, hard, like.", "right": "Well, the project was really hard.", "why": "Repeating 'like' sounds nervous and very informal." },
+      { "wrong": "That's a good question. Let me to think.", "right": "That's a good question. Let me think.", "why": "'Let' is followed by the base verb without 'to'." }
+    ],
+    "practice": [
+      {
+        "id": "l025-p1",
+        "kind": "mc",
+        "prompt": "An examiner asks you a difficult question. The most natural way to buy time is: '____ Let me think.'",
+        "options": ["That's a good question.", "Sorry, sorry.", "Ehh, ehh."],
+        "answer": "That's a good question.",
+        "explanation": "It acknowledges the question in English and gives you a moment."
+      },
+      {
+        "id": "l025-p2",
+        "kind": "mc",
+        "prompt": "You are looking for a polite word: 'The design is, ____, a little too busy.'",
+        "options": ["how can I put it", "what is it you", "like like"],
+        "answer": "how can I put it",
+        "explanation": "'How can I put it' signals you are choosing your words carefully."
+      },
+      {
+        "id": "l025-p3",
+        "kind": "mc",
+        "prompt": "Which filler introduces your opinion? '____, remote work helps small companies more than big ones.'",
+        "options": ["The way I see it", "Um, so", "Let me think"],
+        "answer": "The way I see it",
+        "explanation": "'The way I see it' means 'in my opinion'."
+      },
+      {
+        "id": "l025-p4",
+        "kind": "mc",
+        "prompt": "Which habit makes a speaker sound nervous? ____",
+        "options": ["using 'like' in almost every sentence", "pausing briefly between two ideas", "saying 'let me think' once before a hard answer"],
+        "answer": "using 'like' in almost every sentence",
+        "explanation": "Overusing one filler sounds nervous; brief pauses and occasional fillers sound natural."
+      },
+      {
+        "id": "l025-p5",
+        "kind": "gap",
+        "prompt": "That's a good question. Let me ____ for a second.",
+        "answer": "think",
+        "explanation": "The phrase is 'let me think', with the base verb."
+      },
+      {
+        "id": "l025-p6",
+        "kind": "gap",
+        "prompt": "Well, you ____, it really depends on the budget.",
+        "answer": "know",
+        "explanation": "'Well, you know' is a casual filler at the start of an answer."
+      },
+      {
+        "id": "l025-p7",
+        "kind": "gap",
+        "prompt": "How can I ____ it? The idea is good, but the timing is wrong.",
+        "answer": "put",
+        "explanation": "The fixed phrase is 'How can I put it?'"
+      },
+      {
+        "id": "l025-p8",
+        "kind": "correct",
+        "prompt": "The way how I see it, we need more time.",
+        "answer": "The way I see it, we need more time.",
+        "explanation": "Don't use 'how' after 'the way'."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer this out loud and record it: 'What is the hardest part of your job, and how do you deal with it?' Use at least three different fillers. Then listen back and check that no single filler appears more than twice.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l025-e1",
+        "kind": "mc",
+        "prompt": "To fill a short pause in a meeting, it is better to say ____ than to go silent for five seconds.",
+        "options": ["let me think", "ehh, ehh", "sorry, sorry"],
+        "answer": "let me think",
+        "explanation": "A short English filler shows you are thinking and still in control."
+      },
+      {
+        "id": "l025-e2",
+        "kind": "gap",
+        "prompt": "Their feedback was, how can I ____ it, very direct.",
+        "answer": "put",
+        "explanation": "The fixed phrase is 'how can I put it'."
+      },
+      {
+        "id": "l025-e3",
+        "kind": "correct",
+        "prompt": "The way how I see it, the client needs a cheaper option.",
+        "answer": "The way I see it, the client needs a cheaper option.",
+        "explanation": "The phrase is 'the way I see it', without 'how'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: natural filler words in English", "query": "english filler words to sound natural when speaking" },
+      { "type": "youglish", "label": "Hear it: how can I put it", "phrase": "how can I put it" },
+      { "type": "youglish", "label": "Hear it: the way I see it", "phrase": "the way I see it" }
+    ],
+    "homework": "In your next call or meeting, notice one moment where you would usually go silent or say 'ehh', and use 'let me think' or 'how can I put it' instead."
+  },
+  {
+    "id": "lesson-026",
+    "number": 26,
+    "week": 6,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Narrative tenses, used to and would",
+    "objective": "By the end of this lesson you can tell a past story using past simple, past continuous and past perfect, plus used to and would for past habits.",
+    "why": "Clear stories about what went wrong and how things used to be are part of every review meeting. In IELTS Speaking Part 2 you tell a past story, and accurate narrative tenses are a clear marker of band 7 and above.",
+    "warmup": "Think of a day when something went wrong at work. What were you doing when it happened, and what had happened before?",
+    "teach": [
+      {
+        "heading": "Past simple and past continuous",
+        "body": "The past simple tells the main events of a story, in order: 'The client called, I answered, and we agreed on a new date.'\n\nThe past continuous (was/were + -ing) gives the background: an action in progress when something else happened.\n\n- I was talking to the client when the system crashed.\n\nThe long action (was talking) is the background; the short action (crashed) interrupts it. Use 'when' before the short action. Before the long action, use 'while' (or 'when'): 'While I was talking to the client, the system crashed.'"
+      },
+      {
+        "heading": "Past perfect for the earlier past",
+        "body": "Use the past perfect (had + past participle) when you are already telling a past story and need to go further back.\n\n- We had already started when the client changed the brief.\n- By the time we noticed the bug, it had been running for weeks.\n\nThe second example uses the past perfect continuous (had been + -ing) to stress how long something continued before that past moment.\n\nDon't overuse it. You don't need the past perfect when you tell events in order, or when 'before' or 'after' already makes the order clear. 'Yesterday I had called the client' is wrong if there is no later past event."
+      },
+      {
+        "heading": "used to and would for past habits",
+        "body": "'Used to' + base verb describes past habits and past states that are no longer true:\n- We used to do it manually.\n- I used to live in Chicago.\n\n'Would' + base verb also describes repeated past actions, often in stories about the old days: 'Back then we would print every invoice.'\n\nBut 'would' cannot describe states. 'I would live in Chicago' is wrong for a past state. Use 'used to' with verbs like be, have (own), live, know and like.\n\nIn negatives and questions, drop the -d: 'We didn't use to', 'Did you use to...?'"
+      },
+      {
+        "heading": "Putting the story together",
+        "body": "A clear story usually moves like this: habit or background, then main events, with an earlier event added when needed.\n\n'Back then we would check every order by hand. One Monday I was reviewing a big order when I noticed the prices were wrong. Someone had uploaded the old price list. We used to make that mistake a lot, so we finally automated the check.'\n\nSequence words keep the listener with you: at first, then, after that, eventually, by the time."
+      }
+    ],
+    "examples": [
+      { "text": "I was talking to the client when the call suddenly dropped.", "note": "Background (past continuous) interrupted by an event." },
+      { "text": "By the time we noticed the error, fifty invoices had gone out.", "note": "Past perfect: the invoices went out first." },
+      { "text": "It had been running for weeks before anyone checked the logs.", "note": "Past perfect continuous: duration before a past point." },
+      { "text": "We used to do all the reporting manually.", "note": "Past habit, not true now." },
+      { "text": "Back then we would stay late every Friday to close the books.", "note": "would: repeated past action in a story." }
+    ],
+    "language": [
+      { "phrase": "we had already started when", "meaning": "work was in progress before something else happened", "example": "We had already started the design when they changed the brief." },
+      { "phrase": "I was talking to the client when", "meaning": "a background action interrupted by an event", "example": "I was talking to the client when my laptop died." },
+      { "phrase": "we used to do it manually", "meaning": "this was our old way; we don't do it now", "example": "We used to do it manually, but now the software handles it." },
+      { "phrase": "back then we would", "meaning": "introduces a repeated habit from the past", "example": "Back then we would send every contract by mail." },
+      { "phrase": "by the time we noticed", "meaning": "when we finally became aware, something had already happened", "example": "By the time we noticed the mistake, the order had shipped." },
+      { "phrase": "it had been running for weeks", "meaning": "something continued for a long time before a past moment", "example": "When we found the bug, it had been running for weeks." }
+    ],
+    "mistakes": [
+      { "wrong": "I talked to the client when the system crashed.", "right": "I was talking to the client when the system crashed.", "why": "The background action in progress needs the past continuous." },
+      { "wrong": "When I arrived, the meeting already started.", "right": "When I arrived, the meeting had already started.", "why": "The meeting started before I arrived, so use the past perfect." },
+      { "wrong": "I would live in Chicago before I moved here.", "right": "I used to live in Chicago before I moved here.", "why": "'Would' is for repeated actions, not states like living somewhere." }
+    ],
+    "practice": [
+      {
+        "id": "l026-p1",
+        "kind": "mc",
+        "prompt": "I ____ to the client when the call suddenly dropped.",
+        "options": ["was talking", "talked", "had talked"],
+        "answer": "was talking",
+        "explanation": "An action in progress that is interrupted uses the past continuous."
+      },
+      {
+        "id": "l026-p2",
+        "kind": "mc",
+        "prompt": "By the time we noticed the bug, it ____ for weeks.",
+        "options": ["had been running", "has been running", "runs"],
+        "answer": "had been running",
+        "explanation": "Duration up to a past moment uses the past perfect continuous."
+      },
+      {
+        "id": "l026-p3",
+        "kind": "mc",
+        "prompt": "I ____ in Chicago before I moved to Texas.",
+        "options": ["used to live", "would live", "was used to live"],
+        "answer": "used to live",
+        "explanation": "A past state uses 'used to'; 'would' only works for repeated actions."
+      },
+      {
+        "id": "l026-p4",
+        "kind": "mc",
+        "prompt": "Back then, we ____ print every invoice and mail it to the client.",
+        "options": ["would", "were", "had"],
+        "answer": "would",
+        "explanation": "'Would' + base verb describes a repeated past action."
+      },
+      {
+        "id": "l026-p5",
+        "kind": "gap",
+        "prompt": "When I got to the office, the meeting had already ____. (start)",
+        "answer": "started",
+        "explanation": "Past perfect: had + past participle, for the earlier event."
+      },
+      {
+        "id": "l026-p6",
+        "kind": "gap",
+        "prompt": "While I ____ the report, my manager called. (write)",
+        "answer": "was writing",
+        "explanation": "After 'while', the long background action takes the past continuous."
+      },
+      {
+        "id": "l026-p7",
+        "kind": "gap",
+        "prompt": "We ____ do everything manually, but now the software does it. (use 'use')",
+        "answer": "used to",
+        "explanation": "'Used to' + base verb: a past habit that is no longer true."
+      },
+      {
+        "id": "l026-p8",
+        "kind": "correct",
+        "prompt": "When we arrived at the airport, our flight already left.",
+        "answer": "When we arrived at the airport, our flight had already left.",
+        "explanation": "The flight left before we arrived, so use the past perfect."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to tell a short work story: how you used to do a task, what you were doing when something went wrong one day, what had happened before you noticed, and how you do it now.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l026-e1",
+        "kind": "mc",
+        "prompt": "We ____ already started the project when the client changed the brief.",
+        "options": ["had", "have", "were"],
+        "answer": "had",
+        "explanation": "The earlier past event takes the past perfect: had + past participle."
+      },
+      {
+        "id": "l026-e2",
+        "kind": "gap",
+        "prompt": "I ____ to the client when the call dropped. (talk)",
+        "answer": "was talking",
+        "explanation": "An interrupted background action uses the past continuous."
+      },
+      {
+        "id": "l026-e3",
+        "kind": "correct",
+        "prompt": "I would live in Dubai when I was a child.",
+        "answer": "I used to live in Dubai when I was a child.",
+        "accept": ["I lived in Dubai when I was a child."],
+        "explanation": "'Would' cannot describe a past state; use 'used to' or the past simple."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: narrative tenses explained", "query": "narrative tenses past perfect past continuous english lesson" },
+      { "type": "youtube", "label": "Watch: used to vs would", "query": "used to vs would for past habits english grammar" },
+      { "type": "youglish", "label": "Hear it: by the time we", "phrase": "by the time we" }
+    ],
+    "homework": "Tonight, tell someone (or record yourself telling) how one part of your work used to be different five years ago, using 'used to' and 'would'."
+  },
+  {
+    "id": "lesson-027",
+    "number": 27,
+    "week": 6,
+    "stage": 1,
+    "focus": "function",
+    "title": "Apologizing and taking responsibility",
+    "objective": "By the end of this lesson you can apologize professionally, take ownership and rebuild trust after a mistake.",
+    "why": "A good apology can make a client trust you more than before the mistake. A weak one, full of excuses or repeated 'sorry', makes the problem look bigger and you look less in control.",
+    "warmup": "Think of a time a company apologized to you. What made it feel sincere, or not?",
+    "teach": [
+      {
+        "heading": "The four parts of a good apology",
+        "body": "- Say sorry clearly, once: 'I apologize for the delay.'\n- Own it: 'That's on us.'\n- Explain briefly, without excuses: 'We underestimated the testing time.'\n- Commit to prevention: 'To make sure it doesn't happen again, we've added a review step.'\n\nYou can add what you are doing to fix the current problem, and close with thanks: 'Thank you for your patience.'"
+      },
+      {
+        "heading": "Take ownership without over-apologizing",
+        "body": "One clear apology is stronger than five. Saying 'sorry' in every sentence makes you sound unsure and turns attention to your feelings instead of the client's problem.\n\nOwnership phrases show confidence:\n- That's on us. (casual and direct, very American)\n- I take full ownership of this. (more formal)\n\nWatch the prepositions: 'apologize for + noun or -ing' ('I apologize for missing the call') and 'take ownership of + noun'. 'Apologize' is more formal than 'sorry' and common in writing."
+      },
+      {
+        "heading": "Explain, don't excuse",
+        "body": "An explanation tells the client what happened. An excuse moves the blame. Compare:\n- Excuse: 'The delay happened because your team sent the files late.'\n- Explanation: 'We didn't plan enough time to review the files. That's on us.'\n\n'It shouldn't have happened' admits something was wrong without a long story. If another party really was involved, say so neutrally and still own your part."
+      },
+      {
+        "heading": "Commit to prevention and close well",
+        "body": "The client wants to know it won't happen again. Be specific: 'To make sure it doesn't happen again, we now send a status update every Friday.' A vague promise like 'we will be more careful' sounds weak.\n\nEnd with gratitude, not another apology. 'Thank you for your patience' (or 'for your understanding') leaves a positive final impression."
+      }
+    ],
+    "examples": [
+      { "text": "I apologize for the delay in getting the estimate to you.", "note": "Clear apology with 'for' + noun." },
+      { "text": "We sent the wrong file. That's on us, and it shouldn't have happened.", "note": "Ownership without excuses." },
+      { "text": "I take full ownership of the missed deadline.", "note": "Formal ownership." },
+      { "text": "To make sure it doesn't happen again, every file now gets a second check before it goes out.", "note": "Specific prevention step." },
+      { "text": "Thank you for your patience while we sorted this out.", "note": "Closing with thanks." }
+    ],
+    "language": [
+      { "phrase": "I apologize for the delay", "meaning": "a clear, professional apology for being late", "example": "I apologize for the delay in getting back to you." },
+      { "phrase": "that's on us", "meaning": "it was our fault (direct and informal)", "example": "The invoice had the wrong address. That's on us." },
+      { "phrase": "I take full ownership of", "meaning": "I accept complete responsibility for", "example": "I take full ownership of the error in the report." },
+      { "phrase": "it shouldn't have happened", "meaning": "this was a mistake and is not acceptable", "example": "Your order was delayed twice, and it shouldn't have happened." },
+      { "phrase": "to make sure it doesn't happen again", "meaning": "introduces a step that prevents the same mistake", "example": "To make sure it doesn't happen again, we've set up automatic reminders." },
+      { "phrase": "thank you for your patience", "meaning": "a positive way to close after a problem", "example": "Thank you for your patience while we fixed the issue." }
+    ],
+    "mistakes": [
+      { "wrong": "I apologize the late delivery.", "right": "I apologize for the late delivery.", "why": "'Apologize' needs 'for' before the thing you are sorry about." },
+      { "wrong": "Sorry, sorry, we are so sorry, it was very bad, sorry again.", "right": "I apologize for the error. That's on us, and here's how we're fixing it.", "why": "Over-apologizing sounds unsure; one apology plus ownership and action sounds professional." },
+      { "wrong": "It was late because your team sent the files late.", "right": "We didn't plan enough time for the review. That's on us.", "why": "Blaming the client is an excuse; explain your part and own it." }
+    ],
+    "practice": [
+      {
+        "id": "l027-p1",
+        "kind": "mc",
+        "prompt": "I apologize ____ the delay in getting back to you.",
+        "options": ["for", "to", "at"],
+        "answer": "for",
+        "explanation": "'Apologize for' + the thing you are sorry about."
+      },
+      {
+        "id": "l027-p2",
+        "kind": "mc",
+        "prompt": "I take full ownership ____ the mistake in the report.",
+        "options": ["of", "to", "at"],
+        "answer": "of",
+        "explanation": "The phrase is 'take ownership of'."
+      },
+      {
+        "id": "l027-p3",
+        "kind": "mc",
+        "prompt": "Which sentence is an excuse rather than an explanation? ____",
+        "options": ["It was late because your team sent the files late.", "We didn't plan enough time for testing.", "We missed a step in our review process."],
+        "answer": "It was late because your team sent the files late.",
+        "explanation": "An excuse moves the blame to someone else."
+      },
+      {
+        "id": "l027-p4",
+        "kind": "mc",
+        "prompt": "The error was ours, not yours: that's ____ us.",
+        "options": ["on", "at", "for"],
+        "answer": "on",
+        "explanation": "'That's on us' means it is our fault."
+      },
+      {
+        "id": "l027-p5",
+        "kind": "gap",
+        "prompt": "It ____ have happened, and I'm sorry it did. (should, negative)",
+        "answer": "shouldn't",
+        "accept": ["should not"],
+        "explanation": "'It shouldn't have happened' admits that something was wrong."
+      },
+      {
+        "id": "l027-p6",
+        "kind": "gap",
+        "prompt": "To make sure it doesn't happen ____, we've added a second review.",
+        "answer": "again",
+        "explanation": "The phrase is 'to make sure it doesn't happen again'."
+      },
+      {
+        "id": "l027-p7",
+        "kind": "gap",
+        "prompt": "Thank you for your ____ while we sorted this out.",
+        "answer": "patience",
+        "accept": ["understanding"],
+        "explanation": "Close with thanks: 'Thank you for your patience'."
+      },
+      {
+        "id": "l027-p8",
+        "kind": "correct",
+        "prompt": "I apologize the late delivery of your order.",
+        "answer": "I apologize for the late delivery of your order.",
+        "explanation": "'Apologize' needs 'for' before its object."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short apology email for a real or realistic mistake at work, such as a late reply, a wrong number or a missed call. Include all four parts (apology, ownership, brief explanation, prevention) and end with thanks.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l027-e1",
+        "kind": "mc",
+        "prompt": "Which line best commits to prevention? ____",
+        "options": ["To make sure it doesn't happen again, we now check every file twice.", "We will try to be more careful.", "Sorry again for everything."],
+        "answer": "To make sure it doesn't happen again, we now check every file twice.",
+        "explanation": "A prevention step must be specific to sound credible."
+      },
+      {
+        "id": "l027-e2",
+        "kind": "gap",
+        "prompt": "The mistake was ours. That's ____ us.",
+        "answer": "on",
+        "explanation": "'That's on us' means it is our responsibility."
+      },
+      {
+        "id": "l027-e3",
+        "kind": "correct",
+        "prompt": "I take full ownership for the missed deadline.",
+        "answer": "I take full ownership of the missed deadline.",
+        "accept": ["I take full responsibility for the missed deadline."],
+        "explanation": "The phrase is 'take ownership of'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: apologizing to a client", "query": "how to apologize professionally to a client business english" },
+      { "type": "youglish", "label": "Hear it: that's on us", "phrase": "that's on us" },
+      { "type": "dictionary", "label": "Look up: ownership", "word": "ownership" }
+    ],
+    "homework": "The next time something small goes wrong today, even a late reply, use one of today's phrases instead of a plain 'sorry'."
+  },
+  {
+    "id": "lesson-028",
+    "number": 28,
+    "week": 6,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Phrasal verbs for everyday work tasks",
+    "objective": "By the end of this lesson you can use the most common work phrasal verbs naturally in calls and emails.",
+    "why": "American colleagues and clients use phrasal verbs constantly in calls and emails. Using them correctly makes you sound natural, and in IELTS Speaking they show idiomatic range.",
+    "warmup": "Which do you say more often at work: 'investigate the problem' or 'look into the problem'? Which sounds more natural on a call?",
+    "teach": [
+      {
+        "heading": "Separable and inseparable phrasal verbs",
+        "body": "Some phrasal verbs can be split by their object; others cannot.\n\nSeparable: set up, sort out, figure out. You can say 'set up the meeting' or 'set the meeting up'. With a pronoun (it, them), the pronoun must go in the middle: 'set it up', never 'set up it'.\n\nInseparable: look into, go over, follow up on. The object always comes after the whole verb: 'look into it', never 'look it into'.\n\nA quick rule: most three-word phrasal verbs, like 'follow up on', are inseparable."
+      },
+      {
+        "heading": "Investigating and solving",
+        "body": "- look into: investigate. 'I'll look into why the payment failed.'\n- figure out: understand or find the answer after thinking. 'We need to figure out what went wrong.' Very common in American English.\n- sort out: fix or organize a problem or a mess. 'Can you sort out the billing issue?'\n- set up: arrange or create. 'Let's set up a call for Thursday.' 'I set up the new account.'"
+      },
+      {
+        "heading": "Reviewing and following up",
+        "body": "- go over: review carefully, often together. 'Let's go over the contract before we sign.'\n- follow up on: take further action on something already started. 'I'm following up on my email from Tuesday.' Without an object, drop 'on': 'I'll follow up next week.'\n\nThe noun is 'a follow-up' (with a hyphen): 'I'll send a follow-up tomorrow.' The verb has no hyphen: 'I'll follow up.'"
+      },
+      {
+        "heading": "When to choose a formal alternative",
+        "body": "Phrasal verbs are perfect for calls, chats and most emails. In formal reports, contracts or IELTS Writing Task 2, a one-word verb often fits better:\n- look into = investigate\n- figure out = determine\n- set up = establish, arrange\n- go over = review\n- sort out = resolve\n\nIn IELTS Speaking, phrasal verbs are a plus: they show natural, idiomatic language."
+      }
+    ],
+    "examples": [
+      { "text": "I'm not sure why the order is stuck, but I'll look into it and get back to you by noon." },
+      { "text": "Could you set up a call with their finance team for Thursday?" },
+      { "text": "Let's go over the proposal one more time before we send it." },
+      { "text": "We still haven't figured out why the two reports don't match." },
+      { "text": "I'm just following up on the quote I sent last week.", "note": "A classic first line of a follow-up email." }
+    ],
+    "language": [
+      { "phrase": "follow up on", "meaning": "take further action on something already started", "example": "I'm just following up on the quote I sent last week." },
+      { "phrase": "sort out", "meaning": "fix or deal with a problem or a mess", "example": "Don't worry, we'll sort out the shipping problem today." },
+      { "phrase": "look into", "meaning": "investigate", "example": "I'll look into it and get back to you by noon." },
+      { "phrase": "set up", "meaning": "arrange or create", "example": "Could you set up a call with their finance team?" },
+      { "phrase": "figure out", "meaning": "understand or solve something by thinking", "example": "We still haven't figured out why the numbers don't match." },
+      { "phrase": "go over", "meaning": "review carefully, often together", "example": "Let's go over the contract before we sign it." }
+    ],
+    "mistakes": [
+      { "wrong": "I'll look it into and call you back.", "right": "I'll look into it and call you back.", "why": "'Look into' is inseparable; the object comes after it." },
+      { "wrong": "Can you set up it for Monday?", "right": "Can you set it up for Monday?", "why": "With a separable phrasal verb, a pronoun goes in the middle." },
+      { "wrong": "We need to investigate into the problem.", "right": "We need to look into the problem.", "why": "'Investigate' takes no preposition; 'look into' does. Don't mix them." }
+    ],
+    "practice": [
+      {
+        "id": "l028-p1",
+        "kind": "mc",
+        "prompt": "I'm not sure why the payment failed, but I'll ____ it and get back to you.",
+        "options": ["look into", "look up", "set up"],
+        "answer": "look into",
+        "explanation": "'Look into' means investigate."
+      },
+      {
+        "id": "l028-p2",
+        "kind": "mc",
+        "prompt": "Could you ____ a call with their finance team for Thursday?",
+        "options": ["set up", "go over", "figure out"],
+        "answer": "set up",
+        "explanation": "'Set up' means arrange a meeting or call."
+      },
+      {
+        "id": "l028-p3",
+        "kind": "mc",
+        "prompt": "Let's ____ the contract together before we sign it.",
+        "options": ["go over", "follow up", "set up"],
+        "answer": "go over",
+        "explanation": "'Go over' means review carefully."
+      },
+      {
+        "id": "l028-p4",
+        "kind": "mc",
+        "prompt": "Which sentence is correct? ____",
+        "options": ["Can you set it up for Monday?", "Can you set up it for Monday?", "Can you it set up for Monday?"],
+        "answer": "Can you set it up for Monday?",
+        "explanation": "With a separable phrasal verb, a pronoun object goes between the verb and the particle."
+      },
+      {
+        "id": "l028-p5",
+        "kind": "gap",
+        "prompt": "I'm just following up ____ the quote I sent last week.",
+        "answer": "on",
+        "explanation": "With an object, use 'follow up on'."
+      },
+      {
+        "id": "l028-p6",
+        "kind": "gap",
+        "prompt": "We still haven't ____ out why the numbers don't match. (figure)",
+        "answer": "figured",
+        "explanation": "Present perfect: haven't + past participle 'figured out'."
+      },
+      {
+        "id": "l028-p7",
+        "kind": "gap",
+        "prompt": "Formal report: 'We will ____ the cause of the outage.' (one-word verb for 'look into')",
+        "answer": "investigate",
+        "accept": ["examine"],
+        "explanation": "In formal writing, 'investigate' replaces 'look into'."
+      },
+      {
+        "id": "l028-p8",
+        "kind": "correct",
+        "prompt": "Don't worry, I'll look it into this afternoon.",
+        "answer": "Don't worry, I'll look into it this afternoon.",
+        "accept": ["Don't worry, I will look into it this afternoon."],
+        "explanation": "'Look into' is inseparable, so the pronoun comes after it."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to describe out loud what you did at work this week and what you still need to do: something you set up, something you looked into, something you need to follow up on, and something you still have to figure out.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l028-e1",
+        "kind": "mc",
+        "prompt": "Which sentence is correct? ____",
+        "options": ["I'll look into it today.", "I'll look it into today.", "I'll look into today it."],
+        "answer": "I'll look into it today.",
+        "explanation": "'Look into' is inseparable: the object comes after the whole verb."
+      },
+      {
+        "id": "l028-e2",
+        "kind": "gap",
+        "prompt": "I'm writing to follow ____ on our call last Tuesday.",
+        "answer": "up",
+        "explanation": "The phrasal verb is 'follow up on'."
+      },
+      {
+        "id": "l028-e3",
+        "kind": "correct",
+        "prompt": "Can you set up it before the client arrives?",
+        "answer": "Can you set it up before the client arrives?",
+        "explanation": "A pronoun goes in the middle of a separable phrasal verb: set it up."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: phrasal verbs for work", "query": "phrasal verbs for work business english look into figure out follow up" },
+      { "type": "youglish", "label": "Hear it: follow up on", "phrase": "follow up on" },
+      { "type": "dictionary", "label": "Look up: investigate", "word": "investigate" }
+    ],
+    "homework": "Send one real follow-up message today that starts with 'I'm just following up on ...'."
+  },
+  {
+    "id": "lesson-029",
+    "number": 29,
+    "week": 6,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Speaking Part 2: structuring the long turn",
+    "objective": "By the end of this lesson you can use your one minute of preparation well and speak for two full minutes with a clear structure.",
+    "why": "Part 2 is where many strong speakers lose marks by running out of things to say after a minute. A simple structure keeps you talking, organized and accurate for the full two minutes.",
+    "warmup": "Could you talk for two minutes, without stopping, about a time you solved a difficult problem? Where do you think you would run out of ideas?",
+    "teach": [
+      {
+        "heading": "How Part 2 works",
+        "body": "The examiner gives you a task card with a topic and three or four bullet points. For example:\n\n'Describe a time you solved a difficult problem. You should say: what the problem was, when it happened, how you solved it, and explain how you felt about it.'\n\nYou get one minute to make notes, then you speak for one to two minutes. The examiner stops you at two minutes. Your goal is to still be talking when they stop you."
+      },
+      {
+        "heading": "Making notes in one minute",
+        "body": "Don't write sentences. Write two to four keywords for each bullet, plus one detail that makes the story vivid: a name, a number, a place or a feeling. Use one line per bullet:\n\n- Problem: store crash, 300 orders\n- When: Black Friday, 6 a.m.\n- How: called vendor, manual orders, team of 4\n- Feeling: panic, then proud\n\nThe last bullet ('explain...') gives you the most to say, so plan two or three ideas for it."
+      },
+      {
+        "heading": "Opening, covering every bullet, closing",
+        "body": "Open directly: 'I'm going to talk about the time our online store crashed on Black Friday.' Don't read the whole card aloud.\n\nThen go through the bullets in order, so the examiner can follow you. Use narrative tenses accurately and add details.\n\nFor the 'explain' bullet, use reflection language: 'What made it special was ...', 'Looking back, ...', 'The reason it stands out is that ...'.\n\nClose with a summary line: 'All in all, it was stressful, but I learned a lot.'"
+      },
+      {
+        "heading": "Keeping going when you run out of ideas",
+        "body": "If you finish early, extend with one of these:\n- Add a detail: who was there, what it looked like, what someone said.\n- Compare: 'If it happened today, I would handle it differently.'\n- Reflect: 'Looking back, I think it changed the way I work.'\n\n'I remember it clearly because ...' is a great bridge to more detail. Never stop with 'That's all.' One extra simple sentence is always better than silence."
+      }
+    ],
+    "examples": [
+      { "text": "I'm going to talk about the time our online store crashed on the busiest day of the year.", "note": "Direct opening." },
+      { "text": "I remember it clearly because I got the call at six in the morning.", "note": "Bridge to a vivid detail." },
+      { "text": "What made it special was how the whole team came together without being asked." },
+      { "text": "Looking back, I think it taught me to always have a backup plan.", "note": "Reflection for the 'explain' bullet." },
+      { "text": "All in all, it was one of the hardest days of my career, but also one of the best.", "note": "Closing line." }
+    ],
+    "language": [
+      { "phrase": "I'm going to talk about", "meaning": "opens the long turn directly", "example": "I'm going to talk about a trip I took to Istanbul last year." },
+      { "phrase": "what made it special was", "meaning": "introduces the key reason something mattered", "example": "What made it special was that my whole family was there." },
+      { "phrase": "looking back", "meaning": "when I think about it now", "example": "Looking back, it was the best decision I made that year." },
+      { "phrase": "the reason it stands out", "meaning": "why it is memorable (followed by 'is that')", "example": "The reason it stands out is that it was my first project as team lead." },
+      { "phrase": "I remember it clearly because", "meaning": "introduces a vivid detail and keeps you talking", "example": "I remember it clearly because it rained all day." },
+      { "phrase": "all in all", "meaning": "overall; used to sum up", "example": "All in all, it was a stressful day but a great lesson." }
+    ],
+    "mistakes": [
+      { "wrong": "I will talk about when I am solving a difficult problem.", "right": "I'm going to talk about the time I solved a difficult problem.", "why": "The story is finished, so use the past simple, and 'I'm going to' sounds more natural for the opening." },
+      { "wrong": "The reason it stands out is because it was my first trip abroad.", "right": "The reason it stands out is that it was my first trip abroad.", "why": "After 'the reason ... is', use 'that', not 'because'." },
+      { "wrong": "That's all. (after 50 seconds)", "right": "Looking back, I think it taught me to plan for the worst.", "why": "Stopping early lowers your Fluency score; reflect or add a detail instead." }
+    ],
+    "practice": [
+      {
+        "id": "l029-p1",
+        "kind": "mc",
+        "prompt": "In Part 2 you get ____ to make notes before you speak.",
+        "options": ["one minute", "five minutes", "no time"],
+        "answer": "one minute",
+        "explanation": "The examiner gives you one minute of preparation time."
+      },
+      {
+        "id": "l029-p2",
+        "kind": "mc",
+        "prompt": "The best way to open your long turn is: '____ the day I started my first job.'",
+        "options": ["I'm going to talk about", "Now I repeat the question about", "Topic is"],
+        "answer": "I'm going to talk about",
+        "explanation": "Open directly and naturally without reading the card aloud."
+      },
+      {
+        "id": "l029-p3",
+        "kind": "mc",
+        "prompt": "Your preparation notes should be ____.",
+        "options": ["two to four keywords for each bullet", "full sentences for each bullet", "one long paragraph"],
+        "answer": "two to four keywords for each bullet",
+        "explanation": "Keywords are fast to write and easy to read while speaking."
+      },
+      {
+        "id": "l029-p4",
+        "kind": "mc",
+        "prompt": "You finish all the bullets after 80 seconds. The best thing to do is ____.",
+        "options": ["add a detail or reflect on what it taught you", "say 'That's all' and stop", "start the story again from the beginning"],
+        "answer": "add a detail or reflect on what it taught you",
+        "explanation": "Keep talking until the examiner stops you at two minutes."
+      },
+      {
+        "id": "l029-p5",
+        "kind": "gap",
+        "prompt": "____ back, I think it was the best decision I made that year.",
+        "answer": "Looking",
+        "explanation": "'Looking back' means 'when I think about it now'."
+      },
+      {
+        "id": "l029-p6",
+        "kind": "gap",
+        "prompt": "All ____ all, it was a stressful day, but I learned a lot.",
+        "answer": "in",
+        "explanation": "'All in all' is used to sum up."
+      },
+      {
+        "id": "l029-p7",
+        "kind": "gap",
+        "prompt": "What made it special ____ that the whole team celebrated together. (be, past simple)",
+        "answer": "was",
+        "explanation": "The story is in the past, so 'what made it special was'."
+      },
+      {
+        "id": "l029-p8",
+        "kind": "correct",
+        "prompt": "The reason it stands out is because it was my first trip abroad.",
+        "answer": "The reason it stands out is that it was my first trip abroad.",
+        "explanation": "After 'the reason ... is', use 'that'."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language with this card. Take one minute to make keyword notes, then record yourself for two minutes: 'Describe a time you solved a difficult problem at work. You should say: what the problem was, when it happened, how you solved it, and explain how you felt about it.'",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l029-e1",
+        "kind": "mc",
+        "prompt": "In Part 2 you should aim to speak for ____.",
+        "options": ["the full two minutes", "about 20 seconds", "five minutes"],
+        "answer": "the full two minutes",
+        "explanation": "The examiner stops you at two minutes; stopping early hurts Fluency."
+      },
+      {
+        "id": "l029-e2",
+        "kind": "gap",
+        "prompt": "I remember it clearly ____ it was the first time I led a meeting in English.",
+        "answer": "because",
+        "accept": ["since", "as"],
+        "explanation": "'I remember it clearly because' leads into a vivid detail."
+      },
+      {
+        "id": "l029-e3",
+        "kind": "correct",
+        "prompt": "The reason it stands out is because I was the youngest person there.",
+        "answer": "The reason it stands out is that I was the youngest person there.",
+        "explanation": "Use 'the reason ... is that', not 'is because'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: speaking for two full minutes", "query": "IELTS speaking part 2 how to speak for 2 minutes structure" },
+      { "type": "source", "label": "Read: official IELTS sample Speaking tasks", "id": "src-27" },
+      { "type": "youglish", "label": "Hear it: looking back", "phrase": "looking back" }
+    ],
+    "homework": "Choose one Part 2 topic (a person you admire, a place you visited or a skill you learned), make one-minute keyword notes on your phone, and speak from them once before bed."
+  },
+  {
+    "id": "lesson-030",
+    "number": 30,
+    "week": 6,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Storytelling markers",
+    "objective": "By the end of this lesson you can tell a short spoken story with the markers Americans use to set up, move and finish a story.",
+    "why": "Short stories are how Americans build rapport in small talk and make points in meetings. Story markers make you sound natural and easy to follow, and they help in IELTS Speaking Part 2.",
+    "warmup": "Think of something surprising that happened to you this month. How would you start telling it to a colleague over coffee?",
+    "teach": [
+      {
+        "heading": "Opening a story",
+        "body": "Americans signal that a story is coming, so the listener gets ready:\n- You'll never guess what happened on my call this morning.\n- Okay, so this is a funny one.\n- So last week, I was meeting a new client, and...\n\n'You'll never guess what' creates curiosity. Starting with 'So' is very common in speech and means 'I'm starting now'. In casual stories you will also hear the present tense ('So I'm on the call, and...'), but past tenses are always correct."
+      },
+      {
+        "heading": "Moving the story forward",
+        "body": "Use markers to show the next step: 'and then', 'so then', 'after that'.\n\n'So anyway' brings the listener back to the main story after a side comment:\n'He's the guy from our Denver office, really nice. So anyway, he calls me and says the order is wrong.'\n\n'So anyway' means 'back to the point'. Use it after a side comment, not as a general filler."
+      },
+      {
+        "heading": "Highlighting the surprise",
+        "body": "Every good story has a turning point. Mark it:\n- And then out of nowhere, the client asks for a discount. ('out of nowhere' means suddenly, with no warning)\n- Turns out, the file was never sent. ('turns out' is short for 'it turns out' and means 'we discovered that')\n- The funny thing is, he was right. (introduces an ironic or surprising detail)\n\nAfter 'turns out', you still need a subject: 'Turns out it was a typo', not 'Turns out was a typo'. Slow down a little and stress the key word of the surprise."
+      },
+      {
+        "heading": "Wrapping up quickly",
+        "body": "'Long story short' lets you skip details and jump to the result: 'Long story short, we got the contract.' Use it when you sense the listener wants the ending, or to keep a story brief in a meeting.\n\nEnd with a result or a lesson: 'So that's why I always double-check the time zone now.' A good spoken work story lasts about 30 to 60 seconds."
+      }
+    ],
+    "examples": [
+      { "text": "You'll never guess what happened on my call with the Denver team this morning.", "note": "Opening that creates curiosity." },
+      { "text": "Everything was going great, and then out of nowhere, the client asked for a 30 percent discount.", "note": "Marks the sudden turn." },
+      { "text": "We spent two hours looking for the missing payment. Turns out it went to the wrong account.", "note": "The discovery." },
+      { "text": "The funny thing is, the old version worked better.", "note": "Ironic detail." },
+      { "text": "Long story short, we missed the flight but made the meeting anyway.", "note": "Skips to the result." }
+    ],
+    "language": [
+      { "phrase": "so anyway", "meaning": "brings the listener back to the main story after a side comment", "example": "She used to work at Google, by the way. So anyway, she looks at our numbers and says..." },
+      { "phrase": "long story short", "meaning": "skips the details and gives the result", "example": "Long story short, we got the contract." },
+      { "phrase": "you'll never guess what", "meaning": "creates curiosity before surprising news", "example": "You'll never guess what the client asked for today." },
+      { "phrase": "and then out of nowhere", "meaning": "suddenly, without any warning", "example": "We were almost done, and then out of nowhere the server went down." },
+      { "phrase": "turns out", "meaning": "we discovered that (informal)", "example": "I thought he was angry. Turns out he was just tired." },
+      { "phrase": "the funny thing is", "meaning": "introduces an ironic or surprising detail", "example": "The funny thing is, the cheaper option worked better." }
+    ],
+    "mistakes": [
+      { "wrong": "Long story shortly, we won the deal.", "right": "Long story short, we won the deal.", "why": "It is a fixed phrase: long story short." },
+      { "wrong": "You never guess what happened today.", "right": "You'll never guess what happened today.", "why": "The phrase talks about the future, so it needs 'will': you'll never guess." },
+      { "wrong": "Turns out was a simple typo.", "right": "Turns out it was a simple typo.", "why": "After 'turns out', the clause still needs a subject." }
+    ],
+    "practice": [
+      {
+        "id": "l030-p1",
+        "kind": "mc",
+        "prompt": "____, we finally got the contract signed on Friday.",
+        "options": ["Long story short", "Long story shortly", "Short story long"],
+        "answer": "Long story short",
+        "explanation": "The fixed phrase for skipping to the result is 'long story short'."
+      },
+      {
+        "id": "l030-p2",
+        "kind": "mc",
+        "prompt": "He's the guy from our Denver office, really nice. ____, he calls me and says the order is wrong.",
+        "options": ["So anyway", "Turns out", "You'll never guess"],
+        "answer": "So anyway",
+        "explanation": "'So anyway' returns to the main story after a side comment."
+      },
+      {
+        "id": "l030-p3",
+        "kind": "mc",
+        "prompt": "Everything was going fine, and then out of ____, the client asked for a 30 percent discount.",
+        "options": ["nowhere", "anywhere", "somewhere"],
+        "answer": "nowhere",
+        "explanation": "'Out of nowhere' means suddenly, with no warning."
+      },
+      {
+        "id": "l030-p4",
+        "kind": "mc",
+        "prompt": "We looked for the missing payment all morning. ____ it was sent to the wrong account.",
+        "options": ["Turns out", "Out of nowhere", "You'll never guess"],
+        "answer": "Turns out",
+        "explanation": "'Turns out' introduces what you discovered."
+      },
+      {
+        "id": "l030-p5",
+        "kind": "gap",
+        "prompt": "You'll never ____ what happened on my call this morning.",
+        "answer": "guess",
+        "explanation": "'You'll never guess what' creates curiosity at the start of a story."
+      },
+      {
+        "id": "l030-p6",
+        "kind": "gap",
+        "prompt": "The funny ____ is, he was right all along.",
+        "answer": "thing",
+        "explanation": "'The funny thing is' introduces an ironic or surprising detail."
+      },
+      {
+        "id": "l030-p7",
+        "kind": "gap",
+        "prompt": "Long story ____, we missed the flight but caught the next one.",
+        "answer": "short",
+        "explanation": "The fixed phrase is 'long story short'."
+      },
+      {
+        "id": "l030-p8",
+        "kind": "correct",
+        "prompt": "Turns out was a simple typo in the address.",
+        "answer": "Turns out it was a simple typo in the address.",
+        "accept": ["It turns out it was a simple typo in the address."],
+        "explanation": "After 'turns out', the clause needs a subject: it was."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to tell a 45-second story out loud about something surprising that happened at work or on a trip. Open it with a marker, mark the surprise with 'out of nowhere' or 'turns out', and finish with 'long story short'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l030-e1",
+        "kind": "mc",
+        "prompt": "Which marker skips the details and goes straight to the result? ____",
+        "options": ["Long story short", "So anyway", "You'll never guess what"],
+        "answer": "Long story short",
+        "explanation": "'Long story short' jumps to the ending."
+      },
+      {
+        "id": "l030-e2",
+        "kind": "gap",
+        "prompt": "And then out of ____, the power went off in the whole building.",
+        "answer": "nowhere",
+        "explanation": "'Out of nowhere' marks a sudden, unexpected event."
+      },
+      {
+        "id": "l030-e3",
+        "kind": "correct",
+        "prompt": "You never guess what the client asked for today.",
+        "answer": "You'll never guess what the client asked for today.",
+        "accept": ["You will never guess what the client asked for today."],
+        "explanation": "The phrase is 'you'll never guess', with 'will'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: storytelling phrases in conversation", "query": "storytelling phrases in english conversation long story short turns out" },
+      { "type": "youglish", "label": "Hear it: long story short", "phrase": "long story short" },
+      { "type": "source", "label": "Listen: This American Life", "id": "src-12" }
+    ],
+    "homework": "Tell one short story today, in a call, at lunch or in a voice message, using at least two of today's markers."
+  }
+]

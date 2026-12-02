@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "lesson-121",
+    "number": 121,
+    "week": 25,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Participle clauses",
+    "objective": "By the end of this lesson you can write shorter, more elegant sentences with participle clauses.",
+    "why": "Participle clauses let you pack two ideas into one tight sentence, which is exactly what makes C1 writing feel smooth and professional. IELTS examiners reward them as complex structures, and clients notice when your emails are short but still precise.",
+    "warmup": "How could you say 'After we reviewed the data, we decided to wait' in fewer words?",
+    "teach": [
+      {
+        "heading": "What a participle clause does",
+        "body": "A participle clause is a shorter way to say a clause that starts with because, when, after or while. You drop the subject and change the verb to a participle.\n\n- Because I didn't know the details, I said nothing. becomes Not knowing the details, I said nothing.\n- While we were reviewing the contract, we found an error. becomes While reviewing the contract, we found an error.\n\nThe -ing form (the present participle) shows an action happening at the same time as the main action, or a reason. To make it negative, put not in front: not knowing, not wanting.\n\nYou can keep a word like while, when, after, before or since at the start. It makes the meaning clearer, and it is very common in business writing."
+      },
+      {
+        "heading": "Having done: one action finished before another",
+        "body": "Use having + past participle when the first action was completely finished before the second one started.\n\n- Having reviewed the data, we recommend option B.\n- Having worked with them before, I knew what to expect.\n- Not having received the payment, we put the order on hold.\n\nThe order matters here. 'Having signed the contract, we started work' means we signed first, then started. Compare: 'Walking to the office, I called the client' means both things happened at the same time.\n\nCareful: the form is always having + past participle (having signed, having sent), never having + base verb (having sign)."
+      },
+      {
+        "heading": "Past participle clauses: a passive meaning",
+        "body": "A past participle (approved, written, based) at the start of a sentence has a passive meaning: something was done to the subject.\n\n- Once approved, the budget will be released. (= once it is approved)\n- Written by our senior team, the report covers three markets. (= the report was written)\n- Based on your feedback, we have changed the design.\n\nTwo fixed expressions are very useful at work: 'based on' and 'given'. 'Given the circumstances' means 'considering the situation'. 'Given the short deadline, we kept the scope small.' These two are accepted even when the main subject is different, because they work almost like prepositions."
+      },
+      {
+        "heading": "The big trap: dangling participles",
+        "body": "The hidden subject of the participle clause must be the same as the subject of the main clause. If it is not, the sentence says something strange.\n\n- Wrong: Having checked the figures, two errors appeared. (The errors did not check the figures.)\n- Right: Having checked the figures, we found two errors.\n- Wrong: Walking into the meeting, the projector broke. (The projector was not walking.)\n- Right: Walking into the meeting, I saw that the projector was broken.\n\nA quick test: ask 'who did the -ing or having action?' Then check that this person is the first noun after the comma. If not, rewrite the main clause or go back to a full clause with because, when or after."
+      }
+    ],
+    "examples": [
+      { "text": "Having reviewed the data, we recommend holding the launch until March.", "note": "having + past participle: the review came first." },
+      { "text": "While reviewing the contract, we noticed the payment terms had changed.", "note": "while + -ing: two actions at the same time." },
+      { "text": "Not knowing the details, I didn't want to promise a date.", "note": "not + -ing: a reason, in the negative." },
+      { "text": "Once approved, the new pricing will apply to all orders.", "note": "past participle: passive meaning (once it is approved)." },
+      { "text": "Based on your feedback, we've simplified the checkout page.", "note": "based on: a fixed, very common opener." },
+      { "text": "Given the circumstances, a one-week extension seems fair.", "note": "given = considering." }
+    ],
+    "language": [
+      { "phrase": "having reviewed the data", "meaning": "after we finished looking at the data carefully", "example": "Having reviewed the data, we think the problem is in the shipping costs." },
+      { "phrase": "while reviewing the contract, we", "meaning": "during the time we were checking the contract, we", "example": "While reviewing the contract, we found a clause about late fees." },
+      { "phrase": "based on your feedback", "meaning": "using what you told us as the reason for a change", "example": "Based on your feedback, we've moved the logo to the top of the page." },
+      { "phrase": "given the circumstances", "meaning": "considering the situation, especially a difficult one", "example": "Given the circumstances, I think the team did a great job." },
+      { "phrase": "not knowing the details", "meaning": "because I did not know the details", "example": "Not knowing the details, I asked them to send the full report." },
+      { "phrase": "once approved", "meaning": "as soon as it is approved", "example": "Once approved, the invoice will be paid within 30 days." }
+    ],
+    "mistakes": [
+      { "wrong": "Having checked the figures, two errors appeared.", "right": "Having checked the figures, we found two errors.", "why": "The person who did the checking must be the subject of the main clause. Errors cannot check figures." },
+      { "wrong": "Having sign the contract, we started work.", "right": "Having signed the contract, we started work.", "why": "The perfect participle is having + past participle, not having + base verb." },
+      { "wrong": "Don't knowing the details, I waited.", "right": "Not knowing the details, I waited.", "why": "Make a participle clause negative with not before the participle. Do and don't are never used." }
+    ],
+    "practice": [
+      {
+        "id": "l121-p1",
+        "kind": "mc",
+        "prompt": "____ the data, we decided to delay the launch.",
+        "options": ["Having reviewed", "Having review", "Reviewed", "Have reviewed"],
+        "answer": "Having reviewed",
+        "explanation": "The review happened first, so use having + past participle."
+      },
+      {
+        "id": "l121-p2",
+        "kind": "mc",
+        "prompt": "____ the details, I didn't want to comment on the delay.",
+        "options": ["Not knowing", "Knowing not", "Don't knowing", "Not known"],
+        "answer": "Not knowing",
+        "explanation": "Put not before the -ing form to make a participle clause negative."
+      },
+      {
+        "id": "l121-p3",
+        "kind": "mc",
+        "prompt": "____ by our senior team, the report covers all three markets.",
+        "options": ["Written", "Writing", "Having writing", "Wrote"],
+        "answer": "Written",
+        "explanation": "The report was written by the team, so a past participle gives the passive meaning."
+      },
+      {
+        "id": "l121-p4",
+        "kind": "mc",
+        "prompt": "Having checked the figures, ____.",
+        "options": ["we found two errors", "two errors appeared", "the invoice had two errors"],
+        "answer": "we found two errors",
+        "explanation": "The subject of the main clause must be the people who did the checking."
+      },
+      {
+        "id": "l121-p5",
+        "kind": "gap",
+        "prompt": "____ by the client, the design will go into production on Monday. (use 'once' + a form of 'approve')",
+        "answer": "Once approved",
+        "accept": [],
+        "explanation": "once + past participle means 'as soon as it is approved'."
+      },
+      {
+        "id": "l121-p6",
+        "kind": "gap",
+        "prompt": "____ the contract, we noticed that the payment terms had changed. (use 'while' + a form of 'review')",
+        "answer": "While reviewing",
+        "accept": [],
+        "explanation": "while + -ing shows two actions happening at the same time."
+      },
+      {
+        "id": "l121-p7",
+        "kind": "gap",
+        "prompt": "____ the circumstances, I think a short extension is fair. (give)",
+        "answer": "Given",
+        "accept": [],
+        "explanation": "'Given the circumstances' means 'considering the situation'."
+      },
+      {
+        "id": "l121-p8",
+        "kind": "correct",
+        "prompt": "Having sign the contract, we started work the next day.",
+        "answer": "Having signed the contract, we started work the next day.",
+        "accept": [],
+        "explanation": "The perfect participle is having + past participle: having signed."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short email update to a client about a recent piece of work. Start at least three sentences with a participle clause, for example 'Having reviewed...', 'Based on your feedback...' and 'Once approved...'. Check each one: is the first noun after the comma the person or thing that did the action?",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l121-e1",
+        "kind": "mc",
+        "prompt": "____ the proposal, the client asked for a lower price.",
+        "options": ["Having read", "Having been read", "Have read", "Having reading"],
+        "answer": "Having read",
+        "explanation": "The client read the proposal first, then asked: having + past participle."
+      },
+      {
+        "id": "l121-e2",
+        "kind": "gap",
+        "prompt": "____ on your feedback, we have changed the schedule. (base)",
+        "answer": "Based",
+        "accept": [],
+        "explanation": "'Based on' is the fixed participle opener for giving the reason for a change."
+      },
+      {
+        "id": "l121-e3",
+        "kind": "correct",
+        "prompt": "Not know the details, I decided to wait for the full report.",
+        "answer": "Not knowing the details, I decided to wait for the full report.",
+        "accept": [],
+        "explanation": "A participle clause needs the -ing form: not knowing."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: participle clauses explained", "query": "participle clauses advanced english grammar lesson" },
+      { "type": "youtube", "label": "Watch: how to fix dangling participles", "query": "dangling participle explained examples" },
+      { "type": "dictionary", "label": "Look up: given (as a preposition)", "word": "given" }
+    ],
+    "homework": "Find one email you sent this week. Rewrite two of its sentences using a participle clause, such as 'Having checked...' or 'Based on...', and use one of them in your next real email."
+  },
+  {
+    "id": "lesson-122",
+    "number": 122,
+    "week": 25,
+    "stage": 3,
+    "focus": "function",
+    "title": "Status updates and executive summaries",
+    "objective": "By the end of this lesson you can write a status update or executive summary a busy client can read in thirty seconds.",
+    "why": "Busy clients and managers often read only the first two lines of an email. If your update puts the bottom line first and uses clear status labels, you look organized and in control, and you get decisions faster.",
+    "warmup": "When a client reads your weekly update, what is the one thing they most want to know?",
+    "teach": [
+      {
+        "heading": "Bottom line first",
+        "body": "Many B2 writers tell the story in order: what happened Monday, then Tuesday, then the result at the end. A busy reader may never reach the end.\n\nFlip it. Put the conclusion in the first line, then the details.\n\n- Story order: On Monday we started testing. We found some bugs, fixed most of them, and we think we can still launch on June 15.\n- Bottom line first: Quick update: we're on track for the June 15 launch. Testing found 12 bugs; 10 are fixed, 2 are minor.\n\nUseful openers: 'Quick update:', 'In short,', 'The bottom line is'. An executive summary works the same way: one or two sentences that tell a reader everything important, even if they stop reading there."
+      },
+      {
+        "heading": "Status labels: on track, at risk, blocked",
+        "body": "Use one clear label for each piece of work. Avoid vague phrases like 'going well' or 'some issues'.\n\n- on track: it will be done on time, no problems.\n- at risk: it might be late unless something changes. Always say why and what you are doing about it.\n- blocked: work has stopped and cannot continue until someone does something. Use blocked by + the cause.\n- done (or complete): finished.\n\nExamples:\n- Design: done.\n- Data migration: on track for Friday.\n- Testing: at risk. The vendor's bug fix is two days late; we're testing other parts first.\n- Payments: blocked by missing API keys from your IT team.\n\nNote the prepositions: on track, at risk, blocked by."
+      },
+      {
+        "heading": "One line per point",
+        "body": "A good status update looks like a short list, not a long paragraph. Each point is one line: what, status, and a date or number.\n\nA simple structure:\n- Done: what was finished since the last update.\n- Next: what happens before the next update.\n- Risks: anything at risk or blocked.\n- Needed from you: only if you really need something.\n\nCut filler. 'I would like to inform you that the design phase has now been completed' becomes 'Design: done.' Use numbers and dates instead of words like 'soon' or 'a few': 'by Thursday', '10 of 12 bugs fixed'."
+      },
+      {
+        "heading": "Ask for action only when needed",
+        "body": "If the client must do something, say it near the top, make it specific, and give a date.\n\n- Action needed: please approve the final design by Thursday, Nov 12, so we can stay on track.\n\nIf nothing is needed, say that too. It saves the reader from searching for a hidden request.\n\n- No action needed from your side this week.\n\nThis line is one of the most useful in client work. Busy people love it, because it tells them they can read the details later, or not at all."
+      }
+    ],
+    "examples": [
+      { "text": "Quick update: we're on track for the June 15 launch. No action needed from your side.", "note": "Bottom line and the ask, all in the first two lines." },
+      { "text": "In short, the redesign is done and testing starts Monday.", "note": "'In short' introduces a one-sentence summary." },
+      { "text": "Testing is at risk: the vendor's bug fix is two days late, so we're testing other modules first.", "note": "at risk + the reason + what you're doing." },
+      { "text": "Payments: blocked by missing API keys. Action needed: please send them by Wednesday.", "note": "blocked by + cause, then a specific ask with a date." },
+      { "text": "Done: homepage, product pages. Next: checkout. Risks: none.", "note": "One short line per point." }
+    ],
+    "language": [
+      { "phrase": "quick update", "meaning": "a short, informal opener for a status email or message", "example": "Quick update: the shipment left the warehouse this morning." },
+      { "phrase": "in short", "meaning": "to summarize in a few words", "example": "In short, we're on budget but one week behind." },
+      { "phrase": "on track", "meaning": "progressing as planned and likely to finish on time", "example": "The migration is on track for Friday." },
+      { "phrase": "at risk", "meaning": "in danger of being late or failing unless something changes", "example": "The launch date is at risk because two designers are out sick." },
+      { "phrase": "blocked by", "meaning": "unable to continue because of a specific problem", "example": "The mobile app is blocked by a missing security certificate." },
+      { "phrase": "no action needed", "meaning": "the reader does not have to do anything", "example": "Just keeping you posted; no action needed for now." },
+      { "phrase": "action needed", "meaning": "the reader must do something, usually by a date", "example": "Action needed: please sign the change order by Monday." }
+    ],
+    "mistakes": [
+      { "wrong": "The launch is on risk because of the delay.", "right": "The launch is at risk because of the delay.", "why": "The fixed phrase is at risk. Do not mix it with on track." },
+      { "wrong": "Payments are blocked from the missing API keys.", "right": "Payments are blocked by the missing API keys.", "why": "Use blocked by + the cause." },
+      { "wrong": "I would like to inform you that, after a lot of work this week, we are finally on track.", "right": "Quick update: we're on track.", "why": "Put the bottom line first and cut filler. The reader wants the status, not the story." }
+    ],
+    "practice": [
+      {
+        "id": "l122-p1",
+        "kind": "mc",
+        "prompt": "The data migration is ____: we'll finish by Friday as planned.",
+        "options": ["on track", "at risk", "blocked", "on risk"],
+        "answer": "on track",
+        "explanation": "On track means it is going as planned and will finish on time."
+      },
+      {
+        "id": "l122-p2",
+        "kind": "mc",
+        "prompt": "The mobile app is ____ by the missing API keys; we can't continue until we get them.",
+        "options": ["blocked", "on track", "at risk", "complete"],
+        "answer": "blocked",
+        "explanation": "Work has stopped until someone acts, so it is blocked by the cause."
+      },
+      {
+        "id": "l122-p3",
+        "kind": "mc",
+        "prompt": "Testing is ____: if the vendor doesn't fix the bug by Tuesday, we may miss the launch date.",
+        "options": ["at risk", "on track", "complete", "on risk"],
+        "answer": "at risk",
+        "explanation": "It might be late unless something changes, so it is at risk."
+      },
+      {
+        "id": "l122-p4",
+        "kind": "mc",
+        "prompt": "____, the redesign is done and the launch is on track. Details below.",
+        "options": ["In short", "In shortly", "For short", "Shortly"],
+        "answer": "In short",
+        "explanation": "'In short' introduces a short summary. 'For short' is about a shorter name."
+      },
+      {
+        "id": "l122-p5",
+        "kind": "gap",
+        "prompt": "No action ____ from your side this week.",
+        "answer": "needed",
+        "accept": ["required"],
+        "explanation": "'No action needed' tells the reader they don't have to do anything."
+      },
+      {
+        "id": "l122-p6",
+        "kind": "gap",
+        "prompt": "The payment page is blocked ____ a missing security certificate.",
+        "answer": "by",
+        "accept": [],
+        "explanation": "Use blocked by + the cause."
+      },
+      {
+        "id": "l122-p7",
+        "kind": "gap",
+        "prompt": "Everything else is ____ track for the June launch.",
+        "answer": "on",
+        "accept": [],
+        "explanation": "The fixed phrase is on track."
+      },
+      {
+        "id": "l122-p8",
+        "kind": "correct",
+        "prompt": "The integration is blocked from the vendor's API outage.",
+        "answer": "The integration is blocked by the vendor's API outage.",
+        "accept": [],
+        "explanation": "Blocked takes by before the cause."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a status update on a real project or task at work. Start with the bottom line ('Quick update:' or 'In short,'), give each part a label (done, on track, at risk or blocked by), keep each point to one line, and finish with either 'Action needed:' and a date or 'No action needed'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l122-e1",
+        "kind": "mc",
+        "prompt": "In a status update for a busy client, the bottom line goes ____.",
+        "options": ["first", "in the middle", "at the very end"],
+        "answer": "first",
+        "explanation": "Busy readers may stop after two lines, so the conclusion goes first."
+      },
+      {
+        "id": "l122-e2",
+        "kind": "gap",
+        "prompt": "We are two days behind, so the launch date is now ____ risk.",
+        "answer": "at",
+        "accept": [],
+        "explanation": "The fixed phrase is at risk."
+      },
+      {
+        "id": "l122-e3",
+        "kind": "correct",
+        "prompt": "The launch is on risk because two designers are out sick.",
+        "answer": "The launch is at risk because two designers are out sick.",
+        "accept": [],
+        "explanation": "Say at risk, not on risk."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: bottom line up front writing", "query": "BLUF bottom line up front business writing" },
+      { "type": "youtube", "label": "Watch: how to write an executive summary", "query": "how to write an executive summary for busy readers" },
+      { "type": "source", "label": "Read: Harvard Business Review (short, clear business writing)", "id": "src-18" }
+    ],
+    "homework": "Before you log off today, send one real status update (to a client, your manager or your team) with a bottom line in the first line and one status label per point."
+  },
+  {
+    "id": "lesson-123",
+    "number": 123,
+    "week": 25,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Academic collocations",
+    "objective": "By the end of this lesson you can use common academic verb-noun collocations accurately in writing.",
+    "why": "In IELTS Writing, Lexical Resource at band 8 needs 'skillful use of uncommon items' and natural collocation. 'Make research' or 'do a conclusion' instantly mark you as B2, while 'conduct research' and 'draw a conclusion' sound fluent and academic.",
+    "warmup": "Which verb goes with 'research': make, do or conduct? Are any of them wrong?",
+    "teach": [
+      {
+        "heading": "What a collocation is, and why chunks matter",
+        "body": "A collocation is a pair of words that native speakers put together by habit. There is often no logic: we 'pose a threat' but 'make a mistake'. Another verb may be understood, but it sounds wrong.\n\nThe best way to learn them is as chunks. Don't learn 'threat' alone; learn 'pose a threat to'. Don't learn 'conclusion' alone; learn 'draw a conclusion from'. Write the whole chunk on your flashcard, and say it out loud several times.\n\nIn this lesson you learn six chunks that appear again and again in IELTS essays, reports and serious articles."
+      },
+      {
+        "heading": "Research and studies: conduct, carry out",
+        "body": "In formal writing, research is conducted or carried out.\n\n- Researchers conducted a study of 2,000 adults.\n- The survey was carried out in three countries.\n\n'Do research' is fine in everyday speech: 'I did some research before I bought it.' But never say 'make research'.\n\nTwo more points:\n- research is uncountable. Say 'research' or 'a study', not 'a research' or 'researches'.\n- carry out always has out: 'carry out a survey', 'the study was carried out'.\n\nThe same verbs work with experiment, survey, analysis, interview and review: conduct an interview, carry out an experiment."
+      },
+      {
+        "heading": "Role, threat and awareness",
+        "body": "- play a role in: something is important in a process. Add an adjective: a crucial, key, major, vital role. 'Parents play a crucial role in a child's education.' Don't say 'make a role' or 'have a role in' when you mean importance.\n- pose a threat to: create a danger. 'Rising sea levels pose a serious threat to coastal cities.' 'Make a threat' means to threaten someone on purpose, which is different.\n- raise awareness of (or about): make more people know about a problem. 'The campaign aims to raise awareness of mental health.' You can also say increase awareness, but not 'make awareness'."
+      },
+      {
+        "heading": "Conclusion and demand",
+        "body": "- draw a conclusion from: decide something after looking at evidence. You can also reach or come to a conclusion. 'It is hard to draw firm conclusions from such a small sample.' Never 'do a conclusion' or 'make a conclusion'. Related: 'jump to conclusions' means decide too fast, without enough evidence.\n- meet the demand for: supply as much as people want. 'Farmers cannot meet the growing demand for organic food.' You can also satisfy demand or keep up with demand. Demand rises, grows or falls; it is 'high' or 'low', not 'big' in formal writing.\n\nThese chunks are perfect for IELTS Task 2 body paragraphs and Task 1 conclusions."
+      }
+    ],
+    "examples": [
+      { "text": "Researchers at Stanford conducted a two-year study of remote workers.", "note": "conduct a study: formal." },
+      { "text": "Social media can play a crucial role in raising awareness of local issues.", "note": "Two collocations in one sentence." },
+      { "text": "Antibiotic resistance poses a serious threat to public health.", "note": "pose a threat to." },
+      { "text": "It is too early to draw any firm conclusions from the data.", "note": "draw a conclusion from." },
+      { "text": "Many cities are struggling to meet the demand for affordable housing.", "note": "meet the demand for." }
+    ],
+    "language": [
+      { "phrase": "conduct research", "meaning": "do research in a formal, planned way", "example": "The university conducted research into sleep and productivity." },
+      { "phrase": "pose a threat", "meaning": "be a danger to someone or something", "example": "Cyberattacks pose a growing threat to small businesses." },
+      { "phrase": "draw a conclusion", "meaning": "decide what is true after looking at evidence", "example": "We can't draw a conclusion until we see the full results." },
+      { "phrase": "play a crucial role", "meaning": "be very important in a process or result", "example": "Good teachers play a crucial role in a child's confidence." },
+      { "phrase": "raise awareness", "meaning": "make more people know about a problem or issue", "example": "The campaign helped raise awareness of online fraud." },
+      { "phrase": "meet the demand", "meaning": "supply as much as people want or need", "example": "The factory added a night shift to meet the demand." },
+      { "phrase": "carry out a survey", "meaning": "ask a group of people questions to collect data", "example": "We carried out a survey of 300 customers last spring." }
+    ],
+    "mistakes": [
+      { "wrong": "Scientists have made many researches on this topic.", "right": "Scientists have conducted a lot of research on this topic.", "why": "research is uncountable and goes with conduct, carry out or do, never make." },
+      { "wrong": "From these results we can do a conclusion.", "right": "From these results we can draw a conclusion.", "why": "conclusion collocates with draw, reach or come to." },
+      { "wrong": "Teachers make an important role in society.", "right": "Teachers play an important role in society.", "why": "role always goes with play." }
+    ],
+    "practice": [
+      {
+        "id": "l123-p1",
+        "kind": "mc",
+        "prompt": "The team ____ research on customer habits in three countries.",
+        "options": ["conducted", "made", "took", "gave"],
+        "answer": "conducted",
+        "explanation": "Research is conducted, carried out or done, never made."
+      },
+      {
+        "id": "l123-p2",
+        "kind": "mc",
+        "prompt": "Rising sea levels ____ a serious threat to coastal cities.",
+        "options": ["pose", "make", "do", "give"],
+        "answer": "pose",
+        "explanation": "The collocation is pose a threat to."
+      },
+      {
+        "id": "l123-p3",
+        "kind": "mc",
+        "prompt": "It is too early to ____ any firm conclusions from such a small sample.",
+        "options": ["draw", "do", "put", "take out"],
+        "answer": "draw",
+        "explanation": "We draw (or reach) a conclusion from evidence."
+      },
+      {
+        "id": "l123-p4",
+        "kind": "mc",
+        "prompt": "Social media can play a crucial ____ in local elections.",
+        "options": ["role", "function", "position"],
+        "answer": "role",
+        "explanation": "The fixed chunk is play a crucial role in."
+      },
+      {
+        "id": "l123-p5",
+        "kind": "gap",
+        "prompt": "The campaign aims to ____ awareness of mental health at work. (a verb meaning 'increase')",
+        "answer": "raise",
+        "accept": ["increase", "build"],
+        "explanation": "raise awareness of means make more people know about something."
+      },
+      {
+        "id": "l123-p6",
+        "kind": "gap",
+        "prompt": "The factory can no longer ____ the demand for its products. (starts with m)",
+        "answer": "meet",
+        "accept": [],
+        "explanation": "meet the demand means supply as much as people want."
+      },
+      {
+        "id": "l123-p7",
+        "kind": "gap",
+        "prompt": "A survey was ____ out among 2,000 adults last year. (carry)",
+        "answer": "carried",
+        "accept": [],
+        "explanation": "carry out a survey; in the passive, a survey was carried out."
+      },
+      {
+        "id": "l123-p8",
+        "kind": "correct",
+        "prompt": "Several universities have made research on this topic.",
+        "answer": "Several universities have conducted research on this topic.",
+        "accept": ["Several universities have carried out research on this topic.", "Several universities have done research on this topic."],
+        "explanation": "Research is conducted, carried out or done, never made."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short IELTS-style paragraph on this question: 'What can governments do to reduce plastic waste?' Use at least four of the collocations, for example pose a threat, raise awareness, conduct research and play a crucial role.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l123-e1",
+        "kind": "mc",
+        "prompt": "Air pollution ____ a serious threat to public health.",
+        "options": ["poses", "makes", "does", "gives"],
+        "answer": "poses",
+        "explanation": "The collocation is pose a threat to."
+      },
+      {
+        "id": "l123-e2",
+        "kind": "gap",
+        "prompt": "From these results, we can ____ a clear conclusion. (starts with d)",
+        "answer": "draw",
+        "accept": [],
+        "explanation": "We draw a conclusion from evidence."
+      },
+      {
+        "id": "l123-e3",
+        "kind": "correct",
+        "prompt": "Teachers make a key role in children's development.",
+        "answer": "Teachers play a key role in children's development.",
+        "accept": [],
+        "explanation": "role always collocates with play."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: academic collocations for IELTS writing", "query": "academic collocations IELTS writing band 8" },
+      { "type": "youglish", "label": "Hear it: pose a threat", "phrase": "pose a threat" },
+      { "type": "dictionary", "label": "Look up: collocation", "word": "collocation" }
+    ],
+    "homework": "Read one short article today (news, science or business). Find two verb-noun collocations like 'conduct research' or 'raise awareness', and copy each full sentence into your notes."
+  },
+  {
+    "id": "lesson-124",
+    "number": 124,
+    "week": 25,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Paragraphing and referencing",
+    "objective": "By the end of this lesson you can connect ideas across sentences with referencing words so your writing flows without repetition.",
+    "why": "Coherence and Cohesion is a quarter of your IELTS Writing score, and band 8 asks for 'skillful' referencing and clear paragraphing. The same skill makes reports and emails easier for clients to follow.",
+    "warmup": "When you write a paragraph, how do you avoid repeating the same noun again and again?",
+    "teach": [
+      {
+        "heading": "this and these + a noun",
+        "body": "After you describe an idea, you can point back to it with this or these + a summary noun.\n\n- More people now work from home. This trend has changed how cities plan transport.\n- Cost, location and safety all matter. These factors explain why prices vary.\n- Some schools ban phones. This approach has divided parents.\n\nThe noun does two jobs: it links the sentences and it names the idea (a trend, a problem, an approach, a change). Strong summary nouns: trend, approach, problem, issue, development, factor, measure, situation.\n\nMatch the number: this trend, these trends. Never 'these trend' or 'this factors'."
+      },
+      {
+        "heading": "such + a noun",
+        "body": "such + noun means 'of this kind'. It points back to a type of thing, not the exact thing.\n\n- Some countries tax sugary drinks. Such measures have reduced consumption.\n- A ban on cars in the city center would be popular with some people, but such a policy would hurt local shops.\n\nThe grammar:\n- plural or uncountable noun: such measures, such information\n- singular countable noun: such a policy, such an approach (a or an comes after such)\n\nNever 'a such policy'. Compare: 'these measures' means the exact measures I just named; 'such measures' means measures like them."
+      },
+      {
+        "heading": "the former and the latter",
+        "body": "When you have just mentioned two things, the former means the first one and the latter means the second one.\n\n- Students can study online or on campus. The former is cheaper, but the latter offers more contact with teachers.\n\nRules:\n- Use them only with exactly two items. For three or more, say the first, the second, the last.\n- The verb agrees with the noun it replaces: 'cars and bicycles ... the latter are healthier'.\n- Don't overuse them. If the reader has to look back to check, it may be clearer to repeat the noun."
+      },
+      {
+        "heading": "Clear reference and one idea per paragraph",
+        "body": "If it or this could point to two things, the reader gets lost.\n\n- Unclear: The government cut taxes and raised spending. This caused inflation. (Which one?)\n- Clear: The government cut taxes and raised spending. This increase in spending caused inflation.\n\nAt band 8, also check your paragraphs:\n- one main idea per paragraph, stated in the first sentence (the topic sentence)\n- then explanation, an example, and a link back to the question\n- start a new paragraph when the main idea changes\n\nReferencing words then connect sentences inside the paragraph, so you need fewer linkers like 'moreover' and 'furthermore'."
+      }
+    ],
+    "examples": [
+      { "text": "Fewer young people are buying cars. This trend is especially strong in large cities.", "note": "this + summary noun." },
+      { "text": "Several cities have introduced congestion charges. Such measures have cut traffic by up to 20 percent.", "note": "such + plural noun: measures of this kind." },
+      { "text": "Governments can build more roads or invest in rail. The latter is better for the environment.", "note": "the latter = rail, the second item." },
+      { "text": "Low wages, long hours and high rents push nurses out of big cities. These factors are hard to fix quickly.", "note": "these + noun for a list of three." },
+      { "text": "Some companies now offer a four-day week. This approach has improved staff retention, but it does not suit every industry.", "note": "this approach, then it for the same idea." }
+    ],
+    "language": [
+      { "phrase": "this trend", "meaning": "the change or pattern I have just described", "example": "Online shopping keeps growing, and this trend is unlikely to reverse." },
+      { "phrase": "such measures", "meaning": "actions or rules of the kind just mentioned", "example": "Some cities limit short-term rentals, and such measures can lower rents." },
+      { "phrase": "the former", "meaning": "the first of two things just mentioned", "example": "Between a high salary and free time, I'd choose the former at 25." },
+      { "phrase": "the latter", "meaning": "the second of two things just mentioned", "example": "We considered hiring or outsourcing and chose the latter." },
+      { "phrase": "this approach", "meaning": "the method or way of doing something just described", "example": "Some teachers skip homework entirely, and this approach seems to work." },
+      { "phrase": "these factors", "meaning": "the causes or conditions I have just listed", "example": "Price, speed and support all matter, and these factors decide which vendor wins." }
+    ],
+    "mistakes": [
+      { "wrong": "Many young people are leaving rural areas. These trend will continue.", "right": "Many young people are leaving rural areas. This trend will continue.", "why": "this goes with a singular noun, these with a plural noun." },
+      { "wrong": "A such policy would be unpopular.", "right": "Such a policy would be unpopular.", "why": "With a singular noun, a comes after such." },
+      { "wrong": "Cost, quality and speed matter. The latter is the most important.", "right": "Cost, quality and speed matter. The last of these is the most important.", "why": "The former and the latter are only for two items." }
+    ],
+    "practice": [
+      {
+        "id": "l124-p1",
+        "kind": "mc",
+        "prompt": "Many people now work from home. ____ has changed how cities plan public transport.",
+        "options": ["This trend", "These trend", "Such trend", "This trends"],
+        "answer": "This trend",
+        "explanation": "this + a singular summary noun points back to the idea."
+      },
+      {
+        "id": "l124-p2",
+        "kind": "mc",
+        "prompt": "Some countries tax sugary drinks, and ____ have reduced consumption.",
+        "options": ["such measures", "such measure", "a such measure", "such a measures"],
+        "answer": "such measures",
+        "explanation": "such + plural noun, with no article."
+      },
+      {
+        "id": "l124-p3",
+        "kind": "mc",
+        "prompt": "Students can study online or on campus. ____ is cheaper, but the latter offers more contact with teachers.",
+        "options": ["The former", "The formers", "Former", "A former"],
+        "answer": "The former",
+        "explanation": "The former means the first of two items, always with the."
+      },
+      {
+        "id": "l124-p4",
+        "kind": "mc",
+        "prompt": "Cost, location and safety all matter to buyers. ____ explain why house prices vary so much.",
+        "options": ["These factors", "This factor", "The latter", "Such a factor"],
+        "answer": "These factors",
+        "explanation": "There are three plural items; the latter only works for two."
+      },
+      {
+        "id": "l124-p5",
+        "kind": "gap",
+        "prompt": "Governments can build more roads or invest in rail. The ____ moves more people per dollar, because one train replaces hundreds of cars. (former or latter)",
+        "answer": "latter",
+        "accept": [],
+        "explanation": "Rail is the second item, so it is the latter."
+      },
+      {
+        "id": "l124-p6",
+        "kind": "gap",
+        "prompt": "Some schools have banned phones in class. ____ approach has divided parents. (this, these or such)",
+        "answer": "This",
+        "accept": ["Such an"],
+        "explanation": "this + singular noun points back to the ban."
+      },
+      {
+        "id": "l124-p7",
+        "kind": "gap",
+        "prompt": "Unemployment and inflation both rose last year. ____ two problems hit young people hardest. (this, these or such)",
+        "answer": "These",
+        "accept": [],
+        "explanation": "these + plural noun points back to the two problems."
+      },
+      {
+        "id": "l124-p8",
+        "kind": "correct",
+        "prompt": "Cars are faster than bicycles, but the former are better for your health.",
+        "answer": "Cars are faster than bicycles, but the latter are better for your health.",
+        "accept": ["Cars are faster than bicycles, but bicycles are better for your health."],
+        "explanation": "Bicycles are the second item, so they are the latter."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write one IELTS body paragraph on this question: 'Should companies let employees work from home?' Start with a topic sentence, then use at least three referencing expressions, such as this trend, such measures, these factors, the former or the latter.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l124-e1",
+        "kind": "mc",
+        "prompt": "Online courses are flexible, while classroom courses are more social. ____ suits people with busy jobs.",
+        "options": ["The former", "The latter", "These"],
+        "answer": "The former",
+        "explanation": "Online courses are flexible and are the first item, so the former."
+      },
+      {
+        "id": "l124-e2",
+        "kind": "gap",
+        "prompt": "Several cities have introduced congestion charges. ____ measures have cut traffic by up to 20 percent. (use 'such')",
+        "answer": "Such",
+        "accept": [],
+        "explanation": "such + plural noun means measures of this kind."
+      },
+      {
+        "id": "l124-e3",
+        "kind": "correct",
+        "prompt": "Many young people are leaving rural areas. These trend is likely to continue.",
+        "answer": "Many young people are leaving rural areas. This trend is likely to continue.",
+        "accept": [],
+        "explanation": "trend is singular, so use this."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: IELTS scoring in detail (Coherence and Cohesion)", "id": "src-28" },
+      { "type": "youtube", "label": "Watch: referencing for IELTS coherence and cohesion", "query": "IELTS writing referencing coherence and cohesion band 8" },
+      { "type": "dictionary", "label": "Look up: latter", "word": "latter" }
+    ],
+    "homework": "Take one of your old IELTS essays or a long email. Find two places where you repeated the same noun, and replace each with this, these or such + a summary noun."
+  },
+  {
+    "id": "lesson-125",
+    "number": 125,
+    "week": 25,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Elision and assimilation",
+    "objective": "By the end of this lesson you can understand and use the sound changes that happen in fast natural speech.",
+    "why": "Native speakers drop and blend sounds all the time, which is the main reason fast American English is hard to follow on calls and in IELTS Listening. Once you know the patterns, you hear words you used to miss, and your own speech sounds smoother.",
+    "warmup": "Say 'next week' quickly three times. Do you really say the t in 'next'?",
+    "teach": [
+      {
+        "heading": "Why sounds change in fast speech",
+        "body": "In careful speech, every sound is clear. In normal fast speech, native speakers save effort: some sounds disappear (elision) and some change to fit the next sound (assimilation).\n\nThis is not lazy or wrong. It is how natural English works, even in news broadcasts and business meetings.\n\nYour first goal is listening: if you expect these changes, you will understand fast speech much better. Your second goal is speaking: use them in common phrases so you sound relaxed. You never need to force them. Clear, slightly careful speech is always fine."
+      },
+      {
+        "heading": "Elision: dropped t and d",
+        "body": "The most common elision: a t or d disappears when it sits between two consonant sounds.\n\n- next week sounds like 'nex week'\n- last time sounds like 'las time'\n- handbag sounds like 'hanbag'\n- mostly sounds like 'mosly'\n- old friend sounds like 'ol friend'\n\nThe rule only works between consonants. When a vowel comes next, the t or d stays and links to the next word:\n\n- last of all sounds like 'las-tuv all'\n- next April sounds like 'nex-tApril'\n\nListen for this in numbers and dates: 'the first time' and 'the next day' lose their t."
+      },
+      {
+        "heading": "Assimilation: n becomes m",
+        "body": "Some sounds change to be closer to the next sound. The most useful one: n becomes m before p, b or m, because your lips are already closing.\n\n- ten people sounds like 'tem people'\n- in person sounds like 'im person'\n- on board sounds like 'om board'\n- handbag, with the d dropped, often becomes 'hambag'\n\nIn the same way, n can sound like ng before k or g: 'in case' sounds close to 'ing case'.\n\nYou don't need to practice making these. Say the words fast and relaxed, and they happen by themselves. The main point is to recognize them when you hear them."
+      },
+      {
+        "heading": "Blends: t + y and d + y",
+        "body": "When a word ends in t or d and the next word is you or your, the sounds blend together.\n\n- t + y = ch: don't you sounds like 'don-chu', meet you sounds like 'mee-chu', what you sounds like 'wha-chu'\n- d + y = j: did you sounds like 'di-ju', would you sounds like 'woo-ju', could you sounds like 'cu-ju'\n\nThese blends are everywhere in questions: 'Did you get my email?' 'Would you mind...?' 'Don't you think...?' In American English they are normal at every level of formality.\n\nWhen you shadow audio, listen for them and copy the rhythm. The whole question flows as one unit."
+      }
+    ],
+    "examples": [
+      { "text": "Let's meet next week. (sounds like: nex week)", "note": "The t drops between two consonants." },
+      { "text": "We'll need ten people for the launch. (sounds like: tem people)", "note": "n becomes m before p." },
+      { "text": "Did you get my email? (sounds like: di-ju get)", "note": "d + y blend into j." },
+      { "text": "Don't you think it's a bit early? (sounds like: don-chu think)", "note": "t + y blend into ch." },
+      { "text": "It's better to discuss this in person. (sounds like: im person)", "note": "n becomes m before p." },
+      { "text": "Last time we spoke, you were in Denver. (sounds like: las time)", "note": "The t drops before another consonant." }
+    ],
+    "language": [
+      { "phrase": "next week", "meaning": "in fast speech the t drops: 'nex week'", "example": "Can we push the call to next week?" },
+      { "phrase": "handbag", "meaning": "the d drops and n moves toward m: 'hambag'", "example": "She left her handbag in the meeting room." },
+      { "phrase": "last time", "meaning": "in fast speech the t drops: 'las time'", "example": "Last time we talked, the budget wasn't final." },
+      { "phrase": "don't you know", "meaning": "t + y blend: 'don-chu know'", "example": "Don't you know who's leading the project?" },
+      { "phrase": "ten people", "meaning": "n becomes m before p: 'tem people'", "example": "We only need ten people for the pilot." },
+      { "phrase": "in person", "meaning": "n becomes m before p: 'im person'", "example": "I'd rather discuss the contract in person." },
+      { "phrase": "did you", "meaning": "d + y blend: 'di-ju'", "example": "Did you see the new numbers?" }
+    ],
+    "mistakes": [
+      { "wrong": "Pronouncing every letter slowly: 'next-t week', 'han-d-bag'.", "right": "Relaxed: 'nex week', 'hambag'.", "why": "Forcing every t and d sounds robotic. In fast speech, t and d between consonants usually disappear." },
+      { "wrong": "Dropping the t before a vowel: 'las of all'.", "right": "Linking it: 'las-tuv all'.", "why": "Elision only happens between consonants. Before a vowel, the t links to the next word." },
+      { "wrong": "Hearing 'di-ju' and thinking it is a new word.", "right": "Recognizing 'di-ju' as 'did you'.", "why": "d + y blends into j in normal speech, so you must learn to hear the blend as two words." }
+    ],
+    "practice": [
+      {
+        "id": "l125-p1",
+        "kind": "mc",
+        "prompt": "In fast speech, the ____ in 'next week' usually disappears.",
+        "options": ["t", "n", "k"],
+        "answer": "t",
+        "explanation": "A t between two consonant sounds is usually dropped."
+      },
+      {
+        "id": "l125-p2",
+        "kind": "mc",
+        "prompt": "In fast speech, 'ten people' often sounds like ____.",
+        "options": ["tem people", "ten beople", "tel people"],
+        "answer": "tem people",
+        "explanation": "n becomes m before p, b or m."
+      },
+      {
+        "id": "l125-p3",
+        "kind": "mc",
+        "prompt": "'Don't you know?' often sounds like ____ in fast American speech.",
+        "options": ["don-chu know", "don-tu know", "don-ju know"],
+        "answer": "don-chu know",
+        "explanation": "t + y blend into a ch sound."
+      },
+      {
+        "id": "l125-p4",
+        "kind": "mc",
+        "prompt": "'Did you finish?' often sounds like ____.",
+        "options": ["di-ju finish", "di-chu finish", "di-du finish"],
+        "answer": "di-ju finish",
+        "explanation": "d + y blend into a j sound."
+      },
+      {
+        "id": "l125-p5",
+        "kind": "gap",
+        "prompt": "In 'last time', the letter ____ in 'last' is usually dropped. (one letter)",
+        "answer": "t",
+        "accept": [],
+        "explanation": "The t sits between s and t, two consonants, so it drops."
+      },
+      {
+        "id": "l125-p6",
+        "kind": "gap",
+        "prompt": "Before p, b or m, the sound n often changes to ____. (one letter)",
+        "answer": "m",
+        "accept": [],
+        "explanation": "Your lips close for p, b and m, so n becomes m: 'im person'."
+      },
+      {
+        "id": "l125-p7",
+        "kind": "gap",
+        "prompt": "t + y blend into a ch sound, and d + y blend into a ____ sound, as in 'would you'. (one letter)",
+        "answer": "j",
+        "accept": [],
+        "explanation": "'Would you' sounds like 'woo-ju'."
+      },
+      {
+        "id": "l125-p8",
+        "kind": "correct",
+        "prompt": "The t in 'last of all' is usually dropped because a vowel follows it.",
+        "answer": "The t in 'last of all' is usually kept because a vowel follows it.",
+        "accept": ["The t in 'last of all' is usually pronounced because a vowel follows it.", "The t in 'last of all' is usually linked because a vowel follows it.", "The t in 'last of all' is not usually dropped because a vowel follows it."],
+        "explanation": "Elision happens between consonants; before a vowel the t stays and links."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to tell a colleague about your plans: when you will see someone in person, how many people are coming, and what you did last time. Then ask two questions starting with 'Did you' and 'Don't you'. Record yourself and check that 'next week', 'in person' and 'did you' sound relaxed, not letter by letter.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l125-e1",
+        "kind": "mc",
+        "prompt": "In fast speech, 'in person' often sounds like ____.",
+        "options": ["im person", "in berson", "i person"],
+        "answer": "im person",
+        "explanation": "n becomes m before p."
+      },
+      {
+        "id": "l125-e2",
+        "kind": "gap",
+        "prompt": "In 'next week', the ____ sound drops because it sits between two consonants. (one letter)",
+        "answer": "t",
+        "accept": [],
+        "explanation": "A t between two consonants is usually dropped."
+      },
+      {
+        "id": "l125-e3",
+        "kind": "mc",
+        "prompt": "'Meet you' often sounds like ____.",
+        "options": ["mee-chu", "mee-ju", "mee-tu"],
+        "answer": "mee-chu",
+        "explanation": "t + y blend into a ch sound."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: elision and assimilation in American English", "query": "elision and assimilation connected speech american english" },
+      { "type": "youtube", "label": "Watch: did you, don't you, would you blends", "query": "did you don't you would you pronunciation american english" },
+      { "type": "youglish", "label": "Hear it: next week", "phrase": "next week" }
+    ],
+    "homework": "Listen to two minutes of any American podcast or video. Write down every 'did you', 'don't you', 'next week' or 'last time' you hear, then shadow those sentences three times each."
+  },
+  {
+    "id": "lesson-126",
+    "number": 126,
+    "week": 26,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Ellipsis and substitution",
+    "objective": "By the end of this lesson you can avoid repetition naturally with so, not, do, one and ellipsis.",
+    "why": "Native speakers almost never repeat a full sentence in a reply. Short answers like 'I hope not' or 'We did too' make your conversation sound natural and quick, and they show real control of grammar in IELTS Speaking.",
+    "warmup": "Your client asks, 'Will the shipment arrive by Friday?' How can you say 'yes, probably' in three words?",
+    "teach": [
+      {
+        "heading": "so and not after think, hope, expect",
+        "body": "Instead of repeating a whole clause, use so (positive) or not (negative) after verbs like think, hope, expect, guess, suppose and be afraid.\n\n- Will it be ready by Friday? I think so. / I hope so. / I expect so.\n- Is the server going down again? I hope not. / I'm afraid not.\n\nFor the negative, the verb decides the form:\n- think, expect, believe: I don't think so (most natural). 'I think not' is very formal.\n- hope, be afraid: only I hope not and I'm afraid not. Never 'I don't hope so'.\n\nIn writing, if so and if not replace a whole condition: 'Check whether the invoice is paid. If so, close the ticket. If not, call the client.'"
+      },
+      {
+        "heading": "Auxiliaries replace the verb: did too, neither do I",
+        "body": "Use an auxiliary (do, does, did, have, can, will) instead of repeating a verb phrase. Match the tense.\n\nAgreeing with a positive:\n- We finished early. We did too. / So did we.\n- I've been to Boston. So have I.\n\nAgreeing with a negative:\n- I don't enjoy long calls. Neither do I. / Nor do I. (informal: Me neither.)\n- I haven't seen the email. Neither have I.\n\nNote the word order: So did we, Neither have I (auxiliary before the subject).\n\nIn formal writing, do so replaces a whole action: 'The client asked us to resubmit, and we did so the same day.'"
+      },
+      {
+        "heading": "one and ones",
+        "body": "Use one (singular) and ones (plural) to avoid repeating a countable noun.\n\n- Which laptop do you want? The silver one.\n- These chairs are old. Let's order some new ones.\n- I need a charger. Do you have one?\n\nRules:\n- one replaces countable nouns only. With uncountable nouns, repeat the noun or leave it out: 'I prefer fresh coffee to instant.' not 'instant one'.\n- Use ones for plurals, not one: 'the new ones', not 'the new one' when you mean several.\n- After my, your, his and so on, use mine, yours, his: 'That's not my folder. Mine is blue.'"
+      },
+      {
+        "heading": "Leaving words out (ellipsis)",
+        "body": "Often you can simply leave words out when they are clear from context.\n\nAfter an auxiliary in short answers:\n- Can you join the call? Yes, I can. (not 'Yes, I can join the call.')\n- Have you sent it? Not yet, but I will.\n\nAfter to, keep to but drop the verb:\n- You don't have to come, but you can if you want to.\n- I meant to call, but I forgot to.\n\nIn coordinated clauses, drop the repeated subject and auxiliary:\n- I'll draft the email and send it tonight. (= and I'll send it)\n\nThe test: if the listener can easily fill the gap, leave it out."
+      }
+    ],
+    "examples": [
+      { "text": "Will the samples arrive by Friday? I think so, but I'll confirm tomorrow.", "note": "so replaces 'the samples will arrive by Friday'." },
+      { "text": "Is the price going up again? I hope not.", "note": "Never 'I don't hope so'." },
+      { "text": "We switched to the new system in May. We did too, and it's been great.", "note": "did replaces 'switched to the new system'." },
+      { "text": "I don't really enjoy trade shows. Neither do I, to be honest.", "note": "Neither + auxiliary + subject." },
+      { "text": "Which version should I send? The blue one, with the updated logo.", "note": "one replaces 'version'." },
+      { "text": "Please check if the payment came in. If so, we can ship today.", "note": "if so = if the payment came in." }
+    ],
+    "language": [
+      { "phrase": "I think so", "meaning": "I believe the answer is yes", "example": "Will the report be ready by noon? I think so." },
+      { "phrase": "I hope not", "meaning": "I hope the answer is no", "example": "Do we have to redo the whole design? I hope not." },
+      { "phrase": "I'm afraid not", "meaning": "a polite way to say no to bad news", "example": "Can you ship it today? I'm afraid not; the truck has left." },
+      { "phrase": "if so", "meaning": "if that is true or if that happens", "example": "Is the client happy with the draft? If so, we'll send the final version." },
+      { "phrase": "we did too", "meaning": "the same was true for us (past)", "example": "They upgraded their servers last year, and we did too." },
+      { "phrase": "neither do I", "meaning": "the same negative is true for me", "example": "I don't like late-night calls. Neither do I." },
+      { "phrase": "the blue one", "meaning": "replaces a singular countable noun already mentioned", "example": "Which folder is yours? The blue one by the window." }
+    ],
+    "mistakes": [
+      { "wrong": "I don't hope so.", "right": "I hope not.", "why": "With hope, the negative is always 'I hope not'." },
+      { "wrong": "I don't like long meetings. So do I.", "right": "I don't like long meetings. Neither do I.", "why": "Agree with a negative sentence using neither or nor, not so." },
+      { "wrong": "These folders are full, so I'll order some new one.", "right": "These folders are full, so I'll order some new ones.", "why": "Use ones to replace a plural noun." }
+    ],
+    "practice": [
+      {
+        "id": "l126-p1",
+        "kind": "mc",
+        "prompt": "'Will the shipment arrive by Friday?' 'I think ____.'",
+        "options": ["so", "it", "yes", "that"],
+        "answer": "so",
+        "explanation": "so after think replaces the whole positive clause."
+      },
+      {
+        "id": "l126-p2",
+        "kind": "mc",
+        "prompt": "'Is the server going to be down again?' 'I hope ____.'",
+        "options": ["not", "no", "don't", "so not"],
+        "answer": "not",
+        "explanation": "With hope, the negative short answer is 'I hope not'."
+      },
+      {
+        "id": "l126-p3",
+        "kind": "mc",
+        "prompt": "'I don't enjoy long video calls.' '____ do I.'",
+        "options": ["Neither", "Either", "So", "Also"],
+        "answer": "Neither",
+        "explanation": "Agree with a negative sentence using neither + auxiliary + subject."
+      },
+      {
+        "id": "l126-p4",
+        "kind": "mc",
+        "prompt": "'Which laptop do you want?' 'The silver ____, please.'",
+        "options": ["one", "ones", "it"],
+        "answer": "one",
+        "explanation": "one replaces a singular countable noun."
+      },
+      {
+        "id": "l126-p5",
+        "kind": "gap",
+        "prompt": "'Our team finished the training last week.' 'We ____ too.'",
+        "answer": "did",
+        "accept": [],
+        "explanation": "The sentence is in the past simple, so use did."
+      },
+      {
+        "id": "l126-p6",
+        "kind": "gap",
+        "prompt": "Please check whether the invoice has been paid. If ____, mark it as closed.",
+        "answer": "so",
+        "accept": [],
+        "explanation": "if so means 'if it has been paid'."
+      },
+      {
+        "id": "l126-p7",
+        "kind": "gap",
+        "prompt": "'I've never worked with a client in Japan.' 'Neither ____ I.'",
+        "answer": "have",
+        "accept": [],
+        "explanation": "The sentence uses the present perfect, so the auxiliary is have."
+      },
+      {
+        "id": "l126-p8",
+        "kind": "correct",
+        "prompt": "I don't hope so, but we may need to cancel the trip.",
+        "answer": "I hope not, but we may need to cancel the trip.",
+        "accept": [],
+        "explanation": "With hope, the negative is 'I hope not'."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer these questions about your week out loud, each in a short, natural reply: Will your current project finish on time? Is your workload going to get heavier? Did you have a busy Monday? (Imagine a colleague says 'I did too' or 'Neither do I' and reply again.) Then explain which of two options you prefer, using one or ones.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l126-e1",
+        "kind": "mc",
+        "prompt": "'Is the client unhappy with the price?' 'I don't think ____.'",
+        "options": ["so", "it", "that", "not"],
+        "answer": "so",
+        "explanation": "With think, the natural negative short answer is 'I don't think so'."
+      },
+      {
+        "id": "l126-e2",
+        "kind": "gap",
+        "prompt": "'I didn't get the email.' 'Neither ____ I.'",
+        "answer": "did",
+        "accept": [],
+        "explanation": "The sentence is past simple negative, so use did."
+      },
+      {
+        "id": "l126-e3",
+        "kind": "correct",
+        "prompt": "These folders are full, so I'll order some new one.",
+        "answer": "These folders are full, so I'll order some new ones.",
+        "accept": ["These folders are full, so I will order some new ones."],
+        "explanation": "Use ones to replace a plural noun."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: ellipsis and substitution in English", "query": "ellipsis and substitution english grammar so not do one" },
+      { "type": "youtube", "label": "Watch: so do I and neither do I", "query": "so do I neither do I english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: I hope not", "phrase": "I hope not" }
+    ],
+    "homework": "In your next three conversations or chats today, answer at least two yes/no questions with a short reply like 'I think so', 'I hope not' or 'We did too' instead of a full sentence."
+  },
+  {
+    "id": "lesson-127",
+    "number": 127,
+    "week": 26,
+    "stage": 3,
+    "focus": "function",
+    "title": "Building rapport with clients",
+    "objective": "By the end of this lesson you can build warm, lasting relationships with clients through personal but professional conversation.",
+    "why": "Clients keep working with people they like and trust, not only with the cheapest offer. A few warm, well-chosen sentences at the start and end of a call can turn a one-time project into a long relationship.",
+    "warmup": "Think of a client you really enjoy working with. What do you usually talk about before you get down to business?",
+    "teach": [
+      {
+        "heading": "Open with a real question, then follow up",
+        "body": "Many B2 speakers ask one polite question, wait for 'Fine, thanks', and jump straight to business. That feels cold.\n\nOpen with a specific, safe question, and then ask one follow-up about the answer.\n\n- How was your weekend? Oh, nice. Where did you go?\n- How did the launch go? That's great. What was the reaction like?\n\nSafe topics: weekends, holidays, travel, weather, a recent project, sports, food. Avoid politics, religion, money and health unless the client brings them up.\n\nKeep it short: one or two minutes on a 30-minute call is normal in the US."
+      },
+      {
+        "heading": "Remember and refer back",
+        "body": "Nothing builds rapport faster than remembering something a client told you. After each call, write one personal note in your CRM or notebook: a trip, a child starting college, a move, a big launch.\n\nNext time, bring it up:\n\n- I remember you mentioned you were moving offices. How did it go?\n- Last time we spoke, you were heading to Denver. How was the trip?\n- Did your daughter settle in at college?\n\nNote the grammar: 'I remember you mentioned' (past simple after remember + clause). This shows you listened, and it makes the client feel like a person, not an account."
+      },
+      {
+        "heading": "Share a little about yourself",
+        "body": "Rapport goes both ways. If you only ask questions, it feels like an interview. Offer a short personal detail of your own, about the same length as theirs.\n\n- Client: We went hiking this weekend. You: Oh, nice. We finally had some sun here too, so I took the kids to the park.\n- Client: It's been crazy with the launch. You: I can imagine. We had a big release last month, so I know the feeling.\n\nKeep it light and positive. Don't complain about your company, your workload or other clients. One or two sentences is enough; then hand the conversation back."
+      },
+      {
+        "heading": "End on a warm note",
+        "body": "The last minute of a call is what the client remembers. Close the business part, then add a warm line.\n\n- It's always a pleasure talking to you.\n- Say hi to the team for me.\n- Good luck with the trade show next week.\n- We should grab coffee sometime if you're ever in town.\n\n'We should grab coffee sometime' is friendly and common in American English. It is an open invitation, not a firm plan, so you do not need to name a date. If you really want to meet, follow up: 'I'm in Chicago on the 12th. Are you free for coffee?'"
+      }
+    ],
+    "examples": [
+      { "text": "Hi Sarah, how was your weekend? Did you make it to the lake?", "note": "A specific question with a follow-up based on what you know." },
+      { "text": "So, how did the launch go? I know your team was working late all month.", "note": "Shows you remember their work." },
+      { "text": "I remember you mentioned your son was starting college. How's he finding it?", "note": "Referring back to a personal detail." },
+      { "text": "We had a crazy month too, so I totally understand.", "note": "Sharing a little to balance the conversation." },
+      { "text": "Great talking to you, Mark. Say hi to the team for me.", "note": "A warm close." },
+      { "text": "If you're ever in Austin, we should grab coffee sometime.", "note": "A friendly, open invitation." }
+    ],
+    "language": [
+      { "phrase": "how was your weekend", "meaning": "a friendly, safe opener for a Monday or Tuesday call", "example": "Hi James, how was your weekend? Anything fun?" },
+      { "phrase": "how did the launch go", "meaning": "asks about the result of a client's recent event", "example": "Before we start, how did the launch go?" },
+      { "phrase": "I remember you mentioned", "meaning": "shows you remember a detail the client shared earlier", "example": "I remember you mentioned a trip to Mexico. How was it?" },
+      { "phrase": "we should grab coffee sometime", "meaning": "a friendly, open invitation to meet informally", "example": "It was great to finally meet in person. We should grab coffee sometime." },
+      { "phrase": "it's always a pleasure", "meaning": "a warm way to say you enjoy working or talking with someone", "example": "Thanks again, Lisa. It's always a pleasure." },
+      { "phrase": "say hi to the team", "meaning": "send friendly greetings to the client's colleagues", "example": "Have a great weekend, and say hi to the team for me." }
+    ],
+    "mistakes": [
+      { "wrong": "How was your weekend? ... OK. So, about the invoice.", "right": "How was your weekend? ... Oh, nice. Where did you go?", "why": "One question with no follow-up feels like a formality. Ask one more question before moving to business." },
+      { "wrong": "I remember you mention you were moving offices.", "right": "I remember you mentioned you were moving offices.", "why": "The mentioning happened in the past, so use the past simple: mentioned." },
+      { "wrong": "We should take a coffee together some day.", "right": "We should grab coffee sometime.", "why": "In American English, people 'grab' or 'get' coffee, and 'sometime' means at an unspecified time in the future." }
+    ],
+    "practice": [
+      {
+        "id": "l127-p1",
+        "kind": "mc",
+        "prompt": "Hi Sarah, how ____ your weekend?",
+        "options": ["was", "did", "were", "has"],
+        "answer": "was",
+        "explanation": "'How was your weekend?' uses be in the past simple."
+      },
+      {
+        "id": "l127-p2",
+        "kind": "mc",
+        "prompt": "So, how did the launch ____?",
+        "options": ["go", "went", "going", "goes"],
+        "answer": "go",
+        "explanation": "After did, use the base form: how did it go."
+      },
+      {
+        "id": "l127-p3",
+        "kind": "mc",
+        "prompt": "I remember you ____ you were moving offices. How did it go?",
+        "options": ["mentioned", "mentioning", "mention to", "were mentioned"],
+        "answer": "mentioned",
+        "explanation": "I remember + you + past simple: you mentioned it in the past."
+      },
+      {
+        "id": "l127-p4",
+        "kind": "mc",
+        "prompt": "We should ____ coffee sometime when you're in Chicago.",
+        "options": ["grab", "drink up", "make"],
+        "answer": "grab",
+        "explanation": "'Grab coffee' is the natural, friendly American expression."
+      },
+      {
+        "id": "l127-p5",
+        "kind": "gap",
+        "prompt": "It's always a ____ talking to you, Mark.",
+        "answer": "pleasure",
+        "accept": [],
+        "explanation": "'It's always a pleasure' is a warm closing line."
+      },
+      {
+        "id": "l127-p6",
+        "kind": "gap",
+        "prompt": "Say ____ to the team for me.",
+        "answer": "hi",
+        "accept": ["hello"],
+        "explanation": "'Say hi to the team' sends friendly greetings."
+      },
+      {
+        "id": "l127-p7",
+        "kind": "gap",
+        "prompt": "Last time we spoke, you ____ you were heading to Denver. How was the trip? (mention)",
+        "answer": "mentioned",
+        "accept": [],
+        "explanation": "The mentioning happened last time, so use the past simple."
+      },
+      {
+        "id": "l127-p8",
+        "kind": "correct",
+        "prompt": "How was your weekend? Did you anything fun?",
+        "answer": "How was your weekend? Did you do anything fun?",
+        "accept": [],
+        "explanation": "The question needs a main verb: did you do anything fun."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to role-play the first and last minute of a call with a real client. Open with a specific question and a follow-up, refer back to something they told you before ('I remember you mentioned...'), share one short detail about yourself, and close with a warm line. Record it and check that it sounds natural, not scripted.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l127-e1",
+        "kind": "mc",
+        "prompt": "____ you mentioned your team was hiring. Did you find someone?",
+        "options": ["I remember", "I'm remembering", "I remind", "Remember"],
+        "answer": "I remember",
+        "explanation": "'I remember you mentioned' shows you recall a past detail; remember is not used in the continuous here."
+      },
+      {
+        "id": "l127-e2",
+        "kind": "gap",
+        "prompt": "It was great to catch up. ____ hi to the team for me.",
+        "answer": "Say",
+        "accept": [],
+        "explanation": "The warm closing phrase is 'say hi to the team'."
+      },
+      {
+        "id": "l127-e3",
+        "kind": "correct",
+        "prompt": "We should grab a coffee somedays when you're in town.",
+        "answer": "We should grab a coffee sometime when you're in town.",
+        "accept": ["We should grab a coffee someday when you're in town."],
+        "explanation": "Use sometime (one word) for an unspecified time in the future."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: building rapport with clients", "query": "how to build rapport with clients small talk tips" },
+      { "type": "youglish", "label": "Hear it: grab coffee", "phrase": "grab coffee" },
+      { "type": "source", "label": "Listen: HBR IdeaCast (relationships and trust at work)", "id": "src-07" }
+    ],
+    "homework": "Open your notes for one client you will talk to this week. Write down one personal detail they shared (a trip, a launch, a family event) and plan your 'I remember you mentioned...' question for the next call."
+  },
+  {
+    "id": "lesson-128",
+    "number": 128,
+    "week": 26,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Relationship and teamwork idioms",
+    "objective": "By the end of this lesson you can describe working relationships with natural idioms.",
+    "why": "When you talk about colleagues and clients, idioms like 'we see eye to eye' or 'she pulls her weight' make you sound natural and fluent. They are also useful in IELTS Speaking Part 1 and 2, where examiners reward idiomatic language used correctly.",
+    "warmup": "How would you describe your relationship with your favorite colleague in one sentence?",
+    "teach": [
+      {
+        "heading": "Good relationships: get along with, on good terms",
+        "body": "- get along with someone: have a friendly relationship. 'I get along really well with our account manager.' Add well, really well or great. Without an object, the subject is plural: 'The two teams get along.'\n- be on good terms with someone: have a friendly or polite relationship, often after a possible problem. 'We're still on good terms with our old supplier.' It is a bit more formal than get along with. The opposite is 'on bad terms'.\n- hit it off: like each other immediately, at the first meeting. 'Our CEO and their founder really hit it off.'\n\nThese are safe in almost any situation, including emails to clients."
+      },
+      {
+        "heading": "Agreement: see eye to eye",
+        "body": "- see eye to eye (with someone) (on something): agree completely. It is most often used in the negative, to describe disagreement politely.\n\n- We don't always see eye to eye on pricing, but we respect each other.\n- The two founders never saw eye to eye on how fast to grow.\n\nThe form never changes: eye to eye, always singular. Not 'eyes to eyes', and the verb is see, not look.\n\nA close cousin: 'be on the same page' means agree or understand the plan in the same way. 'Before the call, let's make sure we're on the same page.'"
+      },
+      {
+        "heading": "Contribution and support: pull your weight, have someone's back",
+        "body": "- pull your weight: do your fair share of the work. It is usually used to praise a team or, in the negative, to complain about someone. 'Everyone on this team pulls their weight.' 'He doesn't pull his weight.' Change the possessive (my, your, his, their), but weight is always singular.\n- have someone's back: be ready to support or protect someone, especially when things get difficult. It is informal and warm. 'Don't worry about the CEO meeting. I've got your back.' In speech, Americans usually say 'I've got your back' or 'I got your back'.\n\nUse these in conversation and informal emails, not in a formal report."
+      },
+      {
+        "heading": "Starting a relationship: break the ice",
+        "body": "- break the ice: say or do something to make people feel relaxed when they first meet. 'I started the workshop with a quick game to break the ice.' An 'icebreaker' is the activity or question you use.\n\nRegister tip: idioms are great in speaking and in friendly emails, and they help in IELTS Speaking. In IELTS Writing Task 2 and formal reports, use neutral words instead: 'have a good working relationship', 'agree', 'contribute fairly', 'support'.\n\nUse idioms in their fixed form. If you change one word ('break the glass', 'pull your weights'), a native speaker will notice at once."
+      }
+    ],
+    "examples": [
+      { "text": "I get along really well with our new project lead.", "note": "get along with + well." },
+      { "text": "We don't always see eye to eye on design, but we trust each other.", "note": "Often used in the negative." },
+      { "text": "We parted ways last year, but we're still on good terms with them.", "note": "A friendly relationship after a change." },
+      { "text": "She's only been here a month, but she really pulls her weight.", "note": "Does her fair share of the work." },
+      { "text": "If the client pushes back, don't worry. I've got your back.", "note": "Informal support." },
+      { "text": "I opened the meeting with a funny story to break the ice.", "note": "Make people relaxed at the start." }
+    ],
+    "language": [
+      { "phrase": "get along with", "meaning": "have a friendly relationship with someone", "example": "I get along with everyone on the client's team." },
+      { "phrase": "see eye to eye", "meaning": "agree completely with someone", "example": "Our CTO and I don't always see eye to eye on tools." },
+      { "phrase": "on good terms", "meaning": "having a friendly or polite relationship", "example": "We're on good terms with all our former clients." },
+      { "phrase": "pull your weight", "meaning": "do your fair share of the work", "example": "In a small team, everyone has to pull their weight." },
+      { "phrase": "have someone's back", "meaning": "be ready to support or protect someone", "example": "She always has my back in difficult meetings." },
+      { "phrase": "break the ice", "meaning": "make people feel relaxed when they first meet", "example": "A quick question about their city helped break the ice." },
+      { "phrase": "hit it off", "meaning": "like each other immediately", "example": "Our designer and their marketing lead hit it off right away." }
+    ],
+    "mistakes": [
+      { "wrong": "We don't see eyes to eyes on the budget.", "right": "We don't see eye to eye on the budget.", "why": "The idiom is fixed: see eye to eye, always singular." },
+      { "wrong": "He doesn't pull his weights.", "right": "He doesn't pull his weight.", "why": "weight stays singular in this idiom." },
+      { "wrong": "I get along well to my manager.", "right": "I get along well with my manager.", "why": "get along takes with before the person." }
+    ],
+    "practice": [
+      {
+        "id": "l128-p1",
+        "kind": "mc",
+        "prompt": "I get ____ really well with our new account manager.",
+        "options": ["along", "by", "through", "over"],
+        "answer": "along",
+        "explanation": "get along with someone means have a friendly relationship."
+      },
+      {
+        "id": "l128-p2",
+        "kind": "mc",
+        "prompt": "We don't always see eye to ____ on pricing.",
+        "options": ["eye", "face", "mind"],
+        "answer": "eye",
+        "explanation": "The fixed idiom is see eye to eye."
+      },
+      {
+        "id": "l128-p3",
+        "kind": "mc",
+        "prompt": "Everyone on the team pulls their ____, so we rarely miss a deadline.",
+        "options": ["weight", "part", "force"],
+        "answer": "weight",
+        "explanation": "pull your weight means do your fair share."
+      },
+      {
+        "id": "l128-p4",
+        "kind": "mc",
+        "prompt": "I started the workshop with a quick game to break the ____.",
+        "options": ["ice", "glass", "snow"],
+        "answer": "ice",
+        "explanation": "break the ice means help people relax when they first meet."
+      },
+      {
+        "id": "l128-p5",
+        "kind": "gap",
+        "prompt": "Despite the dispute last year, we're still on good ____ with them.",
+        "answer": "terms",
+        "accept": [],
+        "explanation": "on good terms means having a friendly relationship."
+      },
+      {
+        "id": "l128-p6",
+        "kind": "gap",
+        "prompt": "Don't worry about the meeting with the CEO. I've got your ____.",
+        "answer": "back",
+        "accept": [],
+        "explanation": "I've got your back means I will support you."
+      },
+      {
+        "id": "l128-p7",
+        "kind": "gap",
+        "prompt": "Our new designer and the client really hit it ____ at the first meeting.",
+        "answer": "off",
+        "accept": [],
+        "explanation": "hit it off means like each other immediately."
+      },
+      {
+        "id": "l128-p8",
+        "kind": "correct",
+        "prompt": "He doesn't pull his weights, so the rest of us have to work late.",
+        "answer": "He doesn't pull his weight, so the rest of us have to work late.",
+        "accept": [],
+        "explanation": "weight is always singular in this idiom."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to describe the people you work with: a colleague you get along with, someone you don't always see eye to eye with, and a client relationship that started well. Use at least four idioms from today, then say which idiom you think describes your team best and why.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l128-e1",
+        "kind": "mc",
+        "prompt": "We had a few disagreements early on, but now we ____ on most things.",
+        "options": ["see eye to eye", "see eyes to eyes", "look eye to eye"],
+        "answer": "see eye to eye",
+        "explanation": "The fixed idiom is see eye to eye."
+      },
+      {
+        "id": "l128-e2",
+        "kind": "gap",
+        "prompt": "She gets ____ with everyone in the office.",
+        "answer": "along",
+        "accept": [],
+        "explanation": "get along with someone means have a friendly relationship."
+      },
+      {
+        "id": "l128-e3",
+        "kind": "correct",
+        "prompt": "I told a funny story to break the ices before the presentation.",
+        "answer": "I told a funny story to break the ice before the presentation.",
+        "accept": [],
+        "explanation": "The idiom is break the ice, singular and uncountable."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: teamwork and relationship idioms", "query": "business english idioms teamwork relationships get along see eye to eye" },
+      { "type": "youglish", "label": "Hear it: see eye to eye", "phrase": "see eye to eye" },
+      { "type": "dictionary", "label": "Look up: icebreaker", "word": "icebreaker" }
+    ],
+    "homework": "Tonight, tell a friend or family member about your work team using two of today's idioms, for example 'I really get along with...' and 'Everyone pulls their weight'."
+  },
+  {
+    "id": "lesson-129",
+    "number": 129,
+    "week": 26,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Speaking: showing grammatical range naturally",
+    "objective": "By the end of this lesson you can show complex grammar in your speaking answers without sounding rehearsed.",
+    "why": "Grammatical Range and Accuracy is a quarter of your IELTS Speaking score. Band 8 needs a wide range of structures used flexibly, with most sentences error-free, and memorized 'fancy' grammar usually sounds forced and lowers your Fluency score.",
+    "warmup": "In your last speaking practice, did you use any sentence with 'if', 'which' or 'what I like most is'?",
+    "teach": [
+      {
+        "heading": "What band 8 really asks for",
+        "body": "The public IELTS descriptors say, in short:\n\n- Band 7: uses a range of complex structures with some flexibility; frequently produces error-free sentences.\n- Band 8: uses a wide range of structures flexibly; produces a majority of error-free sentences, with only occasional mistakes.\n- Band 9: uses a full range of structures naturally and appropriately; consistently accurate.\n\nTwo things matter: range (different kinds of sentences) and accuracy (how many sentences have no errors). A speaker who uses three complex structures correctly scores higher than one who tries ten and breaks half of them."
+      },
+      {
+        "heading": "Mix simple and complex sentences",
+        "body": "Native speakers do not use long, complex sentences all the time. They mix: a short sentence for a clear point, then a longer one to explain.\n\n- 'I love my neighborhood. It's quiet, which is why a lot of young families move there, and if they built a park nearby, it'd be perfect.'\n\nThe short sentence gives a clear answer. The longer one shows range: a relative clause (which is why) and a conditional (if they built...).\n\nB2 speakers often do the opposite: many short, simple sentences in a row ('It is quiet. Many families live there. It is nice.'). That sounds fine but limits you to band 6."
+      },
+      {
+        "heading": "Natural places for complex grammar",
+        "body": "Each question type invites certain structures. Use them where they fit, not everywhere.\n\n- Reasons and results: a relative clause. '...which is why I take the train.'\n- Hypothetical and Part 3 questions: conditionals. 'If people had more free time, they'd probably exercise more.'\n- Preferences and opinions: cleft sentences for emphasis. 'What I like most about my job is the travel.' 'Something I've always found interesting is...'\n- Thinking aloud: 'The more I think about it, the more I agree.'\n- Adding a point: 'Not only that, but it's also cheaper.' (This is the spoken form. 'Not only does it...' with inversion can sound rehearsed in speech.)\n\nSprinkle, don't stuff: two or three per answer is plenty."
+      },
+      {
+        "heading": "Error-free sentences as your target",
+        "body": "Accuracy is part of the same score. Common errors that pull band 7 speakers down: missing -s on he/she verbs, wrong tense after if, and 'If I would have...'.\n\nPractical rules:\n- Use structures you can say correctly at speed. Practice each one in ten of your own sentences before the exam.\n- Slow down slightly on complex sentences. A small pause is better than a broken structure.\n- If you make a mistake, fix it quickly and move on: 'If I would... sorry, if I had more time...'. Natural self-correction is fine.\n- Record yourself and count: how many of your sentences were completely error-free? Aim for most of them."
+      }
+    ],
+    "examples": [
+      { "text": "I live about ten minutes from my office, which is why I rarely drive.", "note": "Relative clause for a result." },
+      { "text": "Something I've always found interesting is how fast kids pick up new languages.", "note": "Cleft opener for a Part 3 answer." },
+      { "text": "If public transport were cheaper, I think far fewer people would drive to work.", "note": "Second conditional for a hypothetical." },
+      { "text": "The more I think about it, the more I believe schools should teach money skills.", "note": "The more... the more..." },
+      { "text": "Online shopping saves time. Not only that, but it's often cheaper too.", "note": "Natural spoken way to add a point." },
+      { "text": "What I like most about my job is working with people from different countries.", "note": "What-cleft for emphasis." }
+    ],
+    "language": [
+      { "phrase": "a range of complex structures", "meaning": "different kinds of advanced sentence patterns", "example": "To reach band 8, you need a range of complex structures, not just one." },
+      { "phrase": "error-free sentences", "meaning": "sentences with no grammar mistakes", "example": "Band 8 speakers produce a majority of error-free sentences." },
+      { "phrase": "which is why", "meaning": "and that is the reason that", "example": "The office is close to the station, which is why most of us take the train." },
+      { "phrase": "not only that, but", "meaning": "adds a second, stronger point in speech", "example": "It's faster. Not only that, but it's also more reliable." },
+      { "phrase": "the more I think about it", "meaning": "as I consider it longer, my view grows stronger", "example": "The more I think about it, the more I like the idea." },
+      { "phrase": "something I've always found interesting is", "meaning": "a natural way to start an opinion or observation", "example": "Something I've always found interesting is how different cities celebrate New Year." }
+    ],
+    "mistakes": [
+      { "wrong": "If I would have more time, I would learn Japanese.", "right": "If I had more time, I would learn Japanese.", "why": "Never use would in the if clause of a second conditional; use the past simple." },
+      { "wrong": "Something I've always found interesting are how people celebrate New Year.", "right": "Something I've always found interesting is how people celebrate New Year.", "why": "The subject is 'something', which is singular, so the verb is is." },
+      { "wrong": "Not only it is cheaper, but it is faster.", "right": "Not only that, but it's also faster.", "why": "'Not only it is' is wrong. In speech, use 'Not only that, but...' or full inversion 'Not only is it...'." }
+    ],
+    "practice": [
+      {
+        "id": "l129-p1",
+        "kind": "mc",
+        "prompt": "I live near my office, ____ I rarely drive.",
+        "options": ["which is why", "which why", "what is why", "that is why which"],
+        "answer": "which is why",
+        "explanation": "'which is why' links a fact to its result in one sentence."
+      },
+      {
+        "id": "l129-p2",
+        "kind": "mc",
+        "prompt": "The more I think about it, the ____ I agree with that idea.",
+        "options": ["more", "most", "much"],
+        "answer": "more",
+        "explanation": "The pattern is the more..., the more..."
+      },
+      {
+        "id": "l129-p3",
+        "kind": "mc",
+        "prompt": "____ I've always found interesting is how quickly kids pick up languages.",
+        "options": ["Something", "It", "That"],
+        "answer": "Something",
+        "explanation": "'Something I've always found interesting is...' is a cleft opener; It and That cannot start this pattern."
+      },
+      {
+        "id": "l129-p4",
+        "kind": "mc",
+        "prompt": "____ I like most about my job is the travel.",
+        "options": ["What", "That", "Which", "It"],
+        "answer": "What",
+        "explanation": "A what-cleft: What I like most is..."
+      },
+      {
+        "id": "l129-p5",
+        "kind": "gap",
+        "prompt": "If I ____ more free time, I'd learn to play the piano. (have)",
+        "answer": "had",
+        "accept": [],
+        "explanation": "Second conditional: if + past simple, would + base verb."
+      },
+      {
+        "id": "l129-p6",
+        "kind": "gap",
+        "prompt": "It's cheap. Not only that, ____ it's also really fast.",
+        "answer": "but",
+        "accept": [],
+        "explanation": "The spoken pattern is 'Not only that, but...'."
+      },
+      {
+        "id": "l129-p7",
+        "kind": "gap",
+        "prompt": "My hometown, ____ is on the coast, gets very busy in summer.",
+        "answer": "which",
+        "accept": [],
+        "explanation": "A non-defining relative clause about a thing uses which, never that."
+      },
+      {
+        "id": "l129-p8",
+        "kind": "correct",
+        "prompt": "If I would have more time, I would learn Japanese.",
+        "answer": "If I had more time, I would learn Japanese.",
+        "accept": ["If I had more time, I'd learn Japanese."],
+        "explanation": "In the if clause of a second conditional, use the past simple, not would."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer this Part 3 question out loud for about one minute: 'Why do some people prefer to live in small towns rather than big cities?' Include one 'which is why', one conditional, one cleft ('What I...' or 'Something I've always found interesting is...') and 'the more..., the more...'. Record it and count your error-free sentences.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l129-e1",
+        "kind": "mc",
+        "prompt": "Public transport here is unreliable, ____ most people drive.",
+        "options": ["which is why", "which", "what is why"],
+        "answer": "which is why",
+        "explanation": "'which is why' introduces the result of the first fact."
+      },
+      {
+        "id": "l129-e2",
+        "kind": "gap",
+        "prompt": "____ more I think about it, the less sure I am. (one word)",
+        "answer": "The",
+        "accept": [],
+        "explanation": "The pattern is the more..., the less..."
+      },
+      {
+        "id": "l129-e3",
+        "kind": "correct",
+        "prompt": "Something I've always found interesting are how different cultures celebrate New Year.",
+        "answer": "Something I've always found interesting is how different cultures celebrate New Year.",
+        "accept": [],
+        "explanation": "The subject 'something' is singular, so the verb is is."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: IELTS scoring in detail (Speaking band descriptors)", "id": "src-28" },
+      { "type": "youtube", "label": "Watch: grammatical range in IELTS Speaking", "query": "IELTS speaking grammatical range and accuracy band 8 tips" },
+      { "type": "source", "label": "Practice: IELTS sample test questions", "id": "src-27" }
+    ],
+    "homework": "Choose one Part 3 question from an IELTS sample test. Record a one-minute answer, then write down the transcript and mark each sentence that is completely error-free. Note your score out of the total."
+  },
+  {
+    "id": "lesson-130",
+    "number": 130,
+    "week": 26,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Active listening and back-channeling",
+    "objective": "By the end of this lesson you can show you are listening with short responses that keep the speaker going.",
+    "why": "On calls with American clients, silence can sound like you have lost the connection or lost interest. Short listening signals like 'mm-hmm' and 'got it' make clients feel heard, and they keep the conversation warm without taking the floor.",
+    "warmup": "When a client talks for a long time on a call, what do you usually do or say to show you are still listening?",
+    "teach": [
+      {
+        "heading": "What back-channeling is",
+        "body": "Back-channeling means the short sounds and words a listener makes while someone else is speaking. They say 'I'm here, I'm following, keep going.'\n\n- mm-hmm, uh-huh: I'm listening.\n- yeah, right, okay: I'm following.\n\nIn American English, listeners back-channel a lot, especially on the phone and on video calls where the speaker cannot see your face clearly. If you stay silent for 30 seconds, many speakers will stop and ask, 'Are you still there?'\n\nCareful: 'mm-hmm' shows you are listening; it does not mean you agree. And 'uh-uh', with a short stop in the middle, means no."
+      },
+      {
+        "heading": "Showing understanding",
+        "body": "When the speaker finishes a point, show that you understood it.\n\n- Got it. (I understand the information or instruction.)\n- Makes sense. / That makes sense. (I understand the reason.)\n- Right, right. (I'm following, often with a nod.)\n- I see. (I understand; a bit more neutral.)\n\nAt the end of a longer point, you can also paraphrase in one line: 'So you need the files by Friday, not Monday.' This checks your understanding and shows real attention.\n\nGot it and makes sense are informal but perfectly fine with clients in American English."
+      },
+      {
+        "heading": "Showing empathy and interest",
+        "body": "When the speaker shares a problem or feeling, respond to the feeling, not just the facts.\n\n- I hear you. (I understand how you feel. It does not mean I agree.)\n- That must have been frustrating.\n- Oh no. / Oh, wow.\n\nWhen they share something new or surprising, show interest:\n\n- Oh, interesting. / Really? / I didn't know that.\n\nTone is everything. Said with a rising, warm voice, 'Oh, interesting' shows curiosity. Said flat and fast, it can sound bored or even sarcastic. Practice these with a real smile in your voice."
+      },
+      {
+        "heading": "Back-channel without interrupting",
+        "body": "Good back-channeling supports the speaker; it does not take over.\n\n- Keep it short: one or two words, not a sentence.\n- Time it well: at small pauses or the end of a thought, not in the middle of a word.\n- Keep your volume a little lower than the speaker's.\n- Don't start your own point. Wait until they have clearly finished, then respond fully.\n- Vary it: 'mm-hmm, right, got it, makes sense'. The same word ten times sounds mechanical.\n\nOn video, a nod plus a soft 'mm-hmm' is enough. On audio-only calls, use your voice a little more often."
+      }
+    ],
+    "examples": [
+      { "text": "Client: So we need to move the launch... You: Mm-hmm. Client: ...because of the holidays.", "note": "A soft signal at a pause, not an interruption." },
+      { "text": "Got it. So the files are due Friday, not Monday.", "note": "Got it + a short paraphrase." },
+      { "text": "Right, right. And that's why you switched vendors?", "note": "Following, then a natural question." },
+      { "text": "That makes sense. A later start gives us more time to test.", "note": "Shows you understand the reason." },
+      { "text": "I hear you. Three delays in one month would frustrate anyone.", "note": "Empathy without agreeing to every point." },
+      { "text": "Oh, interesting. I didn't know you'd worked in Brazil.", "note": "Warm interest in something new." }
+    ],
+    "language": [
+      { "phrase": "mm-hmm", "meaning": "a soft sound meaning 'I'm listening, go on'", "example": "Mm-hmm. And what happened after the meeting?" },
+      { "phrase": "right, right", "meaning": "I'm following what you're saying", "example": "Right, right. So the budget comes from marketing, not IT." },
+      { "phrase": "got it", "meaning": "I understand the information or instruction", "example": "Got it. I'll send the revised quote by noon." },
+      { "phrase": "makes sense", "meaning": "I understand the reason and it seems logical", "example": "Makes sense. Let's wait until after the holidays, then." },
+      { "phrase": "I hear you", "meaning": "I understand how you feel, even if I don't fully agree", "example": "I hear you. The timeline is tight, and we'll do our best." },
+      { "phrase": "oh, interesting", "meaning": "shows curiosity about something new", "example": "Oh, interesting. How did you get into that field?" }
+    ],
+    "mistakes": [
+      { "wrong": "That's make sense.", "right": "That makes sense.", "why": "make is the main verb, so it takes -s with that. Don't add is." },
+      { "wrong": "Yes, yes, yes, yes, I know, but...", "right": "Mm-hmm... right... (then wait for them to finish)", "why": "Back-channeling is short and soft. Repeating 'yes' loudly and adding 'but' sounds like an interruption." },
+      { "wrong": "Oh, interested! I didn't know that.", "right": "Oh, interesting! I didn't know that.", "why": "interesting describes the thing you heard; interested describes how a person feels." }
+    ],
+    "practice": [
+      {
+        "id": "l130-p1",
+        "kind": "mc",
+        "prompt": "While she explained the process, I said ____ every few seconds to show I was following.",
+        "options": ["mm-hmm", "excuse me", "wait a second"],
+        "answer": "mm-hmm",
+        "explanation": "mm-hmm is a soft signal that you are listening without interrupting."
+      },
+      {
+        "id": "l130-p2",
+        "kind": "mc",
+        "prompt": "Client: So we need the files by Friday, not Monday. You: ____. Friday it is.",
+        "options": ["Got it", "Get it", "Getting it"],
+        "answer": "Got it",
+        "explanation": "'Got it' means I understand the information."
+      },
+      {
+        "id": "l130-p3",
+        "kind": "mc",
+        "prompt": "Client: Our old vendor kept missing deadlines, and it was really stressful. You: ____. That sounds exhausting.",
+        "options": ["I hear you", "I listen you", "I'm hear you"],
+        "answer": "I hear you",
+        "explanation": "'I hear you' shows you understand how someone feels."
+      },
+      {
+        "id": "l130-p4",
+        "kind": "mc",
+        "prompt": "Client: We moved the launch because the holidays are our busiest time. You: That ____.",
+        "options": ["makes sense", "does sense", "has sense", "makes a sense"],
+        "answer": "makes sense",
+        "explanation": "The fixed phrase is make sense, with no article."
+      },
+      {
+        "id": "l130-p5",
+        "kind": "gap",
+        "prompt": "When I say 'I ____ you', I mean I understand how you feel, not necessarily that I agree.",
+        "answer": "hear",
+        "accept": [],
+        "explanation": "'I hear you' shows empathy, not agreement."
+      },
+      {
+        "id": "l130-p6",
+        "kind": "gap",
+        "prompt": "'Right, ____,' he said, nodding as the client went through the numbers. (repeat the first word)",
+        "answer": "right",
+        "accept": [],
+        "explanation": "'Right, right' means I'm following you."
+      },
+      {
+        "id": "l130-p7",
+        "kind": "gap",
+        "prompt": "Oh, ____. I'd never thought about it that way. (an adjective showing curiosity, starts with i)",
+        "answer": "interesting",
+        "accept": [],
+        "explanation": "'Oh, interesting' shows curiosity about a new idea."
+      },
+      {
+        "id": "l130-p8",
+        "kind": "correct",
+        "prompt": "Oh, interested! I didn't know you'd lived in Seoul.",
+        "answer": "Oh, interesting! I didn't know you'd lived in Seoul.",
+        "accept": [],
+        "explanation": "interesting describes the information; interested describes a person's feeling."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language while you listen to a two-minute interview or podcast clip. Pause it after each point and respond out loud with a back-channel ('mm-hmm', 'right, right', 'got it', 'makes sense', 'I hear you' or 'oh, interesting'), then add one short paraphrase of what the speaker said. Use each expression at least once.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l130-e1",
+        "kind": "mc",
+        "prompt": "The best moment to say 'mm-hmm' is ____.",
+        "options": ["at a short pause in the speaker's sentence", "in the middle of the speaker's word", "loudly over the speaker's main point"],
+        "answer": "at a short pause in the speaker's sentence",
+        "explanation": "Back-channels go in small pauses, so they support the speaker without interrupting."
+      },
+      {
+        "id": "l130-e2",
+        "kind": "gap",
+        "prompt": "That ____ sense. A later start date gives us more time to test.",
+        "answer": "makes",
+        "accept": [],
+        "explanation": "The fixed phrase is make sense; with that, it is makes."
+      },
+      {
+        "id": "l130-e3",
+        "kind": "correct",
+        "prompt": "That's make sense, so let's move the call to Thursday.",
+        "answer": "That makes sense, so let's move the call to Thursday.",
+        "accept": [],
+        "explanation": "make is the main verb, so say 'that makes sense', not 'that's make sense'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: back-channeling and active listening in English", "query": "active listening back channeling english conversation mm-hmm" },
+      { "type": "youglish", "label": "Hear it: makes sense", "phrase": "makes sense" },
+      { "type": "source", "label": "Listen: Fresh Air (a host who listens and responds well)", "id": "src-10" }
+    ],
+    "homework": "On your next client or team call, use at least three different back-channels ('mm-hmm', 'got it', 'makes sense') and one paraphrase. Afterward, note which one felt most natural for you."
+  }
+]

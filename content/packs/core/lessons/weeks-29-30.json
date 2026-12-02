@@ -1,0 +1,1591 @@
+[
+  {
+    "id": "lesson-141",
+    "number": 141,
+    "week": 29,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "The future in the past",
+    "objective": "By the end of this lesson you can talk about past plans, intentions and things that nearly happened.",
+    "why": "Projects change all the time, and clients want to know what was planned, what was expected and what almost happened. Clear future-in-the-past forms let you explain a change of plan without sounding confused, and they add precision to IELTS narratives.",
+    "warmup": "Think of one plan at work that changed recently. How would you tell a client what you had planned before it changed?",
+    "teach": [
+      {
+        "heading": "was going to: a plan that changed",
+        "body": "When we talk about the past, we sometimes need to talk about the future as it looked from that past moment. The most common form is was/were going to + base verb.\n\nIt usually means the plan did not happen, or changed:\n- We were going to launch in May, but testing took longer.\n- I was going to call you, but I got pulled into a meeting.\n\nIt can also report a past prediction: I knew it was going to be a long day.\n\nThis is the everyday, spoken choice. Americans use it constantly, often with but right after it, because the but explains what changed."
+      },
+      {
+        "heading": "was about to and was on the verge of: nearly happened",
+        "body": "Use was about to + base verb for something that was going to happen in the next moment, but was interrupted.\n- I was about to send the email when I noticed the wrong price.\n\nThe pattern is very often: was about to ... when ... Notice: about to + base verb, never about calling.\n\nWas on the verge of is stronger and more dramatic, and it is followed by -ing or a noun:\n- We were on the verge of signing the deal when the budget was frozen.\n- The company was on the verge of collapse.\n\nOn the verge of means very close to something big: a breakthrough, a decision, a crisis."
+      },
+      {
+        "heading": "was supposed to: an expectation that was not met",
+        "body": "Was/were supposed to + base verb means something was expected or arranged, usually by other people, a schedule or a rule. Very often it did not happen.\n- The shipment was supposed to arrive on Monday. (It didn't.)\n- I was supposed to send you the report yesterday. Sorry about that.\n\nCompare:\n- I was going to call you. (my own plan)\n- I was supposed to call you. (it was my duty or our agreement)\n\nSaying I was supposed to... is a natural, honest way to admit you missed something with a client. Don't drop the to: was supposed arrive is a common error."
+      },
+      {
+        "heading": "was to and would: formal and storytelling",
+        "body": "Was/were to + base verb is formal. It describes an official arrangement in the past:\n- The conference was to take place in Chicago.\n\nWas to have + past participle says that arrangement did not happen:\n- The new office was to have opened in March.\n\nWould looks forward from a point in a story to what happened later. It is common in biographies, reports and IELTS answers:\n- She joined as an intern. Twenty years later, she would become CEO.\n\nWould is also the future in the past in reported speech: He said he will send it becomes He said he would send it."
+      }
+    ],
+    "examples": [
+      { "text": "We were going to hire two developers, but the client cut the budget.", "note": "plan that changed" },
+      { "text": "I was about to hang up when the client finally joined the call.", "note": "interrupted at the last moment" },
+      { "text": "The new pricing was supposed to go live on the first of the month.", "note": "expected, but it didn't" },
+      { "text": "We were on the verge of losing the account when their new manager stepped in." },
+      { "text": "The merger was to be completed by June, but regulators blocked it.", "note": "formal arrangement" },
+      { "text": "He started as a part-time translator; he would later become the head of our Tokyo office.", "note": "storytelling would" }
+    ],
+    "language": [
+      { "phrase": "we were going to", "meaning": "we planned to, but the plan changed", "example": "We were going to send the estimate today, but we need one more quote from a supplier." },
+      { "phrase": "I was about to", "meaning": "I was going to do it in the next moment", "example": "I was about to email you when your message came in." },
+      { "phrase": "we were supposed to", "meaning": "it was expected or agreed, but it did not happen", "example": "We were supposed to meet at ten, but their flight was delayed." },
+      { "phrase": "it was to be", "meaning": "it was planned or destined to be (formal, often in stories)", "example": "It was to be the biggest launch in the company's history, but a server failure ruined the day." },
+      { "phrase": "we were on the verge of", "meaning": "we were very close to something big happening", "example": "We were on the verge of closing the deal when their CEO resigned." },
+      { "phrase": "she would later become", "meaning": "looking back, this is what happened to her afterwards", "example": "She was our first intern, and she would later become our sales director." }
+    ],
+    "mistakes": [
+      { "wrong": "I was about calling you when you walked in.", "right": "I was about to call you when you walked in.", "why": "Was about to is followed by the base verb, not -ing." },
+      { "wrong": "We were on the verge to sign the contract.", "right": "We were on the verge of signing the contract.", "why": "On the verge is followed by of + -ing or of + a noun." },
+      { "wrong": "He said he will send the contract by Friday, but it never came.", "right": "He said he would send the contract by Friday, but it never came.", "why": "In a past story or reported speech, will becomes would." }
+    ],
+    "practice": [
+      {
+        "id": "l141-p1",
+        "kind": "mc",
+        "prompt": "I ____ call you when your email came in.",
+        "options": ["was about to", "am about to", "was about", "would about to"],
+        "answer": "was about to",
+        "accept": [],
+        "explanation": "A past moment that was interrupted: was about to + base verb."
+      },
+      {
+        "id": "l141-p2",
+        "kind": "mc",
+        "prompt": "The shipment ____ arrive on Monday, but it's still at the port.",
+        "options": ["was supposed to", "supposed to", "was supposing to", "is supposing to"],
+        "answer": "was supposed to",
+        "accept": [],
+        "explanation": "An expectation that was not met: was supposed to + base verb."
+      },
+      {
+        "id": "l141-p3",
+        "kind": "mc",
+        "prompt": "She joined the firm as a junior analyst in 2010; she ____ become its first female CEO.",
+        "options": ["would later", "will later", "has later", "is later"],
+        "answer": "would later",
+        "accept": [],
+        "explanation": "In a past story, would looks forward to what happened afterwards."
+      },
+      {
+        "id": "l141-p4",
+        "kind": "mc",
+        "prompt": "We were on the verge ____ signing the deal when the client's budget was frozen.",
+        "options": ["of", "to", "for", "in"],
+        "answer": "of",
+        "accept": [],
+        "explanation": "The fixed pattern is on the verge of + -ing or a noun."
+      },
+      {
+        "id": "l141-p5",
+        "kind": "gap",
+        "prompt": "We ____ launch in May, but the testing took longer than planned. (go)",
+        "answer": "were going to",
+        "accept": ["had been going to"],
+        "explanation": "A past plan that changed: were going to + base verb."
+      },
+      {
+        "id": "l141-p6",
+        "kind": "gap",
+        "prompt": "I'm sorry, I ____ send you the report yesterday, but I completely forgot. (suppose)",
+        "answer": "was supposed to",
+        "accept": [],
+        "explanation": "It was my duty or our agreement, and I did not do it: was supposed to."
+      },
+      {
+        "id": "l141-p7",
+        "kind": "correct",
+        "prompt": "We were on the verge to close the deal when the client changed their mind.",
+        "answer": "We were on the verge of closing the deal when the client changed their mind.",
+        "accept": [],
+        "explanation": "On the verge is followed by of + -ing: on the verge of closing."
+      },
+      {
+        "id": "l141-p8",
+        "kind": "correct",
+        "prompt": "He said he will send the contract by Friday, but it never arrived.",
+        "answer": "He said he would send the contract by Friday, but it never arrived.",
+        "accept": [],
+        "explanation": "In reported speech about the past, will becomes would."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short update to a client explaining a plan at your work that changed. Say what you were going to do, what was supposed to happen, and something you were about to do or were on the verge of doing when things changed.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l141-e1",
+        "kind": "mc",
+        "prompt": "We ____ hire two new designers, but the budget was cut.",
+        "options": ["were going to", "are going to", "will", "would going to"],
+        "answer": "were going to",
+        "accept": [],
+        "explanation": "A past plan that did not happen: were going to + base verb."
+      },
+      {
+        "id": "l141-e2",
+        "kind": "gap",
+        "prompt": "I ____ leave the office when the client called with an urgent request. (about)",
+        "answer": "was about to",
+        "accept": [],
+        "explanation": "Something that was going to happen in the next moment, then was interrupted: was about to."
+      },
+      {
+        "id": "l141-e3",
+        "kind": "correct",
+        "prompt": "The package was supposed arrive yesterday.",
+        "answer": "The package was supposed to arrive yesterday.",
+        "accept": [],
+        "explanation": "The pattern is was supposed to + base verb; to cannot be left out."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: future in the past", "query": "future in the past was going to was supposed to english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: I was about to", "phrase": "I was about to" },
+      { "type": "dictionary", "label": "Look up: verge", "word": "verge" }
+    ],
+    "homework": "Tonight, tell someone (or write in your notes) about one thing you were going to do this week but didn't, and one thing you were supposed to do. Use was going to and was supposed to correctly."
+  },
+  {
+    "id": "lesson-142",
+    "number": 142,
+    "week": 29,
+    "stage": 3,
+    "focus": "function",
+    "title": "Leading decisions and summarizing consensus",
+    "objective": "By the end of this lesson you can lead a group to a decision and confirm who does what.",
+    "why": "Many meetings end with lots of discussion and no decision. The person who can narrow the options, check agreement and name an owner is the person clients see as a leader.",
+    "warmup": "Think of the last meeting you were in that ended without a clear decision. What sentence could someone have said to close it?",
+    "teach": [
+      {
+        "heading": "Step 1: narrow the options",
+        "body": "A group cannot decide between six ideas. Your first job is to cut the list down.\n\n- We have three options on the table. Can we narrow it down to two?\n- I think we can take the cheapest option off the table. It doesn't meet the deadline.\n- Let's park the branding question for now and focus on the vendor.\n\nPark means put it aside for later. Saying why you remove an option keeps people on your side."
+      },
+      {
+        "heading": "Step 2: test for agreement",
+        "body": "Before you decide, check where people stand. Silence does not mean agreement, especially on video calls and with clients from cultures where people avoid open disagreement.\n\n- It sounds like we're aligned on the timeline. (We agree.)\n- So are we agreed? (Here agreed is an adjective: we are agreed.)\n- Does anyone object to moving the launch to June?\n- Can everyone live with that? (Is it acceptable, even if it isn't your first choice?)\n\nCan everyone live with that is very useful: it asks for acceptance, not love. Then ask quiet people directly: Priya, how does that sound from the finance side?"
+      },
+      {
+        "heading": "Step 3: make the call",
+        "body": "If the discussion goes in circles, someone has to decide. Make a call means make the final decision.\n\n- We've talked about this for a while. Let's make a call.\n- Let's go with option B. It's faster, and the risk is manageable.\n- I'm going to make the call here: we go with the local supplier.\n\nAlways give one short reason. A decision with a reason sounds confident; a decision without one sounds bossy. Let's go with is the most natural American phrase for choosing."
+      },
+      {
+        "heading": "Step 4: assign ownership and recap",
+        "body": "A decision without an owner is just a wish. Finish with three things: who, what and by when.\n\n- Who owns this? (Who is responsible for it?)\n- Can you take point on the client email? (Lead that task.)\n- So, to recap: Maria owns the budget by Friday, and Tom will send the revised quote by Wednesday.\n\nOne name per task, not a team. Then send the recap in writing after the meeting."
+      }
+    ],
+    "examples": [
+      { "text": "We have three vendors on the table. Can we narrow it down to two before lunch?" },
+      { "text": "It sounds like we're aligned on scope, so let's move on to the budget." },
+      { "text": "Option A is cheaper, but option B gets us there two weeks sooner. Let's go with B.", "note": "decision plus one reason" },
+      { "text": "Does anyone object to pushing the review to next Thursday?" },
+      { "text": "Okay, who owns this? We need one name, not a department.", "note": "ownership" },
+      { "text": "So, to recap: Ana takes point on the client call, and I'll send the updated estimate by Friday." }
+    ],
+    "language": [
+      { "phrase": "let's make a call", "meaning": "let's make the final decision now", "example": "We've gone back and forth for an hour, so let's make a call." },
+      { "phrase": "so are we agreed", "meaning": "a question to confirm that everyone agrees", "example": "So are we agreed? We launch on the fifteenth and review after two weeks." },
+      { "phrase": "it sounds like we're aligned", "meaning": "it seems we all agree", "example": "It sounds like we're aligned on the design, so let's talk about dates." },
+      { "phrase": "let's go with", "meaning": "let's choose this option", "example": "Let's go with the second proposal. It fits the budget." },
+      { "phrase": "does anyone object", "meaning": "is anyone against this?", "example": "Does anyone object to sharing the draft with the client today?" },
+      { "phrase": "who owns this", "meaning": "who is responsible for this task?", "example": "The bug is confirmed. Who owns this on our side?" },
+      { "phrase": "can everyone live with that", "meaning": "is this acceptable to everyone, even if it is not their favorite option?", "example": "We'll go with the smaller launch. Can everyone live with that?" },
+      { "phrase": "take point on", "meaning": "lead or be responsible for a task", "example": "Can you take point on the vendor negotiations?" }
+    ],
+    "mistakes": [
+      { "wrong": "So are we agree on the new deadline?", "right": "So are we agreed on the new deadline?", "why": "In this fixed question, agreed is an adjective after be. Or use the verb: Do we agree?" },
+      { "wrong": "Does anyone object to sign off on the budget today?", "right": "Does anyone object to signing off on the budget today?", "why": "To is a preposition after object, so the verb takes -ing." },
+      { "wrong": "Let's go for a call and decide.", "right": "Let's make a call and decide.", "why": "The fixed phrase is make a call (make the decision)." }
+    ],
+    "practice": [
+      {
+        "id": "l142-p1",
+        "kind": "mc",
+        "prompt": "We've talked about this for an hour. Let's ____ and move on.",
+        "options": ["make a call", "do a call", "take a calling", "make a calling"],
+        "answer": "make a call",
+        "accept": [],
+        "explanation": "Make a call means make the final decision."
+      },
+      {
+        "id": "l142-p2",
+        "kind": "mc",
+        "prompt": "It sounds like we're ____ on the timeline, so let's look at the budget.",
+        "options": ["aligned", "aligning", "align", "alignment"],
+        "answer": "aligned",
+        "accept": [],
+        "explanation": "We're aligned (adjective) means we agree."
+      },
+      {
+        "id": "l142-p3",
+        "kind": "mc",
+        "prompt": "So, ____ agreed? We go with the cheaper vendor and review in three months.",
+        "options": ["are we", "we are", "do we", "have we"],
+        "answer": "are we",
+        "accept": [],
+        "explanation": "The fixed question is Are we agreed? with be + agreed."
+      },
+      {
+        "id": "l142-p4",
+        "kind": "mc",
+        "prompt": "It's not everyone's first choice, but can everyone ____ with that?",
+        "options": ["live", "stand", "sit", "stay"],
+        "answer": "live",
+        "accept": [],
+        "explanation": "Live with something means accept it even if you don't love it."
+      },
+      {
+        "id": "l142-p5",
+        "kind": "gap",
+        "prompt": "We've looked at all three proposals. Let's ____ option B: it's cheaper and faster. (go)",
+        "answer": "go with",
+        "accept": ["go for"],
+        "explanation": "Go with (or go for) an option means choose it."
+      },
+      {
+        "id": "l142-p6",
+        "kind": "gap",
+        "prompt": "Okay, the decision is made. Now, who ____ this? We need one name. (own)",
+        "answer": "owns",
+        "accept": [],
+        "explanation": "Who owns this? asks who is responsible. Who takes a singular verb: owns."
+      },
+      {
+        "id": "l142-p7",
+        "kind": "correct",
+        "prompt": "So are we agree on the new deadline?",
+        "answer": "So are we agreed on the new deadline?",
+        "accept": ["So do we agree on the new deadline?"],
+        "explanation": "With are, use the adjective agreed: Are we agreed?"
+      },
+      {
+        "id": "l142-p8",
+        "kind": "correct",
+        "prompt": "Does anyone objects to moving the launch to June?",
+        "answer": "Does anyone object to moving the launch to June?",
+        "accept": [],
+        "explanation": "After does, use the base verb: does anyone object."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to role-play the last two minutes of a real meeting at your work. Narrow the options, check agreement, make the call with one reason, and assign an owner and a deadline for each task. Say it out loud as the meeting leader.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l142-e1",
+        "kind": "mc",
+        "prompt": "After weighing the options, the manager said, 'Let's ____ the second vendor.'",
+        "options": ["go with", "go to", "go on", "go by"],
+        "answer": "go with",
+        "accept": [],
+        "explanation": "Go with an option means choose it."
+      },
+      {
+        "id": "l142-e2",
+        "kind": "gap",
+        "prompt": "It sounds like we're ____ on the scope, so let's talk about dates. (align)",
+        "answer": "aligned",
+        "accept": [],
+        "explanation": "We're aligned means we agree; use the adjective form."
+      },
+      {
+        "id": "l142-e3",
+        "kind": "correct",
+        "prompt": "Does anyone object to sign off on the budget today?",
+        "answer": "Does anyone object to signing off on the budget today?",
+        "accept": [],
+        "explanation": "Object to is followed by -ing, because to is a preposition here."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: leading a meeting to a decision", "query": "how to lead a meeting to a decision business english phrases" },
+      { "type": "youglish", "label": "Hear it: let's go with", "phrase": "let's go with" },
+      { "type": "dictionary", "label": "Look up: consensus", "word": "consensus" }
+    ],
+    "homework": "In your next meeting or call, end with a recap sentence in English: So, to recap, [name] owns [task] by [day]. If you have no meeting today, write that recap for a recent one and send it to yourself."
+  },
+  {
+    "id": "lesson-143",
+    "number": 143,
+    "week": 29,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Decision-making vocabulary",
+    "objective": "By the end of this lesson you can discuss choices, risks and compromises with precise decision vocabulary.",
+    "why": "Saying 'this is good' or 'this is bad' is B2. Saying 'it's viable, but the trade-off is speed' is C1. Precise decision words help you advise clients and score higher for lexical resource in IELTS.",
+    "warmup": "What was the last difficult choice you made at work? What did you gain, and what did you give up?",
+    "teach": [
+      {
+        "heading": "Weighing options",
+        "body": "To weigh the options means to think carefully about each one before you choose. (British speakers often say weigh up; in American English, weigh the options or weigh the pros and cons is more common.)\n\n- Let's weigh the options before we commit.\n- We listed the pros and cons of each supplier.\n\nPros and cons means advantages and disadvantages. It is neutral and works in meetings and in IELTS Speaking. In formal writing, use advantages and disadvantages instead."
+      },
+      {
+        "heading": "Trade-offs and compromises",
+        "body": "A trade-off is what you give up to get something else. It is the key word for honest advice.\n\n- There's a trade-off between speed and quality.\n- The trade-off is a slightly higher price.\n\nStrike a balance means find a good middle point between two needs: We need to strike a balance between cost and quality.\n\nA judgment call is a decision where the data doesn't give a clear answer, so you use experience: There's no right answer here; it's a judgment call. Note the American spelling: judgment, without an e after the g."
+      },
+      {
+        "heading": "Is it possible? Feasibility words",
+        "body": "Viable means it can work in practice, often financially: Is this business model viable?\n\nFeasible is similar and focuses on whether it can be done with the time, people and tools you have: A six-week timeline isn't feasible with two engineers.\n\nRealistic is the everyday version.\n\nAvoid vital (very important) and valid (logically correct) here. They look similar but mean different things."
+      },
+      {
+        "heading": "Excluding options",
+        "body": "Rule out means decide that something is not possible or not worth considering.\n- We've ruled out the Brazil office because of the tax rules.\n- I wouldn't rule out a second delay. (It might happen.)\n\nNote: rule out, never rule off.\n\nA non-starter is an idea that has no chance of being accepted: Raising prices by 30 percent is a non-starter. It is direct, so use it inside your team, and be softer with clients: I'm not sure that option is viable for you."
+      }
+    ],
+    "examples": [
+      { "text": "We weighed the options and decided to keep the work in-house." },
+      { "text": "Faster delivery means higher costs; that's the trade-off.", "note": "what you give up" },
+      { "text": "With the current exchange rate, the European expansion just isn't viable." },
+      { "text": "Whether to hire now or wait until Q3 is really a judgment call." },
+      { "text": "We've ruled out the cheapest vendor because of their poor reviews.", "note": "excluded" },
+      { "text": "A full redesign this year is a non-starter, but we could strike a balance with a smaller update." }
+    ],
+    "language": [
+      { "phrase": "weigh the options", "meaning": "think carefully about each choice before deciding", "example": "Let's weigh the options before we sign anything." },
+      { "phrase": "a trade-off between", "meaning": "a situation where getting one thing means losing another", "example": "There's always a trade-off between speed and quality." },
+      { "phrase": "viable", "meaning": "able to work in practice, especially financially", "example": "Is a monthly payment plan viable for a client this size?" },
+      { "phrase": "a judgment call", "meaning": "a decision based on experience because the facts are not clear", "example": "Whether to discount the first order is a judgment call." },
+      { "phrase": "rule out", "meaning": "decide that something is not possible or not worth considering", "example": "We can't rule out a delay at customs." },
+      { "phrase": "pros and cons", "meaning": "advantages and disadvantages", "example": "I'll send you a short summary of the pros and cons of each plan." },
+      { "phrase": "a non-starter", "meaning": "an idea that has no chance of success or acceptance", "example": "Without legal approval, the partnership is a non-starter." },
+      { "phrase": "strike a balance", "meaning": "find a good middle point between two needs", "example": "We tried to strike a balance between flexibility and cost." }
+    ],
+    "mistakes": [
+      { "wrong": "Let's not rule off the cheaper option yet.", "right": "Let's not rule out the cheaper option yet.", "why": "The phrasal verb is rule out." },
+      { "wrong": "Is this plan even viability with our budget?", "right": "Is this plan even viable with our budget?", "why": "After be, use the adjective viable. Viability is the noun." },
+      { "wrong": "It's a judge call.", "right": "It's a judgment call.", "why": "The fixed phrase uses the noun judgment." }
+    ],
+    "practice": [
+      {
+        "id": "l143-p1",
+        "kind": "mc",
+        "prompt": "There's no data to tell us which is better; in the end, it's a ____ call.",
+        "options": ["judgment", "judging", "judge", "justice"],
+        "answer": "judgment",
+        "accept": [],
+        "explanation": "A judgment call is a decision based on experience when the facts are unclear."
+      },
+      {
+        "id": "l143-p2",
+        "kind": "mc",
+        "prompt": "Faster delivery means higher costs. That's the ____ we have to accept.",
+        "options": ["trade-off", "trade-in", "trade-up", "trademark"],
+        "answer": "trade-off",
+        "accept": [],
+        "explanation": "A trade-off is what you lose to gain something else."
+      },
+      {
+        "id": "l143-p3",
+        "kind": "mc",
+        "prompt": "With only two engineers, a six-week deadline just isn't ____.",
+        "options": ["feasible", "vital", "valid", "visible"],
+        "answer": "feasible",
+        "accept": [],
+        "explanation": "Feasible means it can be done with the resources you have."
+      },
+      {
+        "id": "l143-p4",
+        "kind": "mc",
+        "prompt": "We can't ____ a second delay, so let's plan for it.",
+        "options": ["rule out", "rule over", "rule in", "rule off"],
+        "answer": "rule out",
+        "accept": [],
+        "explanation": "Rule out means say something is impossible. We can't rule it out means it might happen."
+      },
+      {
+        "id": "l143-p5",
+        "kind": "gap",
+        "prompt": "Before we decide, let's list the ____ and cons of each supplier.",
+        "answer": "pros",
+        "accept": [],
+        "explanation": "Pros and cons means advantages and disadvantages."
+      },
+      {
+        "id": "l143-p6",
+        "kind": "gap",
+        "prompt": "We need to ____ a balance between cost and quality. (verb)",
+        "answer": "strike",
+        "accept": ["find", "achieve"],
+        "explanation": "Strike a balance is the strongest collocation; find a balance is also correct."
+      },
+      {
+        "id": "l143-p7",
+        "kind": "correct",
+        "prompt": "Raising prices by 30 percent is a no-starter; our clients would leave.",
+        "answer": "Raising prices by 30 percent is a non-starter; our clients would leave.",
+        "accept": [],
+        "explanation": "The word is non-starter: an idea with no chance of success."
+      },
+      {
+        "id": "l143-p8",
+        "kind": "correct",
+        "prompt": "Let's not rule off the cheaper option until we've seen the samples.",
+        "answer": "Let's not rule out the cheaper option until we've seen the samples.",
+        "accept": [],
+        "explanation": "The phrasal verb is rule out."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short recommendation to your manager or a client about a real choice you face at work. Weigh the options, name the trade-off, say which option you have ruled out and why, and say whether the final choice is a judgment call.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l143-e1",
+        "kind": "mc",
+        "prompt": "Cutting the testing phase saves time, but the ____ is a higher risk of bugs.",
+        "options": ["trade-off", "trade-in", "turnover", "takeoff"],
+        "answer": "trade-off",
+        "accept": [],
+        "explanation": "The trade-off is what you lose (quality) to gain something (time)."
+      },
+      {
+        "id": "l143-e2",
+        "kind": "gap",
+        "prompt": "After the legal review, we had to ____ the Brazil option completely. (rule)",
+        "answer": "rule out",
+        "accept": [],
+        "explanation": "Rule out means decide an option is not possible."
+      },
+      {
+        "id": "l143-e3",
+        "kind": "correct",
+        "prompt": "Is this plan even viability with our current budget?",
+        "answer": "Is this plan even viable with our current budget?",
+        "accept": [],
+        "explanation": "After is, use the adjective viable, not the noun viability."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: decision-making vocabulary", "query": "decision making vocabulary business english trade-off rule out" },
+      { "type": "dictionary", "label": "Look up: viable", "word": "viable" },
+      { "type": "youglish", "label": "Hear it: a judgment call", "phrase": "a judgment call" }
+    ],
+    "homework": "Pick one small decision you made today (what to work on first, which supplier to email). Say out loud in English: the options, the trade-off, what you ruled out, and why."
+  },
+  {
+    "id": "lesson-144",
+    "number": 144,
+    "week": 29,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Listening Sections 3 and 4",
+    "objective": "By the end of this lesson you can follow academic discussions and lectures and answer the harder listening questions.",
+    "why": "Sections 3 and 4 decide whether you get band 7 or band 8-9 in Listening. They test whether you can follow an argument, not just catch a word, which is the same skill you need on long client calls.",
+    "warmup": "When you listen to a long talk in English, where do you usually get lost: the start, the middle, or when the speaker changes topic?",
+    "teach": [
+      {
+        "heading": "What makes Sections 3 and 4 harder",
+        "body": "Section 3 is a discussion with two to four speakers in an academic setting, for example two students and a tutor talking about a project. Section 4 is a lecture by one speaker on an academic topic.\n\nBoth use more abstract vocabulary and faster ideas. In Section 4 there is usually no pause in the middle, so read all the questions in the time you get before it starts.\n\nThe key change: in Sections 1 and 2 you catch facts (names, numbers). In Sections 3 and 4 you must follow an argument: who thinks what, and how ideas connect."
+      },
+      {
+        "heading": "Signposts are your map",
+        "body": "Lecturers use signposting language to show where they are going. Each signpost usually means you are moving to the next question.\n\n- Starting: Today I want to focus on...\n- Adding: Another key factor is...\n- Moving on: That brings me to... / Let's turn to...\n- Explaining: To put it another way... / What this means is...\n- Contrasting: However... / On the other hand...\n- Ending: To sum up...\n\nWhen you hear That brings me to, look at the next question. If you have missed one answer, signposts help you jump forward and not lose the next three."
+      },
+      {
+        "heading": "Speakers, opinions and distractors",
+        "body": "In Section 3, the question often asks what one speaker thinks, or what they decide together. Listen for agreement and disagreement:\n- Agreeing: Exactly. / That's a good point.\n- Doubting: I'm not entirely convinced. / I'm not sure that's enough.\n- Changing: Actually, maybe we should...\n\nA distractor is an option that is mentioned but then rejected or corrected. The first idea you hear is often not the answer. Wait for the final decision.\n\nAttitude questions use words like skeptical, enthusiastic or concerned. Match the speaker's tone and words, not the topic."
+      },
+      {
+        "heading": "Notes, flow charts and multiple choice",
+        "body": "- Note completion: check the word limit (ONE WORD ONLY means one). Spelling and plural s count; a missing s makes the answer wrong.\n- Flow chart: the steps go in order. Predict the word type for each gap: a verb (fired), a noun (temperature) or a number.\n- Multiple choice: often all three options are mentioned. Ask yourself which one the speaker confirms. Underline the key difference between options before you listen.\n\nAfter each section, use the transfer time to check spelling and grammar, not to change answers you were sure about."
+      }
+    ],
+    "examples": [
+      { "text": "That brings me to the second major cause of urban flooding.", "note": "signpost: next question" },
+      { "text": "To put it another way, the policy helped large farms but not small ones.", "note": "explanation follows" },
+      { "text": "I'm not entirely convinced the sample was big enough.", "note": "doubtful attitude" },
+      { "text": "We could interview local shop owners. Actually, no, the census data would be quicker.", "note": "distractor, then the real decision" },
+      { "text": "The clay is shaped, left to dry for two days, and only then fired in the kiln.", "note": "flow chart order" }
+    ],
+    "language": [
+      { "phrase": "follow the argument", "meaning": "understand how the speaker's ideas connect from point to point", "example": "In Section 4, you need to follow the argument, not just catch single words." },
+      { "phrase": "signposting language", "meaning": "words that show the structure of a talk, like however or to sum up", "example": "Good presenters use clear signposting language so the audience never gets lost." },
+      { "phrase": "the speaker's attitude", "meaning": "how the speaker feels about the topic: positive, doubtful, worried and so on", "example": "The question asks about the speaker's attitude, so listen to her tone." },
+      { "phrase": "I'm not entirely convinced", "meaning": "a polite way to say I have doubts", "example": "I'm not entirely convinced this survey will give us reliable data." },
+      { "phrase": "to put it another way", "meaning": "I will explain the same idea more simply", "example": "Sales rose but profit fell. To put it another way, we sold more for less." },
+      { "phrase": "that brings me to", "meaning": "signals the next topic in a talk", "example": "That brings me to the final point: the cost of maintenance." }
+    ],
+    "mistakes": [
+      { "wrong": "Choosing the first option you hear in Section 3.", "right": "Waiting until the speakers confirm their final choice.", "why": "The first idea is often a distractor that is rejected a few seconds later." },
+      { "wrong": "Notes: The researchers interviewed 300 farmer.", "right": "Notes: The researchers interviewed 300 farmers.", "why": "Grammar and plurals count; a missing s makes the answer wrong." },
+      { "wrong": "Writing 'in Peru in 1887' for a ONE WORD ONLY gap.", "right": "Writing 'Peru'.", "why": "Any answer over the word limit is marked wrong, even if it contains the right word." }
+    ],
+    "practice": [
+      {
+        "id": "l144-p1",
+        "kind": "mc",
+        "prompt": "In a lecture, the phrase 'That brings me to the second factor' tells you that ____.",
+        "options": ["the speaker is starting a new point", "the speaker is giving an example", "the speaker is finishing the talk", "the speaker disagrees with a student"],
+        "answer": "the speaker is starting a new point",
+        "accept": [],
+        "explanation": "That brings me to is a signpost that introduces the next point, and usually the next question."
+      },
+      {
+        "id": "l144-p2",
+        "kind": "mc",
+        "prompt": "Student A: 'We could survey local businesses.' Student B: 'That would take too long. Let's use the government data instead.' A: 'Fine.' The students decide to use ____.",
+        "options": ["a survey of local businesses", "government data", "interviews with experts"],
+        "answer": "government data",
+        "accept": [],
+        "explanation": "The survey is a distractor: it is mentioned and then rejected."
+      },
+      {
+        "id": "l144-p3",
+        "kind": "mc",
+        "prompt": "Tutor: 'Your introduction is fine, but the methods section needs much more detail.' The tutor thinks the methods section is ____.",
+        "options": ["underdeveloped", "well written", "too detailed"],
+        "answer": "underdeveloped",
+        "accept": [],
+        "explanation": "Needs much more detail is paraphrased as underdeveloped."
+      },
+      {
+        "id": "l144-p4",
+        "kind": "mc",
+        "prompt": "A speaker says, 'I'm not entirely convinced that the sample was big enough.' Her attitude is ____.",
+        "options": ["doubtful", "enthusiastic", "neutral", "angry"],
+        "answer": "doubtful",
+        "accept": [],
+        "explanation": "I'm not entirely convinced is a polite way to show doubt."
+      },
+      {
+        "id": "l144-p5",
+        "kind": "gap",
+        "prompt": "An option that is mentioned in the recording but then rejected is called a ____.",
+        "answer": "distractor",
+        "accept": [],
+        "explanation": "Distractors are mentioned to test whether you wait for the real answer."
+      },
+      {
+        "id": "l144-p6",
+        "kind": "gap",
+        "prompt": "Lecture: 'The bridge was finally completed in 1932, after nine years of work.' Notes: Construction took ____ years. (ONE WORD AND/OR A NUMBER)",
+        "answer": "nine",
+        "accept": ["9"],
+        "explanation": "The gap needs the length of the work, not the year it ended."
+      },
+      {
+        "id": "l144-p7",
+        "kind": "gap",
+        "prompt": "Lecture: 'First, the clay is shaped by hand. It is then left to dry for two days, and only after that is it fired in the kiln.' Flow chart: shaped by hand, then dried for two days, then ____ in the kiln. (ONE WORD ONLY)",
+        "answer": "fired",
+        "accept": [],
+        "explanation": "The gap needs a past participle verb that matches the other steps."
+      },
+      {
+        "id": "l144-p8",
+        "kind": "correct",
+        "prompt": "The researchers interviewed 300 farmer in the region.",
+        "answer": "The researchers interviewed 300 farmers in the region.",
+        "accept": [],
+        "explanation": "After a number above one, the noun must be plural; IELTS marks this as wrong."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to give a one-minute mini lecture about a process or topic from your work. Use at least three signposts (for example today I want to focus on, that brings me to, to put it another way, to sum up). Record yourself and listen: could a listener follow the argument?",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l144-e1",
+        "kind": "mc",
+        "prompt": "In Section 3, a student says, 'That's a fair point, but I still think the online survey is better.' The student ____.",
+        "options": ["still prefers the online survey", "has changed her mind", "agrees completely with the other student"],
+        "answer": "still prefers the online survey",
+        "accept": [],
+        "explanation": "That's a fair point, but... accepts the idea politely and then keeps the original view."
+      },
+      {
+        "id": "l144-e2",
+        "kind": "gap",
+        "prompt": "Words like 'however', 'that brings me to' and 'to sum up' are called ____ language. They help you follow a lecture.",
+        "answer": "signposting",
+        "accept": [],
+        "explanation": "Signposting language shows the structure of a talk."
+      },
+      {
+        "id": "l144-e3",
+        "kind": "gap",
+        "prompt": "Lecture: 'The species was first recorded not in Brazil, as many assume, but in Peru, in 1887.' Notes: Country where first recorded: ____ (ONE WORD ONLY)",
+        "answer": "Peru",
+        "accept": [],
+        "explanation": "Brazil is a distractor, and the word limit means you write only the country."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Listen/Read: IDP free IELTS practice tests (try a Section 4)", "id": "src-29" },
+      { "type": "youtube", "label": "Watch: IELTS Listening Section 4 tips", "query": "IELTS listening section 3 and 4 tips signposting distractors" },
+      { "type": "source", "label": "Listen/Read: a Crash Course lecture, then write three signposts you heard", "id": "src-16" }
+    ],
+    "homework": "Watch or listen to one 10-minute lecture or explainer in English. Write down every signpost you hear (however, that brings me to, to sum up). Aim for at least five."
+  },
+  {
+    "id": "lesson-145",
+    "number": 145,
+    "week": 29,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Fall-rise intonation for reservation",
+    "objective": "By the end of this lesson you can use the fall-rise tone to signal doubt, partial agreement or an unspoken but.",
+    "why": "American clients rarely say 'no' directly. They say 'that could work' with a special tone. If you hear that tone, you catch the problem early; if you use it, you can disagree politely without sounding rude.",
+    "warmup": "Say 'It's okay' twice: once as if you love it, once as if you are disappointed. What did your voice do differently?",
+    "teach": [
+      {
+        "heading": "What fall-rise sounds like",
+        "body": "Intonation is the music of your voice. English has three main tones:\n- Fall: the voice goes down. It sounds finished and certain. The price is fine. (Full stop.)\n- Rise: the voice goes up. It often asks a question. The price is fine?\n- Fall-rise: the voice goes down and then back up on one key word. It sounds unfinished: The PRICE is fine...\n\nThe fall-rise says: there is more, and it is not good. Listeners hear an unspoken but. Try it slowly: let your voice drop on PRICE, then lift it at the end, as if you are about to add but the timing isn't."
+      },
+      {
+        "heading": "Partial agreement",
+        "body": "Fall-rise is a polite way to agree only partly. The words say yes; the tone says not completely.\n\n- It's okay, I guess. (Not great.)\n- In theory, yes. (In practice, I have doubts.)\n- I suppose so. (Yes, but I'm not happy about it.)\n- That could work. (Maybe, but I see problems.)\n\nWith a clear fall, the same words can sound positive: That could work! With a fall-rise, they mean I'm hesitating. The words alone do not tell you; the tone does."
+      },
+      {
+        "heading": "Hinting at a problem",
+        "body": "Put the fall-rise on the part you are happy with. That points to the part you are not happy with.\n\n- The PRICE is fine... (but the timeline is not)\n- The DESIGN looks good... (but the copy needs work)\n- That's one WAY to do it... (I'd do it differently)\n\nThis is very common in American business culture, where direct criticism can feel aggressive. Use it with care: if the issue is serious, say it clearly after the hint. The price is fine. My concern is the delivery date."
+      },
+      {
+        "heading": "Hearing the implied meaning",
+        "body": "When a client uses fall-rise, don't celebrate. Open the door so they can say the real problem:\n\n- It sounds like you have some concerns. What's worrying you?\n- I'm hearing a 'but' there. What would make it work for you?\n- Is it the budget or the timing?\n\nThis turns a hidden objection into an open one, which you can solve. If you miss it, the client may simply go quiet and choose another supplier."
+      }
+    ],
+    "examples": [
+      { "text": "The price is fine...", "note": "fall-rise on price: something else is not fine" },
+      { "text": "In theory, yes.", "note": "fall-rise on theory: in practice, maybe not" },
+      { "text": "I suppose so.", "note": "reluctant agreement" },
+      { "text": "That's one way to do it.", "note": "I would do it differently" },
+      { "text": "It sounds like you have some concerns. Is it the timeline?", "note": "responding to a hidden but" }
+    ],
+    "language": [
+      { "phrase": "it's okay, I guess", "meaning": "it is acceptable but not good (with fall-rise)", "example": "How was the new vendor's sample? It's okay, I guess." },
+      { "phrase": "in theory, yes", "meaning": "it should work, but I doubt it will in practice", "example": "Can we deliver in two weeks? In theory, yes." },
+      { "phrase": "the price is fine", "meaning": "with fall-rise: the price is not the problem, something else is", "example": "The price is fine... it's the delivery date I'm worried about." },
+      { "phrase": "I suppose so", "meaning": "reluctant yes", "example": "Can we move the call to Saturday? I suppose so." },
+      { "phrase": "that could work", "meaning": "with fall-rise: maybe, but I have doubts", "example": "We cut the testing phase to one week? That could work..." },
+      { "phrase": "that's one way to do it", "meaning": "a polite hint that you would do it differently", "example": "Sending the full report by text message? Well, that's one way to do it." },
+      { "phrase": "it sounds like you have some concerns", "meaning": "an invitation for someone to say their hidden objection", "example": "It sounds like you have some concerns about the timeline. Can you tell me more?" }
+    ],
+    "mistakes": [
+      { "wrong": "Client: 'The design is fine...' You: 'Great, so we're all set!'", "right": "Client: 'The design is fine...' You: 'It sounds like something else is bothering you. Is it the price?'", "why": "A fall-rise signals a hidden but. Ask about it instead of treating it as a yes." },
+      { "wrong": "In theory, yes, but in the practice it won't work.", "right": "In theory, yes, but in practice it won't work.", "why": "The fixed phrase is in practice, with no article." },
+      { "wrong": "Using a falling tone on 'That could work' when you have doubts.", "right": "Using a fall-rise on 'That could work' when you have doubts.", "why": "A clear fall sounds like real agreement, so your doubts will be missed." }
+    ],
+    "practice": [
+      {
+        "id": "l145-p1",
+        "kind": "mc",
+        "prompt": "When your voice falls and then rises on one word, as in 'The price is fine...', the listener usually hears ____.",
+        "options": ["an unspoken but", "complete agreement", "a direct question", "anger"],
+        "answer": "an unspoken but",
+        "accept": [],
+        "explanation": "Fall-rise sounds unfinished, so it suggests a reservation."
+      },
+      {
+        "id": "l145-p2",
+        "kind": "mc",
+        "prompt": "A client says 'In theory, yes' with a fall-rise on 'theory'. She most likely means ____.",
+        "options": ["she has doubts in practice", "she fully agrees", "she did not understand", "she wants more theory"],
+        "answer": "she has doubts in practice",
+        "accept": [],
+        "explanation": "In theory, yes with fall-rise implies but in practice, no."
+      },
+      {
+        "id": "l145-p3",
+        "kind": "mc",
+        "prompt": "A colleague says 'The design is fine...' with a fall-rise on 'design'. He is probably unhappy about ____.",
+        "options": ["something other than the design", "the design", "nothing at all"],
+        "answer": "something other than the design",
+        "accept": [],
+        "explanation": "The fall-rise goes on the part that is okay, pointing to another part that is not."
+      },
+      {
+        "id": "l145-p4",
+        "kind": "mc",
+        "prompt": "To sound complete and confident, with no hidden reservation, use ____.",
+        "options": ["a falling tone", "a fall-rise tone", "a rising tone"],
+        "answer": "a falling tone",
+        "accept": [],
+        "explanation": "A fall sounds finished and certain."
+      },
+      {
+        "id": "l145-p5",
+        "kind": "gap",
+        "prompt": "'I ____ so,' said with a fall-rise, means 'yes, but I'm not happy about it.'",
+        "answer": "suppose",
+        "accept": ["guess"],
+        "explanation": "I suppose so (or I guess so) with fall-rise is a reluctant yes."
+      },
+      {
+        "id": "l145-p6",
+        "kind": "gap",
+        "prompt": "'That's one ____ to do it' often means the speaker would do it differently.",
+        "answer": "way",
+        "accept": [],
+        "explanation": "That's one way to do it is a polite hint of disagreement."
+      },
+      {
+        "id": "l145-p7",
+        "kind": "gap",
+        "prompt": "To respond to a hidden reservation, say: 'It sounds like you have some ____. What's worrying you?'",
+        "answer": "concerns",
+        "accept": ["doubts", "reservations"],
+        "explanation": "Naming the concern invites the client to say the real problem."
+      },
+      {
+        "id": "l145-p8",
+        "kind": "correct",
+        "prompt": "In theory, yes, but in the practice it won't work.",
+        "answer": "In theory, yes, but in practice it won't work.",
+        "accept": [],
+        "explanation": "The fixed phrase is in practice, with no article."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer three proposals from an imaginary client, out loud, with a fall-rise: one you partly accept, one you have doubts about, and one you would do differently. Then add a clear sentence that names your real concern. Record yourself and check that your voice goes down and then up.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l145-e1",
+        "kind": "mc",
+        "prompt": "Your client says, 'The timeline is fine...', with a fall-rise on 'timeline'. The best reply is: ____",
+        "options": ["It sounds like something else is bothering you. Is it the budget?", "Great, so we're all set.", "Why are you upset with me?"],
+        "answer": "It sounds like something else is bothering you. Is it the budget?",
+        "accept": [],
+        "explanation": "The fall-rise hints at another problem, so invite the client to name it."
+      },
+      {
+        "id": "l145-e2",
+        "kind": "mc",
+        "prompt": "In American business English, people often use a fall-rise to ____.",
+        "options": ["disagree politely without saying no", "ask a yes-no question", "show they are completely certain"],
+        "answer": "disagree politely without saying no",
+        "accept": [],
+        "explanation": "Fall-rise signals a reservation, which softens disagreement."
+      },
+      {
+        "id": "l145-e3",
+        "kind": "gap",
+        "prompt": "'It's okay, I ____,' with a fall-rise, means it is acceptable but not great.",
+        "answer": "guess",
+        "accept": ["suppose"],
+        "explanation": "It's okay, I guess is a typical American way to show mild disappointment."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: fall-rise intonation", "query": "fall rise intonation english implied meaning reservation" },
+      { "type": "youglish", "label": "Hear it: I suppose so", "phrase": "I suppose so" },
+      { "type": "dictionary", "label": "Look up: reservation", "word": "reservation" }
+    ],
+    "homework": "On your next client call or in a TV show tonight, listen for one fall-rise (the price is fine..., I suppose so). Write down the words and what you think the speaker really meant."
+  },
+  {
+    "id": "lesson-146",
+    "number": 146,
+    "week": 30,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Anticipatory it and object it",
+    "objective": "By the end of this lesson you can use it to introduce ideas and opinions in a natural, professional way.",
+    "why": "Native speakers put long ideas at the end of the sentence and start with it. This makes emails and IELTS essays sound smooth and professional, and missing it (I'd appreciate if) is one of the most noticeable B2 errors.",
+    "warmup": "Which sounds more natural to you: 'To finish this by Friday is impossible' or 'It's impossible to finish this by Friday'? Why?",
+    "teach": [
+      {
+        "heading": "It + adjective + to or that",
+        "body": "English does not like long subjects at the start of a sentence. So we put it at the start and move the long idea to the end.\n\n- To finish by Friday is impossible. (heavy, unusual)\n- It's impossible to finish by Friday. (natural)\n- That the client was unhappy was clear. (very formal)\n- It was clear that the client was unhappy. (natural)\n\nThe pattern: It + be + adjective + to-infinitive or that-clause. Common adjectives: clear, important, essential, likely, worth, possible, surprising.\n\nWorth is special: It's worth noting that... / It's worth checking the figures. (worth + -ing)\n\nEnglish sentences need a subject, so never drop it: Is important to... is wrong."
+      },
+      {
+        "heading": "It + verb: it occurred to me, it seems",
+        "body": "Some verbs often start with it and have the real idea in a that-clause:\n\n- It occurred to me that we hadn't checked the exchange rate. (The idea came into my mind.)\n- It seems that the shipment was delayed.\n- It turned out that the error was in their system.\n\nOccur takes to + person: it occurred to me, never it occurred me.\n\nIn formal reports, use it + passive to sound objective:\n- It is expected that prices will rise.\n- It has been suggested that we change suppliers."
+      },
+      {
+        "heading": "Object it: find it hard to, make it a rule to",
+        "body": "Sometimes it stands in the object position and points forward to the real idea.\n\n- I find it hard to say no to clients.\n- We make it a rule to reply within 24 hours.\n- She made it clear that the price was final.\n- I consider it essential to meet in person first.\n\nThe pattern: verb + it + adjective/noun + to or that. B2 learners often leave it out: I find hard to say no. Without it, the sentence is wrong."
+      },
+      {
+        "heading": "I'd appreciate it if",
+        "body": "Some verbs of liking need it before an if or when clause:\n\n- I'd appreciate it if you could send the files today.\n- I'd love it if you could join us.\n- I hate it when meetings start late.\n\nI'd appreciate it if is one of the most useful polite request patterns in client emails. Remember: appreciate needs an object, so I'd appreciate if you could... is wrong. Use could or would after it: I'd appreciate it if you could confirm by Thursday."
+      }
+    ],
+    "examples": [
+      { "text": "It's clear that the current process isn't working for your team.", "note": "it + adjective + that" },
+      { "text": "It's worth noting that the price includes two years of support.", "note": "worth + -ing" },
+      { "text": "It occurred to me that we could combine the two shipments." },
+      { "text": "We make it a rule to confirm every estimate in writing.", "note": "object it" },
+      { "text": "I find it hard to give accurate timelines without seeing the full brief." },
+      { "text": "I'd appreciate it if you could share the final numbers by Thursday.", "note": "polite request" }
+    ],
+    "language": [
+      { "phrase": "it's clear that", "meaning": "a confident way to introduce an obvious conclusion", "example": "It's clear that we need more people on this project." },
+      { "phrase": "it's worth noting", "meaning": "this point is important enough to mention", "example": "It's worth noting that the warranty doesn't cover shipping damage." },
+      { "phrase": "we make it a rule to", "meaning": "we always do this as a policy", "example": "We make it a rule to send a recap after every client call." },
+      { "phrase": "I find it hard to", "meaning": "it is difficult for me to", "example": "I find it hard to estimate costs before I see the site." },
+      { "phrase": "it occurred to me that", "meaning": "the idea suddenly came into my mind", "example": "It occurred to me that we never asked about their budget." },
+      { "phrase": "I'd appreciate it if", "meaning": "a polite way to make a request", "example": "I'd appreciate it if you could send the signed contract today." },
+      { "phrase": "she made it clear that", "meaning": "she said something firmly so there was no doubt", "example": "She made it clear that the deadline could not move." }
+    ],
+    "mistakes": [
+      { "wrong": "I would appreciate if you could confirm by Friday.", "right": "I would appreciate it if you could confirm by Friday.", "why": "Appreciate needs an object; it points forward to the if-clause." },
+      { "wrong": "Is important to check every figure.", "right": "It is important to check every figure.", "why": "English sentences need a subject; use it." },
+      { "wrong": "It occurred me that we forgot the tax.", "right": "It occurred to me that we forgot the tax.", "why": "Occur takes to + person." }
+    ],
+    "practice": [
+      {
+        "id": "l146-p1",
+        "kind": "mc",
+        "prompt": "I'd appreciate ____ if you could send the figures by Thursday.",
+        "options": ["it", "that", "you", "so"],
+        "answer": "it",
+        "accept": [],
+        "explanation": "The pattern is I'd appreciate it if..."
+      },
+      {
+        "id": "l146-p2",
+        "kind": "mc",
+        "prompt": "____ is worth noting that the prices include shipping.",
+        "options": ["It", "This", "There", "What"],
+        "answer": "It",
+        "accept": [],
+        "explanation": "Anticipatory it introduces the that-clause: It is worth noting that..."
+      },
+      {
+        "id": "l146-p3",
+        "kind": "mc",
+        "prompt": "We make ____ a rule to reply to every client within 24 hours.",
+        "options": ["it", "that", "us", "one"],
+        "answer": "it",
+        "accept": [],
+        "explanation": "Object it: make it a rule to + base verb."
+      },
+      {
+        "id": "l146-p4",
+        "kind": "mc",
+        "prompt": "It suddenly occurred ____ me that we hadn't checked the exchange rate.",
+        "options": ["to", "for", "at", "on"],
+        "answer": "to",
+        "accept": [],
+        "explanation": "Occur takes to + person: it occurred to me."
+      },
+      {
+        "id": "l146-p5",
+        "kind": "gap",
+        "prompt": "I find ____ hard to say no to a client. (pronoun)",
+        "answer": "it",
+        "accept": [],
+        "explanation": "Object it is needed: find it hard to."
+      },
+      {
+        "id": "l146-p6",
+        "kind": "gap",
+        "prompt": "____ clear that the current process isn't working. (subject + be, present)",
+        "answer": "It's",
+        "accept": ["It is"],
+        "explanation": "It + be + adjective + that-clause: It's clear that..."
+      },
+      {
+        "id": "l146-p7",
+        "kind": "correct",
+        "prompt": "I would appreciate if you could confirm by Friday.",
+        "answer": "I would appreciate it if you could confirm by Friday.",
+        "accept": ["I'd appreciate it if you could confirm by Friday."],
+        "explanation": "Appreciate needs the object it before the if-clause."
+      },
+      {
+        "id": "l146-p8",
+        "kind": "correct",
+        "prompt": "Is important to check every figure before we send the estimate.",
+        "answer": "It is important to check every figure before we send the estimate.",
+        "accept": ["It's important to check every figure before we send the estimate."],
+        "explanation": "The sentence needs a subject: it."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short, polite email to a client about a small problem in a project. Include it's clear that or it's worth noting, it occurred to me that, one object it pattern (we make it a rule to or I find it hard to) and a request with I'd appreciate it if.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l146-e1",
+        "kind": "mc",
+        "prompt": "Many clients find ____ difficult to switch suppliers.",
+        "options": ["it", "that", "them", "this"],
+        "answer": "it",
+        "accept": [],
+        "explanation": "Object it: find it + adjective + to-infinitive."
+      },
+      {
+        "id": "l146-e2",
+        "kind": "gap",
+        "prompt": "I'd appreciate ____ if you could keep this between us. (one word)",
+        "answer": "it",
+        "accept": [],
+        "explanation": "I'd appreciate it if... needs it as the object."
+      },
+      {
+        "id": "l146-e3",
+        "kind": "correct",
+        "prompt": "It occurred me that we had forgotten the tax.",
+        "answer": "It occurred to me that we had forgotten the tax.",
+        "accept": [],
+        "explanation": "Occur takes to + person: it occurred to me."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: anticipatory it", "query": "anticipatory it english grammar it is important that find it hard" },
+      { "type": "youglish", "label": "Hear it: I'd appreciate it if", "phrase": "I'd appreciate it if" },
+      { "type": "dictionary", "label": "Look up: occur", "word": "occur" }
+    ],
+    "homework": "Search your sent emails for 'appreciate if' and 'find hard'. Fix any you find. Then use I'd appreciate it if in one real email today."
+  },
+  {
+    "id": "lesson-147",
+    "number": 147,
+    "week": 30,
+    "stage": 3,
+    "focus": "function",
+    "title": "Escalation and crisis communication",
+    "objective": "By the end of this lesson you can communicate clearly and calmly during an incident or escalation.",
+    "why": "Clients forgive problems; they don't forgive silence or confusion. How you communicate in the first hour of a crisis often decides whether you keep the account.",
+    "warmup": "Think of a time a supplier let you down. What did they say (or not say) that made you more or less angry?",
+    "teach": [
+      {
+        "heading": "1. Acknowledge immediately",
+        "body": "Send the first message fast, even before you know the cause. Name the problem, show you take it seriously and say what you are doing.\n\n- We're aware that the payment page is down, and this is our top priority.\n- I'm escalating this to our head of engineering right now.\n- We're all hands on deck. (Everyone available is working on it.)\n\nEscalate means pass a problem up to someone with more authority or skill. Saying I'm escalating this shows action, not weakness.\n\nDon't start with blame (the hosting company messed up) or excuses. That comes later, if at all."
+      },
+      {
+        "heading": "2. Share what you know and don't know",
+        "body": "Be precise about facts and honest about gaps. Guessing is dangerous: if your guess is wrong, you lose trust.\n\n- Here's what we know so far: the outage started at 9:40 a.m. and affects only European users.\n- What we don't know yet is how many orders were affected.\n- We have no evidence that any data was lost.\n\nAvoid phrases that sound careless, like it's probably nothing or don't worry about it. Use the past simple for facts (it started at...) and yet for open questions."
+      },
+      {
+        "heading": "3. Give update times",
+        "body": "Silence makes people imagine the worst. Promise the next update at a specific time, and keep the promise even if nothing has changed.\n\n- The next update will be at 2 p.m. Eastern.\n- I'll check in every 30 minutes until this is resolved.\n- Even if there's no change, you'll hear from me by noon.\n\nAlways include a time zone with international clients. A vague We'll let you know at some point sounds like you don't have control."
+      },
+      {
+        "heading": "4. Follow up after the crisis",
+        "body": "When it's fixed, close the loop:\n- Confirm it's resolved: The issue was fully resolved at 3:15 p.m.\n- Apologize once, clearly: We're sorry for the disruption this caused.\n- Promise a review: We'll do a full post-mortem and share the findings by Friday.\n- Prevent: To make sure this doesn't happen again, we're adding a backup server.\n\nA post-mortem is a meeting or report after an incident that finds the root cause. Use by for deadlines (by Friday), never until."
+      }
+    ],
+    "examples": [
+      { "text": "We're aware of the issue with your invoices, and this is our top priority today.", "note": "acknowledge fast" },
+      { "text": "I'm escalating this to our operations director so we get a decision within the hour." },
+      { "text": "Here's what we know so far: the delay is at customs, not at our warehouse." },
+      { "text": "What we don't know yet is when customs will release the shipment.", "note": "honest about gaps" },
+      { "text": "The next update will be at 4 p.m. Eastern, even if there's no change.", "note": "specific time" },
+      { "text": "We'll do a full post-mortem and share what we learned by the end of next week." }
+    ],
+    "language": [
+      { "phrase": "I'm escalating this", "meaning": "I'm passing this to someone more senior so it gets solved faster", "example": "This is above my approval limit, so I'm escalating this to my director." },
+      { "phrase": "this is our top priority", "meaning": "this is the most important thing we are working on", "example": "I want to assure you that this is our top priority." },
+      { "phrase": "we're all hands on deck", "meaning": "everyone available is working on the problem", "example": "We're all hands on deck until the site is back up." },
+      { "phrase": "the next update will be at", "meaning": "this is when you will hear from us again", "example": "The next update will be at 11 a.m. Pacific." },
+      { "phrase": "here's what we know so far", "meaning": "introduces the confirmed facts at this moment", "example": "Here's what we know so far: the error affects only new orders." },
+      { "phrase": "what we don't know yet is", "meaning": "introduces the open questions honestly", "example": "What we don't know yet is whether the backup files are complete." },
+      { "phrase": "we'll do a full post-mortem", "meaning": "we'll review the incident in detail to find the root cause", "example": "Once things are stable, we'll do a full post-mortem with your team." }
+    ],
+    "mistakes": [
+      { "wrong": "We'll share the findings until Friday.", "right": "We'll share the findings by Friday.", "why": "Use by for a deadline. Until is for something that continues up to a time." },
+      { "wrong": "This is our toppest priority.", "right": "This is our top priority.", "why": "Top is already the highest; it has no superlative form here." },
+      { "wrong": "It's probably nothing, we'll tell you something later.", "right": "Here's what we know so far, and the next update will be at 3 p.m.", "why": "Guessing and vague timing make clients more worried, not less." }
+    ],
+    "practice": [
+      {
+        "id": "l147-p1",
+        "kind": "mc",
+        "prompt": "The client's site is down. Your first message should ____.",
+        "options": ["acknowledge the problem and say what you're doing", "wait until you know the cause", "explain whose fault it was"],
+        "answer": "acknowledge the problem and say what you're doing",
+        "accept": [],
+        "explanation": "Speed and ownership come first; the cause and the details come later."
+      },
+      {
+        "id": "l147-p2",
+        "kind": "mc",
+        "prompt": "Here's what we know ____ far: the outage started at 9:40 and affects only European users.",
+        "options": ["so", "as", "by", "until"],
+        "answer": "so",
+        "accept": [],
+        "explanation": "So far means up to now."
+      },
+      {
+        "id": "l147-p3",
+        "kind": "mc",
+        "prompt": "The whole team is working on it. We're all hands ____ deck.",
+        "options": ["on", "in", "at", "over"],
+        "answer": "on",
+        "accept": [],
+        "explanation": "The fixed idiom is all hands on deck."
+      },
+      {
+        "id": "l147-p4",
+        "kind": "mc",
+        "prompt": "I can't approve a refund this size, so I'm ____ it to our finance director.",
+        "options": ["escalating", "escaping", "exceeding", "expanding"],
+        "answer": "escalating",
+        "accept": [],
+        "explanation": "Escalate means pass a problem up to someone with more authority."
+      },
+      {
+        "id": "l147-p5",
+        "kind": "gap",
+        "prompt": "The next update ____ at 2 p.m., even if nothing has changed. (be)",
+        "answer": "will be",
+        "accept": [],
+        "explanation": "A promise about a future update: will be."
+      },
+      {
+        "id": "l147-p6",
+        "kind": "gap",
+        "prompt": "What we don't know ____ is how many accounts were affected.",
+        "answer": "yet",
+        "accept": [],
+        "explanation": "Yet shows the question is still open and you expect an answer later."
+      },
+      {
+        "id": "l147-p7",
+        "kind": "gap",
+        "prompt": "Once it's fixed, we'll do a full ____ to find the root cause. (a review after the incident)",
+        "answer": "post-mortem",
+        "accept": ["postmortem", "post mortem"],
+        "explanation": "A post-mortem is a detailed review after an incident."
+      },
+      {
+        "id": "l147-p8",
+        "kind": "correct",
+        "prompt": "We're aware of the problem, and this is our toppest priority.",
+        "answer": "We're aware of the problem, and this is our top priority.",
+        "accept": [],
+        "explanation": "The fixed phrase is top priority; top has no superlative."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write the first incident update to a client about a realistic problem in your work (a late delivery, a system error, a mistake in an estimate). Acknowledge it, say you are escalating it, share what you know and don't know yet, and give the time of the next update with a time zone.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l147-e1",
+        "kind": "mc",
+        "prompt": "Which sentence is best in an incident update? ____",
+        "options": ["Here's what we know so far, and the next update will be at 4 p.m.", "It's probably nothing, so don't worry.", "We'll let you know at some point."],
+        "answer": "Here's what we know so far, and the next update will be at 4 p.m.",
+        "accept": [],
+        "explanation": "Good crisis updates share facts and give a specific time for the next update."
+      },
+      {
+        "id": "l147-e2",
+        "kind": "gap",
+        "prompt": "This is beyond what I can approve, so I'm ____ this to my manager. (escalate)",
+        "answer": "escalating",
+        "accept": [],
+        "explanation": "Present continuous for an action happening now: I'm escalating."
+      },
+      {
+        "id": "l147-e3",
+        "kind": "correct",
+        "prompt": "We'll do a full post-mortem and share the findings until Friday.",
+        "answer": "We'll do a full post-mortem and share the findings by Friday.",
+        "accept": [],
+        "explanation": "Use by for a deadline; until is for a continuing action."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: incident communication", "query": "incident communication best practices customer status updates" },
+      { "type": "youglish", "label": "Hear it: all hands on deck", "phrase": "all hands on deck" },
+      { "type": "dictionary", "label": "Look up: escalate", "word": "escalate" }
+    ],
+    "homework": "Write a three-line crisis template you can reuse: an acknowledgment sentence, a here's what we know so far sentence, and a next update sentence. Save it in your email drafts."
+  },
+  {
+    "id": "lesson-148",
+    "number": 148,
+    "week": 30,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Crisis vocabulary and metaphor",
+    "objective": "By the end of this lesson you can describe crises and recovery with the metaphors native speakers use.",
+    "why": "Americans rarely say 'we had many urgent problems'. They say 'we were putting out fires all week'. These metaphors make your speech sound natural and give your IELTS answers a wider range of idiomatic vocabulary.",
+    "warmup": "In your language, what images do people use to describe a crisis at work: fire, storms, war, illness?",
+    "teach": [
+      {
+        "heading": "Fire: urgent problems",
+        "body": "English often treats urgent problems as fires.\n\n- Put out fires: deal with small urgent problems as they appear, instead of doing planned work. I spent the whole day putting out fires.\n- Firefighting (mode): working only on emergencies. We've been in firefighting mode since the launch.\n- Add fuel to the fire: make a bad situation worse. Arguing with the client would only add fuel to the fire.\n\nPut out fires is slightly negative: it suggests no time for real progress."
+      },
+      {
+        "heading": "Weather: hard periods",
+        "body": "Long difficult periods are described as storms.\n\n- Weather the storm: survive a difficult period without serious damage. Weather is a verb here. Strong companies weather the storm.\n- Ride out: wait until something bad ends. We decided to ride out the slowdown.\n- A perfect storm: several bad things happening at the same time. High rates, a weak dollar and a supplier strike created a perfect storm.\n\nDon't confuse weather (verb: survive) with whether (if)."
+      },
+      {
+        "heading": "Damage: limiting harm",
+        "body": "- Damage control: actions to limit harm, often to reputation. After the leak, the PR team went into damage control.\n- Contain the damage: stop the harm from spreading. We need to contain the damage before the story spreads.\n- The fallout: the bad results that come after an event. The fallout from the recall lasted months.\n\nDamage control is a fixed noun phrase; say do damage control or go into damage control mode. Harm control is not used."
+      },
+      {
+        "heading": "Recovery: getting better",
+        "body": "- Back on track: progressing as planned again. The project is back on track.\n- Turn the corner: pass the worst point and start improving. I think we've finally turned the corner.\n- Bounce back: recover quickly. Sales bounced back in the summer.\n- A wake-up call: a bad event that warns you to change. Losing that client was a wake-up call.\n\nThese phrases are positive and useful in client updates and IELTS Speaking Part 3 answers about business or society."
+      }
+    ],
+    "examples": [
+      { "text": "Since the new system went live, I've done nothing but put out fires.", "note": "urgent small problems" },
+      { "text": "Small agencies with savings were able to weather the storm.", "note": "survive a hard period" },
+      { "text": "The CEO's apology was pure damage control." },
+      { "text": "We acted fast to contain the damage, and only two clients were affected." },
+      { "text": "After a rough first quarter, we've turned the corner and the project is back on track.", "note": "recovery" },
+      { "text": "The data breach was a wake-up call for the whole industry." }
+    ],
+    "language": [
+      { "phrase": "damage control", "meaning": "actions taken to limit harm, especially to reputation", "example": "After the bad review went viral, we spent a week on damage control." },
+      { "phrase": "put out fires", "meaning": "deal with small urgent problems one after another", "example": "I want to plan next quarter, but I keep putting out fires." },
+      { "phrase": "weather the storm", "meaning": "survive a difficult period", "example": "With two loyal clients, we were able to weather the storm." },
+      { "phrase": "back on track", "meaning": "progressing as planned again after a problem", "example": "With the new developer, the project is back on track." },
+      { "phrase": "a wake-up call", "meaning": "a bad event that shows you need to change", "example": "Missing that deadline was a wake-up call for our planning process." },
+      { "phrase": "contain the damage", "meaning": "stop harm from spreading further", "example": "We recalled the batch quickly to contain the damage." },
+      { "phrase": "turn the corner", "meaning": "pass the worst point and start to improve", "example": "Orders are rising again, so I think we've turned the corner." },
+      { "phrase": "a perfect storm", "meaning": "several bad things happening at the same time", "example": "A strike, a price rise and a holiday created a perfect storm for our deliveries." }
+    ],
+    "mistakes": [
+      { "wrong": "I think we've finally turned the angle.", "right": "I think we've finally turned the corner.", "why": "The fixed idiom is turn the corner." },
+      { "wrong": "The breach was a wake-up calling for us.", "right": "The breach was a wake-up call for us.", "why": "The noun is call: a wake-up call." },
+      { "wrong": "We need to do harm control now.", "right": "We need to do damage control now.", "why": "Damage control is the fixed phrase." }
+    ],
+    "practice": [
+      {
+        "id": "l148-p1",
+        "kind": "mc",
+        "prompt": "I spent the whole day putting out ____ instead of working on the proposal.",
+        "options": ["fires", "flames", "smoke", "lights"],
+        "answer": "fires",
+        "accept": [],
+        "explanation": "Put out fires means handle urgent problems one after another."
+      },
+      {
+        "id": "l148-p2",
+        "kind": "mc",
+        "prompt": "We lost two big clients, but with careful cost-cutting we managed to ____ the storm.",
+        "options": ["weather", "climate", "rain", "wind"],
+        "answer": "weather",
+        "accept": [],
+        "explanation": "Weather the storm: weather is a verb meaning survive."
+      },
+      {
+        "id": "l148-p3",
+        "kind": "mc",
+        "prompt": "After the bad press, the PR team went into ____ control.",
+        "options": ["damage", "harm", "injury", "loss"],
+        "answer": "damage",
+        "accept": [],
+        "explanation": "Damage control is the fixed phrase."
+      },
+      {
+        "id": "l148-p4",
+        "kind": "mc",
+        "prompt": "Losing that contract was a ____ call: we saw that we depended too much on one client.",
+        "options": ["wake-up", "waking", "wake", "woke-up"],
+        "answer": "wake-up",
+        "accept": [],
+        "explanation": "A wake-up call is a bad event that tells you to change."
+      },
+      {
+        "id": "l148-p5",
+        "kind": "gap",
+        "prompt": "After three difficult months, the project is finally back on ____.",
+        "answer": "track",
+        "accept": [],
+        "explanation": "Back on track means progressing as planned again."
+      },
+      {
+        "id": "l148-p6",
+        "kind": "gap",
+        "prompt": "We need to ____ the damage before the story spreads on social media. (verb: keep it limited)",
+        "answer": "contain",
+        "accept": ["limit"],
+        "explanation": "Contain the damage means stop it from spreading."
+      },
+      {
+        "id": "l148-p7",
+        "kind": "gap",
+        "prompt": "Sales fell sharply in the spring, but they ____ back quickly in the summer. (bounce)",
+        "answer": "bounced",
+        "accept": [],
+        "explanation": "Bounce back means recover quickly; past simple: bounced."
+      },
+      {
+        "id": "l148-p8",
+        "kind": "correct",
+        "prompt": "Things were bad for a while, but I think we've finally turned the angle.",
+        "answer": "Things were bad for a while, but I think we've finally turned the corner.",
+        "accept": [],
+        "explanation": "The idiom is turn the corner: pass the worst point."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to tell the story of a difficult period at your work or in your industry: what went wrong, how you put out fires or contained the damage, and how things got back on track. Speak for about a minute and use at least four of today's phrases.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l148-e1",
+        "kind": "mc",
+        "prompt": "The new office was chaos at first: every day we were ____ fires.",
+        "options": ["putting out", "putting off", "putting up", "putting away"],
+        "answer": "putting out",
+        "accept": [],
+        "explanation": "Put out fires means deal with urgent problems."
+      },
+      {
+        "id": "l148-e2",
+        "kind": "gap",
+        "prompt": "Many small companies couldn't ____ the storm of a long recession. (verb)",
+        "answer": "weather",
+        "accept": ["ride out", "survive"],
+        "explanation": "Weather the storm means survive a hard period."
+      },
+      {
+        "id": "l148-e3",
+        "kind": "correct",
+        "prompt": "The data breach was a wake-up calling for the whole industry.",
+        "answer": "The data breach was a wake-up call for the whole industry.",
+        "accept": [],
+        "explanation": "The fixed phrase is a wake-up call."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: crisis idioms in business", "query": "business english idioms put out fires weather the storm damage control" },
+      { "type": "youglish", "label": "Hear it: weather the storm", "phrase": "weather the storm" },
+      { "type": "dictionary", "label": "Look up: fallout", "word": "fallout" }
+    ],
+    "homework": "Tonight, describe your work week to yourself or a friend in English using two fire or storm metaphors and one recovery phrase, for example I was putting out fires all week, but we're back on track."
+  },
+  {
+    "id": "lesson-149",
+    "number": 149,
+    "week": 30,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Task 2 under time pressure",
+    "objective": "By the end of this lesson you can plan, write and check a complete Task 2 essay in forty minutes.",
+    "why": "Many strong writers lose a band because they run out of time, write too little, or never check their work. A fixed forty-minute routine protects your score on test day.",
+    "warmup": "When you write a Task 2 essay, where does your time go? Do you usually finish with time to check?",
+    "teach": [
+      {
+        "heading": "A minute-by-minute plan",
+        "body": "Task 2 is worth twice as much as Task 1, so give it 40 minutes. Use a fixed routine every time you practice:\n\n- Minutes 0-5: read the question twice, underline the key words, decide your position and plan two body paragraphs.\n- Minutes 5-9: introduction (paraphrase the question plus a clear position).\n- Minutes 9-20: body paragraph 1.\n- Minutes 20-31: body paragraph 2.\n- Minutes 31-35: conclusion.\n- Minutes 35-40: check.\n\nAim for about 280 to 300 words. The minimum is 250; going far over that wastes time you need for checking."
+      },
+      {
+        "heading": "Fast brainstorming: choose, don't collect",
+        "body": "Spend no more than two minutes on ideas. Write three or four quick notes for each side, then choose the two ideas you can explain best with an example.\n\nDon't choose the most clever idea. Choose the one you can develop clearly in your own words. An ordinary idea, fully explained, scores higher than a brilliant idea with no support.\n\nUse your own work if it helps: a real example from dealing with international clients is specific and easy to write about."
+      },
+      {
+        "heading": "Writing to length without padding",
+        "body": "Padding means adding words with no new meaning, like repeating the question or using memorized phrases. Examiners notice it, and it does not raise your score.\n\nBuild each body paragraph instead: point, explanation, example, link.\n- Point: A key factor in this is the cost of housing.\n- Explain: It follows that young people stay at home longer.\n- Example: This can be seen in cities such as San Francisco.\n- Add or limit: A further point is that... / This is not to say that...\n\nIn the conclusion: Taken as a whole, the benefits outweigh the costs."
+      },
+      {
+        "heading": "The two-minute proofreading routine",
+        "body": "Don't reread like a reader. Check like an editor, one error type at a time:\n\n- Verbs: tense and subject-verb agreement (technology has, a key factor is).\n- Nouns: plurals and articles (many countries, the government).\n- Your personal top three errors from earlier essays.\n- Spelling of the key words copied from the question.\n\nFix small things only. Starting to rewrite a sentence in the last minute usually creates new mistakes."
+      }
+    ],
+    "examples": [
+      { "text": "A further point is that remote work reduces the cost of office space.", "note": "adding a second argument" },
+      { "text": "This can be seen in Japan, where the population is aging rapidly.", "note": "introducing an example" },
+      { "text": "Housing costs keep rising. It follows that many young adults delay buying a home.", "note": "logical result" },
+      { "text": "This is not to say that cars should be banned from city centers.", "note": "limiting your claim" },
+      { "text": "A key factor in this is the lack of affordable childcare." },
+      { "text": "Taken as a whole, the advantages of the policy clearly outweigh its costs.", "note": "conclusion" }
+    ],
+    "language": [
+      { "phrase": "a further point is that", "meaning": "introduces an additional argument", "example": "A further point is that online learning saves commuting time." },
+      { "phrase": "this can be seen in", "meaning": "introduces an example that supports your point", "example": "This can be seen in Germany's apprenticeship system." },
+      { "phrase": "it follows that", "meaning": "introduces a logical result of the previous point", "example": "If prices rise faster than wages, it follows that people buy less." },
+      { "phrase": "this is not to say that", "meaning": "limits your claim so it does not sound extreme", "example": "This is not to say that technology has no drawbacks." },
+      { "phrase": "taken as a whole", "meaning": "considering everything together; used to conclude", "example": "Taken as a whole, the evidence supports stricter regulation." },
+      { "phrase": "a key factor in this", "meaning": "introduces one important cause", "example": "Obesity is rising, and a key factor in this is the price of processed food." }
+    ],
+    "mistakes": [
+      { "wrong": "Taking as a whole, the advantages outweigh the disadvantages.", "right": "Taken as a whole, the advantages outweigh the disadvantages.", "why": "The fixed phrase uses the past participle taken." },
+      { "wrong": "A key factor in this are the rising cost of housing.", "right": "A key factor in this is the rising cost of housing.", "why": "The subject is a key factor (singular), so use is." },
+      { "wrong": "Spending the last five minutes writing a new paragraph.", "right": "Spending the last five minutes checking verbs, plurals and spelling.", "why": "Unchecked errors lower your grammar score more than an extra paragraph raises it." }
+    ],
+    "practice": [
+      {
+        "id": "l149-p1",
+        "kind": "mc",
+        "prompt": "In a 40-minute Task 2, a good time to spend analyzing the question and planning is ____.",
+        "options": ["about five minutes", "about twenty minutes", "no time at all", "the last ten minutes"],
+        "answer": "about five minutes",
+        "accept": [],
+        "explanation": "Five minutes of planning saves time later and still leaves time to write and check."
+      },
+      {
+        "id": "l149-p2",
+        "kind": "mc",
+        "prompt": "To add a second argument in support of your view, write: '____ remote work reduces commuting costs.'",
+        "options": ["A further point is that", "This is not to say that", "Taken as a whole,", "In contrast to"],
+        "answer": "A further point is that",
+        "accept": [],
+        "explanation": "A further point is that adds another argument on the same side."
+      },
+      {
+        "id": "l149-p3",
+        "kind": "mc",
+        "prompt": "The phrase that introduces a logical result of the previous point is ____.",
+        "options": ["it follows that", "this can be seen in", "a key factor in this is"],
+        "answer": "it follows that",
+        "accept": [],
+        "explanation": "It follows that means this is the logical result."
+      },
+      {
+        "id": "l149-p4",
+        "kind": "mc",
+        "prompt": "'Public transport should be free. ____ cars should be banned.' Choose the phrase that limits your claim.",
+        "options": ["This is not to say that", "A further point is that", "It follows that"],
+        "answer": "This is not to say that",
+        "accept": [],
+        "explanation": "This is not to say that stops your argument from sounding extreme."
+      },
+      {
+        "id": "l149-p5",
+        "kind": "gap",
+        "prompt": "This ____ be seen in countries such as Denmark, where cycling is part of daily life.",
+        "answer": "can",
+        "accept": [],
+        "explanation": "The fixed phrase is this can be seen in."
+      },
+      {
+        "id": "l149-p6",
+        "kind": "gap",
+        "prompt": "____ as a whole, the benefits of the policy outweigh its costs.",
+        "answer": "Taken",
+        "accept": [],
+        "explanation": "Taken as a whole uses the past participle."
+      },
+      {
+        "id": "l149-p7",
+        "kind": "correct",
+        "prompt": "A key factor in this are the rising cost of housing.",
+        "answer": "A key factor in this is the rising cost of housing.",
+        "accept": [],
+        "explanation": "The subject a key factor is singular, so the verb is is."
+      },
+      {
+        "id": "l149-p8",
+        "kind": "correct",
+        "prompt": "This is not to say that technology have no drawbacks.",
+        "answer": "This is not to say that technology has no drawbacks.",
+        "accept": [],
+        "explanation": "Technology is uncountable and singular, so use has."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Set a timer for 40 minutes and write a full Task 2 essay on this question: Some people think companies should allow all employees to work from home. To what extent do you agree? Follow the minute-by-minute plan and use today's language. Then write here the three sentences you are proudest of and one error you caught in your final check.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l149-e1",
+        "kind": "mc",
+        "prompt": "In the last few minutes of the forty, the best use of your time is to ____.",
+        "options": ["check verbs, plurals and spelling", "write a new body paragraph", "rewrite the introduction"],
+        "answer": "check verbs, plurals and spelling",
+        "accept": [],
+        "explanation": "A targeted check fixes errors that lower your grammar and vocabulary scores."
+      },
+      {
+        "id": "l149-e2",
+        "kind": "gap",
+        "prompt": "Cities are growing fast. It ____ that governments must invest in housing. (follow)",
+        "answer": "follows",
+        "accept": [],
+        "explanation": "It follows that introduces a logical result; it needs the -s form."
+      },
+      {
+        "id": "l149-e3",
+        "kind": "correct",
+        "prompt": "Taking as a whole, the advantages outweigh the disadvantages.",
+        "answer": "Taken as a whole, the advantages outweigh the disadvantages.",
+        "accept": [],
+        "explanation": "The fixed phrase uses the past participle: taken as a whole."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: official IELTS sample Writing questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: Task 2 time management", "query": "IELTS writing task 2 time management 40 minutes plan" },
+      { "type": "source", "label": "Read: how Task 2 is scored", "id": "src-28" }
+    ],
+    "homework": "Write your personal top three grammar errors on a sticky note or phone note. Read it before every essay you write this week, and check for those three in your last two minutes."
+  },
+  {
+    "id": "lesson-150",
+    "number": 150,
+    "week": 30,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Calm, reassuring speech",
+    "objective": "By the end of this lesson you can speak calmly and reassuringly when someone is stressed or upset.",
+    "why": "When a client is panicking, your voice matters more than your words. A calm pace and the right phrases make you the person they trust in a crisis, and that is how long-term clients are won.",
+    "warmup": "Think of someone who calmed you down when you were stressed. What did their voice sound like?",
+    "teach": [
+      {
+        "heading": "Slower pace and lower pitch",
+        "body": "Under stress, people speak faster and their voice goes higher. The listener hears that and becomes more stressed. Do the opposite.\n\n- Slow down by about a fifth. Leave small pauses between sentences.\n- Breathe out before you speak; it lowers your pitch naturally.\n- Use falling intonation at the end of sentences. A fall sounds certain: We'll fix this. A rise sounds unsure: We'll fix this?\n- Use the person's name once: Sarah, I hear you.\n\nPractice by recording yourself reading a short update twice: once normally, once at a calm pace with clear falls."
+      },
+      {
+        "heading": "Reassuring phrases: feeling first, then confidence",
+        "body": "First acknowledge the feeling. If you jump to solutions, people feel unheard.\n- I understand this is stressful.\n- I can see why you're worried.\n\nThen give confidence:\n- Rest assured, we'll have it fixed before your launch. (formal: you can be sure)\n- You're in good hands. Our senior engineer is on it.\n- We've got this. (informal, for your team or a friendly client)\n\nOnly promise what you control. Rest assured, your data is backed up is good if it's true. Rest assured, nothing will go wrong is a promise you can't keep."
+      },
+      {
+        "heading": "Break the problem into steps",
+        "body": "A big problem feels impossible; small steps feel doable.\n\n- Let's take a breath. (Pause, slow down.)\n- Let's take this one step at a time.\n- Here's what we'll do. First, I'll call the warehouse. Then I'll send you the tracking details by three.\n\nGive the other person one small, clear task if possible: Could you send me the order number? Having something to do reduces panic. Note: take a breath (noun), not take a breathe."
+      },
+      {
+        "heading": "Phrases that increase panic",
+        "body": "Some common phrases make things worse:\n- Calm down. / Relax. (sounds like you don't take them seriously)\n- Don't panic. (puts the idea of panic in their head)\n- This is a disaster. / Oh no.\n- I have no idea.\n\nSay instead:\n- Let's take a breath. (not calm down)\n- Here's what we'll do. (not this is a disaster)\n- I don't have that answer yet, but I'll find out and call you by noon. (not I have no idea)"
+      }
+    ],
+    "examples": [
+      { "text": "I understand this is stressful, especially with the launch on Monday.", "note": "feeling first" },
+      { "text": "Rest assured, all your files are backed up and nothing has been lost.", "note": "true, specific reassurance" },
+      { "text": "Okay, let's take a breath and look at what we actually know." },
+      { "text": "Let's take this one step at a time. First, I'll call the carrier.", "note": "steps" },
+      { "text": "You're in good hands. Maria has fixed this exact issue twice before." },
+      { "text": "It's a tight deadline, but we've got this.", "note": "informal, to the team" }
+    ],
+    "language": [
+      { "phrase": "we've got this", "meaning": "informal: we can handle this, don't worry", "example": "It's a lot of work for one weekend, but we've got this." },
+      { "phrase": "I understand this is stressful", "meaning": "shows you recognize the other person's feelings", "example": "I understand this is stressful, and I'm going to stay on it until it's solved." },
+      { "phrase": "rest assured", "meaning": "formal: you can be sure", "example": "Rest assured, your order will ship tomorrow morning." },
+      { "phrase": "one step at a time", "meaning": "dealing with a problem in small, manageable parts", "example": "There's a lot to fix, so let's go one step at a time." },
+      { "phrase": "you're in good hands", "meaning": "the people helping you are skilled and reliable", "example": "Our support lead is handling your case, so you're in good hands." },
+      { "phrase": "let's take a breath", "meaning": "let's pause and calm down before we act", "example": "Before we reply to the client, let's take a breath and read the email again." },
+      { "phrase": "here's what we'll do", "meaning": "introduces a clear plan of action", "example": "Here's what we'll do: I'll call the supplier, and you update the client." }
+    ],
+    "mistakes": [
+      { "wrong": "Let's take a breathe and go through this together.", "right": "Let's take a breath and go through this together.", "why": "Breath is the noun; breathe is the verb." },
+      { "wrong": "Rest assure, we will fix this before the launch.", "right": "Rest assured, we will fix this before the launch.", "why": "The fixed phrase is rest assured, with -ed." },
+      { "wrong": "Calm down, it's not a big deal.", "right": "I understand this is stressful. Here's what we'll do.", "why": "Calm down sounds dismissive; acknowledge the feeling and give a plan." }
+    ],
+    "practice": [
+      {
+        "id": "l150-p1",
+        "kind": "mc",
+        "prompt": "When a client is upset, the voice that sounds most reassuring is ____.",
+        "options": ["slower, lower and with falling tones", "faster, higher and with rising tones", "loud and very energetic"],
+        "answer": "slower, lower and with falling tones",
+        "accept": [],
+        "explanation": "A slow pace, lower pitch and falling tones sound calm and certain."
+      },
+      {
+        "id": "l150-p2",
+        "kind": "mc",
+        "prompt": "____ assured, your data is safe and fully backed up.",
+        "options": ["Rest", "Stay", "Keep", "Feel"],
+        "answer": "Rest",
+        "accept": [],
+        "explanation": "The fixed phrase is rest assured."
+      },
+      {
+        "id": "l150-p3",
+        "kind": "mc",
+        "prompt": "The best first thing to say to a stressed client is: ____",
+        "options": ["I understand this is stressful.", "Calm down, it's not a big deal.", "Don't panic."],
+        "answer": "I understand this is stressful.",
+        "accept": [],
+        "explanation": "Acknowledge the feeling first; calm down and don't panic sound dismissive."
+      },
+      {
+        "id": "l150-p4",
+        "kind": "mc",
+        "prompt": "There's a lot to fix, so let's take this one step ____ a time.",
+        "options": ["at", "by", "for", "in"],
+        "answer": "at",
+        "accept": [],
+        "explanation": "The fixed phrase is one step at a time."
+      },
+      {
+        "id": "l150-p5",
+        "kind": "gap",
+        "prompt": "Don't worry, our best engineer is on it. You're in good ____.",
+        "answer": "hands",
+        "accept": [],
+        "explanation": "You're in good hands means skilled people are helping you."
+      },
+      {
+        "id": "l150-p6",
+        "kind": "gap",
+        "prompt": "Okay, everyone, let's take a ____ and look at the facts. (noun)",
+        "answer": "breath",
+        "accept": [],
+        "explanation": "Take a breath uses the noun breath, not the verb breathe."
+      },
+      {
+        "id": "l150-p7",
+        "kind": "correct",
+        "prompt": "Let's take a breathe and go through this together.",
+        "answer": "Let's take a breath and go through this together.",
+        "accept": [],
+        "explanation": "After a, use the noun breath."
+      },
+      {
+        "id": "l150-p8",
+        "kind": "correct",
+        "prompt": "Rest assure, we will fix this before the launch.",
+        "answer": "Rest assured, we will fix this before the launch.",
+        "accept": [],
+        "explanation": "The fixed phrase is rest assured."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to calm down an imaginary client who has just found a serious error in your estimate the day before their board meeting. Acknowledge the feeling, reassure them with something true, and give a plan in steps. Record it, then check: is your pace slow, and do your sentences end with a fall?",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l150-e1",
+        "kind": "mc",
+        "prompt": "The phrase most likely to increase someone's panic is ____.",
+        "options": ["calm down", "let's take a breath", "one step at a time"],
+        "answer": "calm down",
+        "accept": [],
+        "explanation": "Calm down sounds dismissive and often makes people more upset."
+      },
+      {
+        "id": "l150-e2",
+        "kind": "gap",
+        "prompt": "Rest ____, we'll have the system back up by tonight.",
+        "answer": "assured",
+        "accept": [],
+        "explanation": "Rest assured means you can be sure."
+      },
+      {
+        "id": "l150-e3",
+        "kind": "correct",
+        "prompt": "Don't worry, you're in a good hands with our support team.",
+        "answer": "Don't worry, you're in good hands with our support team.",
+        "accept": [],
+        "explanation": "The fixed phrase is in good hands, with no article."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: calming an upset customer", "query": "how to calm an upset customer tone of voice de-escalation phrases" },
+      { "type": "youglish", "label": "Hear it: rest assured", "phrase": "rest assured" },
+      { "type": "dictionary", "label": "Look up: reassure", "word": "reassure" }
+    ],
+    "homework": "Record a 30-second voice message as if to a worried client, using I understand this is stressful, here's what we'll do and rest assured. Listen back once and slow it down if it sounds rushed."
+  }
+]

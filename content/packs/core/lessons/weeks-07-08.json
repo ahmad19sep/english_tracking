@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "lesson-031",
+    "number": 31,
+    "week": 7,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Defining and non-defining relative clauses",
+    "objective": "By the end of this lesson you can add information to sentences with who, which, that, where, when and whose, with correct commas.",
+    "why": "Relative clauses let you pack detail into one smooth sentence instead of three short ones, which is a clear marker of C1 writing in IELTS. With clients, the commas change the meaning, so getting them right avoids real confusion.",
+    "warmup": "Think of one person at work and describe them in a single sentence that says who they are and what they do.",
+    "teach": [
+      {
+        "heading": "Defining clauses: which one do you mean?",
+        "body": "A defining clause tells the listener exactly which person or thing you mean. Without it, the sentence is incomplete or points to the wrong thing. It has no commas.\n\n- who for people: the person who handles billing\n- that or which for things: the version that we sent (in American English, that is the usual choice here)\n- where for places: the office where I work\n- when for times: the day when we launched\n- whose for possession: the client whose invoice is late\n\nCompare: 'Call the client.' Which one? 'Call the client who emailed this morning.' Now it is clear."
+      },
+      {
+        "heading": "Non-defining clauses: extra information inside commas",
+        "body": "A non-defining clause adds extra information about something the listener can already identify. Put commas around it. If you delete it, the sentence still makes sense.\n\n- Our CEO, who joined last year, wants a quick call.\n- The Denver office, which opened in 2019, now has forty people.\n\nTwo strict rules: never use that in a non-defining clause, and never drop the pronoun. 'Our CEO, that joined last year' is wrong. There is only one CEO, so the clause cannot be defining.\n\nQuick test: does the clause pick out one thing from a group? Defining, no commas. Is it just bonus information? Non-defining, commas."
+      },
+      {
+        "heading": "When you can drop the pronoun",
+        "body": "In a defining clause, you can leave out who, which or that when it is the object of the clause, meaning another subject follows it.\n\n- The version (that) we sent was the old one. 'we' is the subject, so 'that' can go.\n- The person who handles billing is out today. 'who' is the subject of 'handles', so it must stay.\n\nSpoken American English drops the object pronoun all the time: 'the report you sent', 'the guy I talked to'. One common B2 error is adding an extra pronoun at the end: 'the report you sent it' is wrong. The clause already refers to the report."
+      },
+      {
+        "heading": "which for a whole idea, plus reason why and day when",
+        "body": "which can refer to the whole previous clause, not just one noun. Always put a comma before it.\n\n- The client approved the budget, which means that we can start on Monday.\n- He didn't reply, which was strange.\n\nDo not use what or that here: 'what means' and ', that means' are wrong.\n\nTwo useful fixed patterns:\n- the reason why: That's the reason why we changed suppliers.\n- the day when: I remember the day when we signed the contract.\n\nIn both, you can also say 'the reason (that)' or 'the day (that)', or drop the word completely: 'the day we signed'."
+      }
+    ],
+    "examples": [
+      { "text": "Could you put me in touch with the person who handles billing?", "note": "Defining: tells us which person." },
+      { "text": "Our CEO, who joined last year, will open the meeting.", "note": "Non-defining: extra information, so commas." },
+      { "text": "The version we sent on Friday had an error in the totals.", "note": "Object pronoun 'that' dropped." },
+      { "text": "They moved the deadline up a week, which means that we need two more people.", "note": "which refers to the whole idea." },
+      { "text": "That's the reason why we switched to a monthly plan." },
+      { "text": "We're working with a supplier whose prices are about 10 percent lower." }
+    ],
+    "language": [
+      { "phrase": "the person who handles billing", "meaning": "the specific person responsible for invoices and payments", "example": "Could you copy the person who handles billing on this email?" },
+      { "phrase": "our CEO, who joined last year", "meaning": "extra information about a person who is already clear", "example": "Our CEO, who joined last year, has changed how we price projects." },
+      { "phrase": "the version that we sent", "meaning": "the exact version we mean, not another one", "example": "The version that we sent on Monday is out of date, so please use this one." },
+      { "phrase": "which means that", "meaning": "and the result of this whole situation is", "example": "The parts arrived early, which means that we can finish ahead of schedule." },
+      { "phrase": "the reason why we", "meaning": "introduces the explanation for something we did", "example": "Speed is the reason why we chose this vendor." },
+      { "phrase": "the day when", "meaning": "the specific day on which something happened", "example": "Friday is the day when most of our clients send their orders." },
+      { "phrase": "a client whose", "meaning": "a client who has something (possession)", "example": "We have a client whose team is spread across five time zones." }
+    ],
+    "mistakes": [
+      { "wrong": "Our CEO, that joined last year, wants to meet.", "right": "Our CEO, who joined last year, wants to meet.", "why": "Never use 'that' in a non-defining clause with commas." },
+      { "wrong": "The person handles billing is out today.", "right": "The person who handles billing is out today.", "why": "When the pronoun is the subject of the clause, you cannot drop it." },
+      { "wrong": "The client approved the budget, what means we can start.", "right": "The client approved the budget, which means we can start.", "why": "To refer back to a whole idea, use ', which', never 'what'." }
+    ],
+    "practice": [
+      {
+        "id": "l031-p1",
+        "kind": "mc",
+        "prompt": "The engineer ____ fixed the bug is on vacation this week.",
+        "options": ["who", "which", "whose", "where"],
+        "answer": "who",
+        "explanation": "Use 'who' for a person who is the subject of the clause."
+      },
+      {
+        "id": "l031-p2",
+        "kind": "mc",
+        "prompt": "Our Denver office, ____ opened in 2019, now has forty people.",
+        "options": ["that", "which", "what", "who"],
+        "answer": "which",
+        "explanation": "A non-defining clause about a thing uses 'which'; 'that' is not allowed after a comma."
+      },
+      {
+        "id": "l031-p3",
+        "kind": "mc",
+        "prompt": "That's the client ____ company we visited in May.",
+        "options": ["whose", "who's", "who", "which"],
+        "answer": "whose",
+        "explanation": "'whose' shows possession: the client's company."
+      },
+      {
+        "id": "l031-p4",
+        "kind": "mc",
+        "prompt": "The shipment was delayed by two weeks, ____ means we'll miss the launch date.",
+        "options": ["which", "that", "what", "it"],
+        "answer": "which",
+        "explanation": "', which' refers back to the whole previous idea."
+      },
+      {
+        "id": "l031-p5",
+        "kind": "gap",
+        "prompt": "This is the hotel ____ we stayed during the conference.",
+        "answer": "where",
+        "accept": ["in which", "at which"],
+        "explanation": "Use 'where' for a place when the clause describes what happened there."
+      },
+      {
+        "id": "l031-p6",
+        "kind": "gap",
+        "prompt": "I'll never forget the day ____ we signed our first big contract.",
+        "answer": "when",
+        "accept": ["that", "on which"],
+        "explanation": "Use 'when' (or 'that') after a time word like 'day'."
+      },
+      {
+        "id": "l031-p7",
+        "kind": "correct",
+        "prompt": "Ms. Patel, that manages our account, will join the call.",
+        "answer": "Ms. Patel, who manages our account, will join the call.",
+        "accept": [],
+        "explanation": "A non-defining clause about a person needs 'who', never 'that'."
+      },
+      {
+        "id": "l031-p8",
+        "kind": "correct",
+        "prompt": "The report you sent it yesterday was very helpful.",
+        "answer": "The report you sent yesterday was very helpful.",
+        "accept": ["The report that you sent yesterday was very helpful.", "The report which you sent yesterday was very helpful."],
+        "explanation": "The clause already refers to 'the report', so do not add 'it'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe your company, your team or one of your products. Include at least one defining clause, one non-defining clause with commas, and one sentence with ', which means that'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l031-e1",
+        "kind": "mc",
+        "prompt": "My manager, ____ has worked here for ten years, approved the change.",
+        "options": ["who", "that", "which", "whose"],
+        "answer": "who",
+        "explanation": "Non-defining clause about a person: 'who' with commas, never 'that'."
+      },
+      {
+        "id": "l031-e2",
+        "kind": "gap",
+        "prompt": "The software ____ we chose last year has become much more expensive. (one relative pronoun)",
+        "answer": "that",
+        "accept": ["which"],
+        "explanation": "A defining clause about a thing uses 'that' or 'which' (and it could also be dropped)."
+      },
+      {
+        "id": "l031-e3",
+        "kind": "correct",
+        "prompt": "The meeting ran two hours over, what meant I missed my train.",
+        "answer": "The meeting ran two hours over, which meant I missed my train.",
+        "accept": ["The meeting ran two hours over, which meant that I missed my train."],
+        "explanation": "Use ', which' to refer to a whole idea, not 'what'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: defining vs non-defining relative clauses", "query": "defining and non-defining relative clauses english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: which means that", "phrase": "which means that" },
+      { "type": "dictionary", "label": "Look up: whose", "word": "whose" }
+    ],
+    "homework": "Open one email you wrote this week. Find two short sentences that talk about the same person or thing and join them with a relative clause, checking whether it needs commas."
+  },
+  {
+    "id": "lesson-032",
+    "number": 32,
+    "week": 7,
+    "stage": 1,
+    "focus": "function",
+    "title": "Writing clear professional emails",
+    "objective": "By the end of this lesson you can write a short, clear client email with a purpose, a specific request and a polite close.",
+    "why": "American clients read emails fast, often on a phone, and they act on the ones that are clear. A short email with one obvious request gets a faster answer and makes you look organized and senior.",
+    "warmup": "Think of the last client email you sent. Could the client tell what you wanted from the first two lines?",
+    "teach": [
+      {
+        "heading": "Subject line and first line: say why you are writing",
+        "body": "The subject line should say the topic and, if you need something, the action.\n\n- Weak: Question\n- Strong: Revised estimate for the Atlanta project: approval needed by Friday\n\nAfter the greeting, one short friendly line is enough: 'I hope you're doing well.' Then state your purpose immediately:\n\n- I'm writing regarding the invoice for March.\n- I'm writing to confirm the dates for the site visit.\n\nNote: 'regarding' needs no preposition after it. 'Regarding to' is wrong. B2 writers often spend a whole paragraph on background first. American readers want the point in the first two lines and the details after."
+      },
+      {
+        "heading": "One clear request with a deadline",
+        "body": "Most unanswered emails hide the request in the middle or ask four things at once. Put one request in its own short paragraph, write it as a polite question, and give a date.\n\n- Could you let me know by Thursday whether the dates work for you?\n- Could you send us the signed contract by end of day Friday?\n\nUse 'by' for a deadline, not 'until'. If the date matters, add the reason in a few words: 'so we can book the crew.'\n\nFor attachments, say it simply: 'Please find attached the revised estimate.' or, more casually, 'I've attached the revised estimate.' Then say what you want them to do with it."
+      },
+      {
+        "heading": "Closing well, and phrases to avoid",
+        "body": "End with an open door and a sign-off.\n\n- Let me know if you have any questions.\n- Looking forward to hearing from you.\n- Sign-offs: Best, / Best regards, / Thanks,\n\nSome phrases common in other varieties of English confuse American clients:\n- 'Please revert' means 'please reply' in some countries, but to Americans 'revert' means 'go back to an earlier state'. Write 'Please get back to me' or 'Please reply'.\n- 'Do the needful' sounds old-fashioned. Say exactly what you need.\n- 'Waiting for your kind response' sounds impatient. Use 'Looking forward to hearing from you.'"
+      },
+      {
+        "heading": "A model email",
+        "body": "Subject: Revised estimate for the kitchen remodel: approval needed by Friday\n\nHi Sarah,\n\nI hope you're doing well. I'm writing regarding the estimate for the kitchen remodel.\n\nPlease find attached the revised version. The total is now $18,400, because we switched to the cabinets you chose last week.\n\nCould you let me know by Friday whether you approve it? That way we can order materials next week.\n\nLet me know if you have any questions.\n\nBest regards,\nAhmed\n\nCount it: purpose in line two, one request, one deadline, under 90 words."
+      }
+    ],
+    "examples": [
+      { "text": "Subject: Site visit on June 12: please confirm the time", "note": "Topic plus action." },
+      { "text": "Hi David, I hope you're doing well. I'm writing regarding the delivery schedule for next month." },
+      { "text": "Please find attached the updated contract with the changes we discussed on Tuesday." },
+      { "text": "Could you let me know by Wednesday which option you prefer, so we can book the team?", "note": "Request, deadline, short reason." },
+      { "text": "Let me know if you have any questions. Looking forward to hearing from you." }
+    ],
+    "language": [
+      { "phrase": "I hope you're doing well", "meaning": "a short, friendly opening line", "example": "Hi Lisa, I hope you're doing well." },
+      { "phrase": "I'm writing regarding", "meaning": "this email is about", "example": "I'm writing regarding the payment terms in the new contract." },
+      { "phrase": "please find attached", "meaning": "I have attached this document", "example": "Please find attached the signed agreement." },
+      { "phrase": "could you let me know by", "meaning": "please tell me before this deadline", "example": "Could you let me know by Monday if the price works for you?" },
+      { "phrase": "looking forward to hearing from you", "meaning": "I am waiting for your reply, in a friendly way", "example": "Thanks again for your time. Looking forward to hearing from you." },
+      { "phrase": "let me know if you have any questions", "meaning": "you can ask me anything about this", "example": "I've explained the steps below. Let me know if you have any questions." },
+      { "phrase": "please get back to me", "meaning": "please reply to me (use instead of 'please revert')", "example": "Please get back to me when you've had a chance to review it." }
+    ],
+    "mistakes": [
+      { "wrong": "Please revert back by Friday.", "right": "Please get back to me by Friday.", "why": "To Americans, 'revert' means return to an earlier state, not 'reply'." },
+      { "wrong": "I am writing regarding to the invoice.", "right": "I am writing regarding the invoice.", "why": "'regarding' already works like a preposition; do not add 'to'." },
+      { "wrong": "Could you reply until Thursday?", "right": "Could you reply by Thursday?", "why": "Use 'by' for a deadline. 'until' describes something that continues up to a time." }
+    ],
+    "practice": [
+      {
+        "id": "l032-p1",
+        "kind": "mc",
+        "prompt": "The clearest subject line is: ____",
+        "options": ["Question", "Hello from our team", "Revised estimate: please approve by Friday", "Important!!!"],
+        "answer": "Revised estimate: please approve by Friday",
+        "explanation": "A good subject line says the topic and the action needed."
+      },
+      {
+        "id": "l032-p2",
+        "kind": "mc",
+        "prompt": "Hi Mark, I hope you're doing well. I'm writing ____ the delivery schedule for next month.",
+        "options": ["regarding", "regard", "about of", "concerning to"],
+        "answer": "regarding",
+        "explanation": "'I'm writing regarding' + noun, with no extra preposition."
+      },
+      {
+        "id": "l032-p3",
+        "kind": "mc",
+        "prompt": "Please find ____ the signed contract.",
+        "options": ["attached", "attach", "attaching", "the attach"],
+        "answer": "attached",
+        "explanation": "The fixed phrase is 'Please find attached'."
+      },
+      {
+        "id": "l032-p4",
+        "kind": "mc",
+        "prompt": "____ let me know by Wednesday if the dates work for you?",
+        "options": ["Could you", "You must", "Please to", "Will you to"],
+        "answer": "Could you",
+        "explanation": "'Could you' makes a polite request; the others are rude or ungrammatical."
+      },
+      {
+        "id": "l032-p5",
+        "kind": "gap",
+        "prompt": "Thanks again for your time. Looking forward to ____ from you.",
+        "answer": "hearing",
+        "accept": [],
+        "explanation": "'Looking forward to' is followed by the -ing form: 'hearing'."
+      },
+      {
+        "id": "l032-p6",
+        "kind": "gap",
+        "prompt": "I've attached the plan. Let me know if you have any ____.",
+        "answer": "questions",
+        "accept": ["concerns"],
+        "explanation": "The fixed closing is 'Let me know if you have any questions.'"
+      },
+      {
+        "id": "l032-p7",
+        "kind": "correct",
+        "prompt": "Please revert back to me by Friday.",
+        "answer": "Please get back to me by Friday.",
+        "accept": ["Please reply by Friday.", "Please reply to me by Friday.", "Please respond by Friday.", "Please respond to me by Friday."],
+        "explanation": "American readers understand 'get back to me' or 'reply', not 'revert'."
+      },
+      {
+        "id": "l032-p8",
+        "kind": "correct",
+        "prompt": "I am writing regarding to the invoice you sent last week.",
+        "answer": "I am writing regarding the invoice you sent last week.",
+        "accept": ["I'm writing regarding the invoice you sent last week.", "I am writing with regard to the invoice you sent last week.", "I am writing about the invoice you sent last week.", "I'm writing about the invoice you sent last week."],
+        "explanation": "Remove 'to': 'regarding' is followed directly by the noun."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short email to a real or typical client asking them to approve an estimate or confirm a meeting date. Include a clear subject line, your purpose in the first line, one request with a deadline, and a polite close.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l032-e1",
+        "kind": "mc",
+        "prompt": "Could you let me know ____ Friday whether you approve the estimate?",
+        "options": ["by", "until", "at", "since"],
+        "answer": "by",
+        "explanation": "Use 'by' for a deadline."
+      },
+      {
+        "id": "l032-e2",
+        "kind": "gap",
+        "prompt": "Hi Anna, I hope you're doing well. I'm writing ____ the change to our delivery dates.",
+        "answer": "regarding",
+        "accept": ["about", "concerning", "with regard to", "in regard to"],
+        "explanation": "State the purpose at once: 'I'm writing regarding' + topic."
+      },
+      {
+        "id": "l032-e3",
+        "kind": "correct",
+        "prompt": "Please find attach the updated proposal.",
+        "answer": "Please find attached the updated proposal.",
+        "accept": ["Please find the updated proposal attached."],
+        "explanation": "The fixed phrase uses the past participle: 'Please find attached'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: writing a clear business email", "query": "how to write a professional email in english business english" },
+      { "type": "youglish", "label": "Hear it: looking forward to", "phrase": "looking forward to hearing" },
+      { "type": "dictionary", "label": "Look up: regarding", "word": "regarding" }
+    ],
+    "homework": "Before you send your next client email today, check three things: the subject line says what it is about, your purpose is in the first two lines, and there is one request with a date."
+  },
+  {
+    "id": "lesson-033",
+    "number": 33,
+    "week": 7,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Compound adjectives and precise description",
+    "objective": "By the end of this lesson you can describe people, products and services with compound adjectives that sound professional.",
+    "why": "Compound adjectives say a lot in very few words: 'a time-consuming process' instead of 'a process that takes a lot of time'. They make proposals, reviews and IELTS essays sound precise and natural.",
+    "warmup": "How would you describe your best colleague in two or three words? How would you describe the main product or service you sell?",
+    "teach": [
+      {
+        "heading": "How compound adjectives are built",
+        "body": "A compound adjective is two or more words that work together as one adjective. The common patterns:\n\n- noun + -ing: time-consuming (it consumes time), eye-catching\n- noun + adjective: user-friendly (friendly to users), cost-effective (effective for its cost)\n- noun + past participle: detail-oriented (oriented to details), data-driven\n- well/badly + past participle: well-organized, well-known\n- adverb + -ing: long-standing (it has stood for a long time), hard-working\n- number + noun: a two-week trial, a five-person team\n\nThe meaning usually comes from reading the words in reverse: a time-consuming task consumes time."
+      },
+      {
+        "heading": "Hyphens, and the number rule",
+        "body": "Before a noun, join the words with a hyphen: 'a well-organized team', 'a cost-effective solution'.\n\nDictionary compounds like user-friendly, time-consuming and cost-effective keep the hyphen after a verb too: 'The app is user-friendly.' With well- compounds after a verb, many American writers drop it: 'The team is well organized.' Both are seen.\n\nTwo firm rules:\n- Number + noun uses the singular noun: a two-week trial, a three-hour meeting, a 30-day guarantee. Never 'two-weeks trial'.\n- Adverbs ending in -ly take no hyphen: a highly skilled team, a newly built office."
+      },
+      {
+        "heading": "Describing products and services",
+        "body": "These help you sell and compare in a precise, professional way:\n\n- user-friendly: easy for ordinary people to use\n- cost-effective: good results for the money spent\n- time-consuming: takes a lot of time (usually a negative)\n- high-quality: very good quality\n- labor-saving: reduces work for people\n\n'Our new booking system is user-friendly and cost-effective, and it cuts out a lot of time-consuming paperwork.' One sentence, three precise ideas."
+      },
+      {
+        "heading": "Describing people and working relationships",
+        "body": "For colleagues, candidates and partners:\n\n- detail-oriented: notices and cares about small details\n- well-organized: plans and keeps things in order\n- hard-working: puts in a lot of effort\n- data-driven: makes decisions based on numbers\n- long-standing: has existed for a long time (a long-standing client, relationship or partnership)\n\nB2 learners often say 'a very detailed person'. 'Detailed' describes a report or plan, not a person. For a person, say 'detail-oriented'."
+      }
+    ],
+    "examples": [
+      { "text": "Our onboarding is quick and user-friendly, so new clients are up and running in a day." },
+      { "text": "Checking every invoice by hand is time-consuming, so we automated it." },
+      { "text": "We're looking for a detail-oriented project coordinator.", "note": "Typical job ad wording." },
+      { "text": "They've been a long-standing client of ours since 2015." },
+      { "text": "We offer a two-week free trial with no credit card required.", "note": "Singular 'week' after a number." },
+      { "text": "Remote inspections turned out to be far more cost-effective than site visits." }
+    ],
+    "language": [
+      { "phrase": "user-friendly", "meaning": "easy for ordinary people to use", "example": "The new dashboard is much more user-friendly than the old one." },
+      { "phrase": "time-consuming", "meaning": "taking a lot of time", "example": "Getting three quotes is time-consuming, but it saves money." },
+      { "phrase": "well-organized", "meaning": "planned and arranged carefully", "example": "It was a well-organized conference with no wasted time." },
+      { "phrase": "cost-effective", "meaning": "giving good results for the money spent", "example": "Training our own staff is more cost-effective than hiring contractors." },
+      { "phrase": "detail-oriented", "meaning": "careful about small details", "example": "She's very detail-oriented, so I always ask her to check the numbers." },
+      { "phrase": "long-standing", "meaning": "having existed for a long time", "example": "We have a long-standing relationship with this supplier." },
+      { "phrase": "data-driven", "meaning": "based on numbers and evidence, not opinion", "example": "We take a data-driven approach to pricing." }
+    ],
+    "mistakes": [
+      { "wrong": "We offer a two-weeks free trial.", "right": "We offer a two-week free trial.", "why": "In number + noun compounds, the noun stays singular." },
+      { "wrong": "The process is very time-consumed.", "right": "The process is very time-consuming.", "why": "Use -ing: the process consumes time." },
+      { "wrong": "She is a very detailed person.", "right": "She is a very detail-oriented person.", "why": "'Detailed' describes a document or plan; for a person, use 'detail-oriented'." }
+    ],
+    "practice": [
+      {
+        "id": "l033-p1",
+        "kind": "mc",
+        "prompt": "Entering all the data by hand is slow and ____.",
+        "options": ["time-consuming", "time-consumed", "time-consumer", "consuming-time"],
+        "answer": "time-consuming",
+        "explanation": "The task consumes time, so use noun + -ing."
+      },
+      {
+        "id": "l033-p2",
+        "kind": "mc",
+        "prompt": "Our app has a clean, ____ interface that new customers learn in minutes.",
+        "options": ["user-friendly", "friendly-user", "users-friendly", "user-friendship"],
+        "answer": "user-friendly",
+        "explanation": "'user-friendly' means easy for users."
+      },
+      {
+        "id": "l033-p3",
+        "kind": "mc",
+        "prompt": "We've worked with them since 2012, so it's a ____ relationship.",
+        "options": ["long-standing", "long-stood", "standing-long", "longly-standing"],
+        "answer": "long-standing",
+        "explanation": "'long-standing' means it has existed for a long time."
+      },
+      {
+        "id": "l033-p4",
+        "kind": "mc",
+        "prompt": "The new supplier is a more ____ option: the same quality for 20 percent less.",
+        "options": ["cost-effective", "cost-effected", "effective-cost", "costly-effective"],
+        "answer": "cost-effective",
+        "explanation": "'cost-effective' means good value for the money."
+      },
+      {
+        "id": "l033-p5",
+        "kind": "gap",
+        "prompt": "We offer a ____ free trial. (use 'two' and 'week')",
+        "answer": "two-week",
+        "accept": ["2-week"],
+        "explanation": "Number + noun before a noun: hyphen and singular 'week'."
+      },
+      {
+        "id": "l033-p6",
+        "kind": "gap",
+        "prompt": "She checks every number twice; she's extremely ____. (detail / orient)",
+        "answer": "detail-oriented",
+        "accept": [],
+        "explanation": "For a careful person, use 'detail-oriented'."
+      },
+      {
+        "id": "l033-p7",
+        "kind": "correct",
+        "prompt": "It was a three-hours meeting, but we made real progress.",
+        "answer": "It was a three-hour meeting, but we made real progress.",
+        "accept": ["It was a 3-hour meeting, but we made real progress."],
+        "explanation": "Number + noun compounds use the singular noun: 'three-hour'."
+      },
+      {
+        "id": "l033-p8",
+        "kind": "correct",
+        "prompt": "Our team takes a data-driving approach to pricing.",
+        "answer": "Our team takes a data-driven approach to pricing.",
+        "accept": [],
+        "explanation": "The approach is driven by data, so use the past participle: 'data-driven'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe one product or service you offer and one colleague or client you work with. Use at least four compound adjectives from this lesson, and include one number + noun compound such as 'a two-week deadline'.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l033-e1",
+        "kind": "mc",
+        "prompt": "Filling in these forms by hand is extremely ____.",
+        "options": ["time-consuming", "time-consumed", "time-consume", "consuming-time"],
+        "answer": "time-consuming",
+        "explanation": "The task consumes time: noun + -ing."
+      },
+      {
+        "id": "l033-e2",
+        "kind": "gap",
+        "prompt": "They've been our client for fifteen years; it's a ____ partnership. (long / stand)",
+        "answer": "long-standing",
+        "accept": ["longstanding"],
+        "explanation": "'long-standing' describes a relationship that has lasted a long time."
+      },
+      {
+        "id": "l033-e3",
+        "kind": "correct",
+        "prompt": "We're offering a thirty-days money-back guarantee.",
+        "answer": "We're offering a thirty-day money-back guarantee.",
+        "accept": ["We're offering a 30-day money-back guarantee.", "We are offering a thirty-day money-back guarantee.", "We are offering a 30-day money-back guarantee."],
+        "explanation": "In number + noun compounds, the noun is singular: 'thirty-day'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: compound adjectives and hyphens", "query": "compound adjectives english lesson hyphen rules" },
+      { "type": "dictionary", "label": "Look up: time-consuming", "word": "time-consuming" },
+      { "type": "youglish", "label": "Hear it: cost effective", "phrase": "cost effective" }
+    ],
+    "homework": "Look at your company website, LinkedIn profile or a proposal you wrote. Replace one long phrase with a compound adjective from today, for example 'a process that takes a lot of time' to 'a time-consuming process'."
+  },
+  {
+    "id": "lesson-034",
+    "number": 34,
+    "week": 7,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Task 1: describing trends in line graphs",
+    "objective": "By the end of this lesson you can describe the main trends in a line graph with accurate verbs, nouns and time phrases.",
+    "why": "Line graphs are among the most common IELTS Writing Task 1 charts, and examiners reward a clear overview and accurate trend language. The same language works for describing sales or costs to clients.",
+    "warmup": "Think about your business over the last year. Did sales or workload go up, go down, or stay about the same? Was the change fast or slow?",
+    "teach": [
+      {
+        "heading": "Verbs and nouns of change",
+        "body": "Up: rise, increase, grow, climb. Down: fall, decrease, decline, drop. No change: remain stable, level off. Up and down: fluctuate. Top and bottom: peak at, hit a low of.\n\nFor past years, use the past simple: rose, fell, grew, peaked.\n\nUse two patterns for variety:\n- verb + adverb: Sales rose steadily.\n- adjective + noun: There was a steady rise in sales.\n\nWatch rise and raise. 'rise' has no object: Prices rose. 'raise' needs an object: The company raised prices. 'Prices raised' is wrong."
+      },
+      {
+        "heading": "How fast and how much",
+        "body": "Adverbs (after verbs) and adjectives (before nouns):\n\n- big and fast: sharply / sharp, dramatically / dramatic, significantly / significant\n- steady: steadily / steady, gradually / gradual\n- small: slightly / slight, marginally / marginal\n\nThe prepositions matter:\n- from ... to: the starting and ending figures. Fell from 8% to 5%.\n- by: the size of the change. Rose by 15%.\n- to: the new level. Rose to 50%.\n- at: a level or a peak. Peaked at 4.2 million. Stood at 20%.\n\nA common mistake is mixing the adjective and adverb: 'a sharply fall' is wrong; it is 'a sharp fall' or 'fell sharply'."
+      },
+      {
+        "heading": "Time phrases",
+        "body": "- over the period shown: the whole time on the graph\n- between 2010 and 2020 / from 2010 to 2020\n- in 2015: one point\n- by 2020: at or before that time, often with a final figure: By 2020, the figure had reached 60%.\n- throughout the period: from start to end\n- after 2015 / over the next five years\n\nIf the graph shows future projections, use 'is expected to' or 'is projected to': Demand is projected to rise to 80% by 2030."
+      },
+      {
+        "heading": "Choosing which trends to report",
+        "body": "You cannot describe every point, and you should not try. A Band 7+ answer has:\n\n- an overview: one or two sentences starting 'Overall,' that give the main trends and the biggest feature, with no numbers\n- two body paragraphs: group the lines (for example, the two that rose and the one that fell) and support each trend with key figures: start, end, peak, low, and any point where lines cross\n\nAsk yourself: if I could say only two things about this graph, what would they be? That is your overview."
+      }
+    ],
+    "examples": [
+      { "text": "Overall, online sales rose steadily over the period shown, while in-store sales declined.", "note": "Overview: main trends, no numbers." },
+      { "text": "Unemployment fell sharply from 9% to 5% between 2011 and 2015." },
+      { "text": "The number of visitors peaked at 4.2 million in 2018 before dropping slightly." },
+      { "text": "After 2016, the figure remained stable at around 40%." },
+      { "text": "There was a gradual decline in car sales over the decade." }
+    ],
+    "language": [
+      { "phrase": "rose steadily", "meaning": "went up at a regular rate", "example": "Our monthly revenue rose steadily throughout the year." },
+      { "phrase": "fell sharply", "meaning": "went down quickly and by a lot", "example": "Orders fell sharply after the price increase." },
+      { "phrase": "remained stable", "meaning": "did not change much", "example": "Costs remained stable at about $5,000 a month." },
+      { "phrase": "peaked at", "meaning": "reached its highest level at", "example": "Demand peaked at 900 units in July." },
+      { "phrase": "a gradual decline", "meaning": "a slow, steady fall", "example": "The chart shows a gradual decline in printed newspaper sales." },
+      { "phrase": "over the period shown", "meaning": "during the whole time on the graph", "example": "Overall, both figures increased over the period shown." },
+      { "phrase": "rose by", "meaning": "increased by this amount", "example": "Prices rose by 15% in a single year." }
+    ],
+    "mistakes": [
+      { "wrong": "The price of coffee raised sharply in 2021.", "right": "The price of coffee rose sharply in 2021.", "why": "'rise' (rose, risen) has no object; 'raise' needs one." },
+      { "wrong": "There was a sharply fall in exports.", "right": "There was a sharp fall in exports.", "why": "Before a noun, use the adjective 'sharp', not the adverb." },
+      { "wrong": "Prices increased with 15%.", "right": "Prices increased by 15%.", "why": "Use 'by' for the size of the change." }
+    ],
+    "practice": [
+      {
+        "id": "l034-p1",
+        "kind": "mc",
+        "prompt": "The number of visitors ____ steadily from 2010 to 2015.",
+        "options": ["rose", "raised", "arose", "rised"],
+        "answer": "rose",
+        "explanation": "'rise' has no object; its past form is 'rose'."
+      },
+      {
+        "id": "l034-p2",
+        "kind": "mc",
+        "prompt": "Sales peaked ____ 4.2 million in 2018.",
+        "options": ["at", "in", "on", "to"],
+        "answer": "at",
+        "explanation": "Use 'peak at' + the highest figure."
+      },
+      {
+        "id": "l034-p3",
+        "kind": "mc",
+        "prompt": "Unemployment fell ____ 8% to 5% between 2012 and 2016.",
+        "options": ["from", "by", "at", "since"],
+        "answer": "from",
+        "explanation": "'from X to Y' gives the starting and ending figures."
+      },
+      {
+        "id": "l034-p4",
+        "kind": "mc",
+        "prompt": "There was a ____ decline in car sales over the decade.",
+        "options": ["gradual", "gradually", "graduate", "grade"],
+        "answer": "gradual",
+        "explanation": "Before a noun ('decline'), use the adjective."
+      },
+      {
+        "id": "l034-p5",
+        "kind": "gap",
+        "prompt": "Prices rose ____ 15%, from $20 to $23. (one word for the size of the change)",
+        "answer": "by",
+        "accept": [],
+        "explanation": "Use 'by' for the amount of change."
+      },
+      {
+        "id": "l034-p6",
+        "kind": "gap",
+        "prompt": "After 2015, the figure ____ stable at around 40%. (remain)",
+        "answer": "remained",
+        "accept": [],
+        "explanation": "Past data takes the past simple: 'remained stable'."
+      },
+      {
+        "id": "l034-p7",
+        "kind": "correct",
+        "prompt": "The price of coffee raised sharply in 2021.",
+        "answer": "The price of coffee rose sharply in 2021.",
+        "accept": ["The price of coffee increased sharply in 2021."],
+        "explanation": "Prices 'rise' by themselves; 'raise' needs an object."
+      },
+      {
+        "id": "l034-p8",
+        "kind": "correct",
+        "prompt": "There was a sharply fall in exports in 2009.",
+        "answer": "There was a sharp fall in exports in 2009.",
+        "accept": ["Exports fell sharply in 2009."],
+        "explanation": "Before the noun 'fall', use the adjective 'sharp'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe how one number in your work changed over the last year (sales, clients, hours, costs). Write an overview sentence starting 'Overall,' and then the key details with figures, a peak or low, and time phrases.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l034-e1",
+        "kind": "mc",
+        "prompt": "Overall, energy use ____ over the period shown, while coal use declined.",
+        "options": ["increased", "was increased", "increasing", "increase"],
+        "answer": "increased",
+        "explanation": "Past data uses the active past simple: 'increased'."
+      },
+      {
+        "id": "l034-e2",
+        "kind": "gap",
+        "prompt": "There was a ____ rise in sales in 2020. (sharp / sharply)",
+        "answer": "sharp",
+        "accept": [],
+        "explanation": "Before the noun 'rise', use the adjective 'sharp'."
+      },
+      {
+        "id": "l034-e3",
+        "kind": "correct",
+        "prompt": "Car ownership peaked at 60% in 2015 and then decreased gradual.",
+        "answer": "Car ownership peaked at 60% in 2015 and then decreased gradually.",
+        "accept": [],
+        "explanation": "After a verb, use the adverb 'gradually'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: line graph vocabulary for Task 1", "query": "ielts writing task 1 line graph vocabulary describing trends" },
+      { "type": "source", "label": "Read: official IELTS sample Task 1 questions", "id": "src-27" },
+      { "type": "youglish", "label": "Hear it: rose steadily", "phrase": "rose steadily" }
+    ],
+    "homework": "Find any line graph today (stock price, weather, your bank balance, a news chart) and say two sentences about it out loud: one overview and one detail with a figure."
+  },
+  {
+    "id": "lesson-035",
+    "number": 35,
+    "week": 7,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Linking sounds between words",
+    "objective": "By the end of this lesson you can link words together the way native speakers do, so your speech flows.",
+    "why": "Native speakers do not pause between the words in a phrase; they join them. Linking makes you sound fluent on calls, it is part of the IELTS Pronunciation score, and it helps you understand fast American speech.",
+    "warmup": "Say 'check it out' slowly, word by word. Now say it as fast as you can. What happens to the k and the t?",
+    "teach": [
+      {
+        "heading": "Why linking matters",
+        "body": "In English, a group of words in one phrase is spoken like one long word. 'Pick it up' sounds like 'pi-ki-tup'. If you stop after every word, listeners understand you, but you sound slow and careful, like reading a list.\n\nLinking also explains why fast American English is hard to follow: you hear 'chekidout' and your brain looks for three separate words. Once you know the rules, you will start to hear them.\n\nThere are three main types: consonant to vowel, vowel to vowel, and same consonant."
+      },
+      {
+        "heading": "Consonant to vowel: move the sound forward",
+        "body": "When a word ends in a consonant sound and the next word starts with a vowel sound, move the consonant to the start of the next word.\n\n- pick it up: pi-ki-tup\n- turn it off: tur-ni-doff (t becomes a flap, see below)\n- first of all: fir-sto-vall\n- an hour ago: a-nour-ago (the h in 'hour' is silent, so 'hour' starts with a vowel sound)\n\nIn American English, a t between two vowel sounds often becomes a quick, soft d sound, called a flap:\n- check it out: che-ki-dout\n- not at all: na-da-dall\n- get it: ge-dit"
+      },
+      {
+        "heading": "Vowel to vowel: add a small y or w",
+        "body": "When one word ends in a vowel sound and the next starts with a vowel sound, English does not leave a gap. It slips in a light y or w sound.\n\nAfter ee, ay, eye or oy sounds, add a small y:\n- I agree: I-yagree\n- the end: the-yend\n- say it: say-yit\n\nAfter oo, oh or ow sounds, add a small w:\n- go on: go-won\n- do it: do-wit\n- how about: how-wabout\n\nDo not push these sounds hard. They are tiny, just enough to keep the voice moving."
+      },
+      {
+        "heading": "Same consonant, and how to practice",
+        "body": "When one word ends with the same consonant sound the next word starts with, say it once, but hold it a little longer.\n\n- black coffee: one long k\n- next time: one long t\n- bad day: one long d\n\nHow to practice: take a short phrase, mark the links with a pencil, say it slowly with the links, then speed up. Then find the phrase on YouGlish and repeat right after the speaker, matching their rhythm. This is called shadowing.\n\nGrammar note: with phrasal verbs and 'it', the pronoun goes in the middle: 'pick it up', 'check it out', 'turn it off'. That is exactly where the linking happens."
+      }
+    ],
+    "examples": [
+      { "text": "Can you pick it up on your way in?", "note": "pi-ki-tup" },
+      { "text": "We launched the new site an hour ago. Check it out.", "note": "a-nour-ago, che-ki-dout" },
+      { "text": "First of all, thanks for joining.", "note": "fir-sto-vall" },
+      { "text": "Not at all, happy to help.", "note": "na-da-dall, with the American flap" },
+      { "text": "Go on, I'm listening.", "note": "go-won, with a small w" },
+      { "text": "Could you turn it off before you leave?", "note": "tur-ni-doff" }
+    ],
+    "language": [
+      { "phrase": "pick it up", "meaning": "collect it, or lift it", "example": "The package is at the front desk. Can you pick it up?" },
+      { "phrase": "check it out", "meaning": "look at it, try it", "example": "We just updated the dashboard. Check it out when you have a minute." },
+      { "phrase": "an hour ago", "meaning": "sixty minutes before now", "example": "I sent you the file about an hour ago." },
+      { "phrase": "turn it off", "meaning": "stop a machine or device", "example": "If the alarm goes off again, just turn it off." },
+      { "phrase": "not at all", "meaning": "a warm reply to thanks, or 'no, not in any way'", "example": "Thanks for staying late. Not at all, happy to help." },
+      { "phrase": "first of all", "meaning": "a way to introduce the first point", "example": "First of all, thank you for your patience." }
+    ],
+    "mistakes": [
+      { "wrong": "Let me check out it.", "right": "Let me check it out.", "why": "With a pronoun, the phrasal verb splits: verb + it + particle." },
+      { "wrong": "an... hour... ago (three separate words with pauses)", "right": "a-nour-ago (one smooth chunk)", "why": "The n moves forward onto the vowel sound of 'hour'." },
+      { "wrong": "go... on (with a stop between the vowels)", "right": "go-won (with a light w)", "why": "English links two vowel sounds with a small w or y, not a break." }
+    ],
+    "practice": [
+      {
+        "id": "l035-p1",
+        "kind": "mc",
+        "prompt": "In 'pick it up', the final k sound of 'pick' joins ____.",
+        "options": ["the vowel at the start of 'it'", "the p at the end of 'up'", "nothing, because there is a pause"],
+        "answer": "the vowel at the start of 'it'",
+        "explanation": "Consonant to vowel: the k moves forward, so you hear pi-ki-tup."
+      },
+      {
+        "id": "l035-p2",
+        "kind": "mc",
+        "prompt": "In natural American speech, 'an hour ago' sounds most like ____.",
+        "options": ["a-nour-ago", "an-hower-ago", "an... hour... ago"],
+        "answer": "a-nour-ago",
+        "explanation": "The h in 'hour' is silent, so the n links to the vowel."
+      },
+      {
+        "id": "l035-p3",
+        "kind": "mc",
+        "prompt": "Between 'go' and 'on' in 'go on', speakers add a light ____ sound.",
+        "options": ["w", "y", "h", "r"],
+        "answer": "w",
+        "explanation": "After an oh sound, a small w links to the next vowel."
+      },
+      {
+        "id": "l035-p4",
+        "kind": "mc",
+        "prompt": "Between 'I' and 'agree' in 'I agree', speakers add a light ____ sound.",
+        "options": ["y", "w", "h", "k"],
+        "answer": "y",
+        "explanation": "After an eye sound, a small y links to the next vowel."
+      },
+      {
+        "id": "l035-p5",
+        "kind": "gap",
+        "prompt": "In 'black coffee', the two k sounds are said ____, as one longer sound. (how many times?)",
+        "answer": "once",
+        "accept": ["one time"],
+        "explanation": "Same consonant linking: say the sound once and hold it."
+      },
+      {
+        "id": "l035-p6",
+        "kind": "gap",
+        "prompt": "In American English, each t in 'not at all' sounds like a quick ____. (one letter)",
+        "answer": "d",
+        "accept": ["d sound"],
+        "explanation": "A t between vowel sounds becomes a soft flap, like a quick d: na-da-dall."
+      },
+      {
+        "id": "l035-p7",
+        "kind": "correct",
+        "prompt": "Can you turn off it before you leave?",
+        "answer": "Can you turn it off before you leave?",
+        "accept": ["Could you turn it off before you leave?"],
+        "explanation": "With a pronoun, it goes between the verb and the particle: 'turn it off'."
+      },
+      {
+        "id": "l035-p8",
+        "kind": "correct",
+        "prompt": "This new tool is great; you should check out it.",
+        "answer": "This new tool is great; you should check it out.",
+        "accept": ["This new tool is great, you should check it out."],
+        "explanation": "Say 'check it out', with 'it' in the middle."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record five short sentences about your day at work, using 'pick it up', 'check it out', 'an hour ago', 'turn it off', 'not at all' and 'first of all'. Mark the links before you speak, then say each sentence as one smooth chunk.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l035-e1",
+        "kind": "mc",
+        "prompt": "With natural linking, 'first of all' sounds like ____.",
+        "options": ["fir-sto-vall", "first / of / all, with pauses", "fir-suh-tuh-vall"],
+        "answer": "fir-sto-vall",
+        "explanation": "Each final consonant moves onto the next vowel: fir-sto-vall."
+      },
+      {
+        "id": "l035-e2",
+        "kind": "gap",
+        "prompt": "In 'do it', a light ____ sound links 'do' and 'it'. (one letter)",
+        "answer": "w",
+        "accept": [],
+        "explanation": "After an oo sound, add a small w: do-wit."
+      },
+      {
+        "id": "l035-e3",
+        "kind": "correct",
+        "prompt": "I dropped my phone; can you pick up it for me?",
+        "answer": "I dropped my phone; can you pick it up for me?",
+        "accept": ["I dropped my phone, can you pick it up for me?"],
+        "explanation": "With a pronoun, say 'pick it up', linked as pi-ki-tup."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: linking in American English", "query": "linking words american english pronunciation connected speech" },
+      { "type": "youglish", "label": "Hear it: check it out", "phrase": "check it out" },
+      { "type": "youglish", "label": "Hear it: first of all", "phrase": "first of all" }
+    ],
+    "homework": "Pick three phrases from today. Find each on YouGlish, listen to three speakers, and shadow them out loud until your version sounds like one word."
+  },
+  {
+    "id": "lesson-036",
+    "number": 36,
+    "week": 8,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Comparatives and superlatives with modifiers",
+    "objective": "By the end of this lesson you can compare options precisely using comparatives, superlatives and modifiers like far, slightly and by far.",
+    "why": "Clients don't just want to know which option is cheaper; they want to know how much cheaper. Modifiers like 'slightly' and 'far' make your comparisons exact, and IELTS examiners look for this precision in Task 1 and Speaking.",
+    "warmup": "Think of two tools, phones or suppliers you have used. Which is better, and is it a little better or a lot better?",
+    "teach": [
+      {
+        "heading": "The basic forms",
+        "body": "- One syllable: add -er / -est. cheap, cheaper, the cheapest. fast, faster, the fastest.\n- Two syllables ending in -y: change to -ier / -iest. easy, easier, the easiest.\n- Longer adjectives: more / the most. reliable, more reliable, the most reliable.\n- Irregular: good, better, the best. bad, worse, the worst. far, farther (or further), the farthest.\n- The opposite direction: less / the least. less risky, the least expensive.\n\nUse 'than' after a comparative and 'the' before a superlative. Never use both forms together: 'more cheaper' is wrong."
+      },
+      {
+        "heading": "Modifiers: how big is the difference?",
+        "body": "Put a modifier before the comparative to show the size of the gap.\n\n- Big gap: much, far, a lot, significantly, considerably. 'far more reliable', 'a lot less risky'\n- Small gap: slightly, a bit, a little, marginally. 'slightly cheaper', 'a bit faster'\n\nYou cannot use 'very' with a comparative. 'very cheaper' is wrong; say 'much cheaper'.\n\nWith superlatives, use 'by far' or 'easily' to show a big lead: 'This is by far the best option.' 'She's easily the most experienced person on the team.' Note the order: by far + the + superlative."
+      },
+      {
+        "heading": "not as ... as, and softer versions",
+        "body": "'not as + adjective + as' compares with the base adjective, not the comparative.\n\n- The new model isn't as fast as the old one.\n- Wrong: isn't as faster as.\n\nAdd a word to show the size of the gap:\n- not quite as fast as: a small difference. Polite and useful with clients.\n- nowhere near as fast as: a very big difference.\n\n'Not quite as' is a diplomatic way to say something is weaker: 'The cheaper plan is not quite as flexible.' sounds better than 'The cheaper plan is worse.'"
+      },
+      {
+        "heading": "The more ..., the more ...",
+        "body": "This pattern shows that two things change together. Both halves start with 'the' + a comparative.\n\n- The more data we have, the better the forecast.\n- The longer we wait, the more it costs.\n- The earlier we start, the sooner we'll finish.\n\nThe short fixed version is very common in speech: 'the sooner, the better', 'the more, the merrier'.\n\nThe most common B2 error is leaving out the second 'the': 'The longer we wait, more it costs' is wrong."
+      }
+    ],
+    "examples": [
+      { "text": "The new server is far more reliable; we haven't had an outage in six months." },
+      { "text": "Vendor B is slightly cheaper, but their support is much slower." },
+      { "text": "The basic plan isn't quite as fast, but it's a lot less risky.", "note": "Diplomatic comparison." },
+      { "text": "Honestly, this is by far the best option for a small team." },
+      { "text": "Can you send the signed form? The sooner, the better." },
+      { "text": "The more people we add to the project, the harder it gets to coordinate." }
+    ],
+    "language": [
+      { "phrase": "far more reliable", "meaning": "a lot more dependable", "example": "The new system is far more reliable than the old spreadsheets." },
+      { "phrase": "slightly cheaper", "meaning": "a little less expensive", "example": "Their quote is slightly cheaper, but delivery takes longer." },
+      { "phrase": "not quite as fast", "meaning": "a little slower (a polite way to say it)", "example": "The standard option is not quite as fast, but it's half the price." },
+      { "phrase": "the sooner, the better", "meaning": "as soon as possible is best", "example": "When do you need the estimate? The sooner, the better." },
+      { "phrase": "by far the best option", "meaning": "clearly the best, with a big lead", "example": "For a team your size, this is by far the best option." },
+      { "phrase": "a lot less risky", "meaning": "much safer", "example": "Testing it with one office first is a lot less risky." },
+      { "phrase": "considerably more expensive", "meaning": "a lot more expensive (a formal, precise way to say it)", "example": "The premium plan is considerably more expensive, but it includes on-site support." }
+    ],
+    "mistakes": [
+      { "wrong": "This option is very cheaper.", "right": "This option is much cheaper.", "why": "Use much, far or a lot with comparatives, not 'very'." },
+      { "wrong": "Option B is more cheaper than A.", "right": "Option B is cheaper than A.", "why": "Use -er or 'more', never both." },
+      { "wrong": "The longer we wait, more it costs.", "right": "The longer we wait, the more it costs.", "why": "Both halves of the pattern need 'the'." }
+    ],
+    "practice": [
+      {
+        "id": "l036-p1",
+        "kind": "mc",
+        "prompt": "The new server is ____ more reliable than the old one; we've had no outages at all.",
+        "options": ["far", "very", "too", "so"],
+        "answer": "far",
+        "explanation": "'far' shows a big difference with a comparative; 'very' cannot modify one."
+      },
+      {
+        "id": "l036-p2",
+        "kind": "mc",
+        "prompt": "Vendor A is only ____ cheaper, about two percent, so price isn't the deciding factor.",
+        "options": ["slightly", "much", "far", "by far"],
+        "answer": "slightly",
+        "explanation": "Two percent is a small difference, so use 'slightly'."
+      },
+      {
+        "id": "l036-p3",
+        "kind": "mc",
+        "prompt": "This is by far ____ option for a small team.",
+        "options": ["the best", "the better", "best", "better"],
+        "answer": "the best",
+        "explanation": "'by far' goes with 'the' + superlative."
+      },
+      {
+        "id": "l036-p4",
+        "kind": "mc",
+        "prompt": "The cloud plan isn't ____ the on-site one, but it's close.",
+        "options": ["quite as fast as", "quite as faster than", "as faster as", "quite fast than"],
+        "answer": "quite as fast as",
+        "explanation": "'not quite as + base adjective + as' shows a small difference."
+      },
+      {
+        "id": "l036-p5",
+        "kind": "gap",
+        "prompt": "The ____ we start, the sooner we'll finish. (early)",
+        "answer": "earlier",
+        "accept": [],
+        "explanation": "'The + comparative ..., the + comparative ...': 'earlier'."
+      },
+      {
+        "id": "l036-p6",
+        "kind": "gap",
+        "prompt": "Plan B is a lot ____ risky than Plan A, so I'd go with it. (opposite of 'more')",
+        "answer": "less",
+        "accept": [],
+        "explanation": "'less' + adjective compares in the other direction."
+      },
+      {
+        "id": "l036-p7",
+        "kind": "correct",
+        "prompt": "This laptop is more lighter than the one I had before.",
+        "answer": "This laptop is lighter than the one I had before.",
+        "accept": [],
+        "explanation": "'light' is one syllable, so use 'lighter' without 'more'."
+      },
+      {
+        "id": "l036-p8",
+        "kind": "correct",
+        "prompt": "The more clients we have, more support staff we need.",
+        "answer": "The more clients we have, the more support staff we need.",
+        "accept": [],
+        "explanation": "Both halves of 'the more ..., the more ...' need 'the'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to compare two real options you have at work (two tools, suppliers, routes or plans). Use at least one big-gap modifier, one small-gap modifier, 'not quite as ... as', 'by far the' and one 'the more ..., the more ...' sentence.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l036-e1",
+        "kind": "mc",
+        "prompt": "Shipping by sea is ____ cheaper than by air, often less than half the price.",
+        "options": ["much", "very", "more", "most"],
+        "answer": "much",
+        "explanation": "Use 'much' (or far, a lot) to show a big difference with a comparative."
+      },
+      {
+        "id": "l036-e2",
+        "kind": "gap",
+        "prompt": "Of the three vendors, theirs is ____ the best option. (use 'far')",
+        "answer": "by far",
+        "accept": [],
+        "explanation": "'by far the best' shows a big lead with a superlative."
+      },
+      {
+        "id": "l036-e3",
+        "kind": "correct",
+        "prompt": "The new version isn't as faster as the old one.",
+        "answer": "The new version isn't as fast as the old one.",
+        "accept": ["The new version is not as fast as the old one."],
+        "explanation": "'not as ... as' uses the base adjective: 'as fast as'."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: much, far and slightly with comparatives", "query": "modifying comparatives much far slightly a bit english grammar" },
+      { "type": "youglish", "label": "Hear it: by far the best", "phrase": "by far the best" },
+      { "type": "dictionary", "label": "Look up: slightly", "word": "slightly" }
+    ],
+    "homework": "Next time someone at work asks you to compare two things, answer with a modifier: not just 'it's cheaper' but 'it's slightly cheaper' or 'it's far cheaper'."
+  },
+  {
+    "id": "lesson-037",
+    "number": 37,
+    "week": 8,
+    "stage": 1,
+    "focus": "function",
+    "title": "Presenting options and recommending",
+    "objective": "By the end of this lesson you can present two or three options fairly to a client and give a clear recommendation.",
+    "why": "Clients trust advisers who lay out the options honestly and then say clearly what they would do. This skill turns you from someone who sends prices into someone clients rely on for decisions.",
+    "warmup": "Think of a decision a client had to make recently (a budget, a timeline, a material). How did you explain the choices to them?",
+    "teach": [
+      {
+        "heading": "Introduce the options as a set",
+        "body": "Start by telling the client how many options there are. This gives them a map before the details.\n\n- There are two ways we could go here.\n- Basically, we have three options.\n- We could either start now with a smaller team, or wait two weeks and do it in one go.\n\nThen name each option simply: 'Option one is the standard package. Option two is the premium package.' Keep each description to one or two sentences before you move on to the pros and cons."
+      },
+      {
+        "heading": "Pros and cons, in balance",
+        "body": "Give each option an honest upside and downside. Clients notice when you hide the weak points of the option you prefer, and they stop trusting you.\n\n- The upside is that it's faster.\n- The downside is that it costs about 20 percent more.\n- The trade-off is speed versus cost.\n- On the plus side, ... On the other hand, ...\n\nA simple pattern: one sentence for the upside, one for the downside, then move to the next option. 'The upside of option two is the quality. The downside is the extra three weeks.'"
+      },
+      {
+        "heading": "Recommend clearly, with a reason",
+        "body": "After the options, say what you would do and why. Use 'would' to sound confident but not pushy.\n\n- My recommendation would be option two, because it fits your timeline.\n- If it were up to me, I'd go with the annual plan.\n- I'd lean toward the first option.\n\n'If it were up to me' is a second conditional: if + past form (were), then would / 'd + base verb. Do not use 'will' in the second half: 'If it were up to me, I will choose' is wrong.\n\nAlways connect the reason to the client's goal, not your convenience."
+      },
+      {
+        "heading": "Hand the decision back",
+        "body": "The client makes the final call. Name the deciding factor and leave the door open.\n\n- It really comes down to what matters more to you: speed or cost.\n- Either way, we can make it work.\n- It's your call, and I'm happy to go with whichever you prefer.\n\n'It comes down to' means 'the deciding factor is'. The preposition is always 'to': 'comes down to the budget'.\n\nFull structure: frame, options with pros and cons, recommendation with reason, hand back."
+      }
+    ],
+    "examples": [
+      { "text": "There are two ways we could go with the flooring: vinyl or hardwood." },
+      { "text": "The upside of vinyl is the price. The downside is that it doesn't last as long." },
+      { "text": "My recommendation would be hardwood, because you're planning to stay in the house for years." },
+      { "text": "If it were up to me, I'd go with the annual contract; it saves you about 15 percent." },
+      { "text": "It really comes down to your budget. Either way, we can make it work." }
+    ],
+    "language": [
+      { "phrase": "there are two ways we could go", "meaning": "we have two possible options", "example": "There are two ways we could go with the launch date." },
+      { "phrase": "the upside is", "meaning": "the advantage is", "example": "The upside is that we can start next week." },
+      { "phrase": "the downside is", "meaning": "the disadvantage is", "example": "The downside is that it takes longer to set up." },
+      { "phrase": "my recommendation would be", "meaning": "I advise (said politely)", "example": "My recommendation would be to start with a pilot in one office." },
+      { "phrase": "if it were up to me", "meaning": "if I were making the decision", "example": "If it were up to me, I'd go with the local supplier." },
+      { "phrase": "it really comes down to", "meaning": "the deciding factor is", "example": "It really comes down to how quickly you need it." },
+      { "phrase": "the trade-off is", "meaning": "what you gain on one side, you lose on the other", "example": "The trade-off is a lower price for a longer wait." }
+    ],
+    "mistakes": [
+      { "wrong": "If it were up to me, I will choose option A.", "right": "If it were up to me, I would choose option A.", "why": "Second conditional: 'were' in the if-part, 'would' in the result." },
+      { "wrong": "It comes down on the budget.", "right": "It comes down to the budget.", "why": "The fixed phrase is 'come down to'." },
+      { "wrong": "Option two is better. You should take it.", "right": "My recommendation would be option two, because it fits your timeline.", "why": "Give a reason and soften with 'would' so it sounds like advice, not an order." }
+    ],
+    "practice": [
+      {
+        "id": "l037-p1",
+        "kind": "mc",
+        "prompt": "There are two ways we ____ go with this.",
+        "options": ["could", "would to", "should to", "can to"],
+        "answer": "could",
+        "explanation": "Modals take the base verb with no 'to': 'we could go'."
+      },
+      {
+        "id": "l037-p2",
+        "kind": "mc",
+        "prompt": "If it ____ up to me, I'd go with the annual plan.",
+        "options": ["were", "is", "will be", "would be"],
+        "answer": "were",
+        "explanation": "Second conditional: 'If it were up to me, I'd ...'."
+      },
+      {
+        "id": "l037-p3",
+        "kind": "mc",
+        "prompt": "The ____ is that it's faster; the downside is that it costs more.",
+        "options": ["upside", "upwards", "upper", "up"],
+        "answer": "upside",
+        "explanation": "'the upside' means the advantage, paired with 'the downside'."
+      },
+      {
+        "id": "l037-p4",
+        "kind": "mc",
+        "prompt": "In the end, it really comes ____ to your budget.",
+        "options": ["down", "up", "out", "over"],
+        "answer": "down",
+        "explanation": "'It comes down to' means the deciding factor is."
+      },
+      {
+        "id": "l037-p5",
+        "kind": "gap",
+        "prompt": "My recommendation ____ be option B, because it scales better. (a modal that softens)",
+        "answer": "would",
+        "accept": [],
+        "explanation": "'My recommendation would be' is the polite, confident form."
+      },
+      {
+        "id": "l037-p6",
+        "kind": "gap",
+        "prompt": "If it were up to me, ____ go with the cheaper vendor. (I + would, short form)",
+        "answer": "I'd",
+        "accept": ["I would"],
+        "explanation": "The result clause of a second conditional uses 'would' / 'd."
+      },
+      {
+        "id": "l037-p7",
+        "kind": "correct",
+        "prompt": "If it were up to me, I will choose option A.",
+        "answer": "If it were up to me, I would choose option A.",
+        "accept": ["If it were up to me, I'd choose option A."],
+        "explanation": "After 'If it were', use 'would', not 'will'."
+      },
+      {
+        "id": "l037-p8",
+        "kind": "correct",
+        "prompt": "It really comes down on what matters more to you.",
+        "answer": "It really comes down to what matters more to you.",
+        "accept": [],
+        "explanation": "The fixed phrase is 'come down to'."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to present two options for a real decision one of your clients faces. Frame the choice, give one upside and one downside for each, make a recommendation with a reason, and hand the decision back. Record it as if you were on a call.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l037-e1",
+        "kind": "mc",
+        "prompt": "The ____ is that the setup takes three extra weeks.",
+        "options": ["downside", "downward", "download", "downfall"],
+        "answer": "downside",
+        "explanation": "'the downside' means the disadvantage of an option."
+      },
+      {
+        "id": "l037-e2",
+        "kind": "gap",
+        "prompt": "It really ____ down to whether speed or cost matters more. (come)",
+        "answer": "comes",
+        "accept": [],
+        "explanation": "'It comes down to' names the deciding factor; 'it' takes 'comes'."
+      },
+      {
+        "id": "l037-e3",
+        "kind": "correct",
+        "prompt": "If it were up to me, I go with option two.",
+        "answer": "If it were up to me, I'd go with option two.",
+        "accept": ["If it were up to me, I would go with option two."],
+        "explanation": "The second conditional needs 'would' / 'd in the result clause."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: giving options and recommendations", "query": "business english presenting options and making recommendations" },
+      { "type": "youglish", "label": "Hear it: it comes down to", "phrase": "it comes down to" },
+      { "type": "youglish", "label": "Hear it: the upside is", "phrase": "the upside is" }
+    ],
+    "homework": "In your next client message or call that involves a choice, use the full structure: 'There are two ways we could go', one upside and downside each, 'My recommendation would be', and 'It really comes down to'."
+  },
+  {
+    "id": "lesson-038",
+    "number": 38,
+    "week": 8,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Comparison vocabulary: superior to, on a par with, outperform",
+    "objective": "By the end of this lesson you can compare products, vendors and options with precise comparison words and their correct prepositions.",
+    "why": "C1 and C2 speakers compare with more than 'better than'. Words like 'superior to', 'on a par with' and 'outperform' make proposals and IELTS essays sound precise, but only if the preposition is right.",
+    "warmup": "Think of your company and its main competitor. In what ways are you better, and in what ways are you about the same?",
+    "teach": [
+      {
+        "heading": "Adjectives that take 'to', never 'than'",
+        "body": "Some comparison adjectives come from Latin and use 'to', not 'than'.\n\n- superior to: better than. Their software is superior to ours on large files.\n- inferior to: worse than.\n- preferable to: better as a choice. A phone call is often preferable to a long email thread.\n\nThese three are already comparative, so never add 'more' and never use 'than'. Wrong: 'more superior than'. Right: 'superior to'. Make this one automatic.\n\nA few more adjectives also take 'to', but they are not comparatives:\n- comparable to: similar in size, quality or price. Their pricing is comparable to ours.\n- similar to, equivalent to: almost the same as / the same value as."
+      },
+      {
+        "heading": "Equal and very unequal",
+        "body": "- on a par with: of the same level or quality. Their service is on a par with the best in the industry. (You will also hear 'on par with' without 'a'; both are used in American English.)\n- in line with: matching an expected level. Costs are in line with last year.\n- in a different league from: much better, in a different class. Their product is in a different league from anything else on the market.\n- a cut above: clearly better, one level higher (informal and positive). Their support is a cut above the rest."
+      },
+      {
+        "heading": "Verbs of comparison",
+        "body": "These verbs already contain the comparison, so they take a direct object with no 'than'.\n\n- outperform: do better than. The new engine outperforms the old one in every test.\n- outweigh: be more important than. The benefits outweigh the costs.\n- outlast: last longer than.\n- differ from: be different from. Our approach differs from theirs in two ways.\n\nWrong: 'outperforms than ours'. Right: 'outperforms ours'.\n\n'The benefits outweigh the costs' is a very useful IELTS essay sentence for advantages and disadvantages questions."
+      },
+      {
+        "heading": "Talking about alternatives",
+        "body": "- an alternative to: another option instead of. Open-source tools are a cheaper alternative to paid software.\n- a cheaper / faster / safer alternative\n- a viable alternative: a realistic option that would actually work\n- an equivalent: something with the same function or value. Is there a local equivalent?\n\nWith clients: 'If the budget is tight, there's a cheaper alternative that is comparable to the premium model in most ways.' This one sentence shows you know the market and respect their budget."
+      }
+    ],
+    "examples": [
+      { "text": "In our tests, the new model was clearly superior to the old one." },
+      { "text": "Their customer service is on a par with what the big national companies offer." },
+      { "text": "For most small offices, the cloud version is preferable to an on-site server." },
+      { "text": "The new engine outperforms the old one on fuel efficiency.", "note": "No 'than' after outperform." },
+      { "text": "In my view, the benefits of remote work clearly outweigh the drawbacks.", "note": "Useful IELTS essay sentence." },
+      { "text": "If you want to save money, there's a cheaper alternative with similar features." }
+    ],
+    "language": [
+      { "phrase": "superior to", "meaning": "better than", "example": "This material is superior to plastic in hot climates." },
+      { "phrase": "preferable to", "meaning": "a better choice than", "example": "A short delay is preferable to a rushed job." },
+      { "phrase": "on a par with", "meaning": "at the same level as", "example": "Their prices are on a par with ours, so service will decide it." },
+      { "phrase": "comparable to", "meaning": "similar in level, size or price to", "example": "The quality is comparable to that of the premium brands." },
+      { "phrase": "outperform", "meaning": "do better than", "example": "Our new process outperforms the old one by a wide margin." },
+      { "phrase": "a cheaper alternative", "meaning": "another option that costs less", "example": "Is there a cheaper alternative that still meets the code?" },
+      { "phrase": "outweigh", "meaning": "be greater or more important than", "example": "The long-term savings outweigh the setup cost." }
+    ],
+    "mistakes": [
+      { "wrong": "This model is superior than the previous one.", "right": "This model is superior to the previous one.", "why": "'superior' takes 'to', never 'than'." },
+      { "wrong": "Our app outperforms than theirs.", "right": "Our app outperforms theirs.", "why": "'outperform' takes a direct object, with no 'than'." },
+      { "wrong": "This option is more preferable.", "right": "This option is preferable.", "why": "'preferable' is already comparative; do not add 'more'." }
+    ],
+    "practice": [
+      {
+        "id": "l038-p1",
+        "kind": "mc",
+        "prompt": "In our tests, the new model was clearly superior ____ the old one.",
+        "options": ["to", "than", "from", "with"],
+        "answer": "to",
+        "explanation": "'superior to', never 'superior than'."
+      },
+      {
+        "id": "l038-p2",
+        "kind": "mc",
+        "prompt": "Their customer service is ____ with the best in the industry.",
+        "options": ["on a par", "on par to", "in a par", "at a par"],
+        "answer": "on a par",
+        "explanation": "The fixed phrase is 'on a par with'."
+      },
+      {
+        "id": "l038-p3",
+        "kind": "mc",
+        "prompt": "The benefits of the new system far ____ the costs.",
+        "options": ["outweigh", "overweigh", "outweight", "weigh out"],
+        "answer": "outweigh",
+        "explanation": "'outweigh' means to be more important than."
+      },
+      {
+        "id": "l038-p4",
+        "kind": "mc",
+        "prompt": "Their pricing is ____ to ours, so the decision will come down to support.",
+        "options": ["comparable", "comparison", "comparative", "comparing"],
+        "answer": "comparable",
+        "explanation": "'comparable to' means similar in level or price."
+      },
+      {
+        "id": "l038-p5",
+        "kind": "gap",
+        "prompt": "A phone call is often preferable ____ a long email thread.",
+        "answer": "to",
+        "accept": [],
+        "explanation": "'preferable to', not 'preferable than'."
+      },
+      {
+        "id": "l038-p6",
+        "kind": "gap",
+        "prompt": "Our new platform ____ the competition on speed and reliability. (outperform, present)",
+        "answer": "outperforms",
+        "accept": [],
+        "explanation": "'outperform' takes a direct object; third person singular adds -s."
+      },
+      {
+        "id": "l038-p7",
+        "kind": "correct",
+        "prompt": "This model is superior than the previous one.",
+        "answer": "This model is superior to the previous one.",
+        "accept": [],
+        "explanation": "'superior' is followed by 'to'."
+      },
+      {
+        "id": "l038-p8",
+        "kind": "correct",
+        "prompt": "Their software outperforms than ours on large files.",
+        "answer": "Their software outperforms ours on large files.",
+        "accept": [],
+        "explanation": "'outperform' already means 'do better than', so remove 'than'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to compare two vendors, tools or products you know from work. Use at least five of: superior to, preferable to, on a par with, comparable to, outperform, outweigh, a cheaper alternative.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l038-e1",
+        "kind": "mc",
+        "prompt": "The quality of the two vendors is roughly ____ a par.",
+        "options": ["on", "at", "in", "by"],
+        "answer": "on",
+        "explanation": "The fixed phrase is 'on a par (with)'."
+      },
+      {
+        "id": "l038-e2",
+        "kind": "gap",
+        "prompt": "Open-source tools can be a cheaper ____ to paid software.",
+        "answer": "alternative",
+        "accept": [],
+        "explanation": "'an alternative to' means another option instead of something."
+      },
+      {
+        "id": "l038-e3",
+        "kind": "correct",
+        "prompt": "Their latest phone is superior than anything else on the market.",
+        "answer": "Their latest phone is superior to anything else on the market.",
+        "accept": [],
+        "explanation": "'superior' takes 'to', never 'than'."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: superior", "word": "superior" },
+      { "type": "youglish", "label": "Hear it: on a par with", "phrase": "on a par with" },
+      { "type": "youtube", "label": "Watch: superior to, inferior to and other comparisons", "query": "superior to inferior to preferable to english comparison vocabulary" }
+    ],
+    "homework": "Write one sentence for a real proposal or client message today using 'comparable to' or 'a cheaper alternative', and one sentence using 'the benefits outweigh'."
+  },
+  {
+    "id": "lesson-039",
+    "number": 39,
+    "week": 8,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Task 1: comparing data in bar charts and tables",
+    "objective": "By the end of this lesson you can select and compare the key figures in a bar chart or table.",
+    "why": "For bar charts and tables, the IELTS examiner wants comparisons, not a list of numbers. Choosing and comparing the key figures is what moves Task Achievement from Band 6 to Band 7 and above.",
+    "warmup": "Imagine a table showing how much five countries spend on education. If you could mention only three numbers, which would you choose and why?",
+    "teach": [
+      {
+        "heading": "Group, don't list",
+        "body": "Bar charts and tables have no time trend to follow, so many candidates just list every number. That keeps you at Band 5 or 6.\n\nInstead:\n- Find the biggest and smallest figures.\n- Find groups: which categories are similar? Which stand out?\n- Find big gaps: where is one figure double or half another?\n\nThen plan:\n- Overview: one or two sentences on the main pattern, starting 'Overall,', with no numbers.\n- Body 1: one group with figures and comparisons.\n- Body 2: the other group.\n\nFor a table with 20 numbers, you might use 8 to 10 of them."
+      },
+      {
+        "heading": "Comparison language for figures",
+        "body": "- compared with: Rent took 40% of spending, compared with 10% for entertainment.\n- in contrast: starts a new sentence. In contrast, women spent only 4 hours.\n- while / whereas: joins two clauses. Men spent 10 hours, while women spent 4.\n- the figure for: avoids repeating the noun. The figure for Canada was 12 million, while the figure for Mexico was 9 million.\n- twice as many as / three times as much as / half as many as\n- almost double / more than triple\n- a similar pattern: the same shape in another group\n\nUse 'the number of' for countable things (students, cars) and 'the amount of' for uncountable things (money, energy). 'The number of' takes a singular verb: 'The number of cars was higher.'"
+      },
+      {
+        "heading": "Highest and lowest",
+        "body": "Every bar chart answer should mention the top and bottom.\n\n- The highest figure was for Germany, at 62%.\n- Japan had the lowest figure (3%).\n- Fishing was the least popular category.\n- Spain ranked second, with 48%.\n\nNote the prepositions: the figure 'for' a category, a percentage after 'at' or in parentheses. 'The figure of men' is wrong; it is 'the figure for men'.\n\nUse the past tense if the data is from the past, and the present if there is no date."
+      }
+    ],
+    "examples": [
+      { "text": "Overall, spending on housing was far higher than on any other category, while leisure accounted for the smallest share.", "note": "Overview with no numbers." },
+      { "text": "In 2020, Canada received 12 million visitors, while the figure for Mexico was 9 million." },
+      { "text": "Spending on food was almost double that on transport, at $390 compared with $200." },
+      { "text": "Men spent around 10 hours a week on sports. In contrast, women spent only 4." },
+      { "text": "The highest figure was for Germany, at 62%, and the lowest was for Italy, at 18%." },
+      { "text": "A similar pattern can be seen in the figures for 2010." }
+    ],
+    "language": [
+      { "phrase": "compared with", "meaning": "used to set one figure next to another", "example": "Sales reached 300 units in May, compared with 180 in April." },
+      { "phrase": "in contrast", "meaning": "showing a strong difference (starts a sentence)", "example": "Large firms grew. In contrast, small firms shrank." },
+      { "phrase": "the highest figure was", "meaning": "the top number in the data was", "example": "The highest figure was for Brazil, at 45%." },
+      { "phrase": "almost double", "meaning": "nearly two times as much", "example": "Our costs in Q4 were almost double those in Q1." },
+      { "phrase": "while the figure for", "meaning": "and in comparison, the number for", "example": "Women made up 60% of students, while the figure for men was 40%." },
+      { "phrase": "a similar pattern", "meaning": "the same general shape or trend", "example": "A similar pattern appears in the data for older workers." },
+      { "phrase": "twice as many", "meaning": "two times the number", "example": "We had twice as many orders as last year." }
+    ],
+    "mistakes": [
+      { "wrong": "The number of electric cars were much higher.", "right": "The number of electric cars was much higher.", "why": "'The number of' is singular, so it takes 'was'." },
+      { "wrong": "The amount of students doubled.", "right": "The number of students doubled.", "why": "'Students' are countable, so use 'the number of'." },
+      { "wrong": "The figure of men was 4 hours.", "right": "The figure for men was 4 hours.", "why": "We say 'the figure for' a group." }
+    ],
+    "practice": [
+      {
+        "id": "l039-p1",
+        "kind": "mc",
+        "prompt": "In 2020, Canada had 12 million visitors, ____ the figure for Mexico was 9 million.",
+        "options": ["while", "despite", "because", "in contrast"],
+        "answer": "while",
+        "explanation": "'while' joins two contrasting clauses in one sentence; 'in contrast' starts a new sentence."
+      },
+      {
+        "id": "l039-p2",
+        "kind": "mc",
+        "prompt": "Spending on food was ____ double that on transport, at $390 compared with $200.",
+        "options": ["almost", "most", "mostly", "almostly"],
+        "answer": "almost",
+        "explanation": "'almost double' means nearly two times as much."
+      },
+      {
+        "id": "l039-p3",
+        "kind": "mc",
+        "prompt": "Men spent 10 hours a week on sports. ____, women spent only 4.",
+        "options": ["In contrast", "In contrast to", "Contrast", "On contrast"],
+        "answer": "In contrast",
+        "explanation": "'In contrast,' starts a new sentence; 'in contrast to' needs a noun after it."
+      },
+      {
+        "id": "l039-p4",
+        "kind": "mc",
+        "prompt": "The ____ figure was for Germany, at 62%.",
+        "options": ["highest", "most high", "higher", "highly"],
+        "answer": "highest",
+        "explanation": "Use the superlative 'highest' for the top figure."
+      },
+      {
+        "id": "l039-p5",
+        "kind": "gap",
+        "prompt": "Japan produced ____ as many cars as Korea: 8 million versus 4 million. (2x)",
+        "answer": "twice",
+        "accept": ["two times"],
+        "explanation": "'twice as many as' means two times the number."
+      },
+      {
+        "id": "l039-p6",
+        "kind": "gap",
+        "prompt": "Sales in Asia rose sharply, and Europe showed a ____ pattern, though the increase was smaller.",
+        "answer": "similar",
+        "accept": ["comparable"],
+        "explanation": "'a similar pattern' links two groups with the same shape."
+      },
+      {
+        "id": "l039-p7",
+        "kind": "correct",
+        "prompt": "Compared with 2010, the number of electric cars were much higher in 2020.",
+        "answer": "Compared with 2010, the number of electric cars was much higher in 2020.",
+        "accept": [],
+        "explanation": "'The number of' takes a singular verb: 'was'."
+      },
+      {
+        "id": "l039-p8",
+        "kind": "correct",
+        "prompt": "The amount of students who chose engineering doubled.",
+        "answer": "The number of students who chose engineering doubled.",
+        "accept": [],
+        "explanation": "Use 'the number of' with countable nouns like 'students'."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to compare figures from your own work, such as revenue from your top four clients or hours spent on different tasks last month. Write an overview, then name the highest and lowest figures and make at least two direct comparisons.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l039-e1",
+        "kind": "mc",
+        "prompt": "Rent accounted for 40% of spending, ____ with just 10% for entertainment.",
+        "options": ["compared", "comparing", "comparison", "compare"],
+        "answer": "compared",
+        "explanation": "The fixed phrase is 'compared with'."
+      },
+      {
+        "id": "l039-e2",
+        "kind": "gap",
+        "prompt": "The ____ figure was for Brazil, at only 3%. (low)",
+        "answer": "lowest",
+        "accept": [],
+        "explanation": "Use the superlative 'lowest' for the bottom figure."
+      },
+      {
+        "id": "l039-e3",
+        "kind": "correct",
+        "prompt": "Women spent 6 hours online per day, while the figure of men was 4 hours.",
+        "answer": "Women spent 6 hours online per day, while the figure for men was 4 hours.",
+        "accept": [],
+        "explanation": "We say 'the figure for' a group."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: comparing data in bar charts", "query": "ielts writing task 1 bar chart comparison language band 8" },
+      { "type": "source", "label": "Practice: free IELTS Task 1 tests", "id": "src-29" },
+      { "type": "youglish", "label": "Hear it: compared with", "phrase": "compared with" }
+    ],
+    "homework": "Look at any table of numbers today (a bill, a sales report, sports results). Say three sentences out loud: the highest figure, the lowest figure, and one comparison with 'while the figure for'."
+  },
+  {
+    "id": "lesson-040",
+    "number": 40,
+    "week": 8,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Intonation in lists and choices",
+    "objective": "By the end of this lesson you can use rising and falling intonation correctly when you list items or offer choices.",
+    "why": "Intonation tells your listener whether you have finished a list and whether a choice is open or closed. Getting it wrong on a call can confuse a client, and natural intonation is part of the IELTS Pronunciation score.",
+    "warmup": "Say 'Would you like tea or coffee?' twice: once to someone who must choose one, and once to someone who might want nothing at all. Does your voice change?",
+    "teach": [
+      {
+        "heading": "Lists: up, up, and down",
+        "body": "When you list things, your voice goes up a little on each item before the last one. This tells the listener 'there's more coming'. On the last item, your voice falls. This says 'that's the end of the list'.\n\n- We'll design (up), build (up), and test (down).\n- You can reach us by email (up), phone (up), or chat (down).\n- First (up), second (up), and finally (down) ...\n\nIf your voice rises on the last item too, it sounds like the list is not finished, as if you mean 'and so on'. Sometimes that is what you want: 'We have meetings, reports, calls (up) ...' tells the listener there is more."
+      },
+      {
+        "heading": "Closed choices: rise, then fall",
+        "body": "A closed choice means the listener must pick one of the options you give. Your voice rises on the first option and falls on the last.\n\n- Does Tuesday (up) or Wednesday (down) work better?\n- Is that a yes (up) or a no (down)?\n- Would you prefer the standard (up) or the premium package (down)?\n\nThe fall at the end closes the door: these are the only options. This is useful with clients when you want a clear decision.\n\nA natural reply: 'Either works for me.' or 'Wednesday's better.'"
+      },
+      {
+        "heading": "Open choices: rise at the end",
+        "body": "If your voice rises on the last option too, the question becomes a yes/no question. You are offering these things as examples, and the listener may want something else or nothing.\n\n- Would you like tea or coffee (up)? Meaning: would you like a drink? Answer: 'Sure, thanks.' or 'I'm fine, thanks.'\n- Would you like tea (up) or coffee (down)? Meaning: which one? Answer: 'Coffee, please.'\n\nSame words, different question. On a call, if you want the client to pick from a fixed set, make sure your voice falls at the end."
+      },
+      {
+        "heading": "How to practice",
+        "body": "- Say three lists from your own work out loud, exaggerating the rises and the final fall. Then say them again more naturally.\n- Record one closed choice and one open choice with the same words. Listen back: can you hear the difference?\n- On YouGlish, listen to 'either works for me' and notice how the voice falls at the end of the statement.\n\nTip: a fall also sounds confident. Many learners end everything with a rise, which can sound unsure. At the end of a statement or a closed list, let your voice drop."
+      }
+    ],
+    "examples": [
+      { "text": "We'll design, build, and test the new page by Friday.", "note": "Up on design and build, down on test." },
+      { "text": "You can reach me by email, phone, or chat.", "note": "Falling on 'chat' ends the list." },
+      { "text": "Does Tuesday or Wednesday work better for you?", "note": "Closed choice: fall on 'Wednesday'." },
+      { "text": "So, is that a yes or a no?", "note": "Closed choice: fall on 'no'." },
+      { "text": "Either works for me, so let's go with whichever is easier for you.", "note": "Falling tone sounds relaxed and clear." }
+    ],
+    "language": [
+      { "phrase": "does Tuesday or Wednesday work better", "meaning": "a closed choice between two days", "example": "For the site visit, does Tuesday or Wednesday work better?" },
+      { "phrase": "email, phone, or chat", "meaning": "a list of three contact methods", "example": "Our support team is available by email, phone, or chat." },
+      { "phrase": "is that a yes or a no", "meaning": "asking for a clear decision", "example": "I just need to update the schedule. Is that a yes or a no?" },
+      { "phrase": "either works for me", "meaning": "both options are fine for me", "example": "Ten or eleven? Either works for me." },
+      { "phrase": "design, build, and test", "meaning": "a three-step process listed in order", "example": "Over the next month, we'll design, build, and test the new system." },
+      { "phrase": "whichever works best for you", "meaning": "you choose the option that suits you", "example": "We can meet in person or online, whichever works best for you." }
+    ],
+    "mistakes": [
+      { "wrong": "Tuesday (up) or Wednesday (up)? when you need the client to choose one", "right": "Tuesday (up) or Wednesday (down)?", "why": "A final rise makes it a yes/no question; a final fall makes it a closed choice." },
+      { "wrong": "Either work for me.", "right": "Either works for me.", "why": "'Either' is singular, so the verb takes -s." },
+      { "wrong": "Whichever works best to you.", "right": "Whichever works best for you.", "why": "Something works 'for' a person." }
+    ],
+    "practice": [
+      {
+        "id": "l040-p1",
+        "kind": "mc",
+        "prompt": "In the list 'design, build, and test', your voice ____ on 'test'.",
+        "options": ["falls", "rises", "stays high"],
+        "answer": "falls",
+        "explanation": "The last item in a finished list has a falling tone."
+      },
+      {
+        "id": "l040-p2",
+        "kind": "mc",
+        "prompt": "In the list 'design, build, and test', your voice ____ on 'design' and 'build'.",
+        "options": ["rises", "falls to the bottom", "stops completely"],
+        "answer": "rises",
+        "explanation": "Items before the last one rise to show that more is coming."
+      },
+      {
+        "id": "l040-p3",
+        "kind": "mc",
+        "prompt": "'Would you prefer Tuesday or Wednesday?' with a fall on 'Wednesday' means ____.",
+        "options": ["you should choose one of these two days", "you can suggest any other day", "I am asking if you want to meet at all"],
+        "answer": "you should choose one of these two days",
+        "explanation": "A rise then a fall makes a closed choice."
+      },
+      {
+        "id": "l040-p4",
+        "kind": "mc",
+        "prompt": "'Would you like tea or coffee?' with a rise on 'coffee' is really asking ____.",
+        "options": ["whether you want a drink at all", "which of the two you prefer", "you to list everything you drink"],
+        "answer": "whether you want a drink at all",
+        "explanation": "A rise at the end turns the choice into a yes/no question."
+      },
+      {
+        "id": "l040-p5",
+        "kind": "gap",
+        "prompt": "In a closed choice, the voice rises on the first option and ____ on the last. (rises or falls?)",
+        "answer": "falls",
+        "accept": [],
+        "explanation": "A closed choice goes up, then down."
+      },
+      {
+        "id": "l040-p6",
+        "kind": "gap",
+        "prompt": "A rise on the last item of a list tells the listener that the list is not ____.",
+        "answer": "finished",
+        "accept": ["complete", "over", "done"],
+        "explanation": "A final rise suggests 'and so on'; a final fall ends the list."
+      },
+      {
+        "id": "l040-p7",
+        "kind": "correct",
+        "prompt": "Either work for me, so pick whatever is easier for you.",
+        "answer": "Either works for me, so pick whatever is easier for you.",
+        "accept": [],
+        "explanation": "'Either' is singular: 'either works'."
+      },
+      {
+        "id": "l040-p8",
+        "kind": "correct",
+        "prompt": "We can meet online or in person, whichever works best to you.",
+        "answer": "We can meet online or in person, whichever works best for you.",
+        "accept": [],
+        "explanation": "Something works 'for' a person."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record yourself on a pretend client call: give two lists from your real work (steps in a process, ways to contact you) and offer two closed choices (days, options). Exaggerate the rises and the final falls, then say it again naturally.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l040-e1",
+        "kind": "mc",
+        "prompt": "In 'Is that a yes or a no?', the voice ____ on 'no', because the choice is closed.",
+        "options": ["falls", "rises", "stays high"],
+        "answer": "falls",
+        "explanation": "A closed choice ends with a fall."
+      },
+      {
+        "id": "l040-e2",
+        "kind": "gap",
+        "prompt": "In a finished list of three items, the voice ____ on the final item. (rises or falls?)",
+        "answer": "falls",
+        "accept": [],
+        "explanation": "The fall on the last item shows the list is complete."
+      },
+      {
+        "id": "l040-e3",
+        "kind": "mc",
+        "prompt": "You ask a client 'Email or phone?' and want them to pick one of the two. Your voice should ____ on 'phone'.",
+        "options": ["fall", "rise", "stop"],
+        "answer": "fall",
+        "explanation": "To make a closed choice, rise on the first option and fall on the last."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: intonation in lists and choice questions", "query": "intonation in lists and choice questions english pronunciation" },
+      { "type": "youglish", "label": "Hear it: either works for me", "phrase": "either works for me" },
+      { "type": "dictionary", "label": "Look up: intonation", "word": "intonation" }
+    ],
+    "homework": "In one call or meeting today, offer a closed choice ('Does Tuesday or Wednesday work better?') and give one list of three, and pay attention to letting your voice fall at the end."
+  }
+]

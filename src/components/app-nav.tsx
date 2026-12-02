@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, useReducedMotion } from "motion/react";
 import {
+  Award,
   BookMarked,
   BookOpen,
   BookOpenText,
@@ -38,6 +39,7 @@ const GROUPS: Array<{ title: string; items: Item[] }> = [
     title: "Study",
     items: [
       { href: "/today", label: "Today", icon: Sun },
+      { href: "/course", label: "Course", icon: GraduationCap },
       { href: "/progress", label: "Progress", icon: LineChart },
       { href: "/deck", label: "Deck", icon: BookMarked },
     ],
@@ -58,14 +60,14 @@ const GROUPS: Array<{ title: string; items: Item[] }> = [
       { href: "/journal", label: "Journal", icon: NotebookText },
       { href: "/mistakes", label: "Mistake Bank", icon: Repeat2 },
       { href: "/weekly", label: "Weekly review", icon: CalendarDays },
-      { href: "/ielts", label: "IELTS mock log", icon: GraduationCap },
+      { href: "/ielts", label: "IELTS mock log", icon: Award },
     ],
   },
 ];
 
 /** Which bottom tab owns a path (library screens live under Library, records under Me). */
 const TAB_OWNER: Array<[RegExp, string]> = [
-  [/^\/(today|task)(\/|$)/, "/today"],
+  [/^\/(today|task|course)(\/|$)/, "/today"],
   [/^\/progress(\/|$)/, "/progress"],
   [/^\/deck(\/|$)/, "/deck"],
   [/^\/(library|words|read|listen|sentences)(\/|$)/, "/library"],

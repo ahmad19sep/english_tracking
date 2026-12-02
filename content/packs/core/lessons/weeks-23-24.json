@@ -1,0 +1,1556 @@
+[
+  {
+    "id": "lesson-111",
+    "number": 111,
+    "week": 23,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Inversion after negative adverbials",
+    "objective": "By the end of this lesson you can use inversion after never, rarely, not only and similar words for formal emphasis.",
+    "why": "Inversion is one of the clearest signs of C1-C2 grammatical range. Used once or twice, it gives an IELTS essay or a formal client letter real emphasis; used wrongly, it is a very visible error.",
+    "warmup": "Which sounds stronger to you: 'We have never seen results like this' or 'Never have we seen results like this'? Where would you use the second one?",
+    "teach": [
+      {
+        "heading": "The pattern: negative word + auxiliary + subject",
+        "body": "When a negative or limiting word moves to the start of a sentence, the word order flips, just like in a question. The auxiliary comes before the subject.\n\n- We have never seen this. becomes Never have we seen this.\n- We rarely lose a client. becomes Rarely do we lose a client.\n- You should not, under any circumstances, share this. becomes Under no circumstances should you share this.\n\nIf the normal sentence has no auxiliary (present or past simple), add do, does or did, exactly as in a question: Seldom does she complain. Rarely did we meet in person. With be, just move be: Never was the team so busy.\n\nWords that trigger this: never, rarely, seldom, at no time, under no circumstances, on no account, little (Little did we know...)."
+      },
+      {
+        "heading": "Not only ... but also",
+        "body": "Not only at the start of a sentence also triggers inversion, but only in the first half. The second half keeps normal order.\n\n- They missed the deadline, and they also went over budget.\n- Not only did they miss the deadline, but they also went over budget.\n\nNotice: did they miss (inverted), but they also went (normal). A common B2 error is to forget the inversion: Not only they missed... is wrong.\n\nIn the middle of a sentence, no inversion is needed: They not only missed the deadline but also went over budget."
+      },
+      {
+        "heading": "No sooner ... than, hardly ... when",
+        "body": "These two describe one event happening immediately after another. They almost always use the past perfect in the first part and the past simple in the second.\n\n- No sooner had we signed the contract than the client asked for changes.\n- Hardly had I sat down when the phone rang.\n\nThe pairs are fixed: no sooner goes with than, hardly (and scarcely) go with when. No sooner ... when is a classic mistake.\n\nThe everyday, non-inverted version is: As soon as we signed the contract, the client asked for changes."
+      },
+      {
+        "heading": "Only then, only after, only when",
+        "body": "With only + a time expression, the inversion happens in the main clause, not in the time clause.\n\n- Only then did we understand the problem.\n- Only after the audit did we realize how much we had lost.\n- Only when the invoice arrived did they check the figures.\n\nIn the last example, the invoice arrived keeps normal order; did they check is inverted.\n\nRegister: inversion is formal and emphatic. Use it in essays, reports, speeches and serious letters, one or two times per text. In everyday conversation, Americans say We've never seen anything like it, not Never have we seen..., unless they are being dramatic or joking."
+      }
+    ],
+    "examples": [
+      { "text": "Never have we seen such strong demand for a new product.", "note": "present perfect: have moves before we" },
+      { "text": "Rarely do our clients ask for a full refund.", "note": "present simple: add do" },
+      { "text": "Not only did the supplier deliver late, but they also sent the wrong parts.", "note": "inversion only in the first half" },
+      { "text": "No sooner had the meeting started than the projector stopped working." },
+      { "text": "Only after we compared three quotes did we choose a vendor.", "note": "inversion in the main clause" },
+      { "text": "Under no circumstances should this file be shared outside the company.", "note": "formal warning" }
+    ],
+    "language": [
+      { "phrase": "never have we seen", "meaning": "formal, emphatic way to say we have never seen", "example": "Never have we seen such a positive response to a campaign." },
+      { "phrase": "not only did they", "meaning": "introduces the first of two surprising facts; the second follows with but also", "example": "Not only did they approve the budget, but they also extended the deadline." },
+      { "phrase": "under no circumstances", "meaning": "never, in any situation; a strong formal rule", "example": "Under no circumstances should passwords be sent by email." },
+      { "phrase": "rarely do we", "meaning": "formal way to say we almost never do something", "example": "Rarely do we get a brief this clear from a new client." },
+      { "phrase": "no sooner had", "meaning": "one thing happened immediately after another; used with than", "example": "No sooner had I sent the quote than the client called to accept it." },
+      { "phrase": "only then did we", "meaning": "at that moment and not before, we did something", "example": "We ran the numbers again, and only then did we see the mistake." }
+    ],
+    "mistakes": [
+      { "wrong": "Never I have seen such a messy report.", "right": "Never have I seen such a messy report.", "why": "After a negative adverb at the start, the auxiliary comes before the subject." },
+      { "wrong": "Not only they missed the deadline, but they also went over budget.", "right": "Not only did they miss the deadline, but they also went over budget.", "why": "Past simple has no auxiliary, so add did and use the base verb." },
+      { "wrong": "No sooner had we arrived when the meeting started.", "right": "No sooner had we arrived than the meeting started.", "why": "No sooner always pairs with than. Hardly and scarcely pair with when." }
+    ],
+    "practice": [
+      {
+        "id": "l111-p1",
+        "kind": "mc",
+        "prompt": "Never ____ such a strong response to a product launch.",
+        "options": ["we have seen", "have we seen", "we saw", "did we seen"],
+        "answer": "have we seen",
+        "accept": [],
+        "explanation": "Never at the start needs inversion: auxiliary (have) + subject (we) + past participle."
+      },
+      {
+        "id": "l111-p2",
+        "kind": "mc",
+        "prompt": "Rarely ____ a client cancel this late in a project.",
+        "options": ["we see", "do we see", "we do see", "see we"],
+        "answer": "do we see",
+        "accept": [],
+        "explanation": "Present simple has no auxiliary, so add do before the subject: do we see."
+      },
+      {
+        "id": "l111-p3",
+        "kind": "mc",
+        "prompt": "No sooner had we signed the contract ____ the client asked for changes.",
+        "options": ["when", "than", "then", "that"],
+        "answer": "than",
+        "accept": [],
+        "explanation": "No sooner is always followed by than."
+      },
+      {
+        "id": "l111-p4",
+        "kind": "gap",
+        "prompt": "Not only ____ the deadline, but they also went over budget. (they / miss)",
+        "answer": "did they miss",
+        "accept": [],
+        "explanation": "Not only at the start: did + subject + base verb in the first half."
+      },
+      {
+        "id": "l111-p5",
+        "kind": "gap",
+        "prompt": "Under no circumstances ____ share your password with anyone. (should / you)",
+        "answer": "should you",
+        "accept": [],
+        "explanation": "Under no circumstances triggers inversion: should comes before you."
+      },
+      {
+        "id": "l111-p6",
+        "kind": "gap",
+        "prompt": "Hardly ____ the office when the client called. (I / leave)",
+        "answer": "had I left",
+        "accept": [],
+        "explanation": "Hardly ... when uses the past perfect with inversion: had I left."
+      },
+      {
+        "id": "l111-p7",
+        "kind": "correct",
+        "prompt": "Only after the audit we realized how much money we had lost.",
+        "answer": "Only after the audit did we realize how much money we had lost.",
+        "accept": [],
+        "explanation": "Only after + time expression triggers inversion in the main clause: did we realize."
+      },
+      {
+        "id": "l111-p8",
+        "kind": "correct",
+        "prompt": "Not only she manages the team, but she also handles the budget.",
+        "answer": "Not only does she manage the team, but she also handles the budget.",
+        "accept": ["Not only does she manage the team but she also handles the budget."],
+        "explanation": "Add does before the subject and use the base verb: does she manage."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short, formal paragraph for a company newsletter or client report about a recent success or problem at your work. Use at least three different inverted structures, for example never have we, not only did, no sooner had and only then did.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l111-e1",
+        "kind": "mc",
+        "prompt": "Seldom ____ a proposal as clear as this one.",
+        "options": ["we receive", "do we receive", "we do receive", "receive we"],
+        "answer": "do we receive",
+        "accept": [],
+        "explanation": "Seldom at the start needs inversion; in the present simple, add do: do we receive."
+      },
+      {
+        "id": "l111-e2",
+        "kind": "gap",
+        "prompt": "No sooner ____ the meeting than the power went out. (we / start)",
+        "answer": "had we started",
+        "accept": [],
+        "explanation": "No sooner ... than uses the past perfect with inversion: had we started."
+      },
+      {
+        "id": "l111-e3",
+        "kind": "correct",
+        "prompt": "Never I have worked with such a professional team.",
+        "answer": "Never have I worked with such a professional team.",
+        "accept": ["I have never worked with such a professional team."],
+        "explanation": "After never at the start, the auxiliary comes before the subject: have I worked."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: inversion after negative adverbials", "query": "inversion after negative adverbials advanced english grammar lesson" },
+      { "type": "youglish", "label": "Hear it: under no circumstances", "phrase": "under no circumstances" },
+      { "type": "dictionary", "label": "Look up: seldom", "word": "seldom" }
+    ],
+    "homework": "Find one sentence in a report or email you wrote this month and rewrite it with inversion (never, rarely, not only or only then). Then decide honestly: is the inverted version better for that reader, or too formal?"
+  },
+  {
+    "id": "lesson-112",
+    "number": 112,
+    "week": 23,
+    "stage": 3,
+    "focus": "function",
+    "title": "Delivering bad news to a client",
+    "objective": "By the end of this lesson you can deliver bad news directly and kindly, then move to what happens next.",
+    "why": "Clients forgive delays and mistakes far more easily than they forgive surprises or vague answers. Delivering bad news clearly, then moving to a plan, is what makes a professional sound senior and trustworthy.",
+    "warmup": "Think of the last time you had to tell a client something they didn't want to hear. What did you say first? Did you get to the point quickly?",
+    "teach": [
+      {
+        "heading": "The four-step shape: warn, state, pause, plan",
+        "body": "Good bad-news conversations follow the same simple shape.\n\n- Warn: one short phrase that prepares the client. I'm afraid I have some bad news.\n- State: say the news in one or two plain sentences, with facts and numbers.\n- Pause: let the client react. Don't fill the silence.\n- Plan: move to what you are going to do about it.\n\nB2 speakers often do this in the wrong order: they explain the reasons for two minutes and only then give the news. The client spends those two minutes worrying. Give the news first, then the short reason, then the plan."
+      },
+      {
+        "heading": "Warning and stating the news",
+        "body": "The warning phrase should be short. Choose one:\n\n- I'm afraid I have some bad news.\n- There's no easy way to say this, so I'll be direct.\n- I wanted you to hear it from me. (shows you take ownership; use it when the client might hear the news from someone else)\n\nThen state the news clearly: The shipment won't arrive before the launch. The earliest date is March 3. Avoid hiding it inside soft, vague words like there might possibly be some small timing issues. Kind does not mean vague. Kind means clear, calm and respectful."
+      },
+      {
+        "heading": "Allowing a reaction",
+        "body": "After the news, show that you understand how it lands, then stop talking.\n\n- I know this isn't what you wanted to hear.\n- I understand this puts you in a difficult position.\n\nThen pause. Let the client say I can't believe this or OK, what now? If they are upset, acknowledge it again: I completely understand your frustration. Avoid three mistakes: apologizing again and again, blaming another person or team, and giving a long list of excuses. One sincere apology and one short reason are enough."
+      },
+      {
+        "heading": "Moving to the plan",
+        "body": "Now turn the conversation toward the future. Two phrases do this well:\n\n- Here's where we stand: the design is finished, the testing is two weeks behind.\n- What we're proposing is a phased launch: the main site on the 15th and the store on the 29th.\n\nEnd with a clear next step and a date: I'll send you the revised schedule by 5 p.m. today. If you can, offer a choice: We can either launch on time with fewer features or launch the full version two weeks later. Choices give the client back a feeling of control."
+      }
+    ],
+    "examples": [
+      { "text": "I'm afraid I have some bad news about the delivery date.", "note": "warning phrase" },
+      { "text": "I wanted you to hear it from me: our supplier has closed, and the parts won't arrive this month.", "note": "ownership, then the plain fact" },
+      { "text": "I know this isn't what you wanted to hear, especially with the launch so close.", "note": "acknowledge, then pause" },
+      { "text": "Here's where we stand: phase one is done, and phase two is about ten days behind." },
+      { "text": "What we're proposing is to launch the core features on time and add the rest by the 30th.", "note": "move to the plan" },
+      { "text": "There's no easy way to say this, so I'll be direct: the estimate was too low, and we need to revise it." }
+    ],
+    "language": [
+      { "phrase": "I'm afraid I have some bad news", "meaning": "a polite warning that the next sentence will be unwelcome", "example": "I'm afraid I have some bad news about the shipment from Texas." },
+      { "phrase": "I wanted you to hear it from me", "meaning": "I am telling you personally because I take responsibility", "example": "I wanted you to hear it from me before the formal email goes out." },
+      { "phrase": "there's no easy way to say this", "meaning": "the news is hard, but I will say it directly", "example": "There's no easy way to say this, but we won't make the June deadline." },
+      { "phrase": "here's where we stand", "meaning": "this is the current situation, clearly summarized", "example": "Here's where we stand: two of the three modules are tested and ready." },
+      { "phrase": "I know this isn't what you wanted to hear", "meaning": "I understand that the news disappoints you", "example": "I know this isn't what you wanted to hear, and I'm sorry." },
+      { "phrase": "what we're proposing is", "meaning": "introduces your plan or solution", "example": "What we're proposing is a second shipment by air at our cost." }
+    ],
+    "mistakes": [
+      { "wrong": "I wanted that you hear it from me.", "right": "I wanted you to hear it from me.", "why": "Want takes an object + to-infinitive, not a that-clause." },
+      { "wrong": "There's no easy way for say this.", "right": "There's no easy way to say this.", "why": "No easy way is followed by a to-infinitive." },
+      { "wrong": "I know this isn't what you wanted to hear it.", "right": "I know this isn't what you wanted to hear.", "why": "What is already the object of hear, so it is extra and wrong." }
+    ],
+    "practice": [
+      {
+        "id": "l112-p1",
+        "kind": "mc",
+        "prompt": "I wanted you to ____ it from me rather than from your team.",
+        "options": ["hear", "hearing", "to hear", "heard"],
+        "answer": "hear",
+        "accept": [],
+        "explanation": "Want + object + to + base verb: I wanted you to hear it."
+      },
+      {
+        "id": "l112-p2",
+        "kind": "mc",
+        "prompt": "After you state the bad news clearly, the best next step is to ____.",
+        "options": ["pause and let the client react", "list every reason it happened", "change the subject quickly", "apologize five more times"],
+        "answer": "pause and let the client react",
+        "accept": [],
+        "explanation": "The shape is warn, state, pause, plan. The pause lets the client absorb the news."
+      },
+      {
+        "id": "l112-p3",
+        "kind": "mc",
+        "prompt": "I know this isn't what you wanted to hear, ____ the earliest possible date is March 3.",
+        "options": ["but", "so", "because", "unless"],
+        "answer": "but",
+        "accept": [],
+        "explanation": "But contrasts your understanding of their feelings with the hard fact."
+      },
+      {
+        "id": "l112-p4",
+        "kind": "gap",
+        "prompt": "I'm ____ I have some bad news about the delivery date.",
+        "answer": "afraid",
+        "accept": [],
+        "explanation": "I'm afraid is the standard polite way to introduce unwelcome news."
+      },
+      {
+        "id": "l112-p5",
+        "kind": "gap",
+        "prompt": "There's no easy way ____ this, but we've lost our main supplier. (say)",
+        "answer": "to say",
+        "accept": [],
+        "explanation": "No easy way + to-infinitive: no easy way to say this."
+      },
+      {
+        "id": "l112-p6",
+        "kind": "gap",
+        "prompt": "What we're ____ is a phased launch, starting on the 15th. (propose)",
+        "answer": "proposing",
+        "accept": [],
+        "explanation": "What we're proposing is introduces your plan; we're + -ing form."
+      },
+      {
+        "id": "l112-p7",
+        "kind": "correct",
+        "prompt": "I wanted that you hear it from me before the announcement.",
+        "answer": "I wanted you to hear it from me before the announcement.",
+        "accept": [],
+        "explanation": "Want takes an object + to-infinitive: I wanted you to hear it."
+      },
+      {
+        "id": "l112-p8",
+        "kind": "correct",
+        "prompt": "Here's where we stand at: testing is finished, but the server isn't ready.",
+        "answer": "Here's where we stand: testing is finished, but the server isn't ready.",
+        "accept": ["Here is where we stand: testing is finished, but the server isn't ready."],
+        "explanation": "Stand needs no preposition here: here's where we stand."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to deliver a piece of bad news to a client, real or imagined, from your own work: a delay, a higher cost or a mistake. Say it out loud in the four steps: warn, state, pause, plan. End with a clear next step and a date.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l112-e1",
+        "kind": "mc",
+        "prompt": "There's no easy way ____ this, so I'll just be direct.",
+        "options": ["to say", "saying", "for saying", "say"],
+        "answer": "to say",
+        "accept": [],
+        "explanation": "No easy way is followed by a to-infinitive."
+      },
+      {
+        "id": "l112-e2",
+        "kind": "gap",
+        "prompt": "I wanted you to ____ it from me before you read the report.",
+        "answer": "hear",
+        "accept": [],
+        "explanation": "I wanted you to hear it from me shows you take ownership of the news."
+      },
+      {
+        "id": "l112-e3",
+        "kind": "correct",
+        "prompt": "I know this isn't what you wanted to hear it.",
+        "answer": "I know this isn't what you wanted to hear.",
+        "accept": ["I know this is not what you wanted to hear."],
+        "explanation": "What is already the object of hear, so remove it."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: how to deliver bad news to a client", "query": "how to deliver bad news to a client professionally" },
+      { "type": "youglish", "label": "Hear it: I'm afraid I have", "phrase": "I'm afraid I have" },
+      { "type": "source", "label": "Listen: HBR IdeaCast (search its archive for difficult conversations)", "id": "src-07" }
+    ],
+    "homework": "Think of one piece of bad news you may need to give a client or colleague this month. Write the first three sentences you would say (warn, state, acknowledge) and practice them out loud once."
+  },
+  {
+    "id": "lesson-113",
+    "number": 113,
+    "week": 23,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Euphemism and diplomatic wording",
+    "objective": "By the end of this lesson you can recognize and use euphemisms that make difficult messages more acceptable.",
+    "why": "Native speakers in business rarely say bad things directly. If you miss the real meaning behind a challenging quarter or an area for development, you misunderstand the message; if you never use this language, you can sound harsh.",
+    "warmup": "If your manager says your report is 'not quite there yet', what do they really mean? How would you say the same thing in your own language?",
+    "teach": [
+      {
+        "heading": "Why business English is full of euphemisms",
+        "body": "A euphemism is a soft word or phrase used instead of a direct, unpleasant one. In business, people use them to protect relationships, save face and keep conversations calm.\n\nThe real meaning is still there, just wrapped in softer words. Your job is to do two things: decode them when you hear them, and use them when you need to be kind without being unclear.\n\nA very common pattern is to negate a positive word: not great (bad), not ideal (bad), not quite there yet (not good enough), not the best timing (bad timing)."
+      },
+      {
+        "heading": "Job loss and cuts",
+        "body": "Words about losing a job carry strong feelings, so companies choose them carefully.\n\n- fired: removed because of poor work or behavior. Direct and negative.\n- laid off: removed because the company needs fewer people, not because of the worker.\n- let go: soft and neutral. It can mean either fired or laid off. We had to let three people go. She was let go last month.\n- downsizing: reducing the number of employees in a company.\n- restructuring: reorganizing a company, which often includes job cuts.\n\nNote the grammar: let someone go, or be let go. There is no off or of after it in this meaning."
+      },
+      {
+        "heading": "Describing poor results diplomatically",
+        "body": "- a challenging quarter: a bad three months for sales or profit.\n- less than ideal: bad, or not what we wanted. The timing is less than ideal.\n- not quite there yet: not good enough, but improving. Useful for feedback on work.\n- an area for development: a weakness. Used in performance reviews: Delegation is an area for development for you.\n\nThese phrases are not lies. Everyone understands them. They simply lower the emotional temperature, so the listener can focus on solving the problem."
+      },
+      {
+        "heading": "When euphemism becomes dishonest",
+        "body": "Euphemism is useful when the listener still understands the real message. It becomes a problem when it hides the facts or avoids responsibility.\n\n- Fine: Q3 was a challenging quarter: revenue fell 12%.\n- Not fine: Q3 presented some exciting opportunities for growth. (when revenue fell 12%)\n\nA good rule: soft words, clear facts. Pair the euphemism with a number, a date or a concrete example. And if a client asks you a direct question, give a direct answer."
+      }
+    ],
+    "examples": [
+      { "text": "After the merger, about forty people were let go.", "note": "passive: be let go" },
+      { "text": "We had a challenging quarter, with sales down 8% compared to last year.", "note": "soft words, clear facts" },
+      { "text": "The timing is less than ideal, but we can still make it work." },
+      { "text": "The draft is good, but the conclusion is not quite there yet.", "note": "kind feedback on work" },
+      { "text": "Public speaking is an area for development, so I've signed up for a course.", "note": "performance review language" },
+      { "text": "The company is downsizing, so there won't be any new hires this year." }
+    ],
+    "language": [
+      { "phrase": "let go", "meaning": "dismissed from a job; a soft way to say fired or laid off", "example": "Two people on the sales team were let go last week." },
+      { "phrase": "downsizing", "meaning": "reducing the number of people a company employs", "example": "The firm is downsizing and closing its Denver office." },
+      { "phrase": "a challenging quarter", "meaning": "a bad three-month period for results", "example": "It's been a challenging quarter, so we're reviewing our pricing." },
+      { "phrase": "less than ideal", "meaning": "bad, or not what we hoped for", "example": "A Friday afternoon launch is less than ideal." },
+      { "phrase": "not quite there yet", "meaning": "not good enough yet, but making progress", "example": "The new logo is close, but it's not quite there yet." },
+      { "phrase": "an area for development", "meaning": "a weakness that someone should work on", "example": "Your analysis is strong; presentation skills are an area for development." }
+    ],
+    "mistakes": [
+      { "wrong": "Three people from my team were let go off last week.", "right": "Three people from my team were let go last week.", "why": "In this meaning, let go has no preposition after it." },
+      { "wrong": "The results were less then ideal.", "right": "The results were less than ideal.", "why": "Comparisons use than, not then." },
+      { "wrong": "We had a challenge quarter.", "right": "We had a challenging quarter.", "why": "The adjective is challenging; challenge is a noun." }
+    ],
+    "practice": [
+      {
+        "id": "l113-p1",
+        "kind": "mc",
+        "prompt": "'We had a challenging quarter' most likely means ____.",
+        "options": ["the results were poor", "the team did very well on hard projects", "the quarter was longer than usual"],
+        "answer": "the results were poor",
+        "accept": [],
+        "explanation": "A challenging quarter is a soft way of saying the results were bad."
+      },
+      {
+        "id": "l113-p2",
+        "kind": "mc",
+        "prompt": "The company ____ 200 employees last month as part of the restructuring.",
+        "options": ["let go", "let gone", "let going", "left go"],
+        "answer": "let go",
+        "accept": [],
+        "explanation": "Let is irregular (let, let, let), so the past is let go."
+      },
+      {
+        "id": "l113-p3",
+        "kind": "mc",
+        "prompt": "The most diplomatic way to tell a colleague their report isn't ready: 'The report is ____.'",
+        "options": ["not quite there yet", "terrible", "a disaster", "useless"],
+        "answer": "not quite there yet",
+        "accept": [],
+        "explanation": "Not quite there yet softens the message and suggests progress."
+      },
+      {
+        "id": "l113-p4",
+        "kind": "gap",
+        "prompt": "The timing is less ____ ideal, but we can still make it work.",
+        "answer": "than",
+        "accept": [],
+        "explanation": "The fixed phrase is less than ideal."
+      },
+      {
+        "id": "l113-p5",
+        "kind": "gap",
+        "prompt": "Presentation skills are an area ____ development for Sam, so we've booked him a course.",
+        "answer": "for",
+        "accept": [],
+        "explanation": "The fixed phrase is an area for development."
+      },
+      {
+        "id": "l113-p6",
+        "kind": "gap",
+        "prompt": "After the merger, the firm went through a period of ____, and 15% of jobs were cut. (downsize)",
+        "answer": "downsizing",
+        "accept": [],
+        "explanation": "Downsizing is the noun for reducing the number of employees."
+      },
+      {
+        "id": "l113-p7",
+        "kind": "correct",
+        "prompt": "Three people from my team were let go off last week.",
+        "answer": "Three people from my team were let go last week.",
+        "accept": [],
+        "explanation": "Be let go has no preposition after it."
+      },
+      {
+        "id": "l113-p8",
+        "kind": "correct",
+        "prompt": "The results were less then ideal, so we're reviewing our pricing.",
+        "answer": "The results were less than ideal, so we're reviewing our pricing.",
+        "accept": ["The results were less than ideal so we're reviewing our pricing."],
+        "explanation": "Comparisons use than: less than ideal."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short, honest update to your manager or a client about something at work that isn't going well. Use at least three euphemisms, and pair each one with a clear fact, number or date so the message stays honest.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l113-e1",
+        "kind": "mc",
+        "prompt": "In a performance review, 'time management is an area for development' means ____.",
+        "options": ["time management is a weakness to improve", "time management is excellent", "time management is not part of the job"],
+        "answer": "time management is a weakness to improve",
+        "accept": [],
+        "explanation": "An area for development is a polite way to name a weakness."
+      },
+      {
+        "id": "l113-e2",
+        "kind": "gap",
+        "prompt": "The design is not ____ there yet, so let's do one more round.",
+        "answer": "quite",
+        "accept": [],
+        "explanation": "The fixed phrase is not quite there yet: close, but not good enough."
+      },
+      {
+        "id": "l113-e3",
+        "kind": "correct",
+        "prompt": "We had a challenge quarter, but sales are recovering.",
+        "answer": "We had a challenging quarter, but sales are recovering.",
+        "accept": ["We had a challenging quarter but sales are recovering."],
+        "explanation": "Use the adjective challenging before a noun, not the noun challenge."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: business euphemisms in English", "query": "business english euphemisms diplomatic language vocabulary" },
+      { "type": "youglish", "label": "Hear it: less than ideal", "phrase": "less than ideal" },
+      { "type": "dictionary", "label": "Look up: euphemism", "word": "euphemism" }
+    ],
+    "homework": "Read one business news article today about a company that is struggling. Find two euphemisms in it and write down what they really mean in plain words."
+  },
+  {
+    "id": "lesson-114",
+    "number": 114,
+    "week": 23,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Task 2: advantages and disadvantages essays",
+    "objective": "By the end of this lesson you can write advantages and disadvantages essays that weigh both sides and answer the exact question.",
+    "why": "This is one of the most common Task 2 question types. Many band 6.5-7 essays lose marks for Task Response because they describe both sides but never answer the actual question, especially in 'outweigh' questions.",
+    "warmup": "Read this question: 'Do the advantages of working from home outweigh the disadvantages?' Before you plan anything, what is your honest answer, yes or no?",
+    "teach": [
+      {
+        "heading": "Two question types, two different jobs",
+        "body": "Read the instruction line very carefully. There are two main types.\n\n- Discuss: What are the advantages and disadvantages of X? Your job is to cover both sides fairly. You can add a short view in the conclusion, but the focus is a balanced discussion. If the question also says give your own opinion, that opinion is required: state it clearly.\n- Outweigh: Do the advantages of X outweigh the disadvantages? This is a direct question. You must answer it clearly, in the introduction and again in the conclusion.\n\nThe classic band 6 mistake with outweigh questions is to write a nice balanced essay and never say which side is stronger. The examiner reads this as not answering the question."
+      },
+      {
+        "heading": "Planning both sides",
+        "body": "Use four paragraphs.\n\n- Introduction: paraphrase the topic, then give your position (for outweigh questions) or say you will discuss both sides.\n- Body 1: one side, with one or two ideas, each explained and supported with an example.\n- Body 2: the other side, developed in the same way.\n- Conclusion: summarize and state your judgment.\n\nFor outweigh questions, put the weaker side first and the stronger side second. That way, your essay builds toward your answer. Two well-developed ideas per paragraph beat four ideas listed in one line each."
+      },
+      {
+        "heading": "Language for weighing and judging",
+        "body": "- The main advantage of X is that ... (main, not most main)\n- A significant drawback is that ...\n- A potential downside is that ... (possible, not certain)\n- The advantages outweigh the disadvantages. (outweigh is a verb with a direct object: no than, no over)\n- The benefits far exceed the drawbacks. (far = by a lot)\n- On balance, I believe that ... (after considering both sides)\n\nGrammar point: the main advantage, a significant drawback and a potential downside are singular, so they take is, then that + a full clause: The main advantage is that people save time. Not: The main advantage are that people save time."
+      },
+      {
+        "heading": "A balanced but decisive conclusion",
+        "body": "A strong conclusion does three things in two or three sentences: it recognizes the other side, restates your judgment and gives the main reason. No new ideas.\n\nExample: Although remote work can leave some employees feeling isolated, I believe its benefits far exceed this drawback. On balance, the time saved and the flexibility it offers make it a positive development for most workers.\n\nYour position in the conclusion must match your introduction. If they disagree, the examiner sees an unclear position, which limits Task Response."
+      }
+    ],
+    "examples": [
+      { "text": "The main advantage of online learning is that students can study at their own pace." },
+      { "text": "A significant drawback is that learners may feel isolated without regular contact with classmates." },
+      { "text": "A potential downside is that energy costs at home may rise.", "note": "potential = possible, not certain" },
+      { "text": "In my view, the advantages of this policy clearly outweigh the disadvantages.", "note": "outweigh + direct object" },
+      { "text": "On balance, I believe the benefits far exceed the costs.", "note": "judgment after weighing both sides" }
+    ],
+    "language": [
+      { "phrase": "the main advantage", "meaning": "the most important benefit", "example": "The main advantage of public transport is that it reduces traffic." },
+      { "phrase": "a significant drawback", "meaning": "an important disadvantage", "example": "A significant drawback of living abroad is being far from family." },
+      { "phrase": "the advantages outweigh the disadvantages", "meaning": "the good points are greater or more important than the bad points; a clear judgment for an outweigh question", "example": "In my view, the advantages of a four-day week clearly outweigh the disadvantages." },
+      { "phrase": "on balance", "meaning": "after considering all the points on both sides", "example": "On balance, I think tourism does more good than harm." },
+      { "phrase": "the benefits far exceed", "meaning": "the benefits are much greater than", "example": "The benefits far exceed the initial cost of training." },
+      { "phrase": "a potential downside", "meaning": "a possible disadvantage that may happen", "example": "A potential downside of the four-day week is longer working days." }
+    ],
+    "mistakes": [
+      { "wrong": "The advantages outweigh than the disadvantages.", "right": "The advantages outweigh the disadvantages.", "why": "Outweigh already contains the comparison, so it takes a direct object with no than." },
+      { "wrong": "The main advantage are that people save time.", "right": "The main advantage is that people save time.", "why": "The subject is advantage (singular), so use is." },
+      { "wrong": "In conclusion, working from home has both advantages and disadvantages.", "right": "In conclusion, I believe the advantages of working from home clearly outweigh the disadvantages.", "why": "An outweigh question asks for a judgment. Saying there are two sides does not answer it; state which side is stronger, in the introduction and the conclusion." }
+    ],
+    "practice": [
+      {
+        "id": "l114-p1",
+        "kind": "mc",
+        "prompt": "The question asks, 'Do the advantages outweigh the disadvantages?' In your essay, you must ____.",
+        "options": ["give a clear judgment on which side is stronger", "describe only the advantages", "avoid giving any opinion"],
+        "answer": "give a clear judgment on which side is stronger",
+        "accept": [],
+        "explanation": "An outweigh question is a direct question, so you must answer it clearly."
+      },
+      {
+        "id": "l114-p2",
+        "kind": "mc",
+        "prompt": "In my view, the benefits of remote work ____ the drawbacks.",
+        "options": ["outweigh", "outweigh than", "are outweigh", "outweighs over"],
+        "answer": "outweigh",
+        "accept": [],
+        "explanation": "Outweigh is a verb with a direct object; the subject benefits is plural."
+      },
+      {
+        "id": "l114-p3",
+        "kind": "mc",
+        "prompt": "____, I believe that working from home does more good than harm.",
+        "options": ["On balance", "In balance", "At balance", "By balance"],
+        "answer": "On balance",
+        "accept": [],
+        "explanation": "The fixed phrase is on balance."
+      },
+      {
+        "id": "l114-p4",
+        "kind": "gap",
+        "prompt": "The main ____ of online learning is that students can study at their own pace.",
+        "answer": "advantage",
+        "accept": ["benefit"],
+        "explanation": "The main advantage (or benefit) is that + clause introduces the strongest positive point."
+      },
+      {
+        "id": "l114-p5",
+        "kind": "gap",
+        "prompt": "A significant ____ is that learners may feel isolated. (a word meaning disadvantage, starting with 'dr')",
+        "answer": "drawback",
+        "accept": [],
+        "explanation": "A drawback is a disadvantage; a significant drawback is an important one."
+      },
+      {
+        "id": "l114-p6",
+        "kind": "gap",
+        "prompt": "The benefits ____ exceed the costs, so the policy is worth introducing. (a three-letter word meaning 'by a lot')",
+        "answer": "far",
+        "accept": ["greatly", "vastly"],
+        "explanation": "Far before exceed means by a large amount."
+      },
+      {
+        "id": "l114-p7",
+        "kind": "correct",
+        "prompt": "In my opinion, the advantages outweigh than the disadvantages.",
+        "answer": "In my opinion, the advantages outweigh the disadvantages.",
+        "accept": ["In my opinion the advantages outweigh the disadvantages."],
+        "explanation": "Outweigh takes a direct object, with no than."
+      },
+      {
+        "id": "l114-p8",
+        "kind": "correct",
+        "prompt": "A potential downsides is that costs may rise in the first year.",
+        "answer": "A potential downside is that costs may rise in the first year.",
+        "accept": [],
+        "explanation": "After a, use the singular noun: a potential downside."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to answer this question: 'Do the advantages of working from home outweigh the disadvantages?' Write an introduction with a clear position and one full body paragraph for the side you think is stronger, using your own work experience as the example.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l114-e1",
+        "kind": "mc",
+        "prompt": "On ____, I believe the advantages of tourism outweigh its disadvantages.",
+        "options": ["balance", "the balance", "balancing", "balanced"],
+        "answer": "balance",
+        "accept": [],
+        "explanation": "The fixed phrase is on balance, with no article."
+      },
+      {
+        "id": "l114-e2",
+        "kind": "gap",
+        "prompt": "Although there are some drawbacks, the advantages clearly ____ them. (one verb starting with 'out', meaning 'are more important than')",
+        "answer": "outweigh",
+        "accept": [],
+        "explanation": "Outweigh means are greater or more important than, and takes a direct object."
+      },
+      {
+        "id": "l114-e3",
+        "kind": "correct",
+        "prompt": "The main advantage are that people save time on commuting.",
+        "answer": "The main advantage is that people save time on commuting.",
+        "accept": [],
+        "explanation": "The subject advantage is singular, so the verb is is."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: official IELTS sample Task 2 questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: advantages and disadvantages essay structure", "query": "IELTS writing task 2 advantages and disadvantages outweigh essay band 8" },
+      { "type": "dictionary", "label": "Look up: outweigh", "word": "outweigh" }
+    ],
+    "homework": "Find one 'advantages and disadvantages' Task 2 question online. Decide whether it is a discuss or an outweigh question, then write only your introduction (two sentences) with a clear position if needed."
+  },
+  {
+    "id": "lesson-115",
+    "number": 115,
+    "week": 23,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Talking about sensitive topics",
+    "objective": "By the end of this lesson you can raise awkward or personal topics tactfully in live conversation.",
+    "why": "Sooner or later you must mention a late payment, a colleague's tone or a client's health. Native speakers use small signal phrases to do this gently; without them, even a polite question can sound blunt or intrusive.",
+    "warmup": "A client you like has been slow to pay for two months. How would you start that conversation on a call without damaging the relationship?",
+    "teach": [
+      {
+        "heading": "Signal that the topic is sensitive",
+        "body": "Before an awkward topic, native speakers almost always give a small warning. It tells the listener: I know this is delicate, and I'm being careful.\n\n- How do I put this? (said when you are searching for gentle words)\n- This might be a bit awkward, but ...\n- I don't want to overstep, but ... (overstep = go beyond what is appropriate for your role)\n\nThese phrases slow you down a little, and that is the point. Say them slightly slower and softer, with a short pause after them. Then say the actual point clearly. The signal is the cushion; the message still needs to be clear."
+      },
+      {
+        "heading": "Asking personal questions politely",
+        "body": "Direct personal questions can sound like an interview. Soften them with a frame:\n\n- I hope you don't mind me asking, but how is your father doing?\n- Can I ask how things are going with the new manager?\n- Would you mind if I asked why you decided to leave?\n\nGrammar: mind is followed by -ing. I hope you don't mind me asking, never me to ask. In more formal style you can say my asking, but me asking is what most Americans say.\n\nAvoid questions about salary, age, weight, religion or relationships unless the other person brings the topic up first."
+      },
+      {
+        "heading": "Respecting boundaries and offering a way out",
+        "body": "A tactful speaker makes it easy for the other person to say no.\n\n- No pressure. (you don't have to say yes)\n- You don't have to answer that.\n- Feel free to tell me it's none of my business.\n\nBetween you and me means this is private, please keep it to yourself. Use it carefully at work: anything you share might still travel. Grammar note: it is always between you and me, because between is a preposition and needs an object pronoun. Between you and I is a very common error, even among native speakers."
+      }
+    ],
+    "examples": [
+      { "text": "How do I put this? Some of your recent emails have come across as a little sharp.", "note": "signal, pause, then the point" },
+      { "text": "This might be a bit awkward, but the invoice from March is still open." },
+      { "text": "I hope you don't mind me asking, but are you planning to stay on after the merger?", "note": "mind + -ing" },
+      { "text": "I don't want to overstep, but have you thought about taking a few days off?" },
+      { "text": "Between you and me, I don't think the budget will be approved.", "note": "private information" },
+      { "text": "No pressure, but if you ever want to talk it through, I'm around.", "note": "easy way out" }
+    ],
+    "language": [
+      { "phrase": "how do I put this", "meaning": "I'm looking for a gentle way to say something difficult", "example": "How do I put this? The client wasn't impressed with the demo." },
+      { "phrase": "I don't want to overstep", "meaning": "I don't want to go beyond what is appropriate for me", "example": "I don't want to overstep, but you might want to check with legal first." },
+      { "phrase": "this might be a bit awkward", "meaning": "warning that the next topic is uncomfortable", "example": "This might be a bit awkward, but we need to talk about the late payments." },
+      { "phrase": "between you and me", "meaning": "this is private; please don't repeat it", "example": "Between you and me, the project might be canceled." },
+      { "phrase": "I hope you don't mind me asking", "meaning": "a polite frame before a personal question", "example": "I hope you don't mind me asking, but how did the surgery go?" },
+      { "phrase": "no pressure", "meaning": "you are free to say no; I won't push", "example": "No pressure, but we'd love to have you on the panel." }
+    ],
+    "mistakes": [
+      { "wrong": "I hope you don't mind me to ask, but how old is she?", "right": "I hope you don't mind me asking, but how old is she?", "why": "Mind is followed by an -ing form." },
+      { "wrong": "Between you and I, he's leaving.", "right": "Between you and me, he's leaving.", "why": "Between is a preposition, so it takes the object pronoun me." },
+      { "wrong": "I don't want to overstepping, but maybe you should rest.", "right": "I don't want to overstep, but maybe you should rest.", "why": "Want to is followed by the base verb." }
+    ],
+    "practice": [
+      {
+        "id": "l115-p1",
+        "kind": "mc",
+        "prompt": "I hope you don't mind me ____, but are you planning to stay with the company?",
+        "options": ["asking", "to ask", "ask", "asked"],
+        "answer": "asking",
+        "accept": [],
+        "explanation": "Mind is followed by an -ing form: mind me asking."
+      },
+      {
+        "id": "l115-p2",
+        "kind": "mc",
+        "prompt": "I don't want to ____, but have you thought about talking to HR?",
+        "options": ["overstep", "overstepping", "overstepped"],
+        "answer": "overstep",
+        "accept": [],
+        "explanation": "Want to is followed by the base verb: want to overstep."
+      },
+      {
+        "id": "l115-p3",
+        "kind": "mc",
+        "prompt": "____ you and me, I don't think the project will get more funding.",
+        "options": ["Between", "Among", "With", "From"],
+        "answer": "Between",
+        "accept": [],
+        "explanation": "The fixed phrase for private information is between you and me."
+      },
+      {
+        "id": "l115-p4",
+        "kind": "gap",
+        "prompt": "How do I ____ this? Your last few emails have come across as a little sharp.",
+        "answer": "put",
+        "accept": ["say"],
+        "explanation": "How do I put this? signals that you are choosing gentle words."
+      },
+      {
+        "id": "l115-p5",
+        "kind": "gap",
+        "prompt": "This might be a ____ awkward, but could we talk about your invoice from March?",
+        "answer": "bit",
+        "accept": ["little"],
+        "explanation": "A bit awkward is a soft way to warn that the topic is uncomfortable."
+      },
+      {
+        "id": "l115-p6",
+        "kind": "gap",
+        "prompt": "No ____, but if you ever want to talk about it, I'm here.",
+        "answer": "pressure",
+        "accept": [],
+        "explanation": "No pressure tells the other person they are free to say no."
+      },
+      {
+        "id": "l115-p7",
+        "kind": "correct",
+        "prompt": "I hope you don't mind me to ask, but how old is your daughter now?",
+        "answer": "I hope you don't mind me asking, but how old is your daughter now?",
+        "accept": ["I hope you don't mind my asking, but how old is your daughter now?"],
+        "explanation": "Mind is followed by an -ing form: mind me asking."
+      },
+      {
+        "id": "l115-p8",
+        "kind": "correct",
+        "prompt": "I don't want to overstepping, but maybe you should take a break.",
+        "answer": "I don't want to overstep, but maybe you should take a break.",
+        "accept": ["I don't want to overstep but maybe you should take a break."],
+        "explanation": "Want to is followed by the base verb: overstep."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to raise one awkward topic out loud, as if on a call: a late payment from a client, a colleague's tone in emails, or a personal question to a coworker who seems stressed. Signal the topic, say the point clearly and give the person an easy way out.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l115-e1",
+        "kind": "mc",
+        "prompt": "If you'd rather not talk about it, that's completely fine. ____.",
+        "options": ["No pressure", "Tell me now", "You must answer", "Between you and me"],
+        "answer": "No pressure",
+        "accept": [],
+        "explanation": "No pressure gives the other person an easy way out."
+      },
+      {
+        "id": "l115-e2",
+        "kind": "gap",
+        "prompt": "I hope you don't mind me ____, but are you feeling better? (ask)",
+        "answer": "asking",
+        "accept": [],
+        "explanation": "Mind is followed by an -ing form."
+      },
+      {
+        "id": "l115-e3",
+        "kind": "correct",
+        "prompt": "Between you and I, I think he's looking for another job.",
+        "answer": "Between you and me, I think he's looking for another job.",
+        "accept": ["Between you and me I think he's looking for another job."],
+        "explanation": "Between is a preposition, so it takes the object pronoun me."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: raising sensitive topics politely", "query": "how to bring up sensitive topics politely in english conversation" },
+      { "type": "youglish", "label": "Hear it: I hope you don't mind", "phrase": "I hope you don't mind" },
+      { "type": "dictionary", "label": "Look up: overstep", "word": "overstep" }
+    ],
+    "homework": "Today, use one signal phrase (how do I put this, I hope you don't mind me asking, or I don't want to overstep) in a real conversation or message. Notice how the other person responds."
+  },
+  {
+    "id": "lesson-116",
+    "number": 116,
+    "week": 24,
+    "stage": 3,
+    "focus": "grammar",
+    "title": "Advanced modals: needn't have, may well, bound to",
+    "objective": "By the end of this lesson you can express fine shades of likelihood and necessity with advanced modal structures.",
+    "why": "B2 speakers have will, might and must. C1-C2 speakers can say exactly how likely something is and whether an action was really necessary, which makes risk discussions with clients and IELTS arguments far more precise.",
+    "warmup": "Think of something you prepared for that turned out to be unnecessary, like extra slides or a backup plan. How would you describe that in English?",
+    "teach": [
+      {
+        "heading": "Needn't have done vs didn't need to do",
+        "body": "These look similar but tell different stories.\n\n- We needn't have worried. = We did worry, but it wasn't necessary. (the action happened)\n- We didn't need to worry. = It wasn't necessary. Often it means we didn't worry, but the context decides.\n\nSo: I needn't have printed the slides tells you the slides were printed, for nothing.\n\nForm: needn't have + past participle. Needn't is a little formal; in everyday American speech people often say We didn't need to worry after all or There was no need to worry. You should recognize all three, and use needn't have in writing when you want to be precise."
+      },
+      {
+        "heading": "May well, might well, could well: quite likely",
+        "body": "Add well after may, might or could and the probability goes up. It may rain = it's possible. It may well rain = it's quite likely.\n\n- The client may well say no to the new price.\n- This could well turn out to be our biggest order this year.\n\nForm: may/might/could + well + base verb. No to.\n\nDo not confuse this with might as well or may as well, which mean something completely different: there is no better option, so we should do this. The meeting's canceled, so we might as well go home. Often it sounds a little resigned or casual."
+      },
+      {
+        "heading": "Bound to, liable to, could hardly",
+        "body": "- be bound to + verb = almost certain. With this many changes, there's bound to be a delay. It's bound to rain on the day of the picnic.\n- be liable to + verb = likely to do something bad, because it tends to. The old printer is liable to jam with thick paper. Note: liable to, never liable for, in this meaning.\n- could hardly + verb = it was almost impossible. I could hardly hear him on the call. Also used for something you could not reasonably do: We could hardly refuse after all their help.\n\nScale of likelihood, from weakest to strongest: might or may (possible), may well or could well (quite likely), be bound to (almost certain)."
+      }
+    ],
+    "examples": [
+      { "text": "We needn't have worried: the client approved the design on the first try.", "note": "we worried, but it wasn't necessary" },
+      { "text": "Prices may well go up again in the spring.", "note": "quite likely" },
+      { "text": "The flight's delayed three hours, so we might as well get some work done.", "note": "no better option" },
+      { "text": "If we change the scope this late, there's bound to be a delay.", "note": "almost certain" },
+      { "text": "The connection was so bad that I could hardly hear a word.", "note": "almost impossible" },
+      { "text": "This small pilot could well turn out to be our biggest contract.", "note": "quite possible" }
+    ],
+    "language": [
+      { "phrase": "we needn't have worried", "meaning": "we worried, but there was no reason to", "example": "We needn't have worried; the audit went perfectly." },
+      { "phrase": "it may well be", "meaning": "it is quite likely that it is", "example": "It may well be the best offer we get this year." },
+      { "phrase": "you might as well", "meaning": "there's no better option, so you should do this", "example": "You're already in the office, so you might as well join the meeting." },
+      { "phrase": "they could hardly", "meaning": "it was almost impossible for them to", "example": "They could hardly say no after we'd helped them so much." },
+      { "phrase": "it's bound to", "meaning": "it is almost certain to", "example": "Don't worry about the first version; it's bound to have a few bugs." },
+      { "phrase": "it could well turn out", "meaning": "it is quite possible that the result will be", "example": "It could well turn out that the cheaper option costs more in the end." },
+      { "phrase": "liable to", "meaning": "likely to do something bad because it tends to", "example": "This software is liable to crash if you open too many files." }
+    ],
+    "mistakes": [
+      { "wrong": "It may well to rain this afternoon.", "right": "It may well rain this afternoon.", "why": "May well is followed by the base verb, with no to." },
+      { "wrong": "The new price is bound be a problem.", "right": "The new price is bound to be a problem.", "why": "Be bound always needs to + base verb." },
+      { "wrong": "The old printer is liable for jam.", "right": "The old printer is liable to jam.", "why": "In the meaning likely to, use liable to + verb." }
+    ],
+    "practice": [
+      {
+        "id": "l116-p1",
+        "kind": "mc",
+        "prompt": "We ____ worried about the presentation. The client loved it.",
+        "options": ["needn't have", "didn't need", "mustn't have", "needn't"],
+        "answer": "needn't have",
+        "accept": [],
+        "explanation": "We worried, but it was unnecessary: needn't have + past participle."
+      },
+      {
+        "id": "l116-p2",
+        "kind": "mc",
+        "prompt": "Traffic is terrible today, so the client ____ be late.",
+        "options": ["may well", "may as well", "might as well", "needn't have"],
+        "answer": "may well",
+        "accept": [],
+        "explanation": "May well means quite likely. May as well means there is no better option."
+      },
+      {
+        "id": "l116-p3",
+        "kind": "mc",
+        "prompt": "The next bus isn't for an hour. We ____ walk.",
+        "options": ["might as well", "might well have", "needn't have", "are bound"],
+        "answer": "might as well",
+        "accept": [],
+        "explanation": "Might as well means there is no better option, so we should do this."
+      },
+      {
+        "id": "l116-p4",
+        "kind": "gap",
+        "prompt": "With so many changes this late, there's ____ be a delay. (use 'bound')",
+        "answer": "bound to",
+        "accept": [],
+        "explanation": "Be bound to + base verb means almost certain."
+      },
+      {
+        "id": "l116-p5",
+        "kind": "gap",
+        "prompt": "It was so noisy that I could ____ hear what she was saying.",
+        "answer": "hardly",
+        "accept": ["barely", "scarcely"],
+        "explanation": "Could hardly means it was almost impossible."
+      },
+      {
+        "id": "l116-p6",
+        "kind": "gap",
+        "prompt": "I ____ taken a taxi. The office was only a five-minute walk. (need, an action that was unnecessary)",
+        "answer": "needn't have",
+        "accept": ["need not have"],
+        "explanation": "I took a taxi, but it wasn't necessary: needn't have + past participle."
+      },
+      {
+        "id": "l116-p7",
+        "kind": "correct",
+        "prompt": "It may well to rain this afternoon, so take an umbrella.",
+        "answer": "It may well rain this afternoon, so take an umbrella.",
+        "accept": ["It may well rain this afternoon so take an umbrella."],
+        "explanation": "May well is followed by the base verb, with no to."
+      },
+      {
+        "id": "l116-p8",
+        "kind": "correct",
+        "prompt": "The old printer is liable for jam if you use thick paper.",
+        "answer": "The old printer is liable to jam if you use thick paper.",
+        "accept": [],
+        "explanation": "In the meaning likely to, use liable to + base verb."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write about a current project or plan at your work. Say what may well happen, what is bound to happen, what you might as well do now, and one thing you needn't have done last week.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l116-e1",
+        "kind": "mc",
+        "prompt": "'We needn't have printed the slides' means ____.",
+        "options": ["we printed them, but it wasn't necessary", "we didn't print them because it wasn't necessary", "we were not allowed to print them"],
+        "answer": "we printed them, but it wasn't necessary",
+        "accept": [],
+        "explanation": "Needn't have + past participle means the action happened but was unnecessary."
+      },
+      {
+        "id": "l116-e2",
+        "kind": "gap",
+        "prompt": "Nobody else is coming, so we ____ start the meeting now. (use 'as well')",
+        "answer": "might as well",
+        "accept": ["may as well"],
+        "explanation": "Might as well means there is no better option."
+      },
+      {
+        "id": "l116-e3",
+        "kind": "correct",
+        "prompt": "The new price is bound be a problem for smaller clients.",
+        "answer": "The new price is bound to be a problem for smaller clients.",
+        "accept": [],
+        "explanation": "Be bound always needs to + base verb."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: needn't have vs didn't need to", "query": "needn't have vs didn't need to english grammar" },
+      { "type": "youtube", "label": "Watch: may well, might as well, bound to", "query": "may well might as well bound to advanced modal verbs english" },
+      { "type": "youglish", "label": "Hear it: bound to be", "phrase": "bound to be" }
+    ],
+    "homework": "Before your next meeting or call, write down two predictions about it, one with may well and one with bound to. Afterward, check whether you were right."
+  },
+  {
+    "id": "lesson-117",
+    "number": 117,
+    "week": 24,
+    "stage": 3,
+    "focus": "function",
+    "title": "Setting boundaries and handling scope changes",
+    "objective": "By the end of this lesson you can handle extra requests by naming them as scope changes and protecting your timeline.",
+    "why": "Small 'quick' extras are how projects lose money and miss deadlines. A professional who can say yes to the client while still protecting the scope earns respect and gets paid for the extra work.",
+    "warmup": "A client says, 'While you're at it, could you also update the old pages? It's just a small thing.' What would you usually say?",
+    "teach": [
+      {
+        "heading": "Recognizing scope creep",
+        "body": "Scope creep is when a project slowly grows through small extra requests, without more time or money. It rarely sounds like a big request. Listen for these signals:\n\n- While you're at it, could you also ...?\n- It's just a small change.\n- Can we quickly add ...?\n- I assumed that was included.\n\nEach one may be reasonable, but together they can add weeks. The first step is simply to notice: is this in the agreed scope document or not? If you are not sure, say so: Let me check that against the scope and get back to you today."
+      },
+      {
+        "heading": "Naming it politely: yes, and here's how",
+        "body": "Don't say no. Say yes, as a separate item. The key phrase pair is:\n\n- That falls outside the current scope, but we'd be happy to quote for that.\n\nThis tells the client three things: you understood the request, it is not included, and you want to do it. Keep your tone warm and matter-of-fact, not defensive. You are not accusing them; you are describing the agreement.\n\nOther options: That's a great idea for phase two. We can treat that as a change request."
+      },
+      {
+        "heading": "Explaining impact and getting it documented",
+        "body": "Clients often don't see the cost of a change. Make it visible, in time and money.\n\n- That would impact the timeline by about a week.\n- To protect the timeline, I'd suggest we keep the launch as planned and add this in phase two.\n\nIn American business English, impact is often a verb with a direct object: impact the timeline, impact the budget. As a noun it takes on: have an impact on the timeline.\n\nFinally, put it in writing: Let's document that as a change request, so we're both clear on cost and timing. A change request is a short written record of what changes, what it costs and how it affects the dates. Without it, the extra work tends to become free work."
+      }
+    ],
+    "examples": [
+      { "text": "That falls outside the current scope, but we'd be happy to quote for that.", "note": "yes, as a separate item" },
+      { "text": "Adding a second language would impact the timeline by about two weeks." },
+      { "text": "To protect the timeline, let's launch as planned and add the blog in phase two." },
+      { "text": "Let's document that as a change request so everyone's clear on the cost.", "note": "put it in writing" },
+      { "text": "Good question. Let me check that against the scope and get back to you this afternoon.", "note": "when you're not sure" }
+    ],
+    "language": [
+      { "phrase": "that falls outside the current scope", "meaning": "that is not part of the work we agreed", "example": "The mobile version falls outside the current scope, but we can add it." },
+      { "phrase": "we'd be happy to quote for that", "meaning": "we can do it and will send you a price", "example": "Extra product photos? We'd be happy to quote for that." },
+      { "phrase": "a change request", "meaning": "a written record of a change to the agreed work, with its cost and timing", "example": "I'll send a change request for the two new reports today." },
+      { "phrase": "that would impact the timeline", "meaning": "that would delay the schedule", "example": "Changing the database now would impact the timeline significantly." },
+      { "phrase": "let's document that", "meaning": "let's write it down officially", "example": "Let's document that in the meeting notes so nothing gets lost." },
+      { "phrase": "to protect the timeline", "meaning": "so that we do not miss the agreed dates", "example": "To protect the timeline, we'll freeze new features after Friday." }
+    ],
+    "mistakes": [
+      { "wrong": "That would impacting the timeline.", "right": "That would impact the timeline.", "why": "After would, use the base verb." },
+      { "wrong": "We'd be happy quoting for that.", "right": "We'd be happy to quote for that.", "why": "Happy is followed by a to-infinitive." },
+      { "wrong": "We'll need a change requests for that.", "right": "We'll need a change request for that.", "why": "After a, use the singular noun." }
+    ],
+    "practice": [
+      {
+        "id": "l117-p1",
+        "kind": "mc",
+        "prompt": "Which client line is most likely scope creep? '____'",
+        "options": ["While you're at it, could you also redesign the logo?", "Could you resend last month's invoice?", "What time is our call tomorrow?"],
+        "answer": "While you're at it, could you also redesign the logo?",
+        "accept": [],
+        "explanation": "While you're at it, could you also is a classic signal of an extra, unplanned request."
+      },
+      {
+        "id": "l117-p2",
+        "kind": "mc",
+        "prompt": "That falls ____ the current scope, but we can add it in phase two.",
+        "options": ["outside", "off", "out", "away"],
+        "answer": "outside",
+        "accept": [],
+        "explanation": "The fixed phrase is falls outside the scope."
+      },
+      {
+        "id": "l117-p3",
+        "kind": "mc",
+        "prompt": "Adding a second language would ____ the timeline by about two weeks.",
+        "options": ["impact", "impacts", "impacting", "be impact"],
+        "answer": "impact",
+        "accept": [],
+        "explanation": "After would, use the base verb: would impact."
+      },
+      {
+        "id": "l117-p4",
+        "kind": "gap",
+        "prompt": "We'd be happy to ____ for that as a separate item. (give a price)",
+        "answer": "quote",
+        "accept": [],
+        "explanation": "To quote for something is to give a price for it."
+      },
+      {
+        "id": "l117-p5",
+        "kind": "gap",
+        "prompt": "Let's ____ that as a change request so everyone is clear on cost and timing. (a verb meaning 'write down officially')",
+        "answer": "document",
+        "accept": ["record"],
+        "explanation": "To document something is to write it down officially."
+      },
+      {
+        "id": "l117-p6",
+        "kind": "gap",
+        "prompt": "To ____ the timeline, I'd suggest we move the extra pages to phase two. (a verb meaning 'keep safe')",
+        "answer": "protect",
+        "accept": ["safeguard"],
+        "explanation": "To protect the timeline means to keep the agreed dates safe."
+      },
+      {
+        "id": "l117-p7",
+        "kind": "correct",
+        "prompt": "That falls outside the current scope, but we'd be happy quoting for that.",
+        "answer": "That falls outside the current scope, but we'd be happy to quote for that.",
+        "accept": ["That falls outside the current scope but we'd be happy to quote for that."],
+        "explanation": "Happy is followed by a to-infinitive: happy to quote."
+      },
+      {
+        "id": "l117-p8",
+        "kind": "correct",
+        "prompt": "We'll need a change requests for the extra pages.",
+        "answer": "We'll need a change request for the extra pages.",
+        "accept": ["We will need a change request for the extra pages."],
+        "explanation": "After a, use the singular noun: a change request."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to respond out loud to a client who asks for an extra feature, page or report that wasn't in your agreement. Name it as outside the scope, offer to quote, explain the impact on the timeline and suggest documenting it.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l117-e1",
+        "kind": "mc",
+        "prompt": "That ____ outside the current scope, but I can send you a quote.",
+        "options": ["falls", "drops", "makes", "puts"],
+        "answer": "falls",
+        "accept": [],
+        "explanation": "The fixed phrase is falls outside the scope."
+      },
+      {
+        "id": "l117-e2",
+        "kind": "gap",
+        "prompt": "Let's raise a ____ request for the extra reports so the cost is agreed in writing.",
+        "answer": "change",
+        "accept": [],
+        "explanation": "A change request is the written record of a change to the agreed work."
+      },
+      {
+        "id": "l117-e3",
+        "kind": "correct",
+        "prompt": "Adding the mobile app would impacting the timeline by a month.",
+        "answer": "Adding the mobile app would impact the timeline by a month.",
+        "accept": [],
+        "explanation": "After would, use the base verb: would impact."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: handling scope creep with clients", "query": "how to handle scope creep with clients professionally" },
+      { "type": "youglish", "label": "Hear it: outside the scope", "phrase": "outside the scope" },
+      { "type": "dictionary", "label": "Look up: scope", "word": "scope" }
+    ],
+    "homework": "Look at your current projects. Find one extra request that crept in without being documented, and write the two-sentence message you would send to turn it into a change request."
+  },
+  {
+    "id": "lesson-118",
+    "number": 118,
+    "week": 24,
+    "stage": 3,
+    "focus": "vocabulary",
+    "title": "Precise verbs",
+    "objective": "By the end of this lesson you can replace general verbs like get, make and do with precise verbs.",
+    "why": "General verbs make writing vague and repetitive. IELTS band 8 lexical resource and clear client emails both depend on choosing the verb that says exactly what happened.",
+    "warmup": "In your last work email, how many times did you use get, give, make or do? Could any of them be more exact?",
+    "teach": [
+      {
+        "heading": "Why precise verbs matter",
+        "body": "Get, give, make and do are useful, but each has dozens of meanings. When you write We got the data, the reader doesn't know whether you received it, bought it, collected it or finally obtained it after a long process.\n\nA precise verb gives the reader more information in the same number of words. It also helps you avoid repeating the same verb three times in a paragraph.\n\nDon't remove every get. In speech, get is natural. In formal emails, reports and IELTS writing, swap it for the exact verb when the meaning matters."
+      },
+      {
+        "heading": "Replacing get and give",
+        "body": "Get becomes:\n- obtain: get something through effort or a process. obtain permission, obtain a visa, obtain data.\n- acquire: get something over time, or buy a company. acquire skills, acquire a competitor.\n- receive: be given or sent something. receive an email, receive payment.\n\nGive becomes:\n- allocate: give a share of something for a specific purpose. allocate budget, time, staff or resources to a project.\n- provide: supply what someone needs. Grammar: provide someone with something, or provide something to someone. Not provide someone something.\n\nAllocate is followed directly by the thing: Each team was allocated two extra staff. No with."
+      },
+      {
+        "heading": "Verbs for checking, explaining, helping and harming",
+        "body": "- verify: check that something is true or correct. verify the figures, verify your email address.\n- clarify: make something clearer. It takes a direct object: clarify the payment terms, not clarify about them.\n- facilitate: make a process easier. The object is usually a process: facilitate communication, facilitate the discussion. A person who runs a workshop is a facilitator.\n- undermine: weaken something gradually, often trust, confidence or authority. Late changes undermine the team's confidence.\n\nThese four are very common in professional writing and are worth using today."
+      }
+    ],
+    "examples": [
+      { "text": "We need to obtain written permission from the landlord before we start.", "note": "get through a process" },
+      { "text": "We've allocated $20,000 of next year's budget to training.", "note": "give a share for a purpose" },
+      { "text": "Could you clarify the payment terms in section 4?", "note": "direct object, no about" },
+      { "text": "Please verify the figures before the report goes to the client." },
+      { "text": "The new shared calendar has facilitated scheduling across three time zones." },
+      { "text": "Missing deadlines again and again will undermine the client's trust in us." }
+    ],
+    "language": [
+      { "phrase": "obtain", "meaning": "get something, usually through effort or an official process", "example": "It took us six weeks to obtain the building permit." },
+      { "phrase": "acquire", "meaning": "gain something over time, or buy a company", "example": "She acquired strong negotiation skills working with suppliers." },
+      { "phrase": "allocate", "meaning": "give a share of time, money or people for a particular purpose", "example": "We've allocated two developers to the client portal." },
+      { "phrase": "clarify", "meaning": "make something clearer or easier to understand", "example": "Could you clarify what you mean by 'final version'?" },
+      { "phrase": "verify", "meaning": "check that something is true or correct", "example": "Please verify the bank details before you send the payment." },
+      { "phrase": "undermine", "meaning": "gradually weaken trust, confidence or authority", "example": "Changing the plan in front of the client undermines the project manager." },
+      { "phrase": "facilitate", "meaning": "make a process or action easier", "example": "A shared folder would facilitate collaboration between the two teams." }
+    ],
+    "mistakes": [
+      { "wrong": "Could you clarify about the payment terms?", "right": "Could you clarify the payment terms?", "why": "Clarify takes a direct object, with no about." },
+      { "wrong": "We will provide you all the documents.", "right": "We will provide you with all the documents.", "why": "Use provide someone with something, or provide something to someone." },
+      { "wrong": "Each team was allocated with two extra staff.", "right": "Each team was allocated two extra staff.", "why": "Allocate is followed directly by the thing allocated, with no with." }
+    ],
+    "practice": [
+      {
+        "id": "l118-p1",
+        "kind": "mc",
+        "prompt": "We need to ____ written permission from the building owner before we start.",
+        "options": ["obtain", "allocate", "undermine", "facilitate"],
+        "answer": "obtain",
+        "accept": [],
+        "explanation": "Obtain means get something through a process, like permission."
+      },
+      {
+        "id": "l118-p2",
+        "kind": "mc",
+        "prompt": "The company ____ a smaller competitor last year and doubled its staff.",
+        "options": ["acquired", "received", "verified", "clarified"],
+        "answer": "acquired",
+        "accept": [],
+        "explanation": "Acquire is the precise verb for buying a company."
+      },
+      {
+        "id": "l118-p3",
+        "kind": "mc",
+        "prompt": "Constant last-minute changes ____ the team's confidence and make people afraid to decide.",
+        "options": ["undermine", "facilitate", "allocate", "verify"],
+        "answer": "undermine",
+        "accept": [],
+        "explanation": "Undermine means gradually weaken, often confidence or trust."
+      },
+      {
+        "id": "l118-p4",
+        "kind": "gap",
+        "prompt": "We've ____ $20,000 of the budget to marketing. (allocate)",
+        "answer": "allocated",
+        "accept": [],
+        "explanation": "Allocate means give a share of money for a particular purpose."
+      },
+      {
+        "id": "l118-p5",
+        "kind": "gap",
+        "prompt": "Could you ____ what you mean by 'final version'? (a verb meaning 'make clearer', starting with 'c')",
+        "answer": "clarify",
+        "accept": [],
+        "explanation": "Clarify means make something clearer."
+      },
+      {
+        "id": "l118-p6",
+        "kind": "gap",
+        "prompt": "Please ____ your email address so we can activate the account. (a verb meaning 'check that it is correct', starting with 'v')",
+        "answer": "verify",
+        "accept": [],
+        "explanation": "Verify means check that something is true or correct."
+      },
+      {
+        "id": "l118-p7",
+        "kind": "correct",
+        "prompt": "Could you clarify about the payment terms?",
+        "answer": "Could you clarify the payment terms?",
+        "accept": [],
+        "explanation": "Clarify takes a direct object, with no about."
+      },
+      {
+        "id": "l118-p8",
+        "kind": "correct",
+        "prompt": "We will provide you all the documents by Friday.",
+        "answer": "We will provide you with all the documents by Friday.",
+        "accept": ["We will provide all the documents to you by Friday.", "We'll provide you with all the documents by Friday.", "We'll provide all the documents to you by Friday."],
+        "explanation": "Use provide someone with something, or provide something to someone."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to rewrite a short update about your work in a more precise way. Start from a plain version with get, give, check and help, then write the improved version using at least four of today's verbs.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l118-e1",
+        "kind": "mc",
+        "prompt": "The new booking system will ____ communication between our offices, so meetings will be easier to arrange.",
+        "options": ["facilitate", "undermine", "obtain", "allocate"],
+        "answer": "facilitate",
+        "accept": [],
+        "explanation": "Facilitate means make a process easier."
+      },
+      {
+        "id": "l118-e2",
+        "kind": "gap",
+        "prompt": "Before we pay, we need to ____ that the work has been completed. (a verb meaning 'check it is true', starting with 'v')",
+        "answer": "verify",
+        "accept": [],
+        "explanation": "Verify means check that something is true or correct."
+      },
+      {
+        "id": "l118-e3",
+        "kind": "correct",
+        "prompt": "Each team was allocated with two extra staff for the launch.",
+        "answer": "Each team was allocated two extra staff for the launch.",
+        "accept": [],
+        "explanation": "Allocate is followed directly by the thing allocated, with no with."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: facilitate", "word": "facilitate" },
+      { "type": "dictionary", "label": "Look up: undermine", "word": "undermine" },
+      { "type": "youtube", "label": "Watch: precise verbs instead of get, make and do", "query": "advanced english vocabulary precise verbs instead of get make do" }
+    ],
+    "homework": "Open the last three emails you sent. Find every get or give, and replace two of them with obtain, receive, acquire, allocate or provide where the meaning is more exact."
+  },
+  {
+    "id": "lesson-119",
+    "number": 119,
+    "week": 24,
+    "stage": 3,
+    "focus": "ielts",
+    "title": "Speaking Part 3: abstract and unfamiliar questions",
+    "objective": "By the end of this lesson you can answer abstract Part 3 questions by generalizing, giving examples and comparing perspectives.",
+    "why": "Part 3 is where band 7 and band 8 speakers separate. The examiner wants to hear you discuss ideas about society, not just your own life, and stay fluent even when the question is something you've never thought about.",
+    "warmup": "How would you answer this: 'Why do some cultures value punctuality more than others?' Have you ever thought about it before?",
+    "teach": [
+      {
+        "heading": "From personal to general",
+        "body": "Part 2 is about you. Part 3 is about people and society. The examiner's questions use words like people, society, the government, in the future, nowadays. Your answer should use the same level.\n\nA common band 6 answer: I like to read on my phone because it's easy. Band 8: Generally speaking, people read more on screens than they used to, mainly because it's convenient.\n\nYou can still use yourself as an example, but as support, not as the whole answer. Useful phrases:\n- Generally speaking, ...\n- On a broader level, ...\n- From a societal point of view, ..."
+      },
+      {
+        "heading": "When you've never thought about the question",
+        "body": "This will happen. The examiner is not testing your knowledge; they are testing your English while you think. So think aloud.\n\n- That's not something I've considered, but I'd imagine ...\n- That's a tough one. I suppose it might depend on ...\n\nThen give a reasoned guess. Never say I don't know and stop. A short buying phrase, one second of pause and a clear guess sound natural and fluent. Don't use these phrases for every question, though; once or twice in Part 3 is natural, every time sounds like a technique."
+      },
+      {
+        "heading": "Comparing groups and cultures",
+        "body": "Many Part 3 answers become richer when you compare two groups:\n\n- older people vs younger people\n- people in cities vs people in rural areas\n- my country vs other countries\n- the past vs now\n\nUseful phrases:\n- It varies from culture to culture.\n- In my country, people usually ..., whereas in the US they ...\n- Older people tend to ..., while younger people ...\n\nComparison shows the examiner flexible grammar (whereas, while, tend to) and helps you produce a longer answer without repeating yourself."
+      },
+      {
+        "heading": "Extending: reason, example, consequence",
+        "body": "A good Part 3 answer is about four to six sentences. Use a simple chain:\n\n- Answer: Yes, I think people trust online news less than they used to.\n- Reason: There are a number of factors, but the main one is the spread of fake stories.\n- Example: In my country, a false story about a bank caused panic last year.\n- Consequence or contrast: As a result, many people now check two or three sources, although older people tend to rely on TV.\n\nThere are a number of factors is a strong way to open a why question: it signals a thoughtful, multi-part answer. Then name the most important factor first."
+      }
+    ],
+    "examples": [
+      { "text": "Generally speaking, young people are more comfortable sharing personal information online.", "note": "personal topic, general answer" },
+      { "text": "That's not something I've considered, but I'd imagine it depends on how the economy is organized.", "note": "unfamiliar question" },
+      { "text": "It varies from culture to culture. In some places, being ten minutes late is normal, whereas in others it's rude." },
+      { "text": "On a broader level, remote work could change where people choose to live.", "note": "moving from personal to societal" },
+      { "text": "There are a number of factors, but the main one is cost.", "note": "opening a why question" }
+    ],
+    "language": [
+      { "phrase": "generally speaking", "meaning": "in most cases; speaking about people in general", "example": "Generally speaking, people in big cities have less time for hobbies." },
+      { "phrase": "on a broader level", "meaning": "thinking about society or the bigger picture, not only individuals", "example": "On a broader level, this trend affects how communities spend their weekends." },
+      { "phrase": "it varies from culture to culture", "meaning": "different cultures do this differently", "example": "Attitudes to work-life balance vary from culture to culture." },
+      { "phrase": "that's not something I've considered, but", "meaning": "an honest way to buy time before answering an unfamiliar question", "example": "That's not something I've considered, but I suppose it comes down to education." },
+      { "phrase": "from a societal point of view", "meaning": "looking at the effect on society as a whole", "example": "From a societal point of view, an aging population puts pressure on health care." },
+      { "phrase": "there are a number of factors", "meaning": "there are several reasons or causes", "example": "There are a number of factors behind rising rents, including low supply." }
+    ],
+    "mistakes": [
+      { "wrong": "General speaking, older people are more cautious.", "right": "Generally speaking, older people are more cautious.", "why": "The fixed phrase uses the adverb generally." },
+      { "wrong": "There is a number of factors that explain this.", "right": "There are a number of factors that explain this.", "why": "A number of + plural noun takes a plural verb." },
+      { "wrong": "It varies from a culture to another culture.", "right": "It varies from culture to culture.", "why": "The fixed phrase is from culture to culture, with no article." }
+    ],
+    "practice": [
+      {
+        "id": "l119-p1",
+        "kind": "mc",
+        "prompt": "____ speaking, people in big cities have less time for their neighbors.",
+        "options": ["Generally", "General", "In general", "Generality"],
+        "answer": "Generally",
+        "accept": [],
+        "explanation": "The fixed phrase is generally speaking."
+      },
+      {
+        "id": "l119-p2",
+        "kind": "mc",
+        "prompt": "In Part 3, if you get a question you've never thought about, you should ____.",
+        "options": ["think aloud and give a reasoned guess", "say 'I don't know' and wait", "talk about a different topic you prepared"],
+        "answer": "think aloud and give a reasoned guess",
+        "accept": [],
+        "explanation": "The examiner is testing your English while you think, so keep talking and reason it out."
+      },
+      {
+        "id": "l119-p3",
+        "kind": "mc",
+        "prompt": "That's not something I've ____, but I'd guess it's linked to the economy.",
+        "options": ["considered", "consider", "considering", "been considered"],
+        "answer": "considered",
+        "accept": [],
+        "explanation": "Present perfect: I've + past participle (considered)."
+      },
+      {
+        "id": "l119-p4",
+        "kind": "gap",
+        "prompt": "Attitudes to time vary from culture ____ culture.",
+        "answer": "to",
+        "accept": [],
+        "explanation": "The fixed phrase is from culture to culture."
+      },
+      {
+        "id": "l119-p5",
+        "kind": "gap",
+        "prompt": "On a ____ level, this trend affects how whole communities spend their free time. (a comparative adjective meaning 'wider')",
+        "answer": "broader",
+        "accept": ["wider"],
+        "explanation": "On a broader level moves from individuals to society."
+      },
+      {
+        "id": "l119-p6",
+        "kind": "gap",
+        "prompt": "From a societal point of ____, remote work could change where people choose to live.",
+        "answer": "view",
+        "accept": [],
+        "explanation": "The fixed phrase is from a societal point of view."
+      },
+      {
+        "id": "l119-p7",
+        "kind": "correct",
+        "prompt": "There are a number of factor that explain why young people move to cities.",
+        "answer": "There are a number of factors that explain why young people move to cities.",
+        "accept": [],
+        "explanation": "A number of is followed by a plural noun: factors."
+      },
+      {
+        "id": "l119-p8",
+        "kind": "correct",
+        "prompt": "It varies from a culture to another culture.",
+        "answer": "It varies from culture to culture.",
+        "accept": ["It varies from one culture to another."],
+        "explanation": "The fixed phrase is from culture to culture, with no article."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer this Part 3 question out loud, for about one minute: 'Do you think people work harder now than in the past?' Start general, compare two groups or countries, add one example from your own work, and end with a consequence.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l119-e1",
+        "kind": "mc",
+        "prompt": "There ____ a number of factors that influence where people choose to live.",
+        "options": ["are", "is", "has", "have"],
+        "answer": "are",
+        "accept": [],
+        "explanation": "A number of + plural noun takes a plural verb: there are."
+      },
+      {
+        "id": "l119-e2",
+        "kind": "gap",
+        "prompt": "That's not something I've ____, but I suppose it depends on age. (consider)",
+        "answer": "considered",
+        "accept": ["really considered", "ever considered"],
+        "explanation": "Present perfect: I've considered. The phrase buys time honestly."
+      },
+      {
+        "id": "l119-e3",
+        "kind": "correct",
+        "prompt": "General speaking, older people are more cautious with technology.",
+        "answer": "Generally speaking, older people are more cautious with technology.",
+        "accept": [],
+        "explanation": "The fixed phrase uses the adverb: generally speaking."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: official IELTS Speaking sample questions", "id": "src-27" },
+      { "type": "youtube", "label": "Watch: answering abstract Part 3 questions", "query": "IELTS speaking part 3 abstract questions band 8 strategy" },
+      { "type": "youglish", "label": "Hear it: generally speaking", "phrase": "generally speaking" }
+    ],
+    "homework": "Pick one Part 3 question about work or technology. Record yourself answering it for one minute using the chain: answer, reason, example, consequence. Listen once and count how many of today's phrases you used."
+  },
+  {
+    "id": "lesson-120",
+    "number": 120,
+    "week": 24,
+    "stage": 3,
+    "focus": "speech",
+    "title": "Qualifying what you say: strictly speaking, in a sense",
+    "objective": "By the end of this lesson you can make spoken statements more exact by qualifying them as you talk, instead of over- or under-stating.",
+    "why": "Near-native speakers adjust their claims as they talk, so they are never caught saying something too strong. With clients, this protects you from promising too much; in IELTS Speaking, it shows flexible, precise language.",
+    "warmup": "Someone asks, 'Is the project finished?' The code is done, but testing starts Monday. How would you answer in one sentence that is both honest and positive?",
+    "teach": [
+      {
+        "heading": "Narrowing a claim: strictly speaking, technically",
+        "body": "Use these when the exact rule or definition is different from the everyday reality.\n\n- Strictly speaking, the warranty expired last week, but we'll still fix it for free.\n- Technically speaking, freelancers aren't employees, so they don't get paid leave.\n\nBoth mean: if we follow the exact rule or definition. Often, but not always, a but follows, showing that real life is more flexible. In casual speech, Americans often shorten it to Technically, ... at the start of a sentence."
+      },
+      {
+        "heading": "Partial truth: in a sense, up to a point",
+        "body": "Use these when a statement is partly true.\n\n- in a sense: true if you look at it from one angle. In a sense, losing that client helped us: it forced us to diversify.\n- up to a point: I partly agree, but only to a certain limit. I agree with you up to a point, but the cost is still too high.\n- sort of, but not quite: casual and spoken. Is it finished? Sort of, but not quite.\n\nUp to a point always has a: up to a point, never up to point."
+      },
+      {
+        "heading": "Correcting yourself and marking limits",
+        "body": "Native speakers often correct their own statement in the middle of a sentence. It sounds careful, not weak.\n\n- The project is finished, or, to be more precise, the code is finished and testing starts Monday.\n\nTo show where a claim stops being true:\n- The new process should save time, at least in theory. (but in practice we'll see)\n- In most cases, though not all, clients pay within 30 days.\n\nThese are excellent with clients: they let you be positive and honest in the same sentence."
+      },
+      {
+        "heading": "Don't qualify everything",
+        "body": "One qualifier per claim is enough. Listen to this: Technically, in a sense, up to a point, it's sort of finished, at least in theory. The listener now has no idea what is true, and you sound evasive, as if you are hiding something.\n\nA good pattern is: clear claim + one qualifier + clear fact. In most cases, though not all, we deliver in two weeks; for custom orders, it's four.\n\nWhen a client asks a yes or no question about a deadline or a cost, answer yes or no first, then qualify."
+      }
+    ],
+    "examples": [
+      { "text": "Strictly speaking, the contract ended in May, but we kept the account open.", "note": "exact rule vs reality" },
+      { "text": "In a sense, the delay helped us, because we found two more bugs.", "note": "true from one angle" },
+      { "text": "I agree with you up to a point, but I don't think we can drop the price again.", "note": "partial agreement" },
+      { "text": "We're done, or, to be more precise, the design is done and the copy is due Friday.", "note": "self-correction" },
+      { "text": "The new tool should cut our reporting time in half, at least in theory." },
+      { "text": "In most cases, though not all, refunds are processed within five days." }
+    ],
+    "language": [
+      { "phrase": "strictly speaking", "meaning": "if we follow the exact rule or definition", "example": "Strictly speaking, we should invoice before we start." },
+      { "phrase": "in a sense", "meaning": "true if you look at it from one particular angle", "example": "In a sense, every client complaint is free feedback." },
+      { "phrase": "up to a point", "meaning": "partly, but only to a certain limit", "example": "I agree with you up to a point, but the risk is too high." },
+      { "phrase": "to be more precise", "meaning": "introduces a more exact version of what you just said", "example": "We'll finish in March, or, to be more precise, by March 14." },
+      { "phrase": "technically speaking", "meaning": "according to the official rules, even if reality is different", "example": "Technically speaking, the office is closed, but someone's usually there." },
+      { "phrase": "at least in theory", "meaning": "this should be true, but practice may be different", "example": "The update fixes the problem, at least in theory." },
+      { "phrase": "in most cases, though not all", "meaning": "usually true, with some exceptions", "example": "In most cases, though not all, the client approves the first draft." }
+    ],
+    "mistakes": [
+      { "wrong": "Strictly speak, the deadline was Friday.", "right": "Strictly speaking, the deadline was Friday.", "why": "The fixed phrase uses the -ing form: strictly speaking." },
+      { "wrong": "I agree with you up to point.", "right": "I agree with you up to a point.", "why": "The fixed phrase always has a: up to a point." },
+      { "wrong": "In a sense of, the delay helped us.", "right": "In a sense, the delay helped us.", "why": "The phrase is just in a sense, with nothing after it." }
+    ],
+    "practice": [
+      {
+        "id": "l120-p1",
+        "kind": "mc",
+        "prompt": "I agree with you up to a ____, but the cost is still too high.",
+        "options": ["point", "place", "moment", "line"],
+        "answer": "point",
+        "accept": [],
+        "explanation": "The fixed phrase is up to a point: partly, to a certain limit."
+      },
+      {
+        "id": "l120-p2",
+        "kind": "mc",
+        "prompt": "____ speaking, the warranty expired last week, but we'll still fix it for free.",
+        "options": ["Strictly", "Strict", "Strictness", "Strictly to"],
+        "answer": "Strictly",
+        "accept": [],
+        "explanation": "The fixed phrase is strictly speaking."
+      },
+      {
+        "id": "l120-p3",
+        "kind": "mc",
+        "prompt": "The project is finished, or, to be more ____, the code is finished and testing starts Monday.",
+        "options": ["precise", "precisely", "precision", "precised"],
+        "answer": "precise",
+        "accept": [],
+        "explanation": "To be is followed by an adjective: to be more precise."
+      },
+      {
+        "id": "l120-p4",
+        "kind": "gap",
+        "prompt": "In a ____, losing that client was good for us: it forced us to find new markets.",
+        "answer": "sense",
+        "accept": ["way"],
+        "explanation": "In a sense means true from one particular angle."
+      },
+      {
+        "id": "l120-p5",
+        "kind": "gap",
+        "prompt": "The new process should save us time, at least in ____.",
+        "answer": "theory",
+        "accept": [],
+        "explanation": "At least in theory means it should be true, but practice may be different."
+      },
+      {
+        "id": "l120-p6",
+        "kind": "gap",
+        "prompt": "____ speaking, freelancers aren't employees, so they don't get paid leave. (technical)",
+        "answer": "Technically",
+        "accept": [],
+        "explanation": "Technically speaking means according to the official rules."
+      },
+      {
+        "id": "l120-p7",
+        "kind": "correct",
+        "prompt": "Strictly speak, the deadline was Friday, not Monday.",
+        "answer": "Strictly speaking, the deadline was Friday, not Monday.",
+        "accept": [],
+        "explanation": "The fixed phrase uses the -ing form: strictly speaking."
+      },
+      {
+        "id": "l120-p8",
+        "kind": "correct",
+        "prompt": "I agree with you up to point, but we need more data.",
+        "answer": "I agree with you up to a point, but we need more data.",
+        "accept": ["I agree with you up to a point but we need more data."],
+        "explanation": "The fixed phrase always has a: up to a point."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer three questions about your work out loud: Is your current project on schedule? Do your clients usually pay on time? Is your job stressful? Give each answer one clear claim, one qualifier and one concrete fact.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l120-e1",
+        "kind": "mc",
+        "prompt": "'I agree up to a point' means ____.",
+        "options": ["I partly agree", "I completely agree", "I completely disagree"],
+        "answer": "I partly agree",
+        "accept": [],
+        "explanation": "Up to a point means partly, but only to a certain limit."
+      },
+      {
+        "id": "l120-e2",
+        "kind": "gap",
+        "prompt": "____ speaking, the contract ended in May, but we kept the account open. (strict)",
+        "answer": "Strictly",
+        "accept": [],
+        "explanation": "Strictly speaking means if we follow the exact rule or definition."
+      },
+      {
+        "id": "l120-e3",
+        "kind": "correct",
+        "prompt": "In a sense of, the delay helped us, because we found two more bugs.",
+        "answer": "In a sense, the delay helped us, because we found two more bugs.",
+        "accept": ["In a sense, the delay helped us because we found two more bugs."],
+        "explanation": "The phrase is just in a sense, with nothing after it."
+      }
+    ],
+    "resources": [
+      { "type": "youglish", "label": "Hear it: strictly speaking", "phrase": "strictly speaking" },
+      { "type": "youtube", "label": "Watch: qualifying and hedging in spoken English", "query": "hedging and qualifying statements in spoken english advanced" },
+      { "type": "dictionary", "label": "Look up: strictly", "word": "strictly" }
+    ],
+    "homework": "In one meeting or call today, qualify one statement on purpose with strictly speaking, up to a point or to be more precise. Afterward, note whether it made your point clearer."
+  }
+]

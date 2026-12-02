@@ -117,6 +117,26 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
+                },"lesson_logs": {
+                  Row: {
+                    "answers": NonNullable<Json>,"correct": number,"created_at": string,"id": string,"is_sample": boolean,"kind": string,"lesson_id": string,"local_date": string,"minutes": number,"produced": string | null,"recall_known": number | null,"recall_total": number | null,"task_id": string | null,"total": number,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "answers"?: NonNullable<Json>,"correct"?: number,"created_at"?: string,"id"?: string,"is_sample"?: boolean,"kind": string,"lesson_id": string,"local_date": string,"minutes"?: number,"produced"?: string | null,"recall_known"?: number | null,"recall_total"?: number | null,"task_id"?: string | null,"total"?: number,"user_id"?: string
+                  }
+                  Update: {
+                    "answers"?: NonNullable<Json>,"correct"?: number,"created_at"?: string,"id"?: string,"is_sample"?: boolean,"kind"?: string,"lesson_id"?: string,"local_date"?: string,"minutes"?: number,"produced"?: string | null,"recall_known"?: number | null,"recall_total"?: number | null,"task_id"?: string | null,"total"?: number,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "lesson_logs_task_id_fkey"
+      columns: ["task_id"]
+isOneToOne: false
+      referencedRelation: "tasks"
+      referencedColumns: ["id"]
+    }
+                  ]
                 },"mistake_events": {
                   Row: {
                     "category": string,"check_id": string | null,"created_at": string,"id": string,"is_sample": boolean,"local_date": string,"mistake_id": string,"user_id": string

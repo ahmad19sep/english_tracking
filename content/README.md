@@ -29,7 +29,7 @@ Check everything: `npm test -- src/content`
 
 1. Copy the folder structure of `packs/core` into `packs/<your-pack>` (any subset of files).
 2. Use ids that no other pack uses (prefix them, e.g. `biz-w1-op-01`).
-3. Register the files in `src/content/packs.ts`.
+3. Register vocabulary and client phrases in `src/content/words.ts` and other files in `src/content/packs.ts`.
 4. Run `npm test`. The content test rejects bad items and duplicate ids.
 
 ## Quality rules (apply to every item)

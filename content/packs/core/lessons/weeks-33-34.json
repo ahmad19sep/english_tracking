@@ -1,0 +1,1585 @@
+[
+  {
+    "id": "lesson-161",
+    "number": 161,
+    "week": 33,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Appositive and nominal clauses: the notion that, the question of whether",
+    "objective": "By the end of this lesson you can discuss abstract ideas with appositive that-clauses and clauses as subjects, in a formal C2 style.",
+    "why": "C2 writers package a whole idea into a noun phrase (the assumption that prices will rise) and then argue about it. This is how IELTS Task 2 essays, reports and serious client emails discuss ideas instead of just listing facts.",
+    "warmup": "Think of one belief in your industry that you think is wrong. How would you say it in one sentence that starts with 'The idea that ...'?",
+    "teach": [
+      {
+        "heading": "Abstract noun + that-clause: the notion that",
+        "body": "Some abstract nouns can be followed by a that-clause that tells you what the idea, fact or belief actually is. This is called an appositive clause.\n\n- the notion that clients only care about price\n- the assumption that the market will keep growing\n- the fact that we missed the deadline\n\nThe clause after that is a complete sentence on its own: clients only care about price. That simply joins it to the noun. It does not replace anything, so you cannot change it to which.\n\nNouns that often take this pattern: fact, idea, notion, assumption, belief, claim, view, argument, fear, hope, possibility, evidence, news, risk.\n\nNotion and assumption often suggest the idea is doubtful: The notion that remote teams are lazy is outdated."
+      },
+      {
+        "heading": "Appositive or relative clause? A quick test",
+        "body": "Both use that after a noun, but they work differently.\n\n- Relative: The idea that she presented was approved. (that = the idea; she presented it)\n- Appositive: The idea that we could cut costs by 20% was approved. (that = the content of the idea)\n\nThe test: remove that and look at what is left.\n\n- she presented ... is missing an object, so it is a relative clause. You can use which: the idea which she presented.\n- we could cut costs by 20% is a full sentence, so it is appositive. You cannot use which here.\n\nThis is why the fact which the client refused is wrong when you mean the client refused. Say the fact that the client refused."
+      },
+      {
+        "heading": "Noun + of + wh-clause: the question of whether",
+        "body": "Nouns like question, issue, problem and matter can be followed by a question-type clause. You need of between the noun and the clause.\n\n- the question of whether we should open a second office\n- the issue of how we pay for it\n- the problem of who will manage the account\n\nAfter a preposition, use whether, not if. The question of if we should expand is wrong.\n\nThe word order inside the clause is normal statement order, not question order: the issue of how we pay, not the issue of how do we pay.\n\nYou can also use an infinitive: the question of whether to expand, the issue of how to train new staff."
+      },
+      {
+        "heading": "Clauses as subjects: That it works is not in doubt",
+        "body": "A whole clause can be the subject of a sentence.\n\n- That the system works is not in doubt.\n- Whether we expand depends on the budget.\n- What we need is more time.\n- Whoever takes over the account will need a full handover.\n- Whatever you decide is fine with me.\n\nThe verb after a clause subject is singular: is, depends, needs.\n\nA that-clause as subject is very formal. You must keep that: The project failed surprised no one is wrong. In most writing, it is more natural to move the clause to the end and put it at the front: It surprised no one that the project failed. Or use the fact that: The fact that the project failed surprised no one.\n\nUse the formal version once in an essay for emphasis, not in every paragraph."
+      }
+    ],
+    "examples": [
+      { "text": "The notion that clients only care about price is simply wrong.", "note": "notion suggests the idea is doubtful" },
+      { "text": "We need to settle the question of whether the current team can handle a second client.", "note": "of + whether, never of + if" },
+      { "text": "That the system works is not in doubt; the issue is how much it costs to run.", "note": "that-clause as subject, formal" },
+      { "text": "Whoever takes over the account will need a proper handover from me." },
+      { "text": "The assumption that the client had approved the budget turned out to be false." },
+      { "text": "It is widely accepted that early feedback saves money.", "note": "it + that-clause at the end: the usual, less formal choice" }
+    ],
+    "language": [
+      { "phrase": "the notion that", "meaning": "the idea that, often an idea you doubt or want to challenge", "example": "I'd push back on the notion that small clients aren't worth the effort." },
+      { "phrase": "the assumption that", "meaning": "something people believe is true without checking", "example": "The plan rests on the assumption that the exchange rate stays stable." },
+      { "phrase": "the question of whether", "meaning": "the open question about if something is true or should happen", "example": "That leaves the question of whether we renew the contract in March." },
+      { "phrase": "that it works is not in doubt", "meaning": "formal: nobody questions that it works", "example": "That the new process works is not in doubt; the real question is cost." },
+      { "phrase": "whoever takes over", "meaning": "the person who takes over, whoever that turns out to be", "example": "Whoever takes over the project will need access to all the files." },
+      { "phrase": "the issue of how", "meaning": "the problem of what method or way to use", "example": "We still haven't solved the issue of how to train people remotely." }
+    ],
+    "mistakes": [
+      { "wrong": "The question of if we should hire more staff is still open.", "right": "The question of whether we should hire more staff is still open.", "why": "After a preposition like of, use whether, not if." },
+      { "wrong": "The fact which the client refused surprised us.", "right": "The fact that the client refused surprised us.", "why": "This is an appositive clause (the client refused is a full sentence), so only that is possible." },
+      { "wrong": "The project was late is not surprising.", "right": "It is not surprising that the project was late.", "why": "A clause subject needs that at the start. The it ... that version is more natural." }
+    ],
+    "practice": [
+      {
+        "id": "l161-p1",
+        "kind": "mc",
+        "prompt": "We rejected the assumption ____ the market would keep growing.",
+        "options": ["that", "which", "what", "whether"],
+        "answer": "that",
+        "accept": [],
+        "explanation": "the market would keep growing is a full sentence that gives the content of the assumption, so use that."
+      },
+      {
+        "id": "l161-p2",
+        "kind": "mc",
+        "prompt": "The board hasn't settled the question ____ to open a second office.",
+        "options": ["of whether", "of if", "that", "about that"],
+        "answer": "of whether",
+        "accept": [],
+        "explanation": "question + of + whether; if cannot follow a preposition."
+      },
+      {
+        "id": "l161-p3",
+        "kind": "mc",
+        "prompt": "____ takes over the project will need full access to the files.",
+        "options": ["Whoever", "Whomever", "Anyone", "Someone"],
+        "answer": "Whoever",
+        "accept": [],
+        "explanation": "Whoever starts a clause that acts as the subject; whomever is an object form."
+      },
+      {
+        "id": "l161-p4",
+        "kind": "mc",
+        "prompt": "____ surprised everyone that the client signed so quickly.",
+        "options": ["It", "That", "What", "This"],
+        "answer": "It",
+        "accept": [],
+        "explanation": "When the that-clause moves to the end, it fills the subject position."
+      },
+      {
+        "id": "l161-p5",
+        "kind": "gap",
+        "prompt": "We still need to discuss the issue of ____ we will pay for the new software. (ask about the method)",
+        "answer": "how",
+        "accept": [],
+        "explanation": "issue of + how asks about the method; the clause keeps statement order."
+      },
+      {
+        "id": "l161-p6",
+        "kind": "gap",
+        "prompt": "____ the new system saves time is not in doubt. (one word that lets a clause be the subject)",
+        "answer": "That",
+        "accept": [],
+        "explanation": "A that-clause can be the subject, but that cannot be left out."
+      },
+      {
+        "id": "l161-p7",
+        "kind": "correct",
+        "prompt": "The question of if we should expand is still open.",
+        "answer": "The question of whether we should expand is still open.",
+        "accept": [],
+        "explanation": "After the preposition of, use whether, not if."
+      },
+      {
+        "id": "l161-p8",
+        "kind": "correct",
+        "prompt": "The client rejected the notion which our prices were too high.",
+        "answer": "The client rejected the notion that our prices were too high.",
+        "accept": [],
+        "explanation": "our prices were too high is a complete sentence giving the content of the notion, so use that, not which."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short, formal paragraph about a debate in your company or industry, for example remote work, AI tools or pricing. Include the notion that or the assumption that, the question of whether or the issue of how, a sentence starting with whoever or whatever, and one that-clause as a subject or with it ... that.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l161-e1",
+        "kind": "mc",
+        "prompt": "We need to look at the issue ____ to train new staff quickly.",
+        "options": ["of how", "how of", "that", "which"],
+        "answer": "of how",
+        "accept": [],
+        "explanation": "issue + of + a wh-word: the issue of how to train."
+      },
+      {
+        "id": "l161-e2",
+        "kind": "gap",
+        "prompt": "The ____ that remote teams are less productive is not supported by the data. (noun starting with n: an idea, often a doubtful one)",
+        "answer": "notion",
+        "accept": [],
+        "explanation": "the notion that + full clause introduces an idea you are about to challenge."
+      },
+      {
+        "id": "l161-e3",
+        "kind": "correct",
+        "prompt": "The project failed was obvious to everyone.",
+        "answer": "That the project failed was obvious to everyone.",
+        "accept": ["It was obvious to everyone that the project failed.", "The fact that the project failed was obvious to everyone."],
+        "explanation": "A clause used as a subject must start with that, or use it ... that."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: noun clauses and appositive clauses", "query": "noun clauses appositive that clause advanced english grammar" },
+      { "type": "youglish", "label": "Hear it: the question of whether", "phrase": "the question of whether" },
+      { "type": "dictionary", "label": "Look up: notion", "word": "notion" }
+    ],
+    "homework": "Read one opinion article or business email today and find two abstract nouns followed by a that-clause (the idea that, the fact that, the risk that). Copy them, then write one sentence about your own work using the same noun."
+  },
+  {
+    "id": "lesson-162",
+    "number": 162,
+    "week": 33,
+    "stage": 4,
+    "focus": "function",
+    "title": "Explaining technical ideas to non-technical clients",
+    "objective": "By the end of this lesson you can explain complex or technical ideas simply, with analogies and practical meaning.",
+    "why": "Clients pay for results they understand. If you can explain a technical point clearly, without jargon and without talking down to people, you win trust, approvals and repeat work.",
+    "warmup": "Think of one technical thing in your work that clients often misunderstand. How would you explain it to a smart friend who works in a totally different field?",
+    "teach": [
+      {
+        "heading": "Start with why it matters to them",
+        "body": "Non-technical clients want to know what something means for them before they want to know how it works. So put the result first, and the mechanism second, only if they need it.\n\n- Weak: We're migrating the database to a new cluster with better indexing.\n- Strong: The short version is that your reports will load in seconds instead of minutes. Here's roughly how.\n\nTwo useful frames:\n\n- The short version is (that) ... gives the one-sentence summary.\n- What this means in practice is (that) ... turns a technical fact into a real effect on their day.\n\nAfter the summary, stop and see if they want more detail. Often they don't."
+      },
+      {
+        "heading": "Use an analogy, and say where it stops",
+        "body": "An analogy compares a technical idea to something from everyday life.\n\n- Think of it like a waiter: the API takes your order to the kitchen and brings back the food.\n- An analogy would be a backup generator: you hope you never need it, but it's there if the power goes out.\n\nThe pattern is think of it like + noun, or think of it as + noun. Not think it like.\n\nChoose analogies from the client's world if you can: a restaurant, a car, a warehouse, a library. Then be honest about the limit: The analogy isn't perfect, but it gives you the idea. This keeps you credible with clients who know a little about the topic."
+      },
+      {
+        "heading": "Remove jargon or define it once",
+        "body": "Jargon is the special vocabulary of your field. It saves time between experts and loses everyone else.\n\nReplace it where you can:\n\n- latency: delay\n- deprecated: no longer supported\n- scalable: able to handle more users without problems\n- bandwidth: capacity\n\nUse in plain English or without getting too technical to signal that a simple version is coming: In plain English, the update closes a door that hackers could use.\n\nIf a term is important, use it once, define it, and then keep using the same word. Do not switch between three different technical names for the same thing."
+      },
+      {
+        "heading": "Check understanding without sounding condescending",
+        "body": "Do you understand? can sound like a teacher talking to a child, and people often say yes even when they don't.\n\nBetter: take responsibility for the clarity yourself, or ask an open question.\n\n- Have I explained that clearly?\n- Which part would be useful to go over again?\n- What questions do you have so far?\n- Let me know if I'm going too fast.\n\nDoes that make sense? is common and friendly, but say it once, not after every sentence. Also avoid simply, obviously and just (you just click here); they make people feel slow if it isn't simple for them."
+      }
+    ],
+    "examples": [
+      { "text": "The short version is that your site will stay online even if one server fails.", "note": "result first" },
+      { "text": "Think of it like a spare tire: you don't use it every day, but you're glad it's there.", "note": "everyday analogy" },
+      { "text": "Without getting too technical, the system makes a copy of your data every hour." },
+      { "text": "What this means in practice is that your team can update prices without calling us." },
+      { "text": "In plain English, the old version is no longer supported, so it won't get security fixes." },
+      { "text": "Have I explained that clearly, or would it help to look at an example?", "note": "checking without talking down" }
+    ],
+    "language": [
+      { "phrase": "think of it like", "meaning": "introduces an everyday comparison that makes an idea easier to understand", "example": "Think of it like a filing cabinet: everything has its own labeled drawer." },
+      { "phrase": "in plain English", "meaning": "in simple words, without technical terms", "example": "In plain English, the update makes your app load twice as fast." },
+      { "phrase": "the short version is", "meaning": "introduces a one-sentence summary before any detail", "example": "The short version is that we need to replace the server this year." },
+      { "phrase": "what this means in practice", "meaning": "the real, day-to-day effect of something", "example": "What this means in practice is that your staff won't need to log in twice." },
+      { "phrase": "an analogy would be", "meaning": "introduces a comparison that explains a difficult idea", "example": "An analogy would be a toll road: you pay a little more, but you get there faster." },
+      { "phrase": "without getting too technical", "meaning": "signals a simple explanation that skips expert detail", "example": "Without getting too technical, the problem was a setting that limited the number of users." }
+    ],
+    "mistakes": [
+      { "wrong": "Do you understand?", "right": "Have I explained that clearly?", "why": "The second question puts the responsibility on you, so it doesn't sound condescending." },
+      { "wrong": "Think it like a highway with more lanes.", "right": "Think of it like a highway with more lanes.", "why": "The fixed pattern is think of it like or think of it as." },
+      { "wrong": "The short version is the server has high latency.", "right": "The short version is that the server is slow to respond.", "why": "A short version should remove jargon, not repeat it." }
+    ],
+    "practice": [
+      {
+        "id": "l162-p1",
+        "kind": "mc",
+        "prompt": "____ it like a waiter: it takes your order to the kitchen and brings back the food.",
+        "options": ["Think of", "Think on", "Imagine of", "Suppose"],
+        "answer": "Think of",
+        "accept": [],
+        "explanation": "The fixed pattern is think of it like or think of it as."
+      },
+      {
+        "id": "l162-p2",
+        "kind": "mc",
+        "prompt": "In plain ____, this update makes your website load twice as fast.",
+        "options": ["English", "talking", "speech", "speaking"],
+        "answer": "English",
+        "accept": [],
+        "explanation": "In plain English is the fixed phrase for a simple, jargon-free version."
+      },
+      {
+        "id": "l162-p3",
+        "kind": "mc",
+        "prompt": "What this means ____ practice is that your team can update prices without calling us.",
+        "options": ["in", "on", "at", "for"],
+        "answer": "in",
+        "accept": [],
+        "explanation": "in practice means in real life, as opposed to in theory."
+      },
+      {
+        "id": "l162-p4",
+        "kind": "mc",
+        "prompt": "Before we move on, ____",
+        "options": ["have I explained that clearly?", "do you understand me?", "is this too hard for you?", "did you get it or not?"],
+        "answer": "have I explained that clearly?",
+        "accept": [],
+        "explanation": "It checks understanding while putting the responsibility on the speaker, so it sounds respectful."
+      },
+      {
+        "id": "l162-p5",
+        "kind": "gap",
+        "prompt": "Without getting too ____, the system copies your data to a second location every hour. (adjective: full of specialist detail)",
+        "answer": "technical",
+        "accept": [],
+        "explanation": "Without getting too technical signals a simple explanation."
+      },
+      {
+        "id": "l162-p6",
+        "kind": "gap",
+        "prompt": "An ____ would be a backup generator: you hope you never need it, but it's there if the power goes out. (noun: a comparison that explains something)",
+        "answer": "analogy",
+        "accept": [],
+        "explanation": "An analogy would be ... introduces an everyday comparison."
+      },
+      {
+        "id": "l162-p7",
+        "kind": "correct",
+        "prompt": "Think it like a highway: more lanes means more traffic can move at once.",
+        "answer": "Think of it like a highway: more lanes means more traffic can move at once.",
+        "accept": ["Think of it as a highway: more lanes means more traffic can move at once."],
+        "explanation": "You need of: think of it like or think of it as."
+      },
+      {
+        "id": "l162-p8",
+        "kind": "correct",
+        "prompt": "What this means in the practice is that you won't need a second license.",
+        "answer": "What this means in practice is that you won't need a second license.",
+        "accept": ["What this means in practice is that you will not need a second license."],
+        "explanation": "In practice has no article."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to explain one technical part of your work to an imaginary client who knows nothing about it. Start with the short version is, give one analogy with think of it like, say what this means in practice, and finish with a respectful check such as have I explained that clearly. Record yourself and listen back.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l162-e1",
+        "kind": "mc",
+        "prompt": "Without getting too ____, the update closes a security gap in the login page.",
+        "options": ["technical", "technically", "technique", "technology"],
+        "answer": "technical",
+        "accept": [],
+        "explanation": "get + adjective: getting too technical."
+      },
+      {
+        "id": "l162-e2",
+        "kind": "gap",
+        "prompt": "____ of it like a library index: it tells the system exactly which shelf to look on. (verb)",
+        "answer": "Think",
+        "accept": [],
+        "explanation": "Think of it like + noun introduces an analogy."
+      },
+      {
+        "id": "l162-e3",
+        "kind": "mc",
+        "prompt": "The most respectful way to check understanding is: ____",
+        "options": ["Which part would be useful to go over again?", "Do you understand what I mean?", "Is that too hard for you?", "Are you following me or not?"],
+        "answer": "Which part would be useful to go over again?",
+        "accept": [],
+        "explanation": "An open question invites the client to say what is unclear without feeling slow."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: explaining technical ideas simply", "query": "how to explain technical concepts to non-technical people" },
+      { "type": "youglish", "label": "Hear it: think of it like", "phrase": "think of it like" },
+      { "type": "dictionary", "label": "Look up: analogy", "word": "analogy" }
+    ],
+    "homework": "Pick one technical term you used with a client or colleague this week. Write a two-sentence explanation of it for a non-expert: one sentence starting with in plain English and one analogy starting with think of it like. Use it the next time the topic comes up."
+  },
+  {
+    "id": "lesson-163",
+    "number": 163,
+    "week": 33,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "Abstract nouns for ideas, priorities and values",
+    "objective": "By the end of this lesson you can discuss ideas, values and systems with precise abstract nouns.",
+    "why": "At C1-C2, you talk about systems, consequences and values, not only things and actions. Precise abstract nouns with the right collocations raise your IELTS Lexical Resource score and make your proposals sound like strategy, not just tasks.",
+    "warmup": "Your company is deciding whether to cut costs by using a cheaper supplier. What are the three biggest questions behind that decision? Try to name them with nouns, not verbs.",
+    "teach": [
+      {
+        "heading": "Structures and viewpoints: framework, perspective",
+        "body": "A framework is a set of rules, ideas or steps that guides decisions. It is the structure behind the work.\n\n- develop / provide / work within a framework\n- a legal framework, a pricing framework, a clear framework for deciding which projects to accept\n\nA perspective is a way of seeing something, usually from a particular position.\n\n- from the client's perspective, from my perspective\n- a fresh / different / long-term perspective\n- your perspective on something (on, not about)\n- put something in perspective: help people see how important it really is\n\nB2 learners often say point of view every time. Perspective is more precise and more formal."
+      },
+      {
+        "heading": "Consequences and priorities: implications, priority",
+        "body": "Implications are the possible effects of a decision or event, especially ones that are not obvious yet. It is usually plural.\n\n- the implications of the new law for small businesses\n- have serious / major / far-reaching implications for\n- consider / think through the implications\n\nNotice the prepositions: the implications OF a decision FOR a group.\n\nA priority is something more important than other things.\n\n- our top priority, a high / low priority\n- make something a priority, give priority to\n- set priorities, get your priorities right\n- verb: prioritize\n\nSay our top priority, not our priority number one."
+      },
+      {
+        "heading": "Values: sustainability, integrity, accountability",
+        "body": "Sustainability means something can continue for a long time without causing damage. It is used for the environment and for business.\n\n- environmental sustainability\n- the long-term sustainability of the business (can it keep going?)\n\nIntegrity means being honest and having strong moral principles. It is uncountable: a person of integrity, act with integrity, not integrities. In tech, data integrity means data is accurate and complete.\n\nAccountability means being responsible for your actions and ready to explain them.\n\n- a culture of accountability\n- take accountability for a mistake\n\nThese words are powerful but abstract. Back them up with a concrete example, or they sound like empty corporate language."
+      },
+      {
+        "heading": "Collocations to memorize",
+        "body": "Abstract nouns sound natural only with the right partners. Learn them as chunks:\n\n- a robust framework, a regulatory framework\n- a fresh perspective, from a global perspective\n- far-reaching implications, financial implications\n- a top priority, competing priorities\n- long-term sustainability, financial sustainability\n- personal integrity, data integrity\n- clear accountability\n\nA good test in writing: if you can replace your noun with thing or stuff, choose a more precise abstract noun. This thing will affect our budget becomes This decision has financial implications for our budget."
+      }
+    ],
+    "examples": [
+      { "text": "From the client's perspective, a two-week delay looks like a lack of commitment." },
+      { "text": "The new data law has far-reaching implications for how we store customer records.", "note": "implications for" },
+      { "text": "We need a clear framework for deciding which projects to accept." },
+      { "text": "Getting the invoices out on time is our top priority this week." },
+      { "text": "Cutting the training budget might save money now, but it threatens the long-term sustainability of the team." },
+      { "text": "She reported her own error to the client, which showed real integrity.", "note": "integrity is uncountable" }
+    ],
+    "language": [
+      { "phrase": "framework", "meaning": "a set of rules, ideas or steps used to guide decisions", "example": "We built a simple framework for deciding which leads to follow up first." },
+      { "phrase": "perspective", "meaning": "a particular way of seeing something", "example": "From the client's perspective, the price increase came out of nowhere." },
+      { "phrase": "implications", "meaning": "possible effects of a decision or event, often not obvious yet", "example": "Have we thought through the implications of this change for our support team?" },
+      { "phrase": "top priority", "meaning": "the most important thing to deal with first", "example": "Fixing the payment bug is our top priority today." },
+      { "phrase": "sustainability", "meaning": "the ability to continue for a long time without causing damage", "example": "Working every weekend is not a recipe for long-term sustainability." },
+      { "phrase": "integrity", "meaning": "honesty and strong moral principles", "example": "He has the integrity to tell clients when they don't need our service." },
+      { "phrase": "accountability", "meaning": "being responsible for your actions and ready to explain them", "example": "Clear owners for each task create real accountability." }
+    ],
+    "mistakes": [
+      { "wrong": "This should be our priority number one.", "right": "This should be our top priority.", "why": "The natural collocation is top priority (or first priority)." },
+      { "wrong": "The decision has big implications to our budget.", "right": "The decision has major implications for our budget.", "why": "Implications takes for; major, serious or far-reaching are stronger collocates than big." },
+      { "wrong": "He showed a lot of integrities.", "right": "He showed a lot of integrity.", "why": "Integrity is uncountable, so it has no plural." }
+    ],
+    "practice": [
+      {
+        "id": "l163-p1",
+        "kind": "mc",
+        "prompt": "From the client's ____, the delay looks like a lack of commitment.",
+        "options": ["perspective", "framework", "priority", "integrity"],
+        "answer": "perspective",
+        "accept": [],
+        "explanation": "from someone's perspective means from their way of seeing things."
+      },
+      {
+        "id": "l163-p2",
+        "kind": "mc",
+        "prompt": "We need a clear ____ for deciding which projects to accept.",
+        "options": ["framework", "perspective", "integrity", "sustainability"],
+        "answer": "framework",
+        "accept": [],
+        "explanation": "A framework is a set of rules or steps that guides decisions."
+      },
+      {
+        "id": "l163-p3",
+        "kind": "mc",
+        "prompt": "The new law has serious ____ for small businesses.",
+        "options": ["implications", "priorities", "frameworks", "perspectives"],
+        "answer": "implications",
+        "accept": [],
+        "explanation": "have serious implications for = have important possible effects on."
+      },
+      {
+        "id": "l163-p4",
+        "kind": "mc",
+        "prompt": "Can you give me your perspective ____ the new pricing model?",
+        "options": ["on", "at", "for", "to"],
+        "answer": "on",
+        "accept": [],
+        "explanation": "a perspective on something."
+      },
+      {
+        "id": "l163-p5",
+        "kind": "gap",
+        "prompt": "Client safety is our top ____. (noun: the most important thing)",
+        "answer": "priority",
+        "accept": [],
+        "explanation": "top priority is the fixed collocation."
+      },
+      {
+        "id": "l163-p6",
+        "kind": "gap",
+        "prompt": "He refused to inflate the numbers; he's a man of real ____. (noun: honesty and strong moral principles)",
+        "answer": "integrity",
+        "accept": [],
+        "explanation": "a person of integrity is honest and principled."
+      },
+      {
+        "id": "l163-p7",
+        "kind": "gap",
+        "prompt": "The long-term ____ of the business depends on keeping costs under control. (noun from sustainable)",
+        "answer": "sustainability",
+        "accept": [],
+        "explanation": "sustainability = the ability to continue over time."
+      },
+      {
+        "id": "l163-p8",
+        "kind": "correct",
+        "prompt": "This change will have far-reaching implications to our pricing.",
+        "answer": "This change will have far-reaching implications for our pricing.",
+        "accept": [],
+        "explanation": "Implications takes for: implications for someone or something."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short note to your manager or a client about one decision your team faces now. Describe it from two perspectives, name its implications, say what the top priority should be, and use at least one of sustainability, integrity or accountability with a concrete example.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l163-e1",
+        "kind": "mc",
+        "prompt": "Cutting the training budget could have serious ____ for quality.",
+        "options": ["implications", "perspectives", "frameworks", "integrities"],
+        "answer": "implications",
+        "accept": [],
+        "explanation": "implications for = possible effects on."
+      },
+      {
+        "id": "l163-e2",
+        "kind": "gap",
+        "prompt": "Talking to the end users gave us a fresh ____ on the problem. (noun: a way of seeing something)",
+        "answer": "perspective",
+        "accept": [],
+        "explanation": "a fresh perspective on something = a new way of seeing it."
+      },
+      {
+        "id": "l163-e3",
+        "kind": "correct",
+        "prompt": "She showed great integrities when she reported her own mistake.",
+        "answer": "She showed great integrity when she reported her own mistake.",
+        "accept": [],
+        "explanation": "Integrity is uncountable, so it has no plural."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: implication", "word": "implication" },
+      { "type": "youglish", "label": "Hear it: top priority", "phrase": "top priority" },
+      { "type": "youtube", "label": "Watch: abstract nouns for advanced speakers", "query": "abstract nouns advanced english vocabulary ielts" }
+    ],
+    "homework": "In your next work email or message, replace one vague word (thing, stuff, issue) with a precise abstract noun from today, for example the implications for, from the client's perspective or our top priority. Note the sentence in your phone."
+  },
+  {
+    "id": "lesson-164",
+    "number": 164,
+    "week": 33,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Speaking: the pronunciation criterion",
+    "objective": "By the end of this lesson you can understand how IELTS assesses pronunciation and which features raise your score.",
+    "why": "Pronunciation is a quarter of your Speaking score, and many strong candidates lose a band here by worrying about their accent instead of the features examiners actually reward.",
+    "warmup": "When you listen to a recording of yourself in English, what do you notice first: your accent, your speed, or how easy you are to follow?",
+    "teach": [
+      {
+        "heading": "Intelligibility, not accent",
+        "body": "IELTS Speaking has four criteria with equal weight: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, and Pronunciation. So pronunciation is one quarter of your score.\n\nThe key idea is intelligibility: how easily the examiner can understand you. You do not need to sound American or British.\n\n- At band 8, your L1 accent (the accent from your first language) has only a minimal effect on intelligibility.\n- At band 9, your accent has no effect on intelligibility at all.\n\nSo an accent is not penalized. What lowers the score is anything that makes you harder to understand."
+      },
+      {
+        "heading": "The features examiners listen for",
+        "body": "The descriptors talk about a range of phonological features, which means the tools of spoken English beyond single sounds:\n\n- Word stress: DEvelop is wrong, deVElop is right.\n- Sentence stress: stressing the key words in a sentence.\n- Rhythm: English stresses key words and shortens small words like to, of, and.\n- Intonation: the rise and fall of your voice to show meaning and attitude.\n- Chunking: grouping words into meaningful units with short pauses between them.\n- Connected speech: linking words naturally, so look at it sounds like one smooth unit.\n\nBand 9 uses a full range of these features, flexibly, all the way through the test. Band 6 uses some of them, but control is not consistent."
+      },
+      {
+        "heading": "Effort for the listener",
+        "body": "Examiners ask: how much effort do I need to understand this person?\n\n- Band 6: generally understood without much effort.\n- Band 8: easily understood throughout.\n- Band 9: effortlessly understood throughout.\n\nWhat creates effort:\n\n- speaking too fast, especially when nervous\n- flat intonation, so the listener can't hear what is important\n- pausing in the middle of a chunk (the new / policy) instead of between chunks (the new policy / will help)\n- swallowed word endings, like -ed and -s\n- wrong stress on key words\n\nNotice that none of these are about accent."
+      },
+      {
+        "heading": "How to raise your pronunciation score",
+        "body": "To move from band 7 to 8 and 9, show that you use features flexibly to express meaning, not just to say words correctly.\n\n- Contrastive stress: I didn't say the PRICE was wrong; I said the DATE was.\n- Intonation for attitude: a fall for certainty, a fall-rise for reservation (Well, it's POSsible ...).\n- Chunking in long Part 3 answers, so your argument is easy to follow.\n\nPractice: record a two-minute Part 2 answer. Listen once only for chunking (are your pauses between groups of words?) and once only for stress (can you hear the key words?). Fix one feature at a time."
+      }
+    ],
+    "examples": [
+      { "text": "The candidate has a clear L1 accent, but it has minimal effect on intelligibility.", "note": "typical band 8 comment" },
+      { "text": "In my view / the biggest problem / isn't cost, / it's time.", "note": "chunking: pauses between meaningful groups" },
+      { "text": "I didn't say people SHOULDN'T work from home; I said they shouldn't do it EVERY day.", "note": "stress used to show contrast" },
+      { "text": "Well, that's POSsible, I suppose.", "note": "fall-rise intonation shows doubt" },
+      { "text": "A band 9 speaker uses a full range of features flexibly and is effortless to understand." }
+    ],
+    "language": [
+      { "phrase": "intelligibility", "meaning": "how easy it is for a listener to understand your speech", "example": "The examiner cares about intelligibility, not whether you sound American." },
+      { "phrase": "a full range of features", "meaning": "IELTS: using all the tools of spoken English, like stress, rhythm and intonation", "example": "To reach band 9, you need a full range of features, not just clear sounds." },
+      { "phrase": "flexible use", "meaning": "changing stress and intonation to fit the meaning you want", "example": "Flexible use of stress lets you highlight the one word that matters." },
+      { "phrase": "effort to understand", "meaning": "how hard the listener has to work to follow you", "example": "If I speak too fast, the examiner needs more effort to understand me." },
+      { "phrase": "chunking", "meaning": "grouping words into meaningful units with short pauses between them", "example": "Good chunking makes a long Part 3 answer much easier to follow." },
+      { "phrase": "L1 accent", "meaning": "the accent that comes from your first language", "example": "An L1 accent is fine as long as it doesn't reduce intelligibility." }
+    ],
+    "mistakes": [
+      { "wrong": "I need to lose my accent to get band 8.", "right": "I need to be easy to understand to get band 8; my accent can stay.", "why": "IELTS assesses intelligibility, not accent. An L1 accent is not penalized." },
+      { "wrong": "If I speak very fast, I'll sound fluent and score higher.", "right": "If I speak at a steady pace and pause between chunks, I'll be easier to follow and score higher.", "why": "Rushed speech increases the listener's effort, which lowers the pronunciation score." },
+      { "wrong": "Pronouncing single words perfectly is enough for band 9.", "right": "Band 9 needs stress, rhythm, intonation and chunking used flexibly across whole answers.", "why": "The criterion is about a full range of features, not just individual sounds." }
+    ],
+    "practice": [
+      {
+        "id": "l164-p1",
+        "kind": "mc",
+        "prompt": "In IELTS Speaking, pronunciation is judged mainly on ____.",
+        "options": ["intelligibility", "how American you sound", "how fast you speak", "how rare your words are"],
+        "answer": "intelligibility",
+        "accept": [],
+        "explanation": "The key question is how easily the examiner can understand you."
+      },
+      {
+        "id": "l164-p2",
+        "kind": "mc",
+        "prompt": "Pronunciation counts for ____ of your Speaking score.",
+        "options": ["one quarter", "one half", "one third", "one tenth"],
+        "answer": "one quarter",
+        "accept": [],
+        "explanation": "There are four criteria with equal weight, so pronunciation is 25%."
+      },
+      {
+        "id": "l164-p3",
+        "kind": "mc",
+        "prompt": "Grouping words into meaningful units with short pauses between them is called ____.",
+        "options": ["chunking", "linking", "word stress", "intonation"],
+        "answer": "chunking",
+        "accept": [],
+        "explanation": "Chunking means pausing between meaningful groups of words, not in the middle of them."
+      },
+      {
+        "id": "l164-p4",
+        "kind": "mc",
+        "prompt": "An L1 accent lowers your score only when it ____.",
+        "options": ["reduces intelligibility", "is noticeable", "is not American", "is not British"],
+        "answer": "reduces intelligibility",
+        "accept": [],
+        "explanation": "Accent is not penalized unless it makes you harder to understand."
+      },
+      {
+        "id": "l164-p5",
+        "kind": "gap",
+        "prompt": "At band 9, the candidate can be ____ understood throughout. (adverb: with no effort at all)",
+        "answer": "effortlessly",
+        "accept": [],
+        "explanation": "Band 9: effortlessly understood; band 8: easily understood."
+      },
+      {
+        "id": "l164-p6",
+        "kind": "gap",
+        "prompt": "At band 6, the listener can generally understand the candidate without much ____. (noun)",
+        "answer": "effort",
+        "accept": [],
+        "explanation": "The descriptors measure how much effort the listener needs."
+      },
+      {
+        "id": "l164-p7",
+        "kind": "gap",
+        "prompt": "High-band candidates make ____ use of stress and intonation to show meaning. (adjective: able to change to fit the situation)",
+        "answer": "flexible",
+        "accept": [],
+        "explanation": "flexible use = changing stress and intonation to fit the meaning."
+      },
+      {
+        "id": "l164-p8",
+        "kind": "correct",
+        "prompt": "In IELTS, a native-like accent is required for band 9.",
+        "answer": "In IELTS, a native-like accent is not required for band 9.",
+        "accept": ["In IELTS, a native-like accent isn't required for band 9."],
+        "explanation": "Band 9 requires that your accent has no effect on intelligibility, not that it sounds native."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer this Part 3 question aloud for about one minute: How has technology changed the way people work? Mark your pauses with chunking in mind, stress the key word in each idea, and use contrastive stress at least once. Record it, then describe your own pronunciation in a few sentences using intelligibility, chunking and effort to understand.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l164-e1",
+        "kind": "mc",
+        "prompt": "The examiner rates pronunciation mainly by how much ____ the listener needs to understand you.",
+        "options": ["effort", "accent", "speed", "grammar"],
+        "answer": "effort",
+        "accept": [],
+        "explanation": "Band levels describe how much effort the listener needs: without much effort, easily, effortlessly."
+      },
+      {
+        "id": "l164-e2",
+        "kind": "gap",
+        "prompt": "Pausing at natural boundaries, between groups of words, is called ____. (noun)",
+        "answer": "chunking",
+        "accept": [],
+        "explanation": "Chunking makes long answers easy to follow."
+      },
+      {
+        "id": "l164-e3",
+        "kind": "correct",
+        "prompt": "Your L1 accent is penalized as long as you are easy to understand.",
+        "answer": "Your L1 accent is not penalized as long as you are easy to understand.",
+        "accept": ["Your L1 accent isn't penalized as long as you are easy to understand.", "Your L1 accent isn't penalized as long as you're easy to understand.", "Your L1 accent is not penalized as long as you're easy to understand."],
+        "explanation": "IELTS assesses intelligibility; an accent that doesn't reduce it is not penalized."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Read: IELTS scoring in detail", "id": "src-28" },
+      { "type": "youtube", "label": "Watch: the pronunciation criterion explained", "query": "ielts speaking pronunciation band descriptors explained band 8 9" },
+      { "type": "youglish", "label": "Hear it: intelligibility", "phrase": "intelligibility" }
+    ],
+    "homework": "Record yourself answering one Part 2 cue card for two minutes. Listen back once and mark every place you paused in the middle of a chunk. Then record the same answer again with pauses only between meaningful groups."
+  },
+  {
+    "id": "lesson-165",
+    "number": 165,
+    "week": 33,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Metaphor in everyday speech",
+    "objective": "By the end of this lesson you can understand and use the everyday metaphors that run through American conversation.",
+    "why": "Americans use these metaphors constantly in meetings and calls, often without noticing. If you miss them, you miss the meaning; if you use them well, you sound natural and relaxed.",
+    "warmup": "In your first language, how do people say they are extremely busy? Is it connected to water, fire, weight or something else?",
+    "teach": [
+      {
+        "heading": "Everyday metaphors are not poetry",
+        "body": "A metaphor describes one thing in terms of another. In daily American English, many common expressions are metaphors that people no longer even notice.\n\nBeing busy is often described as water that is too deep:\n\n- I'm drowning in emails. (far too many)\n- I'm swamped this week.\n- I'm underwater with this project.\n- I'm just trying to keep my head above water. (only just managing)\n\nThese are normal in meetings and messages with colleagues. They are informal but not rude, so they are fine with clients you know well."
+      },
+      {
+        "heading": "Decisions and choices",
+        "body": "Decisions are often described as roads, food or battles.\n\n- We're at a crossroads: we have to choose between two very different directions.\n- That idea got shot down: it was rejected quickly, often in a meeting. Note the passive with got, and you need down. Our idea was shot means something very different.\n- It's a recipe for disaster: this combination will almost certainly fail. Always recipe for, not recipe of.\n\nExample: Launching with no testing and a two-person team is a recipe for disaster."
+      },
+      {
+        "heading": "Responsibility and change",
+        "body": "Responsibility is often a ball in a game.\n\n- The ball is in your court: it's your turn to act or decide. Use it after you have done your part: We've sent the revised quote, so the ball is in their court.\n- Drop the ball: fail to do your part.\n\nChange is often movement.\n\n- A moving target: a goal or requirement that keeps changing, so it's hard to hit. The requirements are a moving target.\n- Shift gears: change what you are focusing on.\n\nThese are fixed phrases. Don't change the words: in your court, not in your field or on your court."
+      },
+      {
+        "heading": "Using metaphors well with international clients",
+        "body": "Metaphors make you sound natural, but they can confuse people whose English is not strong or who come from other cultures.\n\nThree rules:\n\n- One metaphor per point is enough. Three in one sentence sounds like a parody.\n- With international clients, add a plain version after it: The ball is in your court now, so the decision is yours.\n- Watch the tone. I'm drowning in emails is a friendly complaint to a colleague, but with a client it can sound like their emails are a burden. Say We're very busy this week, but I'll reply by Thursday.\n\nListen for these metaphors in podcasts and meetings: once you notice them, you'll hear them everywhere."
+      }
+    ],
+    "examples": [
+      { "text": "Sorry for the slow reply, I've been drowning in emails since the launch.", "note": "to a colleague" },
+      { "text": "I suggested a four-day week, but it got shot down in about thirty seconds." },
+      { "text": "We're at a crossroads: we either grow fast or stay small and specialized." },
+      { "text": "Changing the scope a week before launch is a recipe for disaster." },
+      { "text": "We've sent our final offer, so the ball is in their court now." },
+      { "text": "The budget is a moving target, so we've built in some flexibility.", "note": "it keeps changing" }
+    ],
+    "language": [
+      { "phrase": "I'm drowning in emails", "meaning": "I have far too many emails to deal with", "example": "I'm drowning in emails after the trip, so can we talk tomorrow?" },
+      { "phrase": "that idea got shot down", "meaning": "the idea was quickly rejected", "example": "I proposed a price increase, but that idea got shot down by finance." },
+      { "phrase": "we're at a crossroads", "meaning": "we must choose between very different directions", "example": "We're at a crossroads: either we hire more people or we turn down new work." },
+      { "phrase": "it's a recipe for disaster", "meaning": "this situation will almost certainly go badly", "example": "No contract and no deposit? It's a recipe for disaster." },
+      { "phrase": "the ball is in your court", "meaning": "it's your turn to act or decide", "example": "I've shared all the options, so the ball is in your court." },
+      { "phrase": "a moving target", "meaning": "a goal or requirement that keeps changing", "example": "The launch date has been a moving target all year." }
+    ],
+    "mistakes": [
+      { "wrong": "I'm drowning of emails this week.", "right": "I'm drowning in emails this week.", "why": "The fixed phrase is drowning in something." },
+      { "wrong": "The ball is on your court now.", "right": "The ball is in your court now.", "why": "Use in: the ball is in your court. Don't change the words of a fixed metaphor." },
+      { "wrong": "My idea was shot in the meeting.", "right": "My idea got shot down in the meeting.", "why": "Without down, shot sounds literal. The metaphor is shoot down / get shot down." }
+    ],
+    "practice": [
+      {
+        "id": "l165-p1",
+        "kind": "mc",
+        "prompt": "I can't take on anything else this week. I'm ____ in emails.",
+        "options": ["drowning", "diving", "flooding", "raining"],
+        "answer": "drowning",
+        "accept": [],
+        "explanation": "drowning in something = having far too much of it."
+      },
+      {
+        "id": "l165-p2",
+        "kind": "mc",
+        "prompt": "We've sent the revised quote, so the ball is in their ____.",
+        "options": ["court", "field", "corner", "game"],
+        "answer": "court",
+        "accept": [],
+        "explanation": "The ball is in your/their court = it's your/their turn to act."
+      },
+      {
+        "id": "l165-p3",
+        "kind": "mc",
+        "prompt": "Launching with no testing and a two-person team is a recipe ____ disaster.",
+        "options": ["for", "of", "to", "with"],
+        "answer": "for",
+        "accept": [],
+        "explanation": "The fixed phrase is a recipe for disaster."
+      },
+      {
+        "id": "l165-p4",
+        "kind": "mc",
+        "prompt": "If a goal is a moving target, it ____.",
+        "options": ["keeps changing", "is easy to reach", "is very far away", "has been canceled"],
+        "answer": "keeps changing",
+        "accept": [],
+        "explanation": "A moving target is hard to hit because it keeps changing."
+      },
+      {
+        "id": "l165-p5",
+        "kind": "gap",
+        "prompt": "I suggested a four-day week, but the idea got ____ down in about thirty seconds. (shoot)",
+        "answer": "shot",
+        "accept": [],
+        "explanation": "get shot down = be rejected quickly."
+      },
+      {
+        "id": "l165-p6",
+        "kind": "gap",
+        "prompt": "The company is at a ____: we either grow fast or stay small and specialized. (noun: a place where two roads cross)",
+        "answer": "crossroads",
+        "accept": [],
+        "explanation": "at a crossroads = facing a choice between very different directions."
+      },
+      {
+        "id": "l165-p7",
+        "kind": "correct",
+        "prompt": "The ball is in your field now, so let us know what you decide.",
+        "answer": "The ball is in your court now, so let us know what you decide.",
+        "accept": [],
+        "explanation": "The fixed metaphor is the ball is in your court."
+      },
+      {
+        "id": "l165-p8",
+        "kind": "correct",
+        "prompt": "It's a recipe of disaster to change the scope a week before launch.",
+        "answer": "It's a recipe for disaster to change the scope a week before launch.",
+        "accept": ["It is a recipe for disaster to change the scope a week before launch."],
+        "explanation": "Always a recipe for disaster."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to tell a colleague, out loud, about your week at work. Use at least four of the metaphors: drowning in, got shot down, at a crossroads, a recipe for disaster, the ball is in your court, a moving target. After each one, add a plain sentence that says the same thing, as you would for an international client.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l165-e1",
+        "kind": "mc",
+        "prompt": "I've sent my comments on the draft, so the ball is in your ____.",
+        "options": ["court", "field", "corner", "pocket"],
+        "answer": "court",
+        "accept": [],
+        "explanation": "The ball is in your court = it's your turn to act."
+      },
+      {
+        "id": "l165-e2",
+        "kind": "gap",
+        "prompt": "The requirements keep changing; it's a ____ target. (adjective)",
+        "answer": "moving",
+        "accept": [],
+        "explanation": "a moving target = something that keeps changing."
+      },
+      {
+        "id": "l165-e3",
+        "kind": "gap",
+        "prompt": "Cutting the budget and the timeline at the same time is a ____ for disaster. (noun)",
+        "answer": "recipe",
+        "accept": [],
+        "explanation": "a recipe for disaster = something that will almost certainly go badly."
+      }
+    ],
+    "resources": [
+      { "type": "youglish", "label": "Hear it: the ball is in your court", "phrase": "ball is in your court" },
+      { "type": "youtube", "label": "Watch: everyday metaphors in American English", "query": "everyday metaphors idioms american english conversation work" },
+      { "type": "dictionary", "label": "Look up: crossroads", "word": "crossroads" }
+    ],
+    "homework": "Listen to 10 minutes of a business podcast or a work call today and write down every metaphor you notice, even small ones. Pick one you didn't know and use it in a message to a colleague."
+  },
+  {
+    "id": "lesson-166",
+    "number": 166,
+    "week": 34,
+    "stage": 4,
+    "focus": "grammar",
+    "title": "Advanced causatives: see to it that, be made to, get things moving",
+    "objective": "By the end of this lesson you can talk about arranging, forcing and allowing actions with advanced causative patterns, building on have and get something done.",
+    "why": "Managing clients and teams is about who makes what happen. Advanced causatives let you promise results (we'll see to it that), describe pressure (we were made to wait) and report problems (we had our account suspended) precisely.",
+    "warmup": "Think of something you arranged for someone else to do this week, and something you were forced to do. How did you say those in English?",
+    "teach": [
+      {
+        "heading": "Quick review: have and get",
+        "body": "You already know these patterns:\n\n- have + object + past participle: arrange a service. We had the logo redesigned.\n- get + object + past participle: same idea, a bit more informal, often with effort. We finally got the contract signed.\n- have + person + base verb: give an instruction. I'll have Maria send you the file.\n- get + person + to + verb: persuade. I got the vendor to lower the price.\n\nThe key difference in form: have someone do (no to), get someone to do (with to).\n\nHave the team look into it is a very useful client phrase: it means you will give the task to your team, so the client knows it is handled."
+      },
+      {
+        "heading": "Passive make: be made to do",
+        "body": "Make + person + base verb means force someone to do something. There is no to in the active.\n\n- They made us wait for two hours.\n\nIn the passive, to comes back. This surprises many learners.\n\n- We were made to wait for two hours.\n- New staff are made to sign an NDA on day one.\n\nUse it when you want to focus on the person who was forced, not on who forced them. It often sounds like a complaint: We were made to redo the whole report.\n\nAlso common: be made to feel: We were made to feel very welcome."
+      },
+      {
+        "heading": "see to it that: taking responsibility for a result",
+        "body": "See to it that + clause means make sure that something happens, and take personal responsibility for it. It is formal and reassuring, perfect for an apology or a promise to a client.\n\n- We'll see to it that the invoice is corrected today.\n- I'll personally see to it that this doesn't happen again.\n\nThe clause after that uses the present tense even though the meaning is future: see to it that it doesn't happen again, not won't happen.\n\nDon't drop to it: we'll see that the invoice is corrected is possible, but see to it that is the strong, fixed form. On its own, I'll see to it means I'll take care of it."
+      },
+      {
+        "heading": "-ing causatives and have for things that happen to you",
+        "body": "get + object + -ing means start something moving.\n\n- Let's get things moving. We need to get the project running again.\n\nwon't have + person + -ing means won't allow it. It is firm but caring or strict.\n\n- I won't have you working weekends. I won't have people talking to clients like that.\n\nhave + object + past participle can also describe something bad that happened to you, which you did not arrange.\n\n- We had our account suspended. She had her laptop stolen.\n\nContext tells you the meaning: We had the office painted (arranged) vs We had our website hacked (it happened to us)."
+      }
+    ],
+    "examples": [
+      { "text": "I'll have the team look into it and get back to you by noon.", "note": "have + person + base verb" },
+      { "text": "We were made to wait at the gate for over an hour.", "note": "passive make needs to" },
+      { "text": "We'll see to it that the corrected invoice reaches you today.", "note": "a firm promise" },
+      { "text": "We need a decision by Friday to get things moving again." },
+      { "text": "Last month we had our account suspended over a billing error.", "note": "something that happened to us" },
+      { "text": "You've done enough this month. I won't have you working weekends." }
+    ],
+    "language": [
+      { "phrase": "we'll see to it that", "meaning": "we promise to make sure that something happens", "example": "We'll see to it that your order ships first thing tomorrow." },
+      { "phrase": "we were made to wait", "meaning": "we were forced to wait", "example": "We were made to wait three weeks for a simple approval." },
+      { "phrase": "get things moving", "meaning": "start a process or make it progress again", "example": "A quick call with legal should get things moving." },
+      { "phrase": "we had our account suspended", "meaning": "our account was suspended (it happened to us)", "example": "We had our account suspended because a card payment failed." },
+      { "phrase": "I won't have you working weekends", "meaning": "I will not allow you to work weekends", "example": "The deadline can move. I won't have you working weekends for it." },
+      { "phrase": "have the team look into it", "meaning": "ask the team to investigate the problem", "example": "Thanks for flagging this. I'll have the team look into it today." }
+    ],
+    "mistakes": [
+      { "wrong": "They made us to wait for two hours.", "right": "They made us wait for two hours.", "why": "Active make + person + base verb, with no to." },
+      { "wrong": "We were made wait for two hours.", "right": "We were made to wait for two hours.", "why": "In the passive, make needs to before the verb." },
+      { "wrong": "I'll have Maria to send you the file.", "right": "I'll have Maria send you the file.", "why": "have + person + base verb, no to. With get, you need to: get Maria to send." }
+    ],
+    "practice": [
+      {
+        "id": "l166-p1",
+        "kind": "mc",
+        "prompt": "I'll ____ the team look into it this afternoon.",
+        "options": ["have", "get", "ask", "see to it"],
+        "answer": "have",
+        "accept": [],
+        "explanation": "have + person + base verb; get and ask would need to: get the team to look."
+      },
+      {
+        "id": "l166-p2",
+        "kind": "mc",
+        "prompt": "We were made ____ for two hours before anyone spoke to us.",
+        "options": ["to wait", "wait", "waiting", "waited"],
+        "answer": "to wait",
+        "accept": [],
+        "explanation": "Passive make: be made to do something."
+      },
+      {
+        "id": "l166-p3",
+        "kind": "mc",
+        "prompt": "Don't worry. We'll see ____ that the error is fixed before Friday.",
+        "options": ["to it", "it", "to", "at it"],
+        "answer": "to it",
+        "accept": [],
+        "explanation": "The fixed form is see to it that."
+      },
+      {
+        "id": "l166-p4",
+        "kind": "mc",
+        "prompt": "Last month we ____ suspended because of an unpaid invoice.",
+        "options": ["had our account", "had suspended our account", "made our account", "got our account to be"],
+        "answer": "had our account",
+        "accept": [],
+        "explanation": "have + object + past participle for something that happened to us."
+      },
+      {
+        "id": "l166-p5",
+        "kind": "gap",
+        "prompt": "We need a decision today to get things ____ again. (move)",
+        "answer": "moving",
+        "accept": [],
+        "explanation": "get + object + -ing = start something moving."
+      },
+      {
+        "id": "l166-p6",
+        "kind": "gap",
+        "prompt": "I finally got the supplier ____ the price by 10%. (lower)",
+        "answer": "to lower",
+        "accept": [],
+        "explanation": "get + person + to + verb = persuade someone."
+      },
+      {
+        "id": "l166-p7",
+        "kind": "correct",
+        "prompt": "The new hires were made sign the contract on their first day.",
+        "answer": "The new hires were made to sign the contract on their first day.",
+        "accept": [],
+        "explanation": "Passive make needs to: were made to sign."
+      },
+      {
+        "id": "l166-p8",
+        "kind": "correct",
+        "prompt": "I won't have you to work this weekend, so take the time off.",
+        "answer": "I won't have you working this weekend, so take the time off.",
+        "accept": ["I will not have you working this weekend, so take the time off."],
+        "explanation": "won't have + person + -ing means won't allow."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short email to a client after a problem, such as a delay or a billing error. Explain what happened (we had our ... or we were made to ...), say what you'll do (I'll have the team look into it), make a promise with we'll see to it that, and end with how you'll get things moving again.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l166-e1",
+        "kind": "mc",
+        "prompt": "The passengers were made ____ the plane and wait in the terminal.",
+        "options": ["to leave", "leave", "leaving", "left"],
+        "answer": "to leave",
+        "accept": [],
+        "explanation": "In the passive, make needs to: be made to leave."
+      },
+      {
+        "id": "l166-e2",
+        "kind": "gap",
+        "prompt": "We will ____ to it that your account is restored by tomorrow morning. (verb)",
+        "answer": "see",
+        "accept": [],
+        "explanation": "see to it that = make sure and take responsibility."
+      },
+      {
+        "id": "l166-e3",
+        "kind": "correct",
+        "prompt": "Yesterday we had suspended our account by the bank.",
+        "answer": "Yesterday we had our account suspended by the bank.",
+        "accept": [],
+        "explanation": "have + object + past participle: had our account suspended."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: advanced causatives have, get and make", "query": "causative have get make passive advanced english grammar" },
+      { "type": "youglish", "label": "Hear it: see to it that", "phrase": "see to it that" },
+      { "type": "dictionary", "label": "Look up: causative", "word": "causative" }
+    ],
+    "homework": "The next time someone reports a problem to you, reply with two causatives: I'll have [person] look into it, and we'll see to it that ... Write the two sentences in your notes tonight, ready to use."
+  },
+  {
+    "id": "lesson-167",
+    "number": 167,
+    "week": 34,
+    "stage": 4,
+    "focus": "function",
+    "title": "Delegating and managing vendors",
+    "objective": "By the end of this lesson you can delegate tasks to contractors and vendors with clear expectations and follow-up.",
+    "why": "Most vendor problems start with vague instructions. Clear delegation language gets the right result the first time and lets you stay in control without micromanaging.",
+    "warmup": "Think of the last time a contractor or colleague delivered something different from what you expected. What did you forget to say at the start?",
+    "teach": [
+      {
+        "heading": "Define the task and the outcome",
+        "body": "Good delegation says what done looks like, not just what to do.\n\n- I'd like you to own the website migration. (own = take full responsibility from start to finish)\n- The expectation is that every page loads in under two seconds and nothing breaks for users.\n\nInclude three things:\n\n- the result (what success looks like)\n- the limits (budget, tools, brand rules)\n- the reason (why it matters), so they can make good choices on their own\n\nB2 speakers often give only the task: Please do the migration. The vendor then guesses the standard, and you get rework."
+      },
+      {
+        "heading": "Deadlines and check-ins",
+        "body": "Make deadlines specific, with a day, a time and, with international vendors, a time zone.\n\n- by end of day Thursday, Eastern time\n- by 5 p.m. Pacific on the 14th\n\nUse by for a deadline, not until. By Friday means no later than Friday. Until Friday means the action continues up to Friday.\n\nAgree on check-ins at the start, so follow-up doesn't feel like pressure later:\n\n- Let's do a quick check-in on Wednesday.\n- Keep me in the loop: cc me on anything that goes to the client.\n\nKeep me in the loop means keep me informed, not ask me before every step."
+      },
+      {
+        "heading": "Give authority to decide",
+        "body": "If people must ask you about everything, you become the bottleneck. Say clearly what they can decide alone.\n\n- You have the authority to approve changes up to $500.\n- I trust your judgment on the design details.\n- Anything above that, check with me first.\n\nI trust your judgment is powerful: it shows respect and gives ownership. Note the American spelling judgment.\n\nGiving authority is not the same as disappearing. You still set the outcome and the limits; they choose the route."
+      },
+      {
+        "heading": "Follow up without micromanaging",
+        "body": "Micromanaging means checking and controlling every small detail. It slows people down and tells them you don't trust them.\n\nInstead, ask about obstacles and progress:\n\n- Let me know if you hit any blockers. (a blocker = something that stops progress)\n- How's it tracking against Friday?\n- Is there anything you need from me?\n\nAvoid accusing questions like Why isn't this done yet? If something is late, start with facts: The draft was due yesterday and I haven't seen it. What happened, and what's the new date?"
+      }
+    ],
+    "examples": [
+      { "text": "I'd like you to own the vendor relationship, including the weekly calls." },
+      { "text": "The expectation is that the final files are print-ready, with no further edits from us." },
+      { "text": "Please send the revised estimate by end of day Thursday, Eastern time.", "note": "by + specific time + time zone" },
+      { "text": "You have the authority to approve changes up to $500; anything above that, check with me first." },
+      { "text": "Keep me in the loop, and let me know if you hit any blockers." },
+      { "text": "You know this market better than I do, so I trust your judgment on pricing." }
+    ],
+    "language": [
+      { "phrase": "I'd like you to own", "meaning": "I want you to take full responsibility for something", "example": "I'd like you to own the onboarding for this client." },
+      { "phrase": "the expectation is", "meaning": "introduces the standard or result you expect", "example": "The expectation is that all bugs are logged within 24 hours." },
+      { "phrase": "by end of day", "meaning": "before the working day finishes (often written EOD)", "example": "Can you send me the updated numbers by end of day?" },
+      { "phrase": "keep me in the loop", "meaning": "keep me informed about what's happening", "example": "Go ahead with the supplier, but keep me in the loop." },
+      { "phrase": "let me know if you hit any blockers", "meaning": "tell me if anything stops your progress", "example": "That's everything for now. Let me know if you hit any blockers." },
+      { "phrase": "I trust your judgment", "meaning": "I believe you will make good decisions on this", "example": "You've done this before, so I trust your judgment on the timeline." }
+    ],
+    "mistakes": [
+      { "wrong": "Please finish the report until Friday.", "right": "Please finish the report by Friday.", "why": "Use by for a deadline. Until means the action continues up to that time." },
+      { "wrong": "Do it however you want, I don't care.", "right": "I trust your judgment on this, so it's your call.", "why": "Both give freedom, but the first sounds like you are not interested; the second shows trust." },
+      { "wrong": "Why isn't it done yet? Send me updates every hour.", "right": "Let's do a quick check-in on Wednesday, and let me know if you hit any blockers.", "why": "Agreed check-ins and questions about obstacles keep control without micromanaging." }
+    ],
+    "practice": [
+      {
+        "id": "l167-p1",
+        "kind": "mc",
+        "prompt": "I'd like you to ____ the website migration from start to finish.",
+        "options": ["own", "possess", "hold", "belong"],
+        "answer": "own",
+        "accept": [],
+        "explanation": "own a task = take full responsibility for it."
+      },
+      {
+        "id": "l167-p2",
+        "kind": "mc",
+        "prompt": "Please keep me ____ the loop if the client changes anything.",
+        "options": ["in", "on", "at", "inside"],
+        "answer": "in",
+        "accept": [],
+        "explanation": "The fixed phrase is keep someone in the loop."
+      },
+      {
+        "id": "l167-p3",
+        "kind": "mc",
+        "prompt": "Let me know if you ____ any blockers.",
+        "options": ["hit", "beat", "crash", "knock"],
+        "answer": "hit",
+        "accept": [],
+        "explanation": "hit a blocker = meet something that stops progress."
+      },
+      {
+        "id": "l167-p4",
+        "kind": "mc",
+        "prompt": "The clearest deadline for an international vendor is: ____",
+        "options": ["Please send it by end of day Thursday, Eastern time.", "Please send it soon.", "Send it when you can, ideally quickly.", "Send it ASAP or so."],
+        "answer": "Please send it by end of day Thursday, Eastern time.",
+        "accept": [],
+        "explanation": "A clear deadline has a day, a time and a time zone."
+      },
+      {
+        "id": "l167-p5",
+        "kind": "gap",
+        "prompt": "The ____ is that every page loads in under two seconds. (noun from expect)",
+        "answer": "expectation",
+        "accept": [],
+        "explanation": "The expectation is ... states the standard you want."
+      },
+      {
+        "id": "l167-p6",
+        "kind": "gap",
+        "prompt": "You know this area better than I do, so I trust your ____. (noun: ability to make good decisions)",
+        "answer": "judgment",
+        "accept": ["judgement"],
+        "explanation": "I trust your judgment gives the person authority to decide."
+      },
+      {
+        "id": "l167-p7",
+        "kind": "correct",
+        "prompt": "Please send the report until end of day Friday.",
+        "answer": "Please send the report by end of day Friday.",
+        "accept": [],
+        "explanation": "Use by for a deadline, not until."
+      },
+      {
+        "id": "l167-p8",
+        "kind": "correct",
+        "prompt": "Keep me on the loop about any changes to the schedule.",
+        "answer": "Keep me in the loop about any changes to the schedule.",
+        "accept": [],
+        "explanation": "The fixed phrase is in the loop."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short delegation message to a contractor or vendor for a real task in your work. Say what you'd like them to own, state the expectation, give a deadline with by and a time zone, say what they can decide alone, and ask them to keep you in the loop and flag any blockers.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l167-e1",
+        "kind": "mc",
+        "prompt": "I'd like you to ____ the vendor relationship, including the weekly calls.",
+        "options": ["own", "possess", "belong", "keep up"],
+        "answer": "own",
+        "accept": [],
+        "explanation": "own something = take full responsibility for it."
+      },
+      {
+        "id": "l167-e2",
+        "kind": "gap",
+        "prompt": "Please send me the final numbers ____ end of day Tuesday. (preposition)",
+        "answer": "by",
+        "accept": [],
+        "explanation": "by + time = no later than; use it for deadlines."
+      },
+      {
+        "id": "l167-e3",
+        "kind": "correct",
+        "prompt": "Please keep me in a loop on the budget.",
+        "answer": "Please keep me in the loop on the budget.",
+        "accept": [],
+        "explanation": "The fixed phrase is keep me in the loop."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: how to delegate well", "query": "how to delegate effectively without micromanaging" },
+      { "type": "youglish", "label": "Hear it: keep me in the loop", "phrase": "keep me in the loop" },
+      { "type": "source", "label": "Listen: HBR IdeaCast on management", "id": "src-07" }
+    ],
+    "homework": "Look at the last task you gave to someone. Rewrite your instruction with three additions: the expectation is ..., a deadline with by and a time zone, and one sentence giving them authority to decide."
+  },
+  {
+    "id": "lesson-168",
+    "number": 168,
+    "week": 34,
+    "stage": 4,
+    "focus": "vocabulary",
+    "title": "Influence verbs",
+    "objective": "By the end of this lesson you can talk about influence and support with precise verbs.",
+    "why": "Business and IELTS discussions are full of influence: who persuaded whom, who supports what, and how. Precise verbs like sway, endorse and rally say in one word what B2 speakers need a whole sentence for.",
+    "warmup": "Think of a time you changed a client's or manager's mind. What did you actually do: use data, ask someone senior to support you, or something else?",
+    "teach": [
+      {
+        "heading": "Using what you have: leverage",
+        "body": "As a verb, leverage means use something you already have to get the biggest possible advantage.\n\n- leverage our existing client base / our data / our network / a relationship\n\nIt is transitive: leverage our network, not leverage on our network.\n\nAs a noun, leverage means power to influence, especially in a negotiation: We have more leverage now that they need us.\n\nAmerican pronunciation: LEV-er-ij, like beverage.\n\nCareful: leverage is often criticized as business jargon. Use it when you mean use strategically, not as a fancy word for use."
+      },
+      {
+        "heading": "Changing minds: sway and win over",
+        "body": "Sway means influence someone's opinion or decision.\n\n- The demo swayed the committee.\n- Don't let one angry review sway your decision.\n- Often passive: I wasn't swayed by the sales pitch.\n\nWin over means persuade someone to support you, usually after they were doubtful or against you.\n\n- The CFO was skeptical, but the pilot results won her over.\n\nWin over is separable. With a noun, both orders work: win the client over or win over the client. With a pronoun, it must go in the middle: win them over, not win over them."
+      },
+      {
+        "heading": "Supporting: endorse and advocate for",
+        "body": "Endorse means approve or support something publicly or officially.\n\n- The board endorsed the plan. Several partners endorsed the new policy.\n- It is transitive: endorse the plan, not endorse to the plan.\n- Noun: endorsement (a celebrity endorsement).\n\nAdvocate for means argue in favor of something or someone, often over a long time.\n\n- She has advocated for better training for years.\n- Noun: an advocate of / for remote work.\n\nPronunciation: the verb ends like ate (ADvocate), the noun ends like it (ADvocit).\n\nEndorse is a single act of approval; advocate for is ongoing effort to persuade."
+      },
+      {
+        "heading": "Building support: rally",
+        "body": "Rally means bring many people together to support something.\n\n- rally support for a proposal\n- rally the team before a big push\n- rally behind / around a leader or an idea: The team rallied behind the new plan.\n\nSummary of today's verbs:\n\n- leverage: use what you have\n- sway: move an opinion\n- win over: turn a doubter into a supporter\n- endorse: approve officially\n- advocate for: keep arguing for\n- rally: gather many people behind something\n\nIn an IELTS essay: Governments can leverage social media to rally support for public health campaigns."
+      }
+    ],
+    "examples": [
+      { "text": "We can leverage our existing client base to launch the new service faster." },
+      { "text": "The client was skeptical at first, but the case study won them over.", "note": "pronoun in the middle" },
+      { "text": "Don't let one negative email sway your decision." },
+      { "text": "The board formally endorsed the new strategy on Monday." },
+      { "text": "She has advocated for flexible hours since she joined the company." },
+      { "text": "We need to rally support for the proposal before the budget meeting." }
+    ],
+    "language": [
+      { "phrase": "leverage", "meaning": "use something you have to get the most advantage", "example": "Let's leverage our relationship with the distributor to get better terms." },
+      { "phrase": "sway", "meaning": "influence someone's opinion or decision", "example": "The customer feedback really swayed the management team." },
+      { "phrase": "endorse", "meaning": "publicly or officially approve or support", "example": "The partners endorsed the proposal without changes." },
+      { "phrase": "advocate for", "meaning": "argue in favor of something, often over time", "example": "I've been advocating for a bigger marketing budget all year." },
+      { "phrase": "rally support", "meaning": "bring many people together to support something", "example": "He spent the week rallying support for the new pricing model." },
+      { "phrase": "win over", "meaning": "persuade a doubtful person to support you", "example": "The first meeting was tough, but we won them over with the numbers." }
+    ],
+    "mistakes": [
+      { "wrong": "It took time, but we won over them.", "right": "It took time, but we won them over.", "why": "With a pronoun, win over must split: win them over." },
+      { "wrong": "The director endorsed to the proposal.", "right": "The director endorsed the proposal.", "why": "Endorse takes a direct object, with no preposition." },
+      { "wrong": "We should leverage on our network.", "right": "We should leverage our network.", "why": "Leverage as a verb takes a direct object." }
+    ],
+    "practice": [
+      {
+        "id": "l168-p1",
+        "kind": "mc",
+        "prompt": "We can ____ our existing client base to launch the new service faster.",
+        "options": ["leverage", "sway", "endorse", "rally"],
+        "answer": "leverage",
+        "accept": [],
+        "explanation": "leverage = use what you already have for maximum advantage."
+      },
+      {
+        "id": "l168-p2",
+        "kind": "mc",
+        "prompt": "The CFO was skeptical at first, but the pilot results ____ her over.",
+        "options": ["won", "swayed", "endorsed", "rallied"],
+        "answer": "won",
+        "accept": [],
+        "explanation": "win someone over = persuade a doubtful person."
+      },
+      {
+        "id": "l168-p3",
+        "kind": "mc",
+        "prompt": "Don't let one angry email ____ your decision.",
+        "options": ["sway", "rally", "endorse", "advocate"],
+        "answer": "sway",
+        "accept": [],
+        "explanation": "sway a decision = influence it."
+      },
+      {
+        "id": "l168-p4",
+        "kind": "mc",
+        "prompt": "She has been ____ better training for new hires for years.",
+        "options": ["advocating for", "endorsing to", "winning over", "swaying for"],
+        "answer": "advocating for",
+        "accept": [],
+        "explanation": "advocate for = keep arguing in favor of something."
+      },
+      {
+        "id": "l168-p5",
+        "kind": "gap",
+        "prompt": "The board formally ____ the new strategy at Monday's meeting. (endorse)",
+        "answer": "endorsed",
+        "accept": [],
+        "explanation": "endorse = approve officially; past simple endorsed."
+      },
+      {
+        "id": "l168-p6",
+        "kind": "gap",
+        "prompt": "We need to ____ support for the proposal before the budget meeting. (verb starting with r: gather many people behind something)",
+        "answer": "rally",
+        "accept": [],
+        "explanation": "rally support for something = bring people together behind it."
+      },
+      {
+        "id": "l168-p7",
+        "kind": "correct",
+        "prompt": "It took two meetings, but we finally won over them.",
+        "answer": "It took two meetings, but we finally won them over.",
+        "accept": [],
+        "explanation": "With a pronoun, the phrasal verb splits: won them over."
+      },
+      {
+        "id": "l168-p8",
+        "kind": "correct",
+        "prompt": "The minister endorsed to the plan in a public statement.",
+        "answer": "The minister endorsed the plan in a public statement.",
+        "accept": [],
+        "explanation": "Endorse takes a direct object with no preposition."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe how you would get approval for a change at work, for example a new tool or a price increase. Say what you would leverage, who you need to win over, whose endorsement matters, what you have advocated for, and how you would rally support.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l168-e1",
+        "kind": "mc",
+        "prompt": "We should ____ our sales data to negotiate a better price.",
+        "options": ["leverage", "endorse", "win over", "advocate"],
+        "answer": "leverage",
+        "accept": [],
+        "explanation": "leverage something = use it strategically for advantage."
+      },
+      {
+        "id": "l168-e2",
+        "kind": "gap",
+        "prompt": "The early results helped ____ the client over. (verb, base form)",
+        "answer": "win",
+        "accept": [],
+        "explanation": "win someone over = persuade a doubtful person to support you."
+      },
+      {
+        "id": "l168-e3",
+        "kind": "correct",
+        "prompt": "We need to rally support to the proposal before Friday.",
+        "answer": "We need to rally support for the proposal before Friday.",
+        "accept": ["We need to rally support behind the proposal before Friday."],
+        "explanation": "rally support for (or behind) something."
+      }
+    ],
+    "resources": [
+      { "type": "dictionary", "label": "Look up: leverage", "word": "leverage" },
+      { "type": "youglish", "label": "Hear it: win over", "phrase": "win them over" },
+      { "type": "youtube", "label": "Watch: verbs of persuasion and influence", "query": "persuasion influence verbs advanced business english vocabulary" }
+    ],
+    "homework": "Think of one idea you want approved at work this month. Write three sentences about your plan: what you will leverage, who you need to win over, and how you will rally support. Say them aloud once."
+  },
+  {
+    "id": "lesson-169",
+    "number": 169,
+    "week": 34,
+    "stage": 4,
+    "focus": "ielts",
+    "title": "Reading: writer's views and inference",
+    "objective": "By the end of this lesson you can answer Yes/No/Not Given and inference questions about the writer's opinions.",
+    "why": "Yes/No/Not Given is one of the hardest IELTS Reading question types, and band 8-9 depends on getting it nearly perfect. The same skill, separating what a writer claims from what you assume, helps you read client contracts and reports accurately.",
+    "warmup": "When you read 'Some experts claim that remote work reduces productivity', do you know what the writer thinks? Why or why not?",
+    "teach": [
+      {
+        "heading": "Yes/No/Not Given vs True/False/Not Given",
+        "body": "True/False/Not Given asks about facts in the passage. Yes/No/Not Given asks about the views or claims of the writer.\n\nThe instruction usually says: Do the following statements agree with the views of the writer?\n\n- Yes: the statement agrees with what the writer thinks.\n- No: the statement contradicts what the writer thinks.\n- Not Given: it is impossible to say what the writer thinks about this.\n\nThe most important rule: you judge the writer's view in this text. Not what is true in the real world, and not what you believe. If the writer says nothing about it, the answer is Not Given, even if the statement is obviously true."
+      },
+      {
+        "heading": "Finding the writer's own opinion",
+        "body": "Passages often report other people's views before the writer gives their own.\n\n- Some economists claim that tariffs protect jobs. (a reported view)\n- This claim, however, ignores the higher prices consumers pay. (the writer's view)\n\nHere, the writer does not agree with the economists. A statement saying The writer believes tariffs protect jobs is No.\n\nLook for the writer's voice: I would argue, in my view, it seems clear that, this is misguided. Pay close attention after contrast words such as however, yet, but and while, because the writer's real opinion often comes there.\n\nThe questions follow the order of the passage, so you rarely need to search the whole text."
+      },
+      {
+        "heading": "Attitude words and hedging",
+        "body": "Attitude words show how the writer feels: unfortunately, rightly, surprisingly, unwisely, misguided, compelling.\n\n- The company, rather unwisely, expanded during a recession. The writer disapproves.\n- Critics rightly point out the risks. The writer agrees with the critics.\n\nOne adverb can decide the answer, so read every word.\n\nAlso check strength words: always, only, the main, all, never. If the statement says the only cause and the writer clearly says one of several causes, the answer is No. Hedging words like may, might and arguably show the writer is not certain; a statement that says the writer is certain does not match."
+      },
+      {
+        "heading": "Inference without overreading",
+        "body": "Some questions ask what the writer implies or what we can infer.\n\n- The writer implies: suggests something without saying it directly.\n- The reader infers: reaches a conclusion from the evidence.\n\nWriters imply; readers infer. Never say the writer infers.\n\nA good inference is something the text strongly supports, even if it is not stated word for word. Overreading means adding your own knowledge or making a big jump.\n\nThe test: if you need a fact the writer did not give you, it is not a valid inference. In Yes/No/Not Given, that usually means the answer is Not Given."
+      }
+    ],
+    "examples": [
+      { "text": "Some managers believe open-plan offices boost teamwork. The evidence, however, suggests the opposite.", "note": "the writer disagrees with the managers" },
+      { "text": "The city's decision was, rightly, welcomed by local businesses.", "note": "rightly: the writer agrees" },
+      { "text": "By describing the plan as ambitious but untested, the writer implies that it is risky." },
+      { "text": "From the rising waiting lists, we can infer that demand has grown." },
+      { "text": "Remote work may be one factor in falling office rents.", "note": "hedged: one factor, not the main cause" }
+    ],
+    "language": [
+      { "phrase": "agree with the views of the writer", "meaning": "the standard Yes/No/Not Given instruction in IELTS", "example": "Do the following statements agree with the views of the writer?" },
+      { "phrase": "the writer's claims", "meaning": "what the writer says is true, as their own argument", "example": "The question tests the writer's claims, not the views of the experts quoted." },
+      { "phrase": "the writer implies that", "meaning": "the writer suggests this without saying it directly", "example": "By calling the policy short-sighted, the writer implies that it will fail." },
+      { "phrase": "we can infer that", "meaning": "we can reach this conclusion from the evidence", "example": "From the last paragraph, we can infer that the trial was not successful." },
+      { "phrase": "contradicts the writer's view", "meaning": "says the opposite of what the writer thinks (the answer is No)", "example": "The statement contradicts the writer's view, so the answer is No." },
+      { "phrase": "attitude words", "meaning": "words that show how the writer feels, like rightly or unwisely", "example": "Attitude words such as unfortunately often reveal the writer's opinion." }
+    ],
+    "mistakes": [
+      { "wrong": "The statement is false in real life, so the answer is No.", "right": "The writer doesn't mention this, so the answer is Not Given.", "why": "Answers depend only on the writer's views in the text, not on real-world facts." },
+      { "wrong": "The passage says some experts claim this, so the writer believes it: Yes.", "right": "Some experts claim this is a reported view; I need the writer's own comment before choosing Yes.", "why": "Reported views are not the writer's views unless the writer agrees with them." },
+      { "wrong": "The writer infers that the policy failed.", "right": "The writer implies that the policy failed.", "why": "Writers imply; readers infer." }
+    ],
+    "practice": [
+      {
+        "id": "l169-p1",
+        "kind": "mc",
+        "prompt": "Yes/No/Not Given questions ask about the ____.",
+        "options": ["writer's views or claims", "facts in the real world", "reader's own opinion", "title of the passage"],
+        "answer": "writer's views or claims",
+        "accept": [],
+        "explanation": "True/False/Not Given is about facts; Yes/No/Not Given is about the writer's views."
+      },
+      {
+        "id": "l169-p2",
+        "kind": "mc",
+        "prompt": "Passage: \"Remote work, I would argue, has been good for most employees.\" Statement: The writer thinks remote work has benefited most employees. Answer: ____",
+        "options": ["Yes", "No", "Not Given"],
+        "answer": "Yes",
+        "accept": [],
+        "explanation": "I would argue shows the writer's own view, and it matches the statement."
+      },
+      {
+        "id": "l169-p3",
+        "kind": "mc",
+        "prompt": "Passage: \"Some critics say social media has seriously damaged teenagers' mental health. This view, in my opinion, is exaggerated.\" Statement: The writer agrees that social media has seriously damaged teenagers' mental health. Answer: ____",
+        "options": ["Yes", "No", "Not Given"],
+        "answer": "No",
+        "accept": [],
+        "explanation": "The writer calls the critics' view exaggerated, so the statement contradicts the writer."
+      },
+      {
+        "id": "l169-p4",
+        "kind": "mc",
+        "prompt": "Passage: \"The city's new bike lanes were completed in 2019 and have been widely praised.\" Statement: The writer believes the bike lanes should be extended to the suburbs. Answer: ____",
+        "options": ["Yes", "No", "Not Given"],
+        "answer": "Not Given",
+        "accept": [],
+        "explanation": "The writer says nothing about extending the lanes."
+      },
+      {
+        "id": "l169-p5",
+        "kind": "mc",
+        "prompt": "When a writer suggests something without stating it directly, the writer ____ it.",
+        "options": ["implies", "infers", "denies", "states"],
+        "answer": "implies",
+        "accept": [],
+        "explanation": "Writers imply; readers infer."
+      },
+      {
+        "id": "l169-p6",
+        "kind": "gap",
+        "prompt": "From the rising prices, we can ____ that demand has grown. (verb: reach a conclusion from evidence)",
+        "answer": "infer",
+        "accept": [],
+        "explanation": "The reader infers a conclusion from the evidence."
+      },
+      {
+        "id": "l169-p7",
+        "kind": "gap",
+        "prompt": "Words like unfortunately, rightly and misguided are ____ words: they show how the writer feels. (noun)",
+        "answer": "attitude",
+        "accept": [],
+        "explanation": "Attitude words reveal the writer's opinion."
+      },
+      {
+        "id": "l169-p8",
+        "kind": "correct",
+        "prompt": "The writer infers that the policy failed, but he never says it directly.",
+        "answer": "The writer implies that the policy failed, but he never says it directly.",
+        "accept": [],
+        "explanation": "A writer suggesting something indirectly implies it; the reader infers."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write three Yes/No/Not Given statements of your own about a short opinion article you read this week (one Yes, one No, one Not Given), and explain each answer in one sentence, using the writer implies that, we can infer that or contradicts the writer's view.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l169-e1",
+        "kind": "mc",
+        "prompt": "Passage: \"Many people assume that bigger teams work faster. In reality, adding people to a late project usually makes it later.\" Statement: The writer thinks adding staff to a late project speeds it up. Answer: ____",
+        "options": ["Yes", "No", "Not Given"],
+        "answer": "No",
+        "accept": [],
+        "explanation": "In reality introduces the writer's view, which contradicts the statement."
+      },
+      {
+        "id": "l169-e2",
+        "kind": "mc",
+        "prompt": "Passage: \"The company, rather unwisely, decided to expand during a recession.\" Statement: The writer disapproves of the timing of the expansion. Answer: ____",
+        "options": ["Yes", "No", "Not Given"],
+        "answer": "Yes",
+        "accept": [],
+        "explanation": "The attitude word unwisely shows the writer disapproves."
+      },
+      {
+        "id": "l169-e3",
+        "kind": "correct",
+        "prompt": "The reader implies from the last paragraph that the writer supports the plan.",
+        "answer": "The reader infers from the last paragraph that the writer supports the plan.",
+        "accept": [],
+        "explanation": "Readers infer; writers imply."
+      }
+    ],
+    "resources": [
+      { "type": "source", "label": "Practice: IDP IELTS free practice tests", "id": "src-29" },
+      { "type": "youtube", "label": "Watch: Yes/No/Not Given strategy", "query": "ielts reading yes no not given strategy writer's views" },
+      { "type": "dictionary", "label": "Look up: infer", "word": "infer" }
+    ],
+    "homework": "Do one Yes/No/Not Given set from a practice test today. For every answer you got wrong, write one line saying why: real-world knowledge, a reported view, a missed attitude word, or a strength word like only."
+  },
+  {
+    "id": "lesson-170",
+    "number": 170,
+    "week": 34,
+    "stage": 4,
+    "focus": "speech",
+    "title": "Voice control: pace, volume and pausing",
+    "objective": "By the end of this lesson you can use pace, volume and pauses to sound authoritative and in control.",
+    "why": "Clients judge confidence from your voice before your words. Controlled pace, clear pauses and falling tone make your estimates and decisions sound reliable, and they also raise your IELTS fluency and pronunciation scores.",
+    "warmup": "When you are nervous on a call, what happens to your voice: do you speed up, get quieter, or end sentences going up like a question?",
+    "teach": [
+      {
+        "heading": "Slow down for the key point",
+        "body": "Under pressure, most people speed up. Fast speech sounds nervous and makes listeners work harder.\n\nAuthority comes from control, not speed. Speak at your normal pace for background information, then slow down noticeably for the one sentence that matters most: the price, the date, the decision.\n\nSignal the key point with a short phrase, then slow down:\n\n- Let me be clear: we can't start without the deposit.\n- Here's what we'll do: we'll fix it tonight and test it tomorrow.\n- This matters, because the launch depends on it.\n\nThese phrases give you a second to breathe and tell the listener to pay attention."
+      },
+      {
+        "heading": "Pause before and after important words",
+        "body": "A pause before a key word creates attention. A pause after it lets it land.\n\n- The new deadline is / Friday. / Not Monday.\n- What we need / is a decision / today.\n\nA one-second pause feels long to you, but it sounds calm and confident to the listener.\n\nReplace fillers (um, uh, like, you know) with silence. Silence sounds like thinking; fillers sound like uncertainty.\n\nAt the end of a section, use a planned pause to invite questions: That covers the three options. I'll pause there and take your questions."
+      },
+      {
+        "heading": "End statements with a falling tone",
+        "body": "In American English, a confident statement ends with the voice falling on the last stressed word.\n\n- We can deliver on FRIday. (voice goes down: certain, finished)\n\nIf your voice rises at the end of a statement, it sounds like a question or a request for approval: We can deliver on Friday? This rising tone on statements is sometimes called uptalk. It makes you sound unsure even when you are sure.\n\nUse a rising tone only for real yes/no questions (Can you make Friday?) or when a list is not finished.\n\nPractice by saying a sentence and pointing your hand down on the last word."
+      },
+      {
+        "heading": "Volume and strong phrases",
+        "body": "Keep your volume steady to the end of the sentence. Many speakers fade on the last words, which are often the most important (the price, the date).\n\nFor the key line, be slightly louder and slower, not shouting.\n\nUse strong phrases carefully:\n\n- Make no mistake: very strong, shows something is serious. Make no mistake, this contract is important to us.\n- Listen carefully: can sound like a parent or a teacher. With clients, prefer This part is important.\n- Let me be clear: firm and useful, but it can sound defensive if overused.\n\nOne strong phrase per conversation is usually enough."
+      }
+    ],
+    "examples": [
+      { "text": "Let me be clear: / we can't start work / until the deposit is paid.", "note": "pauses marked with /" },
+      { "text": "Here's what we'll do: we'll fix the bug tonight and test it first thing tomorrow." },
+      { "text": "That covers the timeline. I'll pause there and take any questions." },
+      { "text": "This matters, because every day of delay costs the client money." },
+      { "text": "Make no mistake: if we miss this date, we lose the contract.", "note": "very strong, use rarely" },
+      { "text": "The final price is / twelve thousand dollars.", "note": "pause before the number, falling tone on dollars" }
+    ],
+    "language": [
+      { "phrase": "let me be clear", "meaning": "introduces a firm, important statement", "example": "Let me be clear: this is the last extension we can offer." },
+      { "phrase": "here's what we'll do", "meaning": "introduces a clear plan of action", "example": "Here's what we'll do: I'll call the supplier and update you by noon." },
+      { "phrase": "I'll pause there", "meaning": "I'll stop speaking now so you can ask questions", "example": "Those are the three options. I'll pause there." },
+      { "phrase": "this matters", "meaning": "signals that the next point is important", "example": "This matters, because the client will judge us on the first week." },
+      { "phrase": "listen carefully", "meaning": "pay close attention; strong, can sound bossy with clients", "example": "Listen carefully, because the steps have to be done in this order." },
+      { "phrase": "make no mistake", "meaning": "be sure about this; it is serious", "example": "Make no mistake, our competitors are watching this launch." }
+    ],
+    "mistakes": [
+      { "wrong": "Let me be clearly: we need the deposit first.", "right": "Let me be clear: we need the deposit first.", "why": "be + adjective: be clear, not be clearly." },
+      { "wrong": "Make no mistakes, this project is critical.", "right": "Make no mistake, this project is critical.", "why": "The fixed phrase is singular: make no mistake." },
+      { "wrong": "We can deliver on Friday? (rising tone on a statement)", "right": "We can deliver on Friday. (falling tone)", "why": "A rising tone makes a statement sound like a question and makes you sound unsure." }
+    ],
+    "practice": [
+      {
+        "id": "l170-p1",
+        "kind": "mc",
+        "prompt": "To sound certain, end a statement with a ____ tone.",
+        "options": ["falling", "rising", "high", "fading"],
+        "answer": "falling",
+        "accept": [],
+        "explanation": "A falling tone on the last stressed word signals certainty and completion."
+      },
+      {
+        "id": "l170-p2",
+        "kind": "mc",
+        "prompt": "A rising tone at the end of a statement usually makes the speaker sound ____.",
+        "options": ["unsure", "confident", "decisive", "authoritative"],
+        "answer": "unsure",
+        "accept": [],
+        "explanation": "Rising tone turns a statement into something like a question."
+      },
+      {
+        "id": "l170-p3",
+        "kind": "mc",
+        "prompt": "To make a key word stand out, pause just ____ it and again just after it.",
+        "options": ["before", "during", "instead of", "without"],
+        "answer": "before",
+        "accept": [],
+        "explanation": "A pause before creates attention; a pause after lets the word land."
+      },
+      {
+        "id": "l170-p4",
+        "kind": "mc",
+        "prompt": "____: this is the last extension we can offer.",
+        "options": ["Let me be clear", "Let me be clearly", "Let me clear", "Let me to be clear"],
+        "answer": "Let me be clear",
+        "accept": [],
+        "explanation": "let + me + base verb be + adjective clear."
+      },
+      {
+        "id": "l170-p5",
+        "kind": "gap",
+        "prompt": "Here's what we'll ____: we'll fix the bug tonight and test it tomorrow. (verb)",
+        "answer": "do",
+        "accept": [],
+        "explanation": "Here's what we'll do introduces a clear plan."
+      },
+      {
+        "id": "l170-p6",
+        "kind": "gap",
+        "prompt": "That covers the three options. I'll ____ there and take your questions. (verb: stop for a moment)",
+        "answer": "pause",
+        "accept": ["stop"],
+        "explanation": "I'll pause there = I'll stop so you can ask questions."
+      },
+      {
+        "id": "l170-p7",
+        "kind": "gap",
+        "prompt": "Make no ____: if we miss this date, we lose the contract. (noun)",
+        "answer": "mistake",
+        "accept": [],
+        "explanation": "Make no mistake is a fixed, singular phrase meaning be sure of this."
+      },
+      {
+        "id": "l170-p8",
+        "kind": "correct",
+        "prompt": "Make no mistakes: this project is our top priority.",
+        "answer": "Make no mistake: this project is our top priority.",
+        "accept": [],
+        "explanation": "The fixed phrase is singular: make no mistake."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record a 30-second update to a client about a delay or a price change. Use let me be clear, here's what we'll do, this matters and I'll pause there. Mark your pauses with / before you record, slow down for the key sentence, and end every statement with a falling tone.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l170-e1",
+        "kind": "mc",
+        "prompt": "Ending a statement with a rising tone often makes you sound ____.",
+        "options": ["unsure", "authoritative", "decisive", "in control"],
+        "answer": "unsure",
+        "accept": [],
+        "explanation": "Rising tone on a statement sounds like a question or a request for approval."
+      },
+      {
+        "id": "l170-e2",
+        "kind": "mc",
+        "prompt": "To give a key point more weight, you should ____.",
+        "options": ["slow down and pause before it", "speed up so it sounds energetic", "say it quietly with a rising tone", "add um before it"],
+        "answer": "slow down and pause before it",
+        "accept": [],
+        "explanation": "Slower pace and a pause before the key point show control."
+      },
+      {
+        "id": "l170-e3",
+        "kind": "gap",
+        "prompt": "Let me be ____: we will not start work until the deposit is paid. (adjective)",
+        "answer": "clear",
+        "accept": [],
+        "explanation": "Let me be clear introduces a firm statement; be + adjective."
+      }
+    ],
+    "resources": [
+      { "type": "youtube", "label": "Watch: speaking with authority", "query": "how to speak with authority pace pause voice control" },
+      { "type": "youglish", "label": "Hear it: let me be clear", "phrase": "let me be clear" },
+      { "type": "source", "label": "Watch: TED Talks for pace and pausing", "id": "src-17" }
+    ],
+    "homework": "In your next call or meeting, choose one key sentence in advance (a price, a date or a decision). Say it slowly, pause before the key word, and end with a falling tone. Afterward, note how the other person reacted."
+  }
+]

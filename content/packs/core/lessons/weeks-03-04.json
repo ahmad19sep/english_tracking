@@ -1,0 +1,2481 @@
+[
+  {
+    "id": "lesson-011",
+    "number": 11,
+    "week": 3,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Articles: a, an, the and no article",
+    "objective": "By the end of this lesson you can use articles correctly with work nouns, the most common source of errors at B2.",
+    "why": "Article errors are small, but they appear in almost every sentence, so clients and IELTS examiners notice them quickly. Getting them right is one of the clearest signs of a C1 writer.",
+    "warmup": "Think of your last work email. Did you write 'the clients', 'clients' or 'a client'? Do you know why you chose each one?",
+    "teach": [
+      {
+        "heading": "a and an: one of many, or the first mention",
+        "body": "Use a or an with a singular countable noun when the listener does not know which one you mean yet. This is usually the first time you mention it, or it is one of many and it does not matter which one.\n\n- I have a quick question about the invoice.\n- We hired a new designer last month.\n\nChoose a or an by the first sound, not the first letter: an hour, an MBA, an update, but a user, a European client, a one-time fee."
+      },
+      {
+        "heading": "the: we both know which one",
+        "body": "Use the when you and your listener both know exactly which thing you mean. There are three common reasons:\n\n- You mentioned it before: We hired a designer. The designer starts Monday.\n- There is only one in this context: the CEO, the deadline, the budget for this project.\n- Words after the noun identify it: the client we spoke to yesterday, the file on the shared drive.\n\nAlso use the with superlatives and order words: the best option, the first draft, the last meeting, the same page."
+      },
+      {
+        "heading": "No article: talking in general",
+        "body": "When you talk about things in general, use plural or uncountable nouns with no article:\n\n- Clients want clear updates. (all clients, in general)\n- Information is still missing. (uncountable)\n\nB2 learners often add the here: The clients want clear updates. That sounds like you mean one specific group.\n\nThese work nouns are uncountable, so never use a or an or a plural -s with them: information, advice, feedback, equipment, software, research, progress, work, news. Say some information, a piece of advice, a lot of feedback. When you mean a specific one, add the: The information you sent was very helpful."
+      },
+      {
+        "heading": "Fixed expressions: learn them as chunks",
+        "body": "Some expressions simply have to be memorized:\n\n- With the: at the end of the day, on the same page, in the meantime, on the phone, the project as a whole.\n- With no article: at work, by email, in person, on time, in advance, next week, last month.\n\nNotice: I'll see you next week (not the next week), and I'll send it by email (not by the email)."
+      }
+    ],
+    "examples": [
+      {
+        "text": "I have a quick question about the invoice you sent on Monday.",
+        "note": "a = one of many questions; the = the invoice we both know"
+      },
+      {
+        "text": "We met with a new client yesterday. The client wants a demo next week.",
+        "note": "first mention a, second mention the"
+      },
+      {
+        "text": "Some information is still missing, so we can't finalize the estimate.",
+        "note": "information is uncountable: no an, no -s"
+      },
+      {
+        "text": "Before we cut anything, let's look at the project as a whole."
+      },
+      {
+        "text": "At the end of the day, clients care about results, not hours.",
+        "note": "fixed expression with the; clients in general with no article"
+      },
+      {
+        "text": "It should take about an hour, and there's a one-time setup fee.",
+        "note": "an hour (vowel sound), a one-time (w sound)"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "the client we spoke to",
+        "meaning": "a specific client both people know about, identified by the words after it",
+        "example": "The client we spoke to on Tuesday has just signed the contract."
+      },
+      {
+        "phrase": "a quick question about",
+        "meaning": "a polite way to start a short question",
+        "example": "Hi Sarah, I have a quick question about the delivery date."
+      },
+      {
+        "phrase": "information is still missing",
+        "meaning": "we do not have all the details yet (information is uncountable)",
+        "example": "Some information is still missing from the form, so we can't process the order."
+      },
+      {
+        "phrase": "the project as a whole",
+        "meaning": "the complete project, not just one part of it",
+        "example": "One task is late, but the project as a whole is on track."
+      },
+      {
+        "phrase": "on the same page",
+        "meaning": "agreeing and understanding things in the same way",
+        "example": "Let's have a short call so we're all on the same page about the scope."
+      },
+      {
+        "phrase": "at the end of the day",
+        "meaning": "when everything is considered; what matters most is",
+        "example": "At the end of the day, the client decides what goes live."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Can you send me an information about the pricing?",
+        "right": "Can you send me some information about the pricing?",
+        "why": "Information is uncountable, so it cannot take a or an. Use some, any or a piece of."
+      },
+      {
+        "wrong": "The clients usually prefer short emails.",
+        "right": "Clients usually prefer short emails.",
+        "why": "You mean clients in general, so use the plural with no article."
+      },
+      {
+        "wrong": "She is best developer on our team.",
+        "right": "She is the best developer on our team.",
+        "why": "A superlative before a noun needs the (or a possessive: our best developer)."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l011-p1",
+        "kind": "mc",
+        "prompt": "We just hired ____ new project manager. She starts on Monday.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": "a",
+        "explanation": "First mention, and the listener does not know which manager yet, so use a."
+      },
+      {
+        "id": "l011-p2",
+        "kind": "mc",
+        "prompt": "She has ____ MBA from a business school in Chicago.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": "an",
+        "explanation": "MBA starts with a vowel sound (em), so use an."
+      },
+      {
+        "id": "l011-p3",
+        "kind": "mc",
+        "prompt": "Thanks for the call. ____ feedback you gave us yesterday was really useful.",
+        "options": [
+          "A",
+          "An",
+          "The"
+        ],
+        "answer": "The",
+        "explanation": "Feedback is uncountable (no a or an), and this is specific feedback, identified by 'you gave us yesterday'."
+      },
+      {
+        "id": "l011-p4",
+        "kind": "gap",
+        "prompt": "We hired a designer last month. ____ designer is already working on the new logo. (a, an or the)",
+        "answer": "The",
+        "accept": [],
+        "explanation": "Second mention: we both know which designer now, so use the."
+      },
+      {
+        "id": "l011-p5",
+        "kind": "gap",
+        "prompt": "In general, ____ want a clear timeline before they sign. (client)",
+        "answer": "clients",
+        "accept": [],
+        "explanation": "Clients in general: use the plural with no article."
+      },
+      {
+        "id": "l011-p6",
+        "kind": "correct",
+        "prompt": "Can you send me an information about the pricing?",
+        "answer": "Can you send me some information about the pricing?",
+        "accept": [
+          "Can you send me information about the pricing?",
+          "Can you send me any information about the pricing?",
+          "Can you send me the information about the pricing?",
+          "Can you send me a piece of information about the pricing?"
+        ],
+        "explanation": "Information is uncountable, so it cannot take an."
+      },
+      {
+        "id": "l011-p7",
+        "kind": "correct",
+        "prompt": "She is best developer on our team.",
+        "answer": "She is the best developer on our team.",
+        "accept": [
+          "She's the best developer on our team."
+        ],
+        "explanation": "A superlative before a noun needs the: the best developer."
+      },
+      {
+        "id": "l011-p8",
+        "kind": "correct",
+        "prompt": "Let's have a short call so we're all on same page.",
+        "answer": "Let's have a short call so we're all on the same page.",
+        "accept": [
+          "Let's have a short call so we are all on the same page."
+        ],
+        "explanation": "The fixed expression is on the same page; same before a noun almost always takes the."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to describe a current project to a new colleague. Mention a client, a problem and the project as a whole, then check every noun: a/an, the, or no article.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l011-e1",
+        "kind": "mc",
+        "prompt": "Good news: ____ client we spoke to yesterday has just signed.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": "the",
+        "explanation": "The words 'we spoke to yesterday' identify one specific client, so use the."
+      },
+      {
+        "id": "l011-e2",
+        "kind": "correct",
+        "prompt": "Thank you for the feedbacks on the first draft.",
+        "answer": "Thank you for the feedback on the first draft.",
+        "accept": [
+          "Thank you for your feedback on the first draft.",
+          "Thanks for the feedback on the first draft."
+        ],
+        "explanation": "Feedback is uncountable, so it has no plural -s."
+      },
+      {
+        "id": "l011-e3",
+        "kind": "correct",
+        "prompt": "The software is expensive, but at end of the day it saves us time.",
+        "answer": "The software is expensive, but at the end of the day it saves us time.",
+        "accept": [
+          "The software is expensive, but, at the end of the day, it saves us time.",
+          "The software is expensive but at the end of the day it saves us time.",
+          "The software is expensive, but at the end of the day, it saves us time."
+        ],
+        "explanation": "The fixed expression is at the end of the day, with the before end."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: a clear lesson on a, an, the and no article",
+        "query": "articles a an the zero article english grammar lesson advanced"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: information (see the U for uncountable)",
+        "word": "information"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: at the end of the day",
+        "phrase": "at the end of the day"
+      }
+    ],
+    "homework": "Open one email you wrote today. Underline every noun and check its article: a/an (one of many), the (we both know which) or nothing (general plural or uncountable). Fix any you got wrong."
+  },
+  {
+    "id": "lesson-012",
+    "number": 12,
+    "week": 3,
+    "stage": 1,
+    "focus": "function",
+    "title": "Clarifying and checking understanding",
+    "objective": "By the end of this lesson you can ask for clarification politely and confirm details so nothing gets lost on a call.",
+    "why": "Most costly mistakes with clients come from a number, date or word that one side understood differently. Confident speakers check details openly, and it makes them look careful, not weak.",
+    "warmup": "Think of a call where you did not fully understand something. What did you do: ask, guess, or check later by email?",
+    "teach": [
+      {
+        "heading": "Asking someone to repeat or explain",
+        "body": "Start with Sorry, and use could. It sounds polite and calm.\n\n- Sorry, could you say that again?\n- Sorry, I didn't catch the last part.\n- Could you go over the second point again?\n\nIf the problem is the connection, blame the line, not the speaker: You're breaking up a little.\n\nTo ask for an explanation, use: What do you mean by 'phase two'? or Could you walk me through that?\n\nAvoid What?, Repeat, please, and I don't understand you. They sound abrupt or even rude in English."
+      },
+      {
+        "heading": "Checking numbers, dates and names",
+        "body": "Numbers, dates and names cause the most problems, so check them every time.\n\n- Offer two options: Was that fifteen or fifty?\n- Add the day: Is that Tuesday the 14th?\n- Ask for spelling: Could you spell that for me? Is that B as in boy?\n\nAlso check vague words. Clients often say soon, small or a few, and they mean something different from you. Pin them down: When you say soon, do you mean this week or this month? When you say a small change, roughly how many hours are we talking about?"
+      },
+      {
+        "heading": "Paraphrasing to confirm",
+        "body": "The strongest way to check is to say the point back in your own words. It proves you understood, and it gives the client a chance to correct you.\n\n- Just to make sure I understand, you need the Spanish version but not the French one?\n- So what you're saying is that the budget is fixed, but the date is flexible?\n- Let me read that back to you: 42 units at $18 each, delivered by the 15th.\n\nIn an email, use: Just to confirm, ... and then list the details."
+      },
+      {
+        "heading": "Checking that the client understood you",
+        "body": "After you explain something complex, check that it landed. Do you understand me? and Is that clear? can sound like a teacher testing a student. These are friendlier, because they put the responsibility on you:\n\n- Does that make sense?\n- Did I explain that okay?\n- Any questions on that before we move on?\n- Let me know if anything is unclear."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Sorry, you're breaking up a little. Could you say that again?",
+        "note": "blame the connection, not the speaker"
+      },
+      {
+        "text": "Was that fifteen or fifty thousand?",
+        "note": "fifTEEN has stress at the end, FIFty at the start"
+      },
+      {
+        "text": "When you say soon, do you mean this week or this month?"
+      },
+      {
+        "text": "Just to make sure I understand, you want two versions of the logo, one in color and one in black and white?"
+      },
+      {
+        "text": "Let me read that back to you: forty-two units at eighteen dollars each, delivered by the 15th."
+      },
+      {
+        "text": "I know that was a lot of detail. Does that make sense so far?"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "sorry, could you say that again",
+        "meaning": "a polite request to repeat something",
+        "example": "Sorry, could you say that again? I didn't catch the last number."
+      },
+      {
+        "phrase": "just to make sure I understand",
+        "meaning": "introduces your summary of what the other person said, to check it",
+        "example": "Just to make sure I understand, you'd like the report every Monday?"
+      },
+      {
+        "phrase": "so what you're saying is",
+        "meaning": "introduces a paraphrase of the other person's main point",
+        "example": "So what you're saying is that the design is approved, but the text isn't?"
+      },
+      {
+        "phrase": "when you say soon, do you mean",
+        "meaning": "asks the speaker to make a vague word exact",
+        "example": "When you say soon, do you mean before the end of the month?"
+      },
+      {
+        "phrase": "does that make sense",
+        "meaning": "a friendly check that the listener understood you",
+        "example": "We'll test first and then launch. Does that make sense?"
+      },
+      {
+        "phrase": "let me read that back to you",
+        "meaning": "I will repeat the details so you can confirm them",
+        "example": "Let me read that back to you: the call is on March 3 at 9 a.m. Eastern."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "What you mean with 'urgent'?",
+        "right": "What do you mean by 'urgent'?",
+        "why": "The question needs do, and the verb mean takes by, not with."
+      },
+      {
+        "wrong": "Can you repeat?",
+        "right": "Sorry, could you say that again?",
+        "why": "Repeat needs an object, and the short form sounds abrupt. Sorry and could make it polite."
+      },
+      {
+        "wrong": "Do you understand me?",
+        "right": "Does that make sense?",
+        "why": "The first sounds like you are testing the client. The second checks your own explanation."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l012-p1",
+        "kind": "mc",
+        "prompt": "Sorry, I didn't ____ the last part. Could you say it again?",
+        "options": [
+          "catch",
+          "take",
+          "hold"
+        ],
+        "answer": "catch",
+        "explanation": "I didn't catch means I didn't hear or understand it."
+      },
+      {
+        "id": "l012-p2",
+        "kind": "mc",
+        "prompt": "What exactly do you mean ____ 'a small change'?",
+        "options": [
+          "by",
+          "with",
+          "about"
+        ],
+        "answer": "by",
+        "explanation": "The pattern is: What do you mean by ...?"
+      },
+      {
+        "id": "l012-p3",
+        "kind": "mc",
+        "prompt": "Was that fifteen ____ fifty?",
+        "options": [
+          "or",
+          "and",
+          "but"
+        ],
+        "answer": "or",
+        "explanation": "Offer two options with or so the speaker can choose the right one."
+      },
+      {
+        "id": "l012-p4",
+        "kind": "gap",
+        "prompt": "I know that was a lot of detail. Does that ____ sense?",
+        "answer": "make",
+        "accept": [],
+        "explanation": "The fixed phrase is make sense."
+      },
+      {
+        "id": "l012-p5",
+        "kind": "gap",
+        "prompt": "Let me read that ____ to you: 42 units at $18 each.",
+        "answer": "back",
+        "accept": [],
+        "explanation": "Read something back means repeat it so the other person can confirm."
+      },
+      {
+        "id": "l012-p6",
+        "kind": "gap",
+        "prompt": "Sorry, you're breaking ____ a little. Could you repeat the date?",
+        "answer": "up",
+        "accept": [],
+        "explanation": "You're breaking up means the phone or video connection is bad."
+      },
+      {
+        "id": "l012-p7",
+        "kind": "correct",
+        "prompt": "Sorry, could you say again that?",
+        "answer": "Sorry, could you say that again?",
+        "accept": [
+          "Sorry could you say that again?"
+        ],
+        "explanation": "The object that comes before again: say that again."
+      },
+      {
+        "id": "l012-p8",
+        "kind": "correct",
+        "prompt": "So what you saying is that the launch is delayed?",
+        "answer": "So what you're saying is that the launch is delayed?",
+        "accept": [
+          "So what you are saying is that the launch is delayed?"
+        ],
+        "explanation": "The continuous form needs the verb be: what you're saying."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to role-play the end of a client call. The client said: 'We need a few small changes soon, around fifteen hundred dollars.' Ask about one vague word, check the number, paraphrase the request, and finish by checking they understood your next step.",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l012-e1",
+        "kind": "mc",
+        "prompt": "When you say 'soon', ____ you mean this week or next month?",
+        "options": [
+          "do",
+          "are",
+          "have"
+        ],
+        "answer": "do",
+        "explanation": "Mean is a normal verb, so the question uses do."
+      },
+      {
+        "id": "l012-e2",
+        "kind": "gap",
+        "prompt": "So ____ you're saying is that we need to start sooner?",
+        "answer": "what",
+        "accept": [],
+        "explanation": "The paraphrase phrase is: So what you're saying is ..."
+      },
+      {
+        "id": "l012-e3",
+        "kind": "correct",
+        "prompt": "What you mean by 'a few days'?",
+        "answer": "What do you mean by 'a few days'?",
+        "accept": [
+          "What do you mean by a few days?",
+          "What do you mean by \"a few days\"?"
+        ],
+        "explanation": "A question with mean needs the auxiliary do."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to ask for clarification in English meetings",
+        "query": "how to ask for clarification politely business english meetings calls"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: does that make sense",
+        "phrase": "does that make sense"
+      },
+      {
+        "type": "source",
+        "label": "Listen: notice how the host checks and paraphrases guests' answers",
+        "id": "src-10"
+      }
+    ],
+    "homework": "On your next call, use one clarifying question and one paraphrase starting with 'Just to make sure I understand'. If you have no call today, write a three-line 'Just to confirm' email about a recent client request."
+  },
+  {
+    "id": "lesson-013",
+    "number": 13,
+    "week": 3,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Project vocabulary and collocations",
+    "objective": "By the end of this lesson you can talk about every stage of a project with accurate collocations.",
+    "why": "Clients judge your professionalism by small word choices: you meet a deadline, you don't reach it. The right collocations make your status updates sound clear and in control.",
+    "warmup": "Describe a recent project in two sentences: was it on time and on budget? Notice which verbs you used with deadline and budget.",
+    "teach": [
+      {
+        "heading": "The stages of a project",
+        "body": "Most projects follow the same path, and each stage has its own words:\n\n- Kickoff: the first meeting. We kick off the project next Monday.\n- Scope: what is included and what is not. We need to define the scope.\n- Milestones: important checkpoints. We hit our first milestone last week.\n- Deliverables: the things you hand over, such as a report, a design or code.\n- Delivery and sign-off: you deliver the work and the client signs off on it, which means they formally approve it."
+      },
+      {
+        "heading": "Deadline collocations",
+        "body": "A collocation is a word partnership that native speakers use automatically.\n\n- Verbs: set, meet, miss, extend a deadline. We met the deadline. We missed the deadline by two days. Can we extend the deadline?\n- Adjectives: a tight deadline (very little time), a firm deadline (cannot change), a realistic deadline.\n- In speech, Americans also say make the deadline: We made the deadline with an hour to spare.\n\nNever say reach, catch or achieve a deadline."
+      },
+      {
+        "heading": "Scope: in scope, out of scope, scope creep",
+        "body": "Scope means everything the project includes.\n\n- In scope: included and paid for. Out of scope: not included. Translation is out of scope for this phase.\n- Scope creep: small extra requests that slowly make the project bigger without extra time or money. It is one of the biggest risks in client work.\n- Expand or narrow the scope.\n\nOut of scope is a polite, neutral way to say no to a request: That's out of scope for now, but we can quote it separately."
+      },
+      {
+        "heading": "Budget collocations",
+        "body": "Use these prepositions with budget:\n\n- within budget: not more than the budget. We stayed within budget.\n- on budget: exactly as planned. The project came in on time and on budget.\n- over budget: more than planned. We went over budget by 10 percent.\n- under budget: less than planned.\n\nAlso: a tight budget (very little money), stick to the budget, a cost overrun. Do not say out of budget or inside budget."
+      }
+    ],
+    "examples": [
+      {
+        "text": "The kickoff meeting is on Monday, and we'll agree on the scope there."
+      },
+      {
+        "text": "It's a tight deadline, but we can meet it if we get your feedback by Wednesday."
+      },
+      {
+        "text": "Translation into French is out of scope for this phase, but we're happy to quote it separately.",
+        "note": "a polite no"
+      },
+      {
+        "text": "We need to watch out for scope creep. Every 'small' request adds hours."
+      },
+      {
+        "text": "We hit our second milestone last week, and we're still within budget."
+      },
+      {
+        "text": "Once you sign off on the design, we'll start building."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "meet the deadline",
+        "meaning": "finish the work by the agreed date",
+        "example": "If we get the content by Friday, we can meet the deadline."
+      },
+      {
+        "phrase": "a tight deadline",
+        "meaning": "a deadline that leaves very little time",
+        "example": "It's a tight deadline, so we'll need quick approvals from your side."
+      },
+      {
+        "phrase": "out of scope",
+        "meaning": "not included in the agreed project",
+        "example": "The mobile app is out of scope, but we can add it in phase two."
+      },
+      {
+        "phrase": "scope creep",
+        "meaning": "the slow growth of a project through small extra requests",
+        "example": "To avoid scope creep, let's put every new request in writing."
+      },
+      {
+        "phrase": "within budget",
+        "meaning": "not costing more than the planned amount",
+        "example": "We can add the feature and still stay within budget."
+      },
+      {
+        "phrase": "hit a milestone",
+        "meaning": "reach an important checkpoint in a project",
+        "example": "We hit a major milestone today: the first version is live."
+      },
+      {
+        "phrase": "kick off the project",
+        "meaning": "start the project officially, usually with a first meeting",
+        "example": "We'll kick off the project with a short call on Monday."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We couldn't reach the deadline.",
+        "right": "We couldn't meet the deadline.",
+        "why": "Deadline goes with meet or miss, not reach."
+      },
+      {
+        "wrong": "The project went out of budget.",
+        "right": "The project went over budget.",
+        "why": "The collocation is over budget. Out of budget is not natural English."
+      },
+      {
+        "wrong": "We had a lot of scope creeps on this project.",
+        "right": "We had a lot of scope creep on this project.",
+        "why": "Scope creep is uncountable, so it takes no a and no plural -s."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l013-p1",
+        "kind": "mc",
+        "prompt": "If we don't get the files today, we'll ____ the deadline.",
+        "options": [
+          "miss",
+          "lose",
+          "fail"
+        ],
+        "answer": "miss",
+        "explanation": "The natural verb is miss a deadline."
+      },
+      {
+        "id": "l013-p2",
+        "kind": "mc",
+        "prompt": "The project finished $5,000 ____ budget, so the client was unhappy.",
+        "options": [
+          "over",
+          "out of",
+          "outside"
+        ],
+        "answer": "over",
+        "explanation": "More than the budget is over budget."
+      },
+      {
+        "id": "l013-p3",
+        "kind": "mc",
+        "prompt": "We have a very ____ deadline, so there's no time for extra features.",
+        "options": [
+          "tight",
+          "narrow",
+          "thin"
+        ],
+        "answer": "tight",
+        "explanation": "A deadline with very little time is a tight deadline."
+      },
+      {
+        "id": "l013-p4",
+        "kind": "gap",
+        "prompt": "A mobile app is ____ of scope for this phase, but we can quote it separately.",
+        "answer": "out",
+        "accept": [],
+        "explanation": "Not included in the project is out of scope."
+      },
+      {
+        "id": "l013-p5",
+        "kind": "gap",
+        "prompt": "Small extra requests kept coming in, and that scope ____ added three weeks to the project.",
+        "answer": "creep",
+        "accept": [],
+        "explanation": "Scope creep is the slow growth of a project through small requests."
+      },
+      {
+        "id": "l013-p6",
+        "kind": "gap",
+        "prompt": "Great news: we ____ our first milestone two days early. (past tense verb)",
+        "answer": "hit",
+        "accept": [
+          "reached",
+          "met",
+          "achieved",
+          "passed"
+        ],
+        "explanation": "Hit or reach a milestone means arrive at an important checkpoint."
+      },
+      {
+        "id": "l013-p7",
+        "kind": "correct",
+        "prompt": "We worked late all week to reach the deadline.",
+        "answer": "We worked late all week to meet the deadline.",
+        "accept": [
+          "We worked late all week to make the deadline."
+        ],
+        "explanation": "Deadline collocates with meet (or make), not reach."
+      },
+      {
+        "id": "l013-p8",
+        "kind": "correct",
+        "prompt": "The final cost stayed inside budget.",
+        "answer": "The final cost stayed within budget.",
+        "accept": [
+          "The final cost stayed under budget.",
+          "The final cost stayed on budget."
+        ],
+        "explanation": "Use within budget, not inside budget."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short status update to a client about a real or imagined project: say where you are against the deadline, mention one milestone, answer one request that is out of scope, and comment on the budget.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l013-e1",
+        "kind": "mc",
+        "prompt": "We can still ____ the deadline if you approve the design today.",
+        "options": [
+          "meet",
+          "reach",
+          "catch"
+        ],
+        "answer": "meet",
+        "explanation": "The collocation is meet a deadline."
+      },
+      {
+        "id": "l013-e2",
+        "kind": "gap",
+        "prompt": "Every week the client adds 'one small thing'. This is classic scope ____.",
+        "answer": "creep",
+        "accept": [],
+        "explanation": "Scope creep: small requests that slowly make the project bigger."
+      },
+      {
+        "id": "l013-e3",
+        "kind": "correct",
+        "prompt": "We're still in budget, but only just.",
+        "answer": "We're still within budget, but only just.",
+        "accept": [
+          "We are still within budget, but only just.",
+          "We're still within budget but only just.",
+          "We're still under budget, but only just.",
+          "We're still on budget, but only just."
+        ],
+        "explanation": "The natural expression is within budget."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: project management vocabulary in English",
+        "query": "project management vocabulary english scope milestones deadlines budget"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: milestone",
+        "word": "milestone"
+      },
+      {
+        "type": "source",
+        "label": "Read: one HBR article on projects and note every deadline or budget collocation",
+        "id": "src-18"
+      }
+    ],
+    "homework": "Write a three-line update on a real project that uses one deadline collocation, one scope expression and one budget collocation. Send it, or save it as a template."
+  },
+  {
+    "id": "lesson-014",
+    "number": 14,
+    "week": 3,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Task 2: understanding question types",
+    "objective": "By the end of this lesson you can identify the five main Task 2 question types and what each one asks you to do.",
+    "why": "Task Response is a quarter of your Writing score. A well-written essay that answers only part of the question cannot reach band 7, let alone 8 or 9.",
+    "warmup": "Read this: 'Some people think working from home is better for employees. Others think offices are better. Discuss both views and give your own opinion.' How many things must you do?",
+    "teach": [
+      {
+        "heading": "The five main question types",
+        "body": "- Opinion: To what extent do you agree or disagree? Give a clear position and keep it through the essay.\n- Discussion: Discuss both views and give your own opinion. Explain each view fairly, then say which you support.\n- Problem-solution: What are the causes of this problem, and what measures could be taken? Answer both parts.\n- Advantages-disadvantages: Do the advantages outweigh the disadvantages? This is really an opinion question: you must decide which side is stronger.\n- Two-part (direct questions): Why is this happening? Is it a positive or negative development? Answer each question directly."
+      },
+      {
+        "heading": "Underline the instruction words",
+        "body": "Every question has two parts: the topic (what it is about) and the task (what you must do). Spend one minute underlining both.\n\n- Topic: Some people believe that children should learn a foreign language in primary school.\n- Task: To what extent do you agree or disagree?\n\nThen count the jobs. Discuss both views and give your own opinion has three jobs: view one, view two, your opinion. Write the number next to the question so you don't forget one."
+      },
+      {
+        "heading": "Answer every part of the question",
+        "body": "Examiners check whether you address all parts of the task. For bands 8 and 9, the descriptors say the response must sufficiently or fully address all parts, with a clear, well-developed position.\n\nIf you only discuss one view in a discussion essay, or describe problems but give no solutions, the examiner must lower your Task Response score, even if your English is excellent.\n\nYour opinion must also be clear from the introduction to the conclusion. If it changes or disappears, that is a Task Response problem too."
+      },
+      {
+        "heading": "How candidates lose marks",
+        "body": "- Writing about the general topic, not the exact question. The question is about children learning languages in primary school, not about languages in general.\n- Listing advantages and disadvantages without deciding which outweigh the other.\n- Giving a vague position such as: There are many advantages and disadvantages.\n- Using a memorized introduction that could fit any question.\n- Using examples that are not relevant to the point."
+      }
+    ],
+    "examples": [
+      {
+        "text": "To what extent do you agree or disagree?",
+        "note": "opinion: one clear position"
+      },
+      {
+        "text": "Discuss both views and give your own opinion.",
+        "note": "discussion: three jobs"
+      },
+      {
+        "text": "What are the causes of this problem, and what measures could be taken to solve it?",
+        "note": "problem-solution: two jobs"
+      },
+      {
+        "text": "Do the advantages of this development outweigh the disadvantages?",
+        "note": "you must decide which side is bigger"
+      },
+      {
+        "text": "Why do many young people move to big cities? Is this a positive or negative development?",
+        "note": "two-part: answer both questions"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "to what extent do you agree",
+        "meaning": "asks how much you agree: completely, partly or not at all",
+        "example": "To what extent do you agree that online learning will replace classrooms?"
+      },
+      {
+        "phrase": "discuss both views",
+        "meaning": "explain each side of the argument fairly",
+        "example": "The question says discuss both views, so I need a paragraph for each side."
+      },
+      {
+        "phrase": "what are the causes",
+        "meaning": "asks you to explain why a problem happens",
+        "example": "What are the causes of rising obesity, and what can be done about it?"
+      },
+      {
+        "phrase": "do the advantages outweigh",
+        "meaning": "asks you to decide whether the good points are bigger than the bad",
+        "example": "In my view, the advantages of remote work clearly outweigh the disadvantages."
+      },
+      {
+        "phrase": "give your own opinion",
+        "meaning": "say clearly which side you support",
+        "example": "I'll give my own opinion in the introduction and repeat it in the conclusion."
+      },
+      {
+        "phrase": "include relevant examples",
+        "meaning": "support your ideas with examples connected to your point",
+        "example": "To score well, include relevant examples from your knowledge or experience."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Thesis: There are many advantages and disadvantages of working from home.",
+        "right": "Thesis: Although working from home can be isolating, I believe its benefits clearly outweigh this drawback.",
+        "why": "An outweigh question needs a decision, not a list."
+      },
+      {
+        "wrong": "A discussion essay that explains only the view you agree with.",
+        "right": "One paragraph for each view, and your opinion stated clearly.",
+        "why": "Discuss both views means both. Skipping one means part of the task is not answered."
+      },
+      {
+        "wrong": "I believe the benefits of this trend outweigh than its drawbacks.",
+        "right": "I believe the benefits of this trend outweigh its drawbacks.",
+        "why": "Outweigh is a verb with a direct object. It does not take than."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l014-p1",
+        "kind": "mc",
+        "prompt": "'University education should be free for everyone. To what extent do you agree or disagree?' This is ____ question.",
+        "options": [
+          "an opinion",
+          "a discussion",
+          "a problem-solution"
+        ],
+        "answer": "an opinion",
+        "explanation": "To what extent do you agree or disagree asks for your position: an opinion question."
+      },
+      {
+        "id": "l014-p2",
+        "kind": "mc",
+        "prompt": "'Some say children should start school at four; others say seven is better. Discuss both views and give your own opinion.' This is ____ question.",
+        "options": [
+          "a discussion",
+          "a problem-solution",
+          "an advantages-disadvantages"
+        ],
+        "answer": "a discussion",
+        "explanation": "Discuss both views and give your own opinion is the discussion type."
+      },
+      {
+        "id": "l014-p3",
+        "kind": "mc",
+        "prompt": "'Many cities have serious traffic problems. What are the causes, and what measures could be taken to solve them?' This is ____ question.",
+        "options": [
+          "an opinion",
+          "a problem-solution",
+          "a discussion"
+        ],
+        "answer": "a problem-solution",
+        "explanation": "Causes plus measures to solve them is the problem-solution type."
+      },
+      {
+        "id": "l014-p4",
+        "kind": "mc",
+        "prompt": "'Why do people move to big cities? Is this a positive or negative development?' This question has ____ parts you must answer.",
+        "options": [
+          "two",
+          "one",
+          "four"
+        ],
+        "answer": "two",
+        "explanation": "There are two direct questions, and each needs a clear answer."
+      },
+      {
+        "id": "l014-p5",
+        "kind": "mc",
+        "prompt": "In a 'Do the advantages outweigh the disadvantages?' question, you must ____.",
+        "options": [
+          "say which side is stronger",
+          "write only about the advantages",
+          "avoid giving an opinion"
+        ],
+        "answer": "say which side is stronger",
+        "explanation": "Outweigh asks for a decision about which side is bigger."
+      },
+      {
+        "id": "l014-p6",
+        "kind": "gap",
+        "prompt": "To what ____ do you agree or disagree?",
+        "answer": "extent",
+        "accept": [],
+        "explanation": "The fixed instruction is: To what extent do you agree or disagree?"
+      },
+      {
+        "id": "l014-p7",
+        "kind": "gap",
+        "prompt": "Discuss both ____ and give your own opinion.",
+        "answer": "views",
+        "accept": [],
+        "explanation": "The discussion instruction is: Discuss both views and give your own opinion."
+      },
+      {
+        "id": "l014-p8",
+        "kind": "correct",
+        "prompt": "In my opinion, the advantages of online shopping outweigh than the disadvantages.",
+        "answer": "In my opinion, the advantages of online shopping outweigh the disadvantages.",
+        "accept": [
+          "In my opinion the advantages of online shopping outweigh the disadvantages."
+        ],
+        "explanation": "Outweigh takes a direct object, with no than."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to analyze this question: 'Some people believe employees should be allowed to work from home whenever they want. To what extent do you agree or disagree?' Write its type, the topic words, the task words, how many parts you must answer, and a one-sentence thesis based on your own work experience.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l014-e1",
+        "kind": "mc",
+        "prompt": "'Some people prefer to live in a house, while others prefer an apartment. Discuss both views and give your own opinion.' You must write about ____.",
+        "options": [
+          "both views and your opinion",
+          "only the view you agree with",
+          "both views but not your opinion"
+        ],
+        "answer": "both views and your opinion",
+        "explanation": "A discussion question has three jobs: view one, view two and your opinion."
+      },
+      {
+        "id": "l014-e2",
+        "kind": "mc",
+        "prompt": "'Fewer people read printed newspapers today. Why is this? Is it a positive or negative development?' This is ____ question.",
+        "options": [
+          "a two-part",
+          "a discussion",
+          "an advantages-disadvantages"
+        ],
+        "answer": "a two-part",
+        "explanation": "It asks two direct questions, so it is a two-part question."
+      },
+      {
+        "id": "l014-e3",
+        "kind": "mc",
+        "prompt": "'Many young people today have unhealthy diets. What are the causes, and what solutions can you suggest?' Your essay must explain ____.",
+        "answer": "the causes and the solutions",
+        "accept": [],
+        "explanation": "A problem-solution question has two jobs: causes and solutions. Missing one lowers Task Response.",
+        "options": [
+          "the causes and the solutions",
+          "only the solutions",
+          "the advantages and disadvantages",
+          "both views and your opinion"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "type": "source",
+        "label": "Read: official sample Task 2 questions",
+        "id": "src-27"
+      },
+      {
+        "type": "source",
+        "label": "Read: how Task Response is scored",
+        "id": "src-28"
+      },
+      {
+        "type": "youtube",
+        "label": "Watch: the main IELTS Task 2 question types",
+        "query": "ielts writing task 2 question types opinion discussion problem solution"
+      }
+    ],
+    "homework": "Find three Task 2 questions on the official IELTS site or in a practice book. For each one, write its type, underline the task words, and write the number of parts you must answer."
+  },
+  {
+    "id": "lesson-015",
+    "number": 15,
+    "week": 3,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Contractions and weak forms",
+    "objective": "By the end of this lesson you can use contractions and weak forms so you sound relaxed instead of stiff.",
+    "why": "Full forms in every sentence make you sound formal, slow, or even annoyed. Contractions and weak forms also make your stressed words stand out, which makes you easier to understand.",
+    "warmup": "Say this out loud: 'I do not think we will be able to do it.' Now say: 'I don't think we'll be able to do it.' Which one sounds friendlier?",
+    "teach": [
+      {
+        "heading": "Contract in conversation",
+        "body": "In spoken American English, people contract almost every time:\n\n- I would or I had: I'd. We have: we've. It will: it'll.\n- Will not: won't. There is or there has: there's. We are: we're.\n\nFull forms in normal speech sound slow, formal or emphatic. I do not know can sound annoyed. I don't know sounds normal.\n\nContractions are also fine in most friendly American business emails. Keep full forms for formal documents, contracts and IELTS essays."
+      },
+      {
+        "heading": "Weak forms of small words",
+        "body": "Small grammar words lose their full vowel when they are not stressed:\n\n- to sounds like tuh: I need to go sounds like I need-tuh go.\n- for sounds like fer: It's for you.\n- of sounds like uh: a couple of days sounds like a cupple-uh days.\n- and sounds like n: pros and cons sounds like pros-n-cons.\n- can sounds like kn: I can do that sounds like I kn DO that.\n\nBut can't keeps its full vowel: I CAN'T do that. This difference is how Americans tell can and can't apart. If you say a strong, full can, listeners may hear can't."
+      },
+      {
+        "heading": "The schwa: the most common sound in English",
+        "body": "The schwa is a short, relaxed uh sound. Your mouth is half open and your tongue rests in the middle. It is the most common vowel sound in English, and it appears in almost every unstressed syllable:\n\n- about (uh-BOUT), today (tuh-DAY), problem (PROB-luhm), Canada (CAN-uh-duh).\n\nWhen the unstressed syllables are short and weak, the stressed syllables stand out. That contrast is the rhythm of English that you practiced in lesson 10."
+      },
+      {
+        "heading": "When to use the full form",
+        "body": "Use full, stressed forms in three situations:\n\n- Emphasis or disagreement: I DID send it. It IS ready.\n- Short answers: Yes, we have. Yes, it is. Never: Yes, we've.\n- At the end of a sentence: Do you know where it is? Never: where it's.\n\nIn these places the word is stressed, so it keeps its full sound."
+      }
+    ],
+    "examples": [
+      {
+        "text": "We'd better confirm the date before we book the flights.",
+        "note": "we'd = we had; had better + base verb"
+      },
+      {
+        "text": "Don't worry, it'll be ready by noon."
+      },
+      {
+        "text": "We've already sent the invoice, so you should have it."
+      },
+      {
+        "text": "There's been a change to the schedule: the call is now at four.",
+        "note": "there's = there has"
+      },
+      {
+        "text": "I can do that, but I can't do it today.",
+        "note": "weak kn, then strong CAN'T"
+      },
+      {
+        "text": "It'll take a couple of days.",
+        "note": "sounds like a cupple-uh days"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "we'd better",
+        "meaning": "we should (and there may be a problem if we don't)",
+        "example": "We'd better tell the client today, before they hear it from someone else."
+      },
+      {
+        "phrase": "it'll be ready",
+        "meaning": "it will be finished",
+        "example": "It'll be ready by Thursday morning at the latest."
+      },
+      {
+        "phrase": "we've already",
+        "meaning": "we have done it before now",
+        "example": "We've already fixed the bug, so you can test it again."
+      },
+      {
+        "phrase": "there's been a change",
+        "meaning": "something has changed (there has been)",
+        "example": "Quick update: there's been a change to the delivery date."
+      },
+      {
+        "phrase": "I can do that",
+        "meaning": "yes, that is possible for me (with a weak kn sound)",
+        "example": "Friday at ten? Sure, I can do that."
+      },
+      {
+        "phrase": "a couple of days",
+        "meaning": "about two days, or a short time",
+        "example": "Give me a couple of days to look at the numbers."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "We'd better to check with the client.",
+        "right": "We'd better check with the client.",
+        "why": "Had better is followed by the base verb, without to."
+      },
+      {
+        "wrong": "Have you sent it? Yes, we've.",
+        "right": "Have you sent it? Yes, we have.",
+        "why": "Do not contract in short answers. The last word is stressed, so it needs the full form."
+      },
+      {
+        "wrong": "I CAN do that (strong, full can).",
+        "right": "I kn DO that (weak can, stress on do).",
+        "why": "A strong can sounds like can't to many American listeners. Keep positive can weak."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l015-p1",
+        "kind": "mc",
+        "prompt": "It will be ready by noon. In speech: ____ be ready by noon.",
+        "options": [
+          "It'll",
+          "It's",
+          "Itl"
+        ],
+        "answer": "It'll",
+        "explanation": "It will contracts to it'll."
+      },
+      {
+        "id": "l015-p2",
+        "kind": "mc",
+        "prompt": "In 'I can do that', the word can is usually ____.",
+        "options": [
+          "weak, like kn",
+          "strong, with a full vowel",
+          "silent"
+        ],
+        "answer": "weak, like kn",
+        "explanation": "Positive can is unstressed and weak; can't keeps its full vowel."
+      },
+      {
+        "id": "l015-p3",
+        "kind": "mc",
+        "prompt": "In conversation, full forms like 'I do not know' can sound ____.",
+        "options": [
+          "cold or annoyed",
+          "more friendly",
+          "more relaxed"
+        ],
+        "answer": "cold or annoyed",
+        "explanation": "Full forms sound formal or emphatic, so they can seem cold or irritated."
+      },
+      {
+        "id": "l015-p4",
+        "kind": "gap",
+        "prompt": "Write the contraction. We had better leave now. → ____ better leave now.",
+        "answer": "We'd",
+        "accept": [],
+        "explanation": "We had better contracts to we'd better."
+      },
+      {
+        "id": "l015-p5",
+        "kind": "gap",
+        "prompt": "Write the contraction. There has been a change to the plan. → ____ been a change to the plan.",
+        "answer": "There's",
+        "accept": [],
+        "explanation": "There has contracts to there's."
+      },
+      {
+        "id": "l015-p6",
+        "kind": "gap",
+        "prompt": "Write the contraction. We will not be able to make it. → We ____ be able to make it.",
+        "answer": "won't",
+        "accept": [],
+        "explanation": "Will not contracts to won't."
+      },
+      {
+        "id": "l015-p7",
+        "kind": "mc",
+        "prompt": "In 'a couple of days', the word of usually sounds like ____.",
+        "options": [
+          "a short uh",
+          "off",
+          "a long, strong of"
+        ],
+        "answer": "a short uh",
+        "explanation": "Unstressed of reduces to a schwa: a cupple-uh days."
+      },
+      {
+        "id": "l015-p8",
+        "kind": "correct",
+        "prompt": "Do you know where it's?",
+        "answer": "Do you know where it is?",
+        "accept": [],
+        "explanation": "Do not contract at the end of a sentence, because the last word is stressed."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to record a short voice message to a client about this week's plans. Use at least four contractions (it'll, we've, there's, we'd better) and keep can weak. Listen back: do you sound relaxed?",
+      "sentences": 4
+    },
+    "exit": [
+      {
+        "id": "l015-e1",
+        "kind": "gap",
+        "prompt": "Write the contraction. We have already sent the invoice. → ____ already sent the invoice.",
+        "answer": "We've",
+        "accept": [],
+        "explanation": "We have contracts to we've."
+      },
+      {
+        "id": "l015-e2",
+        "kind": "mc",
+        "prompt": "'Is the report ready?' 'Yes, ____.'",
+        "options": [
+          "it is",
+          "it's",
+          "it'll"
+        ],
+        "answer": "it is",
+        "explanation": "Short answers use the full form: Yes, it is."
+      },
+      {
+        "id": "l015-e3",
+        "kind": "mc",
+        "prompt": "The first syllable of ____ has a schwa, the short uh sound.",
+        "options": [
+          "about",
+          "action",
+          "open"
+        ],
+        "answer": "about",
+        "explanation": "About is uh-BOUT; action and open have strong first syllables."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: weak forms and the schwa in American English",
+        "query": "weak forms schwa american english pronunciation lesson"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: a couple of",
+        "phrase": "a couple of"
+      },
+      {
+        "type": "source",
+        "label": "Listen: count the contractions in one short news story",
+        "id": "src-02"
+      }
+    ],
+    "homework": "Listen to two minutes of a podcast and write down every contraction you hear. Then say three of those sentences out loud, copying the speed and the weak forms."
+  },
+  {
+    "id": "lesson-016",
+    "number": 16,
+    "week": 4,
+    "stage": 1,
+    "focus": "grammar",
+    "title": "Future forms for plans and deadlines",
+    "objective": "By the end of this lesson you can choose between will, going to, present continuous, future continuous and future perfect when you talk about plans.",
+    "why": "Clients listen closely to how you talk about the future: an offer, a plan and a firm arrangement sound different. The right form tells them exactly how certain and committed you are.",
+    "warmup": "What are you doing tomorrow at 10 a.m.? Which future form did you use in your head, and why?",
+    "teach": [
+      {
+        "heading": "will: decisions and offers made now",
+        "body": "Use will (usually 'll) when you decide at the moment of speaking, and for offers and promises:\n\n- The file is too big? I'll send you a link instead.\n- I'll check with the team and get back to you.\n\nAlso use will for predictions based on your opinion: I think they'll like the design.\n\nFor things already arranged, will is not wrong, but in conversation it can sound like a new decision or a formal announcement. For a plan in your calendar, native speakers usually use the present continuous."
+      },
+      {
+        "heading": "going to and the present continuous: plans and arrangements",
+        "body": "- going to: a plan or intention you decided before now. We're going to hire two more developers this year.\n- going to also predicts from evidence you can see now: Look at these numbers. We're going to need more time.\n- Present continuous: an arrangement with other people, usually with a time and place. We're meeting the client on Thursday at two.\n- Present simple and be due to: timetables and official schedules. The webinar starts at nine. Phase two is due to start in March."
+      },
+      {
+        "heading": "Future continuous: in progress at a future time",
+        "body": "Use will be + -ing for an action that will be happening at a specific future moment:\n\n- This time next week, I'll be presenting to the board.\n- Don't call at three. I'll be driving.\n\nIt is also a soft, polite way to ask about plans, because it does not sound like a request:\n\n- Will you be using the meeting room this afternoon?\n- Will you be joining us for dinner?"
+      },
+      {
+        "heading": "Future perfect: finished before a deadline",
+        "body": "Use will have + past participle for an action that will be complete before a future time. The usual signal is by:\n\n- By Friday, we'll have finished the first draft.\n- By the time you land, we'll have set up the demo.\n- We won't have finished testing by Monday.\n\nThis form is very useful with clients, because it focuses on what will be done when the deadline arrives."
+      }
+    ],
+    "examples": [
+      {
+        "text": "We're meeting on Thursday at ten to go through the design.",
+        "note": "arrangement in the calendar"
+      },
+      {
+        "text": "Sure, I'll send it over as soon as we hang up.",
+        "note": "offer decided now"
+      },
+      {
+        "text": "Looking at the backlog, we're going to need another developer.",
+        "note": "prediction from evidence"
+      },
+      {
+        "text": "By Friday we'll have finished the first round of testing.",
+        "note": "complete before the deadline"
+      },
+      {
+        "text": "This time next week I'll be visiting the client in Toronto.",
+        "note": "in progress at a future time"
+      },
+      {
+        "text": "The second phase is due to start on March 1.",
+        "note": "official schedule"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "we're meeting on Thursday",
+        "meaning": "a meeting that is already arranged",
+        "example": "We're meeting on Thursday to sign the contract."
+      },
+      {
+        "phrase": "I'll send it over",
+        "meaning": "an offer or promise to send something, decided now",
+        "example": "Good question. I'll send it over after the call."
+      },
+      {
+        "phrase": "we're going to need",
+        "meaning": "a prediction based on what we can see now",
+        "example": "If they add three more pages, we're going to need another week."
+      },
+      {
+        "phrase": "by Friday we'll have finished",
+        "meaning": "the work will be complete before Friday",
+        "example": "Don't worry, by Friday we'll have finished the final version."
+      },
+      {
+        "phrase": "this time next week I'll be",
+        "meaning": "describes what you will be in the middle of doing at a future time",
+        "example": "This time next week I'll be traveling, so let's finish this today."
+      },
+      {
+        "phrase": "it's due to start",
+        "meaning": "it is scheduled or expected to start",
+        "example": "The new system is due to start on June 1."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I will meet the client tomorrow at 10.",
+        "right": "I'm meeting the client tomorrow at 10.",
+        "why": "For an arrangement already in the calendar, speakers normally use the present continuous. Will sounds like you just decided."
+      },
+      {
+        "wrong": "Don't worry, I send you the slides after the call.",
+        "right": "Don't worry, I'll send you the slides after the call.",
+        "why": "A promise made now needs will, not the present simple."
+      },
+      {
+        "wrong": "By Friday we will finish the report.",
+        "right": "By Friday we'll have finished the report.",
+        "why": "With by + a deadline, the future perfect makes it clear the work will be complete before that time."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l016-p1",
+        "kind": "mc",
+        "prompt": "'The file is too big to email.' 'No problem, ____ you a download link.'",
+        "options": [
+          "I'll send",
+          "I send",
+          "I'd sent"
+        ],
+        "answer": "I'll send",
+        "explanation": "An offer decided at the moment of speaking uses will."
+      },
+      {
+        "id": "l016-p2",
+        "kind": "mc",
+        "prompt": "We ____ the client on Thursday at two. It's already in the calendar.",
+        "options": [
+          "are meeting",
+          "will have met",
+          "have met"
+        ],
+        "answer": "are meeting",
+        "explanation": "An arrangement with a fixed time uses the present continuous."
+      },
+      {
+        "id": "l016-p3",
+        "kind": "mc",
+        "prompt": "Look at these numbers. We ____ more people for this project.",
+        "options": [
+          "are going to need",
+          "are needing",
+          "will have needed"
+        ],
+        "answer": "are going to need",
+        "explanation": "A prediction from evidence you can see now uses going to. Need is a state verb, so it is not normally used in the continuous."
+      },
+      {
+        "id": "l016-p4",
+        "kind": "gap",
+        "prompt": "____ you be using the meeting room this afternoon? I'd like to book it.",
+        "answer": "Will",
+        "accept": [],
+        "explanation": "Will you be + -ing is a polite way to ask about someone's plans."
+      },
+      {
+        "id": "l016-p5",
+        "kind": "gap",
+        "prompt": "By the end of the month, we ____ all the testing. (finish)",
+        "answer": "will have finished",
+        "accept": [
+          "'ll have finished"
+        ],
+        "explanation": "By + a future time: use the future perfect for work complete before then."
+      },
+      {
+        "id": "l016-p6",
+        "kind": "gap",
+        "prompt": "The new office is ____ to open in March, but there may be delays. (one word)",
+        "answer": "due",
+        "accept": [
+          "scheduled",
+          "expected",
+          "set",
+          "planned",
+          "supposed",
+          "slated"
+        ],
+        "explanation": "Be due to means it is scheduled or expected to happen."
+      },
+      {
+        "id": "l016-p7",
+        "kind": "correct",
+        "prompt": "Don't worry, I send you the slides after the call.",
+        "answer": "Don't worry, I'll send you the slides after the call.",
+        "accept": [
+          "Don't worry, I will send you the slides after the call.",
+          "Don't worry I'll send you the slides after the call."
+        ],
+        "explanation": "A promise made now needs will."
+      },
+      {
+        "id": "l016-p8",
+        "kind": "correct",
+        "prompt": "By the time you land, we will finish the setup.",
+        "answer": "By the time you land, we will have finished the setup.",
+        "accept": [
+          "By the time you land, we'll have finished the setup.",
+          "By the time you land we will have finished the setup.",
+          "By the time you land we'll have finished the setup."
+        ],
+        "explanation": "By the time + a future event takes the future perfect."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write a short message to a client about next week. Include one arrangement, one offer, one prediction, one thing in progress at a future time and one thing you will have finished by a deadline.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l016-e1",
+        "kind": "mc",
+        "prompt": "We ____ a call with the new client at three tomorrow. Do you want to join?",
+        "options": [
+          "are having",
+          "will have had",
+          "had"
+        ],
+        "answer": "are having",
+        "explanation": "A fixed arrangement uses the present continuous."
+      },
+      {
+        "id": "l016-e2",
+        "kind": "gap",
+        "prompt": "By Friday, we ____ the first draft, so you can review it over the weekend. (complete)",
+        "answer": "will have completed",
+        "accept": [
+          "'ll have completed"
+        ],
+        "explanation": "By + a deadline: the future perfect shows the work is done before then."
+      },
+      {
+        "id": "l016-e3",
+        "kind": "mc",
+        "prompt": "This time next week, I ____ from our new office.",
+        "options": [
+          "will be working",
+          "have worked",
+          "was working"
+        ],
+        "answer": "will be working",
+        "explanation": "In progress at a specific future time: future continuous."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: future continuous and future perfect explained",
+        "query": "future continuous vs future perfect english grammar lesson"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: I'll send it over",
+        "phrase": "I'll send it over"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: due (see 'due to do something')",
+        "word": "due"
+      }
+    ],
+    "homework": "Write tomorrow's plan in five short lines and use a different future form in each line. Read it aloud before you go to bed."
+  },
+  {
+    "id": "lesson-017",
+    "number": 17,
+    "week": 4,
+    "stage": 1,
+    "focus": "function",
+    "title": "Estimating time and cost",
+    "objective": "By the end of this lesson you can give an estimate with a range, state your assumptions and avoid committing too early.",
+    "why": "A single number said too early becomes a promise in the client's mind. Professionals give honest ranges, name their assumptions, and protect both the client and themselves.",
+    "warmup": "A client asks, 'How long will this take?' before you know the details. What do you usually say?",
+    "teach": [
+      {
+        "heading": "Give a range, not a single number",
+        "body": "A single number sounds like a promise. A range shows that you are thinking honestly about risk.\n\n- It'll take somewhere in the range of three to four weeks.\n- We're looking at between $8,000 and $10,000.\n- It could take up to six weeks if the legal review is slow. (up to = the maximum)\n\nUse roughly, about and around for single numbers: roughly two weeks.\n\nKeep ranges realistic. One to six months is not an estimate; it tells the client nothing."
+      },
+      {
+        "heading": "State your assumptions",
+        "body": "An estimate is only true if certain things happen. Say them out loud:\n\n- Assuming everything goes to plan, we'll launch in early May.\n- That's assuming we get the content by the 10th.\n- This is based on two rounds of revisions.\n- If the scope changes, the estimate will change too.\n\nAssumptions are not excuses. They show the client exactly what they need to do to keep the project on time."
+      },
+      {
+        "heading": "An estimate is not a commitment",
+        "body": "Label early numbers clearly:\n\n- Off the top of my head, it's about two weeks.\n- That's a ballpark figure. (a rough number, not exact)\n- This is just a rough estimate.\n\nThen say when you will commit:\n\n- I'd need to confirm with our developer before I commit to a date.\n- I'll get back to you with a firm quote by Wednesday.\n\nGrammar note: after before, when and until, use the present simple, not will: before I commit, not before I will commit."
+      },
+      {
+        "heading": "Follow up in writing",
+        "body": "After the call, send a short email so everyone remembers the same numbers:\n\n- As discussed, our estimate is $8,000 to $10,000 and three to four weeks.\n- This is based on the following assumptions: you provide all photos, and there are two rounds of revisions.\n- Anything outside this scope would be quoted separately.\n- We'll send a firm quote once we've reviewed the full brief."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Off the top of my head, it's somewhere in the range of three to four weeks."
+      },
+      {
+        "text": "That's a ballpark figure. I'll send you a detailed quote by Friday."
+      },
+      {
+        "text": "Assuming everything goes to plan, we'll launch in early May."
+      },
+      {
+        "text": "It could take up to six weeks if the legal review is slow.",
+        "note": "up to = the maximum"
+      },
+      {
+        "text": "I'd need to confirm with our developer before I commit to a date.",
+        "note": "before + present simple"
+      },
+      {
+        "text": "Our estimate is based on two rounds of revisions. Additional rounds would be billed separately."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "a rough estimate",
+        "meaning": "an approximate number, not a final one",
+        "example": "As a rough estimate, I'd say around $5,000."
+      },
+      {
+        "phrase": "somewhere in the range of",
+        "meaning": "approximately between two numbers",
+        "example": "The total will be somewhere in the range of $12,000 to $15,000."
+      },
+      {
+        "phrase": "assuming everything goes to plan",
+        "meaning": "if there are no problems or delays",
+        "example": "Assuming everything goes to plan, we'll deliver on the 20th."
+      },
+      {
+        "phrase": "that's a ballpark figure",
+        "meaning": "that number is only approximate",
+        "example": "It's about 40 hours, but that's a ballpark figure."
+      },
+      {
+        "phrase": "I'd need to confirm with",
+        "meaning": "I must check with someone before I can promise",
+        "example": "I'd need to confirm with my team before I give you a date."
+      },
+      {
+        "phrase": "it could take up to",
+        "meaning": "the maximum time it might need",
+        "example": "It could take up to two weeks to get approval."
+      },
+      {
+        "phrase": "a firm quote",
+        "meaning": "a final price you commit to, not an estimate",
+        "example": "Once we've seen the full brief, we'll send you a firm quote."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It will take exactly three weeks. (on the first call)",
+        "right": "It should take somewhere in the range of three to four weeks.",
+        "why": "An exact number too early becomes a promise you may not keep."
+      },
+      {
+        "wrong": "Assumed everything goes to plan, we'll finish in May.",
+        "right": "Assuming everything goes to plan, we'll finish in May.",
+        "why": "The phrase uses the -ing form: assuming."
+      },
+      {
+        "wrong": "I need to check with my team before I will give you a number.",
+        "right": "I need to check with my team before I give you a number.",
+        "why": "After before, use the present simple for the future, not will."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l017-p1",
+        "kind": "mc",
+        "prompt": "It's somewhere in the ____ of $5,000 to $7,000.",
+        "options": [
+          "range",
+          "line",
+          "field"
+        ],
+        "answer": "range",
+        "explanation": "The phrase is somewhere in the range of."
+      },
+      {
+        "id": "l017-p2",
+        "kind": "mc",
+        "prompt": "It's just a ____ figure, so please don't put it in the contract yet.",
+        "options": [
+          "ballpark",
+          "stadium",
+          "baseball"
+        ],
+        "answer": "ballpark",
+        "explanation": "A ballpark figure is an approximate number."
+      },
+      {
+        "id": "l017-p3",
+        "kind": "mc",
+        "prompt": "The main ____ is that your team provides all the photos.",
+        "options": [
+          "assumption",
+          "assume",
+          "assuming"
+        ],
+        "answer": "assumption",
+        "explanation": "After the main, you need a noun: assumption."
+      },
+      {
+        "id": "l017-p4",
+        "kind": "gap",
+        "prompt": "Off the top of my ____, I'd say about two weeks.",
+        "answer": "head",
+        "accept": [],
+        "explanation": "Off the top of my head means without checking."
+      },
+      {
+        "id": "l017-p5",
+        "kind": "gap",
+        "prompt": "This is only a ____ estimate. I'll send a firm quote on Friday. (opposite of exact)",
+        "answer": "rough",
+        "accept": [
+          "ballpark",
+          "preliminary",
+          "approximate",
+          "quick",
+          "initial",
+          "very rough"
+        ],
+        "explanation": "A rough estimate is approximate, not final."
+      },
+      {
+        "id": "l017-p6",
+        "kind": "gap",
+        "prompt": "I'd need to ____ with the team before I commit to a date. (starts with c)",
+        "answer": "confirm",
+        "accept": [
+          "check",
+          "consult"
+        ],
+        "explanation": "I'd need to confirm with means I must check before I promise."
+      },
+      {
+        "id": "l017-p7",
+        "kind": "correct",
+        "prompt": "I need to check with the team before I will give you a final number.",
+        "answer": "I need to check with the team before I give you a final number.",
+        "accept": [
+          "I need to check with the team before I can give you a final number."
+        ],
+        "explanation": "After before, use the present simple, not will."
+      },
+      {
+        "id": "l017-p8",
+        "kind": "correct",
+        "prompt": "It could take until eight weeks if we need extra approvals.",
+        "answer": "It could take up to eight weeks if we need extra approvals.",
+        "accept": [],
+        "explanation": "For a maximum amount, use up to, not until."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to answer a client who asks: 'How long will this take, and what will it cost?' Use a real or typical project from your work. Give a time range and a cost range, state two assumptions, say it is not a commitment yet, and promise a written follow-up.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l017-e1",
+        "kind": "mc",
+        "prompt": "To give an estimate, not a commitment, say: '____, it'll take three to four weeks.'",
+        "options": [
+          "As a rough estimate",
+          "We guarantee that",
+          "It is fixed that"
+        ],
+        "answer": "As a rough estimate",
+        "explanation": "A rough estimate signals an approximate number, not a promise."
+      },
+      {
+        "id": "l017-e2",
+        "kind": "gap",
+        "prompt": "____ everything goes to plan, we'll finish by the end of June. (assume)",
+        "answer": "Assuming",
+        "accept": [],
+        "explanation": "The phrase is assuming everything goes to plan."
+      },
+      {
+        "id": "l017-e3",
+        "kind": "gap",
+        "prompt": "It's somewhere in the ____ of $10,000 to $12,000.",
+        "answer": "range",
+        "accept": [],
+        "explanation": "Give a range with somewhere in the range of."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: how to give estimates to clients in English",
+        "query": "how to give a time and cost estimate to clients business english"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: ballpark figure",
+        "phrase": "ballpark figure"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: estimate (noun and verb)",
+        "word": "estimate"
+      }
+    ],
+    "homework": "Write a four-line follow-up email for a real or recent estimate: the range, two assumptions, what is out of scope, and when you will send a firm quote."
+  },
+  {
+    "id": "lesson-018",
+    "number": 18,
+    "week": 4,
+    "stage": 1,
+    "focus": "vocabulary",
+    "title": "Scheduling phrasal verbs and time expressions",
+    "objective": "By the end of this lesson you can change, confirm and describe schedules with the phrasal verbs and time expressions clients use.",
+    "why": "Schedules change every week, and clients describe those changes with phrasal verbs, not formal words like postpone. Using them naturally, with the right prepositions, makes you sound fluent and avoids confusion about dates.",
+    "warmup": "Think of a meeting that moved last month. How would you say it in English: earlier, later or canceled?",
+    "teach": [
+      {
+        "heading": "Moving meetings: later, earlier, canceled",
+        "body": "- push back = make later (postpone): Can we push back the meeting to three?\n- bring forward = make earlier: The client wants to bring forward the launch. Americans also often say move up: They moved up the launch to May.\n- call off = cancel: They called off the meeting because of the storm.\n\nThese verbs are separable. With a noun, the object can go in either place: push back the meeting or push the meeting back. With a pronoun, it must go in the middle: push it back, not push back it."
+      },
+      {
+        "heading": "Ahead, behind and in due course",
+        "body": "- ahead of schedule: earlier than planned. We're a week ahead of schedule.\n- behind schedule: later than planned. We're two days behind schedule. (no the)\n- on schedule or on track: as planned.\n- ahead of + an event = before it: Please send the slides ahead of the meeting.\n- in due course: at the right time, later. It is formal and a little vague. You'll receive the report in due course. Clients may hear it as not soon, so give a date when you can."
+      },
+      {
+        "heading": "pencil in vs confirm",
+        "body": "To pencil something in means to plan it for now, knowing it may change. Pencil marks can be erased.\n\n- Let's pencil in Tuesday at ten, and I'll confirm by tomorrow.\n- I've penciled you in for Thursday.\n\nTo confirm means to make it final: Can you confirm the 14th? Tuesday is confirmed.\n\nBe clear which one you mean. A client who thinks a date is confirmed, when it was only penciled in, will be unhappy if it moves."
+      },
+      {
+        "heading": "by, until and within",
+        "body": "These three cause many deadline mistakes.\n\n- by = no later than. It is a deadline. Please send it by Friday.\n- until = continuing up to that time. I'm out of the office until Monday. We'll wait until Friday.\n- within = inside a period of time. We'll reply within 24 hours. Payment is due within 30 days.\n\nB2 learners often say send it until Friday. That is wrong: sending is one action, so use by."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Could we push back the meeting to three? My earlier call is running late."
+      },
+      {
+        "text": "The client wants to bring forward the launch to May 1, so we need to move fast.",
+        "note": "Americans also say move up"
+      },
+      {
+        "text": "We're a week ahead of schedule, which gives us time for extra testing."
+      },
+      {
+        "text": "Let's pencil in Tuesday at ten, and I'll confirm by tomorrow morning."
+      },
+      {
+        "text": "We'll share the full report in due course.",
+        "note": "formal and vague; give a date if you can"
+      },
+      {
+        "text": "Please send your comments by Friday. I'm out until Monday, but I'll reply within a day of getting back."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "push back the meeting",
+        "meaning": "move the meeting to a later time",
+        "example": "Can we push back the meeting to Thursday? The data isn't ready yet."
+      },
+      {
+        "phrase": "bring forward the launch",
+        "meaning": "move the launch to an earlier date",
+        "example": "If testing goes well, we can bring forward the launch by a week."
+      },
+      {
+        "phrase": "in due course",
+        "meaning": "at the right time, later (formal)",
+        "example": "We'll send you the final invoice in due course."
+      },
+      {
+        "phrase": "ahead of schedule",
+        "meaning": "earlier than planned",
+        "example": "The good news is that we're two days ahead of schedule."
+      },
+      {
+        "phrase": "behind schedule",
+        "meaning": "later than planned",
+        "example": "We're slightly behind schedule because of the holiday."
+      },
+      {
+        "phrase": "pencil in",
+        "meaning": "plan something for now, knowing it may change",
+        "example": "Let's pencil in a call for Monday and confirm on Friday."
+      },
+      {
+        "phrase": "call off",
+        "meaning": "cancel",
+        "example": "They called off the workshop because only three people signed up."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Please send the report until Friday.",
+        "right": "Please send the report by Friday.",
+        "why": "A deadline for one action uses by. Until is for something that continues."
+      },
+      {
+        "wrong": "Can we push back it to Thursday?",
+        "right": "Can we push it back to Thursday?",
+        "why": "With a pronoun, the object goes between the verb and the particle."
+      },
+      {
+        "wrong": "We are behind the schedule.",
+        "right": "We are behind schedule.",
+        "why": "Behind schedule and ahead of schedule are fixed expressions with no article."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l018-p1",
+        "kind": "mc",
+        "prompt": "The client is sick, so we need to ____ the meeting until next week.",
+        "options": [
+          "push back",
+          "bring forward",
+          "call up"
+        ],
+        "answer": "push back",
+        "explanation": "Push back means move to a later time."
+      },
+      {
+        "id": "l018-p2",
+        "kind": "mc",
+        "prompt": "Please send the signed contract ____ Friday at the latest.",
+        "options": [
+          "by",
+          "until",
+          "within"
+        ],
+        "answer": "by",
+        "explanation": "A deadline for one action uses by."
+      },
+      {
+        "id": "l018-p3",
+        "kind": "mc",
+        "prompt": "I'll be out of the office ____ Monday, so please contact Maria.",
+        "options": [
+          "until",
+          "by",
+          "within"
+        ],
+        "answer": "until",
+        "explanation": "Being out continues up to Monday, so use until."
+      },
+      {
+        "id": "l018-p4",
+        "kind": "gap",
+        "prompt": "We reply to all support requests ____ 24 hours. (by, until or within)",
+        "answer": "within",
+        "accept": [],
+        "explanation": "Inside a period of time: within."
+      },
+      {
+        "id": "l018-p5",
+        "kind": "gap",
+        "prompt": "Thanks to the extra developer, we're two weeks ____ of schedule.",
+        "answer": "ahead",
+        "accept": [],
+        "explanation": "Earlier than planned is ahead of schedule."
+      },
+      {
+        "id": "l018-p6",
+        "kind": "gap",
+        "prompt": "Let's ____ in Tuesday at ten for now, and I'll confirm tomorrow.",
+        "answer": "pencil",
+        "accept": [],
+        "explanation": "Pencil in means plan something that may still change."
+      },
+      {
+        "id": "l018-p7",
+        "kind": "correct",
+        "prompt": "Can we push back it to Thursday afternoon?",
+        "answer": "Can we push it back to Thursday afternoon?",
+        "accept": [],
+        "explanation": "With a pronoun, the object goes in the middle: push it back."
+      },
+      {
+        "id": "l018-p8",
+        "kind": "correct",
+        "prompt": "We're three days behind the schedule because of the holiday.",
+        "answer": "We're three days behind schedule because of the holiday.",
+        "accept": [
+          "We are three days behind schedule because of the holiday."
+        ],
+        "explanation": "Behind schedule is a fixed expression with no article."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to write three short messages about your real calendar for next week: one that pushes something back, one that pencils something in, and one that gives a deadline with by or within.",
+      "sentences": 3
+    },
+    "exit": [
+      {
+        "id": "l018-e1",
+        "kind": "mc",
+        "prompt": "The client wants the website live earlier, so we're going to ____ the launch.",
+        "options": [
+          "bring forward",
+          "push back",
+          "call off"
+        ],
+        "answer": "bring forward",
+        "explanation": "Bring forward means move to an earlier date."
+      },
+      {
+        "id": "l018-e2",
+        "kind": "gap",
+        "prompt": "Please send your feedback ____ Wednesday so we can finish on time. (by or until)",
+        "answer": "by",
+        "accept": [],
+        "explanation": "A deadline for one action uses by."
+      },
+      {
+        "id": "l018-e3",
+        "kind": "correct",
+        "prompt": "They called out the meeting because of the storm.",
+        "answer": "They called off the meeting because of the storm.",
+        "accept": [
+          "They called the meeting off because of the storm.",
+          "They canceled the meeting because of the storm."
+        ],
+        "explanation": "Call off means cancel. Call out has a different meaning."
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: phrasal verbs for scheduling and meetings",
+        "query": "phrasal verbs for scheduling meetings push back bring forward call off business english"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: behind schedule",
+        "phrase": "behind schedule"
+      },
+      {
+        "type": "dictionary",
+        "label": "Look up: postpone, the formal word for push back",
+        "word": "postpone"
+      }
+    ],
+    "homework": "Look at your calendar for next week. Send or draft one real message that moves, pencils in or confirms a meeting, using today's language."
+  },
+  {
+    "id": "lesson-019",
+    "number": 19,
+    "week": 4,
+    "stage": 1,
+    "focus": "ielts",
+    "title": "Task 2: planning and paragraph structure",
+    "objective": "By the end of this lesson you can plan a Task 2 essay in five minutes and write paragraphs with a clear topic sentence, explanation and example.",
+    "why": "Coherence and Cohesion is a quarter of your Writing score, and band 8 needs clear paragraphs with one central idea each. Five minutes of planning saves you from essays that wander.",
+    "warmup": "When you write a long email to a client, do you plan it first or just start typing? What happens when you don't plan?",
+    "teach": [
+      {
+        "heading": "A five-minute planning routine",
+        "body": "You have 40 minutes: about 5 to plan, 30 to write and 5 to check. Write at least 250 words.\n\n- Minute 1: underline the topic and task words and name the question type (lesson 14).\n- Minute 2: decide your position and write it as one sentence. This is your thesis.\n- Minutes 3 and 4: write two main ideas. Next to each, write one reason and one specific example.\n- Minute 5: check the plan against the question. Does it answer every part?"
+      },
+      {
+        "heading": "The four-paragraph structure",
+        "body": "- Introduction (2 to 3 sentences): paraphrase the question in your own words, then give your thesis.\n- Body paragraph 1: your first main idea, or the first view in a discussion essay.\n- Body paragraph 2: your second main idea, or the other view.\n- Conclusion (1 to 2 sentences): restate your position in new words and summarize the main reasons. No new ideas.\n\nOne idea per paragraph. If you find a second idea in the middle of a paragraph, it belongs in a new one."
+      },
+      {
+        "heading": "Topic sentence, explanation, example",
+        "body": "Every body paragraph follows the same pattern:\n\n- Topic sentence: one sentence that states the main idea. The main advantage of working from home is that employees save time.\n- Explanation: two or three sentences on why or how. The main reason for this is that they no longer commute.\n- Example: one specific, relevant example. A clear example of this is my own team.\n- Result or link: show what it means. As a result, people have more energy for focused work.\n\nA reader should understand the whole paragraph from the topic sentence alone."
+      },
+      {
+        "heading": "Writing a clear thesis",
+        "body": "Your thesis answers the question directly and shows your position. Examiners look for it in the introduction.\n\n- Opinion: This essay will argue that remote work benefits both employees and employers.\n- Discussion: While some argue that offices build teamwork, I believe remote work is more effective for most people.\n\nAvoid empty sentences such as: There are many advantages and disadvantages. They give no position.\n\nOn the one hand ... on the other hand ... compares two opposite sides. Do not use on the other hand to add a similar point; use in addition or moreover."
+      }
+    ],
+    "examples": [
+      {
+        "text": "Some people believe that working from home harms teamwork. This essay will argue that, with the right tools, remote teams can work together just as well.",
+        "note": "introduction: paraphrase + thesis"
+      },
+      {
+        "text": "The main advantage of working from home is that employees save time.",
+        "note": "topic sentence"
+      },
+      {
+        "text": "The main reason for this is that they no longer spend hours commuting, which leaves more energy for focused work.",
+        "note": "explanation"
+      },
+      {
+        "text": "A clear example of this is my own team: since we started working remotely two days a week, we have finished more tasks on time.",
+        "note": "a personal example is allowed"
+      },
+      {
+        "text": "On the one hand, offices make quick conversations easier. On the other hand, they come with long commutes and constant interruptions.",
+        "note": "two opposite sides"
+      },
+      {
+        "text": "In conclusion, I believe the benefits of remote work clearly outweigh its drawbacks.",
+        "note": "restate the position"
+      }
+    ],
+    "language": [
+      {
+        "phrase": "this essay will argue that",
+        "meaning": "introduces your thesis, the position you will defend",
+        "example": "This essay will argue that governments should invest more in public transport."
+      },
+      {
+        "phrase": "the main reason for this is",
+        "meaning": "introduces the explanation of your main idea",
+        "example": "Many young people move to cities. The main reason for this is the job market."
+      },
+      {
+        "phrase": "a clear example of this",
+        "meaning": "introduces a specific example of your point",
+        "example": "A clear example of this is the rise of online banking."
+      },
+      {
+        "phrase": "as a result",
+        "meaning": "introduces a consequence",
+        "example": "Housing costs have doubled. As a result, many families are leaving the city."
+      },
+      {
+        "phrase": "in conclusion, I believe",
+        "meaning": "starts the conclusion and restates your position",
+        "example": "In conclusion, I believe that the benefits outweigh the risks."
+      },
+      {
+        "phrase": "on the one hand",
+        "meaning": "introduces the first of two opposite sides",
+        "example": "On the one hand, technology saves time. On the other hand, it can be distracting."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "On the other hand, online courses are also cheaper.",
+        "right": "In addition, online courses are also cheaper.",
+        "why": "On the other hand introduces an opposite point. To add a similar point, use in addition or moreover."
+      },
+      {
+        "wrong": "In conclusion, there are many advantages and disadvantages.",
+        "right": "In conclusion, I believe the advantages clearly outweigh the disadvantages.",
+        "why": "The conclusion must restate your position, not avoid it."
+      },
+      {
+        "wrong": "A clear example for this is Finland.",
+        "right": "A clear example of this is Finland.",
+        "why": "The fixed phrase is an example of something."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l019-p1",
+        "kind": "mc",
+        "prompt": "The ____ sentence states the main idea of a body paragraph.",
+        "options": [
+          "topic",
+          "final",
+          "example"
+        ],
+        "answer": "topic",
+        "explanation": "The topic sentence states the main idea, usually first in the paragraph."
+      },
+      {
+        "id": "l019-p2",
+        "kind": "mc",
+        "prompt": "In a 40-minute Task 2, you should spend about ____ minutes planning.",
+        "options": [
+          "five",
+          "twenty",
+          "zero"
+        ],
+        "answer": "five",
+        "explanation": "About five minutes to plan leaves 30 to write and 5 to check."
+      },
+      {
+        "id": "l019-p3",
+        "kind": "mc",
+        "prompt": "Question: 'Do the advantages of working from home outweigh the disadvantages?' The best thesis is: ____",
+        "options": [
+          "I believe the advantages of working from home clearly outweigh the disadvantages.",
+          "There are many advantages and disadvantages of working from home.",
+          "Working from home is a popular topic today."
+        ],
+        "answer": "I believe the advantages of working from home clearly outweigh the disadvantages.",
+        "explanation": "A thesis must answer the question and show a clear position."
+      },
+      {
+        "id": "l019-p4",
+        "kind": "gap",
+        "prompt": "This essay will ____ that cities should ban cars from their centers. (verb: state and support a position)",
+        "answer": "argue",
+        "accept": [
+          "show",
+          "demonstrate",
+          "contend",
+          "maintain"
+        ],
+        "explanation": "This essay will argue that ... introduces your thesis."
+      },
+      {
+        "id": "l019-p5",
+        "kind": "gap",
+        "prompt": "Many young people move to cities. The main reason for ____ is that there are more jobs.",
+        "answer": "this",
+        "accept": [
+          "that"
+        ],
+        "explanation": "The main reason for this is ... refers back to the idea before it."
+      },
+      {
+        "id": "l019-p6",
+        "kind": "gap",
+        "prompt": "Public transport is cheap and reliable. As a ____, fewer people drive to work.",
+        "answer": "result",
+        "accept": [],
+        "explanation": "As a result introduces a consequence."
+      },
+      {
+        "id": "l019-p7",
+        "kind": "correct",
+        "prompt": "Online courses are flexible. On the other hand, they are also cheaper.",
+        "answer": "Online courses are flexible. In addition, they are also cheaper.",
+        "accept": [
+          "Online courses are flexible. Moreover, they are also cheaper.",
+          "Online courses are flexible. Furthermore, they are also cheaper.",
+          "Online courses are flexible. Additionally, they are also cheaper.",
+          "Online courses are flexible. They are also cheaper."
+        ],
+        "explanation": "Both points are advantages, so you need an adding linker, not on the other hand."
+      },
+      {
+        "id": "l019-p8",
+        "kind": "correct",
+        "prompt": "In conclusion, I am believe that governments should invest more in public transport.",
+        "answer": "In conclusion, I believe that governments should invest more in public transport.",
+        "accept": [
+          "In conclusion, I believe governments should invest more in public transport."
+        ],
+        "explanation": "Believe is a normal verb; it does not need am."
+      }
+    ],
+    "produce": {
+      "mode": "write",
+      "task": "Use today's language to plan and start this essay: 'Some people think employees should be allowed to work from home whenever they want. To what extent do you agree or disagree?' Write your thesis, then one full body paragraph with a topic sentence, explanation, an example from your own work and a result.",
+      "sentences": 6
+    },
+    "exit": [
+      {
+        "id": "l019-e1",
+        "kind": "mc",
+        "prompt": "The four-paragraph essay has an introduction, two ____ paragraphs and a conclusion.",
+        "options": [
+          "body",
+          "topic",
+          "example"
+        ],
+        "answer": "body",
+        "explanation": "The middle paragraphs are called body paragraphs."
+      },
+      {
+        "id": "l019-e2",
+        "kind": "mc",
+        "prompt": "A strong body paragraph follows this order: ____.",
+        "options": [
+          "topic sentence, explanation, example",
+          "example, conclusion, topic sentence",
+          "explanation, introduction, thesis"
+        ],
+        "answer": "topic sentence, explanation, example",
+        "explanation": "State the idea, explain it, then support it with an example."
+      },
+      {
+        "id": "l019-e3",
+        "kind": "mc",
+        "prompt": "Question: 'Some people think university education should be free for everyone. To what extent do you agree or disagree?' The clearest thesis is: ____",
+        "answer": "This essay will argue that university should be free only for students from low-income families.",
+        "accept": [],
+        "explanation": "A thesis answers the question directly and shows a clear position; the others only describe the topic.",
+        "options": [
+          "This essay will argue that university should be free only for students from low-income families.",
+          "University education is an important topic in many countries today.",
+          "There are many arguments for and against free university education."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: IELTS Task 2 paragraph structure",
+        "query": "ielts writing task 2 body paragraph structure topic sentence explanation example"
+      },
+      {
+        "type": "source",
+        "label": "Read: what Coherence and Cohesion means for your band",
+        "id": "src-28"
+      },
+      {
+        "type": "source",
+        "label": "Read: pick a sample question for your plan",
+        "id": "src-27"
+      }
+    ],
+    "homework": "Choose one sample Task 2 question and set a timer for five minutes. Write a thesis, two topic sentences and one example for each. Stop when the timer ends."
+  },
+  {
+    "id": "lesson-020",
+    "number": 20,
+    "week": 4,
+    "stage": 1,
+    "focus": "speech",
+    "title": "Thought groups and pausing",
+    "objective": "By the end of this lesson you can divide long sentences into short groups with pauses so listeners can follow you easily.",
+    "why": "Long sentences said in one breath are hard to follow, even when every word is correct. Clear thought groups make you sound calm and confident on calls and help your Fluency and Coherence score in IELTS Speaking.",
+    "warmup": "Read this sentence aloud: 'The thing is we haven't received the final files so we can't start testing until next week.' Where did you want to breathe?",
+    "teach": [
+      {
+        "heading": "What a thought group is",
+        "body": "A thought group is a short chunk of words that belong together in meaning and grammar, said as one unit. Most groups have two to five words.\n\n- The thing is / we haven't received the files / so we can't start.\n\nWe write with commas and periods, but we speak in thought groups. Listeners understand English chunk by chunk. When you give them clear chunks, they relax and follow you. When everything runs together, they work hard and miss details."
+      },
+      {
+        "heading": "Where to pause",
+        "body": "Natural places to pause:\n\n- At commas and periods.\n- After a long subject: The main problem with the current design / is the checkout page.\n- Before linking words like but, so and because: It's ready / but we need your approval.\n- After an opening phrase: In terms of timing / we're on track.\n\nNever break a tight unit:\n\n- article + noun: not the / budget\n- verb + particle: not push / back\n- preposition + its object: not in / March"
+      },
+      {
+        "heading": "One main stress in each group",
+        "body": "Each thought group has one focus word that gets the strongest stress. It is usually the last important word, or the new information:\n\n- In terms of TIMING / we're on TRACK / but the budget is TIGHT.\n\nYour voice moves on the focus word. In the middle of a sentence, keep your voice level or slightly rising to show more is coming. At the end of a statement, let it fall to show you have finished."
+      },
+      {
+        "heading": "Confident pauses, not hesitant ones",
+        "body": "A confident pause is short, silent and at the end of a thought group. Then you continue.\n\nA hesitant pause is filled with um or uh, comes in the middle of a group, or repeats words.\n\nA pause before an important point also builds attention: The good news is / we're ahead of schedule.\n\nPausing gives you time to think, so you will need fewer fillers. Slow down a little, and let the silence work for you."
+      }
+    ],
+    "examples": [
+      {
+        "text": "The thing is / we haven't received the final files / so we can't start testing."
+      },
+      {
+        "text": "What we found was / that most users / never reach the second page."
+      },
+      {
+        "text": "In terms of timing / we're on track / for the May launch."
+      },
+      {
+        "text": "As for the budget / we're still within our limit."
+      },
+      {
+        "text": "The good news is / we're a week ahead of schedule.",
+        "note": "pause before the good news"
+      },
+      {
+        "text": "Here's the plan: / we test on Monday / fix on Tuesday / and launch on Friday."
+      }
+    ],
+    "language": [
+      {
+        "phrase": "the thing is",
+        "meaning": "introduces the real problem or the main point",
+        "example": "The thing is, we can't start until we have the files."
+      },
+      {
+        "phrase": "what we found was",
+        "meaning": "introduces the result of research or testing",
+        "example": "What we found was that most customers order on their phones."
+      },
+      {
+        "phrase": "in terms of timing",
+        "meaning": "talking about the schedule",
+        "example": "In terms of timing, we're aiming for the end of May."
+      },
+      {
+        "phrase": "as for the budget",
+        "meaning": "now, talking about the budget (changes the topic)",
+        "example": "As for the budget, we're still below our limit."
+      },
+      {
+        "phrase": "the good news is",
+        "meaning": "introduces positive information",
+        "example": "The good news is that the client loved the first draft."
+      },
+      {
+        "phrase": "here's the plan",
+        "meaning": "introduces the steps you will take",
+        "example": "Here's the plan: we fix the bug today and test tomorrow."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The / client wants / to push / back the / meeting.",
+        "right": "The client wants / to push back the meeting.",
+        "why": "Do not break an article from its noun or a verb from its particle."
+      },
+      {
+        "wrong": "In terms of timing, um, we're, uh, on track.",
+        "right": "In terms of timing / we're on track.",
+        "why": "Replace fillers with one short, silent pause at the end of the group."
+      },
+      {
+        "wrong": "IN TERMS OF TIMING (every word stressed)",
+        "right": "in terms of TIMING (one main stress)",
+        "why": "Each thought group has one main stress, usually on the last important word."
+      }
+    ],
+    "practice": [
+      {
+        "id": "l020-p1",
+        "kind": "mc",
+        "prompt": "Choose the best thought groups: ____",
+        "options": [
+          "The main problem / is the checkout page.",
+          "The main / problem is the / checkout page.",
+          "The / main problem is / the checkout page."
+        ],
+        "answer": "The main problem / is the checkout page.",
+        "explanation": "Pause after the long subject, and keep each phrase together."
+      },
+      {
+        "id": "l020-p2",
+        "kind": "mc",
+        "prompt": "Never pause between 'the' and its ____, as in 'the / budget'.",
+        "options": [
+          "noun",
+          "sentence",
+          "paragraph"
+        ],
+        "answer": "noun",
+        "explanation": "An article and its noun are one tight unit."
+      },
+      {
+        "id": "l020-p3",
+        "kind": "mc",
+        "prompt": "In the group 'in terms of timing', the main stress falls on ____.",
+        "options": [
+          "timing",
+          "terms",
+          "of"
+        ],
+        "answer": "timing",
+        "explanation": "The main stress usually falls on the last important word."
+      },
+      {
+        "id": "l020-p4",
+        "kind": "mc",
+        "prompt": "A confident pause is ____.",
+        "options": [
+          "short and silent, at the end of a thought group",
+          "filled with um and uh",
+          "in the middle of a phrase, like 'the / client'"
+        ],
+        "answer": "short and silent, at the end of a thought group",
+        "explanation": "Planned pauses are silent and come at group boundaries."
+      },
+      {
+        "id": "l020-p5",
+        "kind": "gap",
+        "prompt": "The thing ____, we haven't received the files yet.",
+        "answer": "is",
+        "accept": [],
+        "explanation": "The phrase is the thing is."
+      },
+      {
+        "id": "l020-p6",
+        "kind": "gap",
+        "prompt": "In ____ of timing, we're on track for May.",
+        "answer": "terms",
+        "accept": [],
+        "explanation": "In terms of means talking about."
+      },
+      {
+        "id": "l020-p7",
+        "kind": "gap",
+        "prompt": "What we ____ was that users skip the second page. (find)",
+        "answer": "found",
+        "accept": [],
+        "explanation": "What we found was introduces a result; find becomes found in the past."
+      },
+      {
+        "id": "l020-p8",
+        "kind": "correct",
+        "prompt": "Here the plan: we test on Monday and launch on Friday.",
+        "answer": "Here's the plan: we test on Monday and launch on Friday.",
+        "accept": [
+          "Here is the plan: we test on Monday and launch on Friday."
+        ],
+        "explanation": "The phrase needs the verb: here's (here is) the plan."
+      }
+    ],
+    "produce": {
+      "mode": "say",
+      "task": "Use today's language to give a spoken update on a real project. First write it down and mark the thought groups with slashes. Start with 'here's the plan' or 'the good news is', and include 'in terms of timing' and 'as for the budget'. Then record it, pausing silently at each slash.",
+      "sentences": 5
+    },
+    "exit": [
+      {
+        "id": "l020-e1",
+        "kind": "mc",
+        "prompt": "Choose the most natural thought groups: ____",
+        "options": [
+          "The good news is / we're ahead of schedule.",
+          "The good / news is we're / ahead of schedule.",
+          "The good news / is we're ahead / of schedule."
+        ],
+        "answer": "The good news is / we're ahead of schedule.",
+        "explanation": "The signpost phrase is one group, and the news is another."
+      },
+      {
+        "id": "l020-e2",
+        "kind": "mc",
+        "prompt": "Each thought group usually has ____ main stress.",
+        "options": [
+          "one",
+          "no",
+          "three"
+        ],
+        "answer": "one",
+        "explanation": "One focus word per group, usually the last important word."
+      },
+      {
+        "id": "l020-e3",
+        "kind": "mc",
+        "prompt": "Which pause breaks a tight unit and should be avoided? ____",
+        "answer": "We need to push / back the meeting.",
+        "accept": [],
+        "explanation": "Push back is a verb + particle, one tight unit, so never pause between push and back.",
+        "options": [
+          "We need to push / back the meeting.",
+          "We need to push back the meeting / until Friday.",
+          "The thing is / we need more time."
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "type": "youtube",
+        "label": "Watch: thought groups and pausing in English",
+        "query": "thought groups pausing english pronunciation lesson"
+      },
+      {
+        "type": "youglish",
+        "label": "Hear it: the thing is",
+        "phrase": "the thing is"
+      },
+      {
+        "type": "source",
+        "label": "Watch: one short talk and notice where the speaker pauses",
+        "id": "src-17"
+      }
+    ],
+    "homework": "Take one paragraph from an email you sent today. Mark the thought groups with slashes and the main stress in each group, then read it aloud twice, slowly and with silent pauses."
+  }
+]
