@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, BookOpen } from "lucide-react";
 import { getReading } from "@/content";
 import { Reader } from "@/components/library/reader";
+import { topicLabel } from "@/components/library/topic";
 import { PageHeader, PageShell } from "@/components/page-header";
 import { STAGES } from "@/lib/domain/stages";
 import { requireLearner } from "@/lib/server/auth";
@@ -20,10 +21,26 @@ export default async function ReadArticlePage({ params }: PageProps<"/read/[id]"
   const level = await levelForPrompts(supabase, userId, profile.current_level);
   return (
     <PageShell>
-      <Link href="/read" className="tap -ml-2 inline-flex items-center gap-1 rounded-lg px-2 text-sm text-muted-foreground hover:text-foreground">
-        <ArrowLeft className="size-4" /> Reading
+      <Link href="/read" className="tap -ml-2 inline-flex items-center gap-1 rounded-lg px-2 text-sm text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50">
+        <ArrowLeft className="size-4" aria-hidden /> Reading
       </Link>
-      <PageHeader className="mt-2" eyebrow={`Stage ${article.stage} · ${STAGES[article.stage].name} · ${article.topic.replaceAll("-", " ")}`} title={article.title} />
+      <div className="mx-auto mt-3 max-w-[68ch]">
+        <PageHeader
+          eyebrow={
+            <span className="inline-flex items-center gap-2">
+              <span className="grid size-6 place-items-center rounded-full bg-reading/14">
+                <BookOpen className="size-3.5 text-reading-ink" aria-hidden />
+              </span>
+              <span className="text-reading-ink">{topicLabel(article.topic)}</span>
+              <span aria-hidden>·</span>
+              <span>
+                Stage {article.stage} · {STAGES[article.stage].name}
+              </span>
+            </span>
+          }
+          title={article.title}
+        />
+      </div>
       <div className="mt-6">
         <Reader
           article={article}

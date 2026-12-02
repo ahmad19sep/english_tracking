@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { weekStart } from "@/lib/domain/dates";
-import { ArrowLeft, Lightbulb } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Clock, Focus, Footprints, GraduationCap, Lightbulb, MessageCircle, RotateCcw, ScrollText, Target, Timer, Type, UserRound } from "lucide-react";
 import { getAccentUnit, getGrammarUnit, getListening, getReading, getScenario, getSpeaking, getWriting, modelFor, SOURCES } from "@/content";
 import { ListeningPlayer } from "@/components/library/listening-player";
 import { Reader } from "@/components/library/reader";
@@ -27,7 +27,8 @@ import { getCurrentStages } from "@/lib/server/stages";
 import { getTaskHistory } from "@/lib/server/task-data";
 import { scenarioVars, speakingTaskText, writingTaskText } from "@/lib/task-text";
 import { trackOf } from "@/lib/tracks";
-import { cn } from "@/lib/utils";
+import { cn, formatScore } from "@/lib/utils";
+import { MetaChip, tintOf } from "@/components/task/bits";
 import { OtherTask } from "./other-task";
 
 export const metadata: Metadata = { title: "Task" };
@@ -62,6 +63,8 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
 
   let body: React.ReactNode = null;
   let intro: React.ReactNode = null;
+  /** One or two plain sentences under the title. */
+  let lead: React.ReactNode = null;
   let aside: React.ReactNode = null;
 
   if (task.task_type === "writing") {
@@ -81,18 +84,20 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
             .filter(Boolean)
             .join("\n")
         : "No feedback was saved.";
-      intro = (
-        <div className="grid gap-3">
-          <p className="text-muted-foreground">Improve your earlier text. Fix every mistake and use the feedback. Then check it again.</p>
-          {first?.submission && (
-            <details className="rounded-2xl border bg-card p-4" open>
-              <summary className="tap flex cursor-pointer items-center font-medium">Your first version · {first.overall.toFixed(1)}</summary>
-              <p className="mt-2 font-serif leading-7 whitespace-pre-wrap">{first.submission.text}</p>
-              <p className="mt-3 text-sm whitespace-pre-wrap text-muted-foreground">{feedback}</p>
-            </details>
-          )}
-        </div>
-      );
+      lead = "Improve your earlier text. Fix every mistake and use the feedback. Then check it again.";
+      intro = first?.submission ? (
+        <details className="surface group p-4 sm:p-5" open>
+          <summary className="tap flex cursor-pointer list-none items-center gap-3 rounded-xl font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50 [&::-webkit-details-marker]:hidden">
+            <span className="tint-icon size-9 shrink-0" style={tintOf(tr.cssVar)}>
+              <RotateCcw className={cn("size-4", tr.text)} aria-hidden />
+            </span>
+            <span className="min-w-0 flex-1">Your first version · {first.overall.toFixed(1)}</span>
+            <ArrowRight className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-90" aria-hidden />
+          </summary>
+          <p className="mt-4 max-w-[68ch] font-serif text-[17px] leading-[1.75] whitespace-pre-wrap">{first.submission.text}</p>
+          <p className="mt-4 rounded-xl bg-muted/60 px-4 py-3 text-sm leading-relaxed whitespace-pre-wrap text-muted-foreground">{feedback}</p>
+        </details>
+      ) : null;
       body = (
         <WritingTask
           taskId={task.id}
@@ -129,29 +134,41 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
       const timeLimit = meta.timeLimitMin ?? w.timeLimitMin;
       intro = (
         <div className="grid gap-4">
-          <div className="rounded-2xl border bg-card p-5">
-            <p className="font-serif text-[17px] leading-7 whitespace-pre-wrap">{w.prompt}</p>
-            <p className="mt-3 text-sm text-muted-foreground">
-              {w.wordRange[0]}–{w.wordRange[1]} words{timeLimit ? ` · ${timeLimit} minutes` : " · no time limit"}
+          <section className="surface p-5 sm:p-7">
+            <p className="eyebrow flex items-center gap-2">
+              <ScrollText className="size-3.5" aria-hidden /> Your task
             </p>
-          </div>
+            <p className="mt-3 max-w-[68ch] font-serif text-[17px] leading-[1.75] whitespace-pre-wrap sm:text-[18px]">{w.prompt}</p>
+            <div className="mt-5 flex flex-wrap gap-2 border-t border-dashed pt-4">
+              <MetaChip icon={Type}>
+                {w.wordRange[0]}–{w.wordRange[1]} words
+              </MetaChip>
+              <MetaChip icon={Timer}>{timeLimit ? `${timeLimit} minutes` : "no time limit"}</MetaChip>
+            </div>
+          </section>
           {w.chart && <TaskChart chart={w.chart} />}
         </div>
       );
+      const fromDeck = deckPhrases.length >= 3;
       aside = (
-        <div className="rounded-2xl border bg-card p-4">
-          <p className="flex items-center gap-2 text-sm font-medium">
-            <Lightbulb className="size-4 text-flame-ink" aria-hidden /> Try to use
-          </p>
-          <ul className="mt-2 grid gap-1.5">
+        <section className="tint p-4 sm:p-5" style={tintOf(fromDeck ? "var(--vocabulary)" : "var(--flame)")}>
+          <h2 className={cn("flex items-center gap-2 font-sans text-sm font-semibold tracking-normal", fromDeck ? "text-vocabulary-ink" : "text-flame-ink")}>
+            <Lightbulb className="size-4" aria-hidden /> Try to use
+          </h2>
+          {fromDeck && <p className="mt-1 text-xs text-muted-foreground">Three phrases from your deck.</p>}
+          <ul className="mt-3 flex flex-wrap gap-2 lg:grid">
             {[...new Set(tryToUse)].map((ph) => (
-              <li key={ph} className="rounded-lg bg-muted/50 px-3 py-1.5 text-sm">
+              <li key={ph} className="rounded-xl border bg-card/80 px-3 py-2 font-serif text-[15px] leading-snug shadow-card">
                 {ph}
               </li>
             ))}
           </ul>
-          {deckPhrases.length >= 3 && <p className="mt-3 text-xs text-muted-foreground">Useful for this task: {w.usefulPhrases.join(" · ")}</p>}
-        </div>
+          {fromDeck && (
+            <p className="mt-4 border-t border-dashed pt-3 text-xs leading-relaxed text-muted-foreground">
+              <span className="font-medium text-foreground">Useful for this task:</span> {w.usefulPhrases.join(" · ")}
+            </p>
+          )}
+        </section>
       );
       body = (
         <WritingTask
@@ -173,9 +190,15 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
         aside = (
           <div className="grid gap-4">
             {aside}
-            <Link href={`/library/models/${model.id}`} className="rounded-2xl border bg-card p-4 outline-none hover:border-foreground/30 focus-visible:ring-3 focus-visible:ring-ring/50">
-              <p className="text-sm font-medium">See a C2 model answer</p>
-              <p className="mt-1 text-sm text-muted-foreground">Same type of task, with notes on why it works.</p>
+            <Link href={`/library/models/${model.id}`} className="surface lift flex items-center gap-3 p-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+              <span className="tint-icon size-10 shrink-0" style={tintOf(tr.cssVar)}>
+                <GraduationCap className={cn("size-5", tr.text)} aria-hidden />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-medium">See a C2 model answer</span>
+                <span className="mt-0.5 block text-sm text-muted-foreground">Same type of task, with notes on why it works.</span>
+              </span>
+              <ArrowRight className="size-4 shrink-0 text-muted-foreground" aria-hidden />
             </Link>
           </div>
         );
@@ -186,41 +209,82 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
     if (!s) notFound();
     const stage = planStages?.speaking ?? stages.speaking.stage;
     const accent = (plan?.meta as { accentUnitId?: string } | null)?.accentUnitId;
+    lead = s.instructions;
+    const talkMinutes = Math.round(s.speakingSeconds / 60);
+    const questionList = (items: string[]) => (
+      <ol className="mt-3 grid gap-2.5">
+        {items.map((q, i) => (
+          <li key={q} className="flex items-start gap-3">
+            <span className="numeral mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-speaking/15 text-[13px] font-medium text-speaking-ink" aria-hidden>
+              {i + 1}
+            </span>
+            <span className="text-[16px] leading-relaxed">{q}</span>
+          </li>
+        ))}
+      </ol>
+    );
     intro = (
-      <div className="rounded-2xl border bg-card p-5">
-        <p className="text-sm text-muted-foreground">{s.instructions}</p>
+      <div className="grid gap-5">
         {s.cueCard && (
-          <div className="mt-3 rounded-xl border-2 border-dashed border-speaking/40 p-4">
-            <p className="font-heading text-xl">{s.cueCard.topic}</p>
-            <p className="mt-2 text-sm text-muted-foreground">You should say:</p>
-            <ul className="mt-1 list-disc pl-5">
-              {s.cueCard.bullets.map((b) => (
-                <li key={b}>{b}</li>
-              ))}
-            </ul>
-            <p className="mt-1">{s.cueCard.closing}</p>
-          </div>
+          <section className="relative mx-1 mb-2 sm:mx-2">
+            <span className="absolute inset-x-3 -bottom-2 h-10 rounded-2xl border bg-card/70 shadow-card" aria-hidden />
+            <div className="relative overflow-hidden rounded-2xl border bg-card shadow-raised">
+              <div className="flex items-center justify-between gap-3 px-5 pt-4 sm:px-6">
+                <p className="text-[0.72rem] leading-4 font-semibold tracking-[0.12em] text-speaking-ink uppercase">Cue card</p>
+                <MetaChip icon={Timer}>{talkMinutes >= 1 ? `${talkMinutes} min talk` : `${s.speakingSeconds} s talk`}</MetaChip>
+              </div>
+              <div className="mx-5 mt-3 h-0.5 rounded-full bg-speaking/50 sm:mx-6" aria-hidden />
+              <div className="px-5 pt-4 pb-5 sm:px-6 sm:pb-6">
+                <p className="font-heading text-[1.4rem] leading-snug font-medium text-balance sm:text-2xl">{s.cueCard.topic}</p>
+                <p className="eyebrow mt-4">You should say:</p>
+                <ul className="mt-2 grid gap-1.5">
+                  {s.cueCard.bullets.map((b) => (
+                    <li key={b} className="flex items-start gap-2.5 text-[16px] leading-relaxed">
+                      <span className="mt-[0.7em] size-1.5 shrink-0 rounded-full bg-speaking" aria-hidden />
+                      {b}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-3 font-serif text-[16px] leading-relaxed italic">{s.cueCard.closing}</p>
+              </div>
+            </div>
+          </section>
         )}
-        {s.type === "mock" && <p className="mt-4 text-sm font-medium">Part 1</p>}
-        {s.questions.length > 0 && (
-          <ol className="mt-2 list-decimal space-y-1 pl-5">
-            {s.questions.map((q) => (
-              <li key={q}>{q}</li>
-            ))}
-          </ol>
+        {(s.questions.length > 0 || s.followUp.length > 0) && (
+          <section className="surface p-5 sm:p-6">
+            {s.questions.length > 0 && (
+              <>
+                <p className="eyebrow flex items-center gap-2">
+                  <MessageCircle className="size-3.5" aria-hidden /> {s.type === "mock" ? "Part 1" : "Questions"}
+                </p>
+                {questionList(s.questions)}
+              </>
+            )}
+            {s.followUp.length > 0 && (
+              <>
+                <p className={cn("eyebrow flex items-center gap-2", s.questions.length > 0 && "mt-5 border-t border-dashed pt-4")}>
+                  <MessageCircle className="size-3.5" aria-hidden /> Part 3
+                </p>
+                {questionList(s.followUp)}
+              </>
+            )}
+          </section>
         )}
-        {s.followUp.length > 0 && (
-          <>
-            <p className="mt-4 text-sm font-medium">Part 3</p>
-            <ol className="mt-2 list-decimal space-y-1 pl-5">
-              {s.followUp.map((q) => (
-                <li key={q}>{q}</li>
-              ))}
-            </ol>
-          </>
-        )}
-        <p className="mt-4 text-sm text-muted-foreground">Useful: {s.usefulPhrases.join(" · ")}</p>
       </div>
+    );
+    aside = (
+      <section className="tint p-4 sm:p-5" style={tintOf("var(--flame)")}>
+        <h2 className="flex items-center gap-2 font-sans text-sm font-semibold tracking-normal text-flame-ink">
+          <Lightbulb className="size-4" aria-hidden /> Useful
+        </h2>
+        <ul className="mt-3 flex flex-wrap gap-2 lg:grid">
+          {s.usefulPhrases.map((ph) => (
+            <li key={ph} className="rounded-xl border bg-card/80 px-3 py-2 font-serif text-[15px] leading-snug shadow-card">
+              {ph}
+            </li>
+          ))}
+        </ul>
+      </section>
     );
     body = (
       <SpeakingTask
@@ -236,30 +300,44 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
     const sc = task.content_id ? getScenario(task.content_id) : null;
     if (!sc) notFound();
     intro = (
-      <div className="rounded-2xl border bg-card p-5">
-        <p className="text-xs font-medium tracking-wide text-client-ink uppercase">
+      <section className="surface p-5 sm:p-7">
+        <p className="text-[0.72rem] leading-4 font-semibold tracking-[0.12em] text-client-ink uppercase">
           {sc.situation.replaceAll("-", " ")} · {sc.difficulty}
         </p>
-        <p className="mt-2 font-serif text-[17px] leading-7">{sc.context}</p>
-        <p className="mt-3">
-          <span className="font-medium">Your goal:</span> {sc.goal}
-        </p>
-        <p className="mt-1 text-sm text-muted-foreground">
-          <span className="font-medium text-foreground">The client:</span> {sc.clientPersonality}
-        </p>
-        <p className="mt-4 text-sm font-medium">Useful phrases</p>
-        <ul className="mt-1 grid gap-1 sm:grid-cols-2">
+        <p className="mt-3 max-w-[68ch] font-serif text-[17px] leading-[1.75] sm:text-[18px]">{sc.context}</p>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2">
+          <div className="tint flex items-start gap-3 p-4" style={tintOf("var(--client)")}>
+            <Target className="mt-0.5 size-5 shrink-0 text-client-ink" aria-hidden />
+            <p className="text-[15px] leading-relaxed">
+              <span className="font-medium">Your goal:</span> {sc.goal}
+            </p>
+          </div>
+          <div className="flex items-start gap-3 rounded-2xl border bg-muted/40 p-4">
+            <UserRound className="mt-0.5 size-5 shrink-0 text-muted-foreground" aria-hidden />
+            <p className="text-[15px] leading-relaxed text-muted-foreground">
+              <span className="font-medium text-foreground">The client:</span> {sc.clientPersonality}
+            </p>
+          </div>
+        </div>
+      </section>
+    );
+    aside = (
+      <section className="tint p-4 sm:p-5" style={tintOf("var(--client)")}>
+        <h2 className="flex items-center gap-2 font-sans text-sm font-semibold tracking-normal text-client-ink">
+          <Lightbulb className="size-4" aria-hidden /> Useful phrases
+        </h2>
+        <ul className="mt-3 flex flex-wrap gap-2 lg:grid">
           {sc.usefulPhrases.map((ph) => (
-            <li key={ph} className="rounded-lg bg-muted/50 px-3 py-1.5 text-sm">
+            <li key={ph} className="rounded-xl border bg-card/80 px-3 py-2 font-serif text-[15px] leading-snug shadow-card">
               {ph}
             </li>
           ))}
         </ul>
-      </div>
+      </section>
     );
     body = <RoleplayTask taskId={task.id} defaultProvider={provider} baseVars={{ ...common, ...scenarioVars(sc) }} />;
   } else if (task.task_type === "real_work_check") {
-    intro = <p className="text-muted-foreground">Paste a real message before you send it. You get a corrected, send-ready version first, then feedback and a bonus score.</p>;
+    lead = "Paste a real message before you send it. You get a corrected, send-ready version first, then feedback and a bonus score.";
     body = <RealWorkTask taskId={task.id} defaultProvider={provider} baseVars={common} />;
   } else if (task.task_type === "vocab_session") {
     const session = await getVocabSession(supabase, userId, {
@@ -268,7 +346,7 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
       stage: stages.writing.stage,
       quiz: !!meta.quiz,
     });
-    intro = <p className="text-muted-foreground">Recall each phrase before you reveal it. Rate yourself honestly: the schedule depends on it.</p>;
+    lead = "Recall each phrase before you reveal it. Rate yourself honestly: the schedule depends on it.";
     body = (
       <VocabSession
         taskId={task.id}
@@ -282,40 +360,42 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
     );
   } else if (task.task_type === "mistake_review") {
     const cards = await getMistakeCards(supabase, userId, task.local_date);
-    intro = <p className="text-muted-foreground">Your own mistakes come back until they stay fixed. Correct each sentence, then check.</p>;
+    lead = "Your own mistakes come back until they stay fixed. Correct each sentence, then check.";
     body = <MistakeReview taskId={task.id} cards={cards} alreadyDone={task.status === "done"} />;
   } else if (task.task_type === "grammar_unit") {
     const unit = task.content_id ? getGrammarUnit(task.content_id) : null;
     if (!unit) notFound();
-    intro = <p className="text-muted-foreground">This week&apos;s unit, chosen from your most frequent mistakes. Read the rule, then answer 10 questions.</p>;
+    lead = "This week's unit, chosen from your most frequent mistakes. Read the rule, then answer 10 questions.";
     body = <GrammarUnitView unit={unit} taskId={task.id} />;
   } else if (task.task_type === "reading" && task.content_id && getReading(task.content_id) && sp.external !== "1") {
     const article = getReading(task.content_id)!;
     const { data: logs } = await supabase.from("input_logs").select("minutes, quiz_correct, quiz_total").eq("task_id", task.id).order("created_at", { ascending: false }).limit(1);
-    intro = (
-      <p className="text-muted-foreground">
-        {article.dek} <Link href={`/task/${task.id}?external=1`} className="underline underline-offset-4">Read something else instead</Link>
-      </p>
+    lead = (
+      <>
+        {article.dek}{" "}
+        <Link href={`/task/${task.id}?external=1`} className="font-medium text-foreground underline underline-offset-4">
+          Read something else instead
+        </Link>
+      </>
     );
     body = <Reader article={article} taskId={task.id} logged={logs?.[0] ?? null} defaultProvider={provider} baseVars={common} />;
   } else if (task.task_type === "listening" && task.content_id && getListening(task.content_id) && sp.external !== "1") {
     const item = getListening(task.content_id)!;
     const { data: logs } = await supabase.from("input_logs").select("minutes, quiz_correct").eq("task_id", task.id).order("created_at", { ascending: false }).limit(1);
-    intro = (
-      <p className="text-muted-foreground">
-        Listen first without the text. <Link href={`/task/${task.id}?external=1`} className="underline underline-offset-4">Use a real podcast instead</Link>
-      </p>
+    lead = (
+      <>
+        Listen first without the text.{" "}
+        <Link href={`/task/${task.id}?external=1`} className="font-medium text-foreground underline underline-offset-4">
+          Use a real podcast instead
+        </Link>
+      </>
     );
     body = <ListeningPlayer item={item} taskId={task.id} logged={logs?.[0] ?? null} />;
   } else if (task.task_type === "listening" || task.task_type === "reading") {
     const kind = task.task_type;
     const { data: logs } = await supabase.from("input_logs").select("*").eq("task_id", task.id).order("created_at", { ascending: false }).limit(1);
     const l = logs?.[0];
-    intro = (
-      <p className="text-muted-foreground">
-        {kind === "listening" ? "Listen at native speed, without subtitles first." : "Read a long article for native readers."} Then log it and note three expressions.
-      </p>
-    );
+    lead = `${kind === "listening" ? "Listen at native speed, without subtitles first." : "Read a long article for native readers."} Then log it and note three expressions.`;
     body = (
       <InputTask
         taskId={task.id}
@@ -338,36 +418,92 @@ export default async function TaskPage({ params, searchParams }: PageProps<"/tas
   } else if (task.task_type === "accent_drill") {
     const unit = task.content_id ? getAccentUnit(task.content_id) : null;
     if (!unit) notFound();
-    intro = <p className="text-muted-foreground">Sound of the week. Clear speech matters for IELTS; the American accent is your extra goal.</p>;
+    lead = "Sound of the week. Clear speech matters for IELTS; the American accent is your extra goal.";
     body = <AccentDrill unit={unit} taskId={task.status === "done" ? null : task.id} estMinutes={task.est_minutes} />;
   } else {
     body = <OtherTask task={task} />;
   }
 
+  const done = task.status === "done";
+  const score = task.score == null ? null : Number(task.score);
+
   return (
     <PageShell wide={!!aside}>
-      <Link href="/today" className="tap -ml-2 inline-flex items-center gap-1 rounded-lg px-2 text-sm text-muted-foreground hover:text-foreground">
-        <ArrowLeft className="size-4" /> Today
+      <Link
+        href="/today"
+        className="tap -ml-2 inline-flex items-center gap-1 rounded-lg px-2 text-sm text-muted-foreground outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
+      >
+        <ArrowLeft className="size-4" aria-hidden /> Today
       </Link>
-      <header className="mt-2 flex items-start gap-3">
-        <span className={cn("grid size-11 shrink-0 place-items-center rounded-xl", tr.soft)}>
-          <Icon className={cn("size-5", tr.text)} aria-hidden />
+      <header
+        style={tintOf(tr.cssVar)}
+        className="tint rise relative mt-1 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-x-3.5 gap-y-3 overflow-hidden rounded-3xl! p-4 sm:items-start sm:gap-x-5 sm:gap-y-0 sm:p-6"
+      >
+        <Icon className={cn("pointer-events-none absolute -right-5 -bottom-9 hidden size-40 opacity-[0.07] sm:block", tr.text)} strokeWidth={1.25} aria-hidden />
+        <span className="tint-icon size-12 sm:row-span-4 sm:size-14">
+          <Icon className={cn("size-[22px] sm:size-6", tr.text)} aria-hidden />
         </span>
-        <div className="min-w-0">
-          <p className={cn("text-sm font-medium", tr.text)}>
-            {meta.label ?? tr.label} · {task.est_minutes} min
+        <div className="min-w-0 sm:col-start-2 sm:row-start-1">
+          <p className={cn("text-[0.72rem] leading-4 font-semibold tracking-[0.12em] uppercase", tr.text)}>
+            {task.is_bonus ? "Bonus · " : ""}
+            {meta.label ?? tr.label}
           </p>
-          <h1 className="text-3xl leading-tight font-medium">{task.title}</h1>
+          <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-muted-foreground sm:hidden">
+            <span className="inline-flex items-center gap-1 tabular-nums">
+              <Clock className="size-3" aria-hidden />
+              {task.est_minutes} min
+            </span>
+            <span className="inline-flex items-center gap-1">
+              {task.context === "focus" ? <Focus className="size-3" aria-hidden /> : <Footprints className="size-3" aria-hidden />}
+              {task.context === "focus" ? "Focus" : "Anywhere"}
+            </span>
+            {done && (
+              <span className="inline-flex items-center gap-1 font-medium text-success">
+                <Check className="size-3" strokeWidth={3} aria-hidden /> Done
+              </span>
+            )}
+          </p>
+        </div>
+        {score != null && (
+          <span
+            className="numeral col-start-3 row-start-1 self-start rounded-xl bg-primary px-3 py-1.5 text-xl font-medium text-primary-foreground sm:row-span-2 sm:px-3.5 sm:py-2 sm:text-2xl"
+            aria-label={`Score ${formatScore(score)}`}
+          >
+            {formatScore(score)}
+          </span>
+        )}
+        <h1 className="col-span-3 text-[1.75rem] leading-[1.12] font-medium tracking-tight text-balance sm:col-span-1 sm:col-start-2 sm:row-start-2 sm:mt-1.5 sm:text-[2.25rem]">
+          {task.title}
+        </h1>
+        {lead && (
+          <p className="col-span-3 -mt-1 max-w-2xl text-[15px] leading-relaxed text-pretty text-muted-foreground sm:col-span-2 sm:col-start-2 sm:row-start-3 sm:mt-2.5 sm:pr-24">
+            {lead}
+          </p>
+        )}
+        <div className="col-span-2 col-start-2 row-start-4 mt-3.5 hidden flex-wrap gap-2 sm:flex">
+          <MetaChip icon={Clock}>
+            <span className="tabular-nums">{task.est_minutes} min</span>
+          </MetaChip>
+          <MetaChip icon={task.context === "focus" ? Focus : Footprints}>{task.context === "focus" ? "Focus" : "Anywhere"}</MetaChip>
+          {done && (
+            <MetaChip icon={Check} className="border-success/30 bg-success/10 text-success">
+              Done
+            </MetaChip>
+          )}
         </div>
       </header>
-      <div className={cn("mt-6 grid gap-6", aside && "lg:grid-cols-[1fr_300px]")}>
-        <div className="grid min-w-0 gap-6">
-          {intro}
-          {history.length > 0 && <CheckHistory items={history} timeZone={profile.timezone} />}
-          {history.length > 0 && body && <h2 className="text-xl font-medium">Rewrite and check again</h2>}
+      <div className={cn("mt-5 grid gap-5 sm:mt-6 sm:gap-6", aside && "lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start")}>
+        {(intro || history.length > 0) && (
+          <div className="grid min-w-0 gap-5 sm:gap-6 lg:col-start-1">
+            {intro}
+            {history.length > 0 && <CheckHistory items={history} timeZone={profile.timezone} />}
+          </div>
+        )}
+        {aside && <aside className="grid min-w-0 gap-4 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1">{aside}</aside>}
+        <div className="grid min-w-0 gap-5 sm:gap-6 lg:col-start-1">
+          {history.length > 0 && body && <h2 className="text-[1.35rem] leading-tight font-medium tracking-tight">Rewrite and check again</h2>}
           {body}
         </div>
-        {aside && <aside className="lg:sticky lg:top-6 lg:self-start">{aside}</aside>}
       </div>
     </PageShell>
   );

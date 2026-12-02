@@ -12,7 +12,7 @@ export function CopyButton({ text, label = "Copy", className, variant = "outline
     <Button
       variant={variant}
       size="sm"
-      className={cn("tap rounded-lg", className)}
+      className={cn("tap shrink-0 gap-1.5 rounded-xl px-3.5 text-sm", variant === "outline" && "bg-card shadow-card", className)}
       onClick={() =>
         navigator.clipboard?.writeText(text).then(
           () => {
@@ -24,7 +24,7 @@ export function CopyButton({ text, label = "Copy", className, variant = "outline
         )
       }
     >
-      {done ? <Check /> : <Copy />} {label}
+      {done ? <Check className="text-success" aria-hidden /> : <Copy aria-hidden />} {label}
     </Button>
   );
 }

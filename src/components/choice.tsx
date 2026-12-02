@@ -1,6 +1,6 @@
 "use client";
 
-import { Check } from "lucide-react";
+import { Check, Minus, Plus } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /** Large, thumb-friendly single-choice list with radio semantics. */
@@ -14,7 +14,8 @@ export function ChoiceList<T extends string | number>({
   label: string;
   value: T;
   onChange: (v: T) => void;
-  options: Array<{ value: T; label: string; hint?: string }>;
+  /** `leading` is an optional small visual shown before the label (single-column lists only). */
+  options: Array<{ value: T; label: string; hint?: string; leading?: React.ReactNode }>;
   columns?: 1 | 2 | 3 | 4;
 }) {
   return (
@@ -38,8 +39,11 @@ export function ChoiceList<T extends string | number>({
         }
       }}
     >
-      {options.map((o) => {
+      {options.map((o, n) => {
         const selected = o.value === value;
+        const stacked = columns > 1;
+        // An odd number of options in two columns would leave a hole: the last one takes the full row.
+        const fullRow = columns === 2 && options.length % 2 === 1 && n === options.length - 1;
         return (
           <button
             key={String(o.value)}
@@ -49,24 +53,36 @@ export function ChoiceList<T extends string | number>({
             tabIndex={selected ? 0 : -1}
             onClick={() => onChange(o.value)}
             className={cn(
-              "tap group flex items-center gap-3 rounded-2xl border bg-card px-4 py-3 text-left transition-all outline-none",
+              "tap group relative flex items-center gap-3.5 rounded-2xl border bg-card text-left shadow-card outline-none",
+              "transition-[border-color,background-color,box-shadow,transform] duration-150 active:scale-[0.99]",
               "focus-visible:ring-3 focus-visible:ring-ring/50",
-              selected ? "border-primary ring-1 ring-primary" : "hover:border-foreground/30",
-              columns > 1 && "justify-center text-center",
+              stacked ? "min-h-16 justify-center px-3 py-3 text-center" : "min-h-16 px-4 py-3.5",
+              fullRow && "col-span-2",
+              selected
+                ? "border-primary bg-[color-mix(in_oklch,var(--flame)_7%,var(--card))] shadow-raised ring-1 ring-primary"
+                : "hover:border-foreground/30 hover:bg-muted/40",
             )}
           >
+            {!stacked && o.leading && <span className="shrink-0">{o.leading}</span>}
             <span className="min-w-0 flex-1">
-              <span className="block font-medium">{o.label}</span>
-              {o.hint && <span className="mt-0.5 block text-sm text-muted-foreground">{o.hint}</span>}
+              <span className={cn("block font-medium", stacked ? "text-[15px] leading-snug" : "text-[17px] leading-snug")}>{o.label}</span>
+              {o.hint && <span className="mt-0.5 block text-sm leading-snug text-muted-foreground">{o.hint}</span>}
             </span>
-            {columns === 1 && (
+            {stacked ? (
+              selected && (
+                <span className="absolute top-1.5 right-1.5 grid size-5 place-items-center rounded-full bg-primary text-primary-foreground" aria-hidden>
+                  <Check className="size-3" strokeWidth={3} />
+                </span>
+              )
+            ) : (
               <span
+                aria-hidden
                 className={cn(
-                  "grid size-6 shrink-0 place-items-center rounded-full border transition-colors",
-                  selected ? "border-primary bg-primary text-primary-foreground" : "border-border",
+                  "grid size-6 shrink-0 place-items-center rounded-full border-2 transition-colors",
+                  selected ? "border-primary bg-primary text-primary-foreground" : "border-foreground/20",
                 )}
               >
-                {selected && <Check className="size-3.5" aria-hidden />}
+                {selected && <Check className="size-3.5" strokeWidth={3} />}
               </span>
             )}
           </button>
@@ -97,33 +113,23 @@ export function Stepper({
   size?: "md" | "lg";
 }) {
   const clamp = (n: number) => Math.min(max, Math.max(min, Math.round(n / step) * step));
-  const btn =
-    "tap grid place-items-center rounded-2xl border bg-card text-2xl font-light transition-colors hover:bg-muted disabled:opacity-40 outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
+  const btn = cn(
+    "tap grid shrink-0 place-items-center rounded-2xl border bg-card shadow-card outline-none",
+    "transition-[background-color,border-color,transform] duration-150 hover:border-foreground/30 hover:bg-muted active:scale-95",
+    "focus-visible:ring-3 focus-visible:ring-ring/50 disabled:pointer-events-none disabled:opacity-40",
+    size === "lg" ? "size-16" : "size-12",
+  );
+  const icon = size === "lg" ? "size-6" : "size-5";
   return (
     <div className="flex items-center justify-between gap-4" role="group" aria-label={label}>
-      <button
-        type="button"
-        className={cn(btn, size === "lg" ? "size-16" : "size-12")}
-        onClick={() => onChange(clamp(value - step))}
-        disabled={value <= min}
-        aria-label={`Decrease ${label}`}
-      >
-        −
+      <button type="button" className={btn} onClick={() => onChange(clamp(value - step))} disabled={value <= min} aria-label={`Decrease ${label}`}>
+        <Minus className={icon} strokeWidth={1.75} aria-hidden />
       </button>
-      <output
-        aria-live="polite"
-        className={cn("numeral text-center font-medium", size === "lg" ? "text-6xl" : "text-4xl")}
-      >
+      <output aria-live="polite" className={cn("numeral min-w-0 text-center font-medium", size === "lg" ? "text-6xl leading-none" : "text-4xl")}>
         {format(value)}
       </output>
-      <button
-        type="button"
-        className={cn(btn, size === "lg" ? "size-16" : "size-12")}
-        onClick={() => onChange(clamp(value + step))}
-        disabled={value >= max}
-        aria-label={`Increase ${label}`}
-      >
-        +
+      <button type="button" className={btn} onClick={() => onChange(clamp(value + step))} disabled={value >= max} aria-label={`Increase ${label}`}>
+        <Plus className={icon} strokeWidth={1.75} aria-hidden />
       </button>
     </div>
   );

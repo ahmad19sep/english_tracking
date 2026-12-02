@@ -2,7 +2,7 @@
 
 import { useTransition } from "react";
 import { toast } from "sonner";
-import { Trash2 } from "lucide-react";
+import { Loader2, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { deleteCard } from "./actions";
 
@@ -12,7 +12,7 @@ export function DeleteCardButton({ id, phrase }: { id: string; phrase: string })
     <Button
       variant="ghost"
       size="icon"
-      className="tap shrink-0 text-muted-foreground"
+      className="tap size-11 shrink-0 rounded-xl text-muted-foreground hover:bg-destructive/10 hover:text-destructive dark:hover:bg-destructive/15"
       disabled={pending}
       aria-label={`Delete "${phrase}"`}
       onClick={() => {
@@ -23,7 +23,7 @@ export function DeleteCardButton({ id, phrase }: { id: string; phrase: string })
         });
       }}
     >
-      <Trash2 />
+      {pending ? <Loader2 className="animate-spin" aria-hidden /> : <Trash2 aria-hidden />}
     </Button>
   );
 }

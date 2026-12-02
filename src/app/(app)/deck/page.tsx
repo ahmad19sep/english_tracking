@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookMarked, BookOpenText, Search, Sparkles } from "lucide-react";
+import { ArrowRight, BookMarked, BookOpenText, CalendarClock, Check, CheckCircle2, Layers, Search, Sparkles } from "lucide-react";
 import { VOCAB } from "@/content";
 import { EmptyState, PageHeader, PageShell } from "@/components/page-header";
 import { buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { diffDays, formatLocalDate } from "@/lib/domain/dates";
 import { requireLearner } from "@/lib/server/auth";
 import { countDue } from "@/lib/server/vocab";
-import { cn } from "@/lib/utils";
+import { cn, plural } from "@/lib/utils";
+import { tintVar } from "../library/labels";
+import { ScrollRow } from "../library/scroll-row";
 import { AddCardForm } from "./add-card-form";
 import { DeleteCardButton } from "./delete-card-button";
 
@@ -16,6 +19,17 @@ export const metadata: Metadata = { title: "Deck" };
 const STATES = ["new", "learning", "review", "mature"] as const;
 const SOURCES = ["seed", "custom", "upgrade", "noticed"] as const;
 const SOURCE_LABEL: Record<string, string> = { seed: "Course", custom: "Mine", upgrade: "Upgrades", noticed: "Noticed" };
+
+/** How far along a card is: one swatch and badge style per state. Labels always go with the color. */
+const STATE_STYLE: Record<string, { dot: string; badge: string; hint: string }> = {
+  new: { dot: "bg-foreground/30", badge: "bg-muted text-muted-foreground", hint: "Not studied yet" },
+  learning: { dot: "bg-flame", badge: "bg-flame/14 text-flame-ink", hint: "First reviews" },
+  review: { dot: "bg-vocabulary", badge: "bg-vocabulary/14 text-vocabulary-ink", hint: "Longer gaps each time" },
+  mature: { dot: "bg-success", badge: "bg-success/12 text-success", hint: "Gaps of 3 weeks or more" },
+  waiting: { dot: "bg-transparent", badge: "border border-dashed text-muted-foreground", hint: "" },
+};
+
+const focusRing = "outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
 
 export default async function DeckPage({ searchParams }: PageProps<"/deck">) {
   const sp = await searchParams;
@@ -63,58 +77,124 @@ export default async function DeckPage({ searchParams }: PageProps<"/deck">) {
     return `/deck${p.size ? `?${p}` : ""}`;
   };
   const chip = (active: boolean) =>
-    cn("tap inline-flex items-center rounded-full border px-3 text-sm transition-colors", active ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:border-foreground/30");
+    cn(
+      "tap inline-flex shrink-0 items-center rounded-full border px-3.5 text-sm font-medium whitespace-nowrap transition-colors",
+      focusRing,
+      active ? "border-primary bg-primary text-primary-foreground shadow-card" : "bg-card hover:border-foreground/30",
+    );
+  const shown = (cards ?? []).length;
+  const filtering = Boolean(q || state || source || tag || used);
 
   return (
     <PageShell>
       <PageHeader
+        eyebrow="Spaced repetition"
         actions={
-          <Link href="/words" className={cn(buttonVariants({ variant: "outline" }), "tap rounded-xl")}>
+          <Link href="/words" className={cn(buttonVariants({ variant: "outline" }), "tap rounded-xl bg-card px-3.5 shadow-card")}>
             <BookOpenText aria-hidden /> Browse all
           </Link>
         }
         title="Deck"
-        subtitle={`${totalCards} phrases in your deck · ${due} due today · ${waiting} waiting in the course${pending?.length ? ` · ${pending.length} of yours to learn` : ""}`}
+        subtitle={`${totalCards} phrases in your deck · ${waiting.toLocaleString("en-US")} waiting in the course${pending?.length ? ` · ${pending.length} of yours to learn` : ""}`}
       />
 
-      <div className="mt-6 grid grid-cols-4 gap-2">
-        {STATES.map((s) => (
-          <Link key={s} href={href({ state: state === s ? "" : s })} className={cn("rounded-2xl border bg-card p-3 text-center outline-none focus-visible:ring-3 focus-visible:ring-ring/50", state === s && "border-primary ring-1 ring-primary")}>
-            <span className="numeral block text-2xl">{counts[s]}</span>
-            <span className="text-xs text-muted-foreground capitalize">{s}</span>
-          </Link>
-        ))}
-      </div>
+      {due > 0 ? (
+        <Link href="/today" style={tintVar("var(--vocabulary)")} className={cn("tint lift mt-6 flex items-center gap-3.5 p-4 shadow-raised! sm:gap-4 sm:p-5", focusRing)}>
+          <span className="tint-icon size-12 shrink-0">
+            <Layers className="size-[22px] text-vocabulary-ink" aria-hidden />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-heading text-[1.35rem] leading-tight font-medium">
+              <span className="numeral">{due}</span> due today
+            </span>
+            <span className="mt-0.5 block text-sm leading-snug text-muted-foreground">Review them in today&apos;s vocabulary task.</span>
+          </span>
+          <span className="inline-flex size-10 shrink-0 items-center justify-center gap-1.5 rounded-full bg-primary text-sm font-medium text-primary-foreground sm:size-auto sm:px-3.5 sm:py-2">
+            <span className="max-sm:sr-only">Review</span> <ArrowRight className="size-4" aria-hidden />
+          </span>
+        </Link>
+      ) : (
+        <div className="surface mt-6 flex items-center gap-3.5 p-4">
+          <CheckCircle2 className="size-6 shrink-0 text-success" aria-hidden />
+          <p className="text-sm leading-snug">
+            <span className="block font-medium">Nothing due today.</span>
+            <span className="text-muted-foreground">{totalCards ? "Cards come back here when it is time to review them." : "New phrases join your deck as you learn them."}</span>
+          </p>
+        </div>
+      )}
 
-      <form className="relative mt-4" action="/deck">
-        <Search className="pointer-events-none absolute top-1/2 left-4 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
-        <Input name="q" defaultValue={q} placeholder="Search phrases and meanings" aria-label="Search the deck" className="h-12 rounded-xl bg-card pl-10" />
+      <section aria-label="Cards by stage" className="mt-4">
+        {totalCards > 0 && (
+          <div className="mb-2.5 flex h-2 gap-0.5 overflow-hidden rounded-full" aria-hidden>
+            {STATES.map((s) => (counts[s] ? <span key={s} className={cn("h-full min-w-1.5 rounded-full", STATE_STYLE[s].dot)} style={{ flexGrow: counts[s] }} /> : null))}
+          </div>
+        )}
+        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+          {STATES.map((s) => (
+            <Link
+              key={s}
+              href={href({ state: state === s ? "" : s })}
+              aria-current={state === s ? "true" : undefined}
+              className={cn("surface lift block p-3.5", focusRing, state === s && "border-primary ring-1 ring-primary")}
+            >
+              <span className="eyebrow flex items-center gap-1.5">
+                <span className={cn("size-2 rounded-full", STATE_STYLE[s].dot)} aria-hidden />
+                {s}
+              </span>
+              <span className="numeral mt-1 block text-[2rem] leading-none font-medium">{counts[s]}</span>
+              <span className="mt-1.5 block text-xs leading-snug text-muted-foreground">{STATE_STYLE[s].hint}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <form className="relative mt-6" action="/deck">
+        <Search className="pointer-events-none absolute top-1/2 left-4 size-[18px] -translate-y-1/2 text-muted-foreground" aria-hidden />
+        <Input name="q" type="search" defaultValue={q} placeholder="Search phrases and meanings" aria-label="Search the deck" className="h-13 rounded-2xl bg-card pl-11 shadow-card md:text-base dark:bg-card" />
         {state && <input type="hidden" name="state" value={state} />}
         {source && <input type="hidden" name="source" value={source} />}
       </form>
 
-      <div className="mt-3 flex flex-wrap gap-2">
+      <div className="mt-2.5 flex flex-wrap gap-2" role="group" aria-label="Filter by source">
         {SOURCES.map((s) => (
-          <Link key={s} href={href({ source: source === s ? "" : s })} className={chip(source === s)}>
+          <Link key={s} href={href({ source: source === s ? "" : s })} aria-current={source === s ? "true" : undefined} className={chip(source === s)}>
             {SOURCE_LABEL[s]}
           </Link>
         ))}
-        <Link href={href({ used: used ? "" : "1" })} className={chip(used)}>
-          <Sparkles className="mr-1 size-3.5" aria-hidden /> Used in the wild
+        <Link href={href({ used: used ? "" : "1" })} aria-current={used ? "true" : undefined} className={chip(used)}>
+          <Sparkles className="mr-1.5 size-3.5" aria-hidden /> Used in the wild
         </Link>
-        {tags.map((t) => (
-          <Link key={t} href={href({ tag: tag === t ? "" : t })} className={chip(tag === t)}>
-            #{t}
-          </Link>
-        ))}
+      </div>
+      {tags.length > 0 && (
+        <ScrollRow activeKey={tag} className="mt-1">
+          <div className="flex gap-2 md:flex-wrap" role="group" aria-label="Filter by topic">
+            {tags.map((t) => (
+              <Link key={t} href={href({ tag: tag === t ? "" : t })} aria-current={tag === t ? "true" : undefined} className={chip(tag === t)}>
+                #{t}
+              </Link>
+            ))}
+          </div>
+        </ScrollRow>
+      )}
+
+      <div className="mt-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h2 className="text-[1.35rem] leading-tight font-medium tracking-tight">{filtering ? "Matching cards" : "Your cards"}</h2>
+        <div className="flex items-center gap-3">
+          {shown > 0 && <p className="text-sm text-muted-foreground">{shown === 150 ? "Showing the newest 150" : plural(shown, "card")}</p>}
+          {filtering && (
+            <Link href="/deck" className={cn("tap -my-2 inline-flex items-center rounded-lg px-2 text-sm font-medium hover:bg-muted", focusRing)}>
+              Clear
+            </Link>
+          )}
+        </div>
       </div>
 
-      <div className="mt-6">
+      <div className="mt-3">
         <AddCardForm />
       </div>
 
-      {(cards ?? []).length === 0 ? (
-        <div className="mt-6">
+      {shown === 0 ? (
+        <div className="mt-4">
           <EmptyState
             icon={BookMarked}
             title={totalCards === 0 ? "Your deck is empty" : "Nothing matches"}
@@ -122,26 +202,36 @@ export default async function DeckPage({ searchParams }: PageProps<"/deck">) {
           />
         </div>
       ) : (
-        <ul className="mt-6 divide-y rounded-2xl border bg-card">
+        <ul className="surface mt-4 divide-y overflow-hidden">
           {(cards ?? []).map((c) => {
             const st = (c.vocab_state as unknown as { state: string; due_date: string | null }) ?? { state: "new", due_date: null };
+            const stateKey = c.introduced_date ? st.state : "waiting";
+            const style = STATE_STYLE[stateKey] ?? STATE_STYLE.new;
+            const showDue = st.due_date && st.state !== "new";
+            const dueToday = showDue && st.due_date! <= today;
+            const inDays = showDue && !dueToday ? diffDays(today, st.due_date!) : 0;
             return (
-              <li key={c.id} className="flex items-start gap-3 px-4 py-3">
+              <li key={c.id} className="flex items-start gap-2 py-3.5 pr-2 pl-4 sm:pl-5">
                 <div className="min-w-0 flex-1">
-                  <p className="font-medium">
-                    {c.phrase}
+                  <p className="font-heading text-[1.1rem] leading-snug font-medium">{c.phrase}</p>
+                  {c.meaning && <p className="mt-0.5 line-clamp-2 text-sm leading-relaxed text-muted-foreground">{c.meaning}</p>}
+                  <p className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-xs text-muted-foreground">
+                    <span className={cn("inline-flex items-center gap-1 rounded-full px-2 py-0.5 font-medium capitalize", style.badge)}>
+                      {stateKey === "mature" && <Check className="size-3" strokeWidth={3} aria-hidden />}
+                      {stateKey}
+                    </span>
+                    {showDue && (
+                      <span className={cn("inline-flex items-center gap-1", dueToday && "font-medium text-flame-ink")}>
+                        <CalendarClock className="size-3.5" aria-hidden />
+                        {dueToday ? "due today" : inDays === 1 ? "due tomorrow" : inDays <= 6 ? `due in ${inDays} days` : `due ${formatLocalDate(st.due_date!, "MMM d")}`}
+                      </span>
+                    )}
+                    <span>{SOURCE_LABEL[c.source]}</span>
                     {c.used_count > 0 && (
-                      <span className="ml-2 inline-flex items-center gap-1 rounded-full bg-vocabulary/12 px-2 py-0.5 align-middle text-xs text-vocabulary-ink">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-vocabulary/14 px-2 py-0.5 font-medium text-vocabulary-ink">
                         <Sparkles className="size-3" aria-hidden /> used {c.used_count}×
                       </span>
                     )}
-                  </p>
-                  {c.meaning && <p className="text-sm text-muted-foreground">{c.meaning}</p>}
-                  <p className="mt-1 text-xs text-muted-foreground">
-                    <span className="capitalize">{c.introduced_date ? st.state : "waiting"}</span>
-                    {st.due_date && st.state !== "new" && ` · due ${st.due_date <= today ? "today" : st.due_date}`}
-                    {" · "}
-                    {SOURCE_LABEL[c.source]}
                   </p>
                 </div>
                 {c.source !== "seed" && <DeleteCardButton id={c.id} phrase={c.phrase} />}

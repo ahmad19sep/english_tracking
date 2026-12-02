@@ -20,8 +20,8 @@ export function TaskChart({ chart }: { chart: ChartData }) {
     />
   );
   return (
-    <figure className="rounded-2xl border bg-card p-4">
-      <figcaption className="mb-3 text-center font-medium">{chart.title}</figcaption>
+    <figure className="surface p-4 sm:p-6">
+      <figcaption className="mb-4 text-center font-heading text-lg leading-snug font-medium text-balance">{chart.title}</figcaption>
       <div className="h-72 w-full" role="img" aria-label={`${chart.kind} chart: ${chart.title}`}>
         <ResponsiveContainer width="100%" height="100%">
           {chart.kind === "pie" ? (

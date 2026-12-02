@@ -16,9 +16,23 @@ export default async function ReadPage({ searchParams }: PageProps<"/read">) {
   const [stages, done] = await Promise.all([getCurrentStages(supabase, userId), librarySessions(supabase, userId, "reading")]);
   const stageFilter = ["1", "2", "3", "4"].includes(String(sp.stage)) ? (Number(sp.stage) as StageNum) : null;
   const topicFilter = typeof sp.topic === "string" ? sp.topic : null;
+  const readCount = READING.filter((r) => done.has(r.id)).length;
   return (
-    <PageShell>
-      <PageHeader title="Reading" subtitle={`${READING.length} original articles for native-level reading. Tap underlined phrases to learn them.`} />
+    <PageShell wide>
+      <PageHeader
+        eyebrow="Library"
+        title="Reading"
+        subtitle={`${READING.length} original articles for native-level reading. Tap underlined phrases to learn them.`}
+        actions={
+          READING.length > 0 && (
+            <div className="surface hidden items-baseline gap-2 px-4 py-2.5 sm:flex" role="img" aria-label={`${readCount} of ${READING.length} read`}>
+              <span className="numeral text-2xl leading-none font-medium">{readCount}</span>
+              <span className="numeral text-sm text-muted-foreground">/ {READING.length}</span>
+              <span className="eyebrow ml-1">read</span>
+            </div>
+          )
+        }
+      />
       {READING.length === 0 ? (
         <div className="mt-8">
           <EmptyState icon={BookOpen} title="Articles are on their way" body="The reading library is being written. Use the recommended sources in the Library for now." />
@@ -26,6 +40,7 @@ export default async function ReadPage({ searchParams }: PageProps<"/read">) {
       ) : (
         <LibraryList
           basePath="/read"
+          track="reading"
           currentStage={stages.writing.stage}
           stageFilter={stageFilter}
           topicFilter={topicFilter}

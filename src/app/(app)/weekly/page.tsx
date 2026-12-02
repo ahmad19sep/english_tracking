@@ -1,21 +1,30 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, Lightbulb } from "lucide-react";
+import { ArrowRight, Award, Check, ChevronLeft, ChevronRight, Crosshair, Lightbulb, Minus, Moon, Repeat2, SpellCheck } from "lucide-react";
 import { GRAMMAR, TIPS } from "@/content";
-import { PageHeader, PageShell, Section } from "@/components/page-header";
+import { PageShell, Section } from "@/components/page-header";
 import { Button } from "@/components/ui/button";
-import { addDays, formatLocalDate, isLocalDate, weekIndex, weekStart, weekday } from "@/lib/domain/dates";
-import { isActive, type DaySummary } from "@/lib/domain/streak";
+import { addDays, formatLocalDate, isLocalDate, WEEKDAYS, weekIndex, weekStart, weekday } from "@/lib/domain/dates";
+import { dayState, isActive, type DaySummary } from "@/lib/domain/streak";
 import { bestPiece, nextWeekFocus, weakestSubScore, weeklyScores, type WeekCheck } from "@/lib/domain/weekly";
 import { requireLearner } from "@/lib/server/auth";
 import { coachReportText } from "@/lib/server/coach";
 import { loadProgress } from "@/lib/server/progress";
 import { trackOf } from "@/lib/tracks";
-import { formatScore } from "@/lib/utils";
-import { CoachReportButton } from "../progress/client-bits";
+import { cn, formatScore, plural } from "@/lib/utils";
+import { CoachCard, Delta } from "../progress/bits";
 import { ReflectionForm } from "./reflection-form";
 
 export const metadata: Metadata = { title: "Weekly review" };
+
+const DAY_LABEL: Record<string, string> = {
+  active: "active",
+  rest: "rest day",
+  missed: "missed",
+  "today-open": "today, in progress",
+  future: "not yet",
+  "before-start": "before you started",
+};
 
 export default async function WeeklyPage({ searchParams }: PageProps<"/weekly">) {
   const sp = await searchParams;
@@ -71,7 +80,7 @@ export default async function WeeklyPage({ searchParams }: PageProps<"/weekly">)
     const c = cats.get(e.category) ?? { n: 0, ex: [] };
     c.n++;
     const m = e.mistakes as unknown as { wrong: string; right: string } | null;
-    if (m && c.ex.length < 2) c.ex.push(m);
+    if (m && c.ex.length < 2 && !c.ex.some((x) => x.wrong === m.wrong && x.right === m.right)) c.ex.push(m);
     cats.set(e.category, c);
   }
   const topCats = [...cats.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, 3);
@@ -98,154 +107,262 @@ export default async function WeeklyPage({ searchParams }: PageProps<"/weekly">)
     reviewAccuracy: accuracy,
   };
 
+  // The seven days of this week, for the strip at the top.
+  const byDate = new Map((p.summaries as DaySummary[]).map((d) => [d.local_date, d]));
+  const stateOpts = { today, startDate: p.startDate, restWeekday: profile.rest_weekday };
+  const weekDays = Array.from({ length: 7 }, (_, i) => {
+    const d = addDays(ws, i);
+    return { date: d, state: dayState(d, byDate, stateOpts), minutes: byDate.get(d)?.minutes_done ?? 0 };
+  });
+  const totalMinutes = [...byTrack.values()].reduce((s, v) => s + v.done, 0);
+  const totalPlanned = [...byTrack.values()].reduce((s, v) => s + v.planned, 0);
+  const weekNumber = weekIndex(p.startDate, ws) + 1;
+  const hasFocus = !!(focus.tip || focus.unitId || focus.nudge);
+
   return (
     <PageShell>
-      <PageHeader
-        eyebrow={`${formatLocalDate(ws, "MMM d")} – ${formatLocalDate(we, "MMM d, yyyy")}`}
-        title="Weekly review"
-        subtitle="Built from this week's rows. 10 minutes: read, reflect, plan."
-        actions={
-          <div className="flex gap-1">
-            <Button asChild variant="outline" size="icon" className="tap rounded-xl">
+      <header>
+        <div className="flex items-center justify-between gap-3">
+          <p className="eyebrow">
+            {formatLocalDate(ws, "MMM d")} – {formatLocalDate(we, "MMM d, yyyy")}
+          </p>
+          <div className="flex shrink-0 gap-1.5">
+            <Button asChild variant="outline" size="icon" className="tap size-11 rounded-xl bg-card shadow-card">
               <Link href={`/weekly?week=${prevWs}`} aria-label="Previous week">
                 <ChevronLeft />
               </Link>
             </Button>
             {ws < thisWeek && (
-              <Button asChild variant="outline" size="icon" className="tap rounded-xl">
+              <Button asChild variant="outline" size="icon" className="tap size-11 rounded-xl bg-card shadow-card">
                 <Link href={`/weekly?week=${addDays(ws, 7)}`} aria-label="Next week">
                   <ChevronRight />
                 </Link>
               </Button>
             )}
           </div>
-        }
-      />
+        </div>
+        <h1 className="mt-1 text-[2rem] leading-[1.1] font-medium tracking-tight text-balance md:text-[2.6rem]">Weekly review</h1>
+        <p className="mt-2.5 max-w-2xl text-[15px] leading-relaxed text-pretty text-muted-foreground">
+          {weekNumber > 0 && `Week ${weekNumber}. `}Built from this week&apos;s rows. 10 minutes: read, reflect, plan.
+        </p>
+      </header>
 
-      <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <div className="rounded-2xl border bg-card p-4">
-          <p className="text-xs text-muted-foreground">Active days</p>
-          <p className="numeral text-3xl">
-            {activeDays}
-            <span className="text-lg text-muted-foreground">/{plannedDays || 6}</span>
-          </p>
-        </div>
-        <div className="rounded-2xl border bg-card p-4">
-          <p className="text-xs text-muted-foreground">Minutes</p>
-          <p className="numeral text-3xl">{[...byTrack.values()].reduce((s, v) => s + v.done, 0)}</p>
-        </div>
-        <div className="rounded-2xl border bg-card p-4">
-          <p className="text-xs text-muted-foreground">Phrases added</p>
-          <p className="numeral text-3xl">{vocabAdded}</p>
-        </div>
-        <div className="rounded-2xl border bg-card p-4">
-          <p className="text-xs text-muted-foreground">Review accuracy</p>
-          <p className="numeral text-3xl">{accuracy == null ? "–" : `${accuracy}%`}</p>
-        </div>
-      </div>
-
-      <Section title="Minutes per track" description="Done against planned.">
-        <ul className="grid gap-2 rounded-2xl border bg-card p-4">
-          {[...byTrack.entries()].map(([k, v]) => {
-            const tr = trackOf(k);
+      {/* The week at a glance: seven days, then the four numbers. */}
+      <section className="surface-raised rise mt-6 p-4 sm:p-6" aria-label="The week at a glance">
+        <ol className="grid grid-cols-7 gap-1 sm:gap-2">
+          {weekDays.map((d) => {
+            const name = WEEKDAYS[weekday(d.date)];
+            const st = d.state;
             return (
-              <li key={k} className="grid grid-cols-[110px_1fr_auto] items-center gap-3 text-sm">
-                <span>{tr.label}</span>
-                <span className="h-2.5 overflow-hidden rounded-full bg-muted" aria-hidden>
-                  <span className={`block h-full rounded-full ${tr.bg}`} style={{ width: `${Math.min(100, v.planned ? (v.done / v.planned) * 100 : 0)}%` }} />
+              <li key={d.date} className="grid justify-items-center gap-1.5" aria-label={`${name}: ${DAY_LABEL[st]}${d.minutes ? `, ${d.minutes} minutes` : ""}`}>
+                <span className={cn("text-[11px] font-medium", d.date === today ? "text-foreground" : "text-muted-foreground")} aria-hidden>
+                  {name.slice(0, 3)}
                 </span>
-                <span className="tabular-nums text-muted-foreground">
-                  {v.done}/{v.planned}
+                <span
+                  aria-hidden
+                  className={cn(
+                    "grid size-9 place-items-center rounded-full text-muted-foreground sm:size-11",
+                    st === "active" && "bg-flame text-on-color",
+                    st === "today-open" && "ring-2 ring-flame ring-offset-2 ring-offset-card",
+                    st === "rest" && "border border-dashed border-muted-foreground/50",
+                    st === "missed" && "bg-muted",
+                    (st === "future" || st === "before-start") && "bg-muted/50",
+                  )}
+                >
+                  {st === "active" && <Check className="size-4 sm:size-5" strokeWidth={3} />}
+                  {st === "rest" && <Moon className="size-4" />}
+                  {st === "missed" && <Minus className="size-4" />}
+                  {st === "today-open" && <span className="size-2 rounded-full bg-flame" />}
+                </span>
+                <span className="text-[11px] leading-none text-muted-foreground tabular-nums" aria-hidden>
+                  {d.minutes > 0 ? `${d.minutes}m` : st === "rest" ? "rest" : "–"}
                 </span>
               </li>
             );
           })}
-          {byTrack.size === 0 && <li className="text-sm text-muted-foreground">No plans this week.</li>}
+        </ol>
+        <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-5 border-t pt-5 sm:grid-cols-4">
+          <div>
+            <dt className="eyebrow">Active days</dt>
+            <dd className="numeral mt-1.5 text-[2rem] leading-none font-medium">
+              {activeDays}
+              <span className="text-lg text-muted-foreground">/{plannedDays || 6}</span>
+            </dd>
+          </div>
+          <div>
+            <dt className="eyebrow">Minutes</dt>
+            <dd className="numeral mt-1.5 text-[2rem] leading-none font-medium">
+              {totalMinutes}
+              {totalPlanned > 0 && <span className="text-lg text-muted-foreground">/{totalPlanned}</span>}
+            </dd>
+          </div>
+          <div>
+            <dt className="eyebrow">Phrases added</dt>
+            <dd className="numeral mt-1.5 text-[2rem] leading-none font-medium">{vocabAdded}</dd>
+          </div>
+          <div>
+            <dt className="eyebrow">Review accuracy</dt>
+            <dd className="numeral mt-1.5 text-[2rem] leading-none font-medium">{accuracy == null ? "–" : `${accuracy}%`}</dd>
+          </div>
+        </dl>
+      </section>
+
+      <Section title="Minutes per track" description="Done against planned.">
+        <ul className="surface grid gap-1 p-3 sm:p-4">
+          {[...byTrack.entries()].map(([k, v]) => {
+            const tr = trackOf(k);
+            const Icon = tr.icon;
+            const pct = Math.min(100, v.planned ? (v.done / v.planned) * 100 : 0);
+            return (
+              <li key={k} className="flex items-center gap-3 rounded-xl px-1 py-1.5">
+                <span className={cn("grid size-9 shrink-0 place-items-center rounded-lg", tr.soft)} aria-hidden>
+                  <Icon className={cn("size-4", tr.text)} />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-baseline justify-between gap-3 text-sm">
+                    <span className="truncate font-medium">{tr.label}</span>
+                    <span className="shrink-0 text-muted-foreground tabular-nums">
+                      <span className="font-medium text-foreground">{v.done}</span>/{v.planned} min
+                    </span>
+                  </div>
+                  <span className="mt-1.5 block h-2 overflow-hidden rounded-full bg-muted" aria-hidden>
+                    <span className={cn("block h-full rounded-full", tr.bg)} style={{ width: `${pct}%` }} />
+                  </span>
+                </div>
+              </li>
+            );
+          })}
+          {byTrack.size === 0 && <li className="px-1 py-2 text-sm text-muted-foreground">No plans this week.</li>}
         </ul>
       </Section>
 
-      <Section title="Scores">
-        <div className="grid gap-2 sm:grid-cols-3">
-          {scores.map((s) => (
-            <div key={s.track} className="rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">{trackOf(s.track).label}</p>
-              <p className="numeral text-3xl">{formatScore(s.average)}</p>
-              <p className="text-xs text-muted-foreground">
-                {s.count} checks
-                {s.change != null && ` · ${s.change >= 0 ? "+" : ""}${s.change.toFixed(1)} vs last week`}
-              </p>
-            </div>
-          ))}
+      <Section title="Scores" description="The average of this week's first checks.">
+        <div className="grid gap-3 sm:grid-cols-3">
+          {scores.map((s) => {
+            const tr = trackOf(s.track);
+            const Icon = tr.icon;
+            return (
+              <div key={s.track} className="tint p-4" style={{ "--tint": tr.cssVar } as React.CSSProperties}>
+                <p className={cn("flex items-center gap-1.5 text-[13px] font-medium", tr.text)}>
+                  <Icon className="size-4" aria-hidden /> {tr.label}
+                </p>
+                <div className="mt-3 flex items-end justify-between gap-2 sm:block">
+                  <p className="numeral text-[2.5rem] leading-none font-medium">{formatScore(s.average)}</p>
+                  <div className="text-right sm:mt-3 sm:text-left">
+                    {s.change != null && <Delta value={s.change} suffix="vs last week" />}
+                    <p className="mt-1.5 text-xs text-muted-foreground">{s.count === 0 ? "No checks this week" : plural(s.count, "check")}</p>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
         </div>
-        <div className="mt-2 grid gap-2 sm:grid-cols-2">
-          <div className="rounded-2xl border bg-card p-4">
-            <p className="text-xs text-muted-foreground">Best piece</p>
-            {best ? (
-              <Link href={`/task/${best.task_id}`} className="mt-1 block font-medium underline-offset-4 hover:underline">
-                {best.title} · {formatScore(best.overall)}
-              </Link>
-            ) : (
-              <p className="mt-1 text-sm text-muted-foreground">No checks this week.</p>
-            )}
-          </div>
-          <div className="rounded-2xl border bg-card p-4">
-            <p className="text-xs text-muted-foreground">Weakest sub-score</p>
-            <p className="mt-1 font-medium capitalize">{weakest ? `${weakest.key} · ${formatScore(weakest.mean)}` : "–"}</p>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+          {best ? (
+            <Link href={`/task/${best.task_id}`} className="surface lift flex items-center gap-3.5 p-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+              <span className="tint-icon size-11 shrink-0" aria-hidden>
+                <Award className="size-5 text-flame-ink" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="eyebrow block">Best piece</span>
+                <span className="mt-0.5 block leading-snug font-medium">{best.title}</span>
+              </span>
+              <span className="numeral text-2xl leading-none font-medium">{formatScore(best.overall)}</span>
+            </Link>
+          ) : (
+            <div className="surface flex items-center gap-3.5 p-4">
+              <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-muted text-muted-foreground" aria-hidden>
+                <Award className="size-5" />
+              </span>
+              <div>
+                <p className="eyebrow">Best piece</p>
+                <p className="mt-0.5 text-sm text-muted-foreground">No checks this week.</p>
+              </div>
+            </div>
+          )}
+          <div className="surface flex items-center gap-3.5 p-4">
+            <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-muted text-muted-foreground" aria-hidden>
+              <Crosshair className="size-5" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="eyebrow">Weakest sub-score</p>
+              <p className="mt-0.5 leading-snug font-medium capitalize">{weakest ? weakest.key : "–"}</p>
+            </div>
+            {weakest && <p className="numeral text-2xl leading-none font-medium">{formatScore(weakest.mean)}</p>}
           </div>
         </div>
       </Section>
 
-      <Section title="Top mistakes">
+      <Section title="Top mistakes" description={topCats.length ? "The categories you met most this week." : undefined}>
         {topCats.length ? (
-          <ul className="grid gap-2">
+          <ul className="grid gap-3">
             {topCats.map(([c, v]) => (
-              <li key={c} className="rounded-2xl border bg-card p-4 text-sm">
-                <p className="font-medium capitalize">
-                  {c.replaceAll("_", " ")} · {v.n}×
-                </p>
-                {v.ex.map((e, i) => (
-                  <p key={i} className="mt-1 text-muted-foreground">
-                    <span className="line-through">{e.wrong}</span> → <span className="text-foreground">{e.right}</span>
-                  </p>
-                ))}
+              <li key={c} className="surface flex gap-4 p-4">
+                <div className="w-12 shrink-0 text-center">
+                  <p className="numeral text-[2rem] leading-none font-medium">{v.n}</p>
+                  <p className="mt-1 text-[11px] text-muted-foreground">{v.n === 1 ? "time" : "times"}</p>
+                </div>
+                <div className="min-w-0 flex-1 border-l pl-4">
+                  <p className="font-medium capitalize">{c.replaceAll("_", " ")}</p>
+                  {v.ex.map((e, i) => (
+                    <p key={i} className="mt-1.5 text-sm leading-snug text-muted-foreground">
+                      <span className="line-through decoration-destructive/60">{e.wrong}</span> <span aria-hidden>→</span> <span className="font-medium text-foreground">{e.right}</span>
+                    </p>
+                  ))}
+                </div>
               </li>
             ))}
           </ul>
         ) : (
-          <p className="rounded-2xl border border-dashed p-4 text-sm text-muted-foreground">No mistakes recorded this week.</p>
+          <p className="rounded-2xl border border-dashed bg-card/60 p-5 text-sm text-muted-foreground">No mistakes recorded this week.</p>
         )}
       </Section>
 
-      <Section title="Next week's focus" description="Chosen by rule from this week's numbers.">
-        <div className="grid gap-2 rounded-2xl border bg-card p-4 text-sm">
-          {focus.tip && (
-            <p className="flex gap-2">
-              <Lightbulb className="mt-0.5 size-4 shrink-0 text-flame-ink" aria-hidden />
-              {focus.tip}
-            </p>
-          )}
-          {focus.unitId && (
-            <p>
-              Grammar unit:{" "}
-              <Link href={`/library/grammar/${focus.unitId}`} className="font-medium underline underline-offset-4">
-                {focus.unitTitle}
-              </Link>
-            </p>
-          )}
-          {focus.nudge && <p>{focus.nudge}</p>}
-          {!focus.tip && !focus.unitId && !focus.nudge && <p className="text-muted-foreground">Not enough data yet.</p>}
+      {/* The one thing to take into next week. */}
+      <section className="tint mt-8 p-5 sm:p-6" style={{ "--tint": "var(--flame)" } as React.CSSProperties} aria-labelledby="focus-title">
+        <div className="flex items-start gap-4">
+          <span className="tint-icon size-12 shrink-0" aria-hidden>
+            <Lightbulb className="size-5 text-flame-ink" />
+          </span>
+          <div className="min-w-0">
+            <h2 id="focus-title" className="text-[1.35rem] leading-tight font-medium tracking-tight">
+              Next week&apos;s focus
+            </h2>
+            <p className="mt-0.5 text-sm text-muted-foreground">Chosen by rule from this week&apos;s numbers.</p>
+          </div>
         </div>
-      </Section>
+        {focus.tip && <p className="mt-5 font-heading text-[1.2rem] leading-snug text-pretty">{focus.tip}</p>}
+        {(focus.unitId || focus.nudge) && (
+          <div className="mt-5 grid gap-3">
+            {focus.unitId && (
+              <Link
+                href={`/library/grammar/${focus.unitId}`}
+                className="lift flex items-center gap-3 rounded-xl border bg-card px-4 py-3 outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+              >
+                <SpellCheck className="size-5 shrink-0 text-grammar-ink" aria-hidden />
+                <span className="min-w-0 flex-1 text-sm">
+                  <span className="block text-xs text-muted-foreground">Grammar unit</span>
+                  <span className="block font-medium">{focus.unitTitle}</span>
+                </span>
+                <ArrowRight className="size-4 shrink-0 text-muted-foreground" aria-hidden />
+              </Link>
+            )}
+            {focus.nudge && (
+              <p className="flex items-start gap-3 text-sm leading-relaxed">
+                <Repeat2 className="mt-0.5 size-5 shrink-0 text-flame-ink" aria-hidden />
+                {focus.nudge}
+              </p>
+            )}
+          </div>
+        )}
+        {!hasFocus && <p className="mt-4 text-sm text-muted-foreground">Not enough data yet.</p>}
+      </section>
 
       <Section title="Your reflection" description="Three sentences: what went well, what was hard, what you will change.">
         <ReflectionForm weekStart={ws} initial={saved?.reflection ?? ""} stats={stats} focus={focus} />
       </Section>
 
-      <Section title="Coach report">
-        <div className="rounded-2xl border bg-card p-4">
-          <CoachReportButton text={report} provider={profile.ai_provider as "chatgpt"} />
-        </div>
-      </Section>
+      <CoachCard text={report} provider={profile.ai_provider as "chatgpt"} description="The same numbers as plain text. Paste it into ChatGPT or Claude and plan the week together." />
     </PageShell>
   );
 }

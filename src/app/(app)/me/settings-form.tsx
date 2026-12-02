@@ -3,12 +3,27 @@
 import { useState, useTransition } from "react";
 import { useTheme } from "next-themes";
 import { toast } from "sonner";
-import { Download, LogOut, Trash2 } from "lucide-react";
+import {
+  CalendarClock,
+  Database,
+  Download,
+  LocateFixed,
+  LogOut,
+  Mic,
+  Monitor,
+  Moon,
+  Mountain,
+  PenLine,
+  Sun,
+  Target,
+  Trash2,
+  UserRound,
+} from "lucide-react";
 import { signOut } from "@/app/(auth)/actions";
-import { Section } from "@/components/page-header";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
+  DialogClose,
   DialogContent,
   DialogDescription,
   DialogFooter,
@@ -22,71 +37,36 @@ import { WEEKDAYS } from "@/lib/domain/dates";
 import { STAGES, type StageNum } from "@/lib/domain/stages";
 import { cn } from "@/lib/utils";
 import { deleteAccount, overrideStage, saveSettings, type SettingsInput } from "./actions";
+import { fieldCls, Row, Segmented, SelectBox, SettingsCard, Stepper, tileCls } from "./controls";
 import { SampleDataTools } from "./sample-data-tools";
 
-function Row({ label, hint, children, htmlFor }: { label: string; hint?: string; children: React.ReactNode; htmlFor?: string }) {
-  return (
-    <div className="flex min-h-16 flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b px-4 py-3 last:border-b-0">
-      <div className="min-w-0 flex-1 basis-48">
-        <label htmlFor={htmlFor} className="font-medium">
-          {label}
-        </label>
-        {hint && <p className="text-sm text-muted-foreground">{hint}</p>}
-      </div>
-      <div className="shrink-0">{children}</div>
-    </div>
-  );
-}
+const CSV_TABLES = ["tasks", "checks", "submissions", "mistakes", "vocab_cards", "review_log", "input_logs", "grammar_attempts", "ielts_tests", "daily_plans"];
 
-const selectCls =
-  "tap h-11 rounded-xl border bg-card px-3 text-sm outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
+const STAGE_TRACKS = [
+  { track: "writing", label: "Writing stage", icon: PenLine, ink: "text-writing-ink", fill: "bg-writing", tint: "var(--writing)" },
+  { track: "speaking", label: "Speaking stage", icon: Mic, ink: "text-speaking-ink", fill: "bg-speaking", tint: "var(--speaking)" },
+] as const;
 
-function MiniStepper({
-  id,
-  value,
-  onChange,
-  min,
-  max,
-  step,
-  format = String,
-}: {
-  id: string;
-  value: number;
-  onChange: (n: number) => void;
-  min: number;
-  max: number;
-  step: number;
-  format?: (n: number) => string;
-}) {
-  const set = (n: number) => onChange(Math.min(max, Math.max(min, Math.round(n / step) * step)));
-  return (
-    <div className="flex items-center gap-1" role="group" aria-labelledby={id}>
-      <Button variant="outline" size="icon" className="tap rounded-xl" onClick={() => set(value - step)} disabled={value <= min} aria-label="Decrease">
-        −
-      </Button>
-      <output id={id} className="numeral w-16 text-center text-xl tabular-nums">
-        {format(value)}
-      </output>
-      <Button variant="outline" size="icon" className="tap rounded-xl" onClick={() => set(value + step)} disabled={value >= max} aria-label="Increase">
-        +
-      </Button>
-    </div>
-  );
-}
+/** One width for every field, select and segmented control on a wide card, so both edges of the controls line up. */
+const FIELD_W = "w-full @lg:w-72";
+const actionBtn = "tap h-11 rounded-xl px-3.5";
 
 export function SettingsForm({
   profile,
   stages,
   sampleTools,
+  email,
 }: {
   profile: SettingsInput;
   stages: { writing: StageNum; speaking: StageNum };
   sampleTools: boolean;
+  email?: string;
 }) {
   const [p, setP] = useState(profile);
   const [st, setSt] = useState(stages);
   const [, start] = useTransition();
   const { setTheme } = useTheme();
+  const [csvTable, setCsvTable] = useState("tasks");
   const [deleteText, setDeleteText] = useState("");
   const [deleteError, setDeleteError] = useState<string | null>(null);
 
@@ -115,183 +95,261 @@ export function SettingsForm({
     });
   };
 
+  const zones = [...new Set([p.timezone, ...(Intl as unknown as { supportedValuesOf: (k: string) => string[] }).supportedValuesOf("timeZone")])];
+
   return (
-    <div className="pb-8">
-      <Section title="Profile">
-        <div className="rounded-2xl border bg-card">
-          <Row label="Name" htmlFor="name">
-            <Input
-              id="name"
-              defaultValue={p.display_name}
-              maxLength={60}
-              className="h-11 w-52 rounded-xl"
-              onBlur={(e) => e.target.value.trim() && e.target.value !== p.display_name && save("display_name", e.target.value.trim())}
-            />
-          </Row>
-          <Row label="Time zone" hint="Your days and streak follow this clock." htmlFor="tz">
-            <div className="flex gap-2">
-              <select id="tz" className={cn(selectCls, "w-52")} value={p.timezone} onChange={(e) => save("timezone", e.target.value)}>
-                {[...new Set([p.timezone, ...(Intl as unknown as { supportedValuesOf: (k: string) => string[] }).supportedValuesOf("timeZone")])].map(
-                  (z) => (
-                    <option key={z} value={z}>
-                      {z.replaceAll("_", " ")}
-                    </option>
-                  ),
-                )}
-              </select>
-              <Button
-                variant="outline"
-                className="tap rounded-xl"
-                onClick={() => save("timezone", Intl.DateTimeFormat().resolvedOptions().timeZone)}
-              >
-                Detect
-              </Button>
-            </div>
-          </Row>
-          <Row label="Theme" htmlFor="theme">
-            <select id="theme" className={selectCls} value={p.theme} onChange={(e) => save("theme", e.target.value as SettingsInput["theme"])}>
-              <option value="system">System</option>
-              <option value="light">Light</option>
-              <option value="dark">Dark</option>
-            </select>
-          </Row>
-        </div>
-      </Section>
-
-      <Section title="Targets">
-        <div className="rounded-2xl border bg-card">
-          <Row label="IELTS module" htmlFor="module">
-            <select id="module" className={selectCls} value={p.ielts_module} onChange={(e) => save("ielts_module", e.target.value as "academic")}>
-              <option value="academic">Academic</option>
-              <option value="general">General Training</option>
-            </select>
-          </Row>
-          <Row label="Target band" hint="C2 is about 8.5 and above.">
-            <MiniStepper id="target-band" value={p.ielts_target} min={6} max={9} step={0.5} format={(n) => n.toFixed(1)} onChange={(v) => save("ielts_target", v)} />
-          </Row>
-          <Row label="Exam date" hint="Optional." htmlFor="exam">
-            <Input id="exam" type="date" className="h-11 w-44 rounded-xl" value={p.exam_date ?? ""} onChange={(e) => save("exam_date", e.target.value || null)} />
-          </Row>
-          <Row label="Journey length" hint="Hours from B2 to C2. Cambridge suggests about 600.">
-            <MiniStepper id="journey" value={p.journey_hours_target} min={100} max={1500} step={50} onChange={(v) => save("journey_hours_target", v)} />
-          </Row>
-        </div>
-      </Section>
-
-      <Section title="Daily plan" description="Changes apply from the next new day. A saved day never changes.">
-        <div className="rounded-2xl border bg-card">
-          <Row label="Minutes a day" hint="30 to 150.">
-            <MiniStepper id="minutes" value={p.daily_minutes} min={30} max={150} step={5} onChange={(v) => save("daily_minutes", v)} />
-          </Row>
-          <Row label="Rest day" htmlFor="rest">
-            <select id="rest" className={selectCls} value={p.rest_weekday} onChange={(e) => save("rest_weekday", Number(e.target.value))}>
-              {[1, 2, 3, 4, 5, 6, 0].map((w) => (
-                <option key={w} value={w}>
-                  {WEEKDAYS[w]}
+    <div className="stagger grid gap-5">
+      <SettingsCard id="profile" icon={UserRound} title="Profile" description="Your name, your clock and the look of the app.">
+        <Row label="Name" htmlFor="name">
+          <Input
+            id="name"
+            defaultValue={p.display_name}
+            maxLength={60}
+            autoComplete="name"
+            enterKeyHint="done"
+            className={cn(fieldCls, FIELD_W)}
+            onKeyDown={(e) => e.key === "Enter" && e.currentTarget.blur()}
+            onBlur={(e) => e.target.value.trim() && e.target.value !== p.display_name && save("display_name", e.target.value.trim())}
+          />
+        </Row>
+        <Row label="Time zone" hint="Your days and streak follow this clock." htmlFor="tz">
+          <div className={cn("flex gap-2", FIELD_W)}>
+            <SelectBox id="tz" className="flex-1" value={p.timezone} onChange={(e) => save("timezone", e.target.value)}>
+              {zones.map((z) => (
+                <option key={z} value={z}>
+                  {z.replaceAll("_", " ")}
                 </option>
               ))}
-            </select>
-          </Row>
-          <Row label="New phrases a day" hint="5 to 20.">
-            <MiniStepper id="new-items" value={p.new_items_per_day} min={5} max={20} step={1} onChange={(v) => save("new_items_per_day", v)} />
-          </Row>
-          <Row label="American accent track" hint="10 minutes of shadowing replaces some listening." htmlFor="accent">
-            <Switch id="accent" checked={p.accent_enabled} onCheckedChange={(v) => save("accent_enabled", v)} />
-          </Row>
-          <Row label="Preferred AI" hint="The main button in every check." htmlFor="ai">
-            <select id="ai" className={selectCls} value={p.ai_provider} onChange={(e) => save("ai_provider", e.target.value as "chatgpt")}>
-              <option value="chatgpt">ChatGPT</option>
-              <option value="claude">Claude</option>
-            </select>
-          </Row>
-        </div>
-      </Section>
+            </SelectBox>
+            <Button variant="outline" className={actionBtn} onClick={() => save("timezone", Intl.DateTimeFormat().resolvedOptions().timeZone)}>
+              <LocateFixed /> Detect
+            </Button>
+          </div>
+        </Row>
+        <Row label="Theme" labelId="theme-label">
+          <Segmented
+            labelledBy="theme-label"
+            className={FIELD_W}
+            value={p.theme}
+            onChange={(v) => save("theme", v)}
+            options={[
+              { value: "system", label: "System", icon: Monitor },
+              { value: "light", label: "Light", icon: Sun },
+              { value: "dark", label: "Dark", icon: Moon },
+            ]}
+          />
+        </Row>
+      </SettingsCard>
 
-      <Section title="Stages" description="Stages move up on evidence. Change them here only if they are clearly wrong.">
-        <div className="rounded-2xl border bg-card">
-          {(["writing", "speaking"] as const).map((track) => (
-            <Row key={track} label={track === "writing" ? "Writing stage" : "Speaking stage"} hint={`${STAGES[st[track]].name}: ${STAGES[st[track]].from} to ${STAGES[st[track]].to}`} htmlFor={`stage-${track}`}>
-              <select id={`stage-${track}`} className={selectCls} value={st[track]} onChange={(e) => changeStage(track, Number(e.target.value) as StageNum)}>
-                {([1, 2, 3, 4] as const).map((s) => (
-                  <option key={s} value={s}>
-                    {s} · {STAGES[s].name}
-                  </option>
-                ))}
-              </select>
-            </Row>
-          ))}
-        </div>
-      </Section>
+      <SettingsCard id="targets" icon={Target} title="Targets" description="What you are working toward.">
+        <Row label="IELTS module" labelId="module-label">
+          <Segmented
+            labelledBy="module-label"
+            className={FIELD_W}
+            value={p.ielts_module}
+            onChange={(v) => save("ielts_module", v)}
+            options={[
+              { value: "academic", label: "Academic" },
+              { value: "general", label: "General Training" },
+            ]}
+          />
+        </Row>
+        <Row label="Target band" hint="C2 is about 8.5 and above." labelId="target-band-label" layout="inline">
+          <Stepper
+            labelledBy="target-band-label"
+            name="target band"
+            value={p.ielts_target}
+            min={6}
+            max={9}
+            step={0.5}
+            format={(n) => n.toFixed(1)}
+            onChange={(v) => save("ielts_target", v)}
+          />
+        </Row>
+        <Row label="Exam date" hint="Optional." htmlFor="exam">
+          <Input id="exam" type="date" className={cn(fieldCls, FIELD_W)} value={p.exam_date ?? ""} onChange={(e) => save("exam_date", e.target.value || null)} />
+        </Row>
+        <Row label="Journey length" hint="Hours from B2 to C2. Cambridge suggests about 600." labelId="journey-label" layout="inline">
+          <Stepper
+            labelledBy="journey-label"
+            name="journey length"
+            value={p.journey_hours_target}
+            min={100}
+            max={1500}
+            step={50}
+            onChange={(v) => save("journey_hours_target", v)}
+          />
+        </Row>
+      </SettingsCard>
 
-      <Section title="Your data" description="Private to you. Take it with you at any time.">
-        <div className="rounded-2xl border bg-card">
-          <Row label="Export everything" hint="All your rows, as one JSON file.">
-            <Button asChild variant="outline" className="tap rounded-xl">
-              <a href="/api/export?format=json" download>
-                <Download /> JSON
+      <SettingsCard id="daily-plan" icon={CalendarClock} title="Daily plan" description="Changes apply from the next new day. A saved day never changes.">
+        <Row label="Minutes a day" hint="30 to 150." labelId="minutes-label" layout="inline">
+          <Stepper labelledBy="minutes-label" name="minutes a day" value={p.daily_minutes} min={30} max={150} step={5} onChange={(v) => save("daily_minutes", v)} />
+        </Row>
+        <Row label="Rest day" htmlFor="rest">
+          <SelectBox id="rest" className={FIELD_W} value={p.rest_weekday} onChange={(e) => save("rest_weekday", Number(e.target.value))}>
+            {[1, 2, 3, 4, 5, 6, 0].map((w) => (
+              <option key={w} value={w}>
+                {WEEKDAYS[w]}
+              </option>
+            ))}
+          </SelectBox>
+        </Row>
+        <Row label="New phrases a day" hint="5 to 20." labelId="new-items-label" layout="inline">
+          <Stepper labelledBy="new-items-label" name="new phrases a day" value={p.new_items_per_day} min={5} max={20} step={1} onChange={(v) => save("new_items_per_day", v)} />
+        </Row>
+        <Row label="American accent track" hint="10 minutes of shadowing replaces some listening." htmlFor="accent" layout="inline">
+          <Switch
+            id="accent"
+            className="mr-1 origin-right scale-[1.35] after:-inset-y-3"
+            checked={p.accent_enabled}
+            onCheckedChange={(v) => save("accent_enabled", v)}
+          />
+        </Row>
+        <Row label="Preferred AI" hint="The main button in every check." labelId="ai-label">
+          <Segmented
+            labelledBy="ai-label"
+            className={FIELD_W}
+            value={p.ai_provider}
+            onChange={(v) => save("ai_provider", v)}
+            options={[
+              { value: "chatgpt", label: "ChatGPT" },
+              { value: "claude", label: "Claude" },
+            ]}
+          />
+        </Row>
+      </SettingsCard>
+
+      <SettingsCard id="stages" icon={Mountain} title="Stages" description="Stages move up on evidence. Change them here only if they are clearly wrong.">
+        {STAGE_TRACKS.map(({ track, label, icon: Icon, ink, fill, tint }) => (
+          <Row
+            key={track}
+            label={label}
+            htmlFor={`stage-${track}`}
+            leading={
+              <span className={cn("tint-icon size-10 shrink-0 self-start", tileCls)} style={{ "--tint": tint } as React.CSSProperties} aria-hidden>
+                <Icon className={cn("size-5", ink)} />
+              </span>
+            }
+            hint={
+              <>
+                {STAGES[st[track]].name}: {STAGES[st[track]].from} to {STAGES[st[track]].to}
+                <span className="mt-2 flex gap-1" aria-hidden>
+                  {([1, 2, 3, 4] as const).map((s) => (
+                    <span key={s} className={cn("h-1.5 w-7 rounded-full", s <= st[track] ? fill : "bg-foreground/10")} />
+                  ))}
+                </span>
+              </>
+            }
+          >
+            <SelectBox id={`stage-${track}`} className={FIELD_W} value={st[track]} onChange={(e) => changeStage(track, Number(e.target.value) as StageNum)}>
+              {([1, 2, 3, 4] as const).map((s) => (
+                <option key={s} value={s}>
+                  {s} · {STAGES[s].name}
+                </option>
+              ))}
+            </SelectBox>
+          </Row>
+        ))}
+      </SettingsCard>
+
+      <SettingsCard id="data" icon={Database} title="Your data" description="Private to you. Take it with you at any time.">
+        <Row label="Export everything" hint="All your rows, as one JSON file." layout="inline">
+          <Button asChild variant="outline" className={actionBtn}>
+            <a href="/api/export?format=json" download>
+              <Download /> JSON
+            </a>
+          </Button>
+        </Row>
+        <Row label="Export as CSV" hint="One table per file, for spreadsheets." htmlFor="csv-table">
+          <div className={cn("flex gap-2", FIELD_W)}>
+            <SelectBox id="csv-table" className="flex-1" value={csvTable} onChange={(e) => setCsvTable(e.target.value)}>
+              {CSV_TABLES.map((t) => (
+                <option key={t} value={t}>
+                  {t.replaceAll("_", " ")}
+                </option>
+              ))}
+            </SelectBox>
+            <Button asChild variant="outline" className={actionBtn}>
+              <a id="csv-link" href={`/api/export?format=csv&table=${csvTable}`} download>
+                <Download /> CSV
               </a>
             </Button>
-          </Row>
-          <Row label="Export as CSV" hint="One table per file, for spreadsheets." htmlFor="csv-table">
-            <div className="flex gap-2">
-              <select id="csv-table" className={selectCls} defaultValue="tasks" onChange={(e) => ((document.getElementById("csv-link") as HTMLAnchorElement).href = `/api/export?format=csv&table=${e.target.value}`)}>
-                {["tasks", "checks", "submissions", "mistakes", "vocab_cards", "review_log", "input_logs", "grammar_attempts", "ielts_tests", "daily_plans"].map((t) => (
-                  <option key={t} value={t}>
-                    {t.replaceAll("_", " ")}
-                  </option>
-                ))}
-              </select>
-              <Button asChild variant="outline" className="tap rounded-xl">
-                <a id="csv-link" href="/api/export?format=csv&table=tasks" download>
-                  <Download /> CSV
-                </a>
-              </Button>
-            </div>
-          </Row>
-          {sampleTools && <SampleDataTools />}
-          <Row label="Delete account" hint="Deletes your login and every row. This cannot be undone.">
-            <Dialog>
-              <DialogTrigger asChild>
-                <Button variant="destructive" className="tap rounded-xl">
-                  <Trash2 /> Delete
-                </Button>
-              </DialogTrigger>
-              <DialogContent>
-                <DialogHeader>
-                  <DialogTitle>Delete your account?</DialogTitle>
-                  <DialogDescription>
-                    Every task, score, text and phrase will be deleted, and you will be signed out. Export your data first if
-                    you want to keep it. Type DELETE to confirm.
-                  </DialogDescription>
-                </DialogHeader>
-                <Input aria-label="Type DELETE" value={deleteText} onChange={(e) => setDeleteText(e.target.value)} className="h-11 rounded-xl" />
-                {deleteError && <p role="alert" className="text-sm text-destructive">{deleteError}</p>}
-                <DialogFooter>
-                  <Button
-                    variant="destructive"
-                    className="tap rounded-xl"
-                    disabled={deleteText.trim().toUpperCase() !== "DELETE"}
-                    onClick={() =>
-                      start(async () => {
-                        const res = await deleteAccount(deleteText);
-                        if (res?.error) setDeleteError(res.error);
-                      })
-                    }
-                  >
-                    Delete forever
-                  </Button>
-                </DialogFooter>
-              </DialogContent>
-            </Dialog>
-          </Row>
-        </div>
-      </Section>
+          </div>
+        </Row>
+        {sampleTools && <SampleDataTools />}
+      </SettingsCard>
 
-      <form action={signOut} className="mt-8">
-        <Button variant="outline" type="submit" className="tap h-12 w-full rounded-xl">
-          <LogOut /> Sign out
-        </Button>
-      </form>
+      <section
+        aria-label="Delete account"
+        className="surface @container"
+        style={{ borderColor: "color-mix(in srgb, var(--destructive) 42%, var(--border))" }}
+      >
+        <Row label="Delete account" hint="Deletes your login and every row. This cannot be undone." layout="inline">
+          <Dialog>
+            <DialogTrigger asChild>
+              <Button variant="destructive" className={actionBtn}>
+                <Trash2 /> Delete
+              </Button>
+            </DialogTrigger>
+            <DialogContent className="gap-5 rounded-2xl p-5">
+              <DialogHeader className="gap-3">
+                <span className="grid size-11 place-items-center rounded-[1.05rem] bg-destructive/10 text-destructive" aria-hidden>
+                  <Trash2 className="size-5" />
+                </span>
+                <DialogTitle className="text-xl">Delete your account?</DialogTitle>
+                <DialogDescription className="leading-relaxed">
+                  Every task, score, text and phrase will be deleted, and you will be signed out. Export your data first if
+                  you want to keep it. Type DELETE to confirm.
+                </DialogDescription>
+              </DialogHeader>
+              <Input
+                aria-label="Type DELETE"
+                placeholder="DELETE"
+                autoComplete="off"
+                autoCapitalize="characters"
+                value={deleteText}
+                onChange={(e) => setDeleteText(e.target.value)}
+                className={fieldCls}
+              />
+              {deleteError && <p role="alert" className="text-sm text-destructive">{deleteError}</p>}
+              <DialogFooter className="-mx-5 -mb-5 rounded-b-2xl p-5">
+                <DialogClose asChild>
+                  <Button variant="outline" className={actionBtn}>
+                    Keep my account
+                  </Button>
+                </DialogClose>
+                <Button
+                  variant="destructive"
+                  className={actionBtn}
+                  disabled={deleteText.trim().toUpperCase() !== "DELETE"}
+                  onClick={() =>
+                    start(async () => {
+                      const res = await deleteAccount(deleteText);
+                      if (res?.error) setDeleteError(res.error);
+                    })
+                  }
+                >
+                  Delete forever
+                </Button>
+              </DialogFooter>
+            </DialogContent>
+          </Dialog>
+        </Row>
+      </section>
+
+      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 px-1 pt-1">
+        {email && (
+          <p className="min-w-0 max-w-full text-sm text-muted-foreground">
+            Signed in as <span className="block truncate font-medium text-foreground">{email}</span>
+          </p>
+        )}
+        <form action={signOut} className="w-full sm:w-auto">
+          <Button variant="outline" type="submit" className="tap h-12 w-full rounded-xl px-5 sm:w-auto">
+            <LogOut /> Sign out
+          </Button>
+        </form>
+      </div>
     </div>
   );
 }

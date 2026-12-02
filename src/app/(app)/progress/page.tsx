@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { LineChart as LineIcon } from "lucide-react";
-import { ChartFrame, Heatmap, IeltsChart, SimpleBars, SubScoreChart, TrendChart, WeeklyStackedBars } from "@/components/charts/charts";
-import { WpmChart } from "@/components/charts/charts";
+import { ArrowRight, CalendarCheck, ChevronDown, Flame, LineChart as LineIcon, Mountain, Ruler, Trophy } from "lucide-react";
+import { ChartFrame, Heatmap, IeltsChart, SimpleBars, SubScoreChart, TrendChart, WeeklyStackedBars, WpmChart } from "@/components/charts/charts";
 import { EmptyState, PageHeader, PageShell, Section } from "@/components/page-header";
-import { StreakFlame } from "@/components/streak-flame";
 import { addDays, dayNumber, formatLocalDate, monthStart, weekStart } from "@/lib/domain/dates";
 import { compareSubScores, heatmap, rollingSeries, weeklyMinutesByTrack } from "@/lib/domain/progress";
-import { levelProgress, SCALE, SCALE_NOTE } from "@/lib/domain/scale";
+import { SCALE, SCALE_NOTE } from "@/lib/domain/scale";
 import { STAGES } from "@/lib/domain/stages";
 import { requireLearner } from "@/lib/server/auth";
 import { coachReportText } from "@/lib/server/coach";
 import { loadProgress } from "@/lib/server/progress";
-import { cn, formatScore } from "@/lib/utils";
-import { CoachReportButton, MoveUpButton } from "./client-bits";
+import { trackOf } from "@/lib/tracks";
+import { cn, formatScore, plural } from "@/lib/utils";
+import { Ascent } from "./ascent";
+import { CoachCard, Delta, StatTile } from "./bits";
+import { MoveUpButton } from "./client-bits";
 
 export const metadata: Metadata = { title: "Progress" };
 
@@ -91,71 +92,146 @@ export default async function ProgressPage({ searchParams }: PageProps<"/progres
       href={`/progress?range=${k}`}
       scroll={false}
       aria-current={rangeKey === k ? "true" : undefined}
-      className={cn("tap inline-flex items-center rounded-full border px-4 text-sm", rangeKey === k ? "border-primary bg-primary text-primary-foreground" : "bg-card")}
+      className={cn(
+        "tap inline-flex items-center rounded-full border px-4 text-sm font-medium outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50",
+        rangeKey === k ? "border-primary bg-primary text-primary-foreground" : "bg-card shadow-card hover:border-foreground/30",
+      )}
     >
       {label}
     </Link>
   );
 
+  // Consistency, counted from the first day of the journey.
+  const sinceStart = heat.filter((c) => c.date >= p.startDate);
+  const practiced = sinceStart.filter((c) => c.minutes > 0);
+  const avgMinutes = practiced.length ? Math.round(practiced.reduce((s, c) => s + c.minutes, 0) / practiced.length) : null;
+  const longestDay = practiced.reduce<(typeof practiced)[number] | null>((a, c) => (!a || c.minutes > a.minutes ? c : a), null);
+
+  const deck = (["new", "learning", "review", "mature"] as const).map((s, i) => ({
+    key: s,
+    label: s[0].toUpperCase() + s.slice(1),
+    count: p.vocabCounts[s] ?? 0,
+    // What each state means in the scheduler (src/lib/domain/srs.ts).
+    hint: ["not started yet", "first steps", "on a spaced schedule", "next review 3+ weeks away"][i],
+    color: `color-mix(in oklch, var(--vocabulary) ${[30, 54, 78, 100][i]}%, transparent)`,
+  }));
+  const deckTotal = deck.reduce((s, d) => s + d.count, 0);
+  const activeMistakes = p.mistakes.length - fixed;
+  const journeyPct = Math.min(100, (p.hours / profile.journey_hours_target) * 100);
+
   return (
     <PageShell wide>
-      <PageHeader title="Progress" subtitle={`Day ${dayNumber(p.startDate, today)}. Every number comes from your saved tasks and scores.`} />
-
-      {/* Level card */}
-      <section className="mt-6 grid gap-4 rounded-3xl border bg-card p-5 md:grid-cols-[1fr_auto] md:p-6">
-        <div>
-          <p className="text-sm text-muted-foreground">Evidence level</p>
-          <p className="mt-1 flex items-baseline gap-3">
-            <span className="font-heading text-5xl font-medium">{ev?.level ?? "–"}</span>
-            {ev && <span className="numeral text-2xl text-muted-foreground">{formatScore(ev.score)} · IELTS ≈ {ev.band}</span>}
-          </p>
-          <div className="mt-4" aria-label={`Position between B2 and C2: ${Math.round(levelProgress(ev?.score ?? null) * 100)}%`}>
-            <div className="relative h-3 rounded-full bg-muted">
-              <div className="absolute inset-y-0 left-0 rounded-full bg-flame" style={{ width: `${levelProgress(ev?.score ?? null) * 100}%` }} />
+      {/* The one hero of this screen: where you stand on the climb. */}
+      <header className="hero p-5 sm:p-7 lg:p-8">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-end lg:gap-10">
+          <div className="min-w-0">
+            <div className="flex items-center gap-2">
+              <h1 className="eyebrow font-sans">Progress</h1>
+              <span className="eyebrow" aria-hidden>
+                ·
+              </span>
+              <p className="eyebrow">Day {dayNumber(p.startDate, today)}</p>
             </div>
-            <div className="mt-1.5 flex justify-between text-xs text-muted-foreground">
-              {["B2", "B2+", "C1", "C1+", "C2"].map((l) => (
-                <span key={l}>{l}</span>
-              ))}
+            <p className="mt-6 text-[15px] font-medium text-hero-muted">Evidence level</p>
+            <div className="mt-2 flex items-end gap-5">
+              <p className="font-heading text-[5.5rem] leading-[0.82] font-medium tracking-tight sm:text-[6.5rem]">{ev?.level ?? "–"}</p>
+              {ev && (
+                <dl className="grid gap-2 border-l border-hero-foreground/15 pb-0.5 pl-5">
+                  <div>
+                    <dt className="eyebrow">Score</dt>
+                    <dd className="numeral text-2xl leading-tight font-medium">
+                      {formatScore(ev.score)}
+                      <span className="font-sans text-sm font-normal text-hero-muted"> / 10</span>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="eyebrow">IELTS</dt>
+                    <dd className="numeral text-2xl leading-tight font-medium">≈ {ev.band}</dd>
+                  </div>
+                </dl>
+              )}
             </div>
+            <p className="mt-5 max-w-md text-[13px] leading-relaxed text-hero-muted">
+              Mean of your Writing and Speaking rolling scores. IELTS bands: {SCALE_NOTE.toLowerCase()}
+              {!ev && " Finish a writing or speaking check to see it."}
+            </p>
           </div>
-          <p className="mt-2 text-xs text-muted-foreground">
-            Mean of your Writing and Speaking rolling scores. IELTS bands: {SCALE_NOTE.toLowerCase()}
-            {!ev && " Finish a writing or speaking check to see it."}
-          </p>
+          <Ascent score={ev?.score ?? null} />
         </div>
-        <div className="grid content-start gap-2 md:w-72">
+
+        <div className="mt-6 grid gap-3 border-t border-hero-foreground/10 pt-5 sm:grid-cols-2">
           {(["writing", "speaking"] as const).map((t) => {
             const st = p.currentStage[t].stage;
             const mu = p.moveUp[t];
+            const tr = trackOf(t);
+            const Icon = tr.icon;
+            const canMove = mu.eligible && st < 4;
+            const base = st > 1 ? (STAGES[(st - 1) as 1].moveUpAt ?? 5) : 5;
+            const goal = mu.threshold ?? STAGES[st].holdAt ?? 9;
+            const fill = mu.average == null ? 0 : Math.min(100, Math.max(0, ((mu.average - base) / (goal - base)) * 100));
             return (
-              <div key={t} className="rounded-2xl bg-muted/50 p-3">
-                <div className="flex items-center justify-between gap-2">
-                  <p className="text-sm font-medium capitalize">{t}</p>
-                  <p className="text-sm">
-                    Stage {st} · {STAGES[st].name}
-                  </p>
-                </div>
-                {mu.eligible && st < 4 ? (
-                  <div className="mt-2">
-                    <MoveUpButton track={t} nextStage={st + 1} nextName={STAGES[(st + 1) as 2].name} />
+              <div key={t} className="rounded-2xl bg-hero-foreground/[0.07] p-4 ring-1 ring-hero-foreground/10 ring-inset">
+                <div className="flex items-center gap-3">
+                  <span className={cn("grid size-10 shrink-0 place-items-center rounded-xl text-on-color", tr.bg)} aria-hidden>
+                    <Icon className="size-5" />
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[15px] leading-tight font-semibold capitalize">{t}</p>
+                    <p className="mt-0.5 text-[13px] text-hero-muted">
+                      Stage {st} · {STAGES[st].name}
+                    </p>
                   </div>
-                ) : (
-                  <p className="mt-1 text-xs text-muted-foreground">{st === 4 ? "Top stage: hold 9.0." : mu.missing[0]}</p>
-                )}
+                  {canMove ? (
+                    <MoveUpButton track={t} nextStage={st + 1} nextName={STAGES[(st + 1) as 2].name} />
+                  ) : (
+                    <div className="text-right">
+                      <p className="numeral text-2xl leading-none font-medium">{formatScore(mu.average)}</p>
+                      <p className="mt-1 text-[11px] text-hero-muted">last 10</p>
+                    </div>
+                  )}
+                </div>
+                <div className="meter mt-3.5 h-1.5" aria-hidden>
+                  <div style={{ width: `${fill}%` }} />
+                </div>
+                <p className="mt-2.5 text-xs leading-snug text-hero-muted">
+                  {canMove
+                    ? `Your last 10 average is ${formatScore(mu.average)}. You meet the move-up rule.`
+                    : st === 4
+                      ? "Top stage: hold 9.0."
+                      : mu.missing[0]}
+                </p>
               </div>
             );
           })}
         </div>
-      </section>
+      </header>
 
-      <div className="mt-6 flex flex-wrap items-center gap-2" role="group" aria-label="Time range">
-        {range("30", "30 days")}
-        {range("90", "90 days")}
-        {range("all", "All time")}
+      <div className="stagger mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <StatTile label="Streak" icon={Flame} accent hint={p.streak.current === 1 ? "active day in a row" : "active days in a row"}>
+          {p.streak.current}
+        </StatTile>
+        <StatTile label="Best streak" icon={Trophy} hint={p.streak.longest === 1 ? "day, your longest run" : "days, your longest run"}>
+          {p.streak.longest}
+        </StatTile>
+        <StatTile label="This month" icon={CalendarCheck} hint={p.activeThisMonth === 1 ? "active day" : "active days"}>
+          {p.activeThisMonth}
+        </StatTile>
+        <StatTile label="Journey" icon={Mountain} hint={`of ${profile.journey_hours_target} hours`}>
+          {p.hours}
+          <span className="ml-1 font-sans text-base font-normal text-muted-foreground">h</span>
+        </StatTile>
       </div>
 
-      <Section title="Score trends" description="Each dot is a first check. The line is your rolling score (last 10).">
+      <div className="mt-8 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+        <p className="text-sm text-muted-foreground">Trends and speaking speed show:</p>
+        <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Time range">
+          {range("30", "30 days")}
+          {range("90", "90 days")}
+          {range("all", "All time")}
+        </div>
+      </div>
+
+      <Section className="mt-5" title="Score trends" description="Each dot is a first check. The line is your rolling score (last 10).">
         <div className="grid gap-4 lg:grid-cols-3">
           {(["writing", "speaking", "client"] as const).map((t) => {
             const all = p.checks.filter((c) => c.track === t);
@@ -164,11 +240,22 @@ export default async function ProgressPage({ searchParams }: PageProps<"/progres
             const changes = p.stageHistory
               .filter((s) => s.track === (t === "client" ? "writing" : t) && s.reason !== "start" && s.since_date >= from)
               .map((s) => ({ date: s.since_date, label: `S${s.stage}` }));
+            const cur = p.rolling[t];
+            const prev = p.rollingPrev[t];
             return (
               <ChartFrame
                 key={t}
                 title={TRACK_OF_CHECK[t].label}
-                description={p.rolling[t] != null ? `Rolling ${formatScore(p.rolling[t])} · ${all.length} checks` : undefined}
+                accent={TRACK_OF_CHECK[t].color}
+                description={cur != null ? `Rolling ${formatScore(cur)} · ${all.length} checks` : undefined}
+                aside={
+                  cur != null && prev != null ? (
+                    <>
+                      <Delta value={cur - prev} />
+                      <span className="mt-1 block text-[11px] text-muted-foreground">vs the 10 before</span>
+                    </>
+                  ) : undefined
+                }
                 empty={series.length === 0 ? "No checks in this range yet." : null}
                 table={{ headers: ["Date", "Score", "Rolling"], rows: series.map((s) => [s.date, s.overall.toFixed(1), s.rolling.toFixed(2)]) }}
               >
@@ -187,6 +274,7 @@ export default async function ProgressPage({ searchParams }: PageProps<"/progres
               <ChartFrame
                 key={t}
                 title={TRACK_OF_CHECK[t].label}
+                accent={TRACK_OF_CHECK[t].color}
                 description={c.weakest ? `Weakest: ${c.weakest}` : undefined}
                 empty={c.rows.every((r) => r.current == null && r.previous == null) ? "Sub-scores appear after your first checks." : null}
                 table={{ headers: ["Criterion", "Last 30 days", "30 before"], rows: c.rows.map((r) => [r.key, r.current?.toFixed(1) ?? "–", r.previous?.toFixed(1) ?? "–"]) }}
@@ -199,82 +287,150 @@ export default async function ProgressPage({ searchParams }: PageProps<"/progres
       </Section>
 
       <Section title="Consistency">
-        <div className="grid gap-4 lg:grid-cols-[1fr_280px]">
-          <ChartFrame title="Minutes per day" description="Last 16 weeks. Missed days stay visible.">
+        <ChartFrame title="Minutes per day" description="Last 16 weeks. Missed days stay visible.">
+          <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_14rem] md:items-center lg:gap-8">
             <Heatmap cells={heat} />
-          </ChartFrame>
-          <div className="grid grid-cols-3 gap-2 lg:grid-cols-1">
-            <div className="rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">Current streak</p>
-              <StreakFlame days={p.streak.current} className="mt-1" />
-            </div>
-            <div className="rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">Longest streak</p>
-              <p className="numeral mt-1 text-xl">{p.streak.longest} days</p>
-            </div>
-            <div className="rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">Active days this month</p>
-              <p className="numeral mt-1 text-xl">{p.activeThisMonth}</p>
-            </div>
+            <dl className="grid grid-cols-3 gap-3 border-t pt-4 md:grid-cols-1 md:gap-4 md:border-t-0 md:border-l md:pt-0 md:pl-6">
+              <div className="flex flex-col justify-between">
+                <dt className="text-xs leading-snug text-muted-foreground">Days with practice</dt>
+                <dd className="numeral mt-1 text-2xl leading-none font-medium">
+                  {practiced.length}
+                  <span className="font-sans text-sm font-normal text-muted-foreground"> of {sinceStart.length}</span>
+                </dd>
+              </div>
+              <div className="flex flex-col justify-between">
+                <dt className="text-xs leading-snug text-muted-foreground">Average on those days</dt>
+                <dd className="numeral mt-1 text-2xl leading-none font-medium">
+                  {avgMinutes ?? "–"}
+                  {avgMinutes != null && <span className="font-sans text-sm font-normal text-muted-foreground"> min</span>}
+                </dd>
+              </div>
+              <div className="flex flex-col justify-between">
+                <dt className="text-xs leading-snug text-muted-foreground">Longest day</dt>
+                <dd className="numeral mt-1 text-2xl leading-none font-medium">
+                  {longestDay?.minutes ?? "–"}
+                  {longestDay && <span className="font-sans text-sm font-normal text-muted-foreground"> min</span>}
+                </dd>
+              </div>
+            </dl>
           </div>
-        </div>
+        </ChartFrame>
       </Section>
 
       <Section title="Time">
-        <div className="grid gap-4 lg:grid-cols-[1fr_320px]">
+        <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
           <ChartFrame
             title="Minutes per week by track"
+            description="The last 12 weeks."
             table={{ headers: ["Week", "Minutes"], rows: weekly.map((w) => [w.week as string, Object.entries(w).filter(([k]) => k !== "week").reduce((s, [, v]) => s + Number(v), 0)]) }}
           >
             <WeeklyStackedBars data={weekly} />
           </ChartFrame>
-          <div className="rounded-2xl border bg-card p-5">
-            <p className="font-medium">Journey</p>
-            <p className="mt-2">
-              <span className="numeral text-4xl">{p.hours}</span>
+          <div className="tint flex flex-col p-5" style={{ "--tint": "var(--flame)" } as React.CSSProperties}>
+            <p className="flex items-center gap-2 text-sm font-medium text-flame-ink">
+              <Mountain className="size-4" aria-hidden /> Journey
+            </p>
+            <p className="mt-4">
+              <span className="numeral text-5xl leading-none font-medium">{p.hours}</span>
               <span className="text-muted-foreground"> of {profile.journey_hours_target} hours</span>
             </p>
-            <div className="mt-3 h-3 rounded-full bg-muted" aria-hidden>
-              <div className="h-full rounded-full bg-flame" style={{ width: `${Math.min(100, (p.hours / profile.journey_hours_target) * 100)}%` }} />
+            <div className="meter mt-4" aria-hidden>
+              <div style={{ width: `${journeyPct}%` }} />
             </div>
-            <dl className="mt-4 grid gap-2 text-sm">
-              <div className="flex justify-between">
+            <p className="mt-2 text-xs text-muted-foreground">{journeyPct < 10 ? journeyPct.toFixed(1) : Math.round(journeyPct)}% of the way</p>
+            <dl className="mt-5 grid gap-3 border-t pt-4 text-sm">
+              <div className="flex items-baseline justify-between gap-3">
                 <dt className="text-muted-foreground">Pace (last 14 days)</dt>
                 <dd className="font-medium tabular-nums">{p.hoursPerWeek} h/week</dd>
               </div>
-              <div className="flex justify-between gap-3">
+              {p.finish && p.finish.weeks > 0 && (
+                <div className="flex items-baseline justify-between gap-3">
+                  <dt className="text-muted-foreground">Hours left</dt>
+                  <dd className="font-medium tabular-nums">{p.finish.remaining} h</dd>
+                </div>
+              )}
+              <div className="flex items-baseline justify-between gap-3">
                 <dt className="text-muted-foreground">Finish, at this pace</dt>
                 <dd className="text-right font-medium">{p.finish ? (p.finish.weeks === 0 ? "Reached" : formatLocalDate(p.finish.date, "MMM yyyy")) : "Log time to see it"}</dd>
               </div>
             </dl>
-            <p className="mt-3 text-xs text-muted-foreground">A projection, not a promise. Cambridge estimates about 600 guided hours from B2 to C2.</p>
+            <p className="mt-auto pt-4 text-xs leading-relaxed text-muted-foreground">A projection, not a promise. Cambridge estimates about 600 guided hours from B2 to C2.</p>
           </div>
         </div>
       </Section>
 
       <Section title="Vocabulary">
-        <div className="grid gap-4 lg:grid-cols-[320px_1fr]">
-          <div className="grid grid-cols-2 gap-2">
-            {(["new", "learning", "review", "mature"] as const).map((s) => (
-              <div key={s} className="rounded-2xl border bg-card p-4">
-                <p className="text-xs text-muted-foreground capitalize">{s}</p>
-                <p className="numeral text-3xl">{p.vocabCounts[s] ?? 0}</p>
+        <div className="grid gap-4 lg:grid-cols-[320px_minmax(0,1fr)]">
+          <div className="surface flex flex-col p-4 sm:p-5">
+            <div className="flex items-baseline justify-between gap-3">
+              <p className="flex items-center gap-2 text-[15px] leading-snug font-semibold tracking-tight">
+                <span aria-hidden className="size-2.5 rounded-full bg-vocabulary" />
+                Your deck
+              </p>
+              <p className="text-[13px] text-muted-foreground">{plural(deckTotal, "item")}</p>
+            </div>
+            <div className="mt-4 flex h-3 gap-0.5 overflow-hidden rounded-full bg-muted" aria-hidden>
+              {deck
+                .filter((d) => d.count > 0)
+                .map((d) => (
+                  <span key={d.key} className="min-w-1.5" style={{ flexGrow: d.count, flexBasis: 0, background: d.color }} />
+                ))}
+            </div>
+            <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-4">
+              {deck.map((d) => (
+                <div key={d.key}>
+                  <dt className="flex items-center gap-1.5 text-xs text-muted-foreground">
+                    <span aria-hidden className="size-2.5 rounded-[3px]" style={{ background: d.color }} />
+                    {d.label}
+                  </dt>
+                  <dd className="mt-1">
+                    <p className="numeral text-[1.75rem] leading-none font-medium">{d.count}</p>
+                    <p className="mt-1.5 text-[11px] leading-snug text-muted-foreground">{d.hint}</p>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-auto pt-5">
+              <div className="flex items-center justify-between gap-3 border-t pt-4">
+                <p className="text-sm text-muted-foreground">Review accuracy (30 days)</p>
+                <p className="numeral text-[1.75rem] leading-none font-medium">{accuracy == null ? "–" : `${accuracy}%`}</p>
               </div>
-            ))}
-            <div className="col-span-2 rounded-2xl border bg-card p-4">
-              <p className="text-xs text-muted-foreground">Review accuracy (30 days)</p>
-              <p className="numeral text-3xl">{accuracy == null ? "–" : `${accuracy}%`}</p>
             </div>
           </div>
-          <ChartFrame title="Items learned per week" table={{ headers: ["Week", "Items"], rows: learned.map((l) => [l.name, l.items]) }}>
+          <ChartFrame title="Items learned per week" accent="var(--vocabulary)" description="New words and phrases you started, last 8 weeks." table={{ headers: ["Week", "Items"], rows: learned.map((l) => [l.name, l.items]) }}>
             <SimpleBars data={learned} dataKey="items" name="Items learned" color="var(--vocabulary)" />
           </ChartFrame>
         </div>
       </Section>
 
-      <Section title="Mistakes" description={`${fixed} fixed so far.`}>
+      <Section
+        title="Mistakes"
+        description={`${fixed} fixed so far.`}
+        action={
+          <Link
+            href="/mistakes"
+            className="tap inline-flex shrink-0 items-center gap-1.5 rounded-lg text-sm font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50"
+          >
+            Mistake Bank <ArrowRight className="size-4" aria-hidden />
+          </Link>
+        }
+      >
         <ChartFrame
-          title="Top categories: this month vs last month"
+          title="Top categories"
+          accent="var(--grammar)"
+          description="This month against last month."
+          aside={
+            <dl className="flex gap-5 text-left">
+              <div>
+                <dt className="text-[11px] text-muted-foreground">Active</dt>
+                <dd className="numeral text-2xl leading-none font-medium">{activeMistakes}</dd>
+              </div>
+              <div>
+                <dt className="text-[11px] text-muted-foreground">Fixed</dt>
+                <dd className="numeral text-2xl leading-none font-medium">{fixed}</dd>
+              </div>
+            </dl>
+          }
           empty={topCats.length === 0 ? "No mistakes recorded yet." : null}
           table={{ headers: ["Category", "This month", "Last month"], rows: topCats.map((c) => [c.name, c.now, c.before]) }}
         >
@@ -282,20 +438,24 @@ export default async function ProgressPage({ searchParams }: PageProps<"/progres
         </ChartFrame>
       </Section>
 
-      <div className="grid gap-4 lg:grid-cols-2">
-        <Section title="Speaking speed">
+      <div className="grid gap-x-4 lg:grid-cols-2">
+        <Section title="Speaking speed" className="flex flex-col">
           <ChartFrame
             title="Words per minute"
+            accent="var(--speaking)"
             description="Relaxed native speech is about 140–170."
+            className="flex-1"
             empty={p.speech.length === 0 ? "Record a speaking task to see your speed." : null}
             table={{ headers: ["Date", "WPM"], rows: p.speech.map((s) => [s.date, s.wpm]) }}
           >
             <WpmChart data={p.speech.filter((s) => s.date >= from)} />
           </ChartFrame>
         </Section>
-        <Section title="IELTS">
+        <Section title="IELTS" className="flex flex-col">
           <ChartFrame
             title="Band per section"
+            description={`From your mock log. Target: band ${Number(profile.ielts_target).toFixed(1)}.`}
+            className="flex-1"
             empty={mocks.length === 0 ? "Log a mock in the IELTS mock log." : null}
             table={{ headers: ["Date", "L", "R", "W", "S"], rows: mocks.map((m) => [m.date, m.listening, m.reading, m.writing, m.speaking]) }}
           >
@@ -304,33 +464,45 @@ export default async function ProgressPage({ searchParams }: PageProps<"/progres
         </Section>
       </div>
 
-      <Section title="Coach report" description="A plain-text summary of these numbers. Paste it into ChatGPT or Claude to plan next week.">
-        <div className="rounded-2xl border bg-card p-4">
-          <CoachReportButton text={report} provider={profile.ai_provider as "chatgpt"} />
-        </div>
-      </Section>
+      <CoachCard text={report} provider={profile.ai_provider as "chatgpt"} description="A plain-text summary of these numbers. Paste it into ChatGPT or Claude to plan next week." />
 
-      <details className="mt-8 rounded-2xl border bg-card p-4">
-        <summary className="tap flex cursor-pointer items-center text-sm font-medium">The score scale</summary>
-        <table className="mt-3 w-full text-sm">
+      <details className="surface group/scale mt-6 px-4 sm:px-5">
+        <summary className="tap flex cursor-pointer list-none items-center gap-2.5 rounded-lg py-3 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50 [&::-webkit-details-marker]:hidden">
+          <Ruler className="size-4 text-muted-foreground" aria-hidden />
+          <span className="flex-1">The score scale</span>
+          <ChevronDown className="size-4 text-muted-foreground transition-transform group-open/scale:rotate-180" aria-hidden />
+        </summary>
+        <table className="mb-4 w-full text-sm">
           <caption className="mb-2 text-left text-xs text-muted-foreground">{SCALE_NOTE}</caption>
           <thead className="text-left text-muted-foreground">
             <tr>
-              <th className="py-1 font-medium">Score</th>
-              <th className="py-1 font-medium">Level</th>
-              <th className="py-1 font-medium">Approximate IELTS band</th>
+              <th scope="col" className="px-2 py-1.5 font-medium">
+                Score
+              </th>
+              <th scope="col" className="px-2 py-1.5 font-medium">
+                Level
+              </th>
+              <th scope="col" className="px-2 py-1.5 font-medium">
+                Approximate IELTS band
+              </th>
             </tr>
           </thead>
           <tbody>
-            {SCALE.map((r, i) => (
-              <tr key={r.level} className="border-t">
-                <td className="py-1.5 tabular-nums">
-                  {r.min.toFixed(1)}–{i === 0 ? "10" : (SCALE[i - 1].min - 0.1).toFixed(1)}
-                </td>
-                <td>{r.label}</td>
-                <td>{r.ielts}</td>
-              </tr>
-            ))}
+            {SCALE.map((r, i) => {
+              const mine = ev?.level === r.level;
+              return (
+                <tr key={r.level} className={cn("border-t", mine && "bg-flame/10 font-medium")}>
+                  <td className="px-2 py-2 tabular-nums">
+                    {r.min.toFixed(1)}–{i === 0 ? "10" : (SCALE[i - 1].min - 0.1).toFixed(1)}
+                  </td>
+                  <td className="px-2">
+                    {r.label}
+                    {mine && <span className="ml-2 rounded-full bg-flame px-2 py-0.5 text-[11px] font-semibold text-on-color">You</span>}
+                  </td>
+                  <td className="px-2">{r.ielts}</td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </details>

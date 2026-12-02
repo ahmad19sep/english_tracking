@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useRef } from "react";
-import { Pause, Play, RotateCcw, Timer } from "lucide-react";
+import { AlarmClock, Check, Pause, Play, RotateCcw, ShieldCheck } from "lucide-react";
 import { CheckFlow } from "@/components/check/check-flow";
 import { Button } from "@/components/ui/button";
 import type { PromptKind } from "../../../content/prompts";
@@ -39,54 +39,99 @@ export function WritingTask(p: WritingTaskProps) {
     return 0;
   };
 
-  const tone = words === 0 ? "text-muted-foreground" : words < min ? "text-grammar-ink" : words > max * 1.15 ? "text-speaking-ink" : "text-success";
+  // Where the count stands against the target range. Shown as words, a color and a short status.
+  const state = words === 0 ? "empty" : words < min ? "under" : words > max * 1.15 ? "over" : "in";
+  const tone = state === "empty" ? "text-foreground" : state === "under" ? "text-flame-ink" : state === "over" ? "text-destructive" : "text-success";
+  const status = state === "empty" ? null : state === "under" ? `${min - words} to go` : state === "over" ? "Too long" : "In range";
+  // The bar runs a little past the top of the range, so "over" is visible.
+  const scale = max * 1.25;
+  const pct = (n: number) => `${Math.min(100, (n / scale) * 100)}%`;
+  const timeUp = remaining != null && remaining < 0;
 
   return (
     <div className="grid gap-4">
-      <div className="sticky top-0 z-10 -mx-4 flex items-center justify-between gap-3 border-b bg-background/90 px-4 py-2 backdrop-blur sm:mx-0 sm:rounded-xl sm:border">
-        <p className={cn("text-sm font-medium tabular-nums", tone)} aria-live="polite">
-          {words} words <span className="text-muted-foreground">· aim {min}–{max}</span>
-        </p>
-        <div className="flex items-center gap-1">
-          <Timer className="size-4 text-muted-foreground" aria-hidden />
-          <span className={cn("numeral w-14 text-right tabular-nums", remaining != null && remaining < 0 && "text-destructive")}>
+      <div className="sticky top-2 z-10 flex items-center gap-3 rounded-2xl border bg-card/92 py-1.5 pr-1.5 pl-4 shadow-raised backdrop-blur-md">
+        <div className="min-w-0 flex-1 py-1">
+          <div className="flex items-baseline justify-between gap-2">
+            <p className="flex flex-wrap items-baseline gap-x-1.5 text-sm tabular-nums" aria-live="polite">
+              <span className={cn("font-medium", tone)}>
+                <span className="numeral text-xl leading-none">{words}</span> words
+              </span>
+              <span className="text-muted-foreground">
+                · aim {min}–{max}
+              </span>
+            </p>
+            {status && (
+              <span className={cn("hidden shrink-0 items-center gap-1 text-xs font-medium min-[420px]:inline-flex", tone)}>
+                {state === "in" && <Check className="size-3.5" strokeWidth={3} aria-hidden />}
+                {status}
+              </span>
+            )}
+          </div>
+          <div className="relative mt-1.5 h-1.5 overflow-hidden rounded-full bg-foreground/10" aria-hidden>
+            <div className="absolute inset-y-0 bg-success/25" style={{ left: pct(min), width: pct(max - min) }} />
+            <div
+              className={cn(
+                "absolute inset-y-0 left-0 rounded-full transition-[width] duration-300",
+                state === "in" ? "bg-success" : state === "over" ? "bg-destructive" : "bg-flame",
+              )}
+              style={{ width: pct(words) }}
+            />
+          </div>
+        </div>
+        <div className={cn("flex shrink-0 items-center rounded-xl bg-muted/70 pl-3", timeUp && "bg-destructive/10")}>
+          <span className="sr-only">{remaining != null ? "Time left" : "Time"}</span>
+          <span className={cn("numeral min-w-12 text-right text-lg tabular-nums", timeUp && "text-destructive")}>
             {remaining != null ? formatClock(Math.abs(remaining)) : formatClock(sw.elapsed)}
           </span>
-          <Button variant="ghost" size="icon" className="tap" onClick={sw.running ? sw.pause : sw.start} aria-label={sw.running ? "Pause timer" : "Start timer"}>
+          <Button variant="ghost" size="icon" className="tap rounded-xl" onClick={sw.running ? sw.pause : sw.start} aria-label={sw.running ? "Pause timer" : "Start timer"}>
             {sw.running ? <Pause /> : <Play />}
           </Button>
           {sw.elapsed > 0 && !sw.running && (
-            <Button variant="ghost" size="icon" className="tap" onClick={sw.reset} aria-label="Reset timer">
+            <Button variant="ghost" size="icon" className="tap -ml-1.5 rounded-xl" onClick={sw.reset} aria-label="Reset timer">
               <RotateCcw />
             </Button>
           )}
         </div>
       </div>
-      {remaining != null && remaining < 0 && (
-        <p role="status" className="text-sm text-destructive">Time is up. Finish your sentence and check it.</p>
+      {timeUp && (
+        <p role="status" className="flex items-center gap-2 rounded-xl bg-destructive/10 px-3.5 py-2.5 text-sm font-medium text-destructive">
+          <AlarmClock className="size-4 shrink-0" aria-hidden /> Time is up. Finish your sentence and check it.
+        </p>
       )}
 
-      <label className="sr-only" htmlFor={`editor-${p.taskId}`}>
-        Your text
-      </label>
-      <textarea
-        id={`editor-${p.taskId}`}
-        value={text}
-        onChange={(e) => {
-          if (!firstKey.current) firstKey.current = Date.now();
-          setText(e.target.value);
-        }}
-        spellCheck={false}
-        autoCorrect="off"
-        data-gramm="false"
-        data-gramm_editor="false"
-        data-enable-grammarly="false"
-        autoCapitalize="sentences"
-        placeholder={p.placeholder ?? "Start writing here. Your draft saves on this device as you type."}
-        className="ruled min-h-[50dvh] w-full resize-y rounded-2xl border bg-card px-5 py-0 font-serif text-[17px] outline-none placeholder:text-muted-foreground/70 focus-visible:ring-3 focus-visible:ring-ring/40"
-      />
-      <p className="-mt-2 text-xs text-muted-foreground">
-        Spell check and writing assistants are off here, so the check sees your own writing. Draft saved on this device.
+      {/* The notebook page. */}
+      <div className="surface-raised relative overflow-hidden transition-shadow focus-within:ring-3 focus-within:ring-ring/40">
+        <div className="flex items-center justify-between gap-3 border-b px-5 py-2.5 sm:pr-6 sm:pl-[4.25rem]">
+          <span className="eyebrow">Your draft</span>
+          <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+            <span className="size-1.5 rounded-full bg-success" aria-hidden /> Saves on this device
+          </span>
+        </div>
+        <span className="pointer-events-none absolute inset-y-0 left-12 hidden w-px bg-flame/35 sm:block" aria-hidden />
+        <label className="sr-only" htmlFor={`editor-${p.taskId}`}>
+          Your text
+        </label>
+        <textarea
+          id={`editor-${p.taskId}`}
+          value={text}
+          onChange={(e) => {
+            if (!firstKey.current) firstKey.current = Date.now();
+            setText(e.target.value);
+          }}
+          spellCheck={false}
+          autoCorrect="off"
+          data-gramm="false"
+          data-gramm_editor="false"
+          data-enable-grammarly="false"
+          autoCapitalize="sentences"
+          placeholder={p.placeholder ?? "Start writing here. Your draft saves on this device as you type."}
+          className="ruled block min-h-[50dvh] w-full resize-y bg-transparent [background-attachment:local] px-5 py-0 font-serif text-[17px] outline-none placeholder:text-muted-foreground sm:pr-8 sm:pl-[4.25rem] sm:text-[18px]"
+        />
+      </div>
+      <p className="-mt-1 flex items-start gap-2 px-1 text-xs leading-relaxed text-muted-foreground">
+        <ShieldCheck className="mt-0.5 size-3.5 shrink-0" aria-hidden />
+        <span>Spell check and writing assistants are off here, so the check sees your own writing. Draft saved on this device.</span>
       </p>
 
       <CheckFlow
